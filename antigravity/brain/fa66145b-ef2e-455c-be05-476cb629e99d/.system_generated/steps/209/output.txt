@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+export_chart_datasets.py:19:  3) chart3_distance_overall_and_groups  : 거리별 종합 성능 및 편차 그룹(Group 1/2/3 + 중앙값) 분리 추이
+export_chart_datasets.py:465:        df["error_rate_pct"] <= 5.0,
+export_chart_datasets.py:523:    - Table 1-C: 7대 알고리즘별 모든 사전학습 모델 통합(평균 및 중앙값) 구간별 성능 비교
+export_chart_datasets.py:538:        all_med = float(all_v.median()) if not all_v.empty else np.nan
+export_chart_datasets.py:539:        sr_med = float(sr_v.median()) if not sr_v.empty else np.nan
+export_chart_datasets.py:540:        vsr_med = float(vsr_v.median()) if not vsr_v.empty else np.nan
+export_chart_datasets.py:542:        sr_kpi = float((sr_v <= 5.0).mean() * 100.0) if not sr_v.empty else np.nan
+export_chart_datasets.py:543:        vsr_kpi = float((vsr_v <= 5.0).mean() * 100.0) if not vsr_v.empty else np.nan
+export_chart_datasets.py:544:        all_kpi = float((all_v <= 5.0).mean() * 100.0) if not all_v.empty else np.nan
+export_chart_datasets.py:577:            "Overall 중앙값 (%)": stats["all_med"],
+export_chart_datasets.py:578:            "Short Range 5% 이내 달성률 (%)": stats["sr_kpi"],
+export_chart_datasets.py:579:            "Very Short Range 5% 이내 달성률 (%)": stats["vsr_kpi"],
+export_chart_datasets.py:580:            "Overall 5% 이내 달성률 (%)": stats["all_kpi"],
+export_chart_datasets.py:598:            "Short Range 5% 이내 달성률 (%)": stats["sr_kpi"],
+export_chart_datasets.py:599:            "Very Short Range 5% 이내 달성률 (%)": stats["vsr_kpi"],
+export_chart_datasets.py:609:    # 1-C: 7대 알고리즘별 모든 사전학습 모델 단순 통합(평균 vs 중앙값 비교)
+export_chart_datasets.py:620:            "Overall 통합 중앙값 (%)": stats["all_med"],
+export_chart_datasets.py:621:            "Short Range 통합 중앙값 (%)": stats["sr_med"],
+export_chart_datasets.py:622:            "Very Short Range 통합 중앙값 (%)": stats["vsr_med"],
+export_chart_datasets.py:696:            "Overall 중앙값 (%)": round(float(all_v.median()), 2) if not all_v.empty else np.nan,
+export_chart_datasets.py:715:      * Group 1 (상위 안정 그룹)   : Short Range(1.5~3.0m) 평균 MAPE < 35.0%
+export_chart_datasets.py:716:      * Group 2 (중간 편차 그룹)   : Short Range(1.5~3.0m) 평균 MAPE 35.0% ~ 100.0%
+export_chart_datasets.py:718:      * 전체 모델 중앙값(Median) 및 산술평균(Mean) 병기
+export_chart_datasets.py:735:        if sr_mape < 35.0:
+export_chart_datasets.py:736:            g_label = "Group 1 (상위 안정군: SR MAPE < 35%)"
+export_chart_datasets.py:781:            "전체 모델 중앙값 (Overall Median, %)": round(float(all_v.median()), 2) if not all_v.empty else np.nan,
+export_chart_datasets.py:783:            "Group 1 KPI 5% 이내 달성률 (%)": round(float((g1 <= 5.0).mean() * 100.0), 2) if not g1.empty else np.nan,
+export_chart_datasets.py:784:            "전체 모델 KPI 5% 이내 달성률 (%)": round(float((all_v <= 5.0).mean() * 100.0), 2) if not all_v.empty else np.nan,
+export_chart_datasets.py:842:                "med": float(valid.median()),
+export_chart_datasets.py:843:                "kpi5": float((valid <= 5.0).mean() * 100.0),
+export_chart_datasets.py:859:            "1위 중앙값 (%)": round(top1["med"], 2) if top1 else np.nan,
+export_chart_datasets.py:860:            "1위 KPI 5% 이내 달성률 (%)": round(top1["kpi5"], 2) if top1 else np.nan,
+export_chart_datasets.py:898:      * 5-D: 전체 사전학습 모델 통합 중앙값 (Overall Median, %)
+export_chart_datasets.py:949:    matrices["전체 사전학습 모델 통합 중앙값 (Overall Median)"] = _make_pitch_yaw_matrix(sub_all, "median")
+export_chart_datasets.py:1174:        med_ms = float(t_sub.median()) if not t_sub.empty else np.nan

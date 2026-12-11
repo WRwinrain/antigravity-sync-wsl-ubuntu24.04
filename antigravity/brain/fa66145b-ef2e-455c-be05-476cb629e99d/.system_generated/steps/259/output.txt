@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Counts: 29 29 29
+v13 == v15: False
+v15 == v17: True
+point\s*cloud: {'Point Cloud'}
+point\s*map: {'point map', 'Point Map'}
+mesh: {'Mesh'}
+7종[^,.)\s]* (19): ['7종', '7종(Depth', '7종(UniDepthV2', '7종(상대', '7종(세부', '7종—상대', '7종을', '7종의']
+AI\s*7종 (1): ['AI 7종']
+8종[^,.)\s]* (15): ['8종', '8종과', '8종으로', '8종을']
+AI\s*8종 (0): []
+추가\s*필요\s*사항 (1): ['추가 필요 사항']
+필요\s*사항 (9): ['필요 사항']

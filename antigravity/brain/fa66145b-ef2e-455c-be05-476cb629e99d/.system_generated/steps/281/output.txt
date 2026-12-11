@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+<ns0:p xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:pPr><ns0:spacing ns0:before="0" ns0:after="0" ns0:line="255" ns0:lineRule="auto" /><ns0:jc ns0:val="left" /><ns0:rPr><ns0:lang ns0:eastAsia="ko-KR" /></ns0:rPr></ns0:pPr><ns0:r><ns0:rPr><ns0:rFonts ns0:ascii="맑은 고딕" ns0:eastAsia="맑은 고딕" ns0:hAnsi="맑은 고딕" ns0:cs="맑은 고딕" /><ns0:color ns0:val="1E293B" /><ns0:sz ns0:val="16" /><ns0:szCs ns0:val="16" /><ns0:lang ns0:eastAsia="ko-KR" /></ns0:rPr><ns0:t xml:space="preserve">2.0~3.0m가 상대적으로 안정적이나</ns0:t><ns0:br /><ns0:t>목표 기준(5%) 대폭 초과</ns0:t></ns0:r></ns0:p>

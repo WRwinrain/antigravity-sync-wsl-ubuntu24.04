@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[OK] P284: 실내·통합 대표 7모델 평균: 25.88%~45.96% -> 실내·통합 대표 7개 모델 평균: 25.88%~45.96%
+[OK] P621: 실측 편차를 참고 정리하며, -> 실측 편차를 참고 지표로 정리하며,
+ALL VERIFIED & UPDATED! Changed paragraphs: [284, 621] | Questions: 46/46 | OMML: 29/29

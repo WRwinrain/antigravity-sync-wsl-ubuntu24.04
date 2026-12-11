@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+  body[143] <tbl> 'Q1. 현재까지의 실험 결과를 기반으로 SW만으로 당사가 요구하는 거리 추정 정확도를 확보할 수 있다고 판단하는가?'
+  body[144] <p> 'A1. 현재까지의 1차 테스트 결과를 기준으로 볼 때, SW 단독으로는 주토스가 요구하는 절대거리 오차율 5% 이내를 안정적으로 확보하기 어렵다고 판단함. 1.5~3.0m 근거리 '
+  body[145] <p> '• 1차 테스트 핵심 수치 근거: 전 구간(0.3~3.0m) 평균 절대거리 오차율은 Depth Anything V3가 41.32%로 가장 낮았고, 1.5~3.0m 구간은 ZoeDe'
+---
+  body[144] <p> 'A1. 현재까지의 1차 테스트 결과를 기준으로 볼 때, SW 단독으로는 주토스가 요구하는 절대거리 오차율 5% 이내를 안정적으로 확보하기 어렵다고 판단함. 1.5~3.0m 근거리 '
+  body[145] <p> '• 1차 테스트 핵심 수치 근거: 전 구간(0.3~3.0m) 평균 절대거리 오차율은 Depth Anything V3가 41.32%로 가장 낮았고, 1.5~3.0m 구간은 ZoeDe'
+  body[146] <p> '• 절대거리 오차율 5% 이내 달성률(대표 우수 모델 기준): 1차 테스트에서 5% 이내 달성률이 가장 높았던 UniDepthV2 대형 모델(vitl14, 실측 K+3차원 좌표 결'
+---
+  body[145] <p> '• 1차 테스트 핵심 수치 근거: 전 구간(0.3~3.0m) 평균 절대거리 오차율은 Depth Anything V3가 41.32%로 가장 낮았고, 1.5~3.0m 구간은 ZoeDe'
+  body[146] <p> '• 절대거리 오차율 5% 이내 달성률(대표 우수 모델 기준): 1차 테스트에서 5% 이내 달성률이 가장 높았던 UniDepthV2 대형 모델(vitl14, 실측 K+3차원 좌표 결'
+  body[147] <p> ''
+---
+  body[147] <p> ''
+  body[148] <tbl> '대표 평가 모델전체 평가 건수전체 구간 (0.3~3.0m)5% 이내 달성률근거리 구간 (1.5~3.0m)5% 이내 달성률초근접 구간 (0.3~1.0m)5% 이내 달성률UniDept'
+  body[149] <p> ''
+---
+  body[149] <p> ''
+  body[150] <p> '• 보완 확인 사항: 카메라–물체 간 깊이 오차율 자체의 SW 단독 기준선 역시 2차 테스트에서 동일 조건으로 함께 산출하여 HW 보정 효과와 직접 대비할 예정임.'
+  body[151] <p> ''
+---
+  body[188] <p> 'A7. 현재까지의 성능 근거상 일반 산업 환경에서 SW 단독 실용화는 어렵다고 판단하며, ToF 센서 보정을 결합하는 방식(SW·HW 결합)을 우선 추진하는 것이 가장 합리적임. '
+  body[189] <p> '• 정확도 근거: 1차 테스트에서 1.5~3.0m 구간의 최저 평균 절대거리 오차율은 25.88%(2.0m 단일 거리 기준 16.09%)였으며, 5% 이내 달성률은 최고 달성 모델'
+  body[190] <p> '• 속도–정확도 균형 근거: Jetson AGX Orin에서 5 FPS를 넘은 UniDepthV2 경량(5.98 FPS)은 근거리 절대거리 오차율이 55.75%로 높았고, 오차가 '
+---
+  body[330] <p> '▸ ① 카메라 영상 및 SW 알고리즘만을 활용한 거리 추정   |   실현 가능성: 낮음 (단독 5% 확보 어려움)'
+  body[331] <p> '• 현황 및 예상 성능: 1차 테스트에서 대표 모델 중 가장 낮은 평균 절대거리 오차율은 1.5~3.0m 구간에서 25.88%(2.0m 단일 거리 기준 16.09%)였으며, 초근접'
+  body[332] <p> '• 한계점: 단안 카메라의 근본적 거리 기준 모호성 [9], 초근접·경계 번짐 오차, 그리고 정확도–속도 양립 한계(5.98 FPS 경량 모델 오차 55.75%)가 존재함.'
+---
+Any ns0 in serialized XML?: False
+Serialized root tag: <w:document xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w="http://schemas.openxmlformats.org/wordprocessingm

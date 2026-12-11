@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+v13 vs v17 oMath diffs: 29
+Example diff 0 v13: <m:oMath><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii="Cambria Math" w:eastAsia="맑은 고딕" w:hAnsi="Cambria Math" w:cs="맑은 고딕"/><w:i/><w:color w:val="1E293B"/><w:sz w:val="19"/><w:szCs w:val="19"/><w:lang w:eastAsia="ko-KR"/></w:rPr></m:ctrlPr><
+Example diff 0 v17: <m:oMath><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii="Cambria Math" w:eastAsia="맑은 고딕" w:hAnsi="Cambria Math" w:cs="맑은 고딕" /><w:i /><w:color w:val="1E293B" /><w:sz w:val="19" /><w:szCs w:val="19" /><w:lang w:eastAsia="ko-KR" /></w:rPr></m:ct
+oMath[0]: ['δ', '1']
+oMath[1]: ['δ', '1']
+oMath[2]: ['u', ', ', 'v']
+oMath[3]: ['Z']
+oMath[4]: ['K']
+oMath[5]: ['P', '=', 'Z', '·', 'K', '−1', 'u', ', ', 'v', ', ', '1', 'T']
+/usr/bin/pdftoppm

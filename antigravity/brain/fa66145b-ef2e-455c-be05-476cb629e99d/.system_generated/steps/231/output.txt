@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+ROOT TAG: <w:document xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">
+DECL: <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<w:document xmlns:a="http://schemas.openxmlformats.org/drawingml
+ls: '/home/winrain/projects/MonoDistVision/venvs/base/'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+/usr/bin/python3.12

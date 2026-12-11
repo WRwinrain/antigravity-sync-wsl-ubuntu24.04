@@ -1,0 +1,8 @@
+Command exited with code 2.
+
+Command output:
+/usr/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'lxml'
+ls: '/home/winrain/projects/MonoDistVision/venvs/base/bin/python*'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다

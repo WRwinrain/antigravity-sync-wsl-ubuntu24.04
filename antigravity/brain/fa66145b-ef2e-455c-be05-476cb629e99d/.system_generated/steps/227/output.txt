@@ -1,0 +1,11 @@
+Command exited with code 2.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+/usr/bin/python3
+/usr/share/python3
+/usr/share/doc/python3
+/usr/lib/python3
+/usr/bin/python3
+/etc/python3

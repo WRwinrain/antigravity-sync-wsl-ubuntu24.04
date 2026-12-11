@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+순천향대학교 연구 개발에 대한 문의사항 답변서_v14.docx | used: ['a', 'pic', 'r', 'w', 'wp'] | undeclared: set()
+순천향대학교 연구 개발에 대한 문의사항 답변서_v15.docx | used: ['a', 'm', 'pic', 'r', 'w', 'wp'] | undeclared: set()
+순천향대학교 연구 개발에 대한 문의사항 답변서_v17.docx | used: ['a', 'm', 'pic', 'r', 'w', 'wp'] | undeclared: set()
