@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+v13: all-bold long bullets=0
+v14: all-bold long bullets=5
+v15: all-bold long bullets=5
+v17: all-bold long bullets=5

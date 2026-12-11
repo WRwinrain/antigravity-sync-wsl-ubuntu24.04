@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+v13: comp=741,661 raw=1,831,957 big=['word/document.xml(71012)', 'word/media/image1.png(365016)', 'word/media/image2.png(276345)'] | 3-1 A3=[('2563EB', 'A3. '), ('1E293B', 'AI 알고리즘은 영상 전체의 세밀한 깊이 정보'), ('1E293B', '.')]
+v14: comp=662,904 raw=1,662,927 big=['word/document.xml(53581)', 'word/media/chart_1.png(327832)', 'word/media/chart_2.png(257061)'] | 3-1 A3=[('2563EB', 'A3. AI 알고리즘은 영상 전체의 세밀한 깊')]
+v15: comp=664,935 raw=1,712,328 big=['word/document.xml(55612)', 'word/media/chart_1.png(327832)', 'word/media/chart_2.png(257061)'] | 3-1 A3=[('2563EB', 'A3. AI 알고리즘은 영상 전체의 세밀한 깊')]
+v16: comp=665,321 raw=1,707,842 big=['word/document.xml(55998)', 'word/media/chart_1.png(327832)', 'word/media/chart_2.png(257061)'] | 3-1 A3=[('2563EB', 'A3. AI 알고리즘은 영상 전체의 세밀한 깊')]
+v17: comp=666,320 raw=1,712,527 big=['word/document.xml(56997)', 'word/media/chart_1.png(327832)', 'word/media/chart_2.png(257061)'] | 3-1 A3=[('2563EB', 'A3. '), ('1E293B', '그렇다. AI 알고리즘은 영상 전체의 세밀한 ')]

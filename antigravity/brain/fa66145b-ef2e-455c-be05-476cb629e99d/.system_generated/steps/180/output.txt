@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+=== v13 media ===
+  word/media/image1.png: 365,016 bytes, 3120x1860, md5=f4edd700b0
+  word/media/image2.png: 276,345 bytes, 2931x1191, md5=6781d246c0
+=== v14 media ===
+  word/media/chart_1.png: 365,016 bytes, 3120x1860, md5=f4edd700b0
+  word/media/chart_2.png: 276,345 bytes, 2931x1191, md5=6781d246c0
+=== v15 media ===
+  word/media/chart_1.png: 365,016 bytes, 3120x1860, md5=f4edd700b0
+  word/media/chart_2.png: 276,345 bytes, 2931x1191, md5=6781d246c0
+=== v16 media ===
+  word/media/chart_1.png: 365,016 bytes, 3120x1860, md5=f4edd700b0
+  word/media/chart_2.png: 276,345 bytes, 2931x1191, md5=6781d246c0
+=== v17 media ===
+  word/media/chart_1.png: 365,016 bytes, 3120x1860, md5=f4edd700b0
+  word/media/chart_2.png: 276,345 bytes, 2931x1191, md5=6781d246c0

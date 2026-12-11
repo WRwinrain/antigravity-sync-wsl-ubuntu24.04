@@ -277,6 +277,47 @@ def main():
         t1.set(XML_SPACE, 'preserve')
         print('fixed 3-1 A3 (run split + 그렇다.)')
 
+    # Restore v14-origin run-collapse formatting bugs (10 paragraphs: 3 blue A-body, 5 all-bold bullets, 2 all-bold numbered items)
+    SPLIT_PREFIXES = [
+        '• 1차 검증 결론(SW 단독 한계 확인): ',
+        '• 1차 테스트 확인 결과 및 후속 방향: ',
+        '• 타깃 보드 실행성 및 속도 검증: ',
+        '① 확인된 한계: ',
+        'A1. 현재까지의 1차 테스트 결과를 기준으로 볼 때,',
+        '• 정확도 근거: ',
+        'A1. 1차 테스트에서 SW 단독 방식의 절대거리 오차율은',
+        '① AI 알고리즘의 역할(고밀도 상대 구조 파악): ',
+        'A1. ToF 보정 샘플 테스트(약 1.5m,',
+        '• 현황 및 예상 성능: 1차 테스트에서 대표 모델 중',
+    ]
+    fixed_fmt = 0
+    for p in pars:
+        runs = p.findall(q('r'))
+        if len(runs) != 2:
+            continue
+        t0 = runs[0].find(q('t'))
+        t1 = runs[1].find(q('t'))
+        if t0 is None or t1 is None or (t1.text or '') != '':
+            continue
+        s0 = t0.text or ''
+        for pref in SPLIT_PREFIXES:
+            if s0.startswith(pref):
+                if pref.startswith('A1. '):
+                    split_at = len('A1. ')
+                elif pref.startswith('• 현황 및 예상 성능: '):
+                    split_at = len('• 현황 및 예상 성능: ')
+                else:
+                    split_at = len(pref)
+                t0.text = s0[:split_at]
+                t0.set(XML_SPACE, 'preserve')
+                t1.text = s0[split_at:]
+                t1.set(XML_SPACE, 'preserve')
+                fixed_fmt += 1
+                print('restored run split:', repr(t0.text), '|', repr(t1.text[:30]))
+                break
+    if fixed_fmt != 10:
+        print('EXPECTED 10 FORMAT RESTORES, GOT:', fixed_fmt); ok = False
+
     # Insert footnote under 1-3 A5 multi-object table (선택 1: A-3)
     fn_proto = next((p for p in pars if para_text(p).startswith('※ 각 알고리즘 대표 모델')), None)
     anchor_322 = next((p for p in pars if para_text(p).startswith('• 나머지 4종 요약 및 원인 해석:')), None)

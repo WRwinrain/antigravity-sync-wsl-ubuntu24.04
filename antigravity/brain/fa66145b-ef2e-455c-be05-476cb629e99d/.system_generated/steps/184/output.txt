@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Remaining blue A-body bugs in v17: [(393, 'A1. 현재까지의 1차 테스트 결과를 기준으로 볼 때, SW 단독으로는 주토스가 요구하는 '), (518, 'A1. 1차 테스트에서 SW 단독 방식의 절대거리 오차율은 1.5~3.0m 근거리 구간에서'), (562, 'A1. ToF 보정 샘플 테스트(약 1.5m, 센서별로 서로 다른 이미지 4장씩)에서 보정')]

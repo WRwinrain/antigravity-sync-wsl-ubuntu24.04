@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+v13: 0 blue A-body bugs -> []
+v14: 4 blue A-body bugs -> ['A1. 현재까지의 1차 테스트 결과를 기준으', 'A1. 1차 테스트에서 SW 단독 방식의 절', 'A3. AI 알고리즘은 영상 전체의 세밀한 ', 'A1. ToF 보정 샘플 테스트(약 1.5m']
+v15: 4 blue A-body bugs -> ['A1. 현재까지의 1차 테스트 결과를 기준으', 'A1. 1차 테스트에서 SW 단독 방식의 절', 'A3. AI 알고리즘은 영상 전체의 세밀한 ', 'A1. ToF 보정 샘플 테스트(약 1.5m']
+v16: 4 blue A-body bugs -> ['A1. 현재까지의 1차 테스트 결과를 기준으', 'A1. 1차 테스트에서 SW 단독 방식의 절', 'A3. AI 알고리즘은 영상 전체의 세밀한 ', 'A1. ToF 보정 샘플 테스트(약 1.5m']
+v17: 3 blue A-body bugs -> ['A1. 현재까지의 1차 테스트 결과를 기준으', 'A1. 1차 테스트에서 SW 단독 방식의 절', 'A1. ToF 보정 샘플 테스트(약 1.5m']

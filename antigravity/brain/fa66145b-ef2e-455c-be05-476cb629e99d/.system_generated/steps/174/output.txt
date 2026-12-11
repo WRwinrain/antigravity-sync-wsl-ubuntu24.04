@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+v13: paras=707, chars=37859, words=11340, tables=67, rows=160, math=29, drawings=2, media=['word/media/image1.png', 'word/media/image2.png'], qs=46, refs=15
+v14: paras=707, chars=38264, words=11496, tables=67, rows=160, math=0, drawings=2, media=['word/media/chart_1.png', 'word/media/chart_2.png'], qs=46, refs=15
+v15: paras=707, chars=38439, words=11456, tables=67, rows=160, math=29, drawings=2, media=['word/media/chart_1.png', 'word/media/chart_2.png'], qs=46, refs=15
+v16: paras=713, chars=39052, words=11633, tables=67, rows=163, math=29, drawings=2, media=['word/media/chart_1.png', 'word/media/chart_2.png'], qs=46, refs=15
+v17: paras=715, chars=40212, words=11954, tables=67, rows=163, math=29, drawings=2, media=['word/media/chart_1.png', 'word/media/chart_2.png'], qs=46, refs=15
+
+Diff v13 -> v14: -127 / +127 paragraph lines
+
+Diff v14 -> v15: -52 / +52 paragraph lines
+
+Diff v15 -> v16: -107 / +113 paragraph lines
+
+Diff v16 -> v17: -60 / +62 paragraph lines

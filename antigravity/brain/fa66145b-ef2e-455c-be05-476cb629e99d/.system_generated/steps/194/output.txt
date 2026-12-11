@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+=== SCANNING ALL PARAGRAPHS IN v17 FOR SINGLE-RUN FORMATTING BUGS ===
+[ALL-BOLD-BULLET] P79: [('1E293B', 'B', '18', 320, '• 1차 검증 결론(SW 단독 한계 확인): ')]
+[ALL-BOLD-BULLET] P171: [('1E293B', 'B', '19', 228, '• 1차 테스트 확인 결과 및 후속 방향: 1')]
+[ALL-BOLD-BULLET] P186: [('1E293B', 'B', '19', 179, '• 타깃 보드 실행성 및 속도 검증: Jets')]
+[ALL-BOLD-NUM] P387: [('1E4073', 'B', '18', 211, '① 확인된 한계: SW 단독 방식은 1.5~3')]
+[BLUE-A] P393: [('2563EB', 'B', '19', 225, 'A1. 현재까지의 1차 테스트 결과를 기준으로')]
+[ALL-BOLD-BULLET] P511: [('1E293B', 'B', '19', 181, '• 정확도 근거: 1차 테스트에서 1.5~3.')]
+[BLUE-A] P518: [('2563EB', 'B', '19', 190, 'A1. 1차 테스트에서 SW 단독 방식의 절대')]
+[ALL-BOLD-NUM] P550: [('1E4073', 'B', '18', 86, '① AI 알고리즘의 역할(고밀도 상대 구조 파')]
+[BLUE-A] P562: [('2563EB', 'B', '19', 329, 'A1. ToF 보정 샘플 테스트(약 1.5m,')]
+[ALL-BOLD-BULLET] P716: [('1E293B', 'B', '19', 232, '• 현황 및 예상 성능: 1차 테스트에서 대표')]
