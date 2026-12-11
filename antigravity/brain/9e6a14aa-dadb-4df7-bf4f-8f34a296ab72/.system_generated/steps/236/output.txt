@@ -1,0 +1,19 @@
+The search for ""2302.12288" ZoeDepth Bhat Birkl" returned the following summary:
+This query refers to the computer vision research paper titled **"ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth"** (arXiv:2302.12288)[1].
+
+### Key Details of the Paper:
+* **Authors:** Shariq Farooq Bhat, Reiner Birkl, Diana Wofk, Peter Wonka, and Matthias Müller (from KAUST and Intel)[2][3].
+* **Core Problem Addressed:** Single-image depth estimation traditionally suffers from a trade-off: models either excel at general scene understanding without true scale (*relative depth estimation*) or are constrained to absolute measurements on specific trained datasets (*metric depth estimation*)[1].
+* **Proposed Solution (ZoeDepth):** It combines both paradigms[1]. It uses a shared backbone pre-trained on a large collection of relative depth datasets (such as MiDaS-style training) and attaches lightweight, domain-specific **metric bins modules** to predict actual metric (absolute) scale[1][4].
+* **Key Innovations:**
+  * **Latent Router/Classifier:** Automatically routes input images to the appropriate domain-specific head during inference[1].
+  * **Joint Multi-Dataset Training:** Models like their flagship *ZoeD-M12-NK* can jointly train on multiple disparate datasets (e.g., NYU Depth v2 indoor and KITTI outdoor) without severe performance drops[1].
+  * **Zero-Shot Generalization:** Achieves state-of-the-art zero-shot cross-dataset transfer performance on numerous unseen indoor and outdoor datasets[1].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQKZTvYY5RcEYpmGABE4S8R6qf2mYu1wAm30olNjJqHZGu40bCNPDXeVoLp3FsIj8H3pEugzduTWuam37fNiqzeG16dxw8aEwtulRC0vv0yRmjhapI)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrpoEn7s9pSWMFL0xjXafRfxdUbZbBARfOs4f3QylFCoiRGc9AMCTp9nrHQdQ7NHlty9zLOkBiWv0c6ehH87fZzIkBcKTw63gM8FIje14NhZNXqJV3ndTw)
+[3] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPkiuGZf-3h4Y4u85Oq0TweGm07iEmhVJ_84p0TER9JCx2N65z41UPNAFhg-6nm3yVPrqZxMeooNtxfaNRCkGjmS79m-E4M5SDWMh-fHpDUfIwPBxLjpdp0iSxng==)
+[4] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPkiuGZf-3h4Y4u85Oq0TweGm07iEmhVJ_84p0TER9JCx2N65z41UPNAFhg-6nm3yVPrqZxMeooNtxfaNRCkGjmS79m-E4M5SDWMh-fHpDUfIwPBxLjpdp0iSxng==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

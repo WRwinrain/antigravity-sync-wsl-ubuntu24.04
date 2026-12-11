@@ -1,0 +1,9 @@
+Created At: 2026-12-09T12:38:35+09:00
+Completed At: 2026-12-09T12:38:36+09:00
+Command exited with code 127.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'docx'
+bash: 줄 1: /home/winrain/projects/MonoDistVision/venvs/MDV_env/bin/python: 그런 파일이나 디렉터리가 없습니다

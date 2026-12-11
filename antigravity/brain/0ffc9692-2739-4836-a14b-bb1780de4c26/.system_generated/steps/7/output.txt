@@ -1,0 +1,16 @@
+Created At: 2026-11-25T16:50:39+09:00
+Completed At: 2026-11-25T16:50:42+09:00
+Command exited with code 127.
+
+Command output:
+-rw-r--r-- 1 winrain winrain   2800 11월 24 15:23 1.main_unidepth.py
+-rw-r--r-- 1 winrain winrain   1765 11월 24 15:23 2.main_metric3d.py
+-rw-r--r-- 1 winrain winrain   1694 11월 25 16:10 3.main_zoedepth.py
+-rw-r--r-- 1 winrain winrain   3170 11월 24 15:23 4.main_depth_anything.py
+-rw-r--r-- 1 winrain winrain   2370 11월 24 19:42 5.main_nddepth.py
+-rw-r--r-- 1 winrain winrain   4312 11월 24 19:42 6.main_patchrefinerv2.py
+-rw-r--r-- 1 winrain winrain   1588 11월 24 19:42 7.main_metadepth.py
+-rw-r--r-- 1 winrain winrain  61461 11월 25 16:10 excute_all.py
+-rw-r--r-- 1 winrain winrain 102896 11월 25 16:10 export_chart_datasets.py
+-rw-r--r-- 1 winrain winrain   5444 11월 18 10:44 generate_angle_mapping.py
+bash: 줄 1: rg: 명령어를 찾을 수 없음

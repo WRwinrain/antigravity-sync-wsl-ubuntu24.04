@@ -1,0 +1,31 @@
+Created At: 2026-12-02T10:46:48+09:00
+Completed At: 2026-12-02T10:46:50+09:00
+Command exited with code 0.
+
+Command output:
+합계 264
+drwxr-xr-x  3 winrain winrain  4096 11월 30 17:47 .
+drwxr-xr-x 16 winrain winrain  4096 12월  1 13:54 ..
+-rw-r--r--  1 winrain winrain  6161 11월 30 17:47 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 11월 30 17:49 __pycache__
+-rw-r--r--  1 winrain winrain 32512 11월 26 11:21 analysis.py
+-rw-r--r--  1 winrain winrain 21715 11월 24 14:50 base.py
+-rw-r--r--  1 winrain winrain 18590 11월 24 14:52 depth_anything.py
+-rw-r--r--  1 winrain winrain 14326 11월 12 13:57 dist.py
+-rw-r--r--  1 winrain winrain 20988 11월 30 17:47 env.py
+-rw-r--r--  1 winrain winrain 12683 11월 24 11:20 io.py
+-rw-r--r--  1 winrain winrain 11010 11월 24 14:53 metadepth.py
+-rw-r--r--  1 winrain winrain  5650 11월 25 20:04 metric3d.py
+-rw-r--r--  1 winrain winrain 36054 11월 26 09:54 nddepth.py
+-rw-r--r--  1 winrain winrain 20513 11월 24 14:53 patchrefinerv2.py
+-rw-r--r--  1 winrain winrain  4290 11월 24 14:51 unidepth.py
+-rw-r--r--  1 winrain winrain  7289 11월 24 14:54 util.py
+-rw-r--r--  1 winrain winrain 12140 11월 13 15:10 visualize.py
+-rw-r--r--  1 winrain winrain  3435 11월 26 09:00 zoedepth.py
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월  1 11:38 .
+drwxr-xr-x 16 winrain winrain 4096 12월  1 13:54 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+test_dataset/CamA_D2.5_mt/CamA_D2.5_mt.json
+test_dataset/CamA_D1.5_mt/CamA_D1.5_mt.json
+test_dataset/CamA_D0.3_sg/CamA_D0.3_sg.json

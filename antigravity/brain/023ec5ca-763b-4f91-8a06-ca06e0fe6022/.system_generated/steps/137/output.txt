@@ -1,0 +1,4 @@
+Created At: 2026-11-23T14:42:31+09:00
+Completed At: 2026-11-23T14:42:31+09:00
+You have 1 background task(s) currently running:
+[{"taskId":"023ec5ca-763b-4f91-8a06-ca06e0fe6022/task-135","toolName":"run_command","toolSummary":"Run default scenario simulation with updated parameters","description":"rm -rf /home/winrain/projects/mynetsim/results/20261123_* \u0026\u0026 MPLCONFIGDIR=/tmp/matplotlib /home/winrain/projects/mynetsim/.venv/bin/python /home/winrain/projects/mynetsim/main.py --scenario default","startTime":"2026-11-23T05:41:52Z","logUri":"file:///home/winrain/.gemini/antigravity/brain/023ec5ca-763b-4f91-8a06-ca06e0fe6022/.system_generated/tasks/task-135.log"}]

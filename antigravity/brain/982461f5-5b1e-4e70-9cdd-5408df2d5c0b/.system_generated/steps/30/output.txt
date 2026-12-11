@@ -1,0 +1,27 @@
+Created At: 2026-11-24T14:08:38+09:00
+Completed At: 2026-11-24T14:08:41+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:54:        "data_path": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/raw"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:55:        "gt_path": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/gts"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:59:        "data_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/raw"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:60:        "gt_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/gts"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:77:        "data_path": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/raw"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:78:        "gt_path": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/gts"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:82:        "data_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/raw"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:83:        "gt_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/kitti/gts"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:101:        "data_path": os.path.join(HOME_DIR, "shortcuts/datasets/nyu_depth_v2/sync/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:102:        "gt_path": os.path.join(HOME_DIR, "shortcuts/datasets/nyu_depth_v2/sync/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:106:        "data_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/nyu_depth_v2/official_splits/test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:107:        "gt_path_eval": os.path.join(HOME_DIR, "shortcuts/datasets/nyu_depth_v2/official_splits/test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:122:        "ibims_root": os.path.join(HOME_DIR, "shortcuts/datasets/ibims/ibims1_core_raw/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:133:        "sunrgbd_root": os.path.join(HOME_DIR, "shortcuts/datasets/SUNRGBD/test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:144:        "diml_indoor_root": os.path.join(HOME_DIR, "shortcuts/datasets/diml_indoor_test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:155:        "diml_outdoor_root": os.path.join(HOME_DIR, "shortcuts/datasets/diml_outdoor_test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:166:        "diode_indoor_root": os.path.join(HOME_DIR, "shortcuts/datasets/diode_indoor/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:177:        "diode_outdoor_root": os.path.join(HOME_DIR, "shortcuts/datasets/diode_outdoor/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:188:        "hypersim_test_root": os.path.join(HOME_DIR, "shortcuts/datasets/hypersim_test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:199:        "vkitti_root": os.path.join(HOME_DIR, "shortcuts/datasets/vkitti_test/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:210:        "vkitti2_root": os.path.join(HOME_DIR, "shortcuts/datasets/vkitti2/"),
+/home/winrain/projects/MonoDistVision/zoedepth/utils/config.py:221:        "ddad_root": os.path.join(HOME_DIR, "shortcuts/datasets/ddad/ddad_val/"),

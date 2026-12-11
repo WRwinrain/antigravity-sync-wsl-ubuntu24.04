@@ -1,0 +1,14 @@
+Created At: 2026-11-17T15:11:28+09:00
+Completed At: 2026-11-17T15:11:30+09:00
+Command exited with code 0.
+
+Command output:
+합계 16
+drwxr-xr-x  2 winrain winrain 4096 10월 21 22:37 .
+drwxr-xr-x 17 winrain winrain 4096 11월 13 15:23 ..
+-rw-r--r--  1 winrain winrain 1039 11월 11 17:43 launch.json
+-rw-r--r--  1 winrain winrain  132 10월 14 13:45 settings.json
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

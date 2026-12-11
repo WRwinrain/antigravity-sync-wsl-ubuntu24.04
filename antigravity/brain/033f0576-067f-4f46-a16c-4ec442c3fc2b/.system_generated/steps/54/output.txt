@@ -1,0 +1,64 @@
+Created At: 2026-11-19T11:40:25+09:00
+Completed At: 2026-11-19T11:40:26+09:00
+Command exited with code 0.
+
+Command output:
+합계 112
+drwxr-xr-x 28 winrain winrain 4096 11월 18 14:06 .
+drwxr-xr-x 19 winrain winrain 4096 11월 18 11:08 ..
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamA_D0.3_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamA_D0.5_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamA_D0.7_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamA_D1.0_mt
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamA_D1.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:18 CamA_D1.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:19 CamA_D1.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:21 CamA_D2.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:23 CamA_D2.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:25 CamA_D2.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:27 CamA_D2.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:28 CamA_D3.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:30 CamA_D3.0_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamB_D0.3_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamB_D0.5_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamB_D0.7_sg
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamB_D1.0_mt
+drwxr-xr-x 26 winrain winrain 4096 11월 18 17:17 CamB_D1.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:32 CamB_D1.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:33 CamB_D1.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:35 CamB_D2.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:37 CamB_D2.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:39 CamB_D2.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:40 CamB_D2.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:42 CamB_D3.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:44 CamB_D3.0_sg
+==> test_result/CamA_D0.3_sg/DepthAnythingV3_da3metric-large/result_CamA_D0.3_sg_DepthAnythingV3_da3metric-large_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms
+001. Image_20261111163900062,target_1,0.855698,0.830499,0.843099,0.180107,0.055,0.125107,227.4673,5.725474,5725.47
+001. Image_20261111163900062,target_2,0.830499,0.855461,0.84298,0.13535,0.0415,0.09385,226.1434,5.725474,5725.47
+001. Image_20261111163900062,target_3,0.855461,0.854282,0.854872,0.182134,0.055,0.127134,231.1525,5.725474,5725.47
+001. Image_20261111163900062,target_4,0.854282,0.855698,0.85499,0.133336,0.0415,0.091836,221.2925,5.725474,5725.47
+
+==> test_result/CamA_D0.3_sg/DepthAnythingV3_da3nested-giant-large/result_CamA_D0.3_sg_DepthAnythingV3_da3nested-giant-large_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms
+001. Image_20261111163900062,target_1,0.271333,0.264103,0.267718,0.057091,0.055,0.002091,3.8016,12.088437,12088.44
+001. Image_20261111163900062,target_2,0.264103,0.269214,0.266659,0.042343,0.0415,0.000843,2.0318,12.088437,12088.44
+001. Image_20261111163900062,target_3,0.269214,0.271945,0.270579,0.057695,0.055,0.002695,4.9,12.088437,12088.44
+001. Image_20261111163900062,target_4,0.271945,0.271333,0.271639,0.042378,0.0415,0.000878,2.1154,12.088437,12088.44
+
+==> test_result/CamA_D0.3_sg/DepthAnythingV3_da3nested-giant-large_K/result_CamA_D0.3_sg_DepthAnythingV3_da3nested-giant-large_K_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms
+001. Image_20261111163900062,target_1,0.271309,0.26408,0.267695,0.182142,0.055,0.127142,231.1669,5.009772,5009.77
+001. Image_20261111163900062,target_2,0.26408,0.269191,0.266636,0.133872,0.0415,0.092372,222.5822,5.009772,5009.77
+001. Image_20261111163900062,target_3,0.269191,0.271921,0.270556,0.185246,0.055,0.130246,236.8109,5.009772,5009.77
+001. Image_20261111163900062,target_4,0.271921,0.271309,0.271615,0.134702,0.0415,0.093202,224.5822,5.009772,5009.77
+
+==> test_result/CamA_D0.3_sg/MetaDepth_hyden_mogev2_metric_point_K_pts/result_CamA_D0.3_sg_MetaDepth_hyden_mogev2_metric_point_K_pts_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms
+001. Image_20261111163900062,target_1,0.641594,0.622745,0.632169,0.266135,0.055,0.211135,383.8818,3.523419,3523.42
+001. Image_20261111163900062,target_2,0.622745,0.639694,0.63122,0.237296,0.0415,0.195796,471.7986,3.523419,3523.42
+001. Image_20261111163900062,target_3,0.639694,0.62902,0.634357,0.269565,0.055,0.214565,390.1176,3.523419,3523.42
+001. Image_20261111163900062,target_4,0.62902,0.641594,0.635307,0.234527,0.0415,0.193027,465.1247,3.523419,3523.42
+
+==> test_result/CamA_D0.3_sg/Metric3D_V2_metric3d_convnext_large/result_CamA_D0.3_sg_Metric3D_V2_metric3d_convnext_large_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms

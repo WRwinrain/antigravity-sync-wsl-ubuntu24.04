@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Python syntax check: PASS
+i18n parity & JS brace check: PASS (270 keys)

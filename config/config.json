@@ -1,0 +1,15 @@
+{
+  "sidecars": {
+    "swarm/swarm_board": {
+      "projectId": "9269c030-b1af-4952-80c1-78c1e0a5d37f",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "mcnwinrain-dark-plume",
+    "sandboxEnabledAtV2Migration": true,
+    "themeMode": "THEME_MODE_INHERIT"
+  }
+}

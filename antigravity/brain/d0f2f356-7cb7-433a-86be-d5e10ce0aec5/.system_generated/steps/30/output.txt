@@ -1,0 +1,24 @@
+Created At: 2026-12-08T16:29:50+09:00
+Completed At: 2026-12-08T16:29:51+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/result_scenarios/20261207_151833_scenario_comparison/plots/individual:
+01_overall_deadline_miss_rate.png	05_device_energy_and_eee_saving.png
+02_vision_offloading_miss_rate.png	06_d3qn_multi_scenario_convergence.png
+03_latency_and_jitter_stability.png	07_cumulative_reward_comparison.png
+04_tsn_slot_collision_adaptability.png
+
+/home/winrain/projects/mynetsim/results/20261207_144410_default/plots/individual:
+01_reward_convergence.png
+02_overall_deadline_miss_rate.png
+03_traffic_class_deadline_miss_rate.png
+04_latency_and_component_breakdown.png
+05_mec_cpu_utilization.png
+06_mec_energy_and_usage_ratio.png
+07_mec_fairness_and_efficiency.png
+08_device_energy_breakdown_and_usage.png
+09_eee_idle_power_saving_rate.png
+10_tsn_gcl_compliance_and_collision.png
+11_tsn_gcl_wait_delay_and_jitter.png
+12_tsn_shared_slots_load_heatmap.png

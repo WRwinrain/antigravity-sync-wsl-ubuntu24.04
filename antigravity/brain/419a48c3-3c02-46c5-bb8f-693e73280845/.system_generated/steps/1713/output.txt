@@ -1,0 +1,11 @@
+Created At: 2026-12-03T18:09:41+09:00
+Completed At: 2026-12-03T18:09:44+09:00
+Command exited with code 1.
+
+Command output:
+[OK] py_compile passed
+[OK] i18n.js KO/EN parity: 447 keys match 100%
+[OK] sensor_calibration.js: 146 IDs verified, braces balanced (573/573)
+Traceback (most recent call last):
+  File "<stdin>", line 22, in <module>
+AssertionError: Missing HTML IDs in dataset_manager/static/js/explorer.js: ['scenarioModeStatusBadge', 'scenarioModeStatusDesc', 'scenarioCalibBatchBox', 'scenarioModeStatusTitle']

@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+./module_guide.md:18:`module_guide.md` 가이드라인과 `MDV/estimators/base.py`, `MDV/util.py`, `MDV/analysis.py`, `MDV/io.py` 구조를 엄격히 준수하여 아래 알고리즘 모듈을 구현해줘.
+./module_guide.md:56:├── module_guide.md             # 알고리즘 모듈 개발 표준 가이드라인 (본 문서)
+./module_guide.md:402:Please implement the following depth estimation algorithm strictly following `module_guide.md` and the architecture in `MDV/base.py`, `MDV/util.py`, `MDV/analysis.py`, and `MDV/io.py`.
+./README.md:69:├── module_guide.md             # 신규 알고리즘 모듈 개발 표준 가이드라인 & AI 프롬프트
+./README.md:126:평가용 데이터셋은 `test_dataset/<시나리오명>/` 구조로 저장합니다. 상세 JSON 스키마는 [module_guide.md](module_guide.md)를 참고하세요.
+./README.md:180:- **신규 알고리즘 모듈 개발 가이드 & AI 프롬프트**: [module_guide.md](module_guide.md)
+./version.md:41:  - 기존 단일 `module_guide.md`를 알고리즘 구현용([module_guide_algorithm.md](module_guide_algorithm.md))과 센서·보정기 구현용([module_guide_sensor.md](module_guide_sensor.md))으로 분리하여 최신 아키텍처와 AI 프롬프트 템플릿 반영
+./version.md:46:- **구 통합 가이드 파일 제거**: `module_guide.md` (`module_guide_algorithm.md` 및 `module_guide_sensor.md`로 대체)
+./version.md:141:  - `code_artifact.md`를 `module_guide.md`로 변경하고 최신 디렉토리 구조 및 공통 API 규격에 맞게 업데이트

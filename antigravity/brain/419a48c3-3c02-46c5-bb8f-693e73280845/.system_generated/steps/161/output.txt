@@ -1,0 +1,79 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/006. Image_20261028150326781.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/007. Image_20261028150329742.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/008. Image_20261028150410184.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/014. Image_20261028150737465.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/calib_result.json
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/calib_config.json
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/033. Image_20261028145813990.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/009. Image_20261028150413271.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/020. Image_20261028151159175.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/010. Image_20261028150545188.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/002. Image_20261028150105818.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/017. Image_20261028150917494.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/028. Image_20261028145703301.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/032. Image_20261028145810870.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/024. Image_20261028151801811.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/027. Image_20261028145502879.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/026. Image_20261028145459101.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/005. Image_20261028150154681.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/015. Image_20261028150740187.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/013. Image_20261028150655294.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/012. Image_20261028150652366.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/004. Image_20261028150151467.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/016. Image_20261028150914625.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/025. Image_20261028151804559.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/034. Image_20261028145852974.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/031. Image_20261028145734146.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/011. Image_20261028150548087.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/001. Image_20261028145856120.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/029. Image_20261028145706362.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/018. Image_20261028151043697.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/030. Image_20261028145730673.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/003. Image_20261028150108679.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/019. Image_20261028151046468.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/calib_corners_cache.json
+/home/winrain/projects/MonoDistVision/test_dataset/test/calibration/021. Image_20261028151202995.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/test/test.json
+/home/winrain/projects/MonoDistVision/test_dataset/T1_sample/T1_sample.json
+/home/winrain/projects/MonoDistVision/test_dataset/T1_sample/001. sample/001. sample.json
+/home/winrain/projects/MonoDistVision/test_dataset/T1_sample/001. sample/001. sample.jpg
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/001. Image_20261028152238773/001. Image_20261028152238773.raw_backup
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/001. Image_20261028152238773/001. Image_20261028152238773.json
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/001. Image_20261028152238773/001. Image_20261028152238773.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/T2_sample.json
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/007. Image_20261028145810870.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/015. Image_20261028150326781.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/002. Image_20261028145502879.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/calib_result.json
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/calib_config.json
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/034. Image_20261028151804559.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/005. Image_20261028145730673.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/008. Image_20261028145813990.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/001. Image_20261028145459101.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/012. Image_20261028150108679.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/021. Image_20261028150652366.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/022. Image_20261028150655294.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/017. Image_20261028150410184.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/013. Image_20261028150151467.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/018. Image_20261028150413271.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/025. Image_20261028150914625.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/023. Image_20261028150737465.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/024. Image_20261028150740187.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/028. Image_20261028151046468.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/010. Image_20261028145856120.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/004. Image_20261028145706362.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/019. Image_20261028150545188.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/014. Image_20261028150154681.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/033. Image_20261028151801811.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/020. Image_20261028150548087.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/030. Image_20261028151202995.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/027. Image_20261028151043697.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/003. Image_20261028145703301.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/016. Image_20261028150329742.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/009. Image_20261028145852974.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/011. Image_20261028150105818.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/026. Image_20261028150917494.bmp
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/calibration/029. Image_20261028151159175.bmp

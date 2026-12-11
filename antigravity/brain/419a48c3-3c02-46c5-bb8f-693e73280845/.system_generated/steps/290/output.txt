@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+PNG without EXIF: {'has_exif_k': False, 'fx': None, 'fy': None, 'cx': 50.0, 'cy': 50.0, 'focal_35mm': None, 'focal_mm': None}
+JPEG with 35mm EXIF: {'has_exif_k': True, 'fx': 2666.67, 'fy': 2666.67, 'cx': 2000.0, 'cy': 1500.0, 'focal_35mm': 24.0, 'focal_mm': None}

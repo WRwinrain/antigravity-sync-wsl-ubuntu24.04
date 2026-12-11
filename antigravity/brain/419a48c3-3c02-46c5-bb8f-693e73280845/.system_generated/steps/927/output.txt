@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+./test_dataset/CamA_D3.0_mt/calibration/calib_result.json
+./test_dataset/CamA_D3.0_mt/calibration/calib_corners_cache.json
+./test_dataset/test/calibration/calib_result.json
+./test_dataset/test/calibration/010. Image_20261111132218076.bmp
+./test_dataset/test/calibration/calib_corners_cache.json
+./test_dataset/CamA_D3.0_sg/calibration/calib_result.json
+./test_dataset/CamA_D3.0_sg/calibration/calib_corners_cache.json
+./test_dataset/T2_sample/calibration/calib_result.json
+./test_dataset/T2_sample/calibration/calib_corners_cache.json

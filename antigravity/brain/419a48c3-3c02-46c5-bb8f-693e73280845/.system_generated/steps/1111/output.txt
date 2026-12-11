@@ -1,0 +1,25 @@
+Created At: 2026-12-03T11:11:16+09:00
+Completed At: 2026-12-03T11:11:19+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager/services/calibration_service.py:700:  pose_counts = {"front": 0, "yaw_tilt": 0, "pitch_tilt": 0, "roll_dist": 0}
+dataset_manager/services/calibration_service.py:707:      pitch = np.arctan2(R[2, 1], R[2, 2]) * 180.0 / np.pi
+dataset_manager/services/calibration_service.py:708:      yaw = np.arctan2(-R[2, 0], sy) * 180.0 / np.pi
+dataset_manager/services/calibration_service.py:709:      roll = np.arctan2(R[1, 0], R[0, 0]) * 180.0 / np.pi
+dataset_manager/services/calibration_service.py:711:      pitch = np.arctan2(-R[1, 2], R[1, 1]) * 180.0 / np.pi
+dataset_manager/services/calibration_service.py:712:      yaw = np.arctan2(-R[2, 0], sy) * 180.0 / np.pi
+dataset_manager/services/calibration_service.py:713:      roll = 0.0
+dataset_manager/services/calibration_service.py:715:    if abs(roll) >= 8.0:
+dataset_manager/services/calibration_service.py:716:      pose_counts["roll_dist"] += 1
+dataset_manager/services/calibration_service.py:717:    elif abs(yaw) >= 8.0:
+dataset_manager/services/calibration_service.py:718:      pose_counts["yaw_tilt"] += 1
+dataset_manager/services/calibration_service.py:719:    elif abs(pitch) >= 8.0:
+dataset_manager/services/calibration_service.py:720:      pose_counts["pitch_tilt"] += 1
+dataset_manager/static/css/style.css:10:::-webkit-scrollbar {
+dataset_manager/static/css/style.css:14:::-webkit-scrollbar-thumb {
+dataset_manager/static/css/style.css:18:::-webkit-scrollbar-track {
+dataset_manager/static/js/i18n.js:129:        pose_summary: "정면:{front}, Yaw:{yaw}, Pitch:{pitch}, Roll:{roll}",
+dataset_manager/static/js/i18n.js:214:        pose_yaw: "좌우 경사 (Yaw)",
+dataset_manager/static/js/i18n.js:215:        pose_pitch: "상하 경사 (Pitch)",
+dataset_manager/static/js/i18n.js:216:        pose_roll: "회전 (Roll)",

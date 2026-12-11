@@ -1,0 +1,16 @@
+The search for "site:arxiv.org/html/2502.20110 "Table I" "SUN-RGBD" "iBims" "TUM"" returned the following summary:
+In the paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110)[1], datasets such as **SUN-RGBD**, **iBims** (specifically iBims-1), and **TUM** (specifically TUM-RGBD) are referenced together in the context of zero-shot cross-dataset evaluations[2]. 
+
+Specifically, in the **Experiments** section, the paper evaluates the generalizability of models in a zero-shot regime across ten unseen test datasets grouped into three domains[2]:
+1. **Indoor Domain:** Comprises the validation splits of **SUN-RGBD**, **iBims**, and **TUM-RGBD** (alongside HAMMER)[3].
+2. **Outdoor Domain:** Comprises ETH3D, Sintel, DDAD, and NuScenes[3].
+3. **Challenging Domain:** Comprises datasets like Booster and FLSea[2].
+
+In the main quantitative performance tables (such as the zero-shot comparison tables evaluating metrics like $\delta_1$, absolute relative error, or scale-invariant logarithmic error across benchmarks), these indoor validation datasets serve as standard test beds to measure how well universal metric depth and 3D point estimation models like UniDepthV2 generalize to unseen indoor environments without dataset-specific fine-tuning[2].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECJMuvKxA6tN3DmC7ajAMM_-Rh_9IsllhPiEEisMG-RSftpOkfTSRbarpjU05wZ5YHgfJpqHpI3H_LvzKEOz2_zdNns945uMjF1m6AKY0NKpSLdfPnzQ==)
+[2] [openbayes.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Dv3XXmqZNKl0HxGNX9Rt9PYjbK2R848DHN3UDnqeePvzX7JxcYd082CqvKNR3spzYjk_Iq7C9-4998ktd2Dh32MxgFI8ywcD2L_zETIj88F-UBKUtALtfFckiev8EE5-4yw=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS07FSIf0Z5kBccU4igukrcVoRapr-TgPZo0XJ6kDlRIu2xV5MEnstoVCB_Fbe7CvVkLsbgqeQyIYTEyGTW6DGKtIVYDVw8MPiytWA-oml7tUe8uythQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

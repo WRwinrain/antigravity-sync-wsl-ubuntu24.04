@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+ExifTags.TAGS len: 273
+1 InteropIndex
+11 ProcessingSoftware
+254 NewSubfileType
+255 SubfileType
+256 ImageWidth
+257 ImageLength
+258 BitsPerSample
+259 Compression
+262 PhotometricInterpretation
+263 Thresholding
+41989 in ExifTags.TAGS: True FocalLengthIn35mmFilm
+37386 in ExifTags.TAGS: True FocalLength

@@ -1,0 +1,18 @@
+Duration: 21s
+The search for "What are the exact numbers for HyDen-MoGe2 on NYUv2 and ETH3D in Table 1 of ICLR 2026 paper Hyden A Hybrid Dual-Path Encoder?" returned the following summary:
+In **Table 1** (*"Zero-shot depth & point map accuracy"*) of the ICLR 2026 paper *"Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-Resolution Images"*, the exact performance numbers for **Hyden-MoGe2** on the **NYUv2** and **ETH3D** datasets (evaluated at 2K resolution input) are structured around the relative error ($\text{Rel}\downarrow$) and inlier score ($\delta_1\uparrow$ for depth/point maps)[1][2]:
+
+* **NYUv2:** 
+  * $\text{Rel}\downarrow$: **4.6**[3]
+  * $\delta_1\uparrow$: **49.6**[3] *(Note: In Table 1's layout listing datasets sequentially with Rel↓ and $\delta_1\uparrow$ metrics per dataset, the four numbers listed under the first two dataset columns—NYUv2 and KITTI—for Hyden-MoGe2 are **54.7 | 50.4 | 46.5 | 49.6**, corresponding to NYUv2 Rel↓, NYUv2 $\delta_1\uparrow$, KITTI Rel↓, and KITTI $\delta_1\uparrow$ respectively)*[3].
+
+* **ETH3D:** 
+  * $\text{Rel}\downarrow$: **7.9**[3]
+  * $\delta_1\uparrow$: **7.6** *(Note: Similarly, looking across the ETH3D and iBims-1 columns for Hyden-MoGe2, the sequence is **7.9 | 7.6 | 34.2 | 29.9**, corresponding to ETH3D Rel↓, ETH3D $\delta_1\uparrow$, iBims-1 Rel↓, and iBims-1 $\delta_1\uparrow$)*[3].
+
+Sources:
+[1] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41hKEifsaqm6sEqqLVliNK2B0su0IABQpMHVwqEd0FDni4aQEM9DEmfCRCQpqKF4HDn9Jc__PgTmE34DAJjTjIgef0jCf7447kZdpJkNL2YDPvxYneIQhAxxK85C67q92U_AlqhtvPbLFmnWaIulPg-2LBaYaFgeeoxTk3--sDQiP7fc3jAbhlU6mUjiicAEzfR6BiR-lNHXPLzdzfNjIbgZk)
+[2] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjDC8lKdBdyuLFpAxj2vQqPLbQPY-j08uq0SkOEgxXQv1hnBPi2wCjGJoa4KiKXlmdesuTqTNNiujfj4q3Q9ngSiKQgv4qKygkGBcPF7p2Fze6uluR98LRQYJi9_cvYNetkY1g_oB8ZtjiLzvKz5UXXIn5fA3hZ9vfORXVlvQPYFWXfA28t_OAwt5fmtvCT0oicoyA2nK_ZK0RYxeORMLJbZY=)
+[3] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfN9brRBfga8qlWswuTkf_COko9XZ35mJRubLY9Fdjy11SE7KegoGsK-7hZtPPy6_z4OeNE_upkqtClXWLvzr7xSNxZqe0wdf56Kt3MMFhy7izrD4l_iDVTRLp0C79oWAACB8bl7Shx4b7VFpdYQlbb-zbRiSR9_5m9EMJkX1vu-dqQfFvzgTfEtkc1a-zmBMQmVgKlsxC6V4-NqUsOop5CdUR)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

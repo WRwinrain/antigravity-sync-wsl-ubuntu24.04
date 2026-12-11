@@ -1,0 +1,17 @@
+Created At: 2026-11-23T11:06:05+09:00
+Completed At: 2026-11-23T11:06:09+09:00
+Command exited with code 0.
+
+Command output:
+F_edge= 70.0, pay=(350,750) | tau_loc=12.38ms, tau_edge=14.85ms, wire= 5775/4375 KB
+F_edge= 70.0, pay=(400,800) | tau_loc=13.50ms, tau_edge=16.20ms, wire= 6300/4375 KB
+F_edge= 70.0, pay=(400,1000) | tau_loc=15.75ms, tau_edge=18.90ms, wire= 7350/4375 KB
+F_edge= 80.0, pay=(350,750) | tau_loc=12.38ms, tau_edge=12.99ms, wire= 5775/4375 KB
+F_edge= 80.0, pay=(400,800) | tau_loc=13.50ms, tau_edge=14.18ms, wire= 6300/4375 KB
+F_edge= 80.0, pay=(400,1000) | tau_loc=15.75ms, tau_edge=16.54ms, wire= 7350/4375 KB
+F_edge= 90.0, pay=(350,750) | tau_loc=12.38ms, tau_edge=11.55ms, wire= 5775/4375 KB
+F_edge= 90.0, pay=(400,800) | tau_loc=13.50ms, tau_edge=12.60ms, wire= 6300/4375 KB
+F_edge= 90.0, pay=(400,1000) | tau_loc=15.75ms, tau_edge=14.70ms, wire= 7350/4375 KB
+F_edge=100.0, pay=(350,750) | tau_loc=12.38ms, tau_edge=10.39ms, wire= 5775/4375 KB
+F_edge=100.0, pay=(400,800) | tau_loc=13.50ms, tau_edge=11.34ms, wire= 6300/4375 KB
+F_edge=100.0, pay=(400,1000) | tau_loc=15.75ms, tau_edge=13.23ms, wire= 7350/4375 KB

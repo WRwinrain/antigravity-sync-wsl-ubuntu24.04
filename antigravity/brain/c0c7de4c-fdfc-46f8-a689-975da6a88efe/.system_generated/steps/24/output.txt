@@ -1,0 +1,8 @@
+Created At: 2026-12-07T13:01:18+09:00
+Completed At: 2026-12-07T13:01:20+09:00
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ModuleNotFoundError: No module named 'pandas'

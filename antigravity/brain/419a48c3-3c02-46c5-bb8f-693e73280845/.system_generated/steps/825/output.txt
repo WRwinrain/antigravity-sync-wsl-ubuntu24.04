@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+327: targetLabel: `🎯 선택된 캘리브레이션 이미지 ${filenames.length}장`,
+358: showToast(`${filenames.length}${t('unit_sheets')} 일괄 삭제 및 재계산 완료`, 'info');
+481: showToast(`${filename} 삭제 및 재계산 완료`, 'info');
+483: showToast('삭제 및 재계산 중 오류 발생: ' + err.message, 'error');

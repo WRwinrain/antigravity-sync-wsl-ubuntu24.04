@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Landscape 24mm 35mm film: {'fx': 2666.67, 'fy': 2666.67, 'cx': 2000.0, 'cy': 1500.0, 'has_exif_focal': True, 'focal_35mm': 24.0, 'focal_mm': None, 'size': (4000, 3000)}
+Portrait with orientation 6 and FocalLength=5.4mm: {'fx': 2204.08, 'fy': 2204.08, 'cx': 2000.0, 'cy': 1500.0, 'has_exif_focal': True, 'focal_35mm': None, 'focal_mm': 5.4, 'size': (4000, 3000)}

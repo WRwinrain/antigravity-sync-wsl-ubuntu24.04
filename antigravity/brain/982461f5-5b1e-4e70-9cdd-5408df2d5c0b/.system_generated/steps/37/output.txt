@@ -1,0 +1,48 @@
+Created At: 2026-11-24T14:16:49+09:00
+Completed At: 2026-11-24T14:16:50+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:19:        self.model_configs = [
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:42:        target_config = next((cfg for cfg in self.model_configs if cfg["name"] == self.model_name),None)
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/unidepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/depth_anything.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/zeodepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/metric3d.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/depth_anything.cpython-39.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/metric3d.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/zeodepth.cpython-39.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/zeodepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/metadepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:86:            from metadepth.mogev2 import HyDenMoGe, MODEL_CONFIGS
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:94:        config = copy.deepcopy(MODEL_CONFIGS["vitl_dinov2"])
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:28:    self.model_configs = [
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:44:        (cfg for cfg in self.model_configs if cfg["name"] == self.model_name),
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:49:      valid_names = [cfg["name"] for cfg in self.model_configs]
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:39:MODEL_REGISTRY: Dict[str, ModelSpec] = {}
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:41:    MODEL_REGISTRY[f"dav2-{_size}"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:48:        MODEL_REGISTRY[f"dav2-metric-{_scene}-{_size}"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:56:    MODEL_REGISTRY[f"da3-{_size}"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:59:MODEL_REGISTRY["da3mono-large"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:62:MODEL_REGISTRY["da3metric-large"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:65:MODEL_REGISTRY["da3nested-giant-large"] = ModelSpec(
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:113:        if cls is DepthAnythingEstimator and model_name in MODEL_REGISTRY:
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:114:            if MODEL_REGISTRY[model_name].backend == "v2":
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:128:        if model_name not in MODEL_REGISTRY:
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:131:                f"(지원 목록: {list(MODEL_REGISTRY)})"
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:136:        self.spec = MODEL_REGISTRY[model_name]
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:155:        if model_name not in MODEL_REGISTRY:
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:157:        spec = MODEL_REGISTRY[model_name]
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:609:  MODEL_CONFIGS: List[Dict[str, Any]] = [
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:660:        model_name: MODEL_CONFIGS 의 "name" 값 중 하나.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:682:    self.model_configs = self.MODEL_CONFIGS
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:721:    for cfg in self.MODEL_CONFIGS:
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:726:    for cfg in self.MODEL_CONFIGS:
+/home/winrain/projects/MonoDistVision/MDV/metric3d.py:21:        self.model_configs = [
+/home/winrain/projects/MonoDistVision/MDV/metric3d.py:39:        target_config = next((cfg for cfg in self.model_configs if cfg["name"] == self.model_name), None)
+/home/winrain/projects/MonoDistVision/MDV/metric3d.py:41:            valid_names = [cfg["name"] for cfg in self.model_configs]

@@ -1,0 +1,13 @@
+The search for "site:arxiv.org/html/2502.20110 "TABLE III" "4.68" OR "4.70" OR "NYU"" returned the following summary:
+In the arXiv paper [2502.20110](https://arxiv.org/html/2502.20110) (*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*), **TABLE III** corresponds to the zero-shot evaluation comparison on the **NYUv2** dataset[1]. 
+
+In this table, the results for **UniDepthV2** include the following values:
+* **4.68** (representing the absolute relative error, $\text{Rel} \downarrow$, or related metric depending on column formatting)[2]
+* **0.180**[2]
+* **0.020**[2]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYD0xpiGVIldHglie6yeqgKdBp7xGaliJukGsafvvCjCSmzeZQ3TJcqsmVhyGOL751HTz_vZkGUkz_3sIPKW-nPvWqly-G7NaWANUnAKKTQWPfomWbg1nM)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPahDur4DF7r-xumyF2s9PsvQpwflm1cp_FQh7mkVfNp7zNKbApsBsNcb_OGmJ3Qa_xavetE7Nh07PkbcRwnGgo4k8bUDTwoqqpXz4TW0mhoQoGL8G)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

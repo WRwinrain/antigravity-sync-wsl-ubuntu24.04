@@ -1,0 +1,162 @@
+Command exited with code 0.
+
+Command output:
+grep: MDV/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/unidepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/depth_anything.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/patchrefinerv2.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/patchrefinerv2.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/zeodepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/zoedepth.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/env.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/metric3d.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/depth_anything.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/metric3d.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/env.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/zeodepth.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/zeodepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/metadepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/zoedepth.cpython-312.pyc: 바이너리 파일 일치함
+MDV/io.py:363:        "inference_time_s",
+MDV/io.py:364:        "inference_time_ms",
+MDV/io.py:483:        if total_stats.get("mean_inference_time_s") is not None:
+MDV/io.py:484:            mean_t_s = total_stats["mean_inference_time_s"]
+MDV/io.py:485:            mean_t_ms = total_stats["mean_inference_time_ms"]
+MDV/io.py:487:            min_t_s = total_stats["min_inference_time_s"]
+MDV/io.py:488:            max_t_s = total_stats["max_inference_time_s"]
+MDV/io.py:489:            tot_t_s = total_stats["total_inference_time_s"]
+MDV/estimators/patchrefinerv2.py:139:        except (RuntimeError, ValueError) as exc:
+MDV/estimators/patchrefinerv2.py:220:    runtime_temp = ALGORITHM_DIR / ".env" / "tmp"
+MDV/estimators/patchrefinerv2.py:221:    runtime_temp.mkdir(parents=True, exist_ok=True)
+MDV/estimators/patchrefinerv2.py:222:    os.environ["TMP"] = os.environ["TEMP"] = str(runtime_temp)
+MDV/estimators/patchrefinerv2.py:224:    tempfile.tempdir = str(runtime_temp)
+MDV/estimators/patchrefinerv2.py:234:                raise RuntimeError(f"{name} is already imported from another algorithm. Use Algorithm 6's isolated process.")
+MDV/estimators/patchrefinerv2.py:250:            raise RuntimeError(f"Unexpected backbone source: {repository}/{name}")
+MDV/estimators/patchrefinerv2.py:254:        raise RuntimeError("Backbone weight downloads are disabled; supply a complete PatchRefinerV2 checkpoint.")
+MDV/estimators/patchrefinerv2.py:410:                    raise RuntimeError("PatchRefinerV2 returned no valid positive metric depth.")
+MDV/estimators/patchrefinerv2.py:433:                raise RuntimeError("PatchRefinerV2 exhausted memory with a single patch. No prediction was saved.")
+MDV/estimators/base.py:8:import time
+MDV/estimators/base.py:91:    inference_time_s: Optional[float] = None  # 순수 모델 추론 소요 시간 (단위: 초)
+MDV/estimators/base.py:104:    inference_time_s: Optional[float] = None
+MDV/estimators/base.py:286:            raise RuntimeError(
+MDV/estimators/base.py:394:            t0 = time.perf_counter()
+MDV/estimators/base.py:408:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:433:            t0 = time.perf_counter()
+MDV/estimators/base.py:447:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:472:        t0 = time.perf_counter()
+MDV/estimators/base.py:475:        result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/unidepth.py:49:            raise RuntimeError(
+MDV/estimators/unidepth.py:85:            raise RuntimeError(f"추론(infer) 연산 중 오류가 발생했습니다: {e}") from e
+grep: MDV/estimators/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/depth_anything.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/patchrefinerv2.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metric3d.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/zoedepth.cpython-312.pyc: 바이너리 파일 일치함
+MDV/estimators/metadepth.py:156:            raise RuntimeError("CUDA is unavailable; select device='cpu'.")
+MDV/estimators/metadepth.py:214:                raise RuntimeError(
+MDV/estimators/metadepth.py:259:            raise RuntimeError(
+MDV/estimators/metadepth.py:313:            raise RuntimeError("MetaDepth must return points, mask, and learned metric_scale.")
+MDV/estimators/metadepth.py:318:            raise RuntimeError("MetaDepth outputs do not match the model input grid.")
+MDV/estimators/metadepth.py:320:            raise RuntimeError("MetaDepth did not predict a finite, positive metric scale.")
+MDV/estimators/metadepth.py:329:            raise RuntimeError(
+MDV/estimators/metadepth.py:349:            raise RuntimeError("MetaDepth returned invalid camera intrinsics.")
+MDV/estimators/metadepth.py:356:            raise RuntimeError("MetaDepth returned no valid metric geometry.")
+MDV/estimators/depth_anything.py:210:            raise RuntimeError(
+MDV/estimators/depth_anything.py:254:            raise RuntimeError(f"[{self.model_name}] 유효한 입력 또는 추정 K 행렬이 없습니다.")
+MDV/estimators/depth_anything.py:256:            raise RuntimeError("유효하지 않은 Metric 깊이 출력입니다.")
+MDV/estimators/depth_anything.py:442:            raise RuntimeError(
+MDV/estimators/nddepth.py:566:      raise RuntimeError(
+MDV/estimators/nddepth.py:805:      raise RuntimeError(
+MDV/estimators/nddepth.py:846:      raise RuntimeError(
+MDV/estimators/nddepth.py:964:      raise RuntimeError(f"NDDepth forward 연산 중 오류가 발생했습니다: {e}") from e
+MDV/estimators/metric3d.py:59:            raise RuntimeError(f"Metric3D 모델 로드 실패 [Model: {self.model_name}]: {e}") from e
+MDV/estimators/metric3d.py:119:            raise RuntimeError(f"Metric3D forward 연산 중 오류가 발생했습니다: {e}") from e
+MDV/estimators/zoedepth.py:55:      raise RuntimeError(
+MDV/estimators/zoedepth.py:81:      raise RuntimeError(
+MDV/analysis.py:181:    img_time_map: Dict[str, float] = {}
+MDV/analysis.py:187:        t_s = it.get("inference_time_s")
+MDV/analysis.py:193:            and img_name not in img_time_map
+MDV/analysis.py:195:            img_time_map[img_name] = float(t_s)
+MDV/analysis.py:224:    inf_times = list(img_time_map.values())
+MDV/analysis.py:225:    mean_inf_s = float(np.mean(inf_times)) if inf_times else None
+MDV/analysis.py:243:        "image_count": len(inf_times),
+MDV/analysis.py:244:        "mean_inference_time_s": mean_inf_s,
+MDV/analysis.py:245:        "mean_inference_time_ms": mean_inf_s * 1000.0 if mean_inf_s is not None else None,
+MDV/analysis.py:246:        "min_inference_time_s": float(np.min(inf_times)) if inf_times else None,
+MDV/analysis.py:247:        "max_inference_time_s": float(np.max(inf_times)) if inf_times else None,
+MDV/analysis.py:248:        "total_inference_time_s": float(np.sum(inf_times)) if inf_times else None,
+MDV/analysis.py:484:        inf_time_s = getattr(output, "inference_time_s", None)
+MDV/analysis.py:502:            "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+MDV/analysis.py:503:            "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+MDV/analysis.py:576:        mean_inf_s = run.get("mean_inference_time_s")
+MDV/analysis.py:587:        time_str = (
+MDV/analysis.py:607:                f" (이미지 스킵={len(skipped_imgs)}건) | 거리 평가 스킵{time_str}{vram_str}"
+MDV/analysis.py:613:                f" (이미지 스킵={ len(skipped_imgs) }건) | {err_str}{time_str}{vram_str}"
+MDV/analysis.py:1030:                            "inference_time_s": getattr(output, "inference_time_s", None),
+MDV/analysis.py:1191:                                            inference_time_s=getattr(output, "inference_time_s", None),
+MDV/analysis.py:1340:                        "mean_inference_time_s": best_tot.get("mean_inference_time_s") if best_tot else None,
+MDV/analysis.py:1348:                    rel_times = [
+MDV/analysis.py:1349:                        float(m["inference_time_s"])
+MDV/analysis.py:1351:                        if m.get("inference_time_s") is not None and np.isfinite(m["inference_time_s"]) and m["inference_time_s"] > 0
+MDV/analysis.py:1363:                    mean_rel_t = float(np.mean(rel_times)) if rel_times else None
+MDV/analysis.py:1384:                        "mean_inference_time_s": mean_rel_t,
+MDV/analysis.py:1430:                    "mean_inference_time_s": tot_stats.get("mean_inference_time_s") if tot_stats else None,
+MDV/env.py:440:    grace_timeout_s: float = 5.0,
+MDV/env.py:455:                proc.wait(timeout=grace_timeout_s)
+MDV/env.py:459:                    proc.wait(timeout=2.0)
+MDV/env.py:471:    grace_timeout_s: float = 5.0,
+MDV/env.py:485:        grace_timeout_s=grace_timeout_s,
+execute_all.py:11:import time
+execute_all.py:1164:    pipeline_start = time.perf_counter()
+execute_all.py:1210:        t0 = time.perf_counter()
+execute_all.py:1218:            elapsed = time.perf_counter() - t0
+execute_all.py:1228:            elapsed = time.perf_counter() - t0
+execute_all.py:1240:            elapsed = time.perf_counter() - t0
+execute_all.py:1255:            elapsed = time.perf_counter() - t0
+execute_all.py:1270:    total_elapsed = time.perf_counter() - pipeline_start
+export_chart_datasets.py:24:  8) chart8_inference_time_and_tradeoff  : 사전학습 모델별 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교
+export_chart_datasets.py:416:        raise RuntimeError("유효한 데이터가 담긴 CSV 파일이 없습니다.")
+export_chart_datasets.py:432:        "inference_time_s",
+export_chart_datasets.py:433:        "inference_time_ms",
+export_chart_datasets.py:451:    # inference_time_ms / inference_time_s 상호 보완
+export_chart_datasets.py:452:    if "inference_time_ms" not in df.columns and "inference_time_s" in df.columns:
+export_chart_datasets.py:453:        df["inference_time_ms"] = df["inference_time_s"] * 1000.0
+export_chart_datasets.py:454:    elif "inference_time_s" not in df.columns and "inference_time_ms" in df.columns:
+export_chart_datasets.py:455:        df["inference_time_s"] = df["inference_time_ms"] / 1000.0
+export_chart_datasets.py:1122:def build_chart8_inference_time_and_tradeoff(
+export_chart_datasets.py:1125:    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 추론 시간 및 속도-정확도 Pareto Trade-off 비교)
+export_chart_datasets.py:1134:    has_time_col = "inference_time_ms" in df.columns
+export_chart_datasets.py:1135:    if has_time_col:
+export_chart_datasets.py:1136:        img_time_df = (
+export_chart_datasets.py:1137:            df.dropna(subset=["inference_time_ms"])
+export_chart_datasets.py:1142:        img_time_df = pd.DataFrame()
+export_chart_datasets.py:1148:            img_time_df[(img_time_df["algorithm"] == alg) & (img_time_df["backbone_model"] == bb)][
+export_chart_datasets.py:1149:                "inference_time_ms"
+export_chart_datasets.py:1151:            if not img_time_df.empty
+export_chart_datasets.py:1211:            img_time_df[img_time_df["config_folder"] == cfg]["inference_time_ms"].dropna()
+export_chart_datasets.py:1212:            if not img_time_df.empty
+export_chart_datasets.py:1470:    _save(c8_backbone, "chart8_inference_time_and_tradeoff.csv", index=True)
+export_chart_datasets.py:1471:    _save(c8_all_cfg, "chart8_inference_time_all_tracks.csv", index=True)
+export_chart_datasets.py:2049:    # Sheet 8: chart8_inference_time (사전학습 모델별 추론 시간 및 속도-정확도 Trade-off)
+export_chart_datasets.py:2051:    ws8 = wb.create_sheet(title="chart8_inference_time")
+export_chart_datasets.py:2074:    valid_time_rows = int(c8_backbone["평균 추론 시간 (ms)"].notna().sum()) if not c8_backbone.empty else 0
+export_chart_datasets.py:2075:    r8_chart_end = h8a + valid_time_rows if valid_time_rows > 0 else r8a_end
+export_chart_datasets.py:2240:    c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)

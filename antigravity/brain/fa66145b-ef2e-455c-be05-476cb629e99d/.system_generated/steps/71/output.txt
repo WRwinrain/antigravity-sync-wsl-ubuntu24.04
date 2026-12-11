@@ -1,0 +1,98 @@
+Command exited with code 1.
+
+Command output:
+  1 found /   1 replaced : 모델이 카메라 정면(광축, Z축) 방향 깊이를 출력하는 경우 카메라 원점과의 직선 거리와 구분함.
+  1 found /   1 replaced : 1차 테스트와 샘플 테스트의 핵심 정량 평가 항목임
+  1 found /   1 replaced : 3D 형상은 점군 정합 및 표면 재구성 결과
+  1 found /   1 replaced : 1D ToF와 8×8 Zone ToF에 대해 센서별로 서로 다른 이미지 4장씩(약 1.5m 내외)을
+  1 found /   1 replaced : — 단안 깊이 추정 딥러닝 알고리즘
+  1 found /   1 replaced : — AI 알고리즘과 ToF 거리 센서 구분
+  1 found /   1 replaced : (1D: 단일 구역, 8×8 Zone: 64개 격자 구역)
+  1 found /   1 replaced : 1초당 처리 가능한 이미지 수
+  1 found /   1 replaced : 카메라 보정으로 구한 렌즈 초점거리와 광축 중심 좌표 특성값
+  1 found /   1 replaced : 튀는 이상값을 자동 제외하는 기법
+  7 found /   7 replaced : 약 1.5m 내외
+  9 found /   8 replaced : Marigold [15]
+  3 found /   3 replaced : HW·AI 결합
+  1 found /   1 replaced : HW + AI 결합
+  1 found /   1 replaced : HW + AI
+  5 found /   5 replaced : 3D 좌표
+  1 found /   1 replaced : 1D(VL53L1X) 및 8×8 Zone(VL53L5CX) ToF 센서의
+  1 found /   1 replaced : 1D(VL53L1X) 및 8×8 Zone(VL53L5CX) ToF는
+  1 found /   1 replaced : 1D(VL53L1X) 및 8×8 Zone(VL53L5CX) ToF의
+  1 found /   1 replaced : 1D는 단일 구역, 8×8 Zone은 최대 64개 구역
+ 11 found /  11 replaced : 8×8 Zone ToF
+  1 found /   1 replaced : 카메라 내부 정보(K) 및 3차원 좌표 출력 결합
+  1 found /   1 replaced : 다점 선형 보정이 가능한 주력 후보로 적합함
+  1 found /   1 replaced : 다중 위치 선형 보정(Huber-IRLS)
+  1 found /   1 replaced : (다중 구역 강건 회귀)
+  1 found /   1 replaced : (강건 선형 회귀 보정 수식 Huber-IRLS)
+  1 found /   1 replaced : 보정 성능 검증을 주력으로 수행함
+  1 found /   1 replaced : 센서 특성상 주력 범위에서 제외함
+  1 found /   1 replaced : 포함 (주력 검증)
+  1 found /   1 replaced : ① 주력 운용 방식 선택
+  1 found /   1 replaced : • 샘플 테스트 구성 및 실측 결과:
+  1 found /   1 replaced : 샘플 테스트에서 확인된 오차 감소 폭
+  1 found /   1 replaced : Depth Anything V3 기반 샘플 테스트(
+  1 found /   1 replaced : 표면 점군까지
+  1 found /   1 replaced : 3차원 점군을 생성하며
+  1 found /   1 replaced : 점군을 이용해 개략적인
+  1 found /   1 replaced : 점군(Point Cloud)에서 3D 형상(Mesh)으로의 확장
+  1 found /   1 replaced : 3차원 점군으로 변환
+  1 found /   1 replaced : 표면 메쉬 재구성
+  1 found /   1 replaced : 점군 밀도 및 정밀도 판단 기준
+  1 found /   1 replaced : 점군을 정합하는
+  1 found /   1 replaced : 단일 시점 점군 생성 기반
+  1 found /   1 replaced : 저하폭
+  4 found /   4 replaced : 증가폭
+  1 found /   1 replaced : 개선폭
+  1 found /   1 replaced : 평가하였으며,
+  1 found /   1 replaced : 사용하였으며,
+  1 found /   1 replaced : 기능을 구현 완료함.
+  1 found /   1 replaced : 실측값인 55cm 및 54.5cm와 비교했을 때 각각 60.04cm(9.16%) 및 22.44cm(
+  1 found /   1 replaced : 배경 벽면 고정 기반 독립 깊이 오차율
+  1 found /   1 replaced : 시간이 지나거나 환경이 변하더라도
+  1 found /   1 replaced : 3차원 좌표 기반을 토대로
+  1 found /   1 replaced : 주토스와의 협의 요청을 반영해 포함함. 특히 PatchRefiner V2는 실내 전용 가중치가 공개
+  1 found /   1 replaced : 실외 전용 시험 모델인 PatchRefiner V2는
+  1 found /   1 replaced : 깊이 오차율 자체의 직접 비교는 2차 테스트에서 독립 산출함.
+  1 found /   1 replaced : 소비자용 RGB-D 카메라로 촬영된 일반 실내 공간이어서
+  1 found /   1 replaced : AI가 절대 거리를 가늠하기 어려운 환경임
+  1 found /   1 replaced : 12mm 렌즈를 고정 장착하고 촬영 거리를 8개 구간으로 나누고 상하·좌우 촬영 각도를 20개 조합
+  1 found /   1 replaced : 상대적 안정이나
+  1 found /   1 replaced : 육안으로 각도를 맞춘 한계가 커서, 실제 각도의 영향과 계측·정렬 오차가 함께 반영되어 있음에 유의
+  1 found /   1 replaced : 카메라 설정값과 물체 양 끝점의 위치가 정확하고
+  1 found /   1 replaced : 기술적 한계를 확인한 동시에, 실측 카메라 내부 파라미터(K) 적용과 ToF 센서 보정을 통해 절대
+  1 found /   1 replaced : (가장 가까운 20% 구간의 깊이값, 하위 20% 백분위수 적용)
+  1 found /   1 replaced : 함께 결합하자 67.23%로
+  1 found /   1 replaced : 다만 기존 속도는 AI 깊이 추론 구간만 측정한 값이므로
+  1 found /   1 replaced : 전체 연산 시간을 환산한 FPS
+  1 found /   1 replaced : 추가 시험 및 검증과 보호 대책이 반드시 필요함.
+  1 found /   1 replaced : 용접 시 발생하는 극심한 빛으로
+  1 found /   1 replaced : 용접 전·후 비아크 구간 계측
+  1 found /   1 replaced : 가장 확실한 해결책임
+  1 found /   1 replaced : 패턴 투사와 영상 분석의 동시 구성이 필요하고
+  1 found /   1 replaced : I2C 소형 통신
+  1 found /   1 replaced : 이를 통해 상대 깊이 모델은 실제 단위로 변환하고, 절대 깊이 모델은 기존 거리 편차를 교정함.
+  1 found /   1 replaced : SW만으로 운용할 수 있는지 2차 테스트 이후
+  1 found /   1 replaced : 1차 테스트 종이 상자 등 3종으로 구성함
+  1 found /   1 replaced : 동일한 이미지 조건에서의 1D와 8×8 비교와 깊이 오차율 검증은
+  1 found /   1 replaced : 현재까지 수행한 HW 단독 확인은 1D ToF(VL53L1X) 및 8×8 ToF(VL53L5CX) 
+  1 found /   1 replaced : 현재 구성은 1D 중심부 60%, 8×8 중심부 80% 영역의 대표값을 활용함.
+  1 found /   1 replaced : (역깊이 출력 모델은 스케일·시프트 정렬 기준 [12]에 맞추어 변환하며, 단일 기준점만으로 배율과
+  1 found /   1 replaced : 강건 선형 회귀(Huber-IRLS [11])와 이상값 제거(RANSAC ±12% [10])를 적용
+  1 found /   1 replaced : 거리값이 작은 하위 20% 구간의 표면 깊이(하위 20% 백분위수)를 우선 활용해
+  1 found /   1 replaced : ③ Jetson AGX Orin 단일 이미지 최종 절대거리 산출까지의 처리 속도(FPS)
+  1 found /   1 replaced : Jetson AGX Orin에서 최종 절대거리를 산출하는 데 걸리는 전체 처리 시간을 기준으로 환산
+  1 found /   1 replaced : 보이지 않는 뒷면의 치수를 산출하거나 밀리미터급 미세 굴곡을 정밀하게 복원하는 데에는 해상도 제약이
+  1 found /   1 replaced : 거리 보정 한계를 1차적으로 확인한 뒤
+  1 found /   1 replaced : 단일 시점 관측 표면의 3D Point Cloud 생성의 기반을 확보함.
+row added after: 깊이 오차율 / 절대거리 오차율 -> 독립 기준 깊이 오차율
+row added after: 독립 기준 깊이 오차율 -> 권장 작업 거리
+row added after: 데이터 매칭 -> 외부 파라미터 / 역깊이
+re-striped glossary table
+TOTAL FORMAT-SPAN WARNINGS: 0
+WROTE /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v16.docx
+Traceback (most recent call last):
+  File "<stdin>", line 24, in <module>
+AssertionError

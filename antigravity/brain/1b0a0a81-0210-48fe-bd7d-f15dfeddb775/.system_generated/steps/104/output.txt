@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-o56k9uub because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[Start] 총 8개 샘플 처리 시작 (dry_run=True)
+[Done] 01_1DToF_sample/001. Image_20260828160535698 | best=rel_scale (9.07%) -> /tmp/da3_dry_verify/01_1DToF_sample/001. Image_20260828160535698
+[Done] 01_1DToF_sample/002. Image_20260828160644358 | best=abs_scale (9.33%) -> /tmp/da3_dry_verify/01_1DToF_sample/002. Image_20260828160644358
+[Done] 01_1DToF_sample/003. Image_20260828160813612 | best=rel_scale (7.82%) -> /tmp/da3_dry_verify/01_1DToF_sample/003. Image_20260828160813612
+[Done] 01_1DToF_sample/004. Image_20260828160925872 | best=abs_scale (8.27%) -> /tmp/da3_dry_verify/01_1DToF_sample/004. Image_20260828160925872
+[Done] 02_8x8ToF_sample/001. Image_20261202192350860 | best=rel_scale (12.00%) -> /tmp/da3_dry_verify/02_8x8ToF_sample/001. Image_20261202192350860
+[Done] 02_8x8ToF_sample/002. Image_20261202192414753 | best=abs_scale (11.09%) -> /tmp/da3_dry_verify/02_8x8ToF_sample/002. Image_20261202192414753
+[Done] 02_8x8ToF_sample/003. Image_20261202192438496 | best=abs_scale (13.49%) -> /tmp/da3_dry_verify/02_8x8ToF_sample/003. Image_20261202192438496
+[Done] 02_8x8ToF_sample/004. Image_20261202192522257 | best=abs_scale (13.38%) -> /tmp/da3_dry_verify/02_8x8ToF_sample/004. Image_20261202192522257
+
+[Summary] 통합 리포트 저장 완료 -> /tmp/da3_dry_verify/summary_report.txt
+=== SUMMARY ===
+========================================================================
+ DA3 (da3nested-giant-large) + ToF Sensor Overall Summary Report
+ Goal Accuracy: Abs Error < 5.0%
+========================================================================
+
+[01_1DToF_sample] (sensor=tof_1d, images=4)
+  Method         | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |   <5% Pass
+  ------------------------------------------------------------------------------
+  abs_raw        |       4 |      17.37% |     18.11% |           2.95 |   0/4   (  0.0%)
+  abs_scale      |       4 |       8.64% |      9.33% |           1.47 |   0/4   (  0.0%)
+  rel_scale      |       4 |       8.67% |      9.50% |           1.48 |   0/4   (  0.0%)
+
+[02_8x8ToF_sample] (sensor=tof_zone, images=4)
+  Method         | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |   <5% Pass
+  ------------------------------------------------------------------------------
+  abs_raw        |       4 |      21.30% |     22.61% |           3.45 |   0/4   (  0.0%)
+  abs_scale      |       4 |      12.51% |     13.49% |           2.04 |   0/4   (  0.0%)
+  abs_affine     |       4 |      12.51% |     13.49% |           2.04 |   0/4   (  0.0%)
+  rel_scale      |       4 |      12.67% |     13.80% |           2.06 |   0/4   (  0.0%)
+  rel_affine     |       4 |      12.67% |     13.80% |           2.06 |   0/4   (  0.0%)

@@ -1,0 +1,17 @@
+Created At: 2026-12-03T17:54:58+09:00
+Completed At: 2026-12-03T17:54:59+09:00
+Command exited with code 0.
+
+Command output:
+234:def load_angle_mapping(
+235:    angle_json_path: str,
+237:    """angle_mapping.json을 로드하여 (scenario, folder_name) 및 (scenario, raw_name) 매핑 딕셔너리를 반환합니다."""
+241:    if not os.path.exists(angle_json_path):
+242:        print(f"[경고] '{angle_json_path}' 파일이 존재하지 않습니다. pitch/yaw 컬럼은 NaN으로 처리됩니다.")
+246:        with open(angle_json_path, "r", encoding="utf-8") as f:
+249:        print(f"[경고] '{angle_json_path}' 파싱 실패 ({exc}). pitch/yaw 컬럼은 NaN으로 처리됩니다.")
+274:    angle_json_path: str = "angle_mapping.json",
+288:    angle_by_folder, angle_by_raw = load_angle_mapping(angle_json_path)
+2139:        default="angle_mapping.json",
+2140:        help="촬영 각도 매핑 JSON 파일 경로 (기본값: angle_mapping.json)",
+2156:        angle_json_path=args.angle_json,

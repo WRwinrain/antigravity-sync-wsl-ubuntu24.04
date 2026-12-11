@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+exif_dict FocalLength: 5.4
+exif_dict FocalLengthIn35mmFilm: None

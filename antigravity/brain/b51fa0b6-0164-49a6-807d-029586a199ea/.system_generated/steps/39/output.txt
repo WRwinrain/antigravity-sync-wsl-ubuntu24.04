@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+pts: [{'image_name': '001. Image_20261104134205072', 'measurement_id': 'target_1', 'p1_z_m': '1.377901', 'p2_z_m': '1.301924', 'mean_z_m': '1.339913', 'estimated_m': '0.222738', 'ground_truth_m': '0.22', 'error_m': '0.002738', 'error_rate_pct': '1.2447'}, {'image_name': '001. Image_20261104134205072', 'measurement_id': 'target_2', 'p1_z_m': '1.301924', 'p2_z_m': '1.411487', 'mean_z_m': '1.356706', 'estimated_m': '0.19377', 'ground_truth_m': '0.18', 'error_m': '0.01377', 'error_rate_pct': '7.65'}]
+K_pts: [{'image_name': '001. Image_20261104134205072', 'measurement_id': 'target_1', 'p1_z_m': '1.35419', 'p2_z_m': '1.195127', 'mean_z_m': '1.274658', 'estimated_m': '0.333653', 'ground_truth_m': '0.22', 'error_m': '0.113653', 'error_rate_pct': '51.6605'}, {'image_name': '001. Image_20261104134205072', 'measurement_id': 'target_2', 'p1_z_m': '1.195127', 'p2_z_m': '1.305479', 'mean_z_m': '1.250303', 'estimated_m': '0.23898', 'ground_truth_m': '0.18', 'error_m': '0.05898', 'error_rate_pct': '32.7668'}]

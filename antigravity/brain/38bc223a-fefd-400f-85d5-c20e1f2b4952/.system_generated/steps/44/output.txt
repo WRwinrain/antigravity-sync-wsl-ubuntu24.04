@@ -1,0 +1,42 @@
+Created At: 2026-11-26T09:43:35+09:00
+Completed At: 2026-11-26T09:43:38+09:00
+The search for ""logit_scale = torch.clamp(self.logit_scale, max=torch.log(torch.tensor" pytorch version" returned the following summary:
+This code snippet is commonly found in models that use **Scaled Cosine Attention** (such as **Swin Transformer V2**[1][2]) or **CLIP-based architectures**[3]. It is used to clamp a learnable temperature/logit scale parameter to prevent numerical instability or extreme scaling of attention weights[4][2].
+
+### Why this specific syntax is used:
+* **`torch.clamp(..., max=...)`**: Restricts the maximum value of the tensor. In Swin V2, this caps the maximum logit scale to a predefined upper bound (typically corresponding to a minimum temperature $\epsilon$, such as $\ln(1 / 0.01)$[1][2] or $\ln(100)$[4]).
+* **`torch.log(torch.tensor(...))`**: Dynamically computes the natural logarithm for the upper-bound threshold. 
+
+---
+
+### Potential PyTorch Compatibility Issue & Fixes
+
+If you encountered this line because of a **PyTorch version-related error** (such as a breaking change or a device/device-placement bug in older or newer PyTorch releases, e.g., PyTorch 1.12+)[5], notice how the inner tensor is instantiated:
+
+1. **Missing Device Placement Error:**
+   If `self.logit_scale` is on a GPU (e.g., `cuda:0`), but `torch.tensor(...)` defaults to CPU, PyTorch will throw a runtime device mismatch error:
+   > *RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu*
+
+   **The Fix:** Explicitly map the tensor to the same device and dtype as `self.logit_scale`:
+   ```python
+   # Fix for device/dtype mismatch across PyTorch versions
+   max_val = torch.log(torch.tensor(1.0 / 0.01, device=self.logit_scale.device, dtype=self.logit_scale.dtype))
+   logit_scale = torch.clamp(self.logit_scale, max=max_val).exp()
+   ```
+
+2. **Modern Alternative using `math.log` (Cleaner & Faster):**
+   Instead of using `torch.tensor` inside the forward pass (which can sometimes cause graph/tracing overhead or unnecessary device allocations), many modern implementations replace it with Python's built-in `math.log`[1][2]:
+   ```python
+   import math
+
+   logit_scale = torch.clamp(self.logit_scale, max=math.log(1.0 / 0.01)).exp()
+   ```
+
+Sources:
+[1] [csdn.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwlFu9JncHnFgv4CWf-Deb8LoiUoXxO2uv9Mc_i3OxC1FEgkpaSL3zvHilqpwe9QZZAfgZFHY6akx-A_cvOFt6nXcAm2HVI8IFmT3RHGHOTlOw5ED4eXaHzaRpfICFld-NbnesWi1uU90CpmGQ)
+[2] [csdn.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErn-nmUHeswFR-pATlFk4OLNlX42lExX5VRhuV4wtjtW-vyM_YPhuNUQa9B6Yu8zYEnvKEFEl0_cB7HD5ExOmnFQI4KDZ-xJp-sJQoNXoNarFEmTZKEodicbk6pvIFQb2zSt_kdvhs35iGbrQgk4TlE1sM)
+[3] [csdn.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpuktHcdmyMYZU04PeEP6AazlvsAvQT32mD_bjgDhpD1p7iF_gnSSGx-DgjWMh2rvF0dYa-v4NAK5HejEy6hdadCVQrt80S2rfFtrkNzfoylSFBKQc0uXajWkJcidUKRkhb62M_tOJH46ySVoVA28gCNizxg==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERBrmAKAl4EP6cVXtBtFw-uyVh24sb_pgu92RhPF3Ge8YtvXhp1G96iJ6QOQx-I3qFiYSGxjwnCJHmYlITSW6rckQoIDaczvqjb5nUugXJt7MM0IDI58hL_be5K-Ye)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV-HUlIjrgnJ_VqF2SxJ7X-h5OW8_PJDUrLsrPUgjSL2P1LDju-OmAH7AHfIgsdnOy0eY1Fu12-eeSnY_xE7t2mkAqgZ881sZTx4w5UJ75UH6PCB8ZZJISqFByIsiggLWeRXCmqObNemYYG9z4wg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

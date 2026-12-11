@@ -1,0 +1,33 @@
+Created At: 2026-11-23T17:50:45+09:00
+Completed At: 2026-11-23T17:50:45+09:00
+Command exited with code 0.
+
+Command output:
+1_main_unidepth.py
+2_main_metric3d.py
+3_main_zeodepth.py
+4_main_depth_anything.py
+5_main_nddepth.py
+6_main_patchrefinerv2.py
+7_main_metadepth.py
+MDV
+__pycache__
+angle_mapping.json
+checkerboard
+code_artifact.md
+dataset_manager
+depth_anything_3
+excute_all.py
+export_chart_datasets.py
+generate_angle_mapping.py
+metadepth
+nddepth
+note
+patchrefinerv2
+report_chart_data
+requires
+test_dataset
+test_result
+test_single.py
+unidepth
+zoedepth

@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:333:                        <input type="checkbox" id="toggleCalibEnable" onchange="toggleCalibrationMode(this.checked)" class="sr-only peer">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:892:                document.getElementById('toggleCalibEnable').checked = !!state.scenarioData.use_scenario_camera_k;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1749:        async function toggleCalibrationMode(enable) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:371:        document.getElementById('toggleCalibEnable').checked = !!state.scenarioData.use_scenario_camera_k;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:283:function toggleCalibFileSelect(filename, checked, e) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:416:                       onclick="toggleCalibFileSelect('${f.filename}', this.checked, event)"
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:437:function toggleCalibCornersPreview() {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:508:async function toggleCalibrationMode(enable) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:510:    const toggleEl = document.getElementById('toggleCalibEnable');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:120:                    <button id="btnToggleCalibCorners" onclick="toggleCalibCornersPreview()" class="hidden bg-gray-700 hover:bg-gray-600 text-gray-200 px-2 py-0.5 rounded transition" data-i18n="btn_toggle_corners">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:382:                        <input type="checkbox" id="toggleCalibEnable" onchange="toggleCalibrationMode(this.checked)" class="sr-only peer">

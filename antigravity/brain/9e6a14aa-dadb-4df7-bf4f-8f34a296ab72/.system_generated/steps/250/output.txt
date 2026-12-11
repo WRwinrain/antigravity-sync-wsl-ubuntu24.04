@@ -1,0 +1,15 @@
+The search for ""2511.10647" "Table 11" OR "DA3-metric" "NYUv2" "7.0" OR "10.5" OR "12.8"" returned the following summary:
+The numbers you specified (`7.0`, `10.5`, `12.8`) correspond to the **Absolute Relative Error (AbsRel ↓)** metrics reported for **DA3-metric** in **Table 11** of the paper *“Depth Anything 3: Recovering the Visual Space from Any Views”* (arXiv:2511.10647)[1][2]. 
+
+Table 11 outlines the quantitative comparison of state-of-the-art metric depth estimation methods across benchmarks like NYUv2, KITTI, ETH3D, SUN-RGBD, and DIODE (indoor)[2]. Specifically, the values map to the following metrics for `DA3-metric`[3]:
+
+* **NYUv2:** $\delta_1 = 0.963$, **AbsRel = 0.070** (i.e., **7.0%**)[3]
+* **SUN-RGBD:** $\delta_1 = 0.973$, **AbsRel = 0.105** (i.e., **10.5%**)[3]
+* **DIODE (indoor):** $\delta_1 = 0.838$, **AbsRel = 0.128** (i.e., **12.8%**)[3]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMFrI92vQbLuVhFDU9uoj8IX6WfL7ppuZvtvmIP-o-bBXvdof0m19poAQntXw98vPCxajjqGjl-bSHBzTffvQZdKTZIJmfKoIP-xwVOxuI9XkCXQH-)
+[2] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExliduCrZaPoaY6xP92IrkwMnDZN2jeuekK61dfWAVEBA7cf_jYk0pdMDFg9G7fg55LUm7o2kcDtprxAtWoA4xU6OOXNQ6nu2o7P2VCbvpYk2Z_aUjdE_kt0037tGGa4MKp1roOYUlKXMasL3aoOcTe4St9J52aQ==)
+[3] [studocu.vn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8HSyB4lgG8nBC8XaxtI-xSwZw4Xam3__iN7kvvHSJ9CfPE0rrZQhv5ONpyDt3R6wUyHMxgZG185D7WfozlFEP6FT8bcuWNQWDWoxMmntmcIS1a4qsFH5MBCqaRdD8f7qdLcMKLAFUhL8jVwgbBtqG1Df6rl6NmlMEHA2-hyha6AK-e9uCUclcdjgYXSeFF6KAAHX-DHovw9HCbu0aIVhz05gLZcFk2nWeVdVYM_ariwEDeJQdsPuzbM-GUUoLp6tiOMuc25T1tCXilik=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

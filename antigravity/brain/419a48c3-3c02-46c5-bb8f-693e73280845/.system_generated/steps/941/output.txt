@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+RMS: 1.2348
+fx: 3601.24 fy: 3607.69
+cx: 1204.44 cy: 1003.11
+dist: [-0.008982, -0.029656, -0.00225, 0.000258, -0.057154]
+poses: {'front': 4, 'yaw_tilt': 1, 'pitch_tilt': 2, 'roll_dist': 1}
+files:
+  001. Image_20261111130624547.bmp valid= True err= 0.9324 outlier= False
+  002. Image_20261111130757671.bmp valid= True err= 0.9017 outlier= False
+  003. Image_20261111130853678.bmp valid= True err= 0.8672 outlier= False
+  004. Image_20261111131043106.bmp valid= True err= 1.0433 outlier= True
+  005. Image_20261111131204036.bmp valid= False err= None outlier= True
+  006. Image_20261111131536532.bmp valid= True err= 1.2478 outlier= True
+  007. Image_20261111131700207.bmp valid= True err= 1.7211 outlier= True
+  008. Image_20261111131844510.bmp valid= True err= 1.7228 outlier= True
+  009. Image_20261111131954051.bmp valid= True err= 1.0902 outlier= True
+  010. Image_20261111132218076.bmp valid= False err= None outlier= True

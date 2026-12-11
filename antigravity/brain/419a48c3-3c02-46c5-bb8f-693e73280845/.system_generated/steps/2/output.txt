@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+합계 104
+drwxr-xr-x  3 winrain winrain  4096 11월  3 14:28 .
+drwxr-xr-x 14 winrain winrain  4096 10월 29 15:19 ..
+-rw-r--r--  1 winrain winrain 43582 11월  3 18:40 app.py
+-rw-r--r--  1 winrain winrain 42105 10월 29 13:42 app.py.bak
+-rw-r--r--  1 winrain winrain    69 10월 29 13:47 requirements.txt
+drwxr-xr-x  2 winrain winrain  4096 11월  3 14:28 static

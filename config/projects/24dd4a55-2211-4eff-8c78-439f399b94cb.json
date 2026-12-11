@@ -1,0 +1,16 @@
+{
+  "id": "24dd4a55-2211-4eff-8c78-439f399b94cb",
+  "name": "MonoDistVision",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/winrain/projects/MonoDistVision"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

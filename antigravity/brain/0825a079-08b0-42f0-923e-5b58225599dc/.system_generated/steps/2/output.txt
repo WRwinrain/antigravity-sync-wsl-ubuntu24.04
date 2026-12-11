@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+합계 56
+drwxr-xr-x 9 winrain winrain 4096 11월  2 14:04 .
+dr-xr-xr-x 3 winrain winrain   60 11월  2 14:37 ..
+drwxr-xr-x 6 winrain winrain 4096 11월  2 14:17 .venv
+drwxr-xr-x 2 winrain winrain 4096 11월  2 12:36 .vscode
+drwxrwxrwx 2 winrain winrain 4096 11월  2 14:19 __pycache__
+drwxr-xr-x 3 winrain winrain 4096 11월  2 12:58 agents
+-rw-r--r-- 1 winrain winrain 8258 11월  2 13:53 config.py
+drwxr-xr-x 3 winrain winrain 4096 11월  2 12:58 envs
+-rw-r--r-- 1 winrain winrain 5377 11월  2 13:14 main.py
+-rw-r--r-- 1 winrain winrain   33 11월  2 14:02 requirements.txt
+drwxr-xr-x 5 winrain winrain 4096 11월  2 14:19 results
+drwxr-xr-x 3 winrain winrain 4096 11월  2 12:58 utils

@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+합계 80
+drwxr-xr-x  3 winrain winrain  4096 12월 11 17:06 .
+drwxr-xr-x 18 winrain winrain  4096 12월 11 17:06 ..
+-rw-r--r--  1 winrain winrain 61747 11월 26 13:03 benchmark_chart_datasets.xlsx
+-rw-r--r--  1 winrain winrain    25 12월 11 17:06 benchmark_chart_datasets.xlsx:Zone.Identifier
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:06 csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_all_backbones_aggregated.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart7_single_vs_multi_object.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_all_tracks.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_range_performance.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart3_deviation_group_members.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart7_single_vs_multi_by_distance.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_all_backbones_range_summary.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_unidepth_da3_detail.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_all_backbones_range_summary.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_best_backbone_by_distance.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_all_backbones_aggregated.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_short_range.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart4_all_models_by_distance_matrix.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart8_inference_time_and_tradeoff.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_short_range.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_detail_range_performance.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart3_deviation_group_members.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart5_angle_pitch_yaw_heatmap.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_all_tracks.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart4_best_model_per_distance.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_comparison.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_best_backbone_by_distance.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart4_all_models_by_distance_matrix.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart3_distance_overall_and_groups.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_unidepth_da3_detail.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_best_backbone_by_distance_std.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_range_performance.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart7_single_vs_multi_by_distance.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_best_backbone_by_distance_std.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart3_distance_overall_and_groups.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart8_inference_time_and_tradeoff.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart7_single_vs_multi_object.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_comparison.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_comparison.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_very_short_range.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart5_angle_pitch_yaw_heatmap.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_detail_range_performance.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart8_inference_time_all_tracks.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart4_best_model_per_distance.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart6_track_abcd_very_short_range.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_comparison.csv:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart8_inference_time_all_tracks.csv
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/benchmark_chart_datasets.xlsx:Zone.Identifier
+AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/benchmark_chart_datasets.xlsx

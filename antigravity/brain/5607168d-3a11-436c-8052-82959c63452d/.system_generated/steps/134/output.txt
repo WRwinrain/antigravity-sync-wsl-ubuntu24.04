@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+[P247] ▸ ② HW 센서를 학습 및 초기 보정용으로 활용한 SW 기반 거리 추정|   실현 가능성: 조건부 가능 · 고정 환경 한정
+[P248] • 현황 및 예상 성능: 카메라 위치·작업 거리·조명·피사체 조건이 고정된 환경에서는 현재 센서 보정 알고리즘은 실제 깊이 기준 점을 잡는 방식으로 사용되기 때문에 초기 보정용으로 활용한 SW기반 거리 추정은 충분히 가능할 것으로 보이지만, 초기 보정이 지속적으로 유지되는지는 추가적인 테스트가 필요함
+[P249] • 한계점: 작업 거리나 환경이 수시로 변하는 현장에서는 스케일 재이탈 위험이 있어 주기적 재보정이 필요하며, 초기 보정 이후 해당 성능이 계속 유지될 수 있는지 테스트가 추가로 필요함
+[P250] • 추가 필요사항 및 개발 기간 판단: 적용 대상 환경에 대한 데이터(카메라 고정 여부, 측정 대상의 종류, 물체 이동 이동 여부에 따른 샘플 이미지 및 센서 데이터 등)가 필요하며 초기 보정 파이프라인 구축 및 현장 특화 파인튜닝 데이터 수집이 선행 후 수집된 데이터를 기반으로 성능 검증이 이루어져야할 것으로 보이며, 실제 개발 기간은 ④번의 실시간 결함 검증이 종료된 이후로 대상 환경에 대한 데이터만 수집된다면 1주일 내로 드리프트 성능 검증을 가능할 것으로 보임
+[P251] • 구체적 검증 계획: 고정 환경 적용이 요구될 경우 초기 보정 이후 작업 거리·조명 변화에 따른 오차 드리프트(재이탈) 발생 여부를 검증 (현 단계에서는 ④번 실시간 결합 검증이 우선)
+[P252] ▸ ③ HW 센서만을 활용한 단독 거리 측정   |   실현 가능성: 불가 · 현행 ToF 센서 기준
+[P253] • 현황 및 예상 성능: 현재 도입·검토 중인 1D ToF(1×1) 및 8×8 Zone ToF(64존)는 저해상도 기준 센서로 단독 계측 기능 수행 불가
+[P254] • 한계점: 공간 해상도가 극히 낮아 물체의 정밀 경계 인식 및 가로·세로 치수 계측을 단독으로 수행할 수 없음
+[P255] • 추가 필요사항 및 개발 기간 판단: HW 단독 충족을 위해서는 고해상도 3D 스캐너·LiDAR·구조광 센서 등으로 전면 교체해야 하며, 센서 선정 및 하드웨어 단가 검토가 선행되어야 함
+[P256] • 구체적 검증 계획: 현행 저해상도 ToF 단독 검증은 제외하며, 향후 고해상도 3D 센서 도입 및 장비 지원이 결정될 경우 별도 비교 검증 검토
+[P257] ▸ ④ HW 센서와 AI 알고리즘을 실시간으로 결합한 거리 추정(현재 수행 중)|   실현 가능성: 높음
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:342:        mb_from_alloc = alloc_before_bytes / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:364:                return b_bytes / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:367:        return (tot_bytes / (1024.0 * 1024.0)) if tot_bytes > 0 else mb_from_alloc
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:402:                result.peak_vram_allocated_mb = peak_alloc / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:403:                result.peak_vram_reserved_mb = peak_reserved / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:441:                result.peak_vram_allocated_mb = peak_alloc / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:442:                result.peak_vram_reserved_mb = peak_reserved / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:513:    def get_effective_input_size(self, src_h: int, src_w: int) -> Tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:518:        if hasattr(self, "_effective_input_size") and callable(getattr(self, "_effective_input_size")):
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:519:            return self._effective_input_size(src_h, src_w)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:526:        eff_h, eff_w = self.get_effective_input_size(src_h, src_w)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:29:    def get_effective_input_size(self, src_h: int, src_w: int) -> Tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:30:        """UniDepthV2 내부 ViT-14 패치 그리드 해상도(~518x616 수준)를 계산합니다."""
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:32:            return (518, 518)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:33:        # UniDepthV2 기본 픽셀 예산(약 518*518 ~ 616*518) 및 14배수 정렬 반영
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:34:        target_area = 518.0 * 616.0
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:63:            "input_size": (518, 518),
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:74:            "input_size": (518, 518),
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:75:            "checkpoint": "hyden_da2_reldepth_vitl_fp32_f809396504.pth",
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:167:    def get_effective_input_size(self, src_h: int, src_w: int) -> Tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:168:        """MetaDepth(HyDen MoGeV2) 내부 추론 해상도(518x518)를 반환합니다."""
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:169:        return (518, 518)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:197:                vit_internal_resolution=self.config["input_size"],
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:236:        # Match the released HyDen ViT-L configuration and its 518px input.
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:237:        model = HyDenMoGe(**config, vit_internal_resolution=(518, 518))

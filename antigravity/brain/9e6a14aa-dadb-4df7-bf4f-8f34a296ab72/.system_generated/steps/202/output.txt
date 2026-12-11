@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+DepthAnythingV3 da3nested-giant-large Track A SR: 31.39 Overall: 41.32 N: 3084
+DepthAnythingV2 dav2-metric-indoor-small Track A SR: 36.45 Overall: 92.63 N: 2824
+DepthAnythingV3 da3nested-giant-large Track B SR: 37.94 Overall: 63.88 N: 3084
+DepthAnythingV2 dav2-metric-indoor-base Track A SR: 49.46 Overall: 105.23 N: 2824
+DepthAnythingV2 dav2-metric-indoor-large Track A SR: 49.92 Overall: 92.31 N: 2824
+DepthAnythingV3 da3metric-large Track A SR: 56.12 Overall: 98.26 N: 2824
+DepthAnythingV2 dav2-metric-outdoor-small Track A SR: 257.85 Overall: 622.45 N: 2824
+DepthAnythingV2 dav2-metric-outdoor-base Track A SR: 391.56 Overall: 731.13 N: 2824
+DepthAnythingV2 dav2-metric-outdoor-large Track A SR: 486.6 Overall: 888.97 N: 2824
+UniDepthV2 unidepth-v2-vitl14 Track C SR: 29.45 Overall: 67.23 N: 3084
+UniDepthV2 unidepth-v2-vitb14 Track C SR: 34.32 Overall: 83.83 N: 3084
+UniDepthV2 unidepth-v2-vitb14 Track B SR: 52.58 Overall: 116.06 N: 3084
+UniDepthV2 unidepth-v2-vitb14 Track D SR: 53.65 Overall: 117.5 N: 3084
+UniDepthV2 unidepth-v2-vitl14 Track B SR: 55.61 Overall: 104.78 N: 3084
+UniDepthV2 unidepth-v2-vits14 Track C SR: 55.75 Overall: 113.91 N: 3084
+UniDepthV2 unidepth-v2-vitl14 Track D SR: 56.78 Overall: 106.18 N: 3084
+UniDepthV2 unidepth-v2-vitb14 Track A SR: 73.61 Overall: 141.06 N: 3084
+UniDepthV2 unidepth-v2-vits14 Track B SR: 79.89 Overall: 153.84 N: 3084
+UniDepthV2 unidepth-v2-vitl14 Track A SR: 80.44 Overall: 130.68 N: 3084
+UniDepthV2 unidepth-v2-vits14 Track D SR: 81.05 Overall: 155.48 N: 3084
+UniDepthV2 unidepth-v2-vits14 Track A SR: 99.52 Overall: 174.93 N: 3084

@@ -1,0 +1,7 @@
+The search for ""PatchRefiner V2" "2501.01121" "ICLR" 2025 OR 2026 OR NeurIPS OR CVPR publication venue" returned the following summary:
+ICLR 2026[1]
+
+Sources:
+[1] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRh9izhCysRAMtC5kiuQpsBBP-UoqLBwAkZkQyCwWMebhg9uw157biTcRm89F48FLAQx35O6dhzGfvQQHzjVB9hd6TZBKfTBAYcdVn5-IHGCdy5f1_5nhrAUhAdDCtSVoAf47G-6ySrBYSZX0m9WmKN-m8qDfNtqCaaH6GvWEMbGs9nbLu3_0KGPdgR7qivylPfWIUAUbvvAQJJbPHOoh7INrGddtW)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

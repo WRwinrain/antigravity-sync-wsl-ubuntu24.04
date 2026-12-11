@@ -1,0 +1,30 @@
+The search for ""Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation" "Marigold" "CVPR 2024" "Ke" "NYUv2" AbsRel" returned the following summary:
+This combination of keywords refers to **Marigold**, a prominent computer vision paper presented at **CVPR 2024** (authored by Bingxin Ke, Anton Obukhov, Shengyu Huang, Nando Metzger, Rodrigo Caye Daudt, and Konrad Schindler from ETH Zurich)[1][2]. 
+
+Here is a summary of how these terms tie together in the context of the paper:
+
+### Core Concept
+* **"Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation" / "Marigold":** The paper introduces **Marigold**, a method that adapts pre-trained latent diffusion models (specifically, Stable Diffusion) to perform monocular depth estimation[3]. Instead of training a depth network from scratch, it exploits the rich visual priors and geometric understanding already embedded inside modern text-to-image generative models[3][4].
+* **Zero-Shot Generalization:** Marigold treats depth estimation as a conditional generation process. Fine-tuned exclusively on synthetic data, it can transfer "zero-shot" to unseen real-world datasets with high fidelity, capturing fine-grained structural details (like thin objects and complex boundaries) that traditional discriminative models often miss[3][5].
+
+### Evaluation & Metrics (`NYUv2`, `AbsRel`)
+* **NYUv2 Dataset:** The **NYU Depth V2** dataset is a standard benchmark for indoor scene understanding[6][7]. It consists of RGB-D video sequences captured using Microsoft Kinect sensors in various indoor environments[6][7]. In the paper, the designated test split (654 images) is used to evaluate zero-shot performance on indoor scenes[6][7].
+* **AbsRel (Absolute Relative Error):** This is one of the primary quantitative error metrics used to evaluate depth accuracy[5][6]. It computes the mean absolute difference between the predicted depth ($a_i$) and the ground truth depth ($d_i$) relative to the ground truth depth over all pixels ($M$):
+  $$\text{AbsRel} = \frac{1}{M} \sum_{i=1}^{M} \frac{|a_i - d_i|}{d_i}$$
+  *(Lower values indicate better performance)*[8].
+
+On benchmarks like **NYUv2**, Marigold demonstrated state-of-the-art zero-shot performance (e.g., achieving lower **AbsRel** error and higher threshold accuracy compared to prior task-specific models, especially when utilizing test-time ensembling)[9][10].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaM6wTej5K4mvOZA5JG-_qH-9Oa1Eu2Wszq4ym2CQNCPwgv9H11G5GJ_wddYvT6rhj38poCgKG_6ol0Lx-v0aHVPuqFx70gUjSiwWGY0DElWbAXmR1Xw==)
+[2] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk2eZJAFxWjgsL-dUN2LFAaKoYrIUX8Fjv_0Wpgh_NeMIJMsWoGWZ3-ApN3bU0IiNkP6CZcORlTXSu-zR5diiA878UXT7AhtEJNE6v_IdSbNrj_WzKHMAPsaLRiUZ1iE5RBM7yHXqDime2sSAo9C2dQykLD46S_j-CTo6e2uY=)
+[3] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9DUMaTLDpKLJgljCPRdOrCjcPAID-lKTfxwTc62MhpW376HbGPAIkSC9bWrYmV1ALik5SAj8zSMJG5uzNaHKPWZgz-GfKkXvD62FVg6J1LfgXqs9f2_jBWO4Bj57NLkSCu0jfFIBxLX5af-O5WAkUNvcbk1Mc1XquYMwjwbpq-u_-x7sWZ5eMVuB9kfHMhAZZ8bUBR2qRfUrCtScbbxYA66q9V240umXFU0KHr6tzVZGNsEz8wr5bseQXgiYqD4tVWef4uyloWli9YgCdgYk=)
+[4] [arxivisual.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESJziCQ8wf9mk4_XzsVodc4uOgN0iGNR5Ld6YF0EgaVB98kN3Vp1D86JcyqbKJq1i5jNR5XowYK5F_7Hf13i53m4aZ5hpGLtkvyZY_AgVxIC3vMeRNP_kndt6Lq09lRw==)
+[5] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdPQFFk-B-J40K3wfEni3c43bO-GQoSXVRoZ_vWtjsrSagv_9eiSVF7sKYoc_UUL_uNgfjT5IrD1CIYiybdq0ljvfTod59YO8p3dri2yua7Y3zxldeXD7a9klGG8ed6ep2UW9nsjqDhOgmIDVT3NTUBux2YyiiG2VIOo9fdp1SRSS51qrwlAEFxqnVW07slC9mnAIj8z0WJ6Mx7-t8FPQ2HpIjrS_yMlMGYBDv2V0XPjbC1Kb3w3mAzFH4tvlj7aiUSnkCcO5gTBFzh-saegc=)
+[6] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvu4gRX0RFouPzG7LEgv11ZHhH_1R_wRqqN_1aL5A21RZzYX2NRyNo1y1G4qSNAulI3Azplm7i7W3Qn6gpLTK6I-6xGw37BSOWynHHo56imjw4KZALcka8lwAPgdiWGrSmmqpWcoRmurX_VXtLngOJyT2HR-vgovILgyM=)
+[7] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmp-kr1qhCCqq8eoPsvDc4E6nQOR9lzcNugjjaGplCxe-vjo4PjVPHTHigBR9dGJsHaoTMKV3j_DZ0-0C29dt7Lj3BHtzzF50GX0mVoB-u9fwsPs2zV2PpFA==)
+[8] [ksbe-jbe.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE2BGdVKvjRU3h9R75q19RKeCXfz2XQnRN2HtsleHI9B9tV6hC3BYgcT5IjVLZ01j_X1HT1pa1szuMJokCfT-thXvH5Y2ln5B1JzTZSgTE4AN5giU1qvi80NNr0BH46SPf0JHVl5qFmg1au3kVxjE9Vi8=)
+[9] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRVqAeCfcHsp5x1XjUP1TbJIHxDpoQRc3SZerBirvDWcOHkx8ov4rKQA85ZdgzFrfXdJZ3Z0npe2xhEKsUF3lzZxPpQokxWEjEEbRTIngs_Dl6yjfpBCt5bQ61nyo=)
+[10] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRVqAeCfcHsp5x1XjUP1TbJIHxDpoQRc3SZerBirvDWcOHkx8ov4rKQA85ZdgzFrfXdJZ3Z0npe2xhEKsUF3lzZxPpQokxWEjEEbRTIngs_Dl6yjfpBCt5bQ61nyo=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

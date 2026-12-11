@@ -1,0 +1,9 @@
+Created At: 2026-11-23T11:05:53+09:00
+Completed At: 2026-11-23T11:05:57+09:00
+Command exited with code 0.
+
+Command output:
+Training episodes: 500
+  First 20: reward=-13232.56±601.07, miss=77.81%, tsn_comp=45.19%, coll=59.63%
+  Mid 200-220: reward=-6272.95±722.26, miss=71.04%, tsn_comp=34.09%, coll=55.73%
+  Last 50: reward=-4572.23±339.12, miss=69.87%, tsn_comp=28.24%, coll=57.75%

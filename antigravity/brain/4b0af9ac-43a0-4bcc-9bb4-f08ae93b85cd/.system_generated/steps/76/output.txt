@@ -1,0 +1,17 @@
+Created At: 2026-12-08T14:03:52+09:00
+Completed At: 2026-12-08T14:03:52+09:00
+Task: 4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/task-51
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/.system_generated/tasks/task-51.log
+Log output:
+<truncated 5 lines>
+  heavy_vision    : Rew=-3292.55 | Miss=61.34% (T1=100.00%, T2=66.20%) | Lat=16.31ms | P99=18.69ms | Jit=4.36ms | E=0.2267J | TSN= 8.85% | Coll=88.16% | Inf=0.01ms
+  strict_deadline : Rew=-3147.53 | Miss=47.78% (T1=100.00%, T2=19.46%) | Lat= 9.87ms | P99=10.77ms | Jit=2.44ms | E=0.1723J | TSN=32.72% | Coll=54.75% | Inf=0.01ms
+  congested_edge  : Rew=-4117.58 | Miss=58.56% (T1=100.00%, T2=72.30%) | Lat=17.00ms | P99=18.13ms | Jit=3.93ms | E=0.1702J | TSN=19.43% | Coll=71.00% | Inf=0.01ms
+  large_scale     : Rew=-3012.46 | Miss=51.19% (T1=100.00%, T2=62.37%) | Lat=15.80ms | P99=18.98ms | Jit=4.75ms | E=0.3402J | TSN= 7.71% | Coll=90.95% | Inf=0.02ms
+
+==============================================================================================================
+[P1-1] Feasible-First Shielding Comparison (default, heavy_vision, strict_deadline, congested_edge, large_scale)
+==============================================================================================================
+
+Last progress: 1m53s ago

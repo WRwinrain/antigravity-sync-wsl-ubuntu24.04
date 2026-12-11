@@ -1,0 +1,48 @@
+Created At: 2026-12-08T14:51:39+09:00
+Completed At: 2026-12-08T14:51:40+09:00
+Command exited with code 0.
+
+Command output:
+P  2: [저자명 1]* · [저자명 2]  |  [소속 기관 / 연구실명]  |  SCIE 투고용 국문 초안 (2026)
+P 30: 본 논문에서 고려하는 스마트 팩토리 TSN-MEC 공동 최적화 시스템은 그림 1과 같이 M대의 이종 산업용 종단 디바이스(iED) 집합 M = {1, 2, ..., M}, IEEE 802.1Qbv 
+P 55: 식 (8)의 마지막 항 0.02 ms는 IEEE 802.3az EEE LPI 슬립 모드 활성화(e_m = 1) 후 오프로딩 전송을 위해 NIC 트랜시버를 깨우는 Wake-up 전환 오버헤드를 반영한
+P 97: 제안 기법의 온라인 추론 복잡도는 크게 신경망 순전파 단계와 CNC 벡터화 조율 단계로 나뉜다. 신경망 순전파는 단말별 파라미터 공유 구조로 인해 단말 수 M에 선형 비례하는 O(M · H^2)의 
+P126: 그림 5는 평균 완료 지연의 세부 구성 요소(로컬 연산, GCL 대기, 전송, 엣지 연산)와 GCL 대기 지연 및 시간축 Jitter를 보여준다. GCL-D3QN의 평균 완료 지연은 7.71 ms(
+P131: 그림 7은 단말 총 에너지 소비의 세부 분해(로컬 연산, 전송, 대기)와 IEEE 802.3az EEE 절전율을 비교한다. GCL-D3QN의 단말 총 에너지는 사이클당 0.0870 J(로컬 0.06
+P143: 표 8. 5종 스마트 팩토리 시나리오 교차 비교 종합 결과 (대표 5종 기법: Best-Effort, Static, Vanilla D3QN, CNC-Only, GCL-D3QN)
+P166: 참고문헌 (References)
+P167: [1] H. Xu, W. Yu, D. Griffith, and N. Golmie, "A survey on industrial Internet of Things: A cyber-physical sys
+P168: [2] E. Sisinni, A. Saifullah, S. Han, U. Jennehag, and M. Gidlund, "Industrial Internet of Things: Challenges,
+P169: [3] J. Wang, Y. Ma, L. Zhang, R. X. Gao, and D. Wu, "Deep learning for smart manufacturing: Methods and applic
+P170: [4] Y. Mao, C. You, J. Zhang, K. Huang, and K. B. Letaief, "A survey on mobile edge computing: The communicati
+P171: [5] Q. Pham et al., "A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integr
+P172: [6] IEEE Standard for Local and Metropolitan Area Networks—Bridges and Bridged Networks—Amendment 25: Enhancem
+P173: [7] A. Nasrallah et al., "Ultra-low latency (ULL) networks: The IEEE TSN and IETF DetNet standards and related
+P174: [8] L. Lo Bello and W. Steiner, "A perspective on IEEE Time-Sensitive Networking for industrial communication 
+P175: [9] S. S. Craciunas, R. S. Oliver, M. Chmelík, and W. Steiner, "Scheduling real-time communication in IEEE 802
+P176: [10] R. S. Oliver, S. S. Craciunas, and W. Steiner, "IEEE 802.1Qbv gate control list synthesis using array the
+P177: [11] T. Stüber, L. Osswald, S. Lindner, and M. Menth, "A survey of scheduling algorithms for IEEE 802.1Qbv Tim
+P178: [12] M. Pahlevan, N. Tabassam, and R. Obermaisser, "Heuristic list scheduler for time triggered traffic in tim
+P179: [13] P. Mach and Z. Becvar, "Mobile edge computing: A survey on architecture and computation offloading," IEEE
+P180: [14] X. Chen, L. Jiao, W. Li, and X. Fu, "Efficient multi-user computation offloading for mobile-edge cloud co
+P181: [15] Y. Wang, M. Sheng, X. Wang, L. Wang, and J. Li, "Mobile-edge computing: Partial computation offloading us
+P182: [16] C. You, K. Huang, H. Chae, and B.-H. Kim, "Energy-efficient resource allocation for mobile-edge computati
+P183: [17] H. Liao et al., "Learning-based context-aware resource allocation for edge-computing-empowered industrial
+P184: [18] J. Chen, S. Chen, Q. Wang, B. Cao, G. Feng, and J. Hu, "iRAF: A deep reinforcement learning approach for 
+P185: [19] V. Mnih et al., "Human-level control through deep reinforcement learning," Nature, vol. 518, no. 7540, pp
+P186: [20] H. van Hasselt, A. Guez, and D. Silver, "Deep reinforcement learning with double Q-learning," in Proc. AA
+P187: [21] Z. Wang, T. Schaul, M. Hessel, H. van Hasselt, M. Lanctot, and N. de Freitas, "Dueling network architectu
+P188: [22] X. Chen, H. Zhang, C. Wu, S. Mao, Y. Ji, and M. Bennis, "Optimized computation offloading performance in 
+P189: [23] IEEE Standard for Information Technology—Local and Metropolitan Area Networks—Amendment 5: Media Access C
+P190: [24] K. Christensen et al., "IEEE 802.3az: The road to energy efficient Ethernet," IEEE Commun. Mag., vol. 48,
+P191: [25] X. Yang et al., "Deep reinforcement learning for joint TSN scheduling and edge computing offloading in in
+P192: [26] C. Xu, P. Zhang, H. Yu, and Y. Li, "D3QN-based multi-priority computation offloading for time-sensitive a
+P193: [27] T. Iv, S. Ros, S. Sam, and S. Kim, "Adaptive computation offloading decision optimization in MEC-assisted
+P194: [28] S. Riel, S. Ros, T. Iv, I. Song, S. Kang, and S. Kim, "A multi-timescale control framework for energy and
+P195: [29] I. Song, S. Kang, S. Ros, and S. Kim, "Hierarchical model selection and control for latency-energy optimi
+P196: [30] S. Sam, T. Iv, R. Mom, S. Kang, I. Song, S. Ros, S. Riel, and S. Kim, "DRL-based adaptive time threshold 
+P197: [31] K. Zanbouri, M. Noor-A-Rahim, J. John, C. J. Sreenan, H. V. Poor, and D. Pesch, "A comprehensive survey o
+P198: [32] G. K. Walia, M. Kumar, and S. S. Gill, "AI-empowered fog/edge resource management for IoT applications: A
+P199: [33] B. Mali, A. Hazra, N. Mazumdar, and M. Gurusamy, "Edge computing for latency-critical task offloading in 
+P200: [34] Y. Li, A. Huang, Y. Xiao, X. Ge, G. Shi, and W. Saad, "Distributed network slicing for time-sensitive edg
+P201: [35] J. Liu et al., "Edge-cloud collaborative computing on distributed intelligence and model optimization: A 

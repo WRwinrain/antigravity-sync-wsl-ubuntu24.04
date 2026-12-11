@@ -1,0 +1,15 @@
+Created At: 2026-12-07T17:14:41+09:00
+Completed At: 2026-12-07T17:14:42+09:00
+Task: c0c7de4c-fdfc-46f8-a689-975da6a88efe/task-214
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/c0c7de4c-fdfc-46f8-a689-975da6a88efe/.system_generated/tasks/task-214.log
+Log output:
+=== 1. MULTI-SEED VALIDATION (default, 500 eps) ===
+seed= 100 | Vanilla D3QN | rew=  -8.45+-94.31 | miss=30.39% T1=0.00% T2=56.99% | lat= 9.31 p99=18.55 jit=2.37 | comp=63.48% devE=0.1366 eee=49.16%
+seed= 100 | GCL-D3QN     | rew= 841.11+-31.69 | miss= 7.92% T1=0.00% T2=14.84% | lat= 7.72 p99=15.35 jit=1.14 | comp=97.47% devE=0.0878 eee=84.45%
+seed=2024 | Vanilla D3QN | rew= 187.93+-81.73 | miss=26.93% T1=0.00% T2=50.49% | lat= 8.96 p99=17.27 jit=1.89 | comp=69.91% devE=0.1365 eee=44.81%
+seed=2024 | GCL-D3QN     | rew= 841.48+-31.93 | miss= 7.96% T1=0.00% T2=14.92% | lat= 7.71 p99=15.30 jit=1.13 | comp=97.48% devE=0.0870 eee=84.40%
+
+=== 2. LAMBDA_Q SENSITIVITY (default, seed=42, 500 eps) ===
+
+Last progress: 1m31s ago

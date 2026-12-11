@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 3808, in get_ifd
+    self._ifds[tag] = self._get_ifd_dict(offset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 3689, in _get_ifd_dict
+    self.fp.seek(offset)
+    ^^^^^^^
+AttributeError: 'Exif' object has no attribute 'fp'

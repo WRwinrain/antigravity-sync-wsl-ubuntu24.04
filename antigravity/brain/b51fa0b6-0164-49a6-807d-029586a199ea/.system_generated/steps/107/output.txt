@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+  File "<string>", line 6
+    print(f"L{idx:3d}: pipes={line.count(\"|\")}")
+                                          ^
+SyntaxError: unexpected character after line continuation character

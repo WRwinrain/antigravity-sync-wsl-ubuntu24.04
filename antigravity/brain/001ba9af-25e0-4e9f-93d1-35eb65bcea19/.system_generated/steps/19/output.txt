@@ -1,0 +1,27 @@
+Created At: 2026-12-01T13:28:48+09:00
+Completed At: 2026-12-01T13:28:51+09:00
+Command exited with code 0.
+
+Command output:
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth/zoedepth_v1.py:71:        self.bin_centers_type = bin_centers_type
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth/zoedepth_v1.py:177:        if self.bin_centers_type == 'normed' or self.bin_centers_type == 'hybrid2':
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:81:        self.bin_conf = bin_conf
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:124:        self.bin_centers_type = bin_centers_type
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:198:            conf = [c for c in self.bin_conf if c.name == bin_conf_name][0]
+depth_algo/patchrefinerv2/upstream/external/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:208:        if self.bin_centers_type == 'normed' or self.bin_centers_type == 'hybrid2':
+depth_algo/depth_anything_3/utils/read_write_model.py:477:        if detect_model_format(path, ".bin"):
+depth_algo/depth_anything_3/utils/read_write_model.py:478:            ext = ".bin"
+depth_algo/depth_anything_3/utils/read_write_model.py:482:            print("Provide model format: '.bin' or '.txt'")
+depth_algo/depth_anything_3/utils/read_write_model.py:496:def write_model(cameras, images, points3D, path, ext=".bin"):
+depth_algo/depth_anything_3/utils/read_write_model.py:555:        choices=[".bin", ".txt"],
+depth_algo/depth_anything_3/utils/read_write_model.py:562:        choices=[".bin", ".txt"],
+depth_algo/zoedepth/models/zoedepth/zoedepth_v1.py:70:        self.bin_centers_type = bin_centers_type
+depth_algo/zoedepth/models/zoedepth/zoedepth_v1.py:155:        if self.bin_centers_type == 'normed' or self.bin_centers_type == 'hybrid2':
+depth_algo/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:81:        self.bin_conf = bin_conf
+depth_algo/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:124:        self.bin_centers_type = bin_centers_type
+depth_algo/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:198:            conf = [c for c in self.bin_conf if c.name == bin_conf_name][0]
+depth_algo/zoedepth/models/zoedepth_nk/zoedepth_nk_v1.py:208:        if self.bin_centers_type == 'normed' or self.bin_centers_type == 'hybrid2':
+depth_algo/unidepth/models/backbones/convnext.py:570:        "open_clip_pytorch_model.bin",
+depth_algo/unidepth/models/backbones/convnext.py:574:        "open_clip_pytorch_model.bin",
+depth_algo/unidepth/models/backbones/convnext.py:578:        "pytorch_model.bin",
+depth_algo/unidepth/models/unidepthv2/export.py:158:        filename=f"pytorch_model.bin",

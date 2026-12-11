@@ -1,0 +1,38 @@
+Created At: 2026-11-24T19:40:06+09:00
+Completed At: 2026-11-24T19:40:08+09:00
+Command exited with code 0.
+
+Command output:
+합계 128
+drwxr-xr-x 32 winrain winrain 4096 11월 24 02:25 .
+drwxr-xr-x 28 winrain winrain 4096 11월 23 19:06 ..
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-indoor-base
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-indoor-large
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-indoor-small
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-outdoor-base
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-outdoor-large
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV2_dav2-metric-outdoor-small
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV3_da3metric-large
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:06 DepthAnythingV3_da3nested-giant-large
+drwxr-xr-x 22 winrain winrain 4096 11월 24 01:12 DepthAnythingV3_da3nested-giant-large_K
+drwxr-xr-x 22 winrain winrain 4096 11월 24 02:26 MetaDepth_hyden_mogev2_metric_point_K_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:08 Metric3D_V2_metric3d_convnext_large
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:08 Metric3D_V2_metric3d_vit_giant2
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:08 Metric3D_V2_metric3d_vit_large
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:08 Metric3D_V2_metric3d_vit_small
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:23 NDDepth_NDDepth_N
+drwxr-xr-x  2 winrain winrain 4096 11월 24 02:25 PatchRefinerV2_patchrefinerv2_cityscapes
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vitb14
+drwxr-xr-x 22 winrain winrain 4096 11월 23 19:54 UniDepthV2_unidepth-v2-vitb14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 23 20:17 UniDepthV2_unidepth-v2-vitb14_K_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vitb14_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vitl14
+drwxr-xr-x 22 winrain winrain 4096 11월 23 20:41 UniDepthV2_unidepth-v2-vitl14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 23 21:06 UniDepthV2_unidepth-v2-vitl14_K_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vitl14_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vits14
+drwxr-xr-x 22 winrain winrain 4096 11월 23 19:07 UniDepthV2_unidepth-v2-vits14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 23 19:30 UniDepthV2_unidepth-v2-vits14_K_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 21:18 UniDepthV2_unidepth-v2-vits14_pts
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:33 ZeoDepth_ZoeD_N
+drwxr-xr-x  2 winrain winrain 4096 11월 23 22:33 ZeoDepth_ZoeD_NK

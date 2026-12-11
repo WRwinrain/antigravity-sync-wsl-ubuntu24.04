@@ -1,0 +1,16 @@
+The search for ""2404.15506" "Metric3D" "DIODE" "iBIMS" "ViT-g" OR "ViT-giant" AbsRel" returned the following summary:
+This query refers to the research paper **"Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation"** (**arXiv:2404.15506**)[1]. 
+
+In this paper, the authors evaluate the zero-shot metric depth performance of various model architectures—including variants using Dino-v2 Vision Transformers up to the giant scale (**ViT-g** / **ViT-giant**)[2]—across standard depth/normal benchmarks like **DIODE**, **iBIMS-1**, **NYUv2**, and **KITTI**[3][4]. 
+
+The evaluation uses the **AbsRel** (Absolute Relative Error) metric (where lower values mean better accuracy)[5] alongside other metrics like RMSE and threshold accuracy ($\delta_1$)[3]. For example, on zero-shot transfer benchmarks like DIODE and iBIMS, the large-scale ViT-g models using canonical camera space transformations achieve state-of-the-art metric depth and surface normal generalization[1][6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhnpRLlwual-avZpM4ZeYz6yR9rOQnNwVKAKkKtGhNUnOSVSevkkVR4gyZWSu4few0hHr4QqY1W6vGorWiF0K1XIb4JnNh5n0TNZouvUy8fxIN9h_A)
+[2] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPT-N-yByUflgCUgqNl30jVz1KXvoc1AWIR8DzGiEdEeCpaF8DxV72PtbIhMR10GGYsYP8Ns_rx1si_gnA1jdpwPdnzdty-sxMMJR8p_PygniwhNnBYznk5mU6lqwBqB1854awnSnpzAfG1u8=)
+[3] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXGIAAW1xYEKq22jCnxxrFoUz3XhYBcZ4Io0glWUV0-igbLx-1mtx3lQeXwY4QV8kvBv08XFCNOd-oCRkb4nlaiRYwAupDgocl0npux-KrTnHvQDb-B945lWfQSFmAzq1sFJ-r9nRUaOCZQMs-NqruTp3G_jMXT1BdQDE=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHna9Esy3QJ8ZC0tBZWUmK5LA9ym2pa70cCjKD8jRPLo3N9IpI14zPSARBYlvgTju6naWce8NGDfRg24JMrE3IRE4LnC0cVTFVDR8oPFIlPV5chBW3ePlNO1Q==)
+[5] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdb3CszMMC2FO9Fqyhfk96uYWG5CBQyQGTiNApMS5aRAumqMA2nnbQkdYP_fGzyECLO7nL2TqF8kbANi68NC3tu0aP1qBJ8D_XFkFdHR5N8F-aI3MVBYb1cUXRFA==)
+[6] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE54L_Su0rJPlZxco5xSMX2Icww5_mevQJDwcRgC7buLw4o9e1I5N6B11cvnGblKUheqNeLLICYKWe03zbqQoOlKxQnzAeQQpnpyvCNqDYUeuKd_mFZX7noW0KK9CqkK58O0hNwRftPfzA8QnM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

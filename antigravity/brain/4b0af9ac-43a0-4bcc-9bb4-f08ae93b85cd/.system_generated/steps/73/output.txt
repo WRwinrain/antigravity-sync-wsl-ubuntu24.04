@@ -1,0 +1,39 @@
+Created At: 2026-12-08T14:03:26+09:00
+Completed At: 2026-12-08T14:03:41+09:00
+The search for ""Industrial Internet of Things" "Smart Factory" OR "Industry 4.0" "survey" 2020 OR 2021 OR 2022 OR 2023 "IEEE" DOI" returned the following summary:
+Here are prominent survey papers published in IEEE journals between 2020 and 2023 that focus on the **Industrial Internet of Things (IIoT)**, **Smart Factories**, and **Industry 4.0**, along with their DOIs:
+
+### 1. Security and Privacy Focus
+* **Title:** *A Systematic Survey of Industrial Internet of Things Security: Requirements and Fog Computing Opportunities*[1]
+* **Authors:** M. Shojafar, et al.
+* **Journal:** *IEEE Communications Surveys & Tutorials* (Vol. 22, No. 4, 4th Quarter 2020)[1]
+* **DOI:** [10.1109/COMST.2020.3011208](https://doi.org/10.1109/COMST.2020.3011208)[1]
+* **Overview:** Provides an exhaustive survey of IIoT security requirements tailored to Industry 4.0 paradigms, analyzing threat models and fog computing-driven mitigation strategies for smart industrial environments.
+
+* **Title:** *Challenges and Opportunities in Securing the Industrial Internet of Things*[2]
+* **Authors:** M. Serror, S. Hack, M. Henze, and K. Wehrle
+* **Journal:** *IEEE Transactions on Industrial Informatics* (Vol. 17, No. 5, May 2021)
+* **DOI:** [10.1109/TII.2020.3017163](https://doi.org/10.1109/TII.2020.3017163)
+* **Overview:** Discusses the unique security goals, safety constraints, and communication properties of IIoT components within smart manufacturing architectures relative to traditional consumer IoT systems.
+
+---
+
+### 2. Infrastructure, Edge-Cloud Integration, and Blockchain Focus
+* **Title:** *Convergence of Blockchain and Edge Computing for Secure and Scalable IIoT Critical Infrastructures in Industry 4.0*[1]
+* **Authors:** Y. Wu, H.-N. Dai, and H. Wang
+* **Journal:** *IEEE Internet of Things Journal* (Vol. 8, No. 4, February 2021)[1]
+* **DOI:** [10.1109/JIOT.2020.3025916](https://doi.org/10.1109/JIOT.2020.3025916)[1]
+* **Overview:** Surveys how decentralized ledger technologies and edge computing frameworks merge to handle resource constraints, data security, and latency issues in smart factory setups.
+
+* **Title:** *Blockchain for Industry 4.0: A Comprehensive Review*[3]
+* **Authors:** U. Bodkhe, et al.
+* **Journal:** *IEEE Access* (Vol. 8, 2020)[3]
+* **DOI:** [10.1109/ACCESS.2020.2990479](https://doi.org/10.1109/ACCESS.2020.2990479)
+* **Overview:** Explores blockchain applications across smart manufacturing layers, reviewing consensus mechanisms, supply chain traceability, and IIoT data provenance.
+
+Sources:
+[1] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLiud6sW-86YVR-7RGRQLmxwlwsu5b0zMRjHTMR2KNPwaW-6-z8OAELhON4Zkm1KE5NsHuz3CllvTnH4DTHhYSv-s40_7LCmcFYUboea8UajZRYCpoIQZps9loZA6lmUq-pOpvgQHeTKLZdUj_NCYwcxAI)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Uai6c76DHbx-KTKYbS0hop1GHSaTuIAKYK-N-SKLh1rz7nlTY-sf9m0Yz-Mm1Dtii1_jf9x9UiriSSX6vrv2uG4IP7iQSr7jtfRSmNGVyUpOH6QnN87faCXS7sF_zlIB-foptR9O3UbAmp3M9kip_XRjMsaOwYv44-Nzfztt_6OQHW3ydEoqLGTX2mbSb47ksqnkRi-pTfwg8Ce_p6FzH294vyB_Dyi-rPfqC30vGffmj5nTtxWLw8zWPhMfCdSprzP0P4QHLa9CazAQvtVlpbwYTiByY4ykTcDdbRJONhfZXt7DaMW8)
+[3] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGifgNuxXxa1YFmHBLcGpJEGWLWZ6k3k8daefqdZCFt7U9HGZ4Uj9hILPOkmFe3ElJ4VAv9zrFVTSrDi3YcdXxOe46EIqjAFmyzwkt15hzfpKc7cS3oMAmBwuMOR9FZr80ww1nNjP_E8oyKkiXStuZh9m6Y)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

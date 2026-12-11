@@ -1,0 +1,44 @@
+Created At: 2026-12-03T17:52:46+09:00
+Completed At: 2026-12-03T17:52:49+09:00
+Command exited with code 0.
+
+Command output:
+{
+    "scenario_name": "CamA_D1.0_sg",
+    "description": "",
+    "use_scenario_camera_k": true,
+    "calibrated_intrinsics": {
+        "fx": 3564.52,
+        "fy": 3568.08,
+        "cx": 1285.38,
+        "cy": 1070.77,
+        "image_size": {
+            "width": 2448,
+            "height": 2048
+        },
+        "K_matrix": [
+            [
+                3564.52,
+                0.0,
+                1285.38
+            ],
+            [
+                0.0,
+                3568.08,
+                1070.77
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "distortion": [
+        -0.027069,
+        0.149367,
+        0.002646,
+        0.004427,
+        0.370331
+    ]
+}

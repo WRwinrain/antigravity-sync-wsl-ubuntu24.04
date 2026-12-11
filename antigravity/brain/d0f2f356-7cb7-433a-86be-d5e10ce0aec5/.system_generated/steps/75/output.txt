@@ -1,0 +1,15 @@
+Created At: 2026-12-08T17:06:30+09:00
+Completed At: 2026-12-08T17:06:36+09:00
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/d0f2f356-7cb7-433a-86be-d5e10ce0aec5/scratch/build_clean_v2_docx.py", line 727, in <module>
+    build()
+  File "/home/winrain/.gemini/antigravity/brain/d0f2f356-7cb7-433a-86be-d5e10ce0aec5/scratch/build_clean_v2_docx.py", line 274, in build
+    with zipfile.ZipFile(BASE_CLEAN_DOCX, "r") as zin:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1347, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft.docx'

@@ -1,0 +1,154 @@
+Command exited with code 0.
+
+Command output:
+    ax1.fill_between(
+        diag_vals,
+        np.minimum(max_limit, diag_vals + 15.0),
+        max_limit,
+        color="#D62728",
+        alpha=0.06,
+        label=txt("경계면/깊이 불연속 오차 영역 (y > x)", "Edge / Boundary Distortion Zone (y > x)", has_korean),
+    )
+
+    # 상관계수 계산
+    valid_corr = img_agg[["z_error_rate_pct", "error_rate_pct"]].dropna()
+    corr_r = valid_corr["z_error_rate_pct"].corr(valid_corr["error_rate_pct"]) if len(valid_corr) > 2 else np.nan
+
+    ax1.text(
+        max_limit * 0.04,
+        max_limit * 0.88,
+        txt(
+            f"Pearson r = {corr_r:.3f}\n• y > x 영역: 경계면(Edge) 깊이 번짐/비평면 왜곡\n• y ≈ x 선상: 전역 깊이 스케일(Z) 오차에 직접 비례",
+            f"Pearson r = {corr_r:.3f}\n• Above y=x: Boundary/Edge Depth Bleeding\n• Along y=x: Global Z-Scale Shift Proportional",
+            has_korean,
+        ),
+        fontsize=9.5,
+        bbox=dict(boxstyle="round,pad=0.5", facecolor="white", edgecolor="#888888", alpha=0.9),
+    )
+
+    ax1.set_xlim(0, max_limit)
+    ax1.set_ylim(0, max_limit)
+    ax1.set_title(
+        txt(
+            "(a) 절대 깊이(Z) 오차율 vs 물체 길이 오차율 (절대 크기 비교)",
+            "(a) Absolute Z-Depth Error (%) vs Object Length Error (%)",
+            has_korean,
+        ),
+        fontsize=12.5,
+        pad=10,
+    )
+    ax1.set_xlabel(
+        txt("절대 깊이(Z) 추정 오차율 (|Z_est - Z_gt| / Z_gt, %)", "Absolute Z-Depth Error Rate (%)", has_korean),
+        fontsize=11,
+    )
+    ax1.set_ylabel(
+        txt("물체 길이 추정 오차율 (|L_est - L_gt| / L_gt, %)", "Object Length Error Rate (%)", has_korean),
+        fontsize=11,
+    )
+    ax1.legend(loc="lower right", fontsize=8.5, frameon=True)
+
+    # --- 우측 패널: 부호 포함(Signed) Z 스케일 편차율 vs 부호 포함 길이 편차율 ---
+    ax2 = axes[1]
+    signed_clipped = img_agg[
+        (img_agg["signed_z_err"].between(-80, 150))
+        & (img_agg["signed_len_err"].between(-80, 150))
+    ].copy()
+
+    sns.scatterplot(
+        data=signed_clipped,
+        x="signed_z_err",
+        y="signed_len_err",
+        hue="distance_m",
+        style="algorithm_family",
+        palette="viridis",
+        alpha=0.7,
+        s=45,
+        ax=ax2,
+    )
+    s_diag = np.linspace(-80, 150, 200)
+    ax2.plot(s_diag, s_diag, color="#111111", linestyle="--", linewidth=2.0, label="y = x (Exact Scale Coupling)")
+    ax2.axhline(0, color="#666666", linestyle=":", linewidth=1.0)
+    ax2.axvline(0, color="#666666", linestyle=":", linewidth=1.0)
+
+    signed_corr = (
+        img_agg["signed_z_err"].corr(img_agg["signed_len_err"])
+        if len(img_agg) > 2
+        else np.nan
+    )
+    ax2.text(
+        -73,
+        125,
+        txt(
+            f"Signed Pearson r = {signed_corr:.3f}\n• 1사분면(+Z, +L): 거리 과대추정 → 크기 과대추정\n• 3사분면(-Z, -L): 거리 과소추정 → 크기 과소추정",
+            f"Signed Pearson r = {signed_corr:.3f}\n• Q1 (+Z, +L): Z Overestimation -> Size Overestimation\n• Q3 (-Z, -L): Z Underestimation -> Size Underestimation",
+            has_korean,
+        ),
+        fontsize=9.5,
+        bbox=dict(boxstyle="round,pad=0.5", facecolor="white", edgecolor="#888888", alpha=0.9),
+    )
+
+    ax2.set_xlim(-80, 150)
+    ax2.set_ylim(-80, 150)
+    ax2.set_title(
+        txt(
+            "(b) 부호 포함 Z 스케일 편차율 vs 물체 길이 편차율 (과대/과소 추정 방향성)",
+            "(b) Signed Z-Depth Bias (%) vs Signed Length Bias (%)",
+            has_korean,
+        ),
+        fontsize=12.5,
+        pad=10,
+    )
+    ax2.set_xlabel(
+        txt("부호 포함 깊이 편차율 ((Z_est - Z_gt) / Z_gt, %)", "Signed Z-Depth Relative Bias (%)", has_korean),
+        fontsize=11,
+    )
+    ax2.set_ylabel(
+        txt("부호 포함 길이 편차율 ((L_est - L_gt) / L_gt, %)", "Signed Object Length Relative Bias (%)", has_korean),
+        fontsize=11,
+    )
+    ax2.legend(loc="lower right", fontsize=8.5, frameon=True)
+
+    fig.suptitle(
+        txt(
+            "절대 깊이(Z) 추정 오차와 물체 길이 측정 오차 간의 기하학적 상관관계 분석",
+            "Geometric Correlation Between Z-Depth Estimation Error and Object Length Error",
+            has_korean,
+        ),
+        fontsize=14.5,
+        fontweight="bold",
+        y=0.98,
+    )
+    plt.tight_layout(rect=[0, 0.02, 1, 0.94])
+    fig.savefig(save_path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    return save_path
+
+
+def plot_fig3_track_abc_comparison(
+    df: pd.DataFrame,
+    output_dir: str,
+    has_korean: bool = True,
+) -> str:
+    """3) fig3_track_abc_comparison.png: Track A / B / C (및 Track D) 계산 방식별 성능 비교 그룹 막대 그래프
+    - 좌측 패널: 다중 Track(Track A/B/C/D)을 지원하는 주요 알고리즘(UniDepthV2 백본 등) 정밀 비교
+    - 우측 패널: 전체 알고리즘 패밀리별 Track A / B / C / D 종합 비교
+    """
+    save_path = os.path.join(output_dir, "fig3_track_abc_comparison.png")
+
+    # 각 알고리즘별로 몇 개의 Track이 존재하는지 확인
+    track_counts = df.groupby("algorithm")["track"].nunique()
+    multi_track_algs = track_counts[track_counts >= 2].index.tolist()
+
+    fig, axes = plt.subplots(1, 2, figsize=(16.5, 6.8))
+
+    track_palette = {
+        TRACK_LABELS["Track A"]: "#2B5C8F",
+        TRACK_LABELS["Track B"]: "#E08214",
+        TRACK_LABELS["Track C"]: "#2CA02C",
+        TRACK_LABELS["Track D"]: "#8C564B",
+    }
+
+    # --- 패널 1: 다중 Track 지원 모델 비교 (없으면 전체 모델 표시) ---
+    ax1 = axes[0]
+    sub1 = df[df["algorithm"].isin(multi_track_algs)].copy() if multi_track_algs else df.copy()
+    agg1 = (

@@ -1,0 +1,24 @@
+Command exited with code 1.
+
+Command output:
+--- config.py.bak	2026-11-09 14:40:02.174383108 +0900
++++ config.py	2026-11-09 14:44:18.461746028 +0900
+@@ -57,15 +57,15 @@
+     traffic_mix_ratios: Tuple[float, float, float] = (0.20, 0.50, 0.30)
+ 
+     # Type 1: Hard Real-Time Control (제어 트래픽, PCP 7)
+-    type1_payload_range_kb: Tuple[float, float] = (10.0, 50.0)
++    type1_payload_range_kb: Tuple[float, float] = (10.0, 35.0)  # 기존: (10.0, 50.0)
+     type1_cycles_per_kb: float = 0.10
+     type1_deadline_ms: float = 2.0
+     type1_priority_weight: float = 300.0
+     type1_arrival_range_ms: Tuple[float, float] = (0.0, 1.0)
+ 
+     # Type 2: Bounded-Latency Vision/AI (비전 검사 오프로딩 트래픽, PCP 3~5)
+-    type2_payload_range_kb: Tuple[float, float] = (200.0, 600.0) #(500.0, 1500.0)
+-    type2_cycles_per_kb: float = 0.25
++    type2_payload_range_kb: Tuple[float, float] = (200.0, 600.0)  # 기존: (500.0, 1500.0)
++    type2_cycles_per_kb: float = 0.18                             # 기존: 0.25
+     type2_deadline_range_ms: Tuple[float, float] = (10.0, 20.0)
+     type2_priority_weight: float = 200.0
+     type2_arrival_range_ms: Tuple[float, float] = (0.0, 6.0)

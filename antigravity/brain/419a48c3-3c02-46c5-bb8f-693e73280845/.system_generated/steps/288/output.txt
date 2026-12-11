@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:1:let cachedScenariosList = [];
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:6:        cachedScenariosList = data.scenarios || [];
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:8:        const validScSet = new Set(cachedScenariosList.map(s => s.scenario_name));
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:10:        cachedScenariosList.forEach(s => {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:21:        renderExplorerTree(cachedScenariosList);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:35:    renderExplorerTree(cachedScenariosList);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:60:    if (!cachedScenariosList.length) return;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:61:    const allSelected = cachedScenariosList.every(sc => state.selectedScenarios.has(sc.scenario_name));
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:65:        cachedScenariosList.forEach(sc => state.selectedScenarios.add(sc.scenario_name));
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:67:    renderExplorerTree(cachedScenariosList);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:78:    const scObj = cachedScenariosList.find(s => s.scenario_name === scName);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:88:    renderExplorerTree(cachedScenariosList);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:95:    renderExplorerTree(cachedScenariosList);

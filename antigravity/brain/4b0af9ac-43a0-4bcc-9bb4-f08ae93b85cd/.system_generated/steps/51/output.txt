@@ -1,0 +1,30 @@
+Command was terminated by signal or canceled.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+
+==============================================================================================================
+[P0] Decoupled (Best-Effort) After Bug Fix (channel_free_time_ms = 0.0)
+==============================================================================================================
+  default         : Rew=-2147.15 | Miss=38.80% (T1=100.00%, T2=35.25%) | Lat=13.12ms | P99=14.20ms | Jit=2.74ms | E=0.1702J | TSN=20.32% | Coll=69.84% | Inf=0.01ms
+  heavy_vision    : Rew=-3292.55 | Miss=61.34% (T1=100.00%, T2=66.20%) | Lat=16.31ms | P99=18.69ms | Jit=4.36ms | E=0.2267J | TSN= 8.85% | Coll=88.16% | Inf=0.01ms
+  strict_deadline : Rew=-3147.53 | Miss=47.78% (T1=100.00%, T2=19.46%) | Lat= 9.87ms | P99=10.77ms | Jit=2.44ms | E=0.1723J | TSN=32.72% | Coll=54.75% | Inf=0.01ms
+  congested_edge  : Rew=-4117.58 | Miss=58.56% (T1=100.00%, T2=72.30%) | Lat=17.00ms | P99=18.13ms | Jit=3.93ms | E=0.1702J | TSN=19.43% | Coll=71.00% | Inf=0.01ms
+  large_scale     : Rew=-3012.46 | Miss=51.19% (T1=100.00%, T2=62.37%) | Lat=15.80ms | P99=18.98ms | Jit=4.75ms | E=0.3402J | TSN= 7.71% | Coll=90.95% | Inf=0.02ms
+
+==============================================================================================================
+[P1-1] Feasible-First Shielding Comparison (default, heavy_vision, strict_deadline, congested_edge, large_scale)
+==============================================================================================================
+
+--- Scenario: default ---
+  CNC-Only (Orig) : Rew=  820.24 | Miss= 7.49% (T1= 0.00%, T2=14.05%) | Lat= 8.20ms | P99=18.30ms | Jit=1.44ms | E=0.0912J | TSN=97.60% | Coll=12.17% | Inf=1.20ms
+  GCL-D3QN (Orig) : Rew=  839.85 | Miss= 8.17% (T1= 0.00%, T2=15.31%) | Lat= 7.70ms | P99=15.26ms | Jit=1.13ms | E=0.0858J | TSN=97.38% | Coll=12.74% | Inf=1.93ms
+  CNC-Only (P1-1) : Rew=  817.39 | Miss= 7.46% (T1= 0.00%, T2=13.98%) | Lat= 8.24ms | P99=18.57ms | Jit=1.47ms | E=0.0908J | TSN=97.45% | Coll=12.41% | Inf=1.37ms
+  GCL-D3QN (P1-1) : Rew=  839.64 | Miss= 8.04% (T1= 0.00%, T2=15.08%) | Lat= 7.69ms | P99=15.20ms | Jit=1.12ms | E=0.0857J | TSN=97.17% | Coll=13.05% | Inf=1.94ms
+
+--- Scenario: heavy_vision ---
+  CNC-Only (Orig) : Rew=  346.13 | Miss=16.62% (T1= 0.00%, T2=23.74%) | Lat=10.13ms | P99=17.03ms | Jit=2.13ms | E=0.1725J | TSN=84.70% | Coll=44.74% | Inf=1.63ms
+  GCL-D3QN (Orig) : Rew=  343.61 | Miss=17.11% (T1= 0.00%, T2=24.44%) | Lat=10.09ms | P99=16.85ms | Jit=2.09ms | E=0.1681J | TSN=84.54% | Coll=44.80% | Inf=2.33ms
+  CNC-Only (P1-1) : Rew=  340.39 | Miss=16.70% (T1= 0.00%, T2=23.86%) | Lat=10.11ms | P99=16.89ms | Jit=2.10ms | E=0.1706J | TSN=84.16% | Coll=44.75% | Inf=1.75ms
+  GCL-D3QN (P1-1) : Rew=  338.28 | Miss=17.14% (T1= 0.00%, T2=24.49%) | Lat=10.07ms | P99=16.67ms | Jit=2.07ms | E=0.1665J | TSN=84.06% | Coll=44.82% | Inf=2.44ms

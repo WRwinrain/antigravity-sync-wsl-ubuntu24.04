@@ -1,0 +1,23 @@
+Created At: 2026-12-08T14:03:08+09:00
+Completed At: 2026-12-08T14:03:21+09:00
+The search for ""Dueling Double Deep Q-Network" OR "D3QN" "computation offloading" "edge computing" 2021 OR 2022 OR 2023 OR 2024 IEEE DOI" returned the following summary:
+An example of a prominent IEEE publication matching these keywords (specifically published in **2022** in *IEEE Access*) that applies the **Dueling Double Deep Q-Network (D3QN)** for computation offloading and resource allocation in edge/IIoT computing is:
+
+* **Title:** *Task Offloading and Resource Allocation for Industrial Internet of Things: A Double-Dueling Deep Q-Network Approach*[1]
+* **Authors:** Weijun Cheng, et al.[1]
+* **Journal:** *IEEE Access*, vol. 10, pp. 103111–103120, 2022[1]
+* **DOI:** [10.1109/ACCESS.2022.3210248](https://doi.org/10.1109/ACCESS.2022.3210248)[1]
+
+### Abstract Summary
+This paper investigates cloud-edge-device collaborative computation offloading and resource allocation for Mobile Edge Computing (MEC) enabled Industrial Internet of Things (IIoT) systems[2][3]. To minimize the total system cost—formulated as a weighted sum of task execution delay and energy consumption under stochastic network dynamics—the authors model the problem as a Markov Decision Process (MDP) and propose a **Double-Dueling Deep Q-Network (D3QN)** approach[2][4][5]. The method integrates Double DQN to mitigate action-value overestimation and Dueling DQN to efficiently decompose state-value and advantage functions, demonstrating superior performance over standard DQN, Double DQN, and Dueling DQN architectures in complex edge environments[6][7].
+
+Sources:
+[1] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWj4SzB8UX1lhaPeVCMa2nejepV1TdM3J0eBWqXMKBb17DpaoZJR2KbxvxF-QYVmpmCYwVL9heI3vSjEiywYrmUQ_FCqoFtYmNOjt8SEVledfcO8z6L-DDCWaIMjxMuIGi8NYC6oKkV6fDMOdUuISCkR0=)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx2pyj9otgoKslbtq0JV3lYOw7TBNQfuoESwwnX567MLiqIy7JH4ws04eQJTCN1b7xnk_fGuXM2AlwaZHR-_azNeEiCkVyRoCv4AVWvBU6VpflH7e95HyJrGNL8el5bLWbNpms3c8A-pPC5OrFROyn4leuLxcklBYAUoywkq3Ekai7P7YJ7WimJ757bSA2pg6BcSkF1GP1LQlg5xM5qoUtweyyXFH86qZLbibSovrDkTXL7b5y9rn6QSRkIco29PSKAOc8TM67eZNaGI5ReGfP2thJKVqtWnpYYPoy)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx2pyj9otgoKslbtq0JV3lYOw7TBNQfuoESwwnX567MLiqIy7JH4ws04eQJTCN1b7xnk_fGuXM2AlwaZHR-_azNeEiCkVyRoCv4AVWvBU6VpflH7e95HyJrGNL8el5bLWbNpms3c8A-pPC5OrFROyn4leuLxcklBYAUoywkq3Ekai7P7YJ7WimJ757bSA2pg6BcSkF1GP1LQlg5xM5qoUtweyyXFH86qZLbibSovrDkTXL7b5y9rn6QSRkIco29PSKAOc8TM67eZNaGI5ReGfP2thJKVqtWnpYYPoy)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx2pyj9otgoKslbtq0JV3lYOw7TBNQfuoESwwnX567MLiqIy7JH4ws04eQJTCN1b7xnk_fGuXM2AlwaZHR-_azNeEiCkVyRoCv4AVWvBU6VpflH7e95HyJrGNL8el5bLWbNpms3c8A-pPC5OrFROyn4leuLxcklBYAUoywkq3Ekai7P7YJ7WimJ757bSA2pg6BcSkF1GP1LQlg5xM5qoUtweyyXFH86qZLbibSovrDkTXL7b5y9rn6QSRkIco29PSKAOc8TM67eZNaGI5ReGfP2thJKVqtWnpYYPoy)
+[5] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWj4SzB8UX1lhaPeVCMa2nejepV1TdM3J0eBWqXMKBb17DpaoZJR2KbxvxF-QYVmpmCYwVL9heI3vSjEiywYrmUQ_FCqoFtYmNOjt8SEVledfcO8z6L-DDCWaIMjxMuIGi8NYC6oKkV6fDMOdUuISCkR0=)
+[6] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWj4SzB8UX1lhaPeVCMa2nejepV1TdM3J0eBWqXMKBb17DpaoZJR2KbxvxF-QYVmpmCYwVL9heI3vSjEiywYrmUQ_FCqoFtYmNOjt8SEVledfcO8z6L-DDCWaIMjxMuIGi8NYC6oKkV6fDMOdUuISCkR0=)
+[7] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx2pyj9otgoKslbtq0JV3lYOw7TBNQfuoESwwnX567MLiqIy7JH4ws04eQJTCN1b7xnk_fGuXM2AlwaZHR-_azNeEiCkVyRoCv4AVWvBU6VpflH7e95HyJrGNL8el5bLWbNpms3c8A-pPC5OrFROyn4leuLxcklBYAUoywkq3Ekai7P7YJ7WimJ757bSA2pg6BcSkF1GP1LQlg5xM5qoUtweyyXFH86qZLbibSovrDkTXL7b5y9rn6QSRkIco29PSKAOc8TM67eZNaGI5ReGfP2thJKVqtWnpYYPoy)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

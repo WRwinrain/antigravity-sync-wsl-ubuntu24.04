@@ -1,0 +1,42 @@
+Created At: 2026-12-03T18:52:44+09:00
+Completed At: 2026-12-03T18:52:46+09:00
+Command exited with code 0.
+
+Command output:
++from services.sensor_service import (
++    load_and_normalize_image_sensors,
++    load_and_normalize_scenario_sensors,
++from services.storage_service import atomic_write_json, locked_update_json
++      "shooting_angle": {
++  if sc_cfg.get("use_sensor_calibration"):
++    sc_sensors, _ = load_and_normalize_scenario_sensors(sc_cfg)
++    if sc_sensors:
++      img_sensors = {}
++      for sid, s_slot in sc_sensors.items():
++        img_sensors[sid] = {
++            "label": s_slot.get("label") or s_slot.get("sensor_name") or sid,
++            "sensor_id": s_slot.get("sensor_id"),
++            "sensor_type": s_slot.get("sensor_type"),
++            "sensor_data": None,
++      meta_data["sensors"] = img_sensors
++  # 시나리오 컨텍스트와 결합해 sensors 맵을 정규화해 반환 (기존 단일 센서 호환)
++  sc_sensors, active_slot_id = {}, None
++      sc_sensors, active_slot_id = load_and_normalize_scenario_sensors(sc_cfg)
++  meta["sensors"] = load_and_normalize_image_sensors(
++      meta, sc_sensors, active_slot_id
++  def _merge_image_meta(existing: Dict[str, Any]) -> Dict[str, Any]:
++    # 편집 가능한 섹션만 안전하게 병합 (별도 API로 관리되는 sensor_data, excluded_sensor_slots 등 덮어쓰기 방지)
++    for k in ("camera_intrinsics", "shooting_angle", "measurements"):
++    # 이미지 전용(local-only) 센서 슬롯의 내부/외부 파라미터만 선택적 병합 (sensor_data는 디스크 최신값 보존)
++    inc_sensors = incoming.get("sensors")
++    if isinstance(inc_sensors, dict):
++      cur_sensors = dict(merged.get("sensors") or {})
++      for sid, s_val in inc_sensors.items():
++          cur_entry = dict(cur_sensors.get(sid) or s_val)
++          if s_val.get("sensor_id"):
++            cur_entry["sensor_id"] = s_val["sensor_id"]
++          if s_val.get("sensor_type"):
++            cur_entry["sensor_type"] = s_val["sensor_type"]
++          cur_sensors[sid] = cur_entry
++      merged["sensors"] = cur_sensors
++  locked_update_json(json_path, _merge_image_meta, default=incoming)

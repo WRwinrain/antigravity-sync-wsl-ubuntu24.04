@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart7_inference_time_and_tradeoff.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart1_algorithm_all_backbones_aggregated.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart7_single_vs_multi_object.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart9_vram_all_tracks.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart1_algorithm_overall_error.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart3_distance_by_algorithm_std.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart4_angle_pitch_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart2_all_backbones_range_summary.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart6_track_abcd_unidepth_da3_detail.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart2_backbone_model_comparison.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart4_angle_yaw_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart2_best_backbone_by_distance.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart8_inference_time_and_tradeoff.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart3_deviation_group_members.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart4_all_models_by_distance_matrix.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart8_single_vs_multi_object.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart7_inference_time_all_tracks.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart5_angle_pitch_yaw_matrix.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart2_best_backbone_by_distance_std.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart9_vram_comparison.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart4_angle_accuracy_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart5_angle_pitch_yaw_heatmap.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart8_gt_vs_estimated_scatter.csv
+MATCH: /home/winrain/projects/MonoDistVision/report_chart_data/csv/chart8_inference_time_all_tracks.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart1_algorithm_all_backbones_aggregated.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_all_tracks.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart7_single_vs_multi_by_distance.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_all_backbones_range_summary.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart8_inference_time_and_tradeoff.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart4_all_models_by_distance_matrix.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart2_best_backbone_by_distance_std.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart9_vram_comparison.csv
+MATCH: /home/winrain/projects/MonoDistVision/AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터/csv/chart5_angle_pitch_yaw_heatmap.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart7_inference_time_and_tradeoff.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart1_algorithm_all_backbones_aggregated.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart1_algorithm_overall_error.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart3_distance_by_algorithm_std.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart4_angle_pitch_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart6_track_abcd_unidepth_da3_detail.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart2_backbone_model_comparison.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart4_angle_yaw_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart2_best_backbone_by_distance.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart3_deviation_group_members.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart4_all_models_by_distance_matrix.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart8_single_vs_multi_object.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart7_inference_time_all_tracks.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart5_angle_pitch_yaw_matrix.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart2_best_backbone_by_distance_std.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart4_angle_accuracy_1d.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart5_angle_pitch_yaw_heatmap.csv
+MATCH: /home/winrain/projects/MonoDistVision/절대 깊이 추정 비교분석 결과 데이터/csv/chart8_gt_vs_estimated_scatter.csv

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Test input: 35mm=24, mm=(54, 10) -> parsed: 35mm=None (type=<class 'NoneType'>), mm=None (type=<class 'NoneType'>)
+Test input: 35mm=None, mm=(54, 10) -> parsed: 35mm=None (type=<class 'NoneType'>), mm=None (type=<class 'NoneType'>)

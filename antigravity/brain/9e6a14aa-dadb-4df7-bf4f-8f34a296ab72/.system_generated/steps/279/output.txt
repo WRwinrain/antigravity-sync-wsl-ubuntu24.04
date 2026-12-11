@@ -1,0 +1,21 @@
+The search for ""2302.12288" "ZoeDepth" "Table 1" "Table 3" "M12-NK" "NYU" "SUN" "iBims" "DIODE"" returned the following summary:
+The identifiers and terms in your query reference the core components, datasets, and performance summary tables from the research paper **"ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth"** (arXiv:2302.12288)[1]:
+
+* **ZoeD-M12-NK:** The flagship multi-domain model variant introduced in the paper[2]. It is pre-trained on a mix of 12 relative depth datasets (**M12**) and fine-tuned on metric depth using two benchmark datasets (**N**YU Depth v2 and **K**ITTI)[2].
+* **Table 1 & Table 3:** Key performance evaluation tables in the paper. Specifically, **Table 3** details the quantitative zero-shot generalization results of various models (including *ZoeD-M12-NK*, *ZoeD-M12-N*, and baseline methods like *BTS*, *AdaBins*, *LocalBins*, and *NeWCRFs*) evaluated on unseen datasets[3].
+* **NYU, SUN, iBims, DIODE:** Real-world indoor and outdoor datasets used for testing zero-shot transfer capabilities and in-domain performance[4][3]:
+  * **NYU:** NYU Depth v2[5]
+  * **SUN:** SUN RGB-D[3]
+  * **iBims:** iBims-1 Benchmark[3]
+  * **DIODE:** DIODE Indoor / DIODE Outdoor[4][3] 
+
+If you are looking for specific numerical metrics, comparisons, or analyses from Table 1 or Table 3 of this paper, please let me know!
+
+Sources:
+[1] [matthias.pw](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTmRXj0DZvZVVSkzokBUKJfFczAUhvvu6izjEM3SD97SBTu1Ryn14SYtEdJYxzqec2Ba87oep8JVMJQ_xL9_9JZpI2sQjaKfElzLRGf9G_N271JppgolN_RuScmb1Y)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-A6v-5syT0WtngB_UPKQLDDL2EELXB9vg_po89Ad3TaWufhf_ylytW6q-pHHdwTPQ3EjdskSFWddY6-4lh8-umEDXoOxCMVYcMMgtLucZk1q8T_nS4Q==)
+[3] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_RuGnVGX4Dbfj9Jk3lWEqUrGc92b-i1eou7N17WQHU2u5xbRy31gDJ6Qpg4xWFES5doXxZPaywrITu5sCkG9V2aWXdmZLBS3W9w_PRg40gNUjtJYO65gA6UENUoREyS8hZzLCNrYGtwU=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8u0faGjCl8CXlx-TL1vHyYbix4GiutjBYSLPujhymJ_glTwd6LuYfenxwELEte_3d4LFvabjuiR49g_JfDXttaH3uH2CrmjWqDhTkPJPX12mMRZ_PM219FQ==)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVaukpJwmBZuZGoC9nF5V2X_T5FANPj5uH72ejiZtUN5__KKWYZkbIxebcuOVc4plGmOlpVN7gGaduRhO6rfMo__h0I--UiVf6NRnluwWtsz-UuOAo_-R8Y5N18Rn0g==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,9 @@
+The search for "site:arxiv.org/html/2502.20110 "6.8" "7.8" OR "22.1" "UniDepthV2"" returned the following summary:
+In the paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110)[1], the numbers **22.1**, **74.6**, **2.7**, **13.6**, and **78.3** appear sequentially as quantitative evaluation metrics (e.g., accuracy or error percentages across benchmark datasets) for competing methods like **MASt3R** in comparison tables (such as Table I or equivalent zero-shot evaluation tables)[2][3].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlsyOS2vWFnCMZtL9sOygjI3vuhaZq8X_27kGag_9jrg9oBrhJp2mpIwbfkClpCRJSK7F55TQAMzLgCNQJvKXfb2qt1qgzW_vV65PQhq5c_vZFGCNB)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQTKPdNtjuURB6EeQZZo8nP8lYpDH2dFi5Om7ebP457_GVRS1sGUxdjC6j6Hq51lO53bK_COKS-ZLGexE6ZhfHr3xJ0xKu1hOJr7nkbVJQEkHFnQltVA==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmHqzfdu8mpa2S5sF7Kw6t2ND-NrBxr8QGnCaX9xVzdUb2xPtWeZTnFqxCMRTHVZJgUW2bRFC35YZ3AbXl7_1DUdKV4xX3R6zK4JiIaHxHZeK8PSGlaLLl)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

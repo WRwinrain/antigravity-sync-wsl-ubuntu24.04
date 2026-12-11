@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+CamA_D1.5_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3553.1, eff_fx=3562.98
+CamA_D1.5_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3553.1, eff_fx=3562.98
+CamA_D2.0_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3602.75, eff_fx=3623.05
+CamA_D2.0_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3602.75, eff_fx=3623.05
+CamA_D2.5_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3602.75, eff_fx=3623.05
+CamA_D2.5_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3602.75, eff_fx=3623.05
+CamA_D3.0_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3602.75, eff_fx=3623.05
+CamA_D3.0_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3595.1, eff_fx=3614.11
+CamB_D1.5_mt: sc_json=True, imgs=23, m_cnt_sample=3, fx=3539.33, eff_fx=3546.93
+CamB_D1.5_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3539.33, eff_fx=3546.93
+CamB_D2.0_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3595.1, eff_fx=3614.11
+CamB_D2.0_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3595.1, eff_fx=None
+CamB_D2.5_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3595.1, eff_fx=3614.11
+CamB_D2.5_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3595.1, eff_fx=3614.11
+CamB_D3.0_mt: sc_json=True, imgs=23, m_cnt_sample=12, fx=3595.1, eff_fx=3614.11
+CamB_D3.0_sg: sc_json=True, imgs=23, m_cnt_sample=4, fx=3595.1, eff_fx=3614.11

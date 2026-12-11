@@ -1,0 +1,65 @@
+Created At: 2026-11-25T13:15:48+09:00
+Completed At: 2026-11-25T13:15:49+09:00
+Command exited with code 0.
+
+Command output:
+12:import subprocess
+18:# [사용자 설정] 1 ~ 7번 알고리즘 자체 실행 구성 및 가상환경(venv / uv / conda) 매핑
+22:# - 가상환경은 프로젝트 폴더 내 `venvs/` (uv 또는 python -m venv) 및 시스템 Conda 환경을
+28:        "conda_env": "unidepth",
+29:        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth", "1.unidepth"],
+50:        "conda_env": "metric3d",
+51:        "env_aliases": ["metric3d", "metric3dv2", "metric3d_v2", "2_metric3d", "2.metric3d"],
+62:        "conda_env": "zeodepth",
+63:        "env_aliases": ["zeodepth", "zoedepth", "zoe", "3_zeodepth", "3.zeodepth", "3_zoedepth"],
+73:        "conda_env": "depthanything",
+74:        "env_aliases": [
+102:        "conda_env": "nddepth",
+103:        "env_aliases": ["nddepth", "nd_depth", "5_nddepth", "5.nddepth"],
+113:        "conda_env": "patchrefinerv2",
+114:        "env_aliases": [
+130:        "conda_env": "metadepth",
+131:        "env_aliases": [
+147:DEFAULT_VENVS_DIR = "venvs"
+156:# 1. 가상환경(uv / venv / Conda) 통합 탐지 및 활성화(activate) 실행 지원
+160:class DetectedEnv:
+162:    kind: str  # "uv", "venv", "conda"
+165:    activate_script: Optional[Path] = None
+172:def inspect_venv_directory(env_dir: Path) -> Optional[DetectedEnv]:
+173:    """단일 디렉터리가 유효한 Python 가상환경(venv 또는 uv)인지 검사하고 정보를 반환합니다."""
+174:    if not env_dir.is_dir():
+178:        env_dir / "bin" / "python",
+179:        env_dir / "bin" / "python3",
+180:        env_dir / "Scripts" / "python.exe",
+187:        env_dir / "bin" / "activate",
+188:        env_dir / "Scripts" / "activate.bat",
+189:        env_dir / "Scripts" / "Activate.ps1",
+193:    kind = "venv"
+194:    pyvenv_cfg = env_dir / "pyvenv.cfg"
+195:    if pyvenv_cfg.is_file():
+197:            cfg_text = pyvenv_cfg.read_text(encoding="utf-8", errors="ignore").lower()
+203:    return DetectedEnv(
+204:        name=env_dir.name,
+206:        path=env_dir,
+208:        activate_script=act_script,
+212:def get_installed_local_venvs(
+214:    custom_venvs_dir: Optional[str] = None,
+215:) -> Dict[str, DetectedEnv]:
+216:    """프로젝트 폴더 내 `venvs/` (또는 `.venvs`, `envs`) 하위의 uv / venv 가상환경들을 탐색합니다."""
+217:    venv_map: Dict[str, DetectedEnv] = {}
+220:    if custom_venvs_dir:
+221:        custom_path = Path(custom_venvs_dir)
+226:    for folder_name in (DEFAULT_VENVS_DIR, ".venvs", "envs", ".venv"):
+235:        # root 자체가 단일 가상환경(.venv 등)인 경우
+236:        direct_env = inspect_venv_directory(root)
+237:        if direct_env is not None:
+238:            venv_map.setdefault(direct_env.name.lower(), direct_env)
+241:        # root 내부의 하위 폴더들이 각각의 알고리즘 가상환경(venvs/unidepth 등)인 경우
+245:            detected = inspect_venv_directory(child)
+247:                venv_map.setdefault(detected.name.lower(), detected)
+249:                # 예: venvs/unidepth/.venv 구조로 생성된 경우까지 지원
+250:                nested_venv = inspect_venv_directory(child / ".venv")
+251:                if nested_venv is not None:
+252:                    aliased_env = DetectedEnv(
+254:                        kind=nested_venv.kind,
+255:                        path=nested_venv.path,

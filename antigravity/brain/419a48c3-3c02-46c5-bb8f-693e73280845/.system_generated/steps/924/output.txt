@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Format: BMP Mode: RGB Size: (2448, 2048)
+Saved to /home/winrain/.gemini/antigravity/brain/419a48c3-3c02-46c5-bb8f-693e73280845/scratch/uploaded_inspect.png

@@ -1,0 +1,9 @@
+Created At: 2026-12-02T11:34:18+09:00
+Completed At: 2026-12-02T11:34:19+09:00
+Command exited with code 0.
+
+Command output:
+PROJECT_ROOT: /home/winrain/projects/MonoDistVision
+INPUT_DIR: /home/winrain/projects/MonoDistVision/test/test_input
+OUTPUT_DIR: /home/winrain/projects/MonoDistVision/test/test_output/metric3d_depth
+Discovered: ['sample_01']

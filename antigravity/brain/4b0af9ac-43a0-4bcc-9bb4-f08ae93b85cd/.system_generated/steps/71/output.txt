@@ -1,0 +1,20 @@
+Created At: 2026-12-08T14:03:26+09:00
+Completed At: 2026-12-08T14:03:32+09:00
+The search for ""A Survey on Time-Sensitive Networking" OR "IEEE 802.1Qbv" "GCL" "ILP" OR "SMT" 2020 OR 2021 OR 2022 "IEEE Transactions" DOI" returned the following summary:
+The query matches key literature investigating exact constraint-solving techniques (such as **ILP** and **SMT**) for generating Gate Control Lists (**GCL**) under the **IEEE 802.1Qbv** Time-Sensitive Networking (TSN) standard[1][2]. 
+
+A prominent paper addressing these exact parameters published in an IEEE Transactions journal is:
+
+* **Title:** *Enhancing Schedulability and Throughput of Time-Triggered Traffic in IEEE 802.1Qbv Time-Sensitive Networks*[3]
+* **Authors:** Marek Vlk, Zdenek Hanzálek, Kateřina Brejchová, Siyu Tang, Sushmit Bhattacharjee, and Songwei Fu[3]
+* **Journal:** *IEEE Transactions on Communications* (Vol. 68, no. 11, pp. 7023–7038)[4]
+* **Publication Date:** November 2020[3]
+* **DOI:** [10.1109/TCOMM.2020.3014105](https://doi.org/10.1109/TCOMM.2020.3014105)[3]
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf6dDCIrMljmcfpPKy2JLV5a4ym0uqDV9uctSH4buKpgAt0NQlOgDZhpqwL646t71UN6N83l7yyHH880-ow0ezhzPi47vyhEQcbrmT6USAQznIyQ36sQ4VPnAYbZRdBzd_7oOQBgZtKYQNtkxyeXQYfnUqzKY6fYebMqRF7nRcmkGn0KqkIZpYzQyFEpmekiHzlw==)
+[2] [gnu.ac.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ8q64MQ7mCT6M-OynGtD3BSpqWGeMJK8lsg1d_J0qeJtoN0CT3dLHf1_roUXlIamTnCTsnReYNCbXA5E-wBX2z93qtlrvK9Ao5PhhM064mr8fZKPsR5_crfQMNbpUuokFyC4Nt7WMW9fRkAWsOYNB55qG8_NUzimpTqE8mio=)
+[3] [orcid.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSalQa82XM73OKUp8HK_8OP-gUgM7IjzKTiYooQTXsVUv7o51Hg3_EHSqgoFsTJt0yG1FxPESto3iO6-thK0Dw7lg4w7uHOT84LOfVZkxueMeoOEO03rVqm2U=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2plZM7KAE_cXpodVpbWAl65EvsTQHdwHSaWZEG1n9gXL8x9qr04E-i4JXIBMWvwEsYq1zSdLbNoVe73MaoiMkOlflw_i4Fl9q4O0Rfj0KZ3P1FEDaku__cTvWS8MYXhW2a-2BLS1JA4qT2ILz9HaRARs159m3lLO2AacWOiv-22t8fcgMsNPeuS5uUr4vKUBjjm2p58VpFMYpY_gTdUFj8S2isFC-huBrOdYz42w=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

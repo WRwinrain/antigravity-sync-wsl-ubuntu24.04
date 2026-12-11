@@ -1,0 +1,14 @@
+Created At: 2026-12-08T14:04:20+09:00
+Completed At: 2026-12-08T14:04:32+09:00
+The search for "Find an IEEE journal paper published in 2020-2024 on Energy-Efficient Ethernet IEEE 802.3az Low Power Idle performance or coalescing with authors and DOI" returned the following summary:
+An IEEE journal paper published between 2020 and 2024 that focuses on Energy-Efficient Ethernet (IEEE 802.3az) Low Power Idle performance optimization and prediction/time-window management (closely related to packet coalescing mechanics):
+
+* **Authors:** Wanchun Jiang, Jie Wang, Lijuan Peng, and Jianxin Wang[1]
+* **Title:** Generalized Predictive Control of the Time Window for Energy Efficient Ethernet With Prediction[1]
+* **Journal:** *IEEE Communications Letters*, vol. 25, no. 5, pp. 1491–1495, May 2021[1]
+* **DOI:** [10.1109/LCOMM.2021.3051626](https://doi.org/10.1109/LCOMM.2021.3051626)[1]
+
+Sources:
+[1] [researcher.life](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeUYhrnCEhuP2El8QeG3Fp653uCV832H1nRUydswZffm8ke9g4ghXXAi7J_6bQVz4q68iEqebhRpD3V2p27BeMhqhPtKsXFYZZ_xtL1huhmVyGxUrTHksUW6TqazWawCv9oWP3RXJTx5gF1YlkjwV7PdzmX2-hmT1lWxrYGh3T3BE3BPNSEPXn5jS-G6I-6FoYv4m2-266oaITglNtd9EXrLzR61skVFMiiEiTJBu6d3rwf6SsgrkMt3fPyYtQaLrH_lg=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

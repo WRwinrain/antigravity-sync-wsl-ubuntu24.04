@@ -1,0 +1,6 @@
+Created At: 2026-11-19T11:41:08+09:00
+Completed At: 2026-11-19T11:41:09+09:00
+Command exited with code 0.
+
+Command output:
+Keys in angle_mapping.json: ['CamA_D0.3_sg', 'CamA_D0.5_sg', 'CamA_D0.7_sg', 'CamA_D1.0_mt', 'CamA_D1.0_sg', 'CamA_D1.5_mt', 'CamA_D1.5_sg', 'CamA_D2.0_mt', 'CamA_D2.0_sg', 'CamA_D2.5_mt', 'CamA_D2.5_sg', 'CamA_D3.0_mt', 'CamA_D3.0_sg', 'CamB_D0.3_sg', 'CamB_D0.5_sg', 'CamB_D0.7_sg', 'CamB_D1.0_mt', 'CamB_D1.0_sg', 'CamB_D1.5_mt', 'CamB_D1.5_sg', 'CamB_D2.0_mt', 'CamB_D2.0_sg', 'CamB_D2.5_mt', 'CamB_D2.5_sg', 'CamB_D3.0_mt', 'CamB_D3.0_sg']

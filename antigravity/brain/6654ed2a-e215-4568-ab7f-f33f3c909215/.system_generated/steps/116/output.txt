@@ -1,0 +1,9 @@
+Created At: 2026-12-03T17:55:55+09:00
+Completed At: 2026-12-03T17:55:59+09:00
+Command exited with code 0.
+
+Command output:
+Matched image JSONs with shooting_angle: 520 across 26 scenarios
+Unique pitches: [-15, 0, 15, 30]
+Unique yaws: [-30, -15, 0, 15, 30]
+Unique rolls: [0]

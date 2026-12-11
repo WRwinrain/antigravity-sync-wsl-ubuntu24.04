@@ -1,0 +1,6 @@
+Created At: 2026-12-01T12:00:32+09:00
+Completed At: 2026-12-01T12:00:34+09:00
+Command exited with code 0.
+
+Command output:
+   308082   5156 -rw-r--r--   1 winrain  winrain   5275901 11월 18 17:25 ./report_chart_data/csv/chart8_gt_vs_estimated_scatter.csv

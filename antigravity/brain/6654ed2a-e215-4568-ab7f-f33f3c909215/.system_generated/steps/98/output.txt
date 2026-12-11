@@ -1,0 +1,87 @@
+Created At: 2026-12-03T17:52:47+09:00
+Completed At: 2026-12-03T17:52:49+09:00
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/io.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/__init__.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/visualize.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/visualize.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/io.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/__init__.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/visualize.cpython-39.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함/home/winrain/projects/MonoDistVision/MDV/io.py:183:def format_shooting_angle_tag(
+/home/winrain/projects/MonoDistVision/MDV/io.py:184:    angle_info: Optional[Dict[str, Optional[float]]],
+/home/winrain/projects/MonoDistVision/MDV/io.py:187:    if not angle_info:
+/home/winrain/projects/MonoDistVision/MDV/io.py:196:    p = angle_info.get("pitch_deg")
+/home/winrain/projects/MonoDistVision/MDV/io.py:197:    y = angle_info.get("yaw_deg")
+/home/winrain/projects/MonoDistVision/MDV/io.py:198:    r = angle_info.get("roll_deg")
+/home/winrain/projects/MonoDistVision/MDV/io.py:204:def extract_shooting_angle_from_meta(
+/home/winrain/projects/MonoDistVision/MDV/io.py:207:    """이미지 메타데이터에서 촬영 각도(pitch_deg, yaw_deg, roll_deg)를 추출합니다."""
+/home/winrain/projects/MonoDistVision/MDV/io.py:208:    raw = img_meta.get("shooting_angle")
+/home/winrain/projects/MonoDistVision/MDV/io.py:211:    pitch = raw.get("pitch_deg")
+/home/winrain/projects/MonoDistVision/MDV/io.py:212:    yaw = raw.get("yaw_deg")
+/home/winrain/projects/MonoDistVision/MDV/io.py:214:    if pitch is None and yaw is None and roll is None:
+/home/winrain/projects/MonoDistVision/MDV/io.py:217:        "pitch_deg": float(pitch) if pitch is not None else None,
+/home/winrain/projects/MonoDistVision/MDV/io.py:218:        "yaw_deg": float(yaw) if yaw is not None else None,
+/home/winrain/projects/MonoDistVision/MDV/io.py:368:        "shooting_pitch_deg",
+/home/winrain/projects/MonoDistVision/MDV/io.py:369:        "shooting_yaw_deg",
+/home/winrain/projects/MonoDistVision/MDV/io.py:371:        "shooting_angle_tag",
+/home/winrain/projects/MonoDistVision/MDV/io.py:521:        angle_stats_map = (analysis_summary or {}).get("angle_stats", {})
+/home/winrain/projects/MonoDistVision/MDV/io.py:522:        if angle_stats_map:
+/home/winrain/projects/MonoDistVision/MDV/io.py:526:            for angle_tag, a_stats in angle_stats_map.items():
+/home/winrain/projects/MonoDistVision/MDV/io.py:528:                    f"▶ Angle [{angle_tag}] (샘플 {a_stats['count']}건): "
+/home/winrain/projects/MonoDistVision/MDV/__init__.py:57:        extract_shooting_angle_from_meta,
+/home/winrain/projects/MonoDistVision/MDV/__init__.py:117:    "extract_shooting_angle_from_meta": (".io", "extract_shooting_angle_from_meta"),
+/home/winrain/projects/MonoDistVision/MDV/visualize.py:149:    cv2.rectangle(overlay, box_coords[0], box_coords[1], (0, 0, 0), -1)
+/home/winrain/projects/MonoDistVision/MDV/visualize.py:299:        cv2.rectangle(overlay, (x0, y0), (x1, y1), (0, 0, 0), -1)
+/home/winrain/projects/MonoDistVision/MDV/visualize.py:300:        cv2.rectangle(overlay, (x0, y0), (x1, y1), line_color, max(1, thickness // 2))
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:27:    pitch_deg: float = 0.0,
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:28:    yaw_deg: float = 0.0,
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:31:    """OpenCV 카메라 좌표계(+X 오른쪽, +Y 아래, +Z 전방) 기준 Rz(roll) @ Ry(yaw) @ Rx(pitch)."""
+/home/winrain
+/projects/MonoDistVision/MDV/sensors/base.py:32:    rx = math.radians(float(pitch_deg))
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:33:    ry = math.radians(float(yaw_deg))
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:53:        "pitch_deg": round(float(src.get("pitch_deg", 0.0) or 0.0), 4),
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:54:        "yaw_deg": round(float(src.get("yaw_deg", 0.0) or 0.0), 4),
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_zone.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_1d.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_zone.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_1d.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py:94:        cv2.rectangle(blended, (10, 10), (min(img_w - 10, 620), 42), (18, 22, 32), -1)
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:38:    angle_mode: str = "tangent",
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:44:    mode = str(angle_mode or "tangent").strip().lower()
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:100:        mode = str(spec.get("angle_mode") or "tangent").strip().lower()
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:171:            "angle_mode": mode,
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:400:            str(intrinsics.get("angle_mode", "tangent")),
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:421:        r_mat = build_rotation_matrix_xyz(ext["pitch_deg"], ext["yaw_deg"], ext["roll_deg"])
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:691:        cv2.rectangle(blended, (10, 10), (min(img_w - 10, 760), 42), (18, 22, 32), -1)
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:19:        "angle_mode": "tangent",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:43:        "angle_mode": "tangent",
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:23:    extract_shooting_angle_from_meta,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:24:    format_shooting_angle_tag,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:266:    angle_groups = defaultdict(list)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:269:        a_tag = it.get("shooting_angle_tag")
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:271:            angle_groups[str(a_tag)].append(it)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:277:    angle_stats = {
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:278:        angle_tag: calc_error_stats(items)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:279:        for angle_tag, items in sorted(angle_groups.items())
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:285:        "angle_stats": angle_stats,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:488:        angle_info = extract_shooting_angle_from_meta(img_meta)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:489:        angle_tag = format_shooting_angle_tag(angle_info)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:507:            "shooting_pitch_deg": angle_info.get("pitch_deg") if angle_info else None,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:508:            "shooting_yaw_deg": angle_info.get("yaw_deg") if angle_info else None,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:509:            "shooting_roll_deg": angle_info.get("roll_deg") if angle_info else None,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:510:            "shooting_angle_tag": angle_tag,
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/images.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/sensor_calibration.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/images.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/sensor_calibration.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:164:      "shooting_angle": {
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:165:          "pitch_deg": None,
+/home/winrain/projects/MonoDistVision/dataset_manager/services/__pycache__/calibration_service.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/services/__pycache__/calibration_service.cpython-310.pyc: 바이너리 파일 일치함

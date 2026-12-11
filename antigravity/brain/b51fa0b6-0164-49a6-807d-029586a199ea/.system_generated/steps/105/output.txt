@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/analysis_output/tables/table2_focus_and_camera_validation.csv starting at line 1 (+1/-1 lines).

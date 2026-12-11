@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+=== 1. STRUCTURAL & FORMATTING SUMMARY (v13 baseline vs v14) ===
+  file size   : v13=666,706 B  |  v14=665,216 B
+  media       : v13=['word/media/chart_1.png', 'word/media/chart_2.png']  |  v14=['word/media/chart_1.png', 'word/media/chart_2.png']
+  tables      : v13=67  |  v14=67
+  tblHeaders  : v14=18
+  cantSplits  : v14=160
+  fills       : v14=['1B365D', 'EFF6FF', 'F8FAFC', 'FFFFFF']
+  fonts       : v14=['ko-KR', '맑은 고딕']
+  omath count : v13=29  |  v14=0
+  v14 omaths  : []
+  text lines  : v13=465  |  v14=465
+  total chars : v13=50474  |  v14=51241
+
+Unified diff lines (n=0): 313
+
+=== 2. NUMERIC TOKEN DIFFS ===
+  3개                : v13=5 -> v14=4
+  5 FPS             : v13=16 -> v14=15
+
+=== 3. FORBIDDEN / RULE CHECK ON v14 ===
+  ALL CLEAR (0 alerts)
+
+=== 4. QUESTIONS CHECK: v13=46, v14=46 ===
+  Q#1 CHANGED:
+    v13: Q1. 이번에 검증한 7종의 AI 알고리즘은 기존 논문 및 공개 연구자료에서 어느 정도의 거리 추정 정확도를 보여주었는가?
+    v14: Q1. 이번에 검증한 7종의 AI 알고리즘은 기존 논문 및 공개 연구 자료에서 어느 정도의 거리 추정 정확도를 보여주었는가?
+  Q#42 CHANGED:
+    v13: Q5. 현재 검토 중인 ToF 센서의 해상도와 정확도로 어느 정도 수준의 3D 형상 재구성이 가능한가?
+    v14: Q5. 현재 검토 중인 ToF 센서의 해상도와 정확도로 어느 수준의 3D 형상 재구성이 가능한가?
+  Q#46 CHANGED:
+    v13: [질의 원문] 현재까지의 실험 결과를 바탕으로 아래 5가지 개발 방향별 기술적 실현 가능성, 예상 성능, 한계점, 추가 개발 기간 및 필요사항, 구체적 검증 계획과 연구진의 권고안을 제시해 주기 바람. / ① 카메라 영상 및 SW 알고리즘만을 활용한 거리 추정 / ② HW 센서를 학습 및 초기 보정용으로 활용한 SW 기반 거리 추정 / ③ HW 센서만을 활용한 단독 거리 측정 / ④ HW 센서와 AI 알고리즘을 실시간으로 결합한 거리 추정 / ⑤ HW 센서와 AI 알고리즘을 활용한 3D 형상 재구성
+    v14: [질의 원문] 현재까지의 실험 결과를 바탕으로 아래 5가지 개발 방향별 기술적 실현 가능성, 예상 성능, 한계점, 추가 개발 기간 및 필요 사항, 구체적 검증 계획과 연구진의 권고안을 제시해 주기 바람. / ① 카메라 영상 및 SW 알고리즘만을 활용한 거리 추정 / ② HW 센서를 학습 및 초기 보정용으로 활용한 SW 기반 거리 추정 / ③ HW 센서만을 활용한 단독 거리 측정 / ④ HW 센서와 AI 알고리즘을 실시간으로 결합한 거리 추정 / ⑤ HW 센서와 AI 알고리즘을 활용한 3D 형상 재구성
+
+=== 5. CITATIONS CHECK: v13=55, v14=55 ===
+  ALL IN-TEXT CITATIONS 100% IDENTICAL!
+  References section identical: True

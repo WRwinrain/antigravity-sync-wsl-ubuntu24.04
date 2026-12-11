@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:396:    <div id="newScenarioModal" class="fixed inset-0 bg-black/70 flex items-center justify-center hidden z-50">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:408:                <button onclick="closeModal('newScenarioModal')" class="bg-gray-600 text-xs text-white px-3 py-1.5 rounded" data-i18n="btn_cancel">취소</button>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1801:        function openNewScenarioModal() { document.getElementById('newScenarioModal').classList.remove('hidden'); }
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1818:            closeModal('newScenarioModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:63:                    closeModal('newScenarioModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:121:            } else if (!document.getElementById('newScenarioModal').classList.contains('hidden')) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:122:                closeModal('newScenarioModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:203:    document.getElementById('newScenarioModal').classList.remove('hidden');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:242:        closeModal('newScenarioModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:454:    <div id="newScenarioModal" class="fixed inset-0 bg-black/85 flex items-center justify-center hidden z-50">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:467:                <button type="button" onclick="closeModal('newScenarioModal')" class="bg-gray-700 hover:bg-gray-600 text-xs text-gray-200 px-3 py-2 rounded-lg" data-i18n="btn_cancel">취소 (ESC)</button>

@@ -1,0 +1,8 @@
+Created At: 2026-11-26T09:38:35+09:00
+Completed At: 2026-11-26T09:38:37+09:00
+Command exited with code 0.
+
+Command output:
+depth_algo/nddepth/nddepth_kittiofficial/networks/swin_transformer_v2.py:294:            logit_scale = torch.clamp(self.logit_scale, max=torch.log(torch.tensor(1. / 0.01))).exp()
+depth_algo/nddepth/nddepth_kittiofficial/networks/swin_transformer_v2.py:177:            self.logit_scale = nn.Parameter(torch.log(10 * torch.ones((num_heads, 1, 1))), requires_grad=True)
+depth_algo/nddepth/nddepth_kittiofficial/networks/swin_transformer_v2.py:294:            logit_scale = torch.clamp(self.logit_scale, max=torch.log(torch.tensor(1. / 0.01))).exp()

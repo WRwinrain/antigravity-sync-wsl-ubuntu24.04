@@ -1,0 +1,15 @@
+Created At: 2026-12-08T14:04:20+09:00
+Completed At: 2026-12-08T14:04:26+09:00
+The search for ""Deep Reinforcement Learning for Autonomous Internet of Things: Model, Applications and Challenges" authors volume pages year IEEE COMST" returned the following summary:
+* **Authors:** Lei Lei, Yue Tan, Kan Zheng, Shiwen Liu, Kuan Zhang, and Xuemin Shen[1]
+* **Volume:** 22[2]
+* **Issue:** 3 (3rd Quarter)[2]
+* **Pages:** 1722–1760[2]
+* **Year:** 2020[2]
+* **Journal:** *IEEE Communications Surveys & Tutorials* (IEEE COMST)[2]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnKMImfWE60ZTpsRevvTKzVt-TIC6Xh4r8P5lJvMVHmhGqdDwZ3XLGlU66qxUflNMJq_62qzs4york-sTfJxaJk0nr0Py2A9siaS9Dvu4jJPcoTM_qYNP5RA2X-MWKro9GgHKvZU2hkHWhHPHDbmax1FHCy5iHhPy4a-qqnXRChXR0cN3wqjpsaqa6Bts6DDF6T9ldKqeVOCH3vI80DuLqOAEVpchAPitIUyULuzgvqqhUmyYkSVzOFfGIpn4EO-WE)
+[2] [hkbu.edu.hk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeozZwvK1NaaVYNiFwCv4WZo3v42iK7msxjaXV3M26q4ny2AwsvhstpwiX8tfIfGRMeDHyTfcBVTOAlrFB4uNISD4Dr5tY4fjfL984YSt0aUh0U3UT2Qh0h2iuca46CiG85dY7RaF7ygA0v-jt6lOYkgDt8xDcmXlF1OI8LnaYUKKetsg_hvDGjYL8tQ2NUp2ERaZHa8mbAtV_iOsbiHBk5SLuXgDmW7ABpINmMxDw)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

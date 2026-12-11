@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Successfully built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v10.docx (188,189 bytes)

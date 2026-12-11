@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/api.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/calibration.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/canvas.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/explorer.js: curly_diff=-1, paren_diff=0, square_diff=0
+dataset_manager/static/js/i18n.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/main.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/measurements.js: curly_diff=0, paren_diff=0, square_diff=0
+dataset_manager/static/js/state.js: curly_diff=0, paren_diff=0, square_diff=0

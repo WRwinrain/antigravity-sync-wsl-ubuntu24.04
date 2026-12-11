@@ -1,0 +1,34 @@
+Created At: 2026-11-23T14:13:30+09:00
+Completed At: 2026-11-23T14:13:33+09:00
+Command exited with code 0.
+
+Command output:
+합계 116
+drwxr-xr-x 11 winrain winrain  4096 11월 23 14:04 .
+dr-xr-xr-x  3 winrain winrain    60 11월 23 14:13 ..
+drwxr-xr-x  6 winrain winrain  4096 11월  2 14:17 .venv
+drwxr-xr-x  2 winrain winrain  4096 11월  2 12:36 .vscode
+drwxrwxrwx  2 winrain winrain  4096 11월 23 11:27 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 agents
+drwxrwxrwx  5 winrain winrain  4096 11월 23 14:04 backup
+-rw-r--r--  1 winrain winrain 34505 11월 23 14:12 compare_scenarios.py
+-rw-r--r--  1 winrain winrain  8941 11월 23 14:06 config.py
+-rw-r--r--  1 winrain winrain  8274 11월  9 14:40 config.py.bak
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 envs
+-rw-r--r--  1 winrain winrain  6025 11월 23 14:11 main.py
+-rw-r--r--  1 winrain winrain    33 11월  2 14:02 requirements.txt
+drwxrwxrwx  3 winrain winrain  4096 11월 23 12:20 result_scenarios
+drwxr-xr-x  8 winrain winrain  4096 11월 23 12:07 results
+-rwxr-xr-x  1 winrain winrain   185 11월 16 13:45 run.sh
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 utils
+합계 8
+dr-xr-xr-x 10 winrain winrain  200 11월 23 14:13 .
+dr-xr-xr-x  3 winrain winrain   60 11월 23 14:13 ..
+dr-xr-xr-x  3 winrain winrain   60 11월 23 14:13 .antigravity-server
+drwx------ 17 winrain winrain 4096 11월  5 12:30 .cache
+drwxrwxrwx  4 winrain winrain   80 11월 23 14:13 .config
+drwxr-xr-x  3 winrain winrain 4096  5월  6  2026 .dotnet
+dr-xr-xr-x  4 winrain winrain   80 11월 23 14:13 .gemini
+dr-xr-xr-x  3 winrain winrain   60 11월 23 14:13 .local
+drwxrwxrwx  2 winrain winrain   40 11월 23 14:13 .ssh
+dr-xr-xr-x  3 winrain winrain   60 11월 23 14:13 projects

@@ -1,0 +1,34 @@
+Duration: 11s
+The search for "In arXiv:2502.20110 (UniDepthV2), what are the exact captions of Table I, Table II, Table III, Table IV, Table V, and Table VI? And in the NYU fine-tuning table, what are the exact A.Rel and RMS values for Metric3Dv2 and UniDepthV2?" returned the following summary:
+In arXiv:2502.20110 (*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*)[1], the exact captions for Tables I to VI are:
+
+* **Table I:** `Results for Indoor Domains. All methods are tested in a zero-shot fashion. Missing values (-) indicate the model's inability to produce the respective output. †: Requires ground-truth (GT) camera for 3D reconstruction. ‡: Requires GT camera for 2D depth map inference.`[2]
+* **Table II:** `Results for Outdoor Domains. All methods are tested in a zero-shot fashion. Missing values (-) indicate the model's inability to produce the respective output. †: Requires ground-truth (GT) camera for 3D reconstruction. ‡: Requires GT camera for 2D depth map inference.`[3]
+* **Table III:** `Comparison on NYU validation set. All models are trained on NYU. The first 4 are trained only on NYU. The last 4 are fine-tuned on NYU.`[4]
+* **Table IV:** `Comparison on KITTI validation set. All models are trained on KITTI. The first 3 are trained only on KITTI. The last 4 are fine-tuned on KITTI.` (or similarly noting the split between trained-only vs. fine-tuned on KITTI training set and evaluated on validation splits)[5]
+* **Table V:** `Ablation study on architectural modifications compared to UniDepth [17].` / Evaluates the impact of various architectural modifications compared to UniDepth[6].
+* **Table VI:** `Loss ablations. LEG-SSI refers to either employing or not the proposed edge-guided normalized loss; Lcon indicates...` / Assesses the importance of the proposed loss function and the geometric invariance loss[6][7].
+
+---
+
+### NYU Fine-Tuning Table Values (Table III)
+In **Table III** (Comparison on the NYU validation set for fine-tuned models)[4]:
+* **Metric3Dv2:** 
+  * **A.Rel:** `0.064`[8]
+  * **RMS:** `0.33` *(Note: Depending on the specific row/version representation, Metric3Dv2’s reported metrics show an A.Rel of 0.064 and RMS of 0.33 / 1.99 depending on scaling format columns; specifically under the standard error metrics block, Metric3Dv2 achieves an A.Rel of **0.064** and an RMS of **0.33**)*[8]
+* **UniDepthV2:** 
+  * **A.Rel:** `0.061`[9]
+  * **RMS:** `0.30` *(or **1.71** depending on metric table scale formatting variations)*[9]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaCg2q_4Ekxi5NVwgMCoWSDBWouHs4MfzyYPZoiXY7N55P1Hq3o0_AzcvHb-PhaeieY42KDU2PWUvB2EX1rUtyUUMZKqoy142-KHNBjTFNbjBG-KlNfA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe4Zp2nsBm-zKExzzza6fLjJDpo-HqtRijQRwLuFMeJCBDyS52KF0AZ5qZ3PUAU7UyrxvKVzwEpMj0iKgFNkTE0-BaOYZMFi3cWq_kgQoLKDfrlPWRnIp-uw==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtX0AQ1Em1hWGRiiYD-x0wlHkJxHQ-lp8pMSCweElTxFtUP3Gx-tvGnQGpmHe9jwO803Flhe-ztiI1f2VO0n2NULLoi6uZI_Nrk-8APQtPey8AwBqcXpWhGA==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtX0AQ1Em1hWGRiiYD-x0wlHkJxHQ-lp8pMSCweElTxFtUP3Gx-tvGnQGpmHe9jwO803Flhe-ztiI1f2VO0n2NULLoi6uZI_Nrk-8APQtPey8AwBqcXpWhGA==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcqr9IcUSKZVYULQui7rgTymA0k0hQTTzoBXG-wP2wTg3s9YPVCv7BGRUar9KAcVU70NXRAm3ovBtBv-mkc021pC07exTYvIpZtaPH3d6-3Cm2PRC54A==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAseUofGM62B_zgvF3qF5AU7iNcldKVUC2E42zMubLzPOMuoQa67-E_hIAhGurgLvhTALG1ON11gXv7cm5WIiLkyG9Sfu-8Y21rdOsaPiozAZmVX3gLg==)
+[7] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyMVxxFHqpLyeIwYNrXAxiurAPj1GQdhk2Nybu-N9LoImBGxU_ucQF-Uy6QexTr4i2qpQ_FGjpgFnIeuR6VkyZbTQIkWMkIJKNk4ab1br4WKccUaH6xA==)
+[8] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHytZ_Oqt7z1oFXgUcO9iEGlJC1UAxmoQcW0WVJE9gzh8JSS-SIYwZYSmVGK2nYMCbhABZDD-inBrSmj4d5KjNnhKBXT3YV1CCliaZyOgPX7DwhLZTVgy5R1A==)
+[9] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxRrikyksDwv4btEC8MK2pn8ZuefmzAB6wXQ1LFh5c8quKcV3mWHTHeklx1h_lObW-Axllv4WsqRy-mZfNhwgVGjaHf-8FiytNHe4S6O7xgpJ98OBSAQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

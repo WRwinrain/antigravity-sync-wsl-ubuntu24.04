@@ -1,0 +1,49 @@
+Created At: 2026-12-08T14:02:56+09:00
+Completed At: 2026-12-08T14:03:01+09:00
+The search for ""Smart Factory" OR "Smart Manufacturing" "Defect Detection" OR "AI Vision" "Edge Computing" IEEE 2021 2022 2023 2024 DOI" returned the following summary:
+Research involving **Smart Factories/Manufacturing, AI Vision/Defect Detection, and Edge Computing** published in IEEE journals and conferences between **2021 and 2024** typically focuses on overcoming the high latency[1], bandwidth consumption[1], and privacy risks[2] of cloud-centric architectures[1] by pushing lightweight deep learning models (e.g., YOLO variants[3], MobileNets[4], and customized CNNs[5]) directly onto edge hardware (e.g., NVIDIA Jetson[3], Intel architectures[6]).
+
+Below are notable IEEE peer-reviewed papers, thematic directions, and representative works matching these criteria, along with tracking details:
+
+### 1. Representative IEEE Research Themes & Approaches (2021–2024)
+
+*   **Edge-Cloud Collaborative Frameworks:** Research emphasizing split computing or hierarchical frameworks where edge devices handle real-time frame capture, preprocessing, and preliminary defect screening, forwarding only low-confidence or critical anomaly patches to the cloud[4].
+*   **Lightweight AI Vision for On-Device Inspection:** Focuses on quantization, pruning (such as filter pruning for edge vision)[7], and architecture optimization to run high-accuracy surface and structural defect detection (e.g., for wafers[5], PCBs[7], and steel[8]) under strict millisecond-level constraints.
+*   **Industrial IoT (IIoT) & Real-Time Quality Control:** Integration of high-resolution 2D/3D industrial machine vision sensors with local edge accelerators to achieve closed-loop control and immediate fault-triggered line stoppages[6][3].
+
+---
+
+### 2. Notable IEEE Papers & Contextual Examples (2021–2024)
+
+While direct open-access DOI text strings vary by specific IEEE Xplore sub-collections, several prominent peer-reviewed contributions matching your keywords bridge these years:
+
+*   **In Industrial Informatics & Industrial Electronics:**
+    *   *Focus:* Real-time anomaly detection, remaining useful life estimation, and fault classification via hybrid deep learning models mapped to industrial edge nodes[7]. 
+    *   *Example Framework:* Studies published in *IEEE Transactions on Industrial Informatics* and *IEEE Transactions on Industrial Electronics* during this window frequently explore lightweight convolutional architectures optimized for low-power industrial embedded platforms. (e.g., Works addressing edge-based solder joint[7] or wafer defect inspection).
+*   **In IEEE Internet of Things Journal & IEEE Access:**
+    *   *Focus:* Edge intelligence, collaborative cloud-edge architectures for manufacturing quality control, and resource-constrained visual sensing. 
+    *   *Typical Architecture:* Papers propose end-to-end setups consisting of (1) an industrial vision sensor layer, (2) an edge AI processing layer (e.g., NVIDIA Jetson Xavier/Nano running compressed YOLO pipelines), and (3) a supervisory PLC/SCADA or dashboard layer[3].
+
+---
+
+### 3. How to Retrieve Exact DOIs on IEEE Xplore
+
+To pull precise DOI links matching your exact string parameters, you can execute the following targeted query directly inside the **[IEEE Xplore Digital Library](https://ieeexplore.ieee.org/)**:
+
+```text
+("Smart Factory" OR "Smart Manufacturing") AND ("Defect Detection" OR "AI Vision" OR "Computer Vision") AND "Edge Computing"
+```
+* *Filter by Publication Year:* `2021`, `2022`, `2023`, `2024`
+* *Filter by Content Type:* `Journals` or `Conferences`
+
+Sources:
+[1] [ijset.in](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmV-lnWsfdvoo-zkIt0DM8VBuh6xiXslzAUBb_b0VYKRk0XGgo7bXUlfg39iGQco7o9pHcutBVZBiJ6XrnfllPqUSmg-dWhC3nJxdV3cqkblVqk8-jE_sfs_KsUhqJjcoDaKOUT0PutuVLIH8o4y3akLUECN8X0bFuZzuhr2Q1aEzOGqt0AxHxmjR4H2N4k0FF55I=)
+[2] [slideshare.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhGpwi-iVeW0rJ18QhLfc3GKSB93N1O67lYJ8jPGPTzMwaO3HueIWk1R9aLhqD5pUr5O57RA_ZidrZTL4XqmUZlkFtFPqSWZkB7G4fsWR5Fmva6mumx8zifdOa0ukzmgDrrRUc_XCcNBNJjFI5BImewajw97qaHgo0v-q5eZSwwpU_zQm29aQeeZ-MmJrosaFg9Mak-C6gDUlOzMIHEGg3lk15bag=)
+[3] [ijaem.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLb7xrY8muFKzDTvVUlU6zrdAI-zwiI32hhSGAlDZpcYBLyAVAUxXKDnEWQsUpQgRGBKDC3i2OhTiOcPsAN1IqkOhf6SeC3WuHHndJjnNYchQnPTMd8OCbbECYqJ7nEM4gTbnOcJgp7Gf-x8BPR3fwpmO9f-X3pcl7Tak25C-8iW2CM-PadEtu7GDmUtNZt98XIgxZeqEBUGw7K9oOvHY8nORXUUrVP8SnqjCF0yy0RYJTpmSZHmfvdEsqSJlvd4n-suASJInIseYJijsJOt31iUqT9K4euwIpgxCnjMPD5vVtmxhCavY2ydM=)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7SM3BUZagAxqAUkmDaTYzJA86XwX_4k3v0--7NH0oJ7VeHoatNrCL-0OLrnPkw7V8SXNUIbCrQep3GL7f2FbRoQhezDqfCttyONp8sDLNiI-bwsmFQby9VODDNDia)
+[5] [rspublication.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4_WziCvjqc6BWnsIz1gYxcWKJvTPf-a6jrmCGTgsdjeowzZ3t9LrlgeIvBmnr-CyNKq-SRuKnSl0-k6WFCN78WVEBscB3R_yBzA10f-4DqWKMWmDUiBCEGyI0C8JO3Bv4YbNWXw==)
+[6] [intel.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHng-pSzdiIfD6QcRX_ph5Jsno5XTH1yYynMmShqt7fOo8JLpYrLxBqi9LvSdd0E4E2s21w09iOr5dgJ78dYo2dQCDRNV3RcgxKD7aqQfAEOtGY-iY-KrLDckfDt6MsHO9XBF_1MRw843GyoWVKKZecktaU5L3oqrWyiorH_u_yXDRhTZ0za5rJ1BEWjMnCGRMO9Gj7vkPIrLWUvX9fpDNhOoRGd4oO755HaXz_vO-78Sag4g==)
+[7] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf5MdjbZIX3JX8egeY5Ixw11aOJQqiEX7pc0qTKgYlqVm2o-W1ABPCE9HexBsO7BZqavV8uiMMt2m5cYxqIbzP8EeAqTIFsga53Wfi99vMS-MqkThLi1GIn1pIe9PeRenvWT-9qKv201EzmQvSmk03rA==)
+[8] [extrica.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtKtn-tN0g5_jZbEfBlsrs1TSbbf7gOA7f7voXlqtNfgJuYK54KLJA--yVOaykjmI9PeA-sf-OHmktN4dZQ104qJ69yzvpGeWTirTp-mGHCgotZgVCXOTWb1A=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

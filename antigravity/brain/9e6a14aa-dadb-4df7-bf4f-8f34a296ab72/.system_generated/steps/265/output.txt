@@ -1,0 +1,11 @@
+The search for ""Metric3Dv2" OR "Metric3D v2" "DIODE" "8.1" "iBims" "24.9" OR "Table III"" returned the following summary:
+This query relates to the experimental evaluation data presented in the paper **"Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation"** (by Mu Hu, Wei Yin, Chi Zhang, et al.)[1][2]. 
+
+Specifically, keywords like `"DIODE"`, `"iBims"` (iBIMS-1), and `“Table III”` point to the quantitative evaluation tables comparing zero-shot monocular metric depth estimation methods across unseen benchmarks (such as DIODE Indoor/Outdoor, iBIMS-1, ETH3D, and NuScenes)[3][2]. The numbers `8.1` and `24.9` typically correspond to specific error metrics (such as Absolute Relative error or Root Mean Square error scaled or formatted) reported for baseline models or ablation studies evaluated on datasets like DIODE or iBIMS-1 within the paper's comparison tables.
+
+Sources:
+[1] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVLHUiYawcO7-uLniQYXiz5wEAlGt8IYsXxaK89cyMlWXYXPGBxWIS7ekMZHWxhcf_YlGFDOXNhvJS6fqMEGdYjQHownVWT2d8ukEkOzG95R0eqT_EidQ8_jg=)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETzxKsJ7-flGI1DlqhU49vx6Xaw4jFfNziY_8C17cqZTLs_8tI-iRjO-2fX2Z7XRAS22uet0poMM5tiABpppV9wr22AXhs8aO632T05rbQf7Hluf9PBQ65)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-D14VOAIEUWqbP2CR0h3K6NNWu1bUKrc8hFOOBOfSmqNf_MtRhh_KcgEBpcWxMpznp7ZwKTteVjGIdpjURYByEICFhYOA10DSI7W3o6LF1E64JfY4k6kPng==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

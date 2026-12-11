@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+320: showToast(`'${name}' 생성 완료`, 'success');
+334: setUILock(true, '시나리오 복제 및 스케일 변환 중...', `${src} → ${tgt} (배율: ${scale})`);
+373: showToast('시나리오가 삭제되었습니다.', 'info');
+401: showToast(`'${imgId}' 삭제 완료`, 'info');

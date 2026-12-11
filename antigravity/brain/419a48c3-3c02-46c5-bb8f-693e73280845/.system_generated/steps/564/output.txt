@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+create_scenario result: {'status': 'success', 'message': "시나리오 'test_sc_check' 생성 완료"}
+Generated config: {'scenario_name': 'test_sc_check', 'description': 'test', 'use_scenario_camera_k': True, 'has_exif_images': False, 'calibrated_intrinsics': None, 'distortion': None}
+calib folder exists: True

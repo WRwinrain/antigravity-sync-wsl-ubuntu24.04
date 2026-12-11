@@ -1,0 +1,11 @@
+Created At: 2026-11-24T19:39:56+09:00
+Completed At: 2026-11-24T19:39:59+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/PatchRefinerV2_patchrefinerv2_cityscapes
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/PatchRefinerV2_patchrefinerv2_cityscapes/summary_CamA_D0.3_sg_PatchRefinerV2_patchrefinerv2_cityscapes.txt
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/PatchRefinerV2_patchrefinerv2_cityscapes/result_CamA_D0.3_sg_PatchRefinerV2_patchrefinerv2_cityscapes_result.csv
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/MetaDepth_hyden_mogev2_metric_point_K_pts
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/MetaDepth_hyden_mogev2_metric_point_K_pts/result_CamA_D0.3_sg_MetaDepth_hyden_mogev2_metric_point_K_pts_result.csv
+/home/winrain/projects/MonoDistVision/test_result/CamA_D0.3_sg/MetaDepth_hyden_mogev2_metric_point_K_pts/summary_CamA_D0.3_sg_MetaDepth_hyden_mogev2_metric_point_K_pts.txt

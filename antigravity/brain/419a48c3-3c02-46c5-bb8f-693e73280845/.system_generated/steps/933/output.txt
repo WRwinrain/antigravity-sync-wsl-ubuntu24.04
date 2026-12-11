@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+001. Image_20261111130624547.bmp: mean=60.1, p5=4.0, p95=116.0, contrast=112.0, grad_mean=2.00, grad_p99=20.50
+002. Image_20261111130757671.bmp: mean=58.3, p5=4.0, p95=113.0, contrast=109.0, grad_mean=1.97, grad_p99=20.01
+003. Image_20261111130853678.bmp: mean=60.2, p5=4.0, p95=113.0, contrast=109.0, grad_mean=1.95, grad_p99=19.24
+004. Image_20261111131043106.bmp: mean=61.2, p5=4.0, p95=117.0, contrast=113.0, grad_mean=1.96, grad_p99=20.00
+005. Image_20261111131204036.bmp: mean=53.1, p5=3.0, p95=109.0, contrast=106.0, grad_mean=1.92, grad_p99=18.56
+006. Image_20261111131536532.bmp: mean=51.4, p5=3.0, p95=105.0, contrast=102.0, grad_mean=1.90, grad_p99=18.51
+007. Image_20261111131700207.bmp: mean=68.4, p5=5.0, p95=121.0, contrast=116.0, grad_mean=1.90, grad_p99=14.58
+008. Image_20261111131844510.bmp: mean=55.2, p5=3.0, p95=101.0, contrast=98.0, grad_mean=1.79, grad_p99=16.50
+009. Image_20261111131954051.bmp: mean=57.9, p5=4.0, p95=102.0, contrast=98.0, grad_mean=1.72, grad_p99=10.44
+010. Image_20261111132218076.bmp: mean=56.9, p5=4.0, p95=102.0, contrast=98.0, grad_mean=1.73, grad_p99=11.40

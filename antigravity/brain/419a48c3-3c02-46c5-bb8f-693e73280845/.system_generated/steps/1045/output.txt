@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+KO - EN diff: set() set()
+Missing keys in i18n.js: {'calib_group_default_name', 'confirm_delete_calib_group', 'calib_filter_all_groups', 'modal_sc_copy_calib_none', 'toast_group_created', 'alert_no_source_calib_sc'}

@@ -1,0 +1,14 @@
+Created At: 2026-12-08T11:10:01+09:00
+Completed At: 2026-12-08T11:10:02+09:00
+Command exited with code 0.
+
+Command output:
+Slides: 8
+Slide 1: 5 shapes, 0 images, 0 tables, OOB=[]
+Slide 2: 10 shapes, 0 images, 1 tables, OOB=[]
+Slide 3: 19 shapes, 0 images, 0 tables, OOB=[]
+Slide 4: 8 shapes, 0 images, 0 tables, OOB=[]
+Slide 5: 7 shapes, 2 images, 0 tables, OOB=[]
+Slide 6: 7 shapes, 2 images, 0 tables, OOB=[]
+Slide 7: 7 shapes, 2 images, 0 tables, OOB=[]
+Slide 8: 7 shapes, 0 images, 1 tables, OOB=[]

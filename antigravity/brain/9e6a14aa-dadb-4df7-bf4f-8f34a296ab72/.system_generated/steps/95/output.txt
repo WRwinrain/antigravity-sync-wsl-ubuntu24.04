@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+L3 [11/25]: **비교·교차검증 기준**: [순천향대학교 연구 개발에 대한 문의사항 정리_1201.docx](file:///home/winrain/projects/MonoDistVision/순천향대학교%20연구%20개발에%20대한%20문의사항%20
+L4 [11/25]: **검토 원칙**: 문서 원본은 일절 수정하지 않고, **수신 업체(주토스)의 비전공 경영 결정권자 + 기술 검토자** 시각에서 반복 교차검증한 결과만 정리함. *(1차 테스트 자체 검증 수치는 기존 11/18·24 오차율·AGX O
+L48 [chart1_]:   - 반면 집계 파일 [chart1_algorithm_detail_range_performance.csv](file:///home/winrain/projects/MonoDistVision/report_chart_data/csv/ch
+L81 [11/25]:   - 표 내 일반 PC FPS 수치(`6.55`, `7.39`, `6.17`, `2.86`, `1.69`, `1.76`)는 11/25 [chart8_inference_time_and_tradeoff.csv](file:///home/
+L152 [31.0]:     - `UniDepthV2`: 1.0~3.0m `34.09% → 38.86% (+4.77%p)`, 1.5~3.0m `24.68% → 31.06% (+6.38%p)`

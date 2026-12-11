@@ -1,0 +1,52 @@
+Created At: 2026-11-26T09:43:21+09:00
+Completed At: 2026-11-26T09:43:27+09:00
+The search for ""wrapper_CUDA_clamp_Tensor" "swin_transformer_v2" pytorch version" returned the following summary:
+This error—`RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument max in method wrapper_CUDA_clamp_Tensor)`—typically happens during operations like `torch.clamp()` or internal interpolations (`F.interpolate`, which uses `clamp` under the hood)[1][2]. 
+
+It occurs because **one tensor/argument is on your CUDA GPU while another argument (such as `min`, `max`, or a shape/boundary tensor) has defaulted to or been placed on the CPU**[1][2].
+
+### Why does this happen with Swin Transformer v2?
+When running Swin Transformer v2 (especially implementations using customized window attention or relative position bias functions), certain scaling factors, index tensors, or bounds can inadvertently end up on the CPU while your input tokens and model weights reside on the GPU[1]. This is frequently exposed when:
+1. Moving a model to CUDA using `.to('device')`, but auxiliary tensor attributes or generated coordinate grids inside a custom block remain on the CPU.
+2. Using newer PyTorch versions (like PyTorch 2.2 through 2.11+) where PyTorch's internal JIT/Inductor or decomposition paths strictly enforce device consistency checks on operations like `.clamp()`[3][2].
+
+---
+
+### How to Fix It
+
+#### 1. Pinpoint and Fix the Device Mismatch in the Code
+If you are using a custom or local implementation of Swin Transformer v2 (such as Microsoft's official repository or a derivative):
+* Inspect the line throwing the error (typically inside window slicing, relative position bias calculations, or an interpolation layer)[1].
+* Look for expressions involving `torch.clamp()`, `F.interpolate()`, or custom bounding where a scalar or tensor boundary is passed.
+* Ensure all tensors involved are explicitly mapped to the same device by appending `.to(device)` to any hardcoded tensors, masks, or coordinate grids generated inside the module's `forward` pass.
+
+#### 2. Ensure Proper Initialization of Model Weights
+Make sure that after loading your Swin Transformer v2 model, you move the *entire* model and inputs to the target device correctly before execution:
+```python
+device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+
+model = SwinTransformerV2(...).to(device)
+inputs = inputs.to(device)
+
+# Run forward pass
+outputs = model(inputs)
+```
+
+#### 3. Version Compatibility Considerations
+* This strict device-checking behavior for operations like `clamp` became much more rigid in recent PyTorch updates (PyTorch 2.x releases). 
+* If you are encountering this in a tightly-coupled third-party library or an archived repository (like Microsoft's `Swin-Transformer` repo which was moved to read-only)[4], you may need to manually open `swin_transformer_v2.py`[1], locate the module throwing the error, and ensure any tensor created via `torch.arange`, `torch.zeros`, or bounds calculation explicitly inherits the device of the input tensor:
+  ```python
+  # Example fix inside the model code:
+  # Instead of creating a tensor on default CPU:
+  bound = torch.tensor(..., device=x.device) 
+  # Or use:
+  bound = x.new_tensor(...)
+  ```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZZpEdN7rgALE9DeRDv7-8oCY47I5M1qJpL9CebpMId5Rw7LaIy_F1ilrnub-mdHaDnBuIfuGtMXnx6rg19KCIowBhFMfloZOVvjzoH4TwehhdZCe1pKZ5MuMnaOMmYvnbP_CFVwzSiRY=)
+[2] [pytorch.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9VzyuMSRUwITaBl0EbIPuXnptMtrY0z2JY-g6BzD3_IJTFKPMQSA4L6QeSxaLFFsJy-ky8yM0ERfpD2ivzPfeA-eMy_zcaYQJdO44eoCsKTnhVqbUjmdtPLp9YuxWFXsw0Bj8IvAQ2k_YWrepq9d55c92ZaHpvUfxp7mg4hOqf2ao6M2TMn4YXxVDA0EDDI3pnQ6fyLNLdi5oyJSd4gfRXmR7mh0IGEqqhRsUHUKTXbcSSjeNfx51XAax320ctrsse6BgSV7IP-o=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGI06_XYhp3f_8DBL96ATid4nKGGeKuwlLO3QJ8gwHNnQJikB76BkzaExjCBOUCb1EyyENbkl6BjI4Ur5Fmav3giU7HPx3z8P3dHLPWGMtWJp61IziW8bwn1iHL1Mx2_VopQNF2xQ=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZZpEdN7rgALE9DeRDv7-8oCY47I5M1qJpL9CebpMId5Rw7LaIy_F1ilrnub-mdHaDnBuIfuGtMXnx6rg19KCIowBhFMfloZOVvjzoH4TwehhdZCe1pKZ5MuMnaOMmYvnbP_CFVwzSiRY=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

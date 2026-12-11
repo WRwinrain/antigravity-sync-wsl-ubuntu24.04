@@ -1,0 +1,33 @@
+The search for ""UniDepthV2" "Metric3D v2" "PatchRefiner V2" "NDDepth" arXiv paper authors year" returned the following summary:
+Here are the details (arXiv paper titles, authors, and initial arXiv release years) for each of the requested models:
+
+### 1. UniDepthV2
+* **Paper Title:** *UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*[1]
+* **Authors:** Luigi Piccinelli, Christos Sakaridis, Yung-Hsu Yang, Mattia Segu, Siyuan Li, Wim Abbeloos, Luc Van Gool[1]
+* **Year:** 2025 (arXiv preprint released in February 2025)[1]
+
+### 2. Metric3D v2
+* **Paper Title:** *Metric3Dv2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation*[2]
+* **Authors:** Mu Hu, Wei Yin, Chi Zhang, Zhipeng Cai, Xiaoxiao Long, Kaixuan Wang, Hao Chen, Gang Yu, Chunhua Shen, Shaojie Shen[2]
+* **Year:** 2024 (arXiv preprint released in March 2024)[2]
+
+### 3. PatchRefiner V2
+* **Paper Title:** *PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation*[3]
+* **Authors:** Zhenyu Li, Wenqing Cui, Shariq Farooq Bhat, Peter Wonka[3][4]
+* **Year:** 2025 (arXiv preprint released in January 2025)[3]
+
+### 4. NDDepth
+* **Paper Title:** *NDDepth: Normal-Distance Assisted Monocular Depth Estimation* (extended later as *NDDepth: Normal-Distance Assisted Monocular Depth Estimation and Completion*)[5][6]
+* **Authors:** Shuwei Shao, Zhongcai Pei, Weihai Chen, Xingming Wu, Zhengguo Li *(Note: Peter CY Chen is also co-author on the journal extension)*[7]
+* **Year:** 2023 (arXiv preprint released in September 2023; accepted at ICCV 2023)[5]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSwLzNPXVQRzqDgMlFJ0BRZlrnhBSbvSme-k_uq8cY7zCAJi7Q0sVAQb0LWX1hlp0F7M3IdedtrqN4V9ZvFhYdhfsXt34m27B5EbH29Lm7LlKHYTPeFA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzavnh-Z8VJS7WfOsQl3LASpRpw9DnA_MZf7yUkeEivT4vyowgy-P2sAwyCo7ef2mBEQJ-1wsY71U8tDTRc-zduwuYazlADtagEHEUG9hGRsOyF-SZtQ==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqEkem9xhETe0quHNkCFHU2VzU3w39_PqzDLII9C8n_F4krTuskSqbSCZT118La-vmEcsR2Lc8FaDtH3YhvQtiASKfFIxGWVRB7A73JRHe-URHFfAqaA==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2fC4v-Uqux_h8qc59M10UjuTskMuMLzHdebEi7SlTN_B58dePwDhrmTWeT30uWcMr9qFkLAZ9KKq8vswVC5107jdPWPsbnVSRvbE5YK_OhzSod4kCRk4MoTPzqt3wdQ==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5_xmf_PW8-YdRuM_ryuxrmKOUUf_fCVwxCrmwqhls10iZ3hTZFyxpbOANn_RzRRe2cQ48VBJzNGmMPy6BmEQdpMLwXbgs6QqEcEMqfAQ9EajZYf668Q==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBLG2WydBcVNPrOucXwkK5Yswrb1pDgO_JH228moeg4cvxEjKYbv1Aac-PjVybbKezvj8CCmFEJVuThi_JXyCxgn_JuaKfrEC4u5SO6CRBhqd7s4C7g==)
+[7] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkxh7titgwEg8JcJmAC5d_b4o0vOIOp_xnv_SMQB-TRIxunB9fqqz0QlrucJLktBeQjE_58pB7jLHxQZfW5CMXP_di5lBwMcVm0rw-yC4srGFpCmdrz46WmZ-r)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

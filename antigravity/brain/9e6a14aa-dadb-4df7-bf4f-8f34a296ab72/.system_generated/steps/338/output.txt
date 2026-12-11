@@ -1,0 +1,14 @@
+The search for ""2502.20110" "Table III" "Table V" "Comparison on NYU validation set"" returned the following summary:
+These search terms refer to the research paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110)[1][2]. 
+
+In this paper:
+* **Table III** displays the quantitative results and comparisons of models evaluated/fine-tuned on the **NYU validation set** (alongside KITTI)[3].
+* **Table V** breaks down the **architectural ablation studies** analyzing the impact of modifying or removing components from the original UniDepth network design (such as camera encodings, attention layers, and multi-resolution blocks)[4].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRZF-jZi6orIkj1e_7cDz-XpLEpPZ0PuoWhWpbf7GYA-mPXVCJD0VyJ40o5g1oCS18c9fxh929UX-pIHounoRozeD2k86K62eIWpllywPiAHZrXQ7oM7RCgA==)
+[2] [mpg.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmZblk30h6tT38KP8FuUn3CSbMS6RXPKQ-bUwyLq8MhyZF5axnehQkAX0Y9r44bN53qaH0bWLJNbBZJQG6teoTrLoIJx83C6xlVEN_g7_VviL8LwqMikDktYXlJV4=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJMsqySgAwv76AbMJvevqNMU3fxSNABv9T-7n1TzmlHTmMFhZRifiUrpa5IIqVwjnUaJfOcdkiuQUAGF7SuAOzbNZd2i7oDw7imoTrAeVhittP8JpjSQ==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXiCzETYtzVeEDGQlpc3ncaBOmlCba1G5seLh5PYyFGB4kw34hKD__fDtj06SgHcDHorOQbGyQI8GYTljz1K1yvXqOp5NYEl5NDBi0ZKXTzDgPkuGB_4ggMQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

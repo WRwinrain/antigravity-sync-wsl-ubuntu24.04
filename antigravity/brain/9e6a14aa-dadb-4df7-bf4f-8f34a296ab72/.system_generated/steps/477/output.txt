@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 25
+    print(f"Embedded {m}: {im.size}, mode={im.mode}, dpi={im.info.get(\"dpi\")}")
+                                                                       ^
+SyntaxError: unexpected character after line continuation character

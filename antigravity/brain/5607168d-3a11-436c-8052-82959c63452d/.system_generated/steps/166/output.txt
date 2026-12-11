@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+SUCCESS: Updated /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v7.docx
+Total Word native oMath equations: 31
+Abbr table (tbl[1]) rows & cols: 16 2
+  약어 / 기호 | 원어 (한글명)
+  AbsRel | Absolute Relative Error (절대 상대 깊이 오차)
+  MAPE | Mean Absolute Percentage Error (평균 절대 백분율 오차)
+  ToF | Time of Flight (광비행시간 거리 센서)

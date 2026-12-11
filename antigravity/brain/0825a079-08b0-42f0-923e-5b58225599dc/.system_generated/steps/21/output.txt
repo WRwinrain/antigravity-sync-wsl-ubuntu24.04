@@ -1,0 +1,198 @@
+Command exited with code 0.
+
+Command output:
+{
+  "run_timestamp": "20261102_131539",
+  "run_output_dir": "results/20261102_131539_default",
+  "scenario_name": "default",
+  "num_devices": 15,
+  "f_edge_ghz": 50.0,
+  "f_local_ghz": 2.0,
+  "bandwidth_gbps": 1.0,
+  "prop_delay_ms": 0.05,
+  "traffic_mix_ratios": [
+    0.2,
+    0.5,
+    0.3
+  ],
+  "type1_payload_range_kb": [
+    10.0,
+    50.0
+  ],
+  "type1_cycles_per_kb": 0.1,
+  "type1_deadline_ms": 2.0,
+  "type1_priority_weight": 300.0,
+  "type1_arrival_range_ms": [
+    0.0,
+    1.0
+  ],
+  "type2_payload_range_kb": [
+    500.0,
+    1500.0
+  ],
+  "type2_cycles_per_kb": 0.25,
+  "type2_deadline_range_ms": [
+    10.0,
+    20.0
+  ],
+  "type2_priority_weight": 200.0,
+  "type2_arrival_range_ms": [
+    0.0,
+    6.0
+  ],
+  "type3_payload_range_kb": [
+    50.0,
+    200.0
+  ],
+  "type3_cycles_per_kb": 0.05,
+  "type3_deadline_range_ms": [
+    50.0,
+    100.0
+  ],
+  "type3_priority_weight": 100.0,
+  "type3_arrival_range_ms": [
+    0.0,
+    8.0
+  ],
+  "t_cycle_ms": 10.0,
+  "num_slots": 10,
+  "slot_duration_ms": 1.0,
+  "protected_slots": [
+    0,
+    1
+  ],
+  "shared_slots": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "guard_slot": 9,
+  "p_tx_watt": 1.5,
+  "p_sleep_watt": 0.05,
+  "p_idle_watt": 0.6,
+  "kappa": 0.125,
+  "p_edge_idle_watt": 150.0,
+  "p_edge_max_watt": 400.0,
+  "alpha_energy": 5.0,
+  "reward_scale": 0.01,
+  "max_steps_per_episode": 40,
+  "buffer_capacity": 15000,
+  "batch_size": 64,
+  "gamma": 0.98,
+  "lr": 0.0005,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay": 0.992,
+  "target_update_freq": 10,
+  "num_episodes": 200,
+  "num_eval_episodes": 30,
+  "seed": 42,
+  "output_root": "results"
+}---
+scenario,method,short_label,reward,overall_latency_ms,mean_latency_ms,latency_jitter_ms,deadline_miss_rate,miss_rate_type1,miss_rate_type2,miss_rate_type3,mean_tau_local_ms,mean_gcl_wait_ms,mean_tx_delay_ms,mean_tau_edge_ms,edge_cpu_util_pct,edge_total_energy_j,edge_idle_energy_j,edge_dyn_energy_j,edge_energy_usage_pct,edge_efficiency_mcycles_per_j,jains_fairness,total_energy_j,dev_e_local_j,dev_e_tx_j,dev_e_wait_j,device_energy_usage_pct,eee_power_saving_pct,tsn_compliance_rate,slot_collision_rate,slot_2_util_pct,slot_3_util_pct,slot_4_util_pct,slot_5_util_pct,slot_6_util_pct,slot_7_util_pct,slot_8_util_pct
+default,Local-Only,Local-Only,-46062.780157,67.600182,67.600182,65.829994,58.283333,24.75,100.0,0.0,67.600182,0.0,0.0,0.0,0.0,1.5,1.5,0.0,37.5,0.0,1.0,1.104003,1.014003,0.0,0.09,99.999998,1e-06,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+default,Decoupled (Best-Effort),Decoupled,-11972.821465,43.394836,43.394836,26.907666,74.622222,24.75,100.0,61.270833,0.30068,0.243993,0.004854,42.805309,100.0,4.0,1.5,2.5,100.0,504.74627,0.999548,0.094576,0.00451,0.000109,0.089956,8.640816,1e-06,100.0,31.180556,3.6127,1.1404,1.2035,1.2182,0.0555,0.0501,0.0
+default,Static Slicing,Static Slicing,-19738.691251,35.317949,35.317949,31.461271,69.927778,82.972222,100.0,0.0,33.800091,4.005387,0.002447,20.280055,100.0,4.0,1.5,2.5,100.0,253.500684,0.411768,0.597034,0.507001,5.5e-05,0.089978,54.114447,1e-06,100.0,53.333333,0.494,0.448,0.437,0.8574,0.4761,0.4806,0.4778
+default,D3QN-MPCOS (Proposed),D3QN-MPCOS,-9131.086289,21.458783,21.458783,17.95577,58.283333,24.75,100.0,0.0,10.423654,1.92492,0.003821,18.296489,100.0,4.0,1.5,2.5,100.0,428.823961,0.999252,0.215935,0.156355,8.6e-05,0.059494,19.713345,33.869579,100.0,56.177083,0.0,1.7065,3.0894,0.3439,0.2833,0.1016,0.2065
+===
+{
+  "run_timestamp": "20261102_131904",
+  "run_output_dir": "results/20261102_131904_default",
+  "scenario_name": "default",
+  "num_devices": 15,
+  "f_edge_ghz": 50.0,
+  "f_local_ghz": 2.0,
+  "bandwidth_gbps": 1.0,
+  "prop_delay_ms": 0.05,
+  "traffic_mix_ratios": [
+    0.2,
+    0.5,
+    0.3
+  ],
+  "type1_payload_range_kb": [
+    10.0,
+    50.0
+  ],
+  "type1_cycles_per_kb": 0.1,
+  "type1_deadline_ms": 2.0,
+  "type1_priority_weight": 300.0,
+  "type1_arrival_range_ms": [
+    0.0,
+    1.0
+  ],
+  "type2_payload_range_kb": [
+    500.0,
+    1500.0
+  ],
+  "type2_cycles_per_kb": 0.25,
+  "type2_deadline_range_ms": [
+    10.0,
+    20.0
+  ],
+  "type2_priority_weight": 200.0,
+  "type2_arrival_range_ms": [
+    0.0,
+    6.0
+  ],
+  "type3_payload_range_kb": [
+    50.0,
+    200.0
+  ],
+  "type3_cycles_per_kb": 0.05,
+  "type3_deadline_range_ms": [
+    50.0,
+    100.0
+  ],
+  "type3_priority_weight": 100.0,
+  "type3_arrival_range_ms": [
+    0.0,
+    8.0
+  ],
+  "t_cycle_ms": 10.0,
+  "num_slots": 10,
+  "slot_duration_ms": 1.0,
+  "protected_slots": [
+    0,
+    1
+  ],
+  "shared_slots": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "guard_slot": 9,
+  "p_tx_watt": 1.5,
+  "p_sleep_watt": 0.05,
+  "p_idle_watt": 0.6,
+  "kappa": 0.125,
+  "p_edge_idle_watt": 150.0,
+  "p_edge_max_watt": 400.0,
+  "alpha_energy": 5.0,
+  "reward_scale": 0.01,
+  "max_steps_per_episode": 40,
+  "buffer_capacity": 15000,
+  "batch_size": 64,
+  "gamma": 0.98,
+  "lr": 0.0005,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay": 0.992,
+  "target_update_freq": 10,
+  "num_episodes": 400,
+  "num_eval_episodes": 30,
+  "seed": 42,
+  "output_root": "results"
+}---
+scenario,method,short_label,reward,overall_latency_ms,mean_latency_ms,latency_jitter_ms,deadline_miss_rate,miss_rate_type1,miss_rate_type2,miss_rate_type3,mean_tau_local_ms,mean_gcl_wait_ms,mean_tx_delay_ms,mean_tau_edge_ms,edge_cpu_util_pct,edge_total_energy_j,edge_idle_energy_j,edge_dyn_energy_j,edge_energy_usage_pct,edge_efficiency_mcycles_per_j,jains_fairness,total_energy_j,dev_e_local_j,dev_e_tx_j,dev_e_wait_j,device_energy_usage_pct,eee_power_saving_pct,tsn_compliance_rate,slot_collision_rate,slot_2_util_pct,slot_3_util_pct,slot_4_util_pct,slot_5_util_pct,slot_6_util_pct,slot_7_util_pct,slot_8_util_pct
+default,Local-Only,Local-Only,-46062.780157,67.600182,67.600182,65.829994,58.283333,24.75,100.0,0.0,67.600182,0.0,0.0,0.0,0.0,1.5,1.5,0.0,37.5,0.0,1.0,1.104003,1.014003,0.0,0.09,99.999998,1e-06,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+default,Decoupled (Best-Effort),Decoupled,-11972.821465,43.394836,43.394836,26.907666,74.622222,24.75,100.0,61.270833,0.30068,0.243993,0.004854,42.805309,100.0,4.0,1.5,2.5,100.0,504.74627,0.999548,0.094576,0.00451,0.000109,0.089956,8.640816,1e-06,100.0,31.180556,3.6127,1.1404,1.2035,1.2182,0.0555,0.0501,0.0
+default,Static Slicing,Static Slicing,-19738.691251,35.317949,35.317949,31.461271,69.927778,82.972222,100.0,0.0,33.800091,4.005387,0.002447,20.280055,100.0,4.0,1.5,2.5,100.0,253.500684,0.411768,0.597034,0.507001,5.5e-05,0.089978,54.114447,1e-06,100.0,53.333333,0.494,0.448,0.437,0.8574,0.4761,0.4806,0.4778
+default,D3QN-MPCOS (Proposed),D3QN-MPCOS,-8333.297663,20.462041,20.462041,16.908007,58.283333,24.75,100.0,0.0,10.599895,0.987381,0.00381,18.240092,100.0,4.0,1.5,2.5,100.0,427.502154,0.999257,0.243249,0.158998,8.6e-05,0.084165,22.280042,6.447599,100.0,72.677083,0.0,0.0071,3.232,0.1234,2.3364,0.0,0.0155

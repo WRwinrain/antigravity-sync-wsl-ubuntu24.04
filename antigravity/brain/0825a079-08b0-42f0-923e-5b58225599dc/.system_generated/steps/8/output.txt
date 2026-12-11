@@ -1,0 +1,100 @@
+Command exited with code 0.
+
+Command output:
+합계 16
+drwxr-xr-x 4 winrain winrain 4096 11월  2 14:19 .
+drwxr-xr-x 4 winrain winrain 4096 11월  2 14:19 ..
+drwxr-xr-x 2 winrain winrain 4096 11월  2 14:25 evaluation
+drwxr-xr-x 2 winrain winrain 4096 11월  2 14:25 training
+{
+  "run_timestamp": "20261102_141901",
+  "run_output_dir": "results/20261102_141901_default",
+  "scenario_name": "default",
+  "num_devices": 30,
+  "f_edge_ghz": 50.0,
+  "f_local_ghz": 2.0,
+  "bandwidth_gbps": 1.0,
+  "prop_delay_ms": 0.05,
+  "traffic_mix_ratios": [
+    0.2,
+    0.5,
+    0.3
+  ],
+  "type1_payload_range_kb": [
+    10.0,
+    50.0
+  ],
+  "type1_cycles_per_kb": 0.1,
+  "type1_deadline_ms": 2.0,
+  "type1_priority_weight": 300.0,
+  "type1_arrival_range_ms": [
+    0.0,
+    1.0
+  ],
+  "type2_payload_range_kb": [
+    500.0,
+    1500.0
+  ],
+  "type2_cycles_per_kb": 0.25,
+  "type2_deadline_range_ms": [
+    10.0,
+    20.0
+  ],
+  "type2_priority_weight": 200.0,
+  "type2_arrival_range_ms": [
+    0.0,
+    6.0
+  ],
+  "type3_payload_range_kb": [
+    50.0,
+    200.0
+  ],
+  "type3_cycles_per_kb": 0.05,
+  "type3_deadline_range_ms": [
+    50.0,
+    100.0
+  ],
+  "type3_priority_weight": 100.0,
+  "type3_arrival_range_ms": [
+    0.0,
+    8.0
+  ],
+  "t_cycle_ms": 10.0,
+  "num_slots": 10,
+  "slot_duration_ms": 1.0,
+  "protected_slots": [
+    0,
+    1
+  ],
+  "shared_slots": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "guard_slot": 9,
+  "p_tx_watt": 1.5,
+  "p_sleep_watt": 0.05,
+  "p_idle_watt": 0.6,
+  "kappa": 0.125,
+  "p_edge_idle_watt": 150.0,
+  "p_edge_max_watt": 400.0,
+  "alpha_energy": 5.0,
+  "reward_scale": 0.01,
+  "max_steps_per_episode": 40,
+  "buffer_capacity": 15000,
+  "batch_size": 64,
+  "gamma": 0.98,
+  "lr": 0.0005,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay": 0.992,
+  "target_update_freq": 10,
+  "num_episodes": 1000,
+  "num_eval_episodes": 30,
+  "seed": 42,
+  "output_root": "results"
+}

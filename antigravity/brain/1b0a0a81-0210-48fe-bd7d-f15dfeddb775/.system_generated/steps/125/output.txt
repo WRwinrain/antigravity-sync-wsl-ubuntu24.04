@@ -1,0 +1,205 @@
+Created At: 2026-12-03T15:51:55+09:00
+Completed At: 2026-12-03T15:51:58+09:00
+Command exited with code 0.
+
+Command output:
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 01_1DToF_sample | Image: 001. Image_20260828160535698
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 001. Image_20260828160535698.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_1d (grid=1x1, FoV=27.0x27.0 deg)
+  - Extrinsics    : t=[0.00, -11.87, -22.83] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 1/1 (In-Bounds: 1/1)
+  - ToF Depth (m) : min=1.474, median=1.474, max=1.474
+  - DA3 Time      : 7.22 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    |  1 |    1.2181 |    +0.0000 |         0.00 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   16.50 |    17.89 |    +1.39 |   8.45% |  1.430/1.379  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/002. Image_20260828160644358/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 01_1DToF_sample | Image: 002. Image_20260828160644358
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 002. Image_20260828160644358.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_1d (grid=1x1, FoV=27.0x27.0 deg)
+  - Extrinsics    : t=[0.00, -11.87, -22.83] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 1/1 (In-Bounds: 1/1)
+  - ToF Depth (m) : min=1.446, median=1.446, max=1.446
+  - DA3 Time      : 5.67 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    |  1 |    1.5430 |    +0.0000 |         0.00 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   22.00 |    23.72 |    +1.72 |   7.80% |  1.421/1.432  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/003. Image_20260828160813612/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 01_1DToF_sample | Image: 003. Image_20260828160813612
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 003. Image_20260828160813612.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_1d (grid=1x1, FoV=27.0x27.0 deg)
+  - Extrinsics    : t=[0.00, -11.87, -22.83] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 1/1 (In-Bounds: 1/1)
+  - ToF Depth (m) : min=1.481, median=1.481, max=1.481
+  - DA3 Time      : 4.42 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    |  1 |    1.6872 |    +0.0000 |         0.00 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   12.40 |    13.90 |    +1.50 |  12.11% |  1.479/1.432  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/004. Image_20260828160925872/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 01_1DToF_sample | Image: 004. Image_20260828160925872
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 004. Image_20260828160925872.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_1d (grid=1x1, FoV=27.0x27.0 deg)
+  - Extrinsics    : t=[0.00, -11.87, -22.83] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 1/1 (In-Bounds: 1/1)
+  - ToF Depth (m) : min=1.468, median=1.468, max=1.468
+  - DA3 Time      : 4.31 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    |  1 |    1.0848 |    +0.0000 |         0.00 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   16.50 |    19.88 |    +3.38 |  20.46% |  1.635/1.600  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 02_8x8ToF_sample | Image: 001. Image_20261202192350860
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 001. Image_20261202192350860.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_zone (grid=8x8, FoV=45.0x45.0 deg)
+  - Extrinsics    : t=[0.00, -37.53, -22.50] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 62/64 (In-Bounds: 35/64)
+  - ToF Depth (m) : min=0.993, median=1.502, max=1.545
+  - DA3 Time      : 4.26 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    | 35 |    1.2020 |    +0.0000 |        19.09 | 
+  abs_affine     | abs    | 35 |    0.0773 |    +1.4059 |        13.93 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   16.50 |    18.32 |    +1.82 |  11.01% |  1.476/1.487  | FAIL
+  abs_affine     | target_1  |   16.50 |    18.50 |    +2.00 |  12.11% |  1.501/1.502  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/002. Image_20261202192414753/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 02_8x8ToF_sample | Image: 002. Image_20261202192414753
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 002. Image_20261202192414753.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_zone (grid=8x8, FoV=45.0x45.0 deg)
+  - Extrinsics    : t=[0.00, -37.53, -22.50] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 62/64 (In-Bounds: 36/64)
+  - ToF Depth (m) : min=1.440, median=1.511, max=1.557
+  - DA3 Time      : 3.91 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    | 36 |    1.8551 |    +0.0000 |        22.11 | 
+  abs_affine     | abs    | 36 |    1.8551 |    +0.0000 |        22.11 | non_positive_scale->scale_fallback
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   12.40 |    13.57 |    +1.17 |   9.47% |  1.504/1.479  | FAIL
+  abs_affine     | target_1  |   12.40 |    13.57 |    +1.17 |   9.47% |  1.504/1.479  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/003. Image_20261202192438496/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 02_8x8ToF_sample | Image: 003. Image_20261202192438496
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 003. Image_20261202192438496.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_zone (grid=8x8, FoV=45.0x45.0 deg)
+  - Extrinsics    : t=[0.00, -37.53, -22.50] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 62/64 (In-Bounds: 35/64)
+  - ToF Depth (m) : min=0.991, median=1.508, max=1.548
+  - DA3 Time      : 4.08 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    | 35 |    1.8457 |    +0.0000 |        22.26 | 
+  abs_affine     | abs    | 35 |    0.0093 |    +1.4949 |         9.56 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   19.00 |    22.53 |    +3.53 |  18.59% |  1.496/1.376  | FAIL
+  abs_affine     | target_1  |   19.00 |    21.22 |    +2.22 |  11.66% |  1.502/1.502  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/004. Image_20261202192522257/result_report.txt ===
+========================================================================
+ 보정방식 추정 (DA3 절대 거리 기반 + ToF)
+ Model: DA3 (da3nested-giant-large) | Scenario: 02_8x8ToF_sample | Image: 004. Image_20261202192522257
+========================================================================
+
+[1. Input & Sensor Info]
+  - Image         : 004. Image_20261202192522257.bmp (2448 x 2048)
+  - Camera K      : effective_camera_intrinsics (fx=3546.93, fy=3548.96, cx=1236.09, cy=1058.94)
+  - Sensor Type   : tof_zone (grid=8x8, FoV=45.0x45.0 deg)
+  - Extrinsics    : t=[0.00, -37.53, -22.50] mm, r=(0.0, 0.0, 0.0) deg
+  - Valid Zones   : 60/64 (In-Bounds: 33/64)
+  - ToF Depth (m) : min=1.250, median=1.500, max=1.572
+  - DA3 Time      : 3.86 s
+
+[2. Calibration Parameters & ToF Fit Accuracy]
+  Method         | Source |  N |  Scale(s) | Shift(t,m) | ToF RMSE(cm) | Note
+  ----------------------------------------------------------------------------
+  abs_scale      | abs    | 33 |    1.0334 |    +0.0000 |        17.33 | 
+  abs_affine     | abs    | 33 |    0.1893 |    +1.2125 |         6.30 | 
+
+[3. Target Absolute Distance Evaluation (Goal: < 5.0%)]
+  Method         | Target    |  GT(cm) |  Est(cm) |  Err(cm) |  Err(%) |      Z1/Z2(m) | Pass
+  --------------------------------------------------------------------------------------
+  abs_scale      | target_1  |   16.50 |    18.84 |    +2.34 |  14.19% |  1.530/1.515  | FAIL
+  abs_affine     | target_1  |   16.50 |    18.52 |    +2.02 |  12.24% |  1.493/1.490  | FAIL

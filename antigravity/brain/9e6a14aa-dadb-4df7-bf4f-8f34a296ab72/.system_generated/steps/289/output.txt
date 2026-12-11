@@ -1,0 +1,27 @@
+The search for "Exact author list and publisher of Hartley Zisserman Multiple View Geometry 2nd edition 2004 AND exact author lists of UniDepthV2 2502.20110, Metric3D v2 2404.15506, ZoeDepth 2302.12288, Depth Anything V2 2406.09414" returned the following summary:
+Here are the exact author lists and publishers for the requested book and papers:
+
+*   **Multiple View Geometry in Computer Vision (2nd Edition, 2004)**[1]
+    *   **Author List:** Richard Hartley and Andrew Zisserman[1]
+    *   **Publisher:** Cambridge University Press[1]
+
+*   **UniDepthV2 (arXiv:2502.20110)**[2]
+    *   **Author List:** Luigi Piccinelli, Christos Sakaridis, Yung-Hsu Yang, Mattia Segu, Siyuan Li, Wim Abbeloos, and Luc Van Gool[2]
+
+*   **Metric3D v2 (arXiv:2404.15506)**[3]
+    *   **Author List:** Mu Hu, Wei Yin, Chi Zhang, Zhipeng Cai, Xiaoxiao Long, Kaixuan Wang, Hao Chen, Gang Yu, Chunhua Shen, and Shaojie Shen[3]
+
+*   **ZoeDepth (arXiv:2302.12288)**[4]
+    *   **Author List:** Shariq Farooq Bhat, Reiner Birkl, Diana Wofk, Peter Wonka, and Matthias Müller[4]
+
+*   **Depth Anything V2 (arXiv:2406.09414)**[5]
+    *   **Author List:** Lihe Yang, Bingyi Kang, Zilong Huang, Zhen Zhao, Xiaogang Xu, Jiashi Feng, and Hengshuang Zhao[5]
+
+Sources:
+[1] [abebooks.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoxKapdDks2v8nX_CwqEEio0nyVq6h9V58Ru71DVNeohnbKC58A3wmJe-fExM_fi985A9UJ0qSHzIWKYqX2ok1mUDS_GQThmwVYqnkMPv10dp2hQ5jfYYnc31G7WMMsZNBuaplESpR7sxY-59c0BcZ9OZ-KIzjJbp5Hpb5cmwAacMWo_NcKh_bRQjkkg==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLXQKbB22CvnUYc5p7ADUov836aWZw6gM2WhdCHHA1AIl9H0QN5LGtKJZinz2setU-0WHO711qpDkXLLMyjH0xpqWmrDYv7ZCbsCa5wZ-tha5uBgIbOw==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE-NDrkYmgWHS9HhGDsQI26jAIS9nB-0Y14rhhS0znOIaR_4a0fVUZL8UmSXDLjg5P68rhV4O-DrH0elupZ-2j_UBag9bprZwdLzQoNxnS73c581k0wQ==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfRt4wlF7-HB4eEvndxpAIniNkqcFn8zkN2je6UjK6r0oHtjEZpjuyfUm0FpPYEDSg67RQYoKKsxI-TS5d6salV-6iJA6brDyN-w-qCEtQu6I4IDropg==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg80uxqhNtRzSMEjYLPl19Oye9dgeVInF57s9jFSRh99UZf_2OBFTrUVXYxKWgYp49Hu17mRMQAu1kY4Tg3PJIWbaAIxyhxAxUmSyeW--iMWH80c9x2syo90znachtHrxmaWYSsSxNgA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

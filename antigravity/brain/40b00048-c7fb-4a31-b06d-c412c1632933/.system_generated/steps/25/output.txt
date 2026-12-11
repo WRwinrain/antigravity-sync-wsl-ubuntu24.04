@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+MATH at body[84]: • 실제 계산 수식: Pi=xi+0.5-cxZifxyi+0.5-cyZifyZi, i=1,2 추정 길이 Lest=P1-P22
+MATH at body[85]: • 역산 관계: 카메라와 물체가 정면으로 평행하게 놓인 조건Z1≈ Z2= Z에서 LestLgt≈ZestZgt성립 → Zest≈Zgt×LestLg
+MATH at body[86]: • 직접 판단 한계: 비수평 각도Z1≠Z2 및 모서리 배경 번짐(Edge Bleeding) 시 ΔZ 오차 혼입으로 실제 거리 오차와 차이가 발생
+MATH at body[88]: 기호명칭단위설명P1, P2역투영 3D 좌표m카메라를 원점으로 했을 때 물체 양 끝점의 실제 3차원 공간 위치 [X, Y, Z](xi, yi)이미
+MATH at body[171]: ◦ 1) 3D→2D 좌표 정합 및 ROI 추출 (Pcam = R · Ptof + t): 유효 상태·거리(0.04~4.0m) 필터링 후, 카메라와
+MATH at body[172]: ◦ 2) 1D ToF 단일 배율 보정 (s = Ztofdmono,  Dcal = s · Dmono): 측정점이 1개이므로 센서가 잰 실제 거리와
+MATH at body[173]: ◦ 3) 8×8 Zone ToF 다중 지점 보정 (Dcal = s · Dmono + t): 카메라 화각 내 유효 존(약 33~36존)을 활용해 
+MATH at body[175]: 기호명칭단위설명Ptof, Pcam센서 / 카메라 3D 좌표mToF 센서 기준 3D 위치를 카메라 기준 3D 위치로 변환한 좌표R, t외부 파라미
+DRAWING at body[211]
+sectPr: <w:sectPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/draw

@@ -1,0 +1,33 @@
+Created At: 2026-11-24T19:40:38+09:00
+Completed At: 2026-11-24T19:40:42+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/1.main_unidepth.py:8:RUN_SINGLE_SCENARIO = False
+/home/winrain/projects/MonoDistVision/1.main_unidepth.py:9:TARGET_SCENARIO_NAME = "CamA_D0.3_sg"
+/home/winrain/projects/MonoDistVision/1.main_unidepth.py:41:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/1.main_unidepth.py:42:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/2.main_metric3d.py:8:RUN_SINGLE_SCENARIO = False
+/home/winrain/projects/MonoDistVision/2.main_metric3d.py:9:TARGET_SCENARIO_NAME = "CamA_D1.5_mt"
+/home/winrain/projects/MonoDistVision/2.main_metric3d.py:31:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/2.main_metric3d.py:32:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:8:RUN_SINGLE_SCENARIO = False
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:9:TARGET_SCENARIO_NAME = "T1_sample"
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:31:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:32:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/4.main_depth_anything.py:8:RUN_SINGLE_SCENARIO = False
+/home/winrain/projects/MonoDistVision/4.main_depth_anything.py:9:TARGET_SCENARIO_NAME = "CamA_D1.5_mt"
+/home/winrain/projects/MonoDistVision/4.main_depth_anything.py:45:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/4.main_depth_anything.py:46:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/5.main_nddepth.py:8:RUN_SINGLE_SCENARIO = False  # True: 단일 시나리오만 실행, False: 모든 시나리오 순차 실행
+/home/winrain/projects/MonoDistVision/5.main_nddepth.py:9:TARGET_SCENARIO_NAME = "CamA_D0.3_sg"
+/home/winrain/projects/MonoDistVision/5.main_nddepth.py:39:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/5.main_nddepth.py:40:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/6.main_patchrefinerv2.py:9:RUN_SINGLE_SCENARIO = True  # True: 단일 시나리오만 실행, False: 모든 시나리오 순차 실행
+/home/winrain/projects/MonoDistVision/6.main_patchrefinerv2.py:10:TARGET_SCENARIO_NAME = "CamA_D0.3_sg"
+/home/winrain/projects/MonoDistVision/6.main_patchrefinerv2.py:102:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/6.main_patchrefinerv2.py:103:        target_scenario_name=TARGET_SCENARIO_NAME,
+/home/winrain/projects/MonoDistVision/7.main_metadepth.py:8:RUN_SINGLE_SCENARIO = True  # True: 단일 시나리오만 실행, False: 모든 시나리오 순차 실행
+/home/winrain/projects/MonoDistVision/7.main_metadepth.py:9:TARGET_SCENARIO_NAME = "CamA_D0.3_sg"
+/home/winrain/projects/MonoDistVision/7.main_metadepth.py:31:        run_single_scenario=RUN_SINGLE_SCENARIO,
+/home/winrain/projects/MonoDistVision/7.main_metadepth.py:32:        target_scenario_name=TARGET_SCENARIO_NAME,

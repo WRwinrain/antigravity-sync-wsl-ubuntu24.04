@@ -1,0 +1,53 @@
+Created At: 2026-12-02T15:13:37+09:00
+Completed At: 2026-12-02T15:13:43+09:00
+Command exited with code 0.
+
+Command output:
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-k2xyo8q7 because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[PASS] test_folder_tags
+[Skip] t2: 'MetricOnly' 모델은 상대 깊이(Relative Depth) 추론을 지원하지 않습니다. depth_mode='metric' 로 설정해주세요.
+[Skip] t3: 'MetricOnly' 모델은 카메라 파라미터(K) 자체 추정을 지원하지 않습니다. est_K=False 로 설정해주세요.
+[Skip] v2_rel_bad: 'dav2-large' 모델은 상대 깊이(Relative Depth) 전용 모델입니다. depth_mode='relative' 로 설정해주세요.
+[Skip] v2_met_bad: 'dav2-metric-indoor-small' 모델은 절대 깊이(Metric Depth) 전용 모델입니다. depth_mode='metric' 로 설정해주세요.
+[Skip] v3_mono_k_bad: 'da3mono-large' 모델은 카메라 파라미터(K) 자체 추정을 지원하지 않습니다. est_K=False 로 설정해주세요.
+[Skip] v3_rel_pts_bad: 'da3-large' 모델은 자체 3D 포인트 클라우드(points) 출력을 지원하지 않습니다. est_pts=False 로 설정해주세요.
+[Skip] m3d_rel_k_bad: 'Metric3DEstimator' 모델은 카메라 파라미터(K) 자체 추정을 지원하지 않습니다. est_K=False 로 설정해주세요.
+[Skip] md_met_k_bad: 'hyden_mogev2_metric_point' 모델은 자체 추정 카메라 기하만 사용합니다. est_K=True 로 설정해주세요.
+[Skip] md_met_rel_bad: 'hyden_mogev2_metric_point' 모델은 절대 깊이(Metric Depth) 전용 모델입니다. depth_mode='metric' 로 설정해주세요.
+[Skip] md_rel_met_bad: 'hyden_da2_reldepth' 모델은 상대 깊이(Relative Depth) 전용 모델입니다. depth_mode='relative' 로 설정해주세요.
+[Skip] md_rel_k_bad: 'hyden_da2_reldepth' 모델은 카메라 파라미터(K) 자체 추정을 지원하지 않습니다. est_K=False 로 설정해주세요.
+[Skip] md_rel_pts_bad: 'hyden_da2_reldepth' 모델은 3D 포인트 클라우드(points) 직접 출력을 지원하지 않습니다. est_pts=False 로 설정해주세요.
+[PASS] test_validation
+[PASS] test_parse_save_options
+[Device] Using device: cpu
+
+######################################################################
+[Run Config] DummyM_m1 | Model: m1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, save=[depth:True, dist:True, K:True, npy:True])
+######################################################################
+
+ -> [Scenario] SC_TEST 진행 중...
+    └── [완료] 보고서 저장: result_SC_TEST_DummyM_m1_result.csv, summary_SC_TEST_DummyM_m1.txt (유효=1건, 대체픽셀=0건, 스킵=0건)
+
+######################################################################
+[Run Config] DummyR_r1_rel_K | Model: r1 (depth_mode=relative, est_K=True, est_pts=False, kernel_size=auto, save=[depth:True, dist:True, K:True, npy:True])
+######################################################################
+
+ -> [Scenario] SC_TEST 진행 중...
+    └── [완료] 상대 깊이 추론 완료 (처리=1장, 이미지 스킵=0건, 미터 거리 평가 스킵)
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [DummyM_m1] 시나리오: SC_TEST | kernel=3px (auto)
+   - 측정 건수: 유효=1건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0000m (0.00%) | 평균추론: 0.0001s (0.1ms, 약 13698.63 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+▶ [DummyR_r1_rel_K] 시나리오: SC_TEST [상대 깊이 추론 전용]
+   - 처리 이미지: 1장 (이미지 스킵=0건) | 거리 평가 스킵 | 평균추론: 0.0002s (0.2ms, 약 6600.57 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+[PASS] test_save_and_benchmark_e2e
+
+ALL VERIFICATION TESTS PASSED!

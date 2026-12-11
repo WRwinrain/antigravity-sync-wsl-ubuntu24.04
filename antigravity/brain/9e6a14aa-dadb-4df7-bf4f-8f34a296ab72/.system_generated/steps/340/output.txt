@@ -1,0 +1,15 @@
+The search for ""UniDepthV2" "6.8" "7.8" "SUN" "iBims" OR "2502.20110v1" "Table I" "Table V"" returned the following summary:
+The query references **UniDepthV2** (*"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"*, arXiv:2502.20110v1)[1][2], specifically pointing toward performance metrics or evaluation data (such as **Table I** or **Table V**[3], zero-shot evaluations on datasets like **SUN-RGBD** or **iBims**[4], and specific error or accuracy values like **6.8** and **7.8**[5]).
+
+In the context of the paper's zero-shot evaluation tables (e.g., Table I for indoor domains like SUN-RGBD and iBims-1):
+* **6.8** and **7.8** correspond to specific error metrics (such as absolute relative error or root mean squared error percentages) achieved by model variants (specifically **UniDepthV2-Large** with backbones like DINOv2-Large) on benchmark datasets[5].
+* **Table V** outlines ablation studies examining the core architectural and loss components (such as the edge-guided loss and pseudo-spherical output space representation)[3].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy-iIg0fpIKDPh2C12HXXdxTQSwPRTyn_1TmO6EQ8F6x_n82YAvCCeDVGxRMjPreSp0JHzVMriNvvdVgJrbvckQowd0tlArxPcZWJPBJnH35fghAt88A==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOoxxoC04ZTxgYZIc6CurYCjuxFenIkebvCbApjhPSKo0ivzBZWkHgQsBAyInqvLbm3vV9ayPZOjJ_bXKIX9VGyoBBLlmLPJXpYfd0NO5Mhcz6lqZCpOxEYg==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX-EfG8EX9WL83iX1Cb0StHygWuFbOT57NgYvxYHp4uJU0wzJiRQljYJAPZwBTMPz39dIOBMrkQ8rN9pJWBACndOkPra9sUXbH7Wfc81Sc_tFRaw-E1Q==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGbcp1L3gLRg84K1-glDtYdTiwhGuG9_r_5cTneExb-lfM0sPvC4dUNKgKXSHlbKvf1Ip2QUfUoMWDxlz1GXvHGC6I02BuzLlJKH3LKpKhN2h89nBG9yl70w==)
+[5] [ethz.ch](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNOvJHGZscsF1bau8108MN6ltIouPb37X0YiObyG-myYqAhdsriwjb8EtgvIV7MCHTfDAY9XpGeEt3HjSj3_Q1XuuOwkUIxzD3LD2biMfddW5u6EjYTcZVteGuoXjMaNILm-OJwDpu6CRzAKNcNqT_1yaHyqe2KAslaMYUIKsJWglIRBmVwNVhZEdbpvnbHX7EVGh0lZjFy_oRooovDqsMqEmyvJjNyf1RCME0mITSKVgp462McXZ5I549-TTWBJZKLnaSMdMcPwBvXCpfMAfvEVk-eZG0FJ5vwph8fGonlUPZYJHfeiIg7CfijfZNSlV5EWE=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

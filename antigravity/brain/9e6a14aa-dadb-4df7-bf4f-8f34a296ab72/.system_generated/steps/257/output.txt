@@ -1,0 +1,22 @@
+The search for ""2501.01121" "0.032" OR "3.2" UnrealStereo4K PatchRefiner V2" returned the following summary:
+This query references the research paper **"PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation"** (arXiv:2501.01121)[1], presented at ICLR[2]. 
+
+Specifically, the numbers and keywords map to **Table 1: Quantitative comparison on UnrealStereo4K**[3], which evaluates high-resolution metric depth estimation models on the **UnrealStereo4K (U4K)** benchmark[1]. 
+
+In this comparison table, metrics such as **0.032** (typically representing an error metric like Absolute Relative error (AbsRel) or similar evaluation metrics depending on the specific row/column layout) and execution data (e.g., parameter counts around 245.8M and inference times around 0.62s) highlight the performance of **PatchRefiner V2 (PRV2)** variants relative to older state-of-the-art architectures like PatchFusion (PF) and PatchRefiner V1 (PR)[4][5][3]. 
+
+### Key Contributions of PatchRefiner V2 (PRV2):
+* **Lightweight Refiner Encoders:** Replaces heavyweight refiner models with lightweight encoders to reduce model size and latency[6].
+* **Coarse-to-Fine (C2F) Module:** Incorporates a *Guided Denoising Unit* to clean up noisy features introduced by the lightweight architecture[6].
+* **Noisy Pretraining:** A specialized pretraining strategy designed to maximize the potential of the lightweight refiner branch[6].
+* **Scale-and-Shift Invariant Gradient Matching (SSIGM) Loss:** Enhances synthetic-to-real domain transfer, allowing the model to perform robustly on real-world high-resolution datasets like Cityscapes, ScanNet++, and KITTI[1][6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHdCGmTlvaxEvTpIJPxe8x_UK12oX5ru_iHYzvZtsHNzvuxg9jWTj8dZv6idUGxXv9u_1kimRHOgvTCmmtu1-OJewFeM_TvSE24LbEf_PmZHLAkqyYNA==)
+[2] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw5qe0oz6PK9xB_roIxYpcWtXXOGSY4wrGB8VTofmAbJ_sWNEwQjK6b_wUdlfKJhtUhd-feZBAEittkkwp58nCMazUQ6OpbfVvDWkiA98Zf6SW4VIer3nTWUmbURhcco0E-w==)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN7Y3UD-5pl1_Ta3foD-oQ_HDeEqxYz_h6A_uPWqTgC601whNCrKsPHFgBJ42ZfSL1xzAkof8kSCn58XivF8-mc-I7wnq6U2JJvGM9rQzoLD5EwU2ZgEIiLvQcpKXooPAFmY8sfHmkyHw7v_Ik8hwOp4GmUkDrHB9sRInD-oYE8oMsZ8_j_3zlQ-4QhQnysu9wPRh9dEMETyqmcBYT4DImbxkDgf_RnbTMiG5pfsf4ngfrSeC7DY39RcaEGvx4P_Wi_g==)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN7Y3UD-5pl1_Ta3foD-oQ_HDeEqxYz_h6A_uPWqTgC601whNCrKsPHFgBJ42ZfSL1xzAkof8kSCn58XivF8-mc-I7wnq6U2JJvGM9rQzoLD5EwU2ZgEIiLvQcpKXooPAFmY8sfHmkyHw7v_Ik8hwOp4GmUkDrHB9sRInD-oYE8oMsZ8_j_3zlQ-4QhQnysu9wPRh9dEMETyqmcBYT4DImbxkDgf_RnbTMiG5pfsf4ngfrSeC7DY39RcaEGvx4P_Wi_g==)
+[5] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFWzcWHqkX8gkHvZhNdrU1njnyRiP0k8JjxdTp9Ib7x8cjNfOGtxoUZOhMxix4zAiYx62Nuv1KsPA_QYSJV8j6WOGLGnGBk0RenrjaVz9CAS-fQ44p1IMBuia0nfDn0mYwFpwd0lLdibtqib9ECjconC0Tr2eFoZpfyq0qTYpZPo0midJ9auQeXviqqSwpLwHD1ZOUTjn-QuuWG5KuMo-LIZMF)
+[6] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGChdoHhgl9qadM_QiafZ6zlhtBn0xvIsBXM3eHjU0TJhErd34k8d4Q_I9k6XL4FL83YGn6AgIFRCdylhjov3Q0wNel7IB6DQODTCH-w5srKFh-gT6OB1uo78VlyWQ=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

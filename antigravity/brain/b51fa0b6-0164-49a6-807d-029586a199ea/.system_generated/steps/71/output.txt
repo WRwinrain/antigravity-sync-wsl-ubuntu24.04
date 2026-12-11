@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+94:def configure_plot_style() -> Tuple[bool, str]:
+153:def txt(ko_en: str, en_only: str, has_korean: bool) -> str:
+162:def extract_raw_name(name: str) -> str:
+168:def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+200:def shorten_variant_name(family: str, weight_name: str) -> str:
+219:def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+284:def load_angle_mapping(angle_json_path: str) -> Tuple[Dict[Tuple[str, str], Dict[str, Any]], Dict[Tuple[str, str], Dict[str, Any]]]:
+320:def load_dataset_metadata(dataset_dir: str) -> Tuple[Dict[Tuple[str, str, str], Dict[str, Any]], Dict[Tuple[str, str], Dict[str, Any]]]:
+407:def load_estimated_fx_if_available(csv_path: str, image_name: str) -> float:
+422:def load_and_merge_all_results(
+601:def get_primary_track_subset(df: pd.DataFrame) -> pd.DataFrame:
+629:def get_sorted_algorithms(df: pd.DataFrame, col: str = "algorithm") -> List[str]:
+646:def plot_fig1_distance_error_trend(
+813:def plot_fig2_z_depth_vs_length_error_scatter(
+1023:def plot_fig3_track_abc_comparison(
+1163:def plot_fig4_angle_sensitivity_heatmap(
+1304:def plot_fig5_single_vs_multi_boxplot(
+1427:def build_table1_overall_summary(df: pd.DataFrame) -> pd.DataFrame:
+1481:def build_table2_focus_and_camera_validation(df: pd.DataFrame) -> pd.DataFrame:
+1569:def build_table3_scenario_degradation(df: pd.DataFrame) -> pd.DataFrame:
+1636:def dataframe_to_markdown(df: pd.DataFrame) -> str:
+1660:def save_all_tables(
+1727:def print_console_report(
+1791:def main() -> None:

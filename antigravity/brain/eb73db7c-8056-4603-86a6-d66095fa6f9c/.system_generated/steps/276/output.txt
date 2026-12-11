@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_result/CamA_D1.5_mt/:
+합계 124
+drwxr-xr-x 31 winrain winrain 4096 11월 13 15:26 .
+drwxr-xr-x 18 winrain winrain 4096 11월 12 16:56 ..
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-base
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-base
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV3_da3metric-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:43 DepthAnythingV3_da3nested-giant-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:44 MetaDepth_hyden_mogev2_metric_point_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 19:05 Metric3D_V2_metric3d_convnext_large
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:55 Metric3D_V2_metric3d_vit_giant2
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:49 Metric3D_V2_metric3d_vit_large
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:45 Metric3D_V2_metric3d_vit_small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:45 NDDepth_NDDepth_N
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:44 PatchRefinerV2_patchrefinerv2_cityscapes
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:09 UniDepthV2_unidepth-v2-vitb14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:14 UniDepthV2_unidepth-v2-vitb14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:23 UniDepthV2_unidepth-v2-vitb14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:19 UniDepthV2_unidepth-v2-vitb14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:28 UniDepthV2_unidepth-v2-vitl14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:33 UniDepthV2_unidepth-v2-vitl14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:44 UniDepthV2_unidepth-v2-vitl14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:39 UniDepthV2_unidepth-v2-vitl14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 16:52 UniDepthV2_unidepth-v2-vits14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 16:56 UniDepthV2_unidepth-v2-vits14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:05 UniDepthV2_unidepth-v2-vits14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:01 UniDepthV2_unidepth-v2-vits14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:06 ZeoDepth_ZoeD_N
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:59 ZeoDepth_ZoeD_NK
+
+/home/winrain/projects/MonoDistVision/test_result/CamA_D1.5_mt/DepthAnythingV3_da3nested-giant-large:
+합계 112
+drwxr-xr-x 22 winrain winrain  4096 11월 13 14:43  .
+drwxr-xr-x 31 winrain winrain  4096 11월 13 15:26  ..
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '001. Image_20261104133854631'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '002. Image_20261104134215933'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '003. Image_20261104134355990'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '004. Image_20261104134603926'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '005. Image_20261104134732718'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '006. Image_20261104134909535'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '007. Image_20261104135032354'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '008. Image_20261104135424881'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '009. Image_20261104135541840'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '010. Image_20261104135838436'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '011. Image_20261104135935706'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '012. Image_20261104140040869'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '013. Image_20261104140315404'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '014. Image_20261104140506435'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '015. Image_20261104132405955'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '016. Image_20261104132554161'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '017. Image_20261104132712864'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '018. Image_20261104132819655'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '019. Image_20261104133005383'
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:43 '020. Image_20261104133500364'
+-rw-r--r--  1 winrain winrain 16211 11월 13 15:24  result_CamA_D1.5_mt_DepthAnythingV3_da3nested-giant-large_result.csv
+-rw-r--r--  1 winrain winrain  5720 11월 13 15:24  summary_CamA_D1.5_mt_DepthAnythingV3_da3nested-giant-large.txt

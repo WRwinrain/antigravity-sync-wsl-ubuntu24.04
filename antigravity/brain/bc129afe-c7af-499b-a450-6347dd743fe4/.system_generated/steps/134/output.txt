@@ -1,0 +1,7 @@
+Created At: 2026-12-02T13:22:04+09:00
+Completed At: 2026-12-02T13:22:06+09:00
+Command exited with code 0.
+
+Command output:
+sys numpy+PIL OK
+bash: 줄 1: venvs/base/bin/python: 그런 파일이나 디렉터리가 없습니다

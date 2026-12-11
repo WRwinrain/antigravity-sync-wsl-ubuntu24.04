@@ -1,0 +1,35 @@
+Created At: 2026-11-25T13:15:52+09:00
+Completed At: 2026-11-25T13:15:52+09:00
+Command exited with code 0.
+
+Command output:
+12:import subprocess
+156:# 1. 가상환경(uv / venv / Conda) 통합 탐지 및 활성화(activate) 실행 지원
+165:    activate_script: Optional[Path] = None
+187:        env_dir / "bin" / "activate",
+188:        env_dir / "Scripts" / "activate.bat",
+208:        activate_script=act_script,
+257:                        activate_script=nested_venv.activate_script,
+296:            proc = subprocess.run(
+298:                stdin=subprocess.DEVNULL,
+339:            activate_script=None,
+409:    - uv / venv 환경: `bin/activate` 스크립트가 존재하면 `source <activate> && exec python ...` 형태로
+410:      실행하여 사용자가 activate 파일에 추가한 환경변수(`export LD_LIBRARY_PATH=...` 등)가
+413:      `conda env config vars` 및 `etc/conda/activate.d/*.sh` 환경변수가 적용되도록 합니다.
+446:        posix_activate = detected_env.path / "bin" / "activate"
+448:        if os.name != "nt" and posix_activate.is_file() and bash_bin:
+449:            quoted_act = shlex.quote(str(posix_activate))
+455:        win_activate = detected_env.path / "Scripts" / "activate.bat"
+456:        if os.name == "nt" and win_activate.is_file():
+457:            cmd_str = subprocess.list2cmdline(
+458:                [str(win_activate), "&&", str(detected_env.python_bin)] + worker_args
+465:    # Conda 환경의 activate.d 스크립트나 환경변수가 있으면 반영되도록 bash + conda.sh 우선 시도
+482:                    f"source {quoted_sh} && conda activate {quoted_env} "
+694:    'conda activate ...' 문자열이 첫 번째 input()에 섞여 들어가는 현상을 방지합니다.
+1169:def run_worker_subprocess(cmd: List[str], cwd: Path, grace_timeout_s: float = 5.0) -> None:
+1171:    proc = subprocess.Popen(cmd, cwd=str(cwd))
+1175:            raise subprocess.CalledProcessError(returncode, cmd)
+1185:            except (subprocess.TimeoutExpired, KeyboardInterrupt):
+1189:                except (subprocess.TimeoutExpired, KeyboardInterrupt):
+1370:            run_worker_subprocess(cmd, cwd=project_root)
+1392:        except subprocess.CalledProcessError as e:

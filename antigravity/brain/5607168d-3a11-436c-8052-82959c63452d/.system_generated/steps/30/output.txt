@@ -1,0 +1,24 @@
+Created At: 2026-12-09T11:47:21+09:00
+Completed At: 2026-12-09T11:47:23+09:00
+Command exited with code 0.
+
+Command output:
+﻿algorithm,backbone_model,track,distance_m,ground_truth_m,estimated_m,error_rate_pct
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.15,0.2875,91.68
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.179,0.4167,132.8
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.3362,86.79
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.4208,133.78
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.3081,71.15
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.4341,141.18
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.3208,78.25
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.3105,72.48
+DepthAnythingV2,dav2-metric-indoor-base,Track A,1.5,0.18,0.2312,28.43
+합계 3068
+drwxr-xr-x  5 winrain winrain    4096 12월  4 14:29 .
+drwxr-xr-x 17 winrain winrain    4096 12월  9 11:43 ..
+-rw-rw-rw-  1 winrain winrain 1524908 12월  3 16:25 ToF_Sensor_Depth_Calibration_Report_EN.docx
+-rw-rw-rw-  1 winrain winrain 1525498 12월  3 16:25 ToF_Sensor_Depth_Calibration_Report_KO.docx
+drwxrwxrwx  2 winrain winrain    4096 12월  3 11:35 __pycache__
+-rw-r--r--  1 winrain winrain   65161 12월  3 16:04 test_da3_sensor_distance.py
+drwxr-xr-x  4 winrain winrain    4096 12월  3 15:00 test_input
+drwxr-xr-x  3 winrain winrain    4096 12월  3 16:05 test_output

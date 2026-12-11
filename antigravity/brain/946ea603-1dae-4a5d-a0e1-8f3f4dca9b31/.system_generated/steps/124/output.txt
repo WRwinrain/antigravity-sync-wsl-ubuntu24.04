@@ -1,0 +1,10 @@
+Created At: 2026-11-16T13:16:35+09:00
+Completed At: 2026-11-16T13:16:42+09:00
+Command exited with code 0.
+
+Command output:
+Local-Only               | Miss: 53.08% (T1: 0.0 T2:99.5 T3: 0.0) | Lat:20.23ms | Comp:100.0% | Coll:  0.0% | EEE:  0.0%
+Decoupled                | Miss: 22.23% (T1: 0.0 T2:41.7 T3: 0.0) | Lat:14.49ms | Comp:  1.2% | Coll: 97.6% | EEE:  0.0%
+Static Slicing           | Miss: 53.50% (T1:79.7 T2:70.4 T3: 0.0) | Lat:11.72ms | Comp: 86.0% | Coll: 53.3% | EEE:  0.0%
+Greedy-Slot              | Miss: 19.07% (T1: 0.0 T2:35.8 T3: 0.0) | Lat:13.16ms | Comp: 76.5% | Coll: 41.7% | EEE: 25.0%
+D3QN-MPCOS (Coordinated) | Miss: 10.25% (T1: 0.0 T2:19.2 T3: 0.0) | Lat: 7.33ms | Comp: 98.9% | Coll: 12.8% | EEE: 91.7%

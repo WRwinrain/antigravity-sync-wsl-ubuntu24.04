@@ -1,0 +1,21 @@
+Created At: 2026-12-03T18:52:59+09:00
+Completed At: 2026-12-03T18:52:59+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/sensor_calibration.js:175:    return !!(slot && (!slot.intrinsics || slot.extrinsics_saved === false));
+dataset_manager/static/js/sensor_calibration.js:185:    const extrMissing = !!(slot && slot.extrinsics_saved === false);
+dataset_manager/static/js/sensor_calibration.js:210:    } else if (slot && prevTab === 'extrinsics' && slot.extrinsics_saved === false) {
+dataset_manager/static/js/sensor_calibration.js:610:            sync_to_images: false
+dataset_manager/static/js/sensor_calibration.js:655:            apply_all_slots: false,
+dataset_manager/static/js/sensor_calibration.js:689:            apply_all_slots: true,
+dataset_manager/static/js/sensor_calibration.js:1283:            extrinsics_saved: isLocalOnly ? (imSlot ? imSlot.extrinsics_saved !== false : false) : true,
+dataset_manager/static/js/sensor_calibration.js:1292:    return !!(slot && slot.is_local_only && (!slot.intrinsics || slot.extrinsics_saved === false));
+dataset_manager/static/js/sensor_calibration.js:1315:        entry.extrinsics_saved = true;
+dataset_manager/static/js/sensor_calibration.js:1418:                const unsetTag = (sl.is_local_only && (!sl.intrinsics || sl.extrinsics_saved === false)) ? ` [${t('tag_uncomputed')}]` : '';
+dataset_manager/static/js/sensor_calibration.js:1443:    const localExtrMissing = !!(activeSlot && activeSlot.is_local_only && activeSlot.extrinsics_saved === false);
+dataset_manager/static/js/state.js:52:    isDirty: false,
+dataset_manager/static/js/state.js:96:function markDirty(dirty = true) {
+dataset_manager/static/js/state.js:97:    state.isDirty = dirty;
+dataset_manager/static/js/state.js:100:        if (dirty) badge.classList.remove('hidden');
+dataset_manager/static/js/state.js:241:    if (!state.isDirty && !customMessage) return true;

@@ -1,0 +1,591 @@
+Command exited with code 0.
+
+Command output:
+=== chart1_algorithm_all_backbones_aggregated.csv (621B) ===
+algorithm,포함된 설정(모델/Track) 수,Overall 통합 평균 MAPE (%),Short Range 통합 평균 MAPE (%),Very Short Range 통합 평균 MAPE (%),Overall 통합 중앙값 (%),Short Range 통합 중앙값 (%),Very Short Range 통합 중앙값 (%)
+UniDepthV2,12,122.12,62.72,259.7,74.0,48.14,219.21
+Metric3D_V2,4,2118.32,1442.93,3682.6,127.12,67.88,401.98
+ZoeDepth,2,98.39,28.03,261.37,35.01,21.56,220.55
+DepthAnything,9,286.15,147.15,608.1,87.68,52.28,208.42
+NDDepth,2,117.2,35.39,306.67,43.09,24.5,252.43
+PatchRefinerV2,2,353.3,182.55,748.79,179.48,125.73,541.11
+MetaDepth,1,90.05,45.96,192.15,56.59,36.21,136.61
+
+=== chart1_algorithm_detail_range_performance.csv (873B) ===
+algorithm_detail,대표 사전학습 모델,"Overall MAPE (0.3~3.0m, %)","Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","초근거리 오차 상승폭 (VSR-SR, %p)",Short Range 5% 이내 달성률 (%),Very Short Range 5% 이내 달성률 (%)
+ZoeDepth,ZoeD_NK (Track A),97.5,25.88,263.4,237.52,15.0,0.0
+NDDepth,NDDepth_N (Track A),80.05,26.35,204.42,178.06,12.53,0.0
+UniDepthV2,unidepth-v2-vitl14 (Track C),67.23,29.45,154.74,125.3,20.61,0.22
+PatchRefinerV2,patchrefinerv2_u4k (Track A),73.58,31.0,172.22,141.23,9.61,0.11
+DepthAnythingV3,da3nested-giant-large (Track A),41.32,31.39,64.32,32.92,13.97,6.45
+DepthAnythingV2,dav2-metric-indoor-small (Track A),86.61,34.61,207.05,172.44,8.36,0.0
+Metric3D_V2,metric3d_vit_large (Track A),55.49,41.91,86.95,45.05,3.48,3.33
+MetaDepth,hyden_mogev2_metric_point (Track D),90.05,45.96,192.15,146.19,8.96,0.0
+
+=== chart1_algorithm_overall_error.csv (672B) ===
+algorithm,"평균 오차율(MAPE, %)","오차 표준편차(Std, %p)","중앙값(Median, %)",Q1(25%),Q3(75%),최소 오차(%),최대 오차(%),KPI 5% 이내 달성률(%)
+DepthAnythingV3,66.94,91.26,40.98,17.54,77.29,0.0,924.34,6.96
+NDDepth,80.05,109.0,34.14,15.45,112.43,0.01,993.96,8.79
+MetaDepth,90.05,107.89,56.59,23.64,106.66,0.02,866.03,6.23
+ZeoDepth,98.39,141.11,35.01,14.94,133.96,0.04,1227.32,9.26
+UniDepthV2,122.12,138.24,74.0,32.12,156.88,0.0,1550.18,3.86
+DepthAnythingV2,211.97,279.31,104.58,27.23,298.85,0.0,3034.53,3.72
+PatchRefinerV2,633.09,596.88,393.02,239.46,878.64,90.52,6379.22,0.0
+Metric3D_V2,2118.32,19189.06,127.12,44.87,440.97,0.02,596148.18,2.73
+
+=== chart1_algorithm_range_performance.csv (910B) ===
+algorithm,대표 사전학습 모델,"Overall MAPE (0.3~3.0m, %)","Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","초근거리 오차 상승폭 (VSR-SR, %p)",Overall 중앙값 (%),Short Range 5% 이내 달성률 (%),Very Short Range 5% 이내 달성률 (%),Overall 5% 이내 달성률 (%)
+UniDepthV2,unidepth-v2-vitl14 (Track C),67.23,29.45,154.74,125.3,32.65,20.61,0.22,14.46
+Metric3D_V2,metric3d_vit_large (Track A),55.49,41.91,86.95,45.05,48.06,3.48,3.33,3.44
+ZoeDepth,ZoeD_NK (Track A),97.5,25.88,263.4,237.52,33.7,15.0,0.0,10.47
+DepthAnything,da3nested-giant-large (Track A),41.32,31.39,64.32,32.92,27.09,13.97,6.45,11.71
+NDDepth,NDDepth_N (Track A),80.05,26.35,204.42,178.06,34.13,12.53,0.0,8.75
+PatchRefinerV2,patchrefinerv2_u4k (Track A),73.58,31.0,172.22,141.23,38.1,9.61,0.11,6.74
+MetaDepth,hyden_mogev2_metric_point (Track D),90.05,45.96,192.15,146.19,56.59,8.96,0.0,6.26
+
+=== chart2_all_backbones_range_summary.csv (3066B) ===
+7대 알고리즘,backbone_model,track,세부 알고리즘,대표(Best) 선정 여부,Overall MAPE (%),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)",Overall 중앙값 (%),샘플 수 (N)
+DepthAnything,da3nested-giant-large,Track A,DepthAnythingV3,★ Best 대표모델,41.32,31.39,64.32,27.09,3084
+DepthAnything,dav2-metric-indoor-small,Track A,DepthAnythingV2,-,86.61,34.61,207.05,34.76,3084
+DepthAnything,da3nested-giant-large,Track B,DepthAnythingV3,-,63.88,37.94,123.95,44.5,3084
+DepthAnything,dav2-metric-indoor-base,Track A,DepthAnythingV2,-,98.34,46.33,218.8,51.48,3084
+DepthAnything,dav2-metric-indoor-large,Track A,DepthAnythingV2,-,86.71,47.03,178.63,51.21,3084
+DepthAnything,da3metric-large,Track A,DepthAnythingV3,-,94.03,55.15,184.09,58.28,3084
+DepthAnything,dav2-metric-outdoor-small,Track A,DepthAnythingV2,-,581.6,243.37,1364.99,285.25,3084
+DepthAnything,dav2-metric-outdoor-base,Track A,DepthAnythingV2,-,686.77,369.02,1422.7,436.24,3084
+DepthAnything,dav2-metric-outdoor-large,Track A,DepthAnythingV2,-,836.11,459.49,1708.41,500.34,3084
+MetaDepth,hyden_mogev2_metric_point,Track D,MetaDepth,★ Best 대표모델,90.05,45.96,192.15,56.59,3084
+Metric3D_V2,metric3d_vit_large,Track A,Metric3D_V2,★ Best 대표모델,55.49,41.91,86.95,48.06,3084
+Metric3D_V2,metric3d_vit_small,Track A,Metric3D_V2,-,118.68,43.23,293.42,55.46,3084
+Metric3D_V2,metric3d_vit_giant2,Track A,Metric3D_V2,-,809.8,385.33,1792.93,394.65,3084
+Metric3D_V2,metric3d_convnext_large,Track A,Metric3D_V2,-,7489.29,5301.24,12557.11,402.14,3084
+NDDepth,NDDepth_N,Track A,NDDepth,★ Best 대표모델,80.05,26.35,204.42,34.13,3084
+NDDepth,NDDepth_K,Track A,NDDepth,-,154.35,44.43,408.92,59.33,3084
+PatchRefinerV2,patchrefinerv2_u4k,Track A,PatchRefinerV2,★ Best 대표모델,73.58,31.0,172.22,38.1,3084
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,PatchRefinerV2,-,633.02,334.1,1325.36,393.03,3084
+UniDepthV2,unidepth-v2-vitl14,Track C,UniDepthV2,★ Best 대표모델,67.23,29.45,154.74,32.65,3084
+UniDepthV2,unidepth-v2-vitb14,Track C,UniDepthV2,-,83.83,34.32,198.51,37.72,3084
+UniDepthV2,unidepth-v2-vitb14,Track B,UniDepthV2,-,116.06,52.58,263.08,65.2,3084
+UniDepthV2,unidepth-v2-vitb14,Track D,UniDepthV2,-,117.5,53.65,265.37,66.61,3084
+UniDepthV2,unidepth-v2-vitl14,Track B,UniDepthV2,-,104.78,55.61,218.65,67.03,3084
+UniDepthV2,unidepth-v2-vits14,Track C,UniDepthV2,-,113.91,55.75,248.61,65.87,3084
+UniDepthV2,unidepth-v2-vitl14,Track D,UniDepthV2,-,106.18,56.78,220.62,68.27,3084
+UniDepthV2,unidepth-v2-vitb14,Track A,UniDepthV2,-,141.06,73.61,297.26,86.06,3084
+UniDepthV2,unidepth-v2-vits14,Track B,UniDepthV2,-,153.84,79.89,325.13,102.21,3084
+UniDepthV2,unidepth-v2-vitl14,Track A,UniDepthV2,-,130.68,80.44,247.03,92.38,3084
+UniDepthV2,unidepth-v2-vits14,Track D,UniDepthV2,-,155.48,81.05,327.89,103.07,3084
+UniDepthV2,unidepth-v2-vits14,Track A,UniDepthV2,-,174.93,99.52,349.58,122.17,3084
+ZoeDepth,ZoeD_NK,Track A,ZoeDepth,★ Best 대표모델,97.5,25.88,263.4,33.7,3084
+ZoeDepth,ZoeD_N,Track A,ZoeDepth,-,99.28,30.17,259.35,36.55,3084
+
+=== chart2_backbone_model_comparison.csv (1255B) ===
+algorithm,backbone_model,"평균 오차율(MAPE, %)",표준편차(%p),중앙값(%),샘플 수(N)
+DepthAnythingV3,da3nested-giant-large,52.6,63.14,34.54,6168
+DepthAnythingV3,da3metric-large,98.26,128.0,61.65,2824
+NDDepth,NDDepth_N,80.05,109.0,34.14,3084
+MetaDepth,hyden_mogev2_metric_point,90.05,107.89,56.59,3084
+ZeoDepth,ZoeD_NK,97.5,141.56,33.7,3084
+ZeoDepth,ZoeD_N,99.28,140.68,36.55,3084
+UniDepthV2,unidepth-v2-vitl14,102.22,121.03,66.47,12336
+UniDepthV2,unidepth-v2-vitb14,114.61,140.55,65.13,12336
+UniDepthV2,unidepth-v2-vits14,149.54,147.38,100.07,12336
+DepthAnythingV2,dav2-metric-indoor-small,36.45,36.44,25.52,1894
+DepthAnythingV2,dav2-metric-indoor-base,49.46,50.37,29.88,1894
+DepthAnythingV2,dav2-metric-indoor-large,49.92,52.5,28.78,1894
+DepthAnythingV2,dav2-metric-outdoor-small,257.85,210.45,208.52,1894
+DepthAnythingV2,dav2-metric-outdoor-base,391.56,293.92,320.45,1894
+DepthAnythingV2,dav2-metric-outdoor-large,486.6,370.99,377.84,1894
+PatchRefinerV2,patchrefinerv2_cityscapes,633.09,596.88,393.02,3084
+Metric3D_V2,metric3d_vit_large,55.49,45.08,48.06,3084
+Metric3D_V2,metric3d_vit_small,118.68,150.25,55.46,3084
+Metric3D_V2,metric3d_vit_giant2,809.8,1561.82,394.65,3084
+Metric3D_V2,metric3d_convnext_large,7489.29,37841.1,402.14,3084
+
+=== chart2_best_backbone_by_distance.csv (933B) ===
+distance_m,거리 구간 (Range),UniDepthV2 (unidepth-v2-vitl14),Metric3D_V2 (metric3d_vit_large),ZoeDepth (ZoeD_NK),DepthAnything (da3nested-giant-large),NDDepth (NDDepth_N),PatchRefinerV2 (patchrefinerv2_u4k),MetaDepth (hyden_mogev2_metric_point),DepthAnythingV2 (dav2-metric-indoor-small)
+0.3,Very Short Range (0.3~1.0m),415.12,201.55,512.73,98.03,396.28,342.4,430.18,342.66
+0.5,Very Short Range (0.3~1.0m),162.43,100.62,251.34,57.64,164.75,172.71,240.56,218.19
+0.7,Very Short Range (0.3~1.0m),121.25,80.1,255.59,67.59,188.47,167.32,130.13,252.25
+1.0,Very Short Range (0.3~1.0m),74.45,46.05,186.42,54.42,158.0,116.66,113.48,145.89
+1.5,Short Range (1.5~3.0m),40.75,20.28,45.96,42.44,41.66,38.08,79.97,62.24
+2.0,Short Range (1.5~3.0m),32.85,37.72,16.09,32.1,17.14,29.66,54.78,35.34
+2.5,Short Range (1.5~3.0m),21.24,50.23,22.13,26.62,23.3,26.09,27.48,21.63
+3.0,Short Range (1.5~3.0m),23.1,58.58,23.15,25.14,26.6,31.03,22.38,21.28
+
+=== chart2_best_backbone_by_distance_std.csv (917B) ===
+distance_m,거리 구간 (Range),UniDepthV2 (unidepth-v2-vitl14),Metric3D_V2 (metric3d_vit_large),ZoeDepth (ZoeD_NK),DepthAnything (da3nested-giant-large),NDDepth (NDDepth_N),PatchRefinerV2 (patchrefinerv2_u4k),MetaDepth (hyden_mogev2_metric_point),DepthAnythingV2 (dav2-metric-indoor-small)
+0.3,Very Short Range (0.3~1.0m),134.18,38.06,163.98,99.05,156.16,158.71,103.02,88.32
+0.5,Very Short Range (0.3~1.0m),81.39,41.86,107.27,49.75,50.59,106.49,80.11,66.31
+0.7,Very Short Range (0.3~1.0m),38.65,22.74,56.4,80.56,71.34,67.58,58.59,106.46
+1.0,Very Short Range (0.3~1.0m),61.49,35.19,97.6,76.52,76.41,54.65,77.82,73.13
+1.5,Short Range (1.5~3.0m),37.85,23.28,33.79,36.78,33.42,31.43,38.57,49.59
+2.0,Short Range (1.5~3.0m),36.42,11.81,19.9,30.9,16.04,42.07,35.24,33.69
+2.5,Short Range (1.5~3.0m),25.47,8.82,13.69,23.14,13.91,13.75,22.49,13.68
+3.0,Short Range (1.5~3.0m),29.98,8.13,12.49,24.21,14.96,15.63,19.97,11.32
+
+=== chart3_deviation_group_members.csv (3664B) ===
+편차 그룹,algorithm,backbone_model,track,"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",초근거리 오차 배율 (VSR / SR)
+Group 1 (상위 안정군: SR MAPE < 35%),ZoeDepth,ZoeD_NK,Track A,25.88,263.4,97.5,10.18
+Group 1 (상위 안정군: SR MAPE < 35%),NDDepth,NDDepth_N,Track A,26.35,204.42,80.05,7.76
+Group 1 (상위 안정군: SR MAPE < 35%),UniDepthV2,unidepth-v2-vitl14,Track C,29.45,154.74,67.23,5.26
+Group 1 (상위 안정군: SR MAPE < 35%),ZoeDepth,ZoeD_N,Track A,30.17,259.35,99.28,8.6
+Group 1 (상위 안정군: SR MAPE < 35%),PatchRefinerV2,patchrefinerv2_u4k,Track A,31.0,172.22,73.58,5.56
+Group 1 (상위 안정군: SR MAPE < 35%),DepthAnythingV3,da3nested-giant-large,Track A,31.39,64.32,41.32,2.05
+Group 1 (상위 안정군: SR MAPE < 35%),UniDepthV2,unidepth-v2-vitb14,Track C,34.32,198.51,83.83,5.78
+Group 1 (상위 안정군: SR MAPE < 35%),DepthAnythingV2,dav2-metric-indoor-small,Track A,34.61,207.05,86.61,5.98
+Group 2 (중간 편차군: SR MAPE 35~100%),DepthAnythingV3,da3nested-giant-large,Track B,37.94,123.95,63.88,3.27
+Group 2 (중간 편차군: SR MAPE 35~100%),Metric3D_V2,metric3d_vit_large,Track A,41.91,86.95,55.49,2.07
+Group 2 (중간 편차군: SR MAPE 35~100%),Metric3D_V2,metric3d_vit_small,Track A,43.23,293.42,118.68,6.79
+Group 2 (중간 편차군: SR MAPE 35~100%),NDDepth,NDDepth_K,Track A,44.43,408.92,154.35,9.2
+Group 2 (중간 편차군: SR MAPE 35~100%),MetaDepth,hyden_mogev2_metric_point,Track D,45.96,192.15,90.05,4.18
+Group 2 (중간 편차군: SR MAPE 35~100%),DepthAnythingV2,dav2-metric-indoor-base,Track A,46.33,218.8,98.34,4.72
+Group 2 (중간 편차군: SR MAPE 35~100%),DepthAnythingV2,dav2-metric-indoor-large,Track A,47.03,178.63,86.71,3.8
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitb14,Track B,52.58,263.08,116.06,5.0
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitb14,Track D,53.65,265.37,117.5,4.95
+Group 2 (중간 편차군: SR MAPE 35~100%),DepthAnythingV3,da3metric-large,Track A,55.15,184.09,94.03,3.34
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitl14,Track B,55.61,218.65,104.78,3.93
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vits14,Track C,55.75,248.61,113.91,4.46
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitl14,Track D,56.78,220.62,106.18,3.89
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitb14,Track A,73.61,297.26,141.06,4.04
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vits14,Track B,79.89,325.13,153.84,4.07
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vitl14,Track A,80.44,247.03,130.68,3.07
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vits14,Track D,81.05,327.89,155.48,4.05
+Group 2 (중간 편차군: SR MAPE 35~100%),UniDepthV2,unidepth-v2-vits14,Track A,99.52,349.58,174.93,3.51
+Group 3 (고편차·발산군: SR MAPE > 100%),DepthAnythingV2,dav2-metric-outdoor-small,Track A,243.37,1364.99,581.6,5.61
+Group 3 (고편차·발산군: SR MAPE > 100%),PatchRefinerV2,patchrefinerv2_cityscapes,Track A,334.1,1325.36,633.02,3.97
+Group 3 (고편차·발산군: SR MAPE > 100%),DepthAnythingV2,dav2-metric-outdoor-base,Track A,369.02,1422.7,686.77,3.86
+Group 3 (고편차·발산군: SR MAPE > 100%),Metric3D_V2,metric3d_vit_giant2,Track A,385.33,1792.93,809.8,4.65
+Group 3 (고편차·발산군: SR MAPE > 100%),DepthAnythingV2,dav2-metric-outdoor-large,Track A,459.49,1708.41,836.11,3.72
+Group 3 (고편차·발산군: SR MAPE > 100%),Metric3D_V2,metric3d_convnext_large,Track A,5301.24,12557.11,7489.29,2.37
+
+=== chart3_distance_by_algorithm.csv (549B) ===
+distance_m,DepthAnythingV3,NDDepth,MetaDepth,ZeoDepth,UniDepthV2,DepthAnythingV2,PatchRefinerV2,Metric3D_V2
+0.3,250.93,396.29,430.2,494.85,509.07,,2224.61,5523.54
+0.5,109.4,164.75,240.57,249.26,245.93,,1143.79,10556.07
+0.7,137.33,188.46,130.13,255.67,277.01,,1674.11,831.96
+1.0,83.18,158.0,113.49,189.13,176.49,,991.94,1549.85
+1.5,65.36,41.66,79.98,50.87,104.67,384.41,565.91,901.17
+2.0,41.58,17.14,54.79,18.53,72.19,186.41,343.85,3442.25
+2.5,27.59,23.3,27.48,22.78,38.7,134.88,245.93,581.53
+3.0,30.42,26.61,22.39,23.88,36.59,111.68,197.44,357.0
+
+=== chart3_distance_by_algorithm_std.csv (538B) ===
+distance_m,DepthAnythingV3,NDDepth,MetaDepth,ZeoDepth,UniDepthV2,DepthAnythingV2,PatchRefinerV2,Metric3D_V2
+0.3,192.86,156.18,103.03,173.0,147.98,,526.98,39605.09
+0.5,84.4,50.6,80.12,116.39,94.26,,289.16,57464.19
+0.7,134.32,71.34,58.59,57.13,137.9,,902.53,2044.54
+1.0,94.23,76.42,77.84,111.06,112.45,,264.66,11808.0
+1.5,48.82,33.41,38.57,37.85,74.28,421.08,143.43,6791.96
+2.0,40.56,16.04,35.24,22.12,51.9,207.46,95.98,18939.39
+2.5,30.69,13.91,22.49,13.94,33.12,148.73,71.0,5204.29
+3.0,28.09,14.96,19.97,12.48,29.41,121.3,66.95,3806.48
+
+=== chart3_distance_overall_and_groups.csv (1424B) ===
+distance_label,거리 구간 (Range),Group 1 (상위 안정군) 평균 MAPE (%),Group 1 표준편차 (%p),Group 2 (중간 편차군) 평균 MAPE (%),Group 2 표준편차 (%p),Group 1+2 (실내 유효군 통합) 평균 MAPE (%),Group 3 (고편차·발산군) 평균 MAPE (%),"전체 모델 중앙값 (Overall Median, %)","전체 모델 산술평균 (Overall Mean, %)",Group 1 KPI 5% 이내 달성률 (%),전체 모델 KPI 5% 이내 달성률 (%)
+0.3m,Very Short Range (0.3~1.0m),375.45,188.42,485.33,194.08,451.52,5301.53,500.9,1360.9,1.02,0.25
+0.5m,Very Short Range (0.3~1.0m),180.76,105.14,247.02,121.24,226.63,7831.18,250.23,1652.48,0.55,0.14
+0.7m,Very Short Range (0.3~1.0m),190.63,96.48,260.93,143.28,239.3,1744.56,253.7,521.54,0.58,0.14
+1.0m,Very Short Range (0.3~1.0m),132.06,96.05,164.22,109.74,154.33,1663.66,155.4,437.33,0.96,0.46
+1.5m,Short Range (1.5~3.0m),48.43,41.45,97.84,68.17,82.64,1025.57,84.69,259.44,6.9,2.53
+2.0m,Short Range (1.5~3.0m),27.89,32.29,65.0,49.36,53.58,2502.28,53.28,512.71,17.26,6.03
+2.5m,Short Range (1.5~3.0m),22.98,18.02,36.8,31.36,32.55,537.31,31.69,127.19,12.02,8.12
+3.0m,Short Range (1.5~3.0m),24.29,18.98,35.59,28.48,32.11,356.07,31.03,92.86,13.17,8.03
+Very Short 평균 (0.3~1.0m),구간 종합 요약,190.5,147.41,247.23,177.28,229.77,3361.92,230.25,817.05,0.85,0.32
+Short Range 평균 (1.5~3.0m),구간 종합 요약,30.4,30.83,58.38,52.73,49.77,1182.09,46.11,262.08,12.71,6.24
+
+=== chart4_all_models_by_distance_matrix.csv (3519B) ===
+algorithm,backbone_model,track,0.3m,0.5m,0.7m,1.0m,1.5m,2.0m,2.5m,3.0m,Very Short 평균 (0.3~1.0m),Short Range 평균 (1.5~3.0m)
+ZoeDepth,ZoeD_NK,Track A,512.73,251.34,255.59,186.42,45.96,16.09,22.13,23.15,301.52,26.83
+NDDepth,NDDepth_N,Track A,396.28,164.75,188.47,158.0,41.66,17.14,23.3,26.6,226.88,27.17
+UniDepthV2,unidepth-v2-vitl14,Track C,415.12,162.43,121.25,74.45,40.75,32.85,21.24,23.1,193.31,29.48
+ZoeDepth,ZoeD_N,Track A,476.97,247.19,255.76,191.84,55.78,20.98,23.42,24.62,292.94,31.2
+PatchRefinerV2,patchrefinerv2_u4k,Track A,342.4,172.71,167.32,116.66,38.08,29.66,26.09,31.03,199.77,31.22
+DepthAnythingV3,da3nested-giant-large,Track A,98.03,57.64,67.59,54.42,42.44,32.1,26.62,25.14,69.42,31.58
+UniDepthV2,unidepth-v2-vitb14,Track C,419.42,171.83,216.8,128.81,60.55,38.99,19.39,19.41,234.21,34.58
+DepthAnythingV2,dav2-metric-indoor-small,Track A,342.66,218.19,252.25,145.89,62.24,35.34,21.63,21.28,239.75,35.12
+DepthAnythingV3,da3nested-giant-large,Track B,243.06,105.9,131.23,88.28,65.52,36.19,22.16,30.52,142.12,38.6
+Metric3D_V2,metric3d_vit_large,Track A,201.55,100.62,80.1,46.05,20.28,37.72,50.23,58.58,107.08,41.7
+Metric3D_V2,metric3d_vit_small,Track A,541.4,391.34,302.39,175.69,73.27,41.25,28.95,32.32,352.71,43.95
+NDDepth,NDDepth_K,Track A,876.44,453.12,380.22,246.13,110.71,45.68,19.18,7.25,488.98,45.7
+MetaDepth,hyden_mogev2_metric_point,Track D,430.18,240.56,130.13,113.48,79.97,54.78,27.48,22.38,228.59,46.15
+DepthAnythingV2,dav2-metric-indoor-base,Track A,398.47,209.55,261.03,150.56,88.53,50.23,25.82,23.28,254.9,46.96
+DepthAnythingV2,dav2-metric-indoor-large,Track A,358.89,163.7,212.52,114.35,79.39,53.1,30.86,26.03,212.36,47.35
+UniDepthV2,unidepth-v2-vitb14,Track B,541.84,281.25,283.7,158.51,91.78,62.32,29.48,27.75,316.32,52.83
+UniDepthV2,unidepth-v2-vitb14,Track D,545.83,283.43,286.41,160.17,93.14,63.36,30.38,28.74,318.96,53.9
+DepthAnythingV3,da3metric-large,Track A,411.69,164.65,213.16,106.83,88.71,56.58,34.03,43.66,224.08,55.74
+UniDepthV2,unidepth-v2-vitl14,Track B,529.36,234.09,182.83,119.64,78.27,59.07,40.22,45.94,266.48,55.88
+UniDepthV2,unidepth-v2-vits14,Track C,358.22,159.97,304.74,226.42,114.57,63.37,26.82,21.3,262.34,56.52
+UniDepthV2,unidepth-v2-vitl14,Track D,533.11,235.99,184.85,121.02,79.66,60.07,41.35,47.16,268.74,57.06
+UniDepthV2,unidepth-v2-vitb14,Track A,635.22,316.73,320.58,171.79,113.59,83.22,48.73,50.01,361.08,73.89
+UniDepthV2,unidepth-v2-vits14,Track B,507.21,279.18,388.07,262.7,153.12,98.61,41.44,28.1,359.29,80.32
+UniDepthV2,unidepth-v2-vitl14,Track A,577.4,247.85,209.2,146.87,101.2,83.1,64.94,73.6,295.33,80.71
+UniDepthV2,unidepth-v2-vits14,Track D,511.01,281.55,391.54,265.05,154.93,99.81,42.36,28.88,362.29,81.5
+UniDepthV2,unidepth-v2-vits14,Track A,535.1,296.82,434.11,282.44,174.52,121.58,58.0,45.11,387.12,99.8
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,2559.57,1252.73,1563.11,950.56,491.7,204.35,165.42,140.76,1581.49,250.56
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,2224.38,1143.65,1673.95,991.85,565.85,343.8,245.9,197.42,1508.46,338.24
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,2590.65,1336.07,1892.18,935.11,711.63,344.35,248.69,204.6,1688.5,377.32
+Metric3D_V2,metric3d_vit_giant2,Track A,4074.49,3835.07,702.01,647.15,394.56,449.51,379.02,304.68,2314.68,381.94
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,3083.34,1522.32,2392.79,1126.77,873.11,431.14,316.88,256.56,2031.3,469.42
+Metric3D_V2,metric3d_convnext_large,Track A,17276.73,37897.24,2243.33,5330.51,3116.58,13240.51,1867.92,1032.41,15686.95,4814.36
+
+=== chart4_angle_accuracy_1d.csv (1616B) ===
+angle_axis,angle_deg,DepthAnythingV3_평균정확도(%),NDDepth_평균정확도(%),MetaDepth_평균정확도(%),ZeoDepth_평균정확도(%),UniDepthV2_평균정확도(%),DepthAnythingV2_평균정확도(%),PatchRefinerV2_평균정확도(%),Metric3D_V2_평균정확도(%),DepthAnythingV3_평균오차율(%),NDDepth_평균오차율(%),MetaDepth_평균오차율(%),ZeoDepth_평균오차율(%),UniDepthV2_평균오차율(%),DepthAnythingV2_평균오차율(%),PatchRefinerV2_평균오차율(%),Metric3D_V2_평균오차율(%)
+Yaw (좌우 각도),-30,51.16,53.3,47.12,48.47,34.86,31.61,0.0,26.29,76.33,79.27,91.65,105.97,123.7,205.95,662.21,2813.85
+Yaw (좌우 각도),-15,57.6,52.2,44.16,54.27,38.41,34.91,0.02,27.4,57.39,84.34,83.91,94.94,113.23,187.0,633.32,2508.64
+Yaw (좌우 각도),0,56.15,51.08,35.44,52.87,36.04,33.52,0.0,26.85,54.25,80.77,94.95,87.41,116.64,211.3,614.1,929.66
+Yaw (좌우 각도),15,49.71,52.83,42.19,53.12,32.63,30.97,0.0,26.26,69.17,80.63,87.6,97.13,125.72,214.63,612.25,2011.55
+Yaw (좌우 각도),30,46.74,53.88,44.5,48.34,30.84,28.61,0.0,26.4,77.88,75.26,91.91,106.76,131.45,240.51,643.68,2362.35
+Pitch (상하 각도),-15,51.9,53.43,31.77,54.5,26.87,33.1,0.0,24.91,85.2,84.75,148.83,126.63,157.35,147.36,665.17,11711.43
+Pitch (상하 각도),0,47.05,53.61,34.19,49.97,26.04,30.79,0.0,27.54,72.49,82.07,98.49,113.15,133.99,198.35,617.63,425.56
+Pitch (상하 각도),15,53.18,43.94,42.56,44.03,35.63,27.57,0.01,27.09,61.66,92.81,81.43,100.54,127.86,230.19,635.35,553.13
+Pitch (상하 각도),30,56.95,60.05,56.4,58.85,45.77,36.67,0.0,26.07,57.98,63.0,62.83,68.07,87.91,237.96,631.73,968.66
+
+=== chart4_angle_pitch_1d.csv (911B) ===
+pitch,DepthAnythingV3_평균정확도(%),NDDepth_평균정확도(%),MetaDepth_평균정확도(%),ZeoDepth_평균정확도(%),UniDepthV2_평균정확도(%),DepthAnythingV2_평균정확도(%),PatchRefinerV2_평균정확도(%),Metric3D_V2_평균정확도(%),DepthAnythingV3_평균오차율(%),NDDepth_평균오차율(%),MetaDepth_평균오차율(%),ZeoDepth_평균오차율(%),UniDepthV2_평균오차율(%),DepthAnythingV2_평균오차율(%),PatchRefinerV2_평균오차율(%),Metric3D_V2_평균오차율(%)
+-15,51.9,53.43,31.77,54.5,26.87,33.1,0.0,24.91,85.2,84.75,148.83,126.63,157.35,147.36,665.17,11711.43
+0,47.05,53.61,34.19,49.97,26.04,30.79,0.0,27.54,72.49,82.07,98.49,113.15,133.99,198.35,617.63,425.56
+15,53.18,43.94,42.56,44.03,35.63,27.57,0.01,27.09,61.66,92.81,81.43,100.54,127.86,230.19,635.35,553.13
+30,56.95,60.05,56.4,58.85,45.77,36.67,0.0,26.07,57.98,63.0,62.83,68.07,87.91,237.96,631.73,968.66
+
+=== chart4_angle_yaw_1d.csv (1007B) ===
+yaw,DepthAnythingV3_평균정확도(%),NDDepth_평균정확도(%),MetaDepth_평균정확도(%),ZeoDepth_평균정확도(%),UniDepthV2_평균정확도(%),DepthAnythingV2_평균정확도(%),PatchRefinerV2_평균정확도(%),Metric3D_V2_평균정확도(%),DepthAnythingV3_평균오차율(%),NDDepth_평균오차율(%),MetaDepth_평균오차율(%),ZeoDepth_평균오차율(%),UniDepthV2_평균오차율(%),DepthAnythingV2_평균오차율(%),PatchRefinerV2_평균오차율(%),Metric3D_V2_평균오차율(%)
+-30,51.16,53.3,47.12,48.47,34.86,31.61,0.0,26.29,76.33,79.27,91.65,105.97,123.7,205.95,662.21,2813.85
+-15,57.6,52.2,44.16,54.27,38.41,34.91,0.02,27.4,57.39,84.34,83.91,94.94,113.23,187.0,633.32,2508.64
+0,56.15,51.08,35.44,52.87,36.04,33.52,0.0,26.85,54.25,80.77,94.95,87.41,116.64,211.3,614.1,929.66
+15,49.71,52.83,42.19,53.12,32.63,30.97,0.0,26.26,69.17,80.63,87.6,97.13,125.72,214.63,612.25,2011.55
+30,46.74,53.88,44.5,48.34,30.84,28.61,0.0,26.4,77.88,75.26,91.91,106.76,131.45,240.51,643.68,2362.35
+
+=== chart4_best_model_per_distance.csv (1877B) ===
+distance_m,거리 구간 (Range),1위 알고리즘,1위 사전학습 모델,1위 Track,"1위 평균 오차율 (MAPE, %)",1위 표준편차 (%p),1위 중앙값 (%),1위 KPI 5% 이내 달성률 (%),2위 모델 (알고리즘 / 백본 / Track),"2위 평균 오차율 (MAPE, %)",3위 모델 (알고리즘 / 백본 / Track),"3위 평균 오차율 (MAPE, %)"
+0.3m,Very Short Range (0.3~1.0m),DepthAnythingV3,da3nested-giant-large,Track A,98.03,99.05,55.0,8.12,"Metric3D_V2 (metric3d_vit_large, Track A)",201.55,"DepthAnythingV3 (da3nested-giant-large, Track B)",243.06
+0.5m,Very Short Range (0.3~1.0m),DepthAnythingV3,da3nested-giant-large,Track A,57.64,49.75,42.87,4.38,"Metric3D_V2 (metric3d_vit_large, Track A)",100.62,"DepthAnythingV3 (da3nested-giant-large, Track B)",105.9
+0.7m,Very Short Range (0.3~1.0m),DepthAnythingV3,da3nested-giant-large,Track A,67.59,80.56,47.11,4.62,"Metric3D_V2 (metric3d_vit_large, Track A)",80.1,"UniDepthV2 (unidepth-v2-vitl14, Track C)",121.25
+1.0m,Very Short Range (0.3~1.0m),Metric3D_V2,metric3d_vit_large,Track A,46.05,35.19,41.53,6.46,"DepthAnythingV3 (da3nested-giant-large, Track A)",54.42,"UniDepthV2 (unidepth-v2-vitl14, Track C)",74.45
+1.5m,Short Range (1.5~3.0m),Metric3D_V2,metric3d_vit_large,Track A,20.28,23.28,20.16,12.76,"PatchRefinerV2 (patchrefinerv2_u4k, Track A)",38.08,"UniDepthV2 (unidepth-v2-vitl14, Track C)",40.75
+2.0m,Short Range (1.5~3.0m),ZoeDepth,ZoeD_NK,Track A,16.09,19.9,9.37,27.67,"NDDepth (NDDepth_N, Track A)",17.14,"ZoeDepth (ZoeD_N, Track A)",20.98
+2.5m,Short Range (1.5~3.0m),NDDepth,NDDepth_K,Track A,19.18,13.72,15.23,10.19,"UniDepthV2 (unidepth-v2-vitb14, Track C)",19.39,"UniDepthV2 (unidepth-v2-vitl14, Track C)",21.24
+3.0m,Short Range (1.5~3.0m),NDDepth,NDDepth_K,Track A,7.25,5.73,5.67,41.92,"UniDepthV2 (unidepth-v2-vitb14, Track C)",19.41,"DepthAnythingV2 (dav2-metric-indoor-small, Track A)",21.28
+
+=== chart5_angle_pitch_yaw_heatmap.csv (5219B) ===
+matrix_group,Pitch \ Yaw,Yaw -30°,Yaw -15°,Yaw 0°,Yaw +15°,Yaw +30°,Pitch별 평균 (%)
+"전체 알고리즘 종합 (대표모델, 전체 거리 0.3~3.0m)",Pitch +30°,61.32,52.87,49.09,56.33,62.39,56.4
+"전체 알고리즘 종합 (대표모델, 전체 거리 0.3~3.0m)",Pitch +15°,74.83,69.95,69.99,75.44,75.97,73.24
+"전체 알고리즘 종합 (대표모델, 전체 거리 0.3~3.0m)",Pitch 0°,75.05,74.47,72.64,73.76,80.71,75.33
+"전체 알고리즘 종합 (대표모델, 전체 거리 0.3~3.0m)",Pitch -15°,111.92,93.39,89.3,94.63,96.49,97.14
+"전체 알고리즘 종합 (대표모델, 전체 거리 0.3~3.0m)",Yaw별 평균 (%),80.78,72.67,70.26,75.04,78.89,75.53
+"전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)",Pitch +30°,29.68,19.75,18.86,25.86,33.35,25.5
+"전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)",Pitch +15°,37.01,35.54,38.03,34.92,42.38,37.58
+"전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)",Pitch 0°,33.7,30.93,34.37,35.91,37.71,34.53
+"전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)",Pitch -15°,40.77,37.52,36.45,35.46,37.2,37.48
+"전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)",Yaw별 평균 (%),35.29,30.94,31.93,33.04,37.66,33.77
+"전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)",Pitch +30°,140.72,139.38,118.2,138.47,143.23,136.0
+"전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)",Pitch +15°,159.75,151.74,143.05,161.54,152.5,153.72
+"전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)",Pitch 0°,169.56,165.43,160.12,156.22,179.01,166.07
+"전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)",Pitch -15°,265.15,213.73,203.11,222.07,224.19,225.65
+"전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)",Yaw별 평균 (%),183.79,167.57,156.12,169.58,174.73,170.36
+전체 사전학습 모델 통합 중앙값 (Overall Median),Pitch +30°,65.13,44.44,47.39,57.7,68.58,56.65
+전체 사전학습 모델 통합 중앙값 (Overall Median),Pitch +15°,78.73,74.28,79.51,89.44,99.92,84.38
+전체 사전학습 모델 통합 중앙값 (Overall Median),Pitch 0°,83.08,79.29,84.59,92.12,95.26,86.87
+전체 사전학습 모델 통합 중앙값 (Overall Median),Pitch -15°,85.53,86.19,94.1,89.58,84.49,87.98
+전체 사전학습 모델 통합 중앙값 (Overall Median),Yaw별 평균 (%),78.12,71.05,76.4,82.21,87.06,78.97
+UniDepthV2 (unidepth-v2-vitl14),Pitch +30°,60.84,43.39,40.55,50.1,58.7,50.72
+UniDepthV2 (unidepth-v2-vitl14),Pitch +15°,72.87,57.56,55.41,65.81,71.61,64.65
+UniDepthV2 (unidepth-v2-vitl14),Pitch 0°,77.87,62.26,56.27,66.87,78.84,68.42
+UniDepthV2 (unidepth-v2-vitl14),Pitch -15°,134.5,89.86,98.27,98.58,109.13,106.07
+
+... (56 lines total)
+=== chart5_angle_pitch_yaw_matrix.csv (1607B) ===
+algorithm,pitch,Yaw_-30deg,Yaw_-15deg,Yaw_0deg,Yaw_+15deg,Yaw_+30deg
+DepthAnythingV3,-15,102.7,73.89,67.88,86.59,94.93
+DepthAnythingV3,0,79.07,61.09,58.1,73.76,89.77
+DepthAnythingV3,15,69.13,54.16,51.34,62.44,71.95
+DepthAnythingV3,30,68.16,49.28,47.18,62.76,63.15
+NDDepth,-15,86.87,83.42,99.68,87.57,66.22
+NDDepth,0,77.72,92.55,81.75,82.25,76.69
+NDDepth,15,91.64,93.44,96.21,95.87,86.77
+NDDepth,30,65.49,67.56,55.93,59.91,66.3
+MetaDepth,-15,177.05,134.73,138.27,136.12,157.98
+MetaDepth,0,91.31,95.71,111.89,94.66,98.61
+MetaDepth,15,79.36,78.56,87.87,80.82,80.22
+MetaDepth,30,64.7,54.26,65.78,63.77,65.57
+ZeoDepth,-15,139.66,127.74,111.99,125.79,127.95
+ZeoDepth,0,118.92,113.5,98.54,109.65,125.03
+ZeoDepth,15,104.62,93.18,92.33,104.08,109.06
+ZeoDepth,30,78.51,63.4,60.41,63.03,75.11
+UniDepthV2,-15,165.49,148.29,173.37,154.11,145.47
+UniDepthV2,0,133.3,128.91,129.06,134.65,143.74
+UniDepthV2,15,127.35,116.97,113.59,138.47,143.71
+UniDepthV2,30,91.19,77.9,82.0,89.54,99.38
+DepthAnythingV2,-15,144.94,125.49,142.05,147.9,176.43
+DepthAnythingV2,0,182.84,187.31,203.43,205.79,211.72
+DepthAnythingV2,15,219.89,200.66,227.69,225.51,277.58
+DepthAnythingV2,30,244.57,201.87,234.94,245.06,263.62
+PatchRefinerV2,-15,714.84,655.73,593.03,653.07,709.16
+PatchRefinerV2,0,640.0,642.05,588.66,591.12,626.93
+PatchRefinerV2,15,641.23,626.51,647.41,640.47,620.99
+PatchRefinerV2,30,681.09,621.31,615.63,585.63,653.62
+Metric3D_V2,-15,17377.68,11823.59,4174.5,12195.91,12985.47
+Metric3D_V2,0,415.24,455.85,423.41,451.15,384.79
+Metric3D_V2,15,432.94,371.8,659.38,395.78,898.41
+Metric3D_V2,30,895.57,2360.63,260.11,396.21,936.45
+
+=== chart6_track_abcd_comparison.csv (236B) ===
+algorithm,Track A,Track B,Track C,Track D
+DepthAnythingV3,41.32,63.88,,
+Metric3D_V2,55.49,,,
+UniDepthV2,130.68,104.78,67.23,106.18
+PatchRefinerV2,73.58,,,
+NDDepth,80.05,,,
+DepthAnythingV2,86.61,,,
+MetaDepth,,,,90.05
+ZoeDepth,97.5,,,
+
+=== chart6_track_abcd_short_range.csv (233B) ===
+algorithm,Track A,Track B,Track C,Track D
+ZoeDepth,25.88,,,
+NDDepth,26.35,,,
+UniDepthV2,73.61,52.58,29.45,53.65
+PatchRefinerV2,31.0,,,
+DepthAnythingV3,31.39,37.94,,
+DepthAnythingV2,34.61,,,
+Metric3D_V2,41.91,,,
+MetaDepth,,,,45.96
+
+=== chart6_track_abcd_unidepth_da3_detail.csv (1214B) ===
+algorithm,backbone_model,거리 구간 (Range),"Track A (실측K+Depth, %)","Track B (추정K+Depth, %)","Track C (실측K+3D Pts, %)","Track D (추정K+3D Pts, %)","3D Pts 개선효과 (Track A - Track C, %p)"
+DepthAnythingV3,da3nested-giant-large,Overall (0.3~3.0m),41.32,63.88,,,
+DepthAnythingV3,da3nested-giant-large,Short Range (1.5~3.0m),31.39,37.94,,,
+DepthAnythingV3,da3nested-giant-large,Very Short Range (0.3~1.0m),64.32,123.95,,,
+UniDepthV2,unidepth-v2-vitb14,Overall (0.3~3.0m),141.06,116.06,83.83,117.5,57.22
+UniDepthV2,unidepth-v2-vitb14,Short Range (1.5~3.0m),73.61,52.58,34.32,53.65,39.3
+UniDepthV2,unidepth-v2-vitb14,Very Short Range (0.3~1.0m),297.26,263.08,198.51,265.37,98.75
+UniDepthV2,unidepth-v2-vitl14,Overall (0.3~3.0m),130.68,104.78,67.23,106.18,63.45
+UniDepthV2,unidepth-v2-vitl14,Short Range (1.5~3.0m),80.44,55.61,29.45,56.78,51.0
+UniDepthV2,unidepth-v2-vitl14,Very Short Range (0.3~1.0m),247.03,218.65,154.74,220.62,92.28
+UniDepthV2,unidepth-v2-vits14,Overall (0.3~3.0m),174.93,153.84,113.91,155.48,61.02
+UniDepthV2,unidepth-v2-vits14,Short Range (1.5~3.0m),99.52,79.89,55.75,81.05,43.77
+UniDepthV2,unidepth-v2-vits14,Very Short Range (0.3~1.0m),349.58,325.13,248.61,327.89,100.97
+
+=== chart6_track_abcd_very_short_range.csv (244B) ===
+algorithm,Track A,Track B,Track C,Track D
+DepthAnythingV3,64.32,123.95,,
+Metric3D_V2,86.95,,,
+UniDepthV2,247.03,218.65,154.74,220.62
+PatchRefinerV2,172.22,,,
+DepthAnythingV2,178.63,,,
+MetaDepth,,,,192.15
+NDDepth,204.42,,,
+ZoeDepth,259.35,,,
+
+=== chart7_inference_time_all_tracks.csv (2497B) ===
+algorithm,backbone_model,track,평균 추론 시간 (ms),초당 처리 속도 (FPS),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",측정 이미지 수 (N_images)
+Metric3D_V2,metric3d_convnext_large,Track A,129.97,7.69,5301.24,12557.11,7489.29,520
+Metric3D_V2,metric3d_vit_small,Track A,145.48,6.87,43.23,293.42,118.68,520
+UniDepthV2,unidepth-v2-vitb14,Track B,156.48,6.39,52.58,263.08,116.06,520
+UniDepthV2,unidepth-v2-vitb14,Track D,157.1,6.37,53.65,265.37,117.5,520
+UniDepthV2,unidepth-v2-vitb14,Track C,158.41,6.31,34.32,198.51,83.83,520
+UniDepthV2,unidepth-v2-vitb14,Track A,158.57,6.31,73.61,297.26,141.06,520
+UniDepthV2,unidepth-v2-vits14,Track B,160.81,6.22,79.89,325.13,153.84,520
+UniDepthV2,unidepth-v2-vits14,Track C,161.4,6.2,55.75,248.61,113.91,520
+UniDepthV2,unidepth-v2-vits14,Track D,163.84,6.1,81.05,327.89,155.48,520
+UniDepthV2,unidepth-v2-vits14,Track A,168.41,5.94,99.52,349.58,174.93,520
+UniDepthV2,unidepth-v2-vitl14,Track B,267.75,3.73,55.61,218.65,104.78,520
+UniDepthV2,unidepth-v2-vitl14,Track D,268.31,3.73,56.78,220.62,106.18,520
+UniDepthV2,unidepth-v2-vitl14,Track A,269.29,3.71,80.44,247.03,130.68,520
+UniDepthV2,unidepth-v2-vitl14,Track C,269.35,3.71,29.45,154.74,67.23,520
+DepthAnythingV2,dav2-metric-indoor-small,Track A,361.05,2.77,34.61,207.05,86.61,520
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,369.66,2.71,369.02,1422.7,686.77,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,371.85,2.69,46.33,218.8,98.34,520
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,376.0,2.66,243.37,1364.99,581.6,520
+MetaDepth,hyden_mogev2_metric_point,Track D,385.25,2.6,45.96,192.15,90.05,520
+ZeoDepth,ZoeD_N,Track A,448.89,2.23,30.17,259.35,99.28,520
+Metric3D_V2,metric3d_vit_large,Track A,461.94,2.16,41.91,86.95,55.49,520
+ZeoDepth,ZoeD_NK,Track A,483.45,2.07,25.88,263.4,97.5,520
+DepthAnythingV3,da3metric-large,Track A,488.3,2.05,55.15,184.09,94.03,520
+NDDepth,NDDepth_N,Track A,504.05,1.98,26.35,204.42,80.05,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,542.2,1.84,459.49,1708.41,836.11,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,547.81,1.83,47.03,178.63,86.71,520
+Metric3D_V2,metric3d_vit_giant2,Track A,1242.7,0.8,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,3303.43,0.3,334.1,1325.36,633.02,520
+DepthAnythingV3,da3nested-giant-large,Track A,4603.03,0.22,31.39,64.32,41.32,520
+DepthAnythingV3,da3nested-giant-large,Track B,4644.66,0.22,37.94,123.94,63.88,520
+
+=== chart7_inference_time_and_tradeoff.csv (2574B) ===
+algorithm,backbone_model,최적 Track,평균 추론 시간 (ms),평균 추론 시간 (s),초당 처리 속도 (FPS),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),최소 추론 시간 (ms),최대 추론 시간 (ms),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",측정 이미지 수 (N_images)
+Metric3D_V2,metric3d_convnext_large,Track A,129.97,0.13,7.69,120.03,24.34,118.37,386.85,5301.24,12557.11,7489.29,520
+Metric3D_V2,metric3d_vit_small,Track A,145.48,0.145,6.87,103.25,679.21,95.69,15594.77,43.23,293.42,118.68,520
+UniDepthV2,unidepth-v2-vitb14,Track C,157.64,0.158,6.34,147.86,23.9,143.93,238.61,34.32,198.51,83.83,2080
+UniDepthV2,unidepth-v2-vits14,Track C,163.61,0.164,6.11,162.1,56.91,113.53,2279.84,55.75,248.61,113.91,2080
+UniDepthV2,unidepth-v2-vitl14,Track C,268.67,0.269,3.72,268.17,5.25,265.53,477.39,29.45,154.74,67.23,2080
+DepthAnythingV2,dav2-metric-indoor-small,Track A,361.05,0.361,2.77,348.43,79.52,280.26,1876.74,34.61,207.05,86.61,520
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,369.66,0.37,2.71,356.75,38.44,329.1,546.43,369.02,1422.7,686.77,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,371.85,0.372,2.69,352.92,37.78,334.25,609.06,46.33,218.8,98.34,520
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,376.0,0.376,2.66,365.92,42.46,288.88,506.42,243.37,1364.99,581.6,520
+MetaDepth,hyden_mogev2_metric_point,Track D,385.25,0.385,2.6,379.53,84.07,365.67,2285.87,45.96,192.15,90.05,520
+ZeoDepth,ZoeD_N,Track A,448.89,0.449,2.23,447.47,30.51,435.7,1133.14,30.17,259.35,99.28,520
+Metric3D_V2,metric3d_vit_large,Track A,461.94,0.462,2.16,461.1,10.55,458.34,698.09,41.91,86.95,55.49,520
+ZeoDepth,ZoeD_NK,Track A,483.45,0.483,2.07,475.64,174.67,460.84,4455.96,25.88,263.4,97.5,520
+DepthAnythingV3,da3metric-large,Track A,488.3,0.488,2.05,469.68,85.99,373.25,772.72,55.15,184.09,94.03,520
+NDDepth,NDDepth_N,Track A,504.05,0.504,1.98,500.84,64.54,485.08,1966.15,26.35,204.42,80.05,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,542.2,0.542,1.84,541.07,10.37,530.31,745.19,459.49,1708.41,836.11,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,547.81,0.548,1.83,546.32,11.15,533.14,736.78,47.03,178.63,86.71,520
+Metric3D_V2,metric3d_vit_giant2,Track A,1242.7,1.243,0.8,1241.39,7.05,1229.31,1280.14,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,3303.43,3.303,0.3,3282.15,100.78,3166.88,3827.63,334.1,1325.36,633.02,520
+DepthAnythingV3,da3nested-giant-large,Track A,4623.84,4.624,0.22,4604.62,160.39,4281.98,5676.44,31.39,64.32,41.32,1040
+
+=== chart7_single_vs_multi_by_distance.csv (977B) ===
+distance_m,거리 구간 (Range),"UniDepthV2_Single(sg, %)","UniDepthV2_Multi(mt, %)","Metric3D_V2_Single(sg, %)","Metric3D_V2_Multi(mt, %)","ZoeDepth_Single(sg, %)","ZoeDepth_Multi(mt, %)","DepthAnything_Single(sg, %)","DepthAnything_Multi(mt, %)","NDDepth_Single(sg, %)","NDDepth_Multi(mt, %)","PatchRefinerV2_Single(sg, %)","PatchRefinerV2_Multi(mt, %)","MetaDepth_Single(sg, %)","MetaDepth_Multi(mt, %)"
+1.0m,Very Short Range (0.3~1.0m),75.5,74.09,33.57,50.4,148.36,199.67,49.34,56.19,107.65,175.54,78.39,129.99,121.22,110.78
+1.5m,Short Range (1.5~3.0m),27.09,45.64,21.75,19.75,34.5,50.06,37.98,44.04,28.58,46.34,24.23,43.03,82.91,78.92
+2.0m,Short Range (1.5~3.0m),26.5,34.98,42.03,36.28,13.8,16.85,35.95,30.81,15.72,17.61,25.75,30.97,52.81,55.45
+2.5m,Short Range (1.5~3.0m),20.84,21.37,48.16,50.93,17.96,23.52,32.57,24.64,20.38,24.28,23.43,26.97,32.84,25.69
+3.0m,Short Range (1.5~3.0m),23.95,22.82,59.3,58.33,22.94,23.22,28.72,23.94,26.68,26.58,31.15,30.99,20.99,22.85
+
+=== chart7_single_vs_multi_object.csv (878B) ===
+algorithm,대표 사전학습 모델,1.0~3.0m Single(sg) MAPE (%),1.0~3.0m Multi(mt) MAPE (%),"다중 물체 오차 상승폭 (mt-sg, %p)",1.0m(VSR) Single MAPE (%),1.0m(VSR) Multi MAPE (%),1.5~3.0m(SR) Single MAPE (%),1.5~3.0m(SR) Multi MAPE (%),Single 표준편차 (%p),Multi 표준편차 (%p)
+UniDepthV2,unidepth-v2-vitl14,34.09,38.86,4.77,75.5,74.09,24.68,31.06,45.92,43.05
+Metric3D_V2,metric3d_vit_large,41.19,43.16,1.98,33.57,50.4,42.92,41.56,16.75,25.21
+ZoeDepth,ZoeD_NK,45.18,58.53,13.35,148.36,199.67,21.75,27.28,61.46,82.32
+DepthAnything,da3nested-giant-large,36.75,35.19,-1.56,49.34,56.19,33.89,30.54,36.11,45.5
+NDDepth,NDDepth_N,38.18,54.49,16.31,107.65,175.54,22.41,27.69,39.09,69.67
+PatchRefinerV2,patchrefinerv2_u4k,35.8,50.29,14.49,78.39,129.99,26.13,32.65,31.25,52.5
+MetaDepth,hyden_mogev2_metric_point,61.08,57.3,-3.78,121.22,110.78,47.42,45.46,58.27,52.68
+
+=== chart8_inference_time_all_tracks.csv (2640B) ===
+algorithm,backbone_model,track,평균 추론 시간 (ms),초당 처리 속도 (FPS),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",측정 이미지 수 (N_images)
+Metric3D_V2,metric3d_vit_small,Track A,135.29,7.39,43.23,293.42,118.68,520
+Metric3D_V2,metric3d_convnext_large,Track A,136.88,7.31,5301.24,12557.11,7489.29,520
+UniDepthV2,unidepth-v2-vits14,Track D,149.28,6.7,81.05,327.89,155.48,520
+UniDepthV2,unidepth-v2-vits14,Track B,150.75,6.63,79.89,325.13,153.84,520
+UniDepthV2,unidepth-v2-vits14,Track C,152.41,6.56,55.75,248.61,113.91,520
+UniDepthV2,unidepth-v2-vits14,Track A,158.62,6.3,99.52,349.58,174.93,520
+UniDepthV2,unidepth-v2-vitb14,Track D,159.91,6.25,53.65,265.37,117.5,520
+UniDepthV2,unidepth-v2-vitb14,Track B,162.07,6.17,52.58,263.08,116.06,520
+UniDepthV2,unidepth-v2-vitb14,Track A,162.75,6.14,73.61,297.26,141.06,520
+UniDepthV2,unidepth-v2-vitb14,Track C,163.63,6.11,34.32,198.51,83.83,520
+UniDepthV2,unidepth-v2-vitl14,Track A,312.0,3.21,80.44,247.03,130.68,520
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,326.01,3.07,243.37,1364.99,581.6,520
+UniDepthV2,unidepth-v2-vitl14,Track D,336.64,2.97,56.78,220.62,106.18,520
+DepthAnythingV2,dav2-metric-indoor-small,Track A,344.4,2.9,34.61,207.05,86.61,520
+UniDepthV2,unidepth-v2-vitl14,Track C,371.66,2.69,29.45,154.74,67.23,520
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,377.39,2.65,369.02,1422.7,686.77,520
+UniDepthV2,unidepth-v2-vitl14,Track B,380.66,2.63,55.61,218.65,104.78,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,383.39,2.61,46.33,218.8,98.34,520
+MetaDepth,hyden_mogev2_metric_point,Track D,392.93,2.54,45.96,192.15,90.05,520
+DepthAnythingV3,da3metric-large,Track A,437.84,2.28,55.15,184.09,94.03,520
+Metric3D_V2,metric3d_vit_large,Track A,558.69,1.79,41.91,86.95,55.49,520
+ZoeDepth,ZoeD_NK,Track A,569.04,1.76,25.88,263.4,97.5,520
+NDDepth,NDDepth_N,Track A,591.57,1.69,26.35,204.42,80.05,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,611.31,1.64,459.49,1708.41,836.11,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,618.1,1.62,47.03,178.63,86.71,520
+ZoeDepth,ZoeD_N,Track A,672.3,1.49,30.17,259.35,99.28,520
+NDDepth,NDDepth_K,Track A,799.21,1.25,44.43,408.92,154.35,520
+Metric3D_V2,metric3d_vit_giant2,Track A,1399.93,0.71,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_u4k,Track A,3053.85,0.33,31.0,172.22,73.58,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,3420.59,0.29,334.1,1325.36,633.02,520
+DepthAnythingV3,da3nested-giant-large,Track B,4412.82,0.23,37.94,123.95,63.88,520
+DepthAnythingV3,da3nested-giant-large,Track A,4437.19,0.23,31.39,64.32,41.32,520
+
+=== chart8_inference_time_and_tradeoff.csv (2777B) ===
+algorithm,backbone_model,최적 Track,평균 추론 시간 (ms),평균 추론 시간 (s),초당 처리 속도 (FPS),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),최소 추론 시간 (ms),최대 추론 시간 (ms),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",측정 이미지 수 (N_images)
+Metric3D_V2,metric3d_vit_small,Track A,135.29,0.135,7.39,123.9,223.54,111.6,5219.15,43.23,293.42,118.68,520
+Metric3D_V2,metric3d_convnext_large,Track A,136.88,0.137,7.31,134.25,8.84,132.2,311.62,5301.24,12557.11,7489.29,520
+UniDepthV2,unidepth-v2-vits14,Track C,152.77,0.153,6.55,142.22,62.13,116.11,2801.3,55.75,248.61,113.91,2080
+UniDepthV2,unidepth-v2-vitb14,Track C,162.09,0.162,6.17,160.64,6.14,156.08,236.7,34.32,198.51,83.83,2080
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,326.01,0.326,3.07,324.07,14.54,302.08,391.72,243.37,1364.99,581.6,520
+DepthAnythingV2,dav2-metric-indoor-small,Track A,344.4,0.344,2.9,339.69,69.85,305.73,1880.1,34.61,207.05,86.61,520
+UniDepthV2,unidepth-v2-vitl14,Track C,350.24,0.35,2.86,339.76,36.5,287.65,567.27,29.45,154.74,67.23,2080
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,377.39,0.377,2.65,374.06,12.51,359.92,492.1,369.02,1422.7,686.77,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,383.39,0.383,2.61,381.62,14.0,362.35,540.8,46.33,218.8,98.34,520
+MetaDepth,hyden_mogev2_metric_point,Track D,392.93,0.393,2.54,385.62,71.02,372.91,1989.38,45.96,192.15,90.05,520
+DepthAnythingV3,da3metric-large,Track A,437.84,0.438,2.28,428.78,32.83,380.03,739.72,55.15,184.09,94.03,520
+Metric3D_V2,metric3d_vit_large,Track A,558.69,0.559,1.79,573.67,26.17,518.73,627.97,41.91,86.95,55.49,520
+ZoeDepth,ZoeD_NK,Track A,569.04,0.569,1.76,558.94,198.24,543.82,5076.17,25.88,263.4,97.5,520
+NDDepth,NDDepth_N,Track A,591.57,0.592,1.69,585.69,66.07,569.98,2071.55,26.35,204.42,80.05,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,611.31,0.611,1.64,613.25,18.94,582.69,814.23,459.49,1708.41,836.11,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,618.1,0.618,1.62,614.22,19.7,594.09,903.8,47.03,178.63,86.71,520
+ZoeDepth,ZoeD_N,Track A,672.3,0.672,1.49,713.58,83.93,517.83,1162.26,30.17,259.35,99.28,520
+NDDepth,NDDepth_K,Track A,799.21,0.799,1.25,805.65,23.64,716.16,874.54,44.43,408.92,154.35,520
+Metric3D_V2,metric3d_vit_giant2,Track A,1399.93,1.4,0.71,1398.04,15.33,1384.44,1617.81,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_u4k,Track A,3053.85,3.054,0.33,2847.15,449.36,2725.56,5451.72,31.0,172.22,73.58,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,3420.59,3.421,0.29,3365.12,203.65,3119.34,4648.75,334.1,1325.36,633.02,520
+DepthAnythingV3,da3nested-giant-large,Track A,4425.01,4.425,0.23,4398.8,265.21,3829.07,5663.75,31.39,64.32,41.32,1040
+
+=== chart8_single_vs_multi_by_distance.csv (987B) ===
+distance_m,거리 구간 (Range),"UniDepthV2_Single(sg, %)","UniDepthV2_Multi(mt, %)","Metric3D_V2_Single(sg, %)","Metric3D_V2_Multi(mt, %)","ZeoDepth_Single(sg, %)","ZeoDepth_Multi(mt, %)","DepthAnything_Single(sg, %)","DepthAnything_Multi(mt, %)","NDDepth_Single(sg, %)","NDDepth_Multi(mt, %)","PatchRefinerV2_Single(sg, %)","PatchRefinerV2_Multi(mt, %)","MetaDepth_Single(sg, %)","MetaDepth_Multi(mt, %)"
+1.0m,Very Short Range (0.3~1.0m),75.5,74.09,33.57,50.4,148.36,199.67,49.34,56.19,107.65,175.54,894.27,1025.84,121.22,110.78
+1.5m,Short Range (1.5~3.0m),27.09,45.64,21.75,19.75,34.5,50.06,37.98,44.04,28.58,46.34,513.69,584.52,82.91,78.92
+2.0m,Short Range (1.5~3.0m),26.5,34.98,42.03,36.28,13.8,16.85,35.95,30.82,15.72,17.61,325.85,349.84,52.81,55.45
+2.5m,Short Range (1.5~3.0m),20.84,21.37,48.16,50.93,17.96,23.52,32.57,24.64,20.38,24.28,285.34,232.75,32.84,25.69
+3.0m,Short Range (1.5~3.0m),23.95,22.82,59.3,58.33,22.94,23.22,28.72,23.94,26.68,26.58,195.78,197.97,20.99,22.85
+
+=== chart8_single_vs_multi_object.csv (893B) ===
+algorithm,대표 사전학습 모델,1.0~3.0m Single(sg) MAPE (%),1.0~3.0m Multi(mt) MAPE (%),"다중 물체 오차 상승폭 (mt-sg, %p)",1.0m(VSR) Single MAPE (%),1.0m(VSR) Multi MAPE (%),1.5~3.0m(SR) Single MAPE (%),1.5~3.0m(SR) Multi MAPE (%),Single 표준편차 (%p),Multi 표준편차 (%p)
+UniDepthV2,unidepth-v2-vitl14,34.09,38.86,4.77,75.5,74.09,24.68,31.06,45.92,43.05
+Metric3D_V2,metric3d_vit_large,41.19,43.16,1.98,33.57,50.4,42.92,41.56,16.75,25.21
+ZeoDepth,ZoeD_NK,45.18,58.53,13.35,148.36,199.67,21.75,27.28,61.46,82.32
+DepthAnything,da3nested-giant-large,36.75,35.19,-1.56,49.34,56.19,33.89,30.55,36.1,45.5
+NDDepth,NDDepth_N,38.18,54.49,16.31,107.65,175.54,22.41,27.69,39.09,69.67
+PatchRefinerV2,patchrefinerv2_cityscapes,433.28,461.02,27.74,894.27,1025.84,328.59,335.98,271.79,329.9
+MetaDepth,hyden_mogev2_metric_point,61.08,57.3,-3.78,121.22,110.78,47.42,45.46,58.27,52.68
+
+=== chart9_vram_all_tracks.csv (3577B) ===
+algorithm,backbone_model,track,모델 가중치 VRAM (MB),"평균 피크 할당 VRAM (Allocated, MB)","최대 피크 할당 VRAM (Allocated Max, MB)","평균 피크 예약 VRAM (Reserved, MB)","최대 피크 예약 VRAM (Reserved Max, MB)","Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",VRAM 측정 이미지 수 (N_images)
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,103.55,229.09,229.09,310.0,310.0,243.37,1364.99,581.6,520
+DepthAnythingV2,dav2-metric-indoor-small,Track A,102.66,230.69,230.69,329.96,330.0,34.61,207.05,86.61,520
+Metric3D_V2,metric3d_vit_small,Track A,152.41,386.04,387.89,495.98,496.0,43.23,293.42,118.68,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,383.4,590.86,590.86,752.0,752.0,46.33,218.8,98.34,520
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,383.4,590.86,590.86,752.0,752.0,369.02,1422.7,686.77,520
+UniDepthV2,unidepth-v2-vits14,Track C,138.78,691.76,691.76,916.0,916.0,55.75,248.61,113.91,520
+UniDepthV2,unidepth-v2-vits14,Track B,138.78,691.0,691.0,920.0,920.0,79.89,325.13,153.84,520
+UniDepthV2,unidepth-v2-vits14,Track D,138.78,691.0,691.0,920.0,920.0,81.05,327.89,155.48,520
+UniDepthV2,unidepth-v2-vits14,Track A,138.76,691.76,691.76,916.05,942.0,99.52,349.58,174.93,520
+Metric3D_V2,metric3d_convnext_large,Track A,787.69,1020.4,1020.4,1172.0,1172.0,5301.24,12557.11,7489.29,520
+UniDepthV2,unidepth-v2-vitb14,Track B,459.82,1263.1,1263.1,1612.0,1612.0,52.58,263.08,116.06,520
+UniDepthV2,unidepth-v2-vitb14,Track D,459.82,1263.1,1263.1,1612.0,1612.0,53.65,265.37,117.5,520
+UniDepthV2,unidepth-v2-vitb14,Track C,459.82,1264.28,1264.28,1618.0,1618.0,34.32,198.51,83.83,520
+UniDepthV2,unidepth-v2-vitb14,Track A,459.82,1264.28,1264.28,1618.0,1618.0,73.61,297.26,141.06,520
+DepthAnythingV3,da3metric-large,Track A,1284.24,1529.53,1529.53,1800.0,1800.0,55.15,184.09,94.03,520
+NDDepth,NDDepth_N,Track A,1351.24,1634.38,1635.52,1838.04,1858.0,26.35,204.42,80.05,520
+NDDepth,NDDepth_K,Track A,1354.14,1746.48,1746.48,1960.0,1960.0,44.43,408.92,154.35,520
+MetaDepth,hyden_mogev2_metric_point,Track D,1439.64,1850.31,1850.31,2010.0,2010.0,45.96,192.15,90.05,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,1287.86,1660.88,1660.88,2106.0,2106.0,47.03,178.63,86.71,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,1287.86,1660.88,1660.88,2106.0,2106.0,459.49,1708.41,836.11,520
+Metric3D_V2,metric3d_vit_large,Track A,1582.77,2032.02,2032.02,2200.0,2200.0,41.91,86.95,55.49,520
+ZoeDepth,ZoeD_NK,Track A,1491.18,2186.89,2188.79,2445.24,2610.0,25.88,263.4,97.5,520
+ZoeDepth,ZoeD_N,Track A,1486.19,2204.21,2205.77,2503.87,2686.0,30.17,259.35,99.28,520
+UniDepthV2,unidepth-v2-vitl14,Track B,1358.85,2541.15,2541.15,3054.0,3054.0,55.61,218.65,104.78,520
+UniDepthV2,unidepth-v2-vitl14,Track D,1358.85,2541.15,2541.15,3054.0,3054.0,56.78,220.62,106.18,520
+UniDepthV2,unidepth-v2-vitl14,Track C,1358.85,2541.74,2541.74,3116.0,3116.0,29.45,154.74,67.23,520
+UniDepthV2,unidepth-v2-vitl14,Track A,1358.85,2541.74,2541.74,3116.0,3116.0,80.44,247.03,130.68,520
+DepthAnythingV3,da3nested-giant-large,Track B,8.14,5601.37,5601.37,6092.0,6092.0,37.94,123.95,63.88,520
+DepthAnythingV3,da3nested-giant-large,Track A,17.95,5601.37,5601.54,6091.97,6092.0,31.39,64.32,41.32,520
+PatchRefinerV2,patchrefinerv2_u4k,Track A,1667.15,5350.92,5354.13,6069.18,6148.0,31.0,172.22,73.58,520
+Metric3D_V2,metric3d_vit_giant2,Track A,5329.45,5935.32,5935.32,6214.0,6214.0,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,1767.37,5444.05,5446.81,6143.63,6254.0,334.1,1325.36,633.02,520
+
+=== chart9_vram_comparison.csv (2888B) ===
+algorithm,backbone_model,최적 Track,모델 가중치 VRAM (MB),"평균 피크 할당 VRAM (Allocated, MB)","최대 피크 할당 VRAM (Allocated Max, MB)","평균 피크 예약 VRAM (Reserved, MB)","최대 피크 예약 VRAM (Reserved Max, MB)",최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),"Short Range MAPE (1.5~3.0m, %)","Very Short Range MAPE (0.3~1.0m, %)","Overall MAPE (0.3~3.0m, %)",VRAM 측정 이미지 수 (N_images)
+DepthAnythingV2,dav2-metric-outdoor-small,Track A,103.55,229.09,229.09,310.0,310.0,0.22,0.3,243.37,1364.99,581.6,520
+DepthAnythingV2,dav2-metric-indoor-small,Track A,102.66,230.69,230.69,329.96,330.0,0.23,0.32,34.61,207.05,86.61,520
+Metric3D_V2,metric3d_vit_small,Track A,152.41,386.04,387.89,495.98,496.0,0.38,0.48,43.23,293.42,118.68,520
+DepthAnythingV2,dav2-metric-indoor-base,Track A,383.4,590.86,590.86,752.0,752.0,0.58,0.73,46.33,218.8,98.34,520
+DepthAnythingV2,dav2-metric-outdoor-base,Track A,383.4,590.86,590.86,752.0,752.0,0.58,0.73,369.02,1422.7,686.77,520
+UniDepthV2,unidepth-v2-vits14,Track C,138.78,691.38,691.76,918.01,942.0,0.68,0.92,55.75,248.61,113.91,2080
+Metric3D_V2,metric3d_convnext_large,Track A,787.69,1020.4,1020.4,1172.0,1172.0,1.0,1.14,5301.24,12557.11,7489.29,520
+UniDepthV2,unidepth-v2-vitb14,Track C,459.82,1263.69,1264.28,1615.0,1618.0,1.23,1.58,34.32,198.51,83.83,2080
+DepthAnythingV3,da3metric-large,Track A,1284.24,1529.53,1529.53,1800.0,1800.0,1.49,1.76,55.15,184.09,94.03,520
+NDDepth,NDDepth_N,Track A,1351.24,1634.38,1635.52,1838.04,1858.0,1.6,1.81,26.35,204.42,80.05,520
+NDDepth,NDDepth_K,Track A,1354.14,1746.48,1746.48,1960.0,1960.0,1.71,1.91,44.43,408.92,154.35,520
+MetaDepth,hyden_mogev2_metric_point,Track D,1439.64,1850.31,1850.31,2010.0,2010.0,1.81,1.96,45.96,192.15,90.05,520
+DepthAnythingV2,dav2-metric-indoor-large,Track A,1287.86,1660.88,1660.88,2106.0,2106.0,1.62,2.06,47.03,178.63,86.71,520
+DepthAnythingV2,dav2-metric-outdoor-large,Track A,1287.86,1660.88,1660.88,2106.0,2106.0,1.62,2.06,459.49,1708.41,836.11,520
+Metric3D_V2,metric3d_vit_large,Track A,1582.77,2032.02,2032.02,2200.0,2200.0,1.98,2.15,41.91,86.95,55.49,520
+ZoeDepth,ZoeD_NK,Track A,1491.18,2186.89,2188.79,2445.24,2610.0,2.14,2.55,25.88,263.4,97.5,520
+ZoeDepth,ZoeD_N,Track A,1486.19,2204.21,2205.77,2503.87,2686.0,2.15,2.62,30.17,259.35,99.28,520
+UniDepthV2,unidepth-v2-vitl14,Track C,1358.85,2541.44,2541.74,3085.0,3116.0,2.48,3.04,29.45,154.74,67.23,2080
+DepthAnythingV3,da3nested-giant-large,Track A,13.04,5601.37,5601.54,6091.98,6092.0,5.47,5.95,31.39,64.32,41.32,1040
+PatchRefinerV2,patchrefinerv2_u4k,Track A,1667.15,5350.92,5354.13,6069.18,6148.0,5.23,6.0,31.0,172.22,73.58,520
+Metric3D_V2,metric3d_vit_giant2,Track A,5329.45,5935.32,5935.32,6214.0,6214.0,5.8,6.07,385.33,1792.93,809.8,520
+PatchRefinerV2,patchrefinerv2_cityscapes,Track A,1767.37,5444.05,5446.81,6143.63,6254.0,5.32,6.11,334.1,1325.36,633.02,520
+

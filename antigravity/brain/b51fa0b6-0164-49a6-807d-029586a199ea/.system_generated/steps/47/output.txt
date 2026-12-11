@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Image size (W, H): (2448, 2048)

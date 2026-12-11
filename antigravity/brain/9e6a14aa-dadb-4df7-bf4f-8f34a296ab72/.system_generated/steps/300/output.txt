@@ -1,0 +1,22 @@
+The search for "What is the exact official publication venue and DOI or citation for Metric3D v2 (arXiv:2404.15506) — was it published in IEEE TPAMI 2024? And is PatchRefiner V2 (arXiv:2501.01121) published in a conference or arXiv preprint?" returned the following summary:
+### 1. Metric3D v2 (arXiv:2404.15506)
+* **Was it published in IEEE TPAMI 2024?** Yes.
+* **Official Journal Publication Details & Citation:**
+  * **Journal:** *IEEE Transactions on Pattern Analysis and Machine Intelligence* (TPAMI), vol. 46, no. 12, pp. 10579–10596, December 2024[1][2].
+  * **DOI:** `10.1109/TPAMI.2024.3444912`[1]
+  * **Full Citation:** 
+    > M. Hu et al., "Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-Shot Metric Depth and Surface Normal Estimation," in *IEEE Transactions on Pattern Analysis and Machine Intelligence*, vol. 46, no. 12, pp. 10579-10596, Dec. 2024, doi: 10.1109/TPAMI.2024.3444912.
+
+---
+
+### 2. PatchRefiner V2 (arXiv:2501.01121)
+* **Was it published in a conference or is it an arXiv preprint?** It was accepted and published at a peer-reviewed conference (**ICLR**)[3][4].
+* **Publication Venue:** Published in the proceedings of **ICLR (International Conference on Learning Representations)**[3][4].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeQcYHeDgGjcpsRTYN4GWZX7tZCCFR5y3keGiP8LiCXUIOgXuN36CrlT9oyHJ7Iza8toIKZzLEMvKDClpJw9s3vj32eH0yxs7PchQryA0xNTZpx9nEdw==)
+[2] [nih.gov](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSLKMP_hHzhS6Y_Vf-YnA5AxXFgFHdOoRCv9-Ek-VzFTeuGnGwup7xKgM9kNHyopmjVWbPSofIMRACCt86rA0Ecu5Ie52V1yZ7dS8XJ_oPI18F2vBqpnFvSLlqtqZ78w==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoom36aypYfS1FfDuhyxN8531FLSPsp4wdhlZ43xPaWNBPtbmB-n506uZ1QW6txaXo2HP5eOBJHznsKRNDRmg7ZPVa4Ucvs0faIwyGLVtj6Uk1OZRY9emL_JNTNIK4aQ==)
+[4] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWIQiO1J6Qr6ik4KGnddQ3yxLX426QXolvLbQuMq4HxRviT-lm2F4ZoPfVo6cv8uUB_EbkKFzVH1j16BtsRI5c8Q655WWD1zB52B6OCjKQsfXwHqErwX2Gsq_FWAiMRrB2dgFsGTFpW_5A4uiYa-XUkNL8kb9gaseoPNjVsL9hsAP63RUpHMJ7RRnvd5kra4D42YMhnnJuPtYg9fge91i2cqDZ)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

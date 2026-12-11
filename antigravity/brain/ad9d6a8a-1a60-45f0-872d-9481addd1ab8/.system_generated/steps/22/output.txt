@@ -1,0 +1,11 @@
+Created At: 2026-11-16T14:27:19+09:00
+Completed At: 2026-11-16T14:27:20+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/_mathtext_data.py:759:    'eqcirc'                 : 0x2256,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2061:      \curlyeqprec  \curlyeqsucc  \eqcirc      \eqcolon
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/PIL/ImageFont.py:1241:BIUwAAAAEAFP/4ARQCiQAXAAATERQXHgE3FQYjIiYnJjURIzUzNTMVMxWxAQMmMx8qMjMEAUdHVmM
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/PIL/ImageFont.py:1258:yNjRgakREakSTNCEhNCECwEJqQkJqCiM4IyM4AAAAAAIAUAAAAfQCCwALAA8AAAEzFSMVIzUjNTM1
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/fontTools/agl.py:551:Qcircle;24C6
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/fontTools/agl.py:3222:qcircle;24E0

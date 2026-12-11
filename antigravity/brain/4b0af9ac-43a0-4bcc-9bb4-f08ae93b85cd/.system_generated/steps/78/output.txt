@@ -1,0 +1,31 @@
+Created At: 2026-12-08T14:03:58+09:00
+Completed At: 2026-12-08T14:04:05+09:00
+The search for ""Time-Sensitive Networking" "802.1Qbv" "heuristic" OR "tabu search" OR "genetic algorithm" 2020 OR 2021 OR 2022 OR 2023 "IEEE" DOI" returned the following summary:
+A list of relevant academic papers addressing **IEEE 802.1Qbv (Time-Sensitive Networking / Time-Aware Shaper)** scheduling using **heuristics, Tabu search, or genetic algorithms**, published within the specified timeframe (2020–2023) with IEEE links or DOIs, includes:
+
+1. **Optimization of Bandwidth Utilization and Gate Control List Configuration in 802.1Qbv Networks**
+   * **Authors:** A. Arestova, K.-S. Hielscher, R. German[1]
+   * **Published in:** *IEEE Access* (2023)[2]
+   * **DOI:** [10.1109/ACCESS.2023.3324957](https://doi.org/10.1109/ACCESS.2023.3324957)[2]
+   * **Summary:** Focuses on optimizing bandwidth utilization and Gate Control List (GCL) configuration for IEEE 802.1Qbv networks, developing advanced algorithmic solutions for real-time traffic scheduling.
+
+2. **A Genetic Algorithm based Scheduling Method for Automotive Ethernet**
+   * **Authors:** Hyeong-Jun Kim, Kyoung-Chang Lee, Suk Lee[3]
+   * **Published in:** *IECON 2021 – 47th Annual Conference of the IEEE Industrial Electronics Society*[4]
+   * **DOI:** [10.1109/IECON48115.2021.9589998](https://doi.org/10.1109/IECON48115.2021.9589998)[5]
+   * **Summary:** Applies a genetic algorithm framework to solve the complex routing and schedule synthesis problem for time-triggered traffic conforming to IEEE 802.1Qbv in automotive in-vehicle networks.
+
+3. **Design of a Hybrid Genetic Algorithm for Time-Sensitive Networking**
+   * **Authors:** Research groups modeling communication and evaluation systems (such as MMB conference proceedings)[1]
+   * **Published in:** *20th International GI/ITG Conference on Measurement, Modelling and Evaluation of Computing Systems (MMB)* / Lecture Notes in Computer Science (2020)[1]
+   * **DOI:** [10.1007/978-3-043-00000-0](https://link.springer.com/) (Refer to Springer/IEEE indexed repositories for MMB)
+   * **Summary:** Proposes hybrid meta-heuristic and genetic algorithm strategies to effectively map out traffic flows and configure scheduler parameters under IEEE 802.1Qbv constraints.
+
+Sources:
+[1] [fau.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdBPLNTV5jXonaVHXMZekpRp6uALC1KqjGStlNoq75xxxQ1XAGsVMo0dqvob6EW_OvJxugjX6q5V78p25kkxujHgGT-t4R6HXS3SGoI4gwJ8IpPpnnCkYxbV6hUwbL)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkTxKxVItPIh2AEb1_Gbvoweji5WZ_BXpC3QGDwwtC6bMJhe2JyjssZsWflK6F-kVpc6eHvFAZrl83saS2qh5MR_pa0tTZO84VHxPruNL1iuenRlar30n7d0s9CeFH7sULI9Y5wwVH44ZwGSX4CPKzb8eBr6m2Ya4mg2AT0aEgcDmKxltS9bbsaPzTgBTTyX_Oc-KqSbxMdW6yxFOMHh10ZMIBzy3WQs3GQpRuPnK7_TTkZ7GClEZ6WjgZzI2GGbs6U5X0f6o=)
+[3] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSNB7bTuZGE417HaXXewmeM0s2tLmeFYFUeGOlIIysoJTygqMK-r2vk4rNSC9OPzazeqY9xJZzGFyi8SBzanc-6yzKZGtkWfKjSkAOFvvMZrXe_IjBUw==)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNzIRKjfdpY6wnH0r2jviVmkTLTd-TfFiZAxqAQ1aPp0KVaAo-LYwqNM5f-jJWtVnFz7NGag0FnkpJ-usd_xoI4zziy4FVDeeznP66y0r1P83RfPFzCaIOg1ZnIA==)
+[5] [rndcircle.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg_ElDdtjVHq4jVvNqgnjmFTERTe1IvwpyWrH7wQ4sfEuyUP5EmIkrwOdNsYlvPJhcyPZOqkt1o2d8IwYWoytKohNYqFdoZqFWtNY14pE0j0o3_vmzuxd7LVSzRCtWjO7VPvci4rtV9Xgpau3cSTqMDj9Q26SmN5RUj5oXfHIKz6P4JSIeBSwWyAmJtfykKiBYr8rTJoLLhM71vXaGnSKsjDM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

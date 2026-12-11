@@ -1,0 +1,16 @@
+The search for ""ZoeDepth" "7.7" "7.5" "12.3" "18.6" NYUv2 SUN RGB-D DIODE" returned the following summary:
+The numbers **7.5**, **7.7**, **12.3**, and **18.6** frequently appear together in literature discussing monocular depth estimation benchmarks (such as papers comparing **ZoeDepth** against newer architectures like *ECoDepth*)[1][2]. 
+
+Specifically, they correspond to performance improvements or error metrics (such as **mean relative improvement percentages** over baseline models like *NeWCRFs*) when evaluating zero-shot cross-dataset transfer on standard indoor/outdoor depth datasets: **NYUv2**, **SUN RGB-D**, **DIODE**, and **HyperSim**[1][2].
+
+### Context in Monocular Depth Estimation:
+* **ZoeDepth** (Bhat et al., 2023) introduced a unified approach combining relative depth pretraining with metric depth fine-tuning using metric bins modules[3][4].
+* When evaluating how well models trained on **NYUv2** generalize zero-shot to other datasets, papers like *ECoDepth* contrast their improvements against ZoeDepth's reported baseline transfer metrics across benchmarks like **SUN RGB-D**, **iBims-1**, **DIODE**, and **HyperSim**[1][2].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9dlEVtecfOaFAccaMUio2fq52V2VR3cpU50fK9ZVJzhZcEIEuo3J0WjQxnHK7ZbM6gNKr6M4kshwA1p_QXf1uI4L9cU6Ac2wHhi0AG_l5dx21EgeCuindHA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBFQNkf6kEYHiq-9xbjhtKugIYlWLRrdxrz6ZYCk4nZA1QkWiB7dWEnQr9oIKfMSPGByZSoDF_9VsXLcmAcw0LMt5D_PpuAkmkHkwnq3bvYw-ME2ZGDw==)
+[3] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXeVEd8wYVhGOfT0MDqXpbYyL2LCEMZdR7jl_UVJudUbegKAsBNTgfhG8f1WcUeTy4-Rw8XaJf_9H5qq5J7CqoSSBmFIp2-UtfXdXlAfVko8qE2DoM5H1iEzr1HOI-SIb-)
+[4] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjn2OxxTqosoNyEi86M_1mVNtlM84uufUcSz5a1RnNbYolz-H-XGxdtwA8N4ATAE7zJDGVnoTW0FOy_ab620eMA55IkGWseUJwKmQTW2BNJRZl8hyetAoRgGeI9Yr36bIm68SytwDJgSg=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,14 @@
+The search for ""HyDen" "MoGe" "8.3" "19.1" "MetaDepth" NYUv2 ETH3D" returned the following summary:
+These keywords relate to **HyDen** (a hybrid dual-path vision encoder for high-resolution monocular 3D geometry published at **ICLR 2026** by Meta Reality Labs)[1][2] and its accompanying codebase, **MetaDepth**[2]. 
+
+Here is a breakdown of the components:
+
+* **HyDen & MoGe (MoGe-v2):** HyDen integrates a low-resolution transformer branch (for global context) with a full-resolution CNN branch (for fine detail)[1]. The *HyDen-MoGeV2* variant is designed for high-resolution tasks like metric 3D point map estimation and surface normal prediction[2].
+* **MetaDepth:** The official open-source repository (`facebookresearch/metadepth`) containing model architectures, loading utilities, and inference scripts for Meta's monocular depth, point map, and surface normal foundation models[2].
+* **NYUv2 & ETH3D:** Standard benchmark datasets commonly used to evaluate depth estimation, 3D reconstruction, and monocular geometry accuracy.
+
+Sources:
+[1] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmkEPUOhnMXvNZB5snYhFn4Cr7VsTXfkdPmCO7Ft5o3gFlnzjwLC4enxOdS1_a80PMxHm2Cjjsd3ngpgc267kh5JjbLdknLxkLLbrfnPjC4Om8l6wzAs3GbpSKpAy2l0-z_zZ0Ok6C7TR5nxyg7g==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr30OcPoKH4g05t54-Fm1WjqlCEm0LuCA2TuFPZbAHZI2g4_KGg2DV4wCHDAyXXPNds8S8DJ5p9aC9A_2iIfGYSKIJGEOIFxOg9EuLf59HvJImXBOUfW5aBrrrisNqmhyBhQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

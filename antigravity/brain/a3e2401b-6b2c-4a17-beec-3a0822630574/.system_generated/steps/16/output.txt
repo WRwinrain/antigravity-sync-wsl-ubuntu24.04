@@ -1,0 +1,33 @@
+Created At: 2026-12-08T11:05:36+09:00
+Completed At: 2026-12-08T11:05:37+09:00
+Command exited with code 0.
+
+Command output:
+result_scenarios/20261207_151833_scenario_comparison/plots/individual/:
+합계 1788
+drwxrwxrwx 2 winrain winrain   4096 12월  7 15:18 .
+drwxrwxrwx 4 winrain winrain   4096 12월  7 15:18 ..
+-rw-rw-rw- 1 winrain winrain 225957 12월  7 15:18 01_overall_deadline_miss_rate.png
+-rw-rw-rw- 1 winrain winrain 221311 12월  7 15:18 02_vision_offloading_miss_rate.png
+-rw-rw-rw- 1 winrain winrain 187940 12월  7 15:18 03_latency_and_jitter_stability.png
+-rw-rw-rw- 1 winrain winrain 206271 12월  7 15:18 04_tsn_slot_collision_adaptability.png
+-rw-rw-rw- 1 winrain winrain 249342 12월  7 15:18 05_device_energy_and_eee_saving.png
+-rw-rw-rw- 1 winrain winrain 524437 12월  7 15:18 06_d3qn_multi_scenario_convergence.png
+-rw-rw-rw- 1 winrain winrain 188768 12월  7 15:18 07_cumulative_reward_comparison.png
+
+results/20261207_144410_default/plots/individual/:
+합계 1884
+drwxrwxrwx 2 winrain winrain   4096 12월  7 14:51 .
+drwxrwxrwx 4 winrain winrain   4096 12월  7 14:44 ..
+-rw-rw-rw- 1 winrain winrain 539886 12월  7 14:51 01_reward_convergence.png
+-rw-rw-rw- 1 winrain winrain 107638 12월  7 14:51 02_overall_deadline_miss_rate.png
+-rw-rw-rw- 1 winrain winrain 105762 12월  7 14:51 03_traffic_class_deadline_miss_rate.png
+-rw-rw-rw- 1 winrain winrain 117524 12월  7 14:51 04_latency_and_component_breakdown.png
+-rw-rw-rw- 1 winrain winrain 110803 12월  7 14:51 05_mec_cpu_utilization.png
+-rw-rw-rw- 1 winrain winrain 126416 12월  7 14:51 06_mec_energy_and_usage_ratio.png
+-rw-rw-rw- 1 winrain winrain 119953 12월  7 14:51 07_mec_fairness_and_efficiency.png
+-rw-rw-rw- 1 winrain winrain 138807 12월  7 14:51 08_device_energy_breakdown_and_usage.png
+-rw-rw-rw- 1 winrain winrain 107970 12월  7 14:51 09_eee_idle_power_saving_rate.png
+-rw-rw-rw- 1 winrain winrain 121720 12월  7 14:51 10_tsn_gcl_compliance_and_collision.png
+-rw-rw-rw- 1 winrain winrain 115975 12월  7 14:51 11_tsn_gcl_wait_delay_and_jitter.png
+-rw-rw-rw- 1 winrain winrain 186294 12월  7 14:51 12_tsn_shared_slots_load_heatmap.png

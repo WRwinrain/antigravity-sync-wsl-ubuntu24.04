@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+=== SENTENCE ENDING / PUNCTUATION CHECK ===
+L145 (no period): • 근거리 구간의 대표 모델 성능:
+L146 (no period): ① ZoeDepth 25.88% / NDDepth 26.35%
+L147 (no period): ② UniDepthV2 29.45% / Depth Anything V3 31.39%
+L148 (no period): ③ Depth Anything V2 36.45% / Metric3D v2 41.91%
+L149 (no period): • 추가 비교 결과:
+L150 (no period): ① MetaDepth 45.96% / PatchRefiner V2 334.14%
+L198 (no period): (0.3~1.0m) | 0.3m, 0.5m, 0.7m, 1.0m
+L199 (no period): (4개 구간) | 대표 모델 평균 64.32% ~ 1,325.49%
+L200 (no period): (Depth Anything V3 64.32%가 최선) | 대표 모델에서 오차 증가
+L203 (no period): (1.5~3.0m) | 1.5m, 2.0m, 2.5m, 3.0m
+L204 (no period): (4개 구간) | ZoeDepth 2.0m 16.09%
+L205 (no period): NDDepth 2.0m 17.14%
+L206 (no period):  (PatchRefiner V2 제외) | 2.0~3.0m 구간에서 가장 안정적이나 절대거리 5% 기준 초과
+L237 (no period): (단일 고정) | 산업용 카메라(Hikrobot) +
+L239 (no period): Depth Anything V3(K 적용): 63.88% → 41.32%
+L240 (no period): 8% → 67.23% (절대거리 오차율) | 카메라 정보 및 출력 활용 방식에 따른 절대거리 오차 개선 확인
+L242 (no period): (단일 고정) | 일반 실내 고정 조명
+L243 (no period): 변화에 따른 정량 비교 데이터 없음 | 향후 용접 불꽃·금속 반사·그림자 등 현장 조명 변수 추가 검증 필요
+L287 (no period): • 주요 한계 및 개선 방향:
+L413 (no period): • AI와 ToF의 역할 분담:
+L498 (no period): • 보정 처리 순서(공통 3단계, 2단계에서 센서별 분기):
+L554 (no period): ① 2차 테스트 병행 검증(12월 중순~1월 초):
+L640 (no period): ① 카메라 영상 및 SW 알고리즘만을 활용한 거리 추정
+L641 (no period): ② HW 센서를 학습 및 초기 보정용으로 활용한 SW 기반 거리 추정
+L642 (no period): ③ HW 센서만을 활용한 단독 거리 측정
+L643 (no period): ④ HW 센서와 AI 알고리즘을 실시간으로 결합한 거리 추정
+L644 (no period): ⑤ HW 센서와 AI 알고리즘을 활용한 3D 형상 재구성
+L695 (no period): 사전 테스트 | 과제 협의 전
+L698 (no period): 1차 테스트 | 과제 착수 후
+L701 (no period): ToF 보정 샘플 테스트 | 보정 기능 개발
+L704 (no period): 2차 테스트 | 12월 중순~1월 초
+
+=== POTENTIAL AWKWARD / SENSITIVE PHRASES ===
+확인된 자료가 없어: 1건
+별도 원자료 확인: 1건
+별도 검증: 4건
+별도 평가: 2건
+별도 확인: 2건
+별도 산출: 4건
+별도 협의: 2건
+별도 검토: 0건
+별도 측정: 2건
+어려움: 6건
+가능성이 있음: 5건
+필요가 있음: 8건
+미기재: 3건
+미검증: 5건
+미수행: 2건
+절대 거리: 2건
+가까운 구역: 1건
+단순 깊이: 1건
+시험 모델: 1건
+보급형: 2건
+수작업: 1건
+수동: 4건

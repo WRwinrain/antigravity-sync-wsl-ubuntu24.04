@@ -1,0 +1,42 @@
+Created At: 2026-12-03T16:09:20+09:00
+Completed At: 2026-12-03T16:09:22+09:00
+Command exited with code 0.
+
+Command output:
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt ===
+  abs_scale__base          | abs    |  1 |    1.2180 |    +0.0000 |         0.00 | 
+  abs_scale__opt1_fg       | abs    |  1 |    1.2180 |    +0.0000 |         0.00 | 
+  abs_scale__opt12_both    | abs    |  1 |    1.2180 |    +0.0000 |         0.00 | ransac_inliers=1/1
+  abs_scale__base          | target_1  |   16.50 |    17.89 |    +1.39 |   8.45% |  1.430/1.379  | FAIL
+  abs_scale__opt1_fg       | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+  abs_scale__opt12_both    | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/002. Image_20260828160644358/result_report.txt ===
+  abs_scale__base          | abs    |  1 |    1.5428 |    +0.0000 |         0.00 | 
+  abs_scale__opt1_fg       | abs    |  1 |    1.5428 |    +0.0000 |         0.00 | 
+  abs_scale__opt12_both    | abs    |  1 |    1.5428 |    +0.0000 |         0.00 | ransac_inliers=1/1
+  abs_scale__base          | target_1  |   22.00 |    23.72 |    +1.72 |   7.80% |  1.421/1.432  | FAIL
+  abs_scale__opt1_fg       | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+  abs_scale__opt12_both    | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/003. Image_20260828160813612/result_report.txt ===
+  abs_scale__base          | abs    |  1 |    1.6872 |    +0.0000 |         0.00 | 
+  abs_scale__opt1_fg       | abs    |  1 |    1.6872 |    +0.0000 |         0.00 | 
+  abs_scale__opt12_both    | abs    |  1 |    1.6872 |    +0.0000 |         0.00 | ransac_inliers=1/1
+  abs_scale__base          | target_1  |   12.40 |    13.90 |    +1.50 |  12.11% |  1.479/1.432  | FAIL
+  abs_scale__opt1_fg       | target_1  |   12.40 |    14.62 |    +2.22 |  17.87% |  1.440/1.365  | FAIL
+  abs_scale__opt12_both    | target_1  |   12.40 |    14.62 |    +2.22 |  17.87% |  1.440/1.365  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/004. Image_20260828160925872/result_report.txt ===
+  abs_scale__base          | abs    |  1 |    1.0847 |    +0.0000 |         0.00 | 
+  abs_scale__opt1_fg       | abs    |  1 |    1.0847 |    +0.0000 |         0.00 | 
+  abs_scale__opt12_both    | abs    |  1 |    1.0847 |    +0.0000 |         0.00 | ransac_inliers=1/1
+  abs_scale__base          | target_1  |   16.50 |    19.88 |    +3.38 |  20.46% |  1.635/1.600  | FAIL
+  abs_scale__opt1_fg       | target_1  |   16.50 |    19.58 |    +3.08 |  18.65% |  1.570/1.505  | FAIL
+  abs_scale__opt12_both    | target_1  |   16.50 |    19.58 |    +3.08 |  18.65% |  1.570/1.505  | FAIL
+=== test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/002. Image_20261202192414753/result_report.txt ===
+  abs_scale__base          | abs    | 36 |    1.8551 |    +0.0000 |        22.11 | 
+  abs_scale__opt1_fg       | abs    | 36 |    1.8551 |    +0.0000 |        22.11 | 
+  abs_scale__opt12_both    | abs    | 24 |    1.8338 |    +0.0000 |         2.74 | ransac_inliers=24/36
+  abs_affine__opt12_both   | abs    | 24 |    0.1440 |    +1.3815 |         1.80 | ransac_inliers=24/36
+  abs_scale__base          | target_1  |   12.40 |    13.57 |    +1.17 |   9.47% |  1.504/1.479  | FAIL
+  abs_scale__opt1_fg       | target_1  |   12.40 |    13.26 |    +0.86 |   6.93% |  1.471/1.450  | FAIL
+  abs_scale__opt12_both    | target_1  |   12.40 |    13.11 |    +0.71 |   5.71% |  1.455/1.433  | FAIL
+  abs_affine__opt12_both   | target_1  |   12.40 |    13.56 |    +1.16 |   9.34% |  1.496/1.494  | FAIL

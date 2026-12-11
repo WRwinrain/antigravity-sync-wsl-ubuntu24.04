@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r-- 1 winrain winrain 204935 12월 11 14:41 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx'
+-rw-r--r-- 1 winrain winrain  35187 12월  4 10:42 '순천향대학교 연구 개발에 대한 문의사항 정리_1201.docx'

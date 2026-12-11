@@ -1,0 +1,42 @@
+Created At: 2026-12-01T13:49:43+09:00
+Completed At: 2026-12-01T13:49:45+09:00
+Command exited with code 0.
+
+Command output:
+./module_guide.md:51:├── 1.main_unidepth.py          # UniDepth 벤치마크 실행 스크립트
+./module_guide.md:52:├── 2.main_metric3d.py          # Metric3D 벤치마크 실행 스크립트
+./module_guide.md:53:├── 3.main_zoedepth.py          # ZoeDepth 벤치마크 실행 스크립트
+./module_guide.md:54:├── 4.main_depth_anything.py    # Depth Anything (V2/V3) 벤치마크 실행 스크립트
+./module_guide.md:55:├── 5.main_nddepth.py           # NDDepth 벤치마크 실행 스크립트
+./module_guide.md:56:├── 6.main_patchrefinerv2.py    # PatchRefinerV2 벤치마크 실행 스크립트
+./module_guide.md:57:├── 7.main_metadepth.py         # MetaDepth 벤치마크 실행 스크립트
+./module_guide.md:423:├── 1.main_unidepth.py          # UniDepth benchmark script
+./module_guide.md:424:├── 2.main_metric3d.py          # Metric3D benchmark script
+./module_guide.md:425:├── 3.main_zoedepth.py          # ZoeDepth benchmark script
+./module_guide.md:426:├── 4.main_depth_anything.py    # Depth Anything (V2/V3) benchmark script
+./module_guide.md:427:├── 5.main_nddepth.py           # NDDepth benchmark script
+./module_guide.md:428:├── 6.main_patchrefinerv2.py    # PatchRefinerV2 benchmark script
+./module_guide.md:429:├── 7.main_metadepth.py         # MetaDepth benchmark script
+./README.md:20:| 1 | **UniDepth V2** | `1.main_unidepth.py` | 자동 다운로드 (HF) | O | O | `requires/1.requirements_unidepth.txt` |
+./README.md:21:| 2 | **Metric3D V2** | `2.main_metric3d.py` | 자동 다운로드 (Torch Hub) | X (GT $K$ 필수) | X | `requires/2.requirements_metric3dv2.txt` |
+./README.md:22:| 3 | **ZoeDepth** | `3.main_zoedepth.py` | 자동 다운로드 (Torch Hub) | X (GT $K$ 필수) | X | `requires/3.requirements_zoedepth.txt` |
+./README.md:23:| 4 | **Depth Anything (V2/V3)** | `4.main_depth_anything.py` | 자동 다운로드 (HF) | V3 일부 지원 | X | `requires/4.requirements_depthanything.txt` |
+./README.md:24:| 5 | **NDDepth** | `5.main_nddepth.py` | 수동 배치 ([안내](checkpoint/nddepth/README.md)) | X (GT $K$ 필수) | X | `requires/5.requirements_nddepth.txt` |
+./README.md:25:| 6 | **PatchRefinerV2** | `6.main_patchrefinerv2.py` | 수동 배치 ([안내](checkpoint/patchrefinerv2/README.md)) | X (GT $K$ 필수) | X | `requires/6_requirements_patchrefinerv2.txt` |
+./README.md:26:| 7 | **MetaDepth** | `7.main_metadepth.py` | 수동 배치 ([안내](checkpoint/metadepth/README.md)) | O | O | `requires/7.requirements_metadepth.txt` |
+./README.md:34:├── 1.main_unidepth.py          # 개별 알고리즘 벤치마크 실행 스크립트 (1 ~ 7)
+./README.md:36:├── 7.main_metadepth.py
+./README.md:126:python 1.main_unidepth.py
+./README.md:127:python 2.main_metric3d.py
+./README.md:128:python 3.main_zoedepth.py
+./README.md:129:python 4.main_depth_anything.py
+./README.md:130:python 5.main_nddepth.py
+./README.md:131:python 6.main_patchrefinerv2.py
+./README.md:132:python 7.main_metadepth.py
+./README.md:137:  MDV_SKIP_AUTO_ENV=1 python 1.main_unidepth.py
+./version.md:23:  - `1.main_unidepth.py` ~ `7.main_metadepth.py` 최상단에 `ensure_env()` 적용 (이미 대상 환경이면 즉시 통과, `MDV_SKIP_AUTO_ENV=1`로 비활성화 가능)
+./version.md:50:- **`NDDepth` 전용 `valid_range` 후처리 클리핑 및 경고 로그 제거** (`MDV/nddepth.py`, `5.main_nddepth.py`, `execute_all.py`)
+./version.md:80:  - 기존 `zeodepth`로 잘못 표기되어 있던 스크립트·설정 및 코드 내 명칭을 `zoedepth`로 수정 (`3.main_zoedepth.py`, `execute_all.py`, `export_chart_datasets.py` 등)
+./version.md:91:  - 메인 실행 스크립트 명명 규칙 정리 (`1.main_unidepth.py` ~ `7.main_metadepth.py`)
+./6.main_patchrefinerv2.py:31:#       python 6_main_patchrefinerv2.py --checkpoint prv2M_u4k.pth
+./6.main_patchrefinerv2.py:32:#       python 6_main_patchrefinerv2.py --variant cityscapes

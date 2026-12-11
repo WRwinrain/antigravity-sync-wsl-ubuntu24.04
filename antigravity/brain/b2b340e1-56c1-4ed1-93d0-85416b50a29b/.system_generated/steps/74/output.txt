@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+합계 20
+drwxr-xr-x 4 winrain winrain 4096 11월  2 13:10 .
+drwxr-xr-x 9 winrain winrain 4096 11월  2 12:57 ..
+drwxr-xr-x 4 winrain winrain 4096 11월  2 12:39 plots
+drwxr-xr-x 4 winrain winrain 4096 11월  2 12:39 raw_data
+-rw-r--r-- 1 winrain winrain 1541 11월  2 13:10 scenario_config.json

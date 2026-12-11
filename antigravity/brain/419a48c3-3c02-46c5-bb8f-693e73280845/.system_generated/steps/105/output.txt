@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html

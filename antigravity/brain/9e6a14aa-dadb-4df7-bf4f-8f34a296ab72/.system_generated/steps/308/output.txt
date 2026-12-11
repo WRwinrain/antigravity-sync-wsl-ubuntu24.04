@@ -1,0 +1,7 @@
+The search for "site:arxiv.org/html/2502.20110 "4.68" OR "4.70" OR "6.8" OR "7.8" OR "22.1"" returned the following summary:
+22.1. 74.6. 2.7. 13.6. 78.3. DepthPro [37]. 39.7. 41.2. 77.4. 26.2. 49.7. 75.2. 29.9. 42.1. 83.0. 56.6. 46.5. 79.1. UniDepthV2-Small. 64.6. 44.3. 78.4. 14.6. 37.1. 73.5. 83.3. 68.5. 94.7. 82.1. 59.7. 96.2. UniDepthV2- ... 4.70. 0.183. 0.020. DepthAnythingv2 [29]. 98.4. 99.8. 100. 5.60. 0.206. 0.024. UniDepthV2. 98.8. 99.8. 100. 4.68. 0.180. 0.020. TABLE IV. COMPARISON ON KITTI EIGEN-SPLIT VALIDATION SET[1].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQwP4AgSmxFyyEiWg8xIsLNxS3HY1VJMuGmUayRBk5Ub09ETp-oPmiiDPzK-wQtatqClCu4KrRC7EiVhVoq2RUw9xjdjsNYDNh0bQjRuKan7KVmP2awA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

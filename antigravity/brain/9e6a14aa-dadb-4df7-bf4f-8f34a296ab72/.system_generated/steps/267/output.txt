@@ -1,0 +1,16 @@
+The search for ""Depth Anything V2" "5.6" "7.3" "13.1" "6.6" NYUv2 SUN RGB-D" returned the following summary:
+The numbers **5.6, 7.3, 13.1,** and **6.6** (frequently appearing alongside benchmarks like **NYUv2** and **SUN RGB-D**) typically correspond to performance metrics (such as **Absolute Relative Error (AbsRel) %** or relative error percentages) from evaluation tables comparing monocular depth estimation models like **Depth Anything V2**[1], **ZoeDepth**[2], or similar architectures.
+
+Specifically, in foundational metric depth estimation and cross-dataset evaluations (such as training/fine-tuning on NYUv2 and testing zero-shot or cross-domain on indoor suites like SUN RGB-D):
+* **Absolute Relative Error (AbsRel):** Lower values indicate better performance. Across varying model scales (e.g., ViT-Small vs. ViT-Large backbones) or comparative evaluations against baseline models (like MiDaS or ZoeDepth variants), error rates often land in these percentage ranges depending on whether the evaluation is in-domain or cross-domain (zero-shot transfer from NYUv2 to SUN RGB-D)[3][2]. 
+* **SUN RGB-D & NYUv2:** Both are standard benchmark datasets for indoor depth estimation and 3D scene understanding containing complex indoor clutter, varying lighting, and structural boundaries[4][5]. Depth Anything V2 utilizes fine-tuning pipelines on NYUv2 to adapt its scale-and-shift invariant relative features into accurate metric depth[1][6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhaC1gF5g30OD6K0ztgpwgB53LenWabDsudrGgx6naD2tUpAZdmkAnok5RXERxhN_0VVgZHmwHm9aWWtvxQUlsduC10Km6tTthRtPl9l-wgBtWJW-sx7yWNA==)
+[2] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT1R4aUFrHF2S2873oDnusnbpHEHkPxU0yQP7dp2Zco8NwSXVfB7FVDhcrVTpOBcJ9lkNvhp4VRtAXKdFQwlVEDUdHJpo737_WXdoYiFy5kCiDRpc2jGCt0ShyJzJU5KxO444B066vVc8=)
+[3] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJMnvoCn--uSQx3eexyoLwwFnHHMD8pTjOoYOo25OSNe9gTtg_QwOQzjn8xD0OX0kx6HUweZoqPL8fYQLHXtafXn3IzqxJlT9boyxKJgpfxsRJo1JuCR0QGQDtLCYut71guZskkbvqIu8wWLi6d_njHotjiJZMD7sC-Bv2)
+[4] [nyu.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Tq7x_LJ-xEaLBDW3xTfDEjDlg7fKICenbcNGscoXxvp2ZccEYECI0woh6XkuC1tkpRz45ibhMMmsm1PAqxD4JBrv9kGZbfU2VRwGl9Xn4eZjyKaJR0OF5fwiDQ_-Vdzm81hoELUDadsHjA==)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6smdNWl09zsEdZNK5QhxakNhxidGPOS3gEODtt_Aw51QqLA7ZUmMSuUJvd5udzLLS0_Jn-fNwGsTOW340PuNfsaVvCd_3Myv2aS_uvvbfGEmXteihLAlGNluLmZRswQ==)
+[6] [tistory.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNjony6tUIxFkhzykBEBFx6lKDhF8gcrBPOPECTqalXcQ4SkSdSzoHotiIpdM5RHMmN_jG8I2Z2Z7CTMrIo1RJaG49qLl8MABtEBnlD0T0V1jjqqY2bA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

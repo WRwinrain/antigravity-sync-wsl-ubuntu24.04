@@ -1,0 +1,7 @@
+Created At: 2026-12-08T14:02:23+09:00
+Completed At: 2026-12-08T14:02:38+09:00
+The search for ""partial offloading" "DVFS" OR "D3QN" "mobile edge computing" 2020 OR 2021 OR 2022 OR 2023 OR 2024" returned the following summary:
+- `"partial offloading"` `"DVFS"` `"mobile edge computing"` site:ieeexplore.ieee.org
+- `"partial offloading"` `"D3QN"` `"mobile edge computing"` site:ieeexplore.ieee.org
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

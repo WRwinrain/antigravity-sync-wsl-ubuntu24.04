@@ -1,0 +1,25 @@
+Created At: 2026-12-07T15:21:04+09:00
+Completed At: 2026-12-07T15:21:06+09:00
+Command exited with code 0.
+
+Command output:
+Local-Only               | rew=-9533.51±293.58 | miss= 62.39±1.16 | T1=45.42±5.88 | T2= 99.96±0.14 | lat=21.97±0.35 | p99=52.53±0.64 | jit=5.34±0.14 | comp=100.00±0.00 | coll=  0.00±0.00 | eee=  0.00±0.00
+Decoupled (Best-Effort)  | rew=-2827.93±123.45 | miss= 44.67±2.08 | T1=100.00±0.00 | T2= 46.25±3.90 | lat=14.33±0.23 | p99=15.32±0.25 | jit=3.72±0.10 | comp=  0.76±0.40 | coll= 98.42±0.65 | eee=  0.00±0.00
+Static Slicing           | rew=-1094.78±119.18 | miss= 37.26±1.43 | T1= 0.00±0.00 | T2= 69.85±2.69 | lat=11.31±0.17 | p99=24.76±0.30 | jit=3.12±0.09 | comp= 85.87±0.99 | coll= 33.33±0.00 | eee=  0.00±0.00
+Greedy-Slot (Heuristic)  | rew=   153.09±57.97 | miss= 27.68±2.03 | T1=45.42±5.88 | T2= 34.88±2.90 | lat=14.37±0.22 | p99=28.48±0.49 | jit=3.54±0.10 | comp= 77.35±2.20 | coll= 41.67±0.00 | eee= 20.30±0.16
+DQN                      | rew= -321.45±140.49 | miss= 32.73±2.27 | T1= 0.00±0.00 | T2= 61.38±4.26 | lat= 9.75±0.20 | p99=20.13±0.46 | jit=2.82±0.13 | comp= 59.77±1.67 | coll= 50.76±0.99 | eee= 49.05±0.77
+DDQN                     | rew=  -139.26±96.46 | miss= 31.38±1.89 | T1= 0.00±0.00 | T2= 58.84±3.54 | lat= 9.54±0.14 | p99=19.98±0.57 | jit=2.76±0.10 | comp= 68.14±1.68 | coll= 47.83±0.64 | eee= 40.20±0.95
+Vanilla D3QN             | rew=   279.57±74.63 | miss= 24.52±1.89 | T1= 0.00±0.00 | T2= 45.97±3.54 | lat= 8.75±0.13 | p99=17.42±0.38 | jit=1.77±0.09 | comp= 71.61±1.88 | coll= 40.06±0.96 | eee= 64.30±1.15
+CNC-Only (No RL)         | rew=   820.24±35.67 | miss=  7.49±1.60 | T1= 0.00±0.00 | T2= 14.05±3.00 | lat= 8.20±0.23 | p99=18.30±0.93 | jit=1.44±0.13 | comp= 97.60±0.84 | coll= 12.17±0.70 | eee= 84.61±1.34
+GCL-D3QN (Proposed)      | rew=   841.10±32.39 | miss=  8.01±1.71 | T1= 0.00±0.00 | T2= 15.02±3.22 | lat= 7.71±0.10 | p99=15.32±0.21 | jit=1.13±0.05 | comp= 97.46±0.88 | coll= 12.68±0.87 | eee= 84.49±1.31
+
+=== SUMMARY BREAKDOWN ===
+Local-Only               | loc=21.97 gcl=0.00 tx=0.00 edge= 0.00 | devE=0.4196 (loc=0.3296 tx=0.0000 wait=0.0900) | edgeU= 0.00% eff=  0.00 idle=14.29% inf= 0.00
+Decoupled (Best-Effort)  | loc= 0.18 gcl=1.78 tx=0.41 edge=12.09 | devE=0.1702 (loc=0.0027 tx=0.0093 wait=0.1582) | edgeU=99.84% eff=151.28 idle= 6.80% inf= 0.01
+Static Slicing           | loc=10.17 gcl=3.02 tx=0.21 edge= 6.10 | devE=0.2509 (loc=0.1390 tx=0.0047 wait=0.1072) | edgeU=61.01% eff=100.60 idle=40.11% inf= 0.01
+Greedy-Slot (Heuristic)  | loc= 5.79 gcl=3.19 tx=0.27 edge=10.40 | devE=0.1463 (loc=0.0573 tx=0.0061 wait=0.0830) | edgeU=87.10% eff=118.52 idle=32.70% inf= 0.05
+DQN                      | loc= 6.82 gcl=2.50 tx=0.25 edge= 6.02 | devE=0.1470 (loc=0.0877 tx=0.0056 wait=0.0537) | edgeU=80.94% eff=114.56 idle=40.96% inf= 0.51
+DDQN                     | loc= 6.88 gcl=2.37 tx=0.25 edge= 6.00 | devE=0.1551 (loc=0.0872 tx=0.0056 wait=0.0623) | edgeU=80.58% eff=114.32 idle=41.28% inf= 0.50
+Vanilla D3QN             | loc= 6.23 gcl=1.27 tx=0.26 edge= 6.30 | devE=0.1127 (loc=0.0726 tx=0.0058 wait=0.0343) | edgeU=84.36% eff=116.81 idle=43.10% inf= 0.63
+CNC-Only (No RL)         | loc= 6.51 gcl=1.03 tx=0.25 edge= 5.59 | devE=0.0912 (loc=0.0718 tx=0.0056 wait=0.0138) | edgeU=82.63% eff=115.75 idle=54.34% inf= 1.29
+GCL-D3QN (Proposed)      | loc= 6.30 gcl=0.99 tx=0.25 edge= 5.26 | devE=0.0870 (loc=0.0674 tx=0.0057 wait=0.0140) | edgeU=83.87% eff=116.55 idle=53.84% inf= 2.05

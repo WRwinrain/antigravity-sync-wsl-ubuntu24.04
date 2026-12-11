@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+﻿algorithm,Single_MAPE(%),Multi_MAPE(%),오차_상승폭(%p),Single_Std,Multi_Std
+DepthAnythingV3,98.39,48.75,-49.63,125.75,55.65
+NDDepth,124.87,54.49,-70.37,145.12,69.67
+MetaDepth,147.47,57.31,-90.17,148.39,52.69
+ZeoDepth,163.13,61.47,-101.66,186.41,87.78
+UniDepthV2,182.98,87.42,-95.56,183.2,86.9
+DepthAnythingV2,178.68,223.31,44.63,241.5,290.21
+PatchRefinerV2,934.74,461.07,-473.67,804.74,329.94
+Metric3D_V2,3261.59,1466.35,-1795.24,27855.85,11601.96
+=== chart8 ===
+﻿algorithm,대표 사전학습 모델,1.0~3.0m Single(sg) MAPE (%),1.0~3.0m Multi(mt) MAPE (%),"다중 물체 오차 상승폭 (mt-sg, %p)",1.0m(VSR) Single MAPE (%),1.0m(VSR) Multi MAPE (%),1.5~3.0m(SR) Single MAPE (%),1.5~3.0m(SR) Multi MAPE (%),Single 표준편차 (%p),Multi 표준편차 (%p)
+UniDepthV2,unidepth-v2-vitl14,34.09,38.86,4.77,75.5,74.09,24.68,31.06,45.92,43.05
+Metric3D_V2,metric3d_vit_large,41.19,43.16,1.98,33.57,50.4,42.92,41.56,16.75,25.21
+ZeoDepth,ZoeD_NK,45.18,58.53,13.35,148.36,199.67,21.75,27.28,61.46,82.32
+DepthAnything,da3nested-giant-large,36.75,35.19,-1.56,49.34,56.19,33.89,30.55,36.11,45.5
+NDDepth,NDDepth_N,38.18,54.49,16.31,107.65,175.54,22.41,27.69,39.09,69.67
+PatchRefinerV2,patchrefinerv2_cityscapes,433.32,461.07,27.75,894.33,1025.94,328.63,336.01,271.81,329.94
+MetaDepth,hyden_mogev2_metric_point,61.09,57.31,-3.78,121.25,110.79,47.43,45.47,58.29,52.69

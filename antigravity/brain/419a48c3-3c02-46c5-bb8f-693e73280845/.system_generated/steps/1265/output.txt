@@ -1,0 +1,9 @@
+Created At: 2026-12-03T11:35:37+09:00
+Completed At: 2026-12-03T11:35:40+09:00
+Command exited with code 0.
+
+Command output:
+[1] Python compile check: PASS (41 files)
+[2] MDV.sensors & MDV.io functional check: PASS
+[3] i18n parity & JS brace check: PASS (345 keys)
+[4] HTML ID parity for sensor_calibration.js: PASS (73 IDs verified)

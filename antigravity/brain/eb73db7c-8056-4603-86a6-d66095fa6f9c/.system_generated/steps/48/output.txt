@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+[Mode] 단일 시나리오 모드: 'CamA_D1.5_mt'
+Scenarios: ['CamA_D1.5_mt']
+Image count (no calibration): 20
+Loaded: 001. Image_20261104133854631 (2048, 2448, 3) K:
+ [[3.56298e+03 0.00000e+00 1.24737e+03]
+ [0.00000e+00 3.56388e+03 1.07986e+03]
+ [0.00000e+00 0.00000e+00 1.00000e+00]]

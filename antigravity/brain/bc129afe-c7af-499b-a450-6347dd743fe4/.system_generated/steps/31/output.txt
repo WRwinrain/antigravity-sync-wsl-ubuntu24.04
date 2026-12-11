@@ -1,0 +1,9 @@
+Created At: 2026-12-02T13:01:32+09:00
+Completed At: 2026-12-02T13:01:33+09:00
+Command exited with code 0.
+
+Command output:
+MDV/analysis.py:51:    if model_name and hasattr(model_cls, "validate_config"):
+MDV/analysis.py:53:            model_cls.validate_config(model_name, est_K=est_K, est_pts=est_pts)
+MDV/depth_anything.py:145:    def validate_config(
+MDV/depth_anything.py:306:    SUPPORTS_EST_K = True  # 모델별 세부 지원 여부는 validate_config()에서 검증

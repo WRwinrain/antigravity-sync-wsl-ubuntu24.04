@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/calibration.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/calibration.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:35:            has_calib = bool(data.get("use_scenario_camera_k", False))
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:127:      "use_scenario_camera_k": False,
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py:41:    cfg["use_scenario_camera_k"] = enable
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:467:            has_calib = bool(data.get("use_scenario_camera_k", False))
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:539:          "use_scenario_camera_k": False,
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:608:    cfg["use_scenario_camera_k"] = enable
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:892:                document.getElementById('toggleCalibEnable').checked = !!state.scenarioData.use_scenario_camera_k;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1764:                if (key === 'use_scenario_camera_k') return;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:371:        document.getElementById('toggleCalibEnable').checked = !!state.scenarioData.use_scenario_camera_k;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:156:        if (key === 'use_scenario_camera_k') return;

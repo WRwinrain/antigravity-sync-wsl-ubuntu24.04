@@ -1,0 +1,230 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:13: <!-- 숨김 파일 업로드 Input -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:17: <!-- 우측 하단 비침습적 토스트 알림 컨테이너 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:20: <!-- 상단 글로벌 네비게이션 바 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:26: ● 미저장 변경
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:30: <label class="text-xs text-gray-300 font-medium" data-i18n="root_dir_label">데이터셋 루트 경로:</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:35: 로드 / 새로고침
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:38: <!-- 다국어 전환 셀렉터 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:43: <option value="ko">한국어 (KO)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:50: <!-- 3분할 메인 레이아웃 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:54: <!-- 1. 좌측 Explorer 패널 (시나리오 / 캘리브레이션 / 이미지 드롭 지원) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:59: <span class="text-sm font-semibold text-gray-300" data-i18n="scenario_explorer">시나리오 탐색기</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:62: + 새 시나리오
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:67: 📤 이미지 업로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:69: <!-- 다중 선택 빠른 제어 바 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:73: 전체 시나리오
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:76: 현재 이미지 전체
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:80: 선택 해제
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:86: <div class="text-xs text-gray-500 p-2 text-center" data-i18n="loading_scenarios">시나리오를 로드하는 중...</di
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:92: 시나리오 복제/스케일
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:96: <span data-i18n="btn_batch_delete_selected">🗑 선택 삭제</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:103: <!-- 2. 중앙 캔버스 & 뷰어 패널 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:108: <span><span data-i18n="label_image">선택 항목</span>: <strong id="activeImgLabel" class="text-gray-200" 
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:109: <span><span data-i18n="label_resolution">해상도</span>: <strong id="activeImgRes" class="text-gray-200"
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:110: <span><span data-i18n="label_zoom">배율</span>: <strong id="zoomLabel" class="text-blue-400">100%</str
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:111: <span><span data-i18n="label_cursor">커서</span>: <strong id="cursorPosLabel" class="text-amber-300 fo
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:113: ✓ 왜곡 보정됨
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:117: <span class="hidden 2xl:inline" data-i18n="guide_lclick">좌클릭/드래그: <strong>좌표 픽·이동</strong></span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:118: <span class="hidden xl:inline" data-i18n="guide_nudge">방향키(Shift): <strong>1px(0.1px) 미세이동</strong><
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:119: <span class="hidden lg:inline" data-i18n="guide_wheel">휠/우클릭: <strong>줌·패닝</strong></span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:121: <button onclick="navigateAdjacentImage(-1)" class="bg-gray-800 hover:bg-gray-700 border border-gray-
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:122: ◀ <span data-i18n="btn_prev_img">이전</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:124: <button onclick="navigateAdjacentImage(1)" class="bg-gray-800 hover:bg-gray-700 border border-gray-7
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:125: <span data-i18n="btn_next_img">다음</span> ▶
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:128: <button id="btnToggleLoupe" onclick="toggleLoupeMode()" class="hidden bg-sky-900/70 hover:bg-sky-800
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:129: 🔍 돋보기 ON
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:132: 🎯 코너 검출 보기
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:135: 뷰 초기화
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:143: <!-- 정밀 픽킹용 실시간 돋보기(Loupe) 미니맵 오버레이 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:154: <span class="text-gray-400">↑↓←→ 미세이동</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:158: <!-- 줌/패닝이 가능한 1:1 오버랩(Blend) 왜곡 비교 뷰어 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:163: <span class="text-xs font-bold text-red-400" data-i18n="overlap_before">BEFORE (원본: 0%)</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:165: <span class="text-xs font-bold text-emerald-400" data-i18n="overlap_after">AFTER (보정본: 100%)</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:168: <span class="text-[10px] text-gray-400 hidden sm:inline" data-i18n="overlap_zoom_hint">휠: 줌 / 드래그: 패
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:170: ✕ 닫기
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:175: <!-- 파일 드롭 오버레이 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:180: <p id="dropOverlayText" class="text-base font-semibold text-white" data-i18n="drop_overlay_default">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:184: 좌측 탐색기에서 시나리오, 캘리브레이션 또는 이미지를 선택하세요.
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:190: <!-- 3. 우측 단독 패널 (선택 항목에 따라 1:1 전환) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:194: <span id="rightPanelTitle" class="text-xs font-bold text-blue-400" data-i18n="panel_title_default">항
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:195: <span id="rightPanelSub" class="text-[10px] text-gray-400" data-i18n="panel_sub_default">대기 중</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:198: <!-- [모드 1] 측정 GT & 개별 이미지 패널 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:202: <span class="text-xs font-bold text-gray-200" data-i18n="camera_intrinsics_title">카메라 파라미터 (Intrinsi
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:207: <label class="text-gray-400 text-[11px]" data-i18n="focal_fx">초점거리 fx</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:211: <label class="text-gray-400 text-[11px]" data-i18n="focal_fy">초점거리 fy</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:215: <label class="text-gray-400 text-[11px]" data-i18n="principal_cx">주점 cx</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:219: <label class="text-gray-400 text-[11px]" data-i18n="principal_cy">주점 cy</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:224: <!-- 단일 이미지 왜곡 보정 및 원본 복원 컨트롤러 (체커보드 캘리브레이션 모드에서만 표시) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:228: 시나리오 공통 K 입력란에 복사
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:231: 원본에서 왜곡 보정 실행
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:236: ↺ 원본 복원
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:239: 🔍 1:1 오버랩 비교
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:245: <!-- 실측 거리 측정 목록 (GT) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:248: <span class="text-xs font-bold text-gray-300" data-i18n="gt_list_title">실측 거리 측정 목록 (GT)</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:251: ↶ 실행취소 (Ctrl+Z)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:254: + 측정행 추가
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:259: * Tab 키로 입력칸 간 빠른 이동, Enter 키로 즉시 저장할 수 있습니다.
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:265: 💾 이미지 메타데이터 & GT 저장 (Enter / Ctrl+S)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:269: <!-- [모드 2] 카메라 캘리브레이션 전용 패널 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:273: <span class="font-bold block" data-i18n="calib_mode_title">체커보드 캘리브레이션 모드</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:274: <span class="text-[10px] text-purple-300" data-i18n="calib_mode_desc">다수의 사진을 드롭하면 큐에서 병렬 처리 후 K를 계산
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:276: <span id="calibImgCount" class="text-xs font-mono bg-purple-900 px-2 py-0.5 rounded font-bold">0장</s
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:279: <!-- 체커보드 규격 폼 (인라인 직접 수정 + Tab/Enter 즉시 저장 지원) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:282: <span class="font-bold text-gray-300" data-i18n="checkerboard_config_title">체커보드 규격 설정 (Tab 이동 / Ent
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:286: <label class="text-[10px] text-gray-400 block mb-1" data-i18n="label_pat_w">가로 코너(Col)</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:291: <label class="text-[10px] text-gray-400 block mb-1" data-i18n="label_pat_h">세로 코너(Row)</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:296: <label class="text-[10px] text-gray-400 block mb-1" data-i18n="label_sq_size">칸 크기(mm)</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:303: 💾 체커보드 규격 설정 저장 (Enter)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:306: ⚙️ 수동 K·왜곡 계산 실행
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:311: <!-- 캘리브레이션 결과 표시 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:314: <span class="font-bold text-gray-200" data-i18n="calib_result_title">산출된 공통 카메라 파라미터</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:324: <span class="text-gray-400 text-[10px] block" data-i18n="label_dist_coeffs">왜곡 계수 (Distortion D):</s
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:328: <!-- [Sanity Check] 기하학적 물리적 타당성 검증 리포트 카드 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:331: 🔬 물리적 타당성 검증 (Sanity Check)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:334: <span class="text-gray-400" data-i18n="sc_aspect_label">초점거리 일치 (|fx-fy|):</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:338: <span class="text-gray-400" data-i18n="sc_center_label">주점 중심 편차 (Δcx, Δcy):</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:342: <span class="text-gray-400" data-i18n="sc_k3_label">고차 왜곡 수렴성 (k3):</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:347: <!-- 5x5 커버리지 히트맵 & 자세 다양성 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:351: <span class="text-[10px] text-gray-400" data-i18n="label_coverage">센서 영역 커버리지 (5×5 히트맵)</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:360: <span class="text-[10px] text-gray-400 block mb-1" data-i18n="label_pose_diversity">촬영 자세 다양성</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:361: <div id="poseGuideText" class="text-[10px] text-gray-300 truncate">정면:0, Yaw:0, Pitch:0, Roll:0</div
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:366: 현재 시나리오 내 모든 이미지에 K 일괄 적용
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:370: <!-- 캘리브레이션 이미지 목록 & 선택 삭제 제어 바 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:373: <span class="font-bold text-gray-300" data-i18n="calib_img_list_title">캘리브레이션 이미지 목록</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:374: <span class="text-[10px] text-gray-500" data-i18n="calib_img_list_sub">클릭 시 캔버스 표시</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:380: <span data-i18n="btn_select_all">전체 선택</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:383: ⚠️ 이상치 선택
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:388: <span data-i18n="btn_batch_delete_selected">🗑 선택 삭제</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:396: <!-- [모드 3] 시나리오 환경 설정 및 일괄 제어 패널 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:398: <!-- 시나리오 모드 상태 안내 카드 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:401: <span id="scenarioModeStatusTitle" class="font-bold text-gray-200 block text-xs">시나리오 모드</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:402: <span id="scenarioModeStatusDesc" class="text-[11px] text-gray-400 block mt-0.5">시나리오 생성 시 지정된 캘리브레이
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:405: 대기 중
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:409: <!-- 시나리오 데이터셋 무결성 요약 대시보드 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:412: <span class="font-bold text-gray-200" data-i18n="sc_integrity_title">📊 데이터셋 무결성 요약</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:417: <span class="text-[10px] text-gray-400 block" data-i18n="sc_stat_total_imgs">전체 이미지</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:421: <span class="text-[10px] text-gray-400 block" data-i18n="sc_stat_k_ready">K 파라미터 확보</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:425: <span class="text-[10px] text-gray-400 block" data-i18n="sc_stat_gt_ready">GT 라벨링 완료</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:430: 시나리오 내 이미지들의 카메라 파라미터(K) 및 GT 측정값 상태를 점검합니다.
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:434: <!-- 산출된 공통 K 행렬 읽기 전용 요약 카드 (캘리브레이션 완료 시 표시) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:437: <span class="font-bold text-purple-200 text-xs" data-i18n="sc_calib_summary_title">🎯 산출된 시나리오 공통 K 파
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:443: <!-- 시나리오 전체 이미지 일괄 제어 패널 (캘리브레이션 활성 시나리오에서만 표시) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:445: <span class="font-bold text-purple-200 block" data-i18n="batch_controls_title">데이터셋 전체 이미지 일괄 제어</sp
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:448: ⚡ 전체 이미지 왜곡 보정 일괄 적용
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:451: ↺ 전체 이미지 원본 복원 일괄 적용
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:454: 📌 카메라 파라미터(K) 전체 적용
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:459: <div class="text-xs font-bold text-gray-300 border-b border-gray-700 pb-1" data-i18n="scenario_confi
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:462: 💾 시나리오 환경설정 저장 (Enter / Ctrl+S)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:468: <!-- 모달: 신규 시나리오 생성 (Tab / Enter / ESC 지원) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:472: <h3 class="text-sm font-bold text-white border-b border-gray-700 pb-2" data-i18n="modal_new_sc_title
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:474: <label class="text-xs text-gray-300 block mb-1" data-i18n="modal_sc_name_label">시나리오 폴더명</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:478: <label class="text-xs text-gray-300 block mb-1" data-i18n="modal_sc_desc_label">시나리오 설명</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:479: <input type="text" id="newScDesc" placeholder="e.g. 거리별 절대 계측 평가" class="w-full bg-gray-700 border b
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:483: <span class="text-xs font-semibold text-gray-200 block" data-i18n="modal_new_sc_calib_title">카메라 캘리브
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:484: <span class="text-[11px] text-gray-400 block" data-i18n="modal_new_sc_calib_desc">체커보드로 K를 산출할 경우 ON
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:492: <button type="button" onclick="closeModal('newScenarioModal')" class="bg-gray-700 hover:bg-gray-600 
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:493: <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-xs text-white px-3 py-2
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:498: <!-- 모달: 시나리오 복제 및 스케일 변환 (Tab / Enter / ESC 지원) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:502: <h3 class="text-sm font-bold text-white border-b border-gray-700 pb-2" data-i18n="modal_dup_title">시
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:504: <label class="text-xs text-gray-300 block mb-1" data-i18n="modal_dup_src_label">복제 대상 원본 시나리오</label
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:508: <label class="text-xs text-gray-300 block mb-1" data-i18n="modal_dup_target_label">신규 시나리오명</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:512: <label class="text-xs text-gray-300 block mb-1" data-i18n="modal_dup_scale_label">해상도 스케일 배율</label>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:514: <option value="1.0">1.0 (원본 해상도 유지)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:515: <option value="0.8">0.8 (80% 스케일)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:516: <option value="0.5" selected>0.5 (50% 스케일)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:517: <option value="0.3">0.3 (30% 스케일)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:518: <option value="0.1">0.1 (10% 스케일)</option>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:522: <button type="button" onclick="closeModal('duplicateModal')" class="bg-gray-700 hover:bg-gray-600 te
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:523: <button type="submit" class="flex-1 bg-amber-600 hover:bg-amber-500 text-xs text-white px-3 py-2 rou
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:528: <!-- [웹 디자인 커스텀 확인/알림 모달] 브라우저 기본 alert/confirm 완전 대체 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:536: <h4 id="customDialogTitle" class="text-sm font-bold text-white">작업 확인</h4>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:542: 취소 (ESC)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:545: 확인 (Enter)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:551: <!-- [전체 UI 락 / 대기열 진행] 모달 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:561: <h4 id="lockTitle" class="text-sm font-bold text-white">작업을 처리하고 있습니다...</h4>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:562: <p id="lockSubtitle" class="text-xs text-purple-300 font-mono" data-i18n="lock_sub_desc">처리 중에는 다른 작
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:567: <p id="lockStatusDetail" class="text-[11px] text-gray-400 truncate">잠시만 기다려주세요...</p>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:571: <!-- 모듈형 프론트엔드 스크립트 로드 (캐시 방지 쿼리 적용) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/state.js:24: // 다중 선택 삭제용 Set
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/state.js:74: * 대기열 모달(#fullScreenLockOverlay)과 통일된 웹 디자인 커스텀 확인/알림 모달
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:167: // EXIF 이미지이거나 시나리오가 캘리브레이션 모드가 아닌 경우 왜곡/복원/공통K/오버랩 버튼 숨김
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:275: <span id="z_est_badge_${idx}" class="${zEstStr ? '' : 'hidden '}text-[10px] font-mono bg-emerald-950
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:383: // Tab 포커스를 잃지 않도록 픽셀 배지 및 추정 거리 배지만 부분 업데이트
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:148: targetSummary = `📁 시나리오 ${scList.length}개 + 🖼️ 이미지 ${imgItems.length}개`;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:154: targetSummary = `🖼️ 선택된 이미지 ${imgItems.length}장`;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:201: showToast('선택한 항목이 일괄 삭제되었습니다.', 'info');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:210: * 시나리오 탐색기 노드에 드래그 앤 드롭 업로드 이벤트 바인딩
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:268: scHeader.title = '클릭: 시나리오 설정 / 이미지 드롭: 시나리오 데이터 세트에 추가';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:273: class="w-3.5 h-3.5 accent-rose-500 rounded cursor-pointer shrink-0" title="시나리오 선택">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:279: ${sc.images.length > 0 ? `<button onclick="toggleSelectAllImagesInCurrentScenario('${sc.scenario_nam
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:285: // 시나리오 이름 헤더에 드래그 앤 드롭 -> 시나리오 데이터 세트로 업로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:292: // 하위 리스트 영역(시나리오 이미지 데이터 쪽) 드롭 -> 시나리오 데이터 세트로 업로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:299: calibItem.title = '클릭 또는 체커보드 이미지 드래그 앤 드롭';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:308: // 캘리브레이션 메뉴 쪽으로 드래그 앤 드롭 -> 캘리브레이션 이미지에 추가 (미설정 시 규격 등록 안내)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:330: ? `미완성 측정행 포함 (완료 ${validGt} / 전체 ${totalGt})`
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:337: class="w-3 h-3 accent-rose-500 rounded cursor-pointer shrink-0" title="이미지 선택">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:341: ${!img.has_k ? `<span class="text-[9px] bg-amber-950/90 text-amber-300 border border-amber-700 px-1 
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:342: ${img.has_exif_k ? `<span class="text-[9px] bg-sky-950/90 text-sky-300 border border-sky-800 px-1 ro
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:350: // 이미지 데이터 항목 위로 드래그 앤 드롭 -> 해당 시나리오 데이터 세트로 업로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:386: detailEl.innerHTML = '아직 등록된 테스트 이미지가 없습니다. 이미지를 드래그 앤 드롭하여 업로드하세요.';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:389: badgeEl.innerText = '✓ READY (무결성 100%)';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:390: detailEl.innerHTML = `모든 이미지(${total}장)의 카메라 K 파라미터와 총 <strong class="text-emerald-300">${totalValid
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:395: if (kCount < total) issues.push(`K 파라미터 미입력 <strong class="text-amber-300">${total - kCount}장</stron
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:396: if (gtImgCount < total) issues.push(`GT 미측정 이미지 <strong class="text-amber-300">${total - gtImgCount}
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:397: if (incompleteGtRows > 0) issues.push(`좌표/실측값 누락 GT <strong class="text-rose-300">${incompleteGtRows
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:398: detailEl.innerHTML = `점검 필요: ${issues.join(' · ')} (완료된 GT 측정 쌍: ${totalValidGtPairs}개)`;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:440: statusBadge.innerText = '🎯 캘리브레이션 활성';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:441: if (statusTitle) statusTitle.innerText = '체커보드 캘리브레이션 모드';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:442: if (statusDesc) statusDesc.innerText = '체커보드 이미지를 통해 K 행렬 및 왜곡 계수를 계산하는 시나리오입니다.';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:445: statusBadge.innerText = '📱 EXIF 직접 계측 모드';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:446: if (statusTitle) statusTitle.innerText = '스마트폰 EXIF 직접 계측 모드';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:447: if (statusDesc) statusDesc.innerText = '사진 내 EXIF 초점거리 및 센서 메타데이터를 사용하여 직접 계측하는 시나리오입니다.';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:506: showToast('우측 상단 체커보드 규격을 확인한 뒤 [체커보드 규격 설정 저장]을 눌러주세요.', 'info', 4000);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:57: const mag = 10.0; // 10배율 정밀 픽셀 확대
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:71: // 픽셀 격자 렌더링
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:90: // 기존 측정점들도 돋보기 내에 함께 표시
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:106: // 중앙 정밀 타겟 십자선 및 현재 픽셀 하이라이트 박스
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:135: badgeEl.innerText = `🎯 M${state.activePickingTarget.rowIndex + 1}-${pLabel} 픽`;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:139: badgeEl.innerText = `M${state.selectedPointTarget.rowIndex + 1}-${pLabel} 선택`;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:184: // 고배율(4배 이상)에서는 소수점 첫째 자리 서브픽셀 지원, 저배율에서는 정수 픽셀
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:334: // 8배율 이상 픽셀 격자 렌더링
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:350: // 측정점(GT) 마커 및 선분 렌더링
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:367: // 선분 중앙 픽셀 거리 및 GT 표시
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:417: // 줌/패닝이 가능한 1:1 오버랩(Blend) 왜곡 비교 캔버스
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:525: // EXIF 검사 헬퍼: 업로드 대상 파일 중 EXIF 초점거리(K 행렬) 보유 여부 검사
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:546: // 드래그 앤 드롭 및 파일 선택기 업로드 처리 (탐색기 드롭 및 캔버스 드롭 통합 지원)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:564: // 시나리오 정보 조회 (캘리브레이션 활성화 여부 확인: use_scenario_camera_k)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:576: // 캘리브레이션이 켜져 있는 시나리오인 경우: EXIF K(초점거리) 보유 파일 필터링
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:579: setUILock(true, 'EXIF 메타데이터 분석 중...', '스마트폰 카메라 K 행렬 보유 여부를 확인하고 있습니다.');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:595: // 차단된 파일 목록 HTML 포맷팅
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:597: const kDetail = (b.info.focal_35mm ? `35mm환산 ${b.info.focal_35mm}mm` : (b.info.focal_mm ? `실초점거리 ${b
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:611: targetLabel: `🚫 ${scName} (캘리브레이션 활성 ON)`,
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:619: // 신규 시나리오 생성 모달 자동 열기
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:629: return; // 전체 차단인 경우 더 이상 진행하지 않음
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:632: // 부분 차단인 경우 나머지 파일로 계속 진행
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:640: // 체커보드 규격 등록 여부 먼저 확인
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:666: // 시나리오 이름 또는 테스트 이미지 영역으로 드롭한 경우 -> 시나리오 데이터 세트로 업로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:703: showToast(`${scName}: ${uploadableFiles.length}${t('unit_sheets')} 업로드 완료`, 'success');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/api.js:2: * 백엔드 REST API 통신 래퍼 모듈
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:10: // 1. 카메라 파라미터(fx, fy, cx, cy) 변경 감지 및 Enter 저장
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:24: // 2. 루트 디렉토리 입력창 Enter 시 즉시 로드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:35: // 3. 우측 패널 인라인 체커보드 규격 입력칸 (Tab 이동 + Enter 즉시 저장)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:44: // 4. 신규 시나리오 모달 (Tab 이동 + Enter 즉시 생성 + ESC 닫기)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:60: // 5. 시나리오 복제/스케일 모달 (Tab 이동 + Enter 즉시 복제 + ESC 닫기)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:84: // Ctrl+S / Cmd+S 저장 단축키
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:95: // Ctrl+Z / Cmd+Z 실행 취소 단축키
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:109: // 측정 이미지 모드에서 방향키로 선택된 측정점 미세 이동 (1px / Shift: 0.1px)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:125: // [ / ] 또는 PageUp / PageDown으로 이전/다음 이미지 빠른 전환
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:137: // M 키로 정밀 픽킹 돋보기 토글
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:193: // 산출된 캘리브레이션 K/D 읽기 전용 요약 카드 업데이트
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:320: showToast(`'${name}' 생성 완료`, 'success');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:334: setUILock(true, '시나리오 복제 및 스케일 변환 중...', `${src} → ${tgt} (배율: ${scale})`);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:373: showToast('시나리오가 삭제되었습니다.', 'info');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:401: showToast(`'${imgId}' 삭제 완료`, 'info');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:327: targetLabel: `🎯 선택된 캘리브레이션 이미지 ${filenames.length}장`,
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:358: showToast(`${filenames.length}${t('unit_sheets')} 일괄 삭제 및 재계산 완료`, 'info');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:481: showToast(`${filename} 삭제 및 재계산 완료`, 'info');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:483: showToast('삭제 및 재계산 중 오류 발생: ' + err.message, 'error');

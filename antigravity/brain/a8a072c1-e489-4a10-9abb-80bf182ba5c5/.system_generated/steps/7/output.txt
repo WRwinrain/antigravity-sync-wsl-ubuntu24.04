@@ -1,0 +1,65 @@
+Created At: 2026-12-03T17:27:34+09:00
+Completed At: 2026-12-03T17:27:35+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager/routers/images.py:164:      "shooting_angle": {
+dataset_manager/routers/scenarios.py:159:          shooting_angle = None
+dataset_manager/routers/scenarios.py:205:                sa = im_meta.get("shooting_angle")
+dataset_manager/routers/scenarios.py:211:                  shooting_angle = sa
+dataset_manager/routers/scenarios.py:231:              "shooting_angle": shooting_angle,
+dataset_manager/routers/sensor_calibration.py:971:    cv2.rectangle(hud, (10, 10), (10 + box_w, 10 + box_h), (18, 22, 30), -1)
+dataset_manager/routers/sensor_calibration.py:986:      cv2.rectangle(canvas, (20, y - 10), (32, y + 2), color_bgr, -1)
+dataset_manager/static/js/sensor_calibration.js:348:    document.getElementById('sen_angle_mode').value = sp.angle_mode || 'tangent';
+dataset_manager/static/js/sensor_calibration.js:397:    if (sp.angle_mode) document.getElementById('sen_angle_mode').value = sp.angle_mode;
+dataset_manager/static/js/sensor_calibration.js:441:        angle_mode: document.getElementById('sen_angle_mode').value || 'tangent',
+dataset_manager/static/js/sensor_calibration.js:470:    txt.innerText = `${r}×${c} (${r * c} zones) | FoV H:${intr.fov_h_deg}° V:${intr.fov_v_deg}° D:${intr.fov_diag_deg}° | ${intr.angle_mode}`;
+dataset_manager/static/js/sensor_calibration.js:649:        badge.innerText = `${nRows}×${nCols} | H:${intr.fov_h_deg}° V:${intr.fov_v_deg}° (${intr.angle_mode})`;
+dataset_manager/static/js/sensor_calibration.js:1295:            intrSum.innerText = `FoV H:${intr.fov_h_deg ?? '-'}° V:${intr.fov_v_deg ?? '-'}° | ${intr.angle_mode || 'tangent'}${intr.flip_x ? ' | FlipX' : ''}${intr.flip_y ? ' | FlipY' : ''}`;
+dataset_manager/static/js/sensor_calibration.js:1394:        document.getElementById('imgSenModalAngleMode').value = curIntr.angle_mode || 'tangent';
+dataset_manager/static/js/sensor_calibration.js:1411:    document.getElementById('imgSenModalAngleMode').value = sp.angle_mode || 'tangent';
+dataset_manager/static/js/sensor_calibration.js:1454:        angle_mode: document.getElementById('imgSenModalAngleMode').value || 'tangent',
+dataset_manager/static/js/measurements.js:161:    const sa = meta.shooting_angle || {};
+dataset_manager/static/js/measurements.js:596:    state.imageData.shooting_angle = {
+dataset_manager/static/js/explorer.js:504:            const angleTitle = img.shooting_angle
+dataset_manager/static/js/explorer.js:505:                ? `Pitch:${img.shooting_angle.pitch_deg ?? '-'}°, Yaw:${img.shooting_angle.yaw_deg ?? '-'}°, Roll:${img.shooting_angle.roll_deg ?? '-'}°`
+dataset_manager/static/js/explorer.js:518:                    ${img.shooting_angle ? `<span class="text-[9px] bg-gray-800 text-gray-300 border border-gray-600 px-1 rounded font-mono" title="${angleTitle}">∠</span>` : ''}
+dataset_manager/static/js/i18n.js:291:        shooting_angle_title: "📐 촬영 각도 (Shooting Angle, deg)",
+dataset_manager/static/js/i18n.js:292:        btn_clear_angle: "초기화",
+dataset_manager/static/js/i18n.js:293:        label_angle_pitch: "Pitch (상하 °)",
+dataset_manager/static/js/i18n.js:294:        label_angle_yaw: "Yaw (좌우 °)",
+dataset_manager/static/js/i18n.js:295:        label_angle_roll: "Roll (회전 °)",
+dataset_manager/static/js/i18n.js:296:        shooting_angle_hint: "* 빈 칸은 미기록(null), 0 입력 시 정면(0°)으로 저장됩니다.",
+dataset_manager/static/js/i18n.js:305:        sensor_angle_mode: "각도 분할 방식",
+dataset_manager/static/js/i18n.js:387:        btn_save_angle: "💾 촬영 각도 저장",
+dataset_manager/static/js/i18n.js:712:        // v3.5 Sensor calibration, shooting angle, tabbed UI
+dataset_manager/static/js/i18n.js:728:        shooting_angle_title: "📐 Shooting Angle (deg)",
+dataset_manager/static/js/i18n.js:729:        btn_clear_angle: "Clear",
+dataset_manager/static/js/i18n.js:730:        label_angle_pitch: "Pitch (°)",
+dataset_manager/static/js/i18n.js:731:        label_angle_yaw: "Yaw (°)",
+dataset_manager/static/js/i18n.js:732:        label_angle_roll: "Roll (°)",
+dataset_manager/static/js/i18n.js:733:        shooting_angle_hint: "* Blank saves as null (unset); enter 0 for 0° front view.",
+dataset_manager/static/js/i18n.js:742:        sensor_angle_mode: "Angle Split Mode",
+dataset_manager/static/js/i18n.js:745:        sensor_manual_edit_guide: "* You can manually edit per-zone angles & ray vectors in the center workspace.",
+dataset_manager/static/js/i18n.js:752:        sensor_editor_empty: "Select a sensor and click [Compute & Save Intrinsics] to inspect or manually edit zone angles and rays here.",
+dataset_manager/static/js/i18n.js:824:        btn_save_angle: "💾 Save Shooting Angle",
+dataset_manager/static/index.html:378:                                <span class="text-xs font-bold text-gray-200" data-i18n="shooting_angle_title">📐 촬영 각도 (Shooting Angle, deg)</span>
+dataset_manager/static/index.html:379:                                <button type="button" onclick="clearShootingAngleInputs()" class="text-[10px] text-gray-400 hover:text-gray-200 bg-gray-800 px-1.5 py-0.5 rounded" data-i18n="btn_clear_angle">
+dataset_manager/static/index.html:385:                                    <label class="text-gray-400 text-[11px]" data-i18n="label_angle_pitch">Pitch (상하 °)</label>
+dataset_manager/static/index.html:389:                                    <label class="text-gray-400 text-[11px]" data-i18n="label_angle_yaw">Yaw (좌우 °)</label>
+dataset_manager/static/index.html:393:                                    <label class="text-gray-400 text-[11px]" data-i18n="label_angle_roll">Roll (회전 °)</label>
+dataset_manager/static/index.html:397:                            <p class="text-[10px] text-gray-500" data-i18n="shooting_angle_hint">* 빈 칸은 미기록(null), 0 입력 시 정면(0°)으로 저장됩니다.</p>
+dataset_manager/static/index.html:398:                            <button onclick="saveImageMeta()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] py-1.5 rounded font-semibold transition" data-i18n="btn_save_angle">
+dataset_manager/static/index.html:806:                                    <label class="text-[10px] text-gray-400 block" data-i18n="sensor_angle_mode">각도 분할 방식</label>
+dataset_manager/static/index.html:807:                                    <select id="sen_angle_mode" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white text-[11px]">
+dataset_manager/static/index.html:1395:                    <label class="text-[10px] text-gray-400 block" data-i18n="sensor_angle_mode">각도 분할 방식</label>
+MDV/io.py:183:def format_shooting_angle_tag(
+MDV/io.py:184:    angle_info: Optional[Dict[str, Optional[float]]],
+MDV/io.py:187:    if not angle_info:
+MDV/io.py:196:    p = angle_info.get("pitch_deg")
+MDV/io.py:197:    y = angle_info.get("yaw_deg")
+MDV/io.py:198:    r = angle_info.get("roll_deg")
+MDV/io.py:204:def extract_shooting_angle_from_meta(
+MDV/io.py:208:    raw = img_meta.get("shooting_angle")
+MDV/io.py:371:        "shooting_angle_tag",
+MDV/io.py:521:        angle_stats_map = (analysis_summary or {}).get("angle_stats", {})

@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 13
+    print(f"  {m}: {im.size}, dpi={im.info.get(\"dpi\")}")
+                                                ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Line 509: count=-1 -> }
+Final count=-1

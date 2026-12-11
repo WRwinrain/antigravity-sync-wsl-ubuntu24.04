@@ -1,0 +1,13 @@
+Created At: 2026-12-07T15:19:44+09:00
+Completed At: 2026-12-07T15:19:45+09:00
+Task: c0c7de4c-fdfc-46f8-a689-975da6a88efe/task-162
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/c0c7de4c-fdfc-46f8-a689-975da6a88efe/.system_generated/tasks/task-162.log
+Log output:
+default         th=0.65 | rew= 788.87 | tot_miss= 9.64% | T1_miss= 0.00% | T2_miss=18.07% | T1_jit=0.0713ms
+default         th=0.75 | rew= 804.52 | tot_miss= 8.62% | T1_miss= 0.00% | T2_miss=16.17% | T1_jit=0.0966ms
+default         th=0.85 | rew= 820.24 | tot_miss= 7.49% | T1_miss= 0.00% | T2_miss=14.05% | T1_jit=0.1073ms
+default         th=0.95 | rew= 833.01 | tot_miss= 6.56% | T1_miss= 0.00% | T2_miss=12.29% | T1_jit=0.1068ms
+default         th=1.05 | rew= 840.63 | tot_miss= 7.17% | T1_miss= 6.22% | T2_miss=11.11% | T1_jit=0.1034ms
+
+Last progress: 1s ago

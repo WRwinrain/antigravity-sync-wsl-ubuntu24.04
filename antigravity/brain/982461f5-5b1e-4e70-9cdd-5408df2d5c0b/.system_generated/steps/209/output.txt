@@ -1,0 +1,34 @@
+Created At: 2026-11-25T13:43:44+09:00
+Completed At: 2026-11-25T13:43:46+09:00
+Command exited with code 0.
+
+Command output:
+합계 436
+drwxr-xr-x 14 winrain winrain   4096 11월 25 10:29 .
+dr-xr-xr-x  3 winrain winrain     60 11월 25 13:43 ..
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain   2800 11월 24 15:23 1.main_unidepth.py
+-rw-r--r--  1 winrain winrain   1765 11월 24 15:23 2.main_metric3d.py
+-rw-r--r--  1 winrain winrain   1694 11월 24 15:23 3.main_zeodepth.py
+-rw-r--r--  1 winrain winrain   3170 11월 24 15:23 4.main_depth_anything.py
+-rw-r--r--  1 winrain winrain   2370 11월 24 19:42 5.main_nddepth.py
+-rw-r--r--  1 winrain winrain   4312 11월 24 19:42 6.main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain   1588 11월 24 19:42 7.main_metadepth.py
+drwxr-xr-x  3 winrain winrain   4096 11월 12 14:26 MDV
+drwxrwxrwx  2 winrain winrain   4096 11월 25 10:47 __pycache__
+-rw-r--r--  1 winrain winrain 139440 11월 18 10:43 angle_mapping.json
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 11월 24 14:17 checkpoint
+-rw-r--r--  1 winrain winrain  29607 11월 16 15:04 code_artifact.md
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17 depth_algo
+-rw-r--r--  1 winrain winrain  61476 11월 25 10:39 excute_all.py
+-rw-r--r--  1 winrain winrain 102896 11월 25 10:46 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain   5444 11월 18 10:44 generate_angle_mapping.py
+-rw-r--r--  1 winrain winrain    990 11월 25 13:41 note
+drwxr-xr-x  3 winrain winrain   4096 11월 25 10:48 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 24 15:12 requires
+drwxr-xr-x 28 winrain winrain   4096 11월 23 17:46 test_dataset
+drwxr-xr-x 28 winrain winrain   4096 11월 23 19:06 test_result
+drwxr-xr-x  2 winrain winrain   4096 11월 25 10:29 venvs
+/home/winrain/projects/MonoDistVision/code_artifact.md

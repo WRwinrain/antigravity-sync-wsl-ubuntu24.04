@@ -1,0 +1,18 @@
+Created At: 2026-12-08T11:05:31+09:00
+Completed At: 2026-12-08T11:05:32+09:00
+Command exited with code 0.
+
+Command output:
+result_scenarios/20261207_151833_scenario_comparison/plots/:
+합계 16
+drwxrwxrwx 4 winrain winrain 4096 12월  7 15:18 .
+drwxrwxrwx 3 winrain winrain 4096 12월  7 15:18 ..
+drwxrwxrwx 2 winrain winrain 4096 12월  7 15:18 dashboard
+drwxrwxrwx 2 winrain winrain 4096 12월  7 15:18 individual
+
+results/20261207_144410_default/plots/:
+합계 16
+drwxrwxrwx 4 winrain winrain 4096 12월  7 14:44 .
+drwxrwxrwx 4 winrain winrain 4096 12월  7 14:44 ..
+drwxrwxrwx 2 winrain winrain 4096 12월  7 14:50 dashboard
+drwxrwxrwx 2 winrain winrain 4096 12월  7 14:51 individual

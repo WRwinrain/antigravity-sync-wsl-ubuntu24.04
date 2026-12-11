@@ -1,0 +1,11 @@
+Created At: 2026-12-07T13:01:48+09:00
+Completed At: 2026-12-07T13:01:49+09:00
+Command exited with code 1.
+
+Command output:
+=== TRAINING CONVERGENCE ===
+--- 20261123_151142_default ---
+  columns: ['scenario', 'variant', 'episode', 'epsilon', 'cumulative_reward', 'mean_td_loss', 'mean_latency_ms', 'p99_latency_ms', 'latency_jitter_ms', 'type1_jitter_ms', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'mean_tau_local_ms', 'mean_gcl_wait_ms', 'mean_tx_delay_ms', 'mean_tau_edge_ms', 'edge_cpu_util_pct', 'edge_total_energy_j', 'edge_idle_energy_j', 'edge_dyn_energy_j', 'edge_energy_usage_pct', 'edge_efficiency_mcycles_per_j', 'jains_fairness', 'total_energy_j', 'dev_e_local_j', 'dev_e_tx_j', 'dev_e_wait_j', 'device_energy_usage_pct', 'eee_power_saving_pct', 'tsn_compliance_rate', 'slot_collision_rate', 'network_idle_resource_pct']
+Traceback (most recent call last):
+  File "<string>", line 25, in <module>
+TypeError: float() argument must be a string or a real number, not 'NoneType'

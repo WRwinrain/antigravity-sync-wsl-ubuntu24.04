@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+=== TEXT FIX HITS ===
+  [1] 총 8종의 AI 모델와 1D·8×8 ToF
+  [1] 기준값(GT) 및 위치 정합 및 반복 측정의 신뢰도를
+  [1] 극심한 빛이 카메라 영상이 과다 노출되어 포화되게 하고
+  [1] ToF 센서가 정상적으로 거리값 출력과 통신이 정상적으로 이루어지는지
+  [1] 최종 깊이 및 절대거리 계산의 공통의 3단계 절차로
+  [1] 카메라에 직접 보이는 카메라에 보이는 표면만
+  [1] 오차율 유지 정도을 비교하는
+  [1] 어느 수준의 3D 형상 재구성이 가능한가?
+  [1] 환산한 FPS 5 이상임.
+Parenthesis spacing unified in labels: 27 places
+Symbol table Col 1 OMML replacements: 6 (expected 6)
+=== INLINE MATH SUB HITS ===
+  [1] 임계 정확도(δ₁, 오차
+  [1] δ₁ 정확도: SUN-RGBD
+  [1] 영상 픽셀 좌표 (u, v)와 카메라 광축 방향 깊이 Z, 실측 내부 파라미터 K를 이용해 3차원 
+  [1] 양 끝점 깊이 차 ΔZ)
+  [1] 초점거리(fx, fy)와 광축 중심점(cx, cy)을
+  [1] 직선 거리 ‖P‖₂와 구분)
+  [1] 두 3차원 좌표(P₁, P₂) 사이의
+  [1] 가로 dx, 세로 dy, 앞뒤 dz, mm 단위
+  [1] 외부 파라미터(회전 R, 이동 t)를
+  [1] 실측 카메라 내부 파라미터(K)를 이용하면 카메라에서 관측되는 객체 표면의 모든 유효 픽셀에 대해 
+  [1] 픽셀 좌표 (u, v)와 보정 깊이 Z를 역투영(P = Z·K⁻¹[u, v, 1]ᵀ)하여
+
+Saved v15 DOCX: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v15.docx (667,247 bytes)

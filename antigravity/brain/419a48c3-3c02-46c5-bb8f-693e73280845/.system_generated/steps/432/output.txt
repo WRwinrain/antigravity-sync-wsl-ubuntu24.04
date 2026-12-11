@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/calibration.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py:18:    inspect_scenario_exif_images,
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py:38:    exif_imgs = inspect_scenario_exif_images(sc_dir)
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/services/__pycache__/image_service.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/dataset_manager/services/image_service.py:36:def inspect_scenario_exif_images(

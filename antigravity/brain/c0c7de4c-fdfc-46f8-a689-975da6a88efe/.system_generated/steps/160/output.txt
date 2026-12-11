@@ -1,0 +1,78 @@
+Created At: 2026-12-07T15:18:55+09:00
+Completed At: 2026-12-07T15:19:06+09:00
+Command exited with code 0.
+
+Command output:
+=== 5-SCENARIO SUMMARY (CNC-Only vs GCL-D3QN vs Vanilla D3QN) ===
+
+--- default ---
+  Greedy-Slot (Heuristic)  | rew=  153.09 | miss=27.68% T1=45.42% T2=34.88% | lat=14.37 jit=3.54 | comp=77.35% coll=41.67% | devE=0.1463 eee=20.30%
+  DQN                      | rew= -321.45 | miss=32.73% T1=0.00% T2=61.38% | lat= 9.75 jit=2.82 | comp=59.77% coll=50.76% | devE=0.1470 eee=49.05%
+  DDQN                     | rew= -139.26 | miss=31.38% T1=0.00% T2=58.84% | lat= 9.54 jit=2.76 | comp=68.14% coll=47.83% | devE=0.1551 eee=40.20%
+  Vanilla D3QN             | rew=  279.57 | miss=24.52% T1=0.00% T2=45.97% | lat= 8.75 jit=1.77 | comp=71.61% coll=40.06% | devE=0.1127 eee=64.30%
+  CNC-Only (No RL)         | rew=  820.24 | miss= 7.49% T1=0.00% T2=14.05% | lat= 8.20 jit=1.44 | comp=97.60% coll=12.17% | devE=0.0912 eee=84.61%
+  GCL-D3QN (Proposed)      | rew=  841.10 | miss= 8.01% T1=0.00% T2=15.02% | lat= 7.71 jit=1.13 | comp=97.46% coll=12.68% | devE=0.0870 eee=84.49%
+
+--- heavy_vision ---
+  Greedy-Slot (Heuristic)  | rew= -611.32 | miss=40.66% T1=43.50% T2=48.77% | lat=15.15 jit=4.44 | comp=63.57% coll=58.82% | devE=0.2463 eee=10.43%
+  DQN                      | rew=-1955.11 | miss=56.17% T1=0.00% T2=80.24% | lat=13.78 jit=4.91 | comp=48.29% coll=55.82% | devE=0.1655 eee=63.09%
+  DDQN                     | rew= -679.73 | miss=41.31% T1=0.00% T2=59.01% | lat=11.75 jit=3.36 | comp=51.21% coll=60.95% | devE=0.2836 eee=28.29%
+  Vanilla D3QN             | rew= -399.39 | miss=35.45% T1=0.00% T2=50.65% | lat=11.17 jit=2.63 | comp=63.11% coll=55.31% | devE=0.2341 eee=38.99%
+  CNC-Only (No RL)         | rew=  346.13 | miss=16.62% T1=0.00% T2=23.74% | lat=10.13 jit=2.13 | comp=84.70% coll=44.74% | devE=0.1725 eee=69.52%
+  GCL-D3QN (Proposed)      | rew=  344.22 | miss=17.03% T1=0.00% T2=24.33% | lat=10.09 jit=2.10 | comp=84.55% coll=44.79% | devE=0.1683 eee=69.49%
+
+--- strict_deadline ---
+  Greedy-Slot (Heuristic)  | rew=  112.85 | miss=33.08% T1=43.86% T2=38.85% | lat= 9.43 jit=2.03 | comp=85.24% coll=22.22% | devE=0.1383 eee=16.80%
+  DQN                      | rew=-1087.17 | miss=36.74% T1=0.00% T2=91.85% | lat= 8.01 jit=2.56 | comp=73.15% coll=35.33% | devE=0.1230 eee=56.95%
+  DDQN                     | rew=-1351.77 | miss=38.26% T1=0.00% T2=95.64% | lat= 8.36 jit=3.05 | comp=62.05% coll=41.67% | devE=0.1292 eee=40.82%
+  Vanilla D3QN             | rew=-1654.83 | miss=38.49% T1=0.00% T2=96.22% | lat= 8.78 jit=2.85 | comp=80.78% coll=22.67% | devE=0.0842 eee=52.67%
+  CNC-Only (No RL)         | rew=  431.26 | miss=11.57% T1=0.00% T2=28.93% | lat= 8.44 jit=1.82 | comp=98.15% coll= 5.99% | devE=0.0684 eee=82.59%
+  GCL-D3QN (Proposed)      | rew=  547.37 | miss=11.55% T1=0.00% T2=28.88% | lat= 5.67 jit=0.73 | comp=97.69% coll= 7.52% | devE=0.0716 eee=82.59%
+
+--- congested_edge ---
+  Greedy-Slot (Heuristic)  | rew= -519.25 | miss=40.25% T1=45.42% T2=58.44% | lat=17.58 jit=4.18 | comp=77.21% coll=41.67% | devE=0.1526 eee=20.30%
+  DQN                      | rew=-1841.13 | miss=46.35% T1=0.00% T2=86.91% | lat=12.06 jit=3.91 | comp=46.70% coll=63.64% | devE=0.2482 eee=15.19%
+  DDQN                     | rew=-1285.27 | miss=42.21% T1=0.00% T2=79.14% | lat=11.29 jit=3.05 | comp=50.03% coll=63.64% | devE=0.2075 eee=52.32%
+  Vanilla D3QN             | rew= -898.17 | miss=41.68% T1=0.00% T2=78.15% | lat=10.84 jit=2.90 | comp=69.55% coll=46.30% | devE=0.1610 eee=40.26%
+  CNC-Only (No RL)         | rew=  404.69 | miss=20.89% T1=0.00% T2=39.18% | lat=10.54 jit=2.28 | comp=95.80% coll=16.51% | devE=0.1169 eee=71.23%
+  GCL-D3QN (Proposed)      | rew=  471.73 | miss=21.36% T1=0.00% T2=40.04% | lat= 8.78 jit=1.31 | comp=95.21% coll=18.40% | devE=0.1151 eee=71.25%
+
+--- large_scale ---
+  Greedy-Slot (Heuristic)  | rew=  114.93 | miss=28.34% T1=44.07% T2=39.06% | lat=15.49 jit=4.24 | comp=52.74% coll=70.83% | devE=0.3016 eee=20.84%
+  DQN                      | rew=-2244.62 | miss=41.77% T1=0.00% T2=83.53% | lat=12.28 jit=5.22 | comp=50.83% coll=58.15% | devE=0.2173 eee=57.46%
+  DDQN                     | rew= -705.18 | miss=37.65% T1=0.00% T2=75.31% | lat=10.29 jit=3.66 | comp=50.15% coll=56.14% | devE=0.3693 eee=17.07%
+  Vanilla D3QN             | rew= -108.78 | miss=31.97% T1=0.00% T2=63.93% | lat= 9.41 jit=2.70 | comp=59.05% coll=53.08% | devE=0.2753 eee=50.68%
+  CNC-Only (No RL)         | rew=  848.25 | miss=10.38% T1=0.00% T2=20.75% | lat= 7.85 jit=1.55 | comp=83.12% coll=43.76% | devE=0.2051 eee=76.32%
+  GCL-D3QN (Proposed)      | rew=  847.35 | miss=10.78% T1=0.00% T2=21.56% | lat= 7.81 jit=1.52 | comp=82.96% coll=43.79% | devE=0.1994 eee=76.30%
+
+=== STATISTICAL SIGNIFICANCE (n=30 eval eps, GCL-D3QN vs Vanilla D3QN & CNC-Only) ===
+
+[default]
+  Reward    | vs CNC-Only: diff=+20.8600 (t=+15.56, p=1.26e-54) | vs Vanilla: diff=+561.5316 (t=+57.48, p=0.00e+00)
+  Latency   | vs CNC-Only: diff= -0.4926 (t=-16.24, p=2.47e-59) | vs Vanilla: diff= -1.0430 (t=-74.69, p=0.00e+00)
+  Jitter    | vs CNC-Only: diff= -0.3097 (t=-13.36, p=1.03e-40) | vs Vanilla: diff= -0.6417 (t=-38.33, p=1.82e-321)
+  DevEnergy | vs CNC-Only: diff= -0.0042 (t=-19.39, p=1.02e-83) | vs Vanilla: diff= -0.0257 (t=-79.24, p=0.00e+00)
+
+[heavy_vision]
+  Reward    | vs CNC-Only: diff= -1.9152 (t= -3.82, p=1.33e-04) | vs Vanilla: diff=+743.6080 (t=+62.67, p=0.00e+00)
+  Latency   | vs CNC-Only: diff= -0.0393 (t= -9.43, p=3.96e-21) | vs Vanilla: diff= -1.0779 (t=-59.49, p=0.00e+00)
+  Jitter    | vs CNC-Only: diff= -0.0309 (t= -7.23, p=4.82e-13) | vs Vanilla: diff= -0.5301 (t=-25.32, p=1.97e-141)
+  DevEnergy | vs CNC-Only: diff= -0.0042 (t=-17.61, p=2.17e-69) | vs Vanilla: diff= -0.0659 (t=-106.52, p=0.00e+00)
+
+[strict_deadline]
+  Reward    | vs CNC-Only: diff=+116.1090 (t=+65.47, p=0.00e+00) | vs Vanilla: diff=+2202.2049 (t=+112.00, p=0.00e+00)
+  Latency   | vs CNC-Only: diff= -2.7675 (t=-68.19, p=0.00e+00) | vs Vanilla: diff= -3.1107 (t=-150.20, p=0.00e+00)
+  Jitter    | vs CNC-Only: diff= -1.0825 (t=-54.48, p=0.00e+00) | vs Vanilla: diff= -2.1114 (t=-113.39, p=0.00e+00)
+  DevEnergy | vs CNC-Only: diff= +0.0032 (t=+24.19, p=3.12e-129) | vs Vanilla: diff= -0.0126 (t=-24.87, p=1.55e-136)
+
+[congested_edge]
+  Reward    | vs CNC-Only: diff=+67.0430 (t=+26.70, p=4.91e-157) | vs Vanilla: diff=+1369.9037 (t=+97.82, p=0.00e+00)
+  Latency   | vs CNC-Only: diff= -1.7655 (t=-31.72, p=8.78e-221) | vs Vanilla: diff= -2.0661 (t=-117.86, p=0.00e+00)
+  Jitter    | vs CNC-Only: diff= -0.9713 (t=-31.06, p=9.63e-212) | vs Vanilla: diff= -1.5965 (t=-115.81, p=0.00e+00)
+  DevEnergy | vs CNC-Only: diff= -0.0019 (t= -9.75, p=1.79e-22) | vs Vanilla: diff= -0.0459 (t=-81.06, p=0.00e+00)
+
+[large_scale]
+  Reward    | vs CNC-Only: diff= -0.8926 (t= -2.00, p=4.54e-02) | vs Vanilla: diff=+956.1350 (t=+95.28, p=0.00e+00)
+  Latency   | vs CNC-Only: diff= -0.0370 (t=-12.14, p=6.25e-34) | vs Vanilla: diff= -1.6016 (t=-155.63, p=0.00e+00)
+  Jitter    | vs CNC-Only: diff= -0.0277 (t= -9.01, p=2.14e-19) | vs Vanilla: diff= -1.1827 (t=-81.47, p=0.00e+00)
+  DevEnergy | vs CNC-Only: diff= -0.0057 (t=-25.65, p=4.24e-145) | vs Vanilla: diff= -0.0759 (t=-95.94, p=0.00e+00)

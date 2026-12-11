@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+test_dataset/01_1DToF_sample/01_1DToF_sample.json K: {'fx': 3539.33, 'fy': 3538.88, 'cx': 1233.65, 'cy': 1057.7, 'image_size': {'width': 2448, 'height': 2048}, 'K_matrix': [[3539.33, 0.0, 1233.65], [0.0, 3538.88, 1057.7], [0.0, 0.0, 1.0]]} sensor: ['sensor_id', 'sensor_type', 'sensor_name', 'storage_mode', 'supported_extensions', 'input_spec', 'intrinsics', 'extrinsics']
+test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json K: {'fx': 3539.33, 'fy': 3538.88, 'cx': 1233.65, 'cy': 1057.7, 'image_size': {'width': 2448, 'height': 2048}, 'K_matrix': [[3539.33, 0.0, 1233.65], [0.0, 3538.88, 1057.7], [0.0, 0.0, 1.0]]} sensor: ['sensor_id', 'sensor_type', 'sensor_name', 'storage_mode', 'supported_extensions', 'input_spec', 'intrinsics', 'extrinsics']
+test_dataset/01_1DToF_sample:
+합계 36
+drwxr-xr-x 7 winrain winrain 4096 12월  4 14:54  .
+drwxr-xr-x 4 winrain winrain 4096 12월  4 15:01  ..
+drwxr-xr-x 2 winrain winrain 4096 12월  4 14:54 '001. Image_20260828160535698'
+drwxr-xr-x 2 winrain winrain 4096 12월  4 14:54 '002. Image_20260828160644358'
+drwxr-xr-x 2 winrain winrain 4096 12월  4 14:54 '003. Image_20260828160813612'
+drwxr-xr-x 2 winrain winrain 4096 12월  4 14:54 '004. Image_20260828160925872'
+-rw-r--r-- 1 winrain winrain 2657 12월  3 14:56  01_1DToF_sample.json
+-rw-r--r-- 1 winrain winrain   25 12월  4 14:54  01_1DToF_sample.json:Zone.Identifier
+drwxr-xr-x 2 winrain winrain 4096 12월  4 14:54  calibration
+
+test_dataset/02_8x8ToF_sample:
+합계 52
+drwxr-xr-x 7 winrain winrain  4096 12월  4 14:54  .
+drwxr-xr-x 4 winrain winrain  4096 12월  4 15:01  ..
+drwxr-xr-x 2 winrain winrain  4096 12월  4 14:54 '001. Image_20261202192350860'
+drwxr-xr-x 2 winrain winrain  4096 12월  4 14:54 '002. Image_20261202192414753'
+drwxr-xr-x 2 winrain winrain  4096 12월  4 14:54 '003. Image_20261202192438496'
+drwxr-xr-x 2 winrain winrain  4096 12월  4 14:54 '004. Image_20261202192522257'
+-rw-r--r-- 1 winrain winrain 17015 12월  3 14:55  02_8x8ToF_sample.json
+-rw-r--r-- 1 winrain winrain    25 12월  4 14:54  02_8x8ToF_sample.json:Zone.Identifier
+drwxr-xr-x 2 winrain winrain  4096 12월  4 14:54  calibration

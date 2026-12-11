@@ -1,0 +1,14 @@
+Created At: 2026-12-01T13:28:47+09:00
+Completed At: 2026-12-01T13:28:50+09:00
+Command exited with code 0.
+
+Command output:
+합계 8
+drwxr-xr-x 2 winrain winrain 4096 11월 25 22:49 .
+drwxr-xr-x 3 winrain winrain 4096 11월 24 19:44 ..
+MDV/patchrefinerv2.py:155:    explicit = checkpoint_path or os.environ.get("MDV_PATCHREFINERV2_CHECKPOINT")
+MDV/patchrefinerv2.py:220:    runtime_temp = ALGORITHM_DIR / ".env" / "tmp"
+MDV/patchrefinerv2.py:222:    os.environ["TMP"] = os.environ["TEMP"] = str(runtime_temp)
+MDV/patchrefinerv2.py:223:    os.environ["WANDB_MODE"] = "disabled"
+MDV/patchrefinerv2.py:259:         patch.dict(os.environ, {"HF_HUB_OFFLINE": "1", "WANDB_MODE": "disabled"}):
+6.main_patchrefinerv2.py:1:from MDV.env import ensure_env

@@ -1,0 +1,60 @@
+Created At: 2026-12-03T17:54:57+09:00
+Completed At: 2026-12-03T17:54:59+09:00
+Command exited with code 0.
+
+Command output:
+합계 14704
+drwxr-xr-x  2 winrain winrain     4096 11월 23 18:40  .
+drwxr-xr-x 23 winrain winrain     4096 11월 18 17:15  ..
+-rw-r--r--  1 winrain winrain 15040566 11월 17 10:57 '001. Image_20261104160030072.bmp'
+-rw-r--r--  1 winrain winrain     2076 12월  3 17:32 '001. Image_20261104160030072.json'
+{
+    "image_name": "001. Image_20261104160030072.bmp",
+    "raw_backup_file": "001. Image_20261104160030072.raw_backup",
+    "has_exif_k": false,
+    "is_undistorted": true,
+    "camera_intrinsics": {
+        "fx": 3564.52,
+        "fy": 3568.08,
+        "cx": 1285.38,
+        "cy": 1070.77,
+        "K_matrix": [
+            [
+                3564.52,
+                0,
+                1285.38
+            ],
+            [
+                0,
+                3568.08,
+                1070.77
+            ],
+            [
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "distortion_applied": [
+        -0.027069,
+        0.149367,
+        0.002646,
+        0.004427,
+        0.370331
+    ],
+    "shooting_angle": {
+        "pitch_deg": -15,
+        "yaw_deg": -30,
+        "roll_deg": 0
+    },
+    "measurements": [
+        {
+            "measurement_id": "target_1",
+            "point1": [
+                1413,
+                925
+            ],
+            "point2": [
+                1729.7,
+                984.6

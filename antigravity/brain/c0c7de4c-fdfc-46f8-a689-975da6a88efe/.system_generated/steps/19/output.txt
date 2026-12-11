@@ -1,0 +1,22 @@
+Created At: 2026-12-07T12:57:27+09:00
+Completed At: 2026-12-07T12:57:27+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/result_scenarios/20261123_153120_scenario_comparison/plots/dashboard:
+합계 1540
+drwxr-xr-x 2 winrain winrain    4096 11월 23 15:31 .
+drwxr-xr-x 4 winrain winrain    4096 11월 23 15:31 ..
+-rw-r--r-- 1 winrain winrain 1567832 11월 23 15:31 00_scenario_adaptability_dashboard.png
+
+/home/winrain/projects/mynetsim/result_scenarios/20261123_153120_scenario_comparison/plots/individual:
+합계 1772
+drwxr-xr-x 2 winrain winrain   4096 11월 23 15:31 .
+drwxr-xr-x 4 winrain winrain   4096 11월 23 15:31 ..
+-rw-r--r-- 1 winrain winrain 220548 11월 23 15:31 01_overall_deadline_miss_rate.png
+-rw-r--r-- 1 winrain winrain 204198 11월 23 15:31 02_vision_offloading_miss_rate.png
+-rw-r--r-- 1 winrain winrain 183951 11월 23 15:31 03_latency_and_jitter_stability.png
+-rw-r--r-- 1 winrain winrain 192731 11월 23 15:31 04_tsn_slot_collision_adaptability.png
+-rw-r--r-- 1 winrain winrain 250942 11월 23 15:31 05_device_energy_and_eee_saving.png
+-rw-r--r-- 1 winrain winrain 553186 11월 23 15:31 06_d3qn_multi_scenario_convergence.png
+-rw-r--r-- 1 winrain winrain 185005 11월 23 15:31 07_cumulative_reward_comparison.png

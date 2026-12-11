@@ -1,0 +1,16 @@
+Created At: 2026-12-03T17:28:15+09:00
+Completed At: 2026-12-03T17:28:17+09:00
+Command exited with code 0.
+
+Command output:
+export_chart_datasets.py:234:def load_angle_mapping(
+export_chart_datasets.py:237:    """angle_mapping.json을 로드하여 (scenario, folder_name) 및 (scenario, raw_name) 매핑 딕셔너리를 반환합니다."""
+export_chart_datasets.py:274:    angle_json_path: str = "angle_mapping.json",
+export_chart_datasets.py:288:    angle_by_folder, angle_by_raw = load_angle_mapping(angle_json_path)
+export_chart_datasets.py:2139:        default="angle_mapping.json",
+export_chart_datasets.py:2140:        help="촬영 각도 매핑 JSON 파일 경로 (기본값: angle_mapping.json)",
+generate_angle_mapping.py:61:OUTPUT_JSON_PATH = "angle_mapping.json"  # 코드 실행 위치(최상단)에 단일 파일로 저장
+generate_angle_mapping.py:62:OVERWRITE = False  # True로 변경 시 기존 angle_mapping.json을 새로 덮어씀
+generate_angle_mapping.py:81:def generate_single_angle_mapping(
+generate_angle_mapping.py:184:  generate_single_angle_mapping()
+No references found

@@ -1,0 +1,120 @@
+Created At: 2026-11-18T11:40:04+09:00
+Completed At: 2026-11-18T11:40:04+09:00
+Command exited with code 0.
+
+Command output:
+합계 32
+drwxr-xr-x  2 winrain winrain 4096 11월 13 15:25 .
+drwxr-xr-x 19 winrain winrain 4096 11월 18 11:08 ..
+-rw-r--r--  1 winrain winrain  280 10월 14 13:34 1_requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  186 10월 22 11:18 2_requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  454 10월 22 13:52 3_environment_zeodepth.yml
+-rw-r--r--  1 winrain winrain  276 11월 13 15:25 3_requirements_zeodepth.txt
+-rw-r--r--  1 winrain winrain  228 11월 13 14:42 4_requirements_depthanything.txt
+-rw-r--r--  1 winrain winrain   49 11월 13 14:43 5_requirements_nddepth.txt
+==> /home/winrain/projects/MonoDistVision/requires/1_requirements_unidepth.txt <==
+einops>=0.7.0
+gradio
+h5py>=3.10.0
+huggingface-hub>=0.22.0
+imageio
+matplotlib
+numpy>=2.0.0
+opencv-python
+pandas
+pillow>=10.2.0
+protobuf>=4.25.3
+scipy
+tables
+tabulate
+termcolor
+timm
+tqdm
+trimesh
+triton>=2.4.0
+torch>=2.4.0
+
+==> /home/winrain/projects/MonoDistVision/requires/2_requirements_metric3dv2.txt <==
+torch == 2.0.1
+torchvision == 0.15.2
+opencv-python
+numpy == 1.23.1
+xformers == 0.0.21
+Pillow
+DateTime
+matplotlib
+plyfile
+HTML4Vision
+timm
+tensorboardX
+imgaug
+iopath
+imagecorruptions
+mmcv
+==> /home/winrain/projects/MonoDistVision/requires/3_environment_zeodepth.yml <==
+name: zoe
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - cuda=11.7.1
+  - h5py=3.7.0
+  - hdf5=1.12.2
+  - matplotlib=3.6.2
+  - matplotlib-base=3.6.2
+  - numpy=1.24.1
+  - opencv=4.6.0
+  - pip=22.3.1
+  - python=3.9.7
+  - pytorch=1.13.1
+  - pytorch-cuda=11.7
+  - pytorch-mutex=1.0
+  - scipy=1.10.0
+  - torchaudio=0.13.1
+
+==> /home/winrain/projects/MonoDistVision/requires/3_requirements_zeodepth.txt <==
+--extra-index-url https://download.pytorch.org/whl/cu117
+
+torch==1.13.1+cu117
+torchvision==0.14.1+cu117
+torchaudio==0.13.1+cu117
+
+h5py==3.7.0
+matplotlib==3.6.2
+numpy==1.24.1
+opencv-python==4.6.0.66
+scipy==1.10.0
+
+huggingface-hub==0.11.1
+timm==0.6.12
+tqdm==4.64.1
+wandb==0.13.9
+==> /home/winrain/projects/MonoDistVision/requires/4_requirements_depthanything.txt <==
+pre-commit
+trimesh
+torch>=2
+torchvision
+einops
+huggingface_hub
+imageio
+numpy<2
+opencv-python
+xformers
+open3d
+fastapi
+uvicorn
+requests
+typer
+pillow
+omegaconf
+evo
+e3nn
+moviepy==1.0.3
+
+==> /home/winrain/projects/MonoDistVision/requires/5_requirements_nddepth.txt <==
+torch>=1.13
+numpy
+opencv-python
+pillow
+matplotlib

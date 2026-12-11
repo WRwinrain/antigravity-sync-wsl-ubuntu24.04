@@ -1,0 +1,57 @@
+Created At: 2026-11-26T09:21:33+09:00
+Completed At: 2026-11-26T09:21:35+09:00
+Command exited with code 0.
+
+Command output:
+report_chart_data
+report_chart_data/csv
+report_chart_data/csv/chart7_inference_time_and_tradeoff.csv
+report_chart_data/csv/chart1_algorithm_all_backbones_aggregated.csv
+report_chart_data/csv/chart7_single_vs_multi_object.csv
+report_chart_data/csv/chart9_vram_all_tracks.csv
+report_chart_data/csv/chart1_algorithm_overall_error.csv
+report_chart_data/csv/chart3_distance_by_algorithm.csv
+report_chart_data/csv/chart3_distance_by_algorithm_std.csv
+report_chart_data/csv/chart4_angle_pitch_1d.csv
+report_chart_data/csv/chart7_single_vs_multi_by_distance.csv
+report_chart_data/csv/chart2_all_backbones_range_summary.csv
+report_chart_data/csv/chart6_track_abcd_unidepth_da3_detail.csv
+report_chart_data/csv/chart2_backbone_model_comparison.csv
+report_chart_data/csv/chart4_angle_yaw_1d.csv
+report_chart_data/csv/chart2_best_backbone_by_distance.csv
+report_chart_data/csv/chart6_track_abcd_short_range.csv
+report_chart_data/csv/chart8_inference_time_and_tradeoff.csv
+report_chart_data/csv/chart1_algorithm_detail_range_performance.csv
+report_chart_data/csv/chart3_deviation_group_members.csv
+report_chart_data/csv/chart4_all_models_by_distance_matrix.csv
+report_chart_data/csv/chart8_single_vs_multi_object.csv
+report_chart_data/csv/chart7_inference_time_all_tracks.csv
+report_chart_data/csv/chart5_angle_pitch_yaw_matrix.csv
+report_chart_data/csv/chart2_best_backbone_by_distance_std.csv
+report_chart_data/csv/chart1_algorithm_range_performance.csv
+report_chart_data/csv/chart3_distance_overall_and_groups.csv
+report_chart_data/csv/chart9_vram_comparison.csv
+report_chart_data/csv/chart4_angle_accuracy_1d.csv
+report_chart_data/csv/chart6_track_abcd_comparison.csv
+report_chart_data/csv/chart5_angle_pitch_yaw_heatmap.csv
+report_chart_data/csv/chart8_single_vs_multi_by_distance.csv
+report_chart_data/csv/chart4_best_model_per_distance.csv
+report_chart_data/csv/chart6_track_abcd_very_short_range.csv
+report_chart_data/csv/chart8_gt_vs_estimated_scatter.csv
+report_chart_data/csv/chart8_inference_time_all_tracks.csv
+report_chart_data/benchmark_chart_datasets.xlsx
+test_result
+test_result/CamA_D0.3_sg
+test_result/CamA_D0.3_sg/ZoeDepth_ZoeD_K
+test_result/CamA_D0.3_sg/ZoeDepth_ZoeD_K/summary_CamA_D0.3_sg_ZoeDepth_ZoeD_K.txt
+test_result/CamA_D0.3_sg/ZoeDepth_ZoeD_K/result_CamA_D0.3_sg_ZoeDepth_ZoeD_K_result.csv
+test_result/CamA_D0.7_sg
+test_result/CamA_D0.7_sg/ZoeDepth_ZoeD_K
+test_result/CamA_D0.7_sg/ZoeDepth_ZoeD_K/summary_CamA_D0.7_sg_ZoeDepth_ZoeD_K.txt
+test_result/CamA_D0.7_sg/ZoeDepth_ZoeD_K/result_CamA_D0.7_sg_ZoeDepth_ZoeD_K_result.csv
+test_result/CamA_D0.5_sg
+test_result/CamA_D0.5_sg/ZoeDepth_ZoeD_K
+test_result/CamA_D0.5_sg/ZoeDepth_ZoeD_K/result_CamA_D0.5_sg_ZoeDepth_ZoeD_K_result.csv
+test_result/CamA_D0.5_sg/ZoeDepth_ZoeD_K/summary_CamA_D0.5_sg_ZoeDepth_ZoeD_K.txt
+test_result/CamA_D1.0_mt
+test_result/CamA_D1.0_mt/ZoeDepth_ZoeD_K

@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/routers:
+합계 72
+drwxr-xr-x 3 winrain winrain  4096 11월  4 10:45 .
+drwxr-xr-x 7 winrain winrain  4096 11월  5 13:41 ..
+-rw-r--r-- 1 winrain winrain    43 11월  4 10:36 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 11월 11 15:28 __pycache__
+-rw-r--r-- 1 winrain winrain 16699 11월 11 15:11 calibration.py
+-rw-r--r-- 1 winrain winrain 19350 11월  5 13:41 images.py
+-rw-r--r-- 1 winrain winrain 13459 11월 11 15:12 scenarios.py
+
+/home/winrain/projects/MonoDistVision/dataset_manager/services:
+합계 60
+drwxr-xr-x 3 winrain winrain  4096 11월  4 10:45 .
+drwxr-xr-x 7 winrain winrain  4096 11월  5 13:41 ..
+-rw-r--r-- 1 winrain winrain    44 11월  4 10:34 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 11월 11 15:28 __pycache__
+-rw-r--r-- 1 winrain winrain 29583 11월 11 15:10 calibration_service.py
+-rw-r--r-- 1 winrain winrain 11613 11월  5 13:38 image_service.py

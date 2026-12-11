@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+SUCCESS: Created /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v8.docx
+Patched caveats: {'2a4': 1, '32a3': 1, '4a5': 1, '5_4': 1, '13a5': 1} removed_old_box: 1 added_ch6_elements: 27
+oMath count: 26
+작성 가이드 remaining: 0
+OK [6.  연구진 종합 의견 및 의사결정 필요사항]: True
+OK [■ 6-1. 연구진 종합 의견]: True
+OK [■ 6-2. 의사결정 및 논의 필요사항]: True
+OK [표면 법선(Surface Normal)]: True
+OK [3D 프린터(CAD 설계 기반)]: True
+OK [통합 중앙값 기준 Pitch -15° 92.62%]: True
+OK [전역 선형(Scale/Affine) 기반]: True

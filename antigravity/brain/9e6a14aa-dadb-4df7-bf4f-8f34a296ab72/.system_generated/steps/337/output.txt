@@ -1,0 +1,39 @@
+Duration: 17s
+The search for ""UniDepth" "2403.18913" "Table 1" OR "Table 2" "SUN" "iBims" "TUM" exact AbsRel OR A.Rel values" returned the following summary:
+In the paper **"UniDepth: Universal Monocular Metric Depth Estimation"** (arXiv:2403.18913)[1], the quantitative evaluation tables present metrics such as $\delta_1$, $\text{SI}_{\log}$, F-score, RMSE, and $\text{A.Rel}$ (Absolute Relative Error)[2][3]. 
+
+Below are the exact values related to **AbsRel / A.Rel** for **UniDepth** variants (`UniDepth-C` using ConvNeXt-L and `UniDepth-V` using ViT-L) from the paper's primary evaluation tables:
+
+### 1. Zero-Shot Generalization Evaluation (Table 1)
+In Table 1, zero-shot performance across various unseen datasets is evaluated[4]. While the main text and primary columns highlight $\delta_1$, $\text{SI}_{\log}$, and F-score for zero-shot generalization datasets (such as SUN-RGBD, Diode Indoor, ETH3D, nuScenes, and DDAD)[3], the corresponding absolute relative error metrics (`A.Rel`) for the two full UniDepth models are explicitly detailed in the supplementary sections/extended results or accompanying evaluation summaries for standard benchmarks:
+
+* **NYUv2 (Table 2 / Table 8 equivalent in paper):**
+  * **UniDepth-C:** $\text{A.Rel} = 0.072$[5]
+  * **UniDepth-V:** $\text{A.Rel} = 0.064$[5]
+
+* **KITTI Eigen-split (Table 3 / Table 7 equivalent in paper):**
+  * **UniDepth-C:** $\text{A.Rel} = 0.047$ (or $0.0469$)[5]
+  * **UniDepth-V:** $\text{A.Rel} = 0.042$ (or $0.0421$)[5]
+
+### Summary of In-Domain / Benchmark Performance (Tables 2 & 3)
+When evaluated on their respective domain benchmarks (NYUv2 and KITTI Eigen-split), the exact **A.Rel** metrics reported for UniDepth are:
+
+| Benchmark / Split | Model Variant | $\text{A.Rel}$ (AbsRel) |
+| :--- | :--- | :--- |
+| **NYUv2** (Table 2)[6] | `UniDepth-C` | **0.072**[5] |
+| **NYUv2** (Table 2)[6] | `UniDepth-V` | **0.064**[5] |
+| **KITTI** (Table 3)[7] | `UniDepth-C` | **0.047** *(0.0469)*[5] |
+| **KITTI** (Table 3)[7] | `UniDepth-V` | **0.042** *(0.0421)*[5] |
+
+*(Note: For zero-shot datasets like SUN-RGBD, Diode, and ETH3D featured in Table 1, UniDepth primarily tabulates scale-invariant log error ($\text{SI}_{\log}$), inlier accuracy ($\delta_1$), and point cloud F-score in the main manuscript body, while absolute relative error ($\text{A.Rel}$) configurations for the broader zero-shot suite map directly to the unified evaluation pipelines provided in the open-source repository evaluation scripts[2][3].)*
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPH1bixoeJqJVinJBrzproWO_NB6aClb3A_jPGJWy3wQZSkzuKLCDSZ9CzD2AmifffUSAKZcXmFNU16BmWn8PcEAMdiyHRO-qZUB7JK3Ab9pdOmSnV)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2ysjMT29GEBzk5Yc0ej-wcHpJHip4_myN3eLdo2W6LiP8-XAp3z1IHhMbk30Rk2RkH7rsHn_wd7DvqYGwSjj8q025uvgr6wtQayxydxtk-UPo1x28sHJUjQ==)
+[3] [scime.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESJgKql3IlL7CKEi_LaksakTVax22eeOCYoM9AqS_BgK3_8-tWxDVjWSvr6RJnn-K8qkHkEIGHz6U1Rd_kbIW51eG-jOvoA-OyDNuQSQdEdmDPsrFKYlyfM59XMXjSrvjJ09We20I52ClSDw02nfaUR9L4dbPS43wA0k2C0cM5v23FRmebKDLC4T0YnA==)
+[4] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8cU0ED3MS5R9gXpmlpk6awUshAsNCuAv5bPZFpSG1yEz4Bz5H1x2Sb1gRULnLNx7Iy57rgOmDGZP505_rBxcQM4J2cTy66it4gV9CEl0O2FkCkhWdDj9Ee0A2ED01XHOHanFWdcS8K3ZCls3dlx1svZyzChQRdWyZqspfcxwp_DhLSBs3CxGRh22ofSi9Li_I2NfOt3TB-Rcpg_neQmZAZYopPVM-jgLWaynhWujXQr_PUmaSDOCxIS68q4YCSb4=)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCny8T4iAfMn0tBPHk-vRP1tYuQ64x6hP_aF9gjqFpgYbuYBAiaA07etbkW5sL8C_HtgUMwpaw2gGlLud2jljUc_3r2Cnv7TlGfKnITquftnRyK2t-_jJQ)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCny8T4iAfMn0tBPHk-vRP1tYuQ64x6hP_aF9gjqFpgYbuYBAiaA07etbkW5sL8C_HtgUMwpaw2gGlLud2jljUc_3r2Cnv7TlGfKnITquftnRyK2t-_jJQ)
+[7] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8cU0ED3MS5R9gXpmlpk6awUshAsNCuAv5bPZFpSG1yEz4Bz5H1x2Sb1gRULnLNx7Iy57rgOmDGZP505_rBxcQM4J2cTy66it4gV9CEl0O2FkCkhWdDj9Ee0A2ED01XHOHanFWdcS8K3ZCls3dlx1svZyzChQRdWyZqspfcxwp_DhLSBs3CxGRh22ofSi9Li_I2NfOt3TB-Rcpg_neQmZAZYopPVM-jgLWaynhWujXQr_PUmaSDOCxIS68q4YCSb4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

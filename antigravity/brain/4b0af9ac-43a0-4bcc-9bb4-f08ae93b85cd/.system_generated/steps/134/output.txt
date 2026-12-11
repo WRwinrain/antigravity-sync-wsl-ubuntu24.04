@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+=== [1] Fixed Decoupled (Best-Effort) 5 Scenarios (30 eval eps, mean +- std) ===
+default          | Rew=-2147.15+-107.0 | Miss=38.80+-1.94% (T1=100.0, T2=35.25) | Lat=13.12+-0.23 | P99=14.20 | Jit=2.74 | T1Jit=5.61 | TSN=20.32% | Coll=69.84% | E=0.1702J
+heavy_vision     | Rew=-3292.55+-114.4 | Miss=61.34+-1.43% (T1=100.0, T2=66.20) | Lat=16.31+-0.20 | P99=18.69 | Jit=4.36 | T1Jit=6.76 | TSN= 8.85% | Coll=88.16% | E=0.2267J
+strict_deadline  | Rew=-3147.53+- 83.9 | Miss=47.78+-1.35% (T1=100.0, T2=19.46) | Lat= 9.87+-0.15 | P99=10.77 | Jit=2.44 | T1Jit=4.11 | TSN=32.72% | Coll=54.75% | E=0.1723J
+congested_edge   | Rew=-4117.58+-188.8 | Miss=58.56+-2.22% (T1=100.0, T2=72.30) | Lat=17.00+-0.29 | P99=18.13 | Jit=3.93 | T1Jit=7.50 | TSN=19.43% | Coll=71.00% | E=0.1702J
+large_scale      | Rew=-3012.46+-106.2 | Miss=51.19+-1.40% (T1=100.0, T2=62.37) | Lat=15.80+-0.21 | P99=18.98 | Jit=4.75 | T1Jit=6.38 | TSN= 7.71% | Coll=90.95% | E=0.3402J
+
+=== [2] Table 9 theta_ctrl Sensitivity on Actual GCL-D3QN (500 ep, seed=42) ===
+--- default ---
+  theta=0.65 | All= 9.35% | T1= 0.00% | T2=17.53% | Rew= 818.53 | Lat= 7.81ms | Jit=1.13ms
+  theta=0.75 | All= 8.79% | T1= 0.00% | T2=16.49% | Rew= 829.27 | Lat= 7.76ms | Jit=1.13ms
+  theta=0.85 | All= 8.01% | T1= 0.00% | T2=15.02% | Rew= 841.10 | Lat= 7.71ms | Jit=1.13ms
+  theta=0.95 | All= 7.14% | T1= 0.00% | T2=13.40% | Rew= 853.05 | Lat= 7.65ms | Jit=1.12ms
+  theta=1.05 | All= 7.84% | T1= 6.22% | T2=12.36% | Rew= 860.63 | Lat= 7.61ms | Jit=1.11ms
+  theta=1.15 | All= 9.39% | T1=14.56% | T2=12.15% | Rew= 858.91 | Lat= 7.60ms | Jit=1.11ms
+--- strict_deadline ---
+  theta=0.65 | All=14.93% | T1= 0.00% | T2=37.33% | Rew= 487.19 | Lat= 5.80ms | Jit=0.76ms
+  theta=0.75 | All=13.24% | T1= 0.00% | T2=33.10% | Rew= 517.50 | Lat= 5.74ms | Jit=0.75ms
+  theta=0.85 | All=11.55% | T1= 0.00% | T2=28.88% | Rew= 547.37 | Lat= 5.67ms | Jit=0.73ms
+  theta=0.95 | All= 9.54% | T1= 0.00% | T2=23.85% | Rew= 576.72 | Lat= 5.59ms | Jit=0.71ms
+  theta=1.05 | All=10.81% | T1= 5.62% | T2=21.40% | Rew= 592.42 | Lat= 5.54ms | Jit=0.69ms
+  theta=1.15 | All=13.38% | T1=13.18% | T2=20.26% | Rew= 593.23 | Lat= 5.53ms | Jit=0.69ms
+
+Saved to /home/winrain/.gemini/antigravity/brain/4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/scratch/p0_remeasure_results.json

@@ -1,0 +1,43 @@
+Created At: 2026-12-03T17:58:19+09:00
+Completed At: 2026-12-03T17:58:21+09:00
+Command exited with code 0.
+
+Command output:
+MDV/calibrators/:
+합계 44
+drwxr-xr-x 3 winrain winrain  4096 12월  3 16:54 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain   755 12월  3 16:50 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 16:54 __pycache__
+-rw-r--r-- 1 winrain winrain  3576 12월  3 16:50 base.py
+-rw-r--r-- 1 winrain winrain  2968 12월  3 16:50 inverse.py
+-rw-r--r-- 1 winrain winrain 13785 12월  3 16:50 linear.py
+-rw-r--r-- 1 winrain winrain  1435 12월  3 16:50 registry.py
+
+MDV/estimators/:
+합계 164
+drwxrwxrwx 3 winrain winrain  4096 12월  3 11:21 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain  2416 12월  3 11:20 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 15:28 __pycache__
+-rw-r--r-- 1 winrain winrain 25665 12월  3 11:20 base.py
+-rw-r--r-- 1 winrain winrain 19787 12월  3 11:21 depth_anything.py
+-rw-r--r-- 1 winrain winrain 18343 12월  3 11:21 metadepth.py
+-rw-r--r-- 1 winrain winrain  7630 12월  3 11:21 metric3d.py
+-rw-r--r-- 1 winrain winrain 36051 12월  3 11:21 nddepth.py
+-rw-r--r-- 1 winrain winrain 20510 12월  3 11:21 patchrefinerv2.py
+-rw-r--r-- 1 winrain winrain  4287 12월  3 11:21 unidepth.py
+-rw-r--r-- 1 winrain winrain  3432 12월  3 11:21 zoedepth.py
+
+MDV/sensors/:
+합계 84
+drwxr-xr-x 4 winrain winrain  4096 12월  3 14:40 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain   729 12월  3 16:49 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 17:28 __pycache__
+-rw-r--r-- 1 winrain winrain  6090 12월  3 16:49 base.py
+-rw-r--r-- 1 winrain winrain  1456 12월  3 11:21 presets.json
+-rw-r--r-- 1 winrain winrain  4507 12월  3 14:40 registry.py
+drwxr-xr-x 2 winrain winrain  4096 12월  3 14:40 samples
+-rw-r--r-- 1 winrain winrain  6251 12월  3 16:49 tof_1d.py
+-rw-r--r-- 1 winrain winrain 33941 12월  3 16:49 tof_zone.py

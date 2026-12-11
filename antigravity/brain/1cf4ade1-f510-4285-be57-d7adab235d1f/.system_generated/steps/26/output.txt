@@ -1,0 +1,58 @@
+Created At: 2026-12-03T17:58:49+09:00
+Completed At: 2026-12-03T17:58:53+09:00
+Command exited with code 0.
+
+Command output:
+합계 8
+drwxr-xr-x 2 winrain winrain 4096 12월  3 14:40 .
+drwxr-xr-x 4 winrain winrain 4096 12월  3 14:40 ..
+-rw-r--r-- 1 winrain winrain    0 12월  3 14:40 .gitkeep
+@@ -1,10 +1,13 @@
+@@ -16,6 +19,9 @@ from .base import (
+@@ -252,22 +258,31 @@ def calc_error_stats(items: List[Dict[str, Any]]) -> Dict[str, Any]:
+@@ -288,6 +303,9 @@ def evaluate_single_image(
++    depth_extract_mode: str = "median",
++    fg_percentile: float = 20.0,
++    condition_meta: Optional[Dict[str, Any]] = None,
+@@ -415,7 +433,14 @@ def evaluate_single_image(
+@@ -423,7 +448,13 @@ def evaluate_single_image(
+@@ -454,6 +485,10 @@ def evaluate_single_image(
+@@ -469,6 +504,19 @@ def evaluate_single_image(
+@@ -581,6 +629,170 @@ def _print_final_console_summary(benchmark_runs: List[Dict[str, Any]]) -> None:
++def _normalize_str_list(
++    value: Optional[Union[str, Sequence[str]]],
++    default: Sequence[str],
++def _resolve_calibrator_ids(
++    calibrators_cfg: Optional[Union[str, Sequence[str]]],
++    output_depth_type: str,
++def _save_calib_fit_plot(
++    calib_res: Any,
++    save_path: str,
++    try:
++def _save_shared_raw_artifacts(
++    rgb_arr: np.ndarray,
++    output: Union[AlgorithmOutput, RelativeDepthOutput],
++    est_K: bool,
++    est_pts: bool,
++    shared_img_dir: str,
++    save_depth_vis: bool,
++    save_est_k: bool,
++    save_depth_npy: bool,
++def _save_comparison_summary(
++    sc_model_output_dir: str,
++    sc_name: str,
++    tag: str,
++    condition_histories: Dict[str, List[Dict[str, Any]]],
++    condition_meta_map: Dict[str, Dict[str, Any]],
++    comp_rows: List[Dict[str, Any]] = []
+@@ -593,6 +805,11 @@ def run_benchmark(
++    save_calib_vis: bool = False,
++    depth_extract_mode: str = "median",
++    depth_extract_modes: Optional[Union[str, Sequence[str]]] = None,
++    fg_percentile: float = 20.0,
++    calibrators: Optional[Union[str, Sequence[str]]] = None,
+@@ -649,11 +866,23 @@ def run_benchmark(
+@@ -670,8 +899,9 @@ def run_benchmark(
+@@ -731,6 +961,12 @@ def run_benchmark(
+@@ -803,28 +1039,234 @@ def run_benchmark(
+@@ -833,6 +1275,75 @@ def run_benchmark(

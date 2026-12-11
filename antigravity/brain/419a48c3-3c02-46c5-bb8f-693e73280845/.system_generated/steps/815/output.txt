@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+135: badgeEl.innerText = `🎯 M${state.activePickingTarget.rowIndex + 1}-${pLabel} 픽`;
+139: badgeEl.innerText = `M${state.selectedPointTarget.rowIndex + 1}-${pLabel} 선택`;
+579: setUILock(true, 'EXIF 메타데이터 분석 중...', '스마트폰 카메라 K 행렬 보유 여부를 확인하고 있습니다.');
+597: const kDetail = (b.info.focal_35mm ? `35mm환산 ${b.info.focal_35mm}mm` : (b.info.focal_mm ? `실초점거리 ${b.info.focal_mm}mm` : '')) + ` → fx:${b.info.fx}`;
+611: targetLabel: `🚫 ${scName} (캘리브레이션 활성 ON)`,
+703: showToast(`${scName}: ${uploadableFiles.length}${t('unit_sheets')} 업로드 완료`, 'success');

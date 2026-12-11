@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/MDV/visualize.py starting at line 1 (+2/-0 lines).

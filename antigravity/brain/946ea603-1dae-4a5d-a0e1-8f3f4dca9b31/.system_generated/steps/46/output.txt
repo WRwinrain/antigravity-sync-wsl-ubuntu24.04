@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+c2=0.18, d=(10.0, 20.0) => Local:  99.5% | Static:  71.7% | Decoupled:  22.6% | D3QN:   8.2%
+c2=0.18, d=(11.0, 20.0) => Local:  99.5% | Static:  69.5% | Decoupled:  15.0% | D3QN:   4.7%
+c2=0.18, d=(12.0, 20.0) => Local:  99.4% | Static:  66.5% | Decoupled:   7.3% | D3QN:   2.3%
+c2=0.18, d=(12.0, 22.0) => Local:  97.8% | Static:  59.8% | Decoupled:   5.5% | D3QN:   1.9%
+c2=0.19, d=(10.0, 20.0) => Local:  99.9% | Static:  75.3% | Decoupled:  29.4% | D3QN:  11.8%
+c2=0.19, d=(11.0, 20.0) => Local:  99.9% | Static:  73.3% | Decoupled:  21.2% | D3QN:   7.4%
+c2=0.19, d=(12.0, 20.0) => Local:  99.9% | Static:  71.2% | Decoupled:  13.4% | D3QN:   4.2%
+c2=0.19, d=(12.0, 22.0) => Local:  98.9% | Static:  65.0% | Decoupled:  10.8% | D3QN:   3.4%
+c2=0.20, d=(10.0, 20.0) => Local: 100.0% | Static:  78.8% | Decoupled:  35.7% | D3QN:  15.3%
+c2=0.20, d=(11.0, 20.0) => Local: 100.0% | Static:  76.5% | Decoupled:  28.3% | D3QN:  10.5%
+c2=0.20, d=(12.0, 20.0) => Local: 100.0% | Static:  74.5% | Decoupled:  19.8% | D3QN:   6.6%
+c2=0.20, d=(12.0, 22.0) => Local:  99.6% | Static:  68.8% | Decoupled:  16.1% | D3QN:   5.3%
+c2=0.21, d=(10.0, 20.0) => Local: 100.0% | Static:  81.7% | Decoupled:  41.3% | D3QN:  20.4%
+c2=0.21, d=(11.0, 20.0) => Local: 100.0% | Static:  79.7% | Decoupled:  35.8% | D3QN:  13.9%
+c2=0.21, d=(12.0, 20.0) => Local: 100.0% | Static:  77.9% | Decoupled:  27.4% | D3QN:   9.8%
+c2=0.21, d=(12.0, 22.0) => Local:  99.9% | Static:  72.6% | Decoupled:  21.9% | D3QN:   7.9%

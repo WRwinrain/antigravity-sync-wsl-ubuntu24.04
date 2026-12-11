@@ -1,0 +1,17 @@
+Created At: 2026-11-26T09:22:28+09:00
+Completed At: 2026-11-26T09:22:33+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/.cache/conda
+합계 8
+dr-xr-xr-x 10 winrain winrain  200 11월 26 09:22 .
+dr-xr-xr-x  3 winrain winrain   60 11월 26 09:22 ..
+dr-xr-xr-x  3 winrain winrain   60 11월 26 09:22 .antigravity-server
+drwx------ 17 winrain winrain 4096 11월  5 12:30 .cache
+drwxrwxrwx  5 winrain winrain  100 11월 26 09:22 .config
+drwxr-xr-x  3 winrain winrain 4096  5월  6  2026 .dotnet
+dr-xr-xr-x  4 winrain winrain   80 11월 26 09:22 .gemini
+dr-xr-xr-x  4 winrain winrain   80 11월 26 09:22 .local
+drwxrwxrwx  2 winrain winrain   40 11월 26 09:22 .ssh
+dr-xr-xr-x  3 winrain winrain   60 11월 26 09:22 projects

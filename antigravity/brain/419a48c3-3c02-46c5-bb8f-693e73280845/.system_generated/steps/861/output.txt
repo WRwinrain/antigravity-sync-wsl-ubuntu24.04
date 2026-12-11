@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 52, in <module>
+  File "/usr/lib/python3.12/html/parser.py", line 168, in feed
+    self.goahead(0)
+  File "/usr/lib/python3.12/html/parser.py", line 260, in goahead
+    k = self.parse_starttag(i)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/html/parser.py", line 475, in parse_starttag
+    self.handle_starttag(tag, attrs)
+  File "<string>", line 26, in handle_starttag
+TypeError: 'NoneType' object is not iterable

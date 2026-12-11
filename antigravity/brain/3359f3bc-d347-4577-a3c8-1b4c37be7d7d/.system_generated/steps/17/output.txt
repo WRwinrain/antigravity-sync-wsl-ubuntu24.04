@@ -1,0 +1,39 @@
+Created At: 2026-11-26T09:22:00+09:00
+Completed At: 2026-11-26T09:22:04+09:00
+Command exited with code 0.
+
+Command output:
+=== test_result CSVs ===
+Count: 4
+  test_result/CamA_D0.3_sg/ZoeDepth_ZoeD_K/result_CamA_D0.3_sg_ZoeDepth_ZoeD_K_result.csv
+  test_result/CamA_D0.5_sg/ZoeDepth_ZoeD_K/result_CamA_D0.5_sg_ZoeDepth_ZoeD_K_result.csv
+  test_result/CamA_D0.7_sg/ZoeDepth_ZoeD_K/result_CamA_D0.7_sg_ZoeDepth_ZoeD_K_result.csv
+  test_result/CamA_D1.0_mt/ZoeDepth_ZoeD_K/result_CamA_D1.0_mt_ZoeDepth_ZoeD_K_result.csv
+
+=== test_dataset scenarios ===
+  CamA_D0.3_sg
+  CamA_D0.5_sg
+  CamA_D0.7_sg
+  CamA_D1.0_mt
+  CamA_D1.0_sg
+  CamA_D1.5_mt
+  CamA_D1.5_sg
+  CamA_D2.0_mt
+  CamA_D2.0_sg
+  CamA_D2.5_mt
+  CamA_D2.5_sg
+  CamA_D3.0_mt
+  CamA_D3.0_sg
+  CamB_D0.3_sg
+  CamB_D0.5_sg
+  CamB_D0.7_sg
+  CamB_D1.0_mt
+  CamB_D1.0_sg
+  CamB_D1.5_mt
+  CamB_D1.5_sg
+  CamB_D2.0_mt
+  CamB_D2.0_sg
+  CamB_D2.5_mt
+  CamB_D2.5_sg
+  CamB_D3.0_mt
+  CamB_D3.0_sg

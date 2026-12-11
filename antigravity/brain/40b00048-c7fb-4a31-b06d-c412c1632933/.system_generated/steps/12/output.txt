@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+CSTM: 1 occurrences
+KPI: 1 occurrences
+ROI: 12 occurrences
+RMSE: 2 occurrences
+GT: 1 occurrences
+ICP: 1 occurrences
+Track: 18 occurrences

@@ -1,0 +1,12 @@
+The search for ""PatchRefiner V2" arXiv ID 2025 Zhenyu Li" returned the following summary:
+The arXiv ID for **"PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation"** by Zhenyu Li et al. (along with Wenqing Cui, Shariq Farooq Bhat, and Peter Wonka from KAUST) is **arXiv:2501.01121**[1][2]. 
+
+* **arXiv URL:** https://arxiv.org/abs/2501.01121[1]
+* **Accepted Venue:** ICLR 2026[3]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZa0r1TgG_L4SQs1K673afRT_OuWNBW1duIbOgV35ljnB6U9UcYtikVzZoH42ZE59PMN3b6KcApmIGxsb8-d3sa_XtJrxNmvbvrdCsfyZjZWoxpaqR)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4qF6Zvvazspiap2Oj5ba8Jcn5rjm-P9w9FTJo80yIeKjXYRGGm2_ds9VjHeGqtcrBODRKec6KIJ-OOFx5t7RMW72KFYfs5yp8FvFqB8FwML9Hi_w7I1VD)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHFW7j03r3HQHz4X6LFHeOa1d53Vw8g8klDIWBh7PNTMfDHL3pFDjMQap6EHaX6y-0Y1O3g161Mr7sM7MNmOvp9TgQIidINNJV80F-RPLAEdkAc_OjJg3v9PJvGPO1)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

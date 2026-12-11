@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+grep: ./MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: ./MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+./MDV/nddepth.py:956:      raise RuntimeError(f"NDDepth forward 연산 중 오류가 발생했습니다: {e}") from e
+./MDV/nddepth.py:485:  mask = 1.0 - torch.clamp(20.0 * (xs - 0.05), 0.0, 1.0)
+./depth_algo/depth_anything_3/model/gs_adapter.py:97:            pose_scales = torch.clamp(pose_scales, min=1 / 3.0, max=3.0)
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:199:        depth2 = dn_to_depth(n1_norm, distance, inv_K).clamp(0, self.max_depth)
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:390:            depth1 = (depth1.detach() + delta_d1).clamp(1e-3, 1)
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:391:            depth2 = (depth2.detach() + delta_d2).clamp(1e-3, 1)
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:462:        q_lt = torch.cat([torch.clamp(q_lt[..., :N], 0, x.size(2)-1), torch.clamp(q_lt[..., N:], 0, x.size(3)-1)], dim=-1).long()
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:463:        q_rb = torch.cat([torch.clamp(q_rb[..., :N], 0, x.size(2)-1), torch.clamp(q_rb[..., N:], 0, x.size(3)-1)], dim=-1).long()
+./depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py:468:        p = torch.cat([torch.clamp(p[..., :N], 0, x.size(2)-1), torch.clamp(p[..., N:], 0, x.size(3)-1)], dim=-1)
+./depth_algo/nddepth/nddepth_kittiofficial/networks/swin_transformer_v2.py:294:            logit_scale = torch.clamp(self.logit_scale, max=torch.log(torch.tensor(1. / 0.01, device=self.logit_scale.device))).exp()
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:214:        depth2 = dn_to_depth(n1_norm, distance, inv_K).clamp(0, self.max_depth)
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:405:            depth1 = (depth1.detach() + delta_d1).clamp(1e-3, 1)
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:406:            depth2 = (depth2.detach() + delta_d2).clamp(1e-3, 1)
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:477:        q_lt = torch.cat([torch.clamp(q_lt[..., :N], 0, x.size(2)-1), torch.clamp(q_lt[..., N:], 0, x.size(3)-1)], dim=-1).long()
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:478:        q_rb = torch.cat([torch.clamp(q_rb[..., :N], 0, x.size(2)-1), torch.clamp(q_rb[..., N:], 0, x.size(3)-1)], dim=-1).long()
+./depth_algo/nddepth/nddepth/networks/NewCRFDepth.py:483:        p = torch.cat([torch.clamp(p[..., :N], 0, x.size(2)-1), torch.clamp(p[..., N:], 0, x.size(3)-1)], dim=-1)

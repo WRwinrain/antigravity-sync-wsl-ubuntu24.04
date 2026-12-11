@@ -1,0 +1,174 @@
+Command exited with code 0.
+
+Command output:
+# 단안 깊이 추정 알고리즘 모듈 개발 가이드라인 & AI 프롬프트
+# Monocular Depth Estimation Algorithm Module Development Guidelines & AI Prompt
+
+> **관련 가이드**: 거리 센서 핸들러(`MDV/sensors/`) 및 센서 기반 깊이 보정기(`MDV/calibrators/`) 구현은 [module_guide_sensor.md](module_guide_sensor.md)를 참고하세요.
+
+---
+
+## [KOREAN] 한국어 가이드라인
+
+본 문서는 **단안 절대 거리 추정(Monocular Distance Vision, MDV)** 프로젝트에서 새로운 깊이/거리 추정 **알고리즘 모듈(`MDV/estimators/`)**을 개발할 때 **AI 에이전트(프롬프트 입력용)와 개발자 모두가 참조할 수 있는 표준 아키텍처 및 구현 명세서**입니다.
+
+---
+
+### 0. AI 에이전트용 신규 알고리즘 모듈 개발 프롬프트 템플릿 (Copy & Paste)
+
+새로운 깊이 추정 알고리즘을 추가할 때 AI에게 아래 프롬프트를 복사하여 전달하면 프로젝트 표준 규격에 맞춘 코드를 즉시 생성할 수 있습니다.
+
+```markdown
+[신규 MDV 깊이 추정 알고리즘 모듈 개발 요청]
+`module_guide_algorithm.md` 가이드라인과 `MDV/estimators/base.py`, `MDV/util.py`, `MDV/analysis.py`, `MDV/io.py` 구조를 엄격히 준수하여 아래 알고리즘 모듈을 구현해줘.
+
+1. 대상 알고리즘 정보:
+   - 알고리즘 이름: {예: NewDepthV1}
+   - 모듈 파일 경로: `MDV/estimators/{new_depth}.py` (클래스명: `{NewDepthEstimator}`)
+   - 실행 스크립트 경로: `scripts/{N}.run_{new_depth}.py`
+   - 원본 소스 경로 (필요 시): `depth_algo/{new_depth}/` (`get_algo_dir("{new_depth}")`)
+   - 수동 체크포인트 경로 (필요 시): `checkpoint/{new_depth}/` (`get_checkpoint_dir("{new_depth}")`)
+     * Hugging Face / torch.hub 자동 다운로드 모델이면 생략 가능
+   - 모델 내부 추론 해상도 (`get_effective_input_size`): {예: (518, 518) 또는 동적 패딩}
+   - 기능 지원 여부:
+     * 자체 카메라 K 추정 지원 (`SUPPORTS_EST_K`): {True / False}
+     * 외부 GT K 필수 여부 (`REQUIRES_GT_K`): {True / False}
+     * 3D 포인트 클라우드 직접 출력 여부 (`SUPPORTS_EST_PTS`): {True / False}
+     * 상대 깊이 출력 지원 여부 (`SUPPORTS_REL_DEPTH` / `predict_relative`): {True / False, depth_type: relative_depth | relative_inverse_depth | canonical_depth}
+
+2. 필수 구현 요구사항:
+   - `BaseEstimator`(`MDV/estimators/base.py`)를 상속받고 클래스 상단에 `SUPPORTS_EST_K`, `REQUIRES_GT_K`, `SUPPORTS_EST_PTS`, `MODEL_CONFIGS`를 정의할 것.
+   - `__init__()` 또는 `load_model()`에서 `self._resolve_model_config()`로 지원 모델명을 검증하고, `self._move_model_to_device(self.device, cpu_fallback=True)`로 디바이스에 배치할 것.
+   - 로컬 체크포인트 로드 시 `MDV.util.unwrap_state_dict()`를 사용하고, PyTorch 2.6+ 호환을 위해 `weights_only` 폴백을 처리할 것.
+   - `predict()` 상단에서 `self._validate_predict_inputs(rgb_img, intrinsics, ...)`로 공통 입력 검증을 수행하고, `@torch.inference_mode()` 적용 및 GPU 중간 텐서 즉시 해제를 준수할 것.
+   - 출력 `AlgorithmOutput`의 `depth`((H, W), float32, 단위: m)와 `points`((3, H, W), float32, 단위: m)는 반드시 원본 이미지 해상도 `(src_h, src_w)`와 1:1로 일치시킬 것 (`MDV.util.resize_depth_map`, `scale_intrinsics` 활용).
+   - 상대 깊이 전용 모델 또는 상대 깊이 모드를 지원할 경우 `RelativeDepthOutput`을 반환하는 메서드를 구현하고 표준 `depth_type`(`relative_depth`, `relative_inverse_depth`, `canonical_depth`)을 명시할 것.
+   - `scripts/{N}.run_{new_depth}.py` 최상단(무거운 모듈 import 이전)에 프로젝트 루트(`PROJECT_ROOT`)를 `sys.path`에 등록하고 `from MDV.env import ensure_env` 및 `ensure_env(...)`를 호출하여 공용 환경(`MDV_env`)에서도 대상 알고리즘 가상환경으로 자동 전환되도록 구성할 것.
+   - `scripts/{N}.run_{new_depth}.py`는 중복 루프 없이 `MDV.analysis.run_benchmark()`를 호출하여 작성하고, `SAVE_DEPTH_VIS`, `SAVE_DIST_VIS`, `SAVE_EST_K`, `SAVE_DEPTH_NPY` 선택 저장 상수를 포함할 것.
+```
+
+---
+
+### 1. 프로젝트 전체 아키텍처 및 폴더 구조
+
+프로젝트는 데이터셋 구축(Web GUI), 공통 입출력/벤치마크 엔진(`MDV/io.py`, `MDV/analysis.py`), 알고리즘 추상화 및 VRAM 안전 계층(`MDV/estimators/`), 센서/보정기 계층(`MDV/sensors/`, `MDV/calibrators/`), 공통 기하·검증 유틸(`MDV/util.py`), 3D 거리 연산/시각화(`MDV/dist.py`, `MDV/visualize.py`), 그리고 알고리즘 원본 소스(`depth_algo/`) 및 수동 가중치(`checkpoint/`)로 구성됩니다.
+
+```text
+MonoDistVision/
+├── execute_all.py              # 전체 알고리즘 순차 실행 파이프라인 (센서 보정/전경 추출 비교 지원)
+├── export_chart_datasets.py    # 결과 CSV 집계 및 차트/엑셀 리포트 생성
+├── README.md                   # 프로젝트 개요 및 설치·실행 가이드
+├── version.md                  # 버전 히스토리 (Changelog)
+├── module_guide_algorithm.md   # 알고리즘 모듈 개발 표준 가이드라인 (본 문서)
+├── module_guide_sensor.md      # 거리 센서 & 깊이 보정기 개발 표준 가이드라인
+├── scripts/                    # 개별 알고리즘 벤치마크 실행 스크립트
+│   ├── 1.run_unidepth.py      # UniDepth 벤치마크 실행 스크립트
+│   ├── 2.run_metric3d.py      # Metric3D 벤치마크 실행 스크립트
+│   ├── 3.run_zoedepth.py      # ZoeDepth 벤치마크 실행 스크립트
+│   ├── 4.run_depth_anything.py # Depth Anything (V2/V3) 벤치마크 실행 스크립트
+│   ├── 5.run_nddepth.py       # NDDepth 벤치마크 실행 스크립트
+│   ├── 6.run_patchrefinerv2.py # PatchRefinerV2 벤치마크 실행 스크립트
+│   └── 7.run_metadepth.py     # MetaDepth 벤치마크 실행 스크립트
+├── MDV/                        # 핵심 알고리즘 및 공통 파이프라인 패키지
+│   ├── __init__.py             # 공개 API 지연 로딩(PEP 562) 및 depth_algo/ sys.path 자동 등록
+│   ├── env.py                  # 가상환경(uv/venv/Conda) 탐색, 격리 실행, ensure_env() 자동 전환
+│   ├── util.py                 # EXIF K 추출, K 검증/스케일링, 깊이맵 리사이즈, state_dict 언래핑
+│   ├── io.py                   # 데이터셋 탐색, K·다중센서·촬영각도 추출, .npy/CSV/TXT 저장
+│   ├── analysis.py             # 공통 벤치마크 루프(run_benchmark), 센서 보정/다중 조건 비교, 오차 통계
+│   ├── dist.py                 # 3D 거리 계산, NaN 픽셀 대체, median/foreground 깊이 추출
+│   ├── visualize.py            # 결과 시각화 (Agg 백엔드 고정, 단일 이미지 다중 타겟 통합 오버레이 지원)
+│   ├── estimators/             # 단안 깊이 추정 알고리즘 베이스 및 7개 어댑터 패키지
+│   │   ├── __init__.py
+│   │   ├── base.py             # BaseEstimator, AlgorithmOutput, RelativeDepthOutput, 4단계 VRAM 안전 가드
+│   │   └── {algo}.py           # 개별 깊이 추정 알고리즘 어댑터 (unidepth, metric3d, zoedepth 등)
+│   ├── sensors/                # 공용 센서 보정·파싱·정합 코어 패키지 (VL53L1X, VL53L5CX 등)
+│   └── calibrators/            # 센서 기반 단안 깊이 보정 전략 패키지 (scale, affine, ransac_local, inv_affine)
+├── depth_algo/                 # 로컬 실행에 필요한 알고리즘 원본 소스 (추론 전용으로 경량화)
+│   ├── unidepth/
+│   ├── zoedepth/
+│   ├── depth_anything_3/
+│   ├── nddepth/
+│   ├── patchrefinerv2/
+│   └── metadepth/
+├── checkpoint/                 # 수동 다운로드 체크포인트 저장소 (알고리즘별 하위 폴더)
+│   ├── nddepth/                # nyu.pth 등
+│   ├── patchrefinerv2/         # prv2E_cityscapes.pth 등
+│   └── metadepth/              # hyden_mogev2_metric_point_*.pth, hyden_da2_reldepth_*.pth
+├── requires/                   # 공용(0) 및 알고리즘별(1~7) requirements 파일
+├── venvs/                      # 알고리즘별 독립 가상환경 및 HF_HOME 캐시
+├── dataset_manager/            # 데이터셋 구축 및 카메라/센서 캘리브레이션/GT 어노테이션 Web GUI (FastAPI)
+├── checkerboard/               # 카메라 칼리브레이션 체커보드 유틸
+├── report_chart_data/          # 집계된 차트 CSV 및 엑셀 리포트 출력 폴더
+├── test_dataset/               # 시나리오별 평가 데이터셋 저장소
+│   └── {시나리오명}/
+│       ├── calibration/        # 칼리브레이션용 체커보드 이미지 폴더 (벤치마크 시 자동 스킵)
+│       ├── {시나리오명}.json    # 시나리오 메타데이터 (calibration_info, undistort_info, sensors)
+│       └── {이미지명}/
+│           ├── {이미지명}.jpg   # EXIF 회전 및 렌즈 왜곡 보정 여부가 반영된 테스트 RGB 이미지
+│           └── {이미지명}.json  # 카메라 파라미터, 촬영 각도(shooting_angle), 센서 데이터, GT measurements
+└── test_result/                # 벤치마크 수행 결과 저장소
+    └── {시나리오명}/
+        └── {name}_{model_name}[_K][_pts]/
+            ├── result_{시나리오}_{설정}_result.csv  # 세부 측정치, 각도, 센서/보정 조건, 추론시간, VRAM
+            ├── summary_{시나리오}_{설정}.txt       # 타겟별/전체/촬영각도별 통계 요약
+            └── {이미지명}/                         # 선택 저장 옵션이 하나라도 활성화된 경우에만 생성
+                ├── depth_result.png               # 깊이 추정 컬러 시각화 맵 (save_depth_vis=True)
+                ├── dist_result.png                # 통합 거리 계측 오버레이 (save_dist_vis=True)
+                ├── intrinsics_estimated.txt       # 모델 자체 추정 K 행렬 (save_est_k=True & est_K=True)
+                ├── depth_{metric|rel_*}.npy       # 원본 부동소수점 깊이 맵 (save_depth_npy=True)
+                └── calib_fit_*.png                # 센서 보정 적합 산점도 (save_calib_vis=True)
+```
+
+> **원본 소스 & 체크포인트 관리 규칙**
+> - `MDV/__init__.py`가 로드 시 `depth_algo/`를 `sys.path`에 자동 추가하므로, `depth_algo/` 하위의 원본 패키지 내부 절대 import(`from unidepth...`, `from zoedepth...` 등)를 수정하지 않고 그대로 유지합니다.
+=== CALIBRATORS ===
+MDV/calibrators/__init__.py:2:from .inverse import InverseAffineCalibrator
+MDV/calibrators/base.py:13:class CalibrationResult:
+MDV/calibrators/base.py:20:    scale_s: float = 1.0
+MDV/calibrators/base.py:21:    shift_t: float = 0.0
+MDV/calibrators/base.py:32:def extract_roi_medians(
+MDV/calibrators/base.py:69:def compute_fit_metrics(
+MDV/calibrators/base.py:83:class BaseDepthCalibrator(ABC):
+MDV/calibrators/base.py:90:    def supports(self, depth_type: str, n_observations: int) -> bool:
+MDV/calibrators/base.py:94:    def calibrate(
+MDV/calibrators/inverse.py:18:class InverseAffineCalibrator(BaseDepthCalibrator):
+MDV/calibrators/inverse.py:19:    """역깊이(Disparity, relative_inverse: Depth Anything V2 등) 전용 보정기.
+MDV/calibrators/inverse.py:27:    supported_depth_types = ("relative_inverse",)
+MDV/calibrators/inverse.py:30:    def calibrate(
+MDV/calibrators/inverse.py:50:            note = "inv_scale_only"
+MDV/calibrators/inverse.py:58:                note = "non_positive_slope->inv_scale_fallback"
+MDV/calibrators/inverse.py:71:            scale_s=a,
+MDV/calibrators/inverse.py:72:            shift_t=b,
+MDV/calibrators/linear.py:18:def _point_to_segment_dist(
+MDV/calibrators/linear.py:34:def _weighted_median(values: np.ndarray, weights: np.ndarray) -> float:
+MDV/calibrators/linear.py:46:def _compute_ransac_local_weights(
+MDV/calibrators/linear.py:91:def _apply_linear(raw_depth: np.ndarray, s: float, t: float) -> np.ndarray:
+MDV/calibrators/linear.py:97:class NoOpCalibrator(BaseDepthCalibrator):
+MDV/calibrators/linear.py:104:    def calibrate(
+MDV/calibrators/linear.py:125:            scale_s=1.0,
+MDV/calibrators/linear.py:126:            shift_t=0.0,
+MDV/calibrators/linear.py:137:class ScaleOnlyCalibrator(BaseDepthCalibrator):
+MDV/calibrators/linear.py:140:    calibrator_id = "scale"
+MDV/calibrators/linear.py:144:    def calibrate(
+MDV/calibrators/linear.py:169:            scale_s=s,
+MDV/calibrators/linear.py:170:            shift_t=0.0,
+MDV/calibrators/linear.py:181:class RobustAffineCalibrator(BaseDepthCalibrator):
+MDV/calibrators/linear.py:188:    def _fit_affine(
+MDV/calibrators/linear.py:204:        def _fallback(reason: str) -> CalibrationResult:
+MDV/calibrators/linear.py:218:                scale_s=s_fb,
+MDV/calibrators/linear.py:219:                shift_t=0.0,
+MDV/calibrators/linear.py:231:            return _fallback("low_depth_variance->scale_fallback")
+MDV/calibrators/linear.py:254:            return _fallback("non_positive_scale->scale_fallback")
+MDV/calibrators/linear.py:262:            scale_s=s,
+MDV/calibrators/linear.py:263:            shift_t=t,
+MDV/calibrators/linear.py:274:    def calibrate(
+MDV/calibrators/linear.py:291:class RansacLocalScaleCalibrator(BaseDepthCalibrator):
+MDV/calibrators/linear.py:294:    calibrator_id = "ransac_local_scale"
+MDV/calibrators/linear.py:298:    def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+MDV/calibrators/linear.py:302:    def calibrate(
+MDV/calibrators/linear.py:330:            scale_s=s,
+MDV/calibrators/linear.py:331:            shift_t=0.0,
+MDV/calibrators/linear.py:343:class RansacLocalAffineCalibrator(RobustAffineCalibrator):
+MDV/calibrators/linear.py:350:    def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+MDV/calibrators/linear.py:354:    def calibrate(
+MDV/calibrators/registry.py:6:from .inverse import InverseAffineCalibrator

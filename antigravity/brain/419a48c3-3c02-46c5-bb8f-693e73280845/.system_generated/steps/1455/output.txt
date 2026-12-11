@@ -1,0 +1,11 @@
+Created At: 2026-12-03T14:31:55+09:00
+Completed At: 2026-12-03T14:32:02+09:00
+Command exited with code 1.
+
+Command output:
+[1] Python syntax check: PASS (32 files)
+[2] Format guide & sample roundtrip parse check: PASS
+[3] i18n parity & JS brace check: PASS (401 keys)
+Traceback (most recent call last):
+  File "<string>", line 48, in <module>
+AssertionError: Missing HTML IDs: {'manual1dStatus', 'manual1dSignal', 'manual1dDistMm'}

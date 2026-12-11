@@ -1,0 +1,86 @@
+Command exited with code 0.
+
+Command output:
+=== depth_anything.py ===
+  L5:   predict_relative() 인터페이스를 유지합니다.
+  L42:     def supports_metric(self) -> bool:
+  L46:     def supports_relative(self) -> bool:
+  L59:         MODEL_REGISTRY[f"dav2-metric-{_scene}-{_size}"] = ModelSpec(
+  L73: MODEL_REGISTRY["da3metric-large"] = ModelSpec(
+  L86: def _resize_depth(depth: np.ndarray, shape: Tuple[int, int]) -> np.ndarray:
+  L113:     MODEL_CONFIGS: List[Dict[str, Any]] = [
+  L150:         self.SUPPORTS_METRIC_DEPTH = bool(self.spec.supports_metric)
+  L151:         self.SUPPORTS_RELATIVE_DEPTH = bool(self.spec.supports_relative)
+  L152:         self.RELATIVE_DEPTH_TYPE = None if self.spec.supports_metric else self.spec.depth_type
+  L173:         if depth_mode not in ("metric", "relative"):
+  L175:                 f"지원하지 않는 depth_mode입니다: '{depth_mode}' ('metric' 또는 'relative'만 가능)"
+  L180:                 "depth_mode='relative' 로 설정해주세요."
+  L182:         if depth_mode == "relative" and not spec.supports_relative:
+  L220:                 f"'{self.model_name}'은 상대 깊이 모델입니다. predict_relative()를 사용하세요."
+  L228:     def predict_relative(
+=== metadepth.py ===
+  L22:     get_checkpoint_dir,
+  L28: _CHECKPOINT_DIR = get_checkpoint_dir("metadepth")
+  L30:     _CHECKPOINT_DIR / "hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth"
+  L35:     """Estimate metric XYZ points and camera-space Z depth from RGB images.
+  L37:     Place the official source contents in the repository's
+  L38:     ``depth_algo/metadepth/`` directory. Weights are read only from checkpoint_path,
+  L39:     MDV_METADEPTH_CHECKPOINT, or the default ``checkpoint/metadepth/`` path
+  L55:     MODEL_CONFIGS: List[Dict[str, Any]] = [
+  L57:             "name": "hyden_mogev2_metric_point",
+  L64:             "checkpoint": "hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth",
+  L75:             "checkpoint": "hyden_da2_reldepth_vitl_fp32_f809396504.pth",
+  L85:         depth_mode: str = "metric",
+  L89:         for entry in cls.MODEL_CONFIGS:
+  L94:             valid_names = [entry["name"] for entry in cls.MODEL_CONFIGS]
+  L99:         if depth_mode not in ("metric", "relative"):
+  L101:                 f"지원하지 않는 depth_mode입니다: '{depth_mode}' ('metric' 또는 'relative'만 가능)"
+  L104:         is_metric = cfg["depth_type"] == "metric"
+  L105:         if depth_mode == "metric" and not is_metric:
+  L108:                 "depth_mode='relative' 로 설정해주세요."
+  L110:         if depth_mode == "relative" and is_metric:
+  L113:                 "depth_mode='metric' 로 설정해주세요."
+  L138:         model_name: str = "hyden_mogev2_metric_point",
+  L140:         checkpoint_path: Optional[Union[str, Path]] = None,
+  L150:         self.SUPPORTS_METRIC_DEPTH = self.config["depth_type"] == "metric"
+  L158:         default_ckpt = _CHECKPOINT_DIR / self.config["checkpoint"]
+  L215:                     "Incompatible MetaDepth relative-depth checkpoint: "
+  L279:                 f"'{self.model_name}'은 상대 깊이 모델입니다. predict_relative()를 사용하세요."
+  L375:     def predict_relative(
+=== metric3d.py ===
+  L12: from MDV.util import resize_depth_map, scale_intrinsics
+  L19:       실제 K 없이 출력합니다 (predict_relative, depth_type='canonical_depth').
+  L31:     MODEL_CONFIGS = [
+  L32:         {"name": "metric3d_vit_small", "hub_name": "metric3d_vit_small"},
+  L33:         {"name": "metric3d_vit_large", "hub_name": "metric3d_vit_large"},
+  L34:         {"name": "metric3d_vit_giant2", "hub_name": "metric3d_vit_giant2"},
+  L35:         {"name": "metric3d_convnext_large", "hub_name": "metric3d_convnext_large"},
+  L55:             self.model = torch.hub.load("yvanyin/metric3d", target_config["hub_name"], pretrain=True, trust_repo=True)
+  L73:         resized = cv2.resize(rgb_img, (new_w, new_h), interpolation=cv2.INTER_LINEAR)
+  L74:         padded = cv2.copyMakeBorder(resized, 0, pad_h, 0, pad_w, cv2.BORDER_CONSTANT, value=(0, 0, 0))
+  L143:         return resize_depth_map(depth_valid, (h, w), interpolation="nearest")
+  L167:     def predict_relative(
+=== nddepth.py ===
+  L45:     get_checkpoint_dir,
+  L48: from MDV.util import resize_depth_map, unwrap_state_dict
+  L54: _CHECKPOINT_DIR = get_checkpoint_dir("nddepth")
+=== patchrefinerv2.py ===
+  L1: """PatchRefinerV2 adapter for MonoDistVision; pretrained local checkpoints only."""
+  L29:     get_checkpoint_dir,
+  L36: CHECKPOINT_DIR = get_checkpoint_dir("patchrefinerv2")
+  L59: def checkpoint_state(checkpoint):
+  L60:     """Unwrap official full-training and student-only inference checkpoints."""
+  L62:         state = unwrap_state_dict(checkpoint)
+  L64:         raise CheckpointError("The checkpoint does not contain a nonempty model state dictionary.") from exc
+  L126: def read_checkpoint(path):
+  L146:         raise CheckpointReadError(f"Cannot read checkpoint {path.name}: {exc}") from exc
+  L147:     return checkpoint_state(raw)
+  L150: def discover_checkpoint(checkpoint_path=None, variant="auto", directory=None):
+  L155:     explicit = checkpoint_path or os.environ.get("MDV_PATCHREFINERV2_CHECKPOINT")
+  L233:             if location and not Path(location).resolve().is_relative_to(UPSTREAM):
+  L290:                   and not key.endswith(("relative_position_index", "attn_mask"))]
+  L376:         unexpected = [key for key in unexpected if not key.endswith(("relative_position_index", "attn_mask"))]
+=== unidepth.py ===
+  L17:     MODEL_CONFIGS = [
+=== zoedepth.py ===
+  L26:   MODEL_CONFIGS = [

@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/envs:
+합계 44
+drwxr-xr-x 3 winrain winrain  4096 11월  2 12:58 .
+drwxr-xr-x 9 winrain winrain  4096 11월  2 14:04 ..
+-rw-r--r-- 1 winrain winrain   378 11월  2 12:52 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 11월  2 13:14 __pycache__
+-rw-r--r-- 1 winrain winrain  3967 11월  2 12:53 traffic.py
+-rw-r--r-- 1 winrain winrain 15535 11월  2 12:54 tsn_edge_env.py
+-rw-r--r-- 1 winrain winrain  7775 11월  2 12:53 tsn_switch.py
+
+/home/winrain/projects/mynetsim/results:
+합계 20
+drwxr-xr-x 5 winrain winrain 4096 11월  2 14:19 .
+drwxr-xr-x 9 winrain winrain 4096 11월  2 14:04 ..
+drwxr-xr-x 4 winrain winrain 4096 11월  2 13:15 20261102_131539_default
+drwxr-xr-x 4 winrain winrain 4096 11월  2 13:19 20261102_131904_default
+drwxr-xr-x 4 winrain winrain 4096 11월  2 14:19 20261102_141901_default
+
+/home/winrain/projects/mynetsim/utils:
+합계 52
+drwxr-xr-x 3 winrain winrain  4096 11월  2 12:58 .
+drwxr-xr-x 9 winrain winrain  4096 11월  2 14:04 ..
+-rw-r--r-- 1 winrain winrain   444 11월  2 12:55 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 11월  2 13:14 __pycache__
+-rw-r--r-- 1 winrain winrain 10221 11월  2 12:56 runner.py
+-rw-r--r-- 1 winrain winrain  3462 11월  2 13:13 storage.py
+-rw-r--r-- 1 winrain winrain 18649 11월  2 12:57 visualizer.py

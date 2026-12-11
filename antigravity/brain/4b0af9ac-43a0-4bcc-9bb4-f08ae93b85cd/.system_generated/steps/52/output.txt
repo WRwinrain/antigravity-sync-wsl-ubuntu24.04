@@ -1,0 +1,27 @@
+Created At: 2026-12-08T14:01:43+09:00
+Completed At: 2026-12-08T14:01:59+09:00
+The search for ""Deep reinforcement learning for joint TSN scheduling and edge computing offloading" IEEE" returned the following summary:
+Research at the intersection of **Time-Sensitive Networking (TSN)**, **edge computing offloading**, and **Deep Reinforcement Learning (DRL)** published within IEEE venues typically focuses on solving complex resource allocation challenges in industrial automation[1][2], automotive networks[3][4], and smart factories. 
+
+Because traditional optimization techniques (such as Integer Linear Programming or heuristic methods) struggle with the high computational complexity and dynamic scaling required for deterministic networking and real-time task offloading[1], DRL has emerged as a favored paradigm[1][5].
+
+### Key Themes in IEEE Literature
+1. **Joint Optimization Frameworks:** 
+   Rather than treating computation offloading (deciding *where* and *when* to execute a task)[5] and network scheduling (deciding *how* packets route and schedule via IEEE 802.1 standards like Time-Aware Shapers / 802.1Qbv)[3] as separate problems, modern frameworks optimize them jointly[1].
+2. **Deterministic Guarantees with Dynamic Adaptability:** 
+   Edge environments are inherently stochastic due to fluctuating wireless/wired network conditions and varying computation loads[5]. DRL algorithms (such as DQN, DDPG, or multi-agent variants) help controllers—like the TSN Centralized Network Configuration (CNC)—dynamically adapt Gate Control Lists (GCLs) and offloading targets to minimize latency, prevent packet loss, and meet strict deadlines[1][5][3].
+3. **Integration of TSN and 5G/Edge Architectures:** 
+   Many recent IEEE papers explore TSN-5G or TSN-Edge tightly coupled networks, where time-critical industrial IoT tasks are offloaded to edge nodes, requiring end-to-end determinism spanning both the wireless edge and wired TSN backbones[2].
+
+***
+
+*If you are looking for a specific IEEE paper, author, or a detailed technical breakdown of a particular algorithm (e.g., DRL-based routing and scheduling for TSN or edge offloading policies), please provide additional keywords or context!*
+
+Sources:
+[1] [upc.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyo5VBSsyDPO2SaR5Me7Mt81-liV3AfLPREgCO_1YcLfGmxfD39DoYrwpuCVYqaW7HVdZl1LXYjul2gk-nekVha1leV9wSXG6YFcHOp2J8KUxPKVCNLCEfMlnB7Yt9elU3hU9CQG-VKJ3W750iMrOBYAuuc4LMz4eyWT6ALDXciXEfy1xOGMw=)
+[2] [sciengine.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOiHjjovDY8DwZhYxMoJ5mHmCZl12aFDbH4C3kX-ina0ZpyTbCv4Ss7MxDpRfs0oAbTJKXEIZmrPJmGqXP3CE8Pmo5HxjfPozYmq8q7BQaK1JQYX5B4VFaMwTRfQQZV-O_gazBtBiPLhCpzZX4Vl2eHOhAayxUGeiKJ5-0DjeZ196QC80=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWijBcxtKe1A9cNBti1T8Fym63s6cLY9LG8Yr-UxqzssVpZ-tiabwR4lAzGWNJPI9rN2uoqnV2GCrHA1i99ot2-eTXswoLyFIPKX8JrLoNXgdjlXpJhzg7FA==)
+[4] [sci-hub.box](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjvER3TwTfgERfyVoDQp2-ZbHy5WUSxqN9WTicof_L9kmwfMHcCNyCaxe6lHd-nu00OapK127QAQlBd4bk6_hjX5MRQG0Z_G6jBwrQF-8F8wR2E89jCIeo-z7Haae86eAVxhuGJhLKhWOrd-XTc_tRWGZO)
+[5] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdCZaj_fyiVseHpbS8Ahv2G12NO737wFpM3umHdpnaBG_f4May-NbznNSwmE81xMrNboiJQco0DyM9fPTJKQpJXAfUYkaVISGaSkWqb1lpg4K8Xl-P30O5vf6Ypj8E74dT5IuykeozACFBZtMoyPhxsoicbahU7DiRFNlPG3KzhKTR2kTNKqkkiztFtAPes_C04o9m-e7vjUL6edeeSlZq3TcK86lzP19vX3uAJHzmLxrzFL3VGNLviq3yRcjK56Zj)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

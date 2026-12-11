@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/bash-completion/completions/pytest
+/home/winrain/.cache/conda
+/usr/bin/python
+/bin/python
+/usr/bin/python3
+/bin/python3
+/usr/bin/python3
+/usr/bin/python3.12
+/usr/bin/python3-config
+/usr/bin/python3.12-config

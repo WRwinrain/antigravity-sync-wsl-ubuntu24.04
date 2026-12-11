@@ -1,0 +1,12 @@
+Created At: 2026-11-16T14:25:10+09:00
+Completed At: 2026-11-16T14:25:13+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/envs/traffic.py:56:                deadline_ms = self.cfg.type1_deadline_ms
+/home/winrain/projects/mynetsim/envs/traffic.py:64:                deadline_ms = float(self.rng.uniform(*self.cfg.type2_deadline_range_ms))
+/home/winrain/projects/mynetsim/envs/traffic.py:72:                deadline_ms = float(self.rng.uniform(*self.cfg.type3_deadline_range_ms))
+/home/winrain/projects/mynetsim/config.py:62:    type1_deadline_ms: float = 2.0
+/home/winrain/projects/mynetsim/config.py:69:    type2_deadline_range_ms: Tuple[float, float] = (10.0, 20.0)
+/home/winrain/projects/mynetsim/config.py:76:    type3_deadline_range_ms: Tuple[float, float] = (50.0, 100.0)
+/home/winrain/projects/mynetsim/config.py:164:        "type2_deadline_range_ms": (8.0, 14.0),

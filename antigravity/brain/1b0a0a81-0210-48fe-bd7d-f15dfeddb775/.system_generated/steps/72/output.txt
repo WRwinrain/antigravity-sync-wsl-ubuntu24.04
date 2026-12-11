@@ -1,0 +1,62 @@
+Created At: 2026-12-02T11:34:03+09:00
+Completed At: 2026-12-02T11:34:12+09:00
+Command exited with code 0.
+
+Command output:
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-29erwu20 because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[Start] 총 1개 샘플 정합 검증 시작 (입력: /home/winrain/projects/MonoDistVision/test/test_input -> 출력: /home/winrain/projects/MonoDistVision/test/test_output)
+[Info] opencv-python(cv2)가 없어 PIL 폴백 렌더러로 오버레이를 생성합니다.
+[Done] sample_01 | Valid=60/64 | Saved -> /home/winrain/projects/MonoDistVision/test/test_output/sample_01
+--- REPORT ---
+======================================================================
+ 8x8 ToF - RGB Alignment Verification Report (sample_01)
+======================================================================
+
+[1. Input Files]
+  - Image          : /home/winrain/projects/MonoDistVision/test/test_input/sample_01.bmp
+  - Image Size     : 2448 x 2048 (W x H)
+  - ToF Data       : /home/winrain/projects/MonoDistVision/test/test_input/sample_01_tof.txt (detected unit: mm, explicit status: True)
+  - Camera JSON    : /home/winrain/projects/MonoDistVision/test/test_input/sample_01.json
+  - ToF Intrinsics : /home/winrain/projects/MonoDistVision/test/test_input/tof_intrinsics.txt
+  - Extrinsics     : /home/winrain/projects/MonoDistVision/test/test_input/extrinsics.txt
+  - Mono Depth Abs : None
+  - Mono Depth Rel : None
+
+[2. Camera Intrinsics & ToF Extrinsics]
+  - Camera K Source : sample_01.json:effective_camera_intrinsics
+  - fx, fy          : 3615.410, 3616.700
+  - cx, cy          : 1226.840, 1063.080
+  - ToF Intr Source : tof_intrinsics.txt
+  - ToF Grid        : 8 x 8 (angle_mode=tangent)
+  - ToF FoV (deg)   : H=45.00, V=45.00, Diag=60.72
+  - Extr Source     : extrinsics.txt
+  - t_offset (m)    : dx=0.0250, dy=-0.0100, dz=0.0000
+  - r_offset (deg)  : pitch=0.00, yaw=0.00, roll=0.00
+  - Distance Mode   : z_depth
+
+[3. Valid Zone & Distance Summary]
+  - Valid Zones (Total)     : 60 / 64 (93.8%)
+  - Valid Zones (In-Bounds) : 36 / 64
+  - Filter Rules            : status in (5, 9), dist in [0.05, 4.00] m
+  - Mean ToF Distance       : 0.2993 m
+  - Median ToF Distance     : 0.2990 m
+  - Min / Max ToF Distance  : 0.2580 m / 0.3420 m
+
+[4. Projected Image Coordinate Range]
+  - Center u range (px)     : 187.1 ~ 2839.5 (image W=2448)
+  - Center v range (px)     : -368.7 ~ 2268.2 (image H=2048)
+  - Clamped ROI Span (px)   : x=[0, 2448] (100.0%), y=[0, 2048] (100.0%)
+
+[5. Monocular Depth Calibration (Z_tof = s * D_mono + t)]
+  <Absolute Depth (.npy)>
+    - Status                : N/A (미제공 또는 매칭 가능 유효 존 부족)
+  <Relative Depth (.npy)>
+    - Status                : N/A (미제공 또는 매칭 가능 유효 존 부족)
+--- OUTPUT FILES ---
+합계 5124
+drwxrwxrwx 2 winrain winrain    4096 12월  2 11:34 .
+drwxr-xr-x 3 winrain winrain    4096 12월  2 11:34 ..
+-rw-rw-rw- 1 winrain winrain 5089503 12월  2 11:34 alignment_overlay.png
+-rw-rw-rw- 1 winrain winrain    2147 12월  2 11:34 alignment_report.txt
+-rw-rw-rw- 1 winrain winrain  135979 12월  2 11:34 tof_heatmap_8x8.png
+-rw-rw-rw- 1 winrain winrain    3372 12월  2 11:34 zone_projection_map.csv

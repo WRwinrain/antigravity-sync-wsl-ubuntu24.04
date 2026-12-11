@@ -1,0 +1,98 @@
+Created At: 2026-11-26T11:18:07+09:00
+Completed At: 2026-11-26T11:18:10+09:00
+Command exited with code 0.
+
+Command output:
+29:        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth", "1.unidepth"],
+30-        "models": [
+31-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": False},
+32-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": False},
+33-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": True},
+34-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": True},
+35-
+36-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": False},
+37-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": False},
+38-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": True},
+39-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": True},
+--
+51:        "env_aliases": ["metric3d", "metric3dv2", "metric3d_v2", "2_metric3d", "2.metric3d"],
+52-        "models": [
+53-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_small",      "est_K": False, "est_pts": False},
+54-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_large",      "est_K": False, "est_pts": False},
+55-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_giant2",     "est_K": False, "est_pts": False},
+56-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_convnext_large", "est_K": False, "est_pts": False},
+57-        ],
+58-    },
+59-    {
+60-        "id": 3,
+61-        "name": "ZoeDepth",
+--
+63:        "env_aliases": ["zoedepth", "zoe", "3.zoedepth", "3_zoedepth"],
+64-        "models": [
+65-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_NK", "est_K": False, "est_pts": False},
+66-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_N",  "est_K": False, "est_pts": False},
+67-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_K",  "est_K": False, "est_pts": False},
+68-        ],
+69-    },
+70-    {
+71-        "id": 4,
+72-        "name": "Depth Anything (V2/V3)",
+73-        "conda_env": "depthanything",
+74:        "env_aliases": [
+75-            "depthanything",
+76-            "depth_anything",
+77-            "depthanythingv3",
+78-            "depthanythingv2",
+79-            "da3",
+80-            "4_depthanything",
+81-            "4.depthanything",
+82-            "4_depth_anything",
+83-        ],
+84-        "models": [
+--
+102:        "env_aliases": ["nddepth", "nd_depth", "5_nddepth", "5.nddepth"],
+103-        "models": [
+104-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_N",  "est_K": False, "est_pts": False},
+105-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_K",  "est_K": False, "est_pts": False},
+106-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_KO", "est_K": False, "est_pts": False},
+107-        ],
+108-    },
+109-    {
+110-        "id": 6,
+111-        "name": "PatchRefinerV2",
+112-        "conda_env": "patchrefinerv2",
+113:        "env_aliases": [
+114-            "patchrefinerv2",
+115-            "patchrefiner",
+116-            "patch_refiner_v2",
+117-            "prv2",
+118-            "6_patchrefinerv2",
+119-            "6.patchrefinerv2",
+120-        ],
+121-        "models": [
+122-            {"name": "PatchRefinerV2", "module": "MDV.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_u4k",        "est_K": False, "est_pts": False},
+123-            {"name": "PatchRefinerV2", "module": "MDV.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_cityscapes", "est_K": False, "est_pts": False},
+--
+130:        "env_aliases": [
+131-            "metadepth",
+132-            "meta_depth",
+133-            "mogev2",
+134-            "moge",
+135-            "7_metadepth",
+136-            "7.metadepth",
+137-        ],
+138-        "models": [
+139-            {"name": "MetaDepth", "module": "MDV.metadepth", "cls_name": "MetaDepthEstimator", "model_name": "hyden_mogev2_metric_point", "est_K": True, "est_pts": True},
+140-        ],
+--
+358:    aliases = [primary_env] + [str(a) for a in task.get("env_aliases", [])]
+359-    # 숫자+이름 조합(예: 1_unidepth)도 자동 후보에 추가
+360-    task_id = int(task["id"])
+361-    aliases.append(f"{task_id}_{primary_env}")
+362-    aliases.append(f"{task_id}.{primary_env}")
+363-
+364-    # 1. 프로젝트 내 로컬 venv / uv 환경 우선 매칭 (정확 일치 -> 정규화 일치)
+365-    for cand in aliases:
+366-        key = cand.lower()
+367-        if key in local_venvs:
+368-            return local_venvs[key]

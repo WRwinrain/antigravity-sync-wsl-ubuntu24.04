@@ -1,0 +1,666 @@
+Created At: 2026-12-07T16:26:15+09:00
+Completed At: 2026-12-07T16:26:17+09:00
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftotext
+==================== (우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf ====================
+13682
+
+IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY, VOL. 73, NO. 9, SEPTEMBER 2024
+
+D3QN-Based Multi-Priority Computation Offloading
+for Time-Sensitive and Interference-Limited
+Industrial Wireless Networks
+Chi Xu , Senior Member, IEEE, Peifeng Zhang , Graduate Student Member, IEEE,
+Haibin Yu , Senior Member, IEEE, and Yonghui Li , Fellow, IEEE
+
+Abstract—Industrial wireless networks (IWNs) are generally
+time-sensitive and interference-limited to guarantee real-time
+and reliability for critical industrial tasks. However, the highconcurrent access of heterogeneous industrial tasks poses great
+challenges for IWNs which are generally resource-limited. By employing multi-access edge computing (MEC) to enhance the computing capability, this paper proposes a multi-priority computation offloading scheme to realize end-edge orchestrated computing
+for time-sensitive and interference-limited IWNs based on deep
+reinforcement learning. Specifically, we study a general scenario
+that multiple industrial end devices offload tasks to multiple MECenhanced industrial base stations to cooperatively accomplish a
+complex industrial work. By fully considering different task deadlines, edge computing capabilities, maximum transmit power and
+peak co-channel interference power, we formulate an overall task
+delay minimization problem with respect to computing decisions,
+offloading ratios and transmit powers. Due to the non-convexity
+of the problem, we reformulate it by Markov decision process
+and design a priority-driven reward, where multiple priorities
+are assigned according to different deadline requirements. To
+approximate the optimum solution in the explosive state space,
+we employ the double and dueling architectures on the basis of
+deep Q-network (namely D3QN), and propose the D3QN-based
+multi-priority computation offloading scheme (D3QN-MPCOS).
+Extensive experiments are performed to validate the suitability and
+superiority of D3QN-MPCOS for IWNs, where eight benchmark
+schemes are compared. The results show that D3QN-MPCOS can
+converge with a higher reward and a smaller overall task delay than
+other schemes, and satisfy the deadline requirements of heterogeneous industrial tasks under different interference constraints.
+
+Manuscript received 31 January 2024; revised 13 March 2024; accepted 8
+April 2024. Date of publication 11 April 2024; date of current version 19
+September 2024. This work was supported in part by the National Natural
+Science Foundation of China under Grants 92267108 and Grant 62173322, and
+in part by the Science and Technology Program of Liaoning Province under
+Grant 2023JH3/10200004 and Grant 2022JH25/10100005. The review of this
+article was coordinated by Prof. Li Wang. (Corresponding author: Chi Xu.)
+Chi Xu is with the State Key Laboratory of Robotics, Shenyang Institute
+of Automation, Chinese Academy of Sciences, Chinese Academy of Sciences,
+Shenyang 100016, ChinaKey Laboratory of Networked Control Systems, Chinese Academy of Sciences, Shenyang 100016, China (e-mail: xuchi@sia.cn).
+Peifeng Zhang and Haibin Yu are with the State Key Laboratory of Robotics,
+Shenyang Institute of Automation, Chinese Academy of Sciences, Chinese
+Academy of Sciences, Shenyang 100016, China, also with the Key Laboratory of
+Networked Control Systems, Chinese Academy of Sciences, Shenyang 100016,
+China, and also with the University of Chinese Academy of Sciences, Beijing
+100049, China (e-mail: zhangpeifeng1@sia.cn; yhb@sia.cn).
+Yonghui Li is with the School of Electrical and Information Engineering, University of Sydney, Camperdown, NSW 2050, Australia (e-mail:
+yonghui.li@sydney.edu.au).
+Digital Object Identifier 10.1109/TVT.2024.3387567
+
+Index Terms—Industrial wireless networks, time-sensitive,
+interference-limited, computation offloading, multi-priority, deep
+reinforcement learning.
+
+I. INTRODUCTION
+ITH the continuous enhancement on ultra-reliable lowlatency communication (URLLC) by 5G [1], [2], industrial wireless networks (IWNs) become more and more powerful to support critical industrial control and complex production [3]. However, the complex industrial tasks generally require
+real-time computing to make a control decision and URLLC
+to guarantee the deterministic arrival of control commands
+within a given deadline. These pose significant challenges to the
+resource-limited industrial end devices (iEDs) which are typically wireless sensors or actuators. Thanks to the development of
+multi-access edge computing (MEC) and its combination with
+==================== (필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf ====================
+Journal of Network and Systems Management
+https://doi.org/10.1007/s10922-026-10086-x
+
+(2026) 34:103
+
+Adaptive Computation Offloading Decision Optimization in
+MEC-Assisted FL
+Taikuong Iv1 · Seyha Ros1 · Sreyleak Sam1 · Seokhoon Kim1,2
+Received: 4 November 2025 / Revised: 19 April 2026 / Accepted: 23 April 2026
+© The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature
+2026
+
+Abstract
+The tremendous amount of data generated by heterogeneous devices continues to
+explosively increase. Data processing can be performed with powerful computing
+resources, such as at remote cloud servers, but problems with communication and
+service processing delays can occur, causing unprecedented performance interruption. As for prevention, several learning paradigms have been proposed, such as
+federated learning (FL) and mobile edge computing (MEC), to shift the computational dependency away from the central cloud. However, both FL and MEC still
+encounter challenges in resources limitation. In this paper, the integration of MEC
+and FL, the MEC-assisted FL framework, is conducted to find solutions by leveraging advantages of both paradigms. With our proposed adaptive computation offloading decision approach, namely ADORA, utilizing double deep Q-network (DDQN)
+algorithm to optimize offloading decision-making, this paper aims to minimize system delay and energy consumption considered data privacy and efficient resource
+utilization. Following simulation experiments, the evaluation on delay, task drop,
+task completion, and energy consumption have been conducted. The comparison
+with two other optimization approaches demonstrates our proposed approach’s capability in selecting the optimal offloading decisions mitigating resource burden on
+resource-constrained devices.
+Keywords Deep reinforcement learning · Federated learning · Mobile edge
+computing · Offloading decision · Double deep Q-network (DDQN)
+
+1 Introduction
+With the increasing amount of data generated in Internet of Thing (IoT) network
+by heterogeneous devices from different geographical locations, the extraction of
+valuable insights through Artificial Intelligence (AI) has put a significant burden
+
+Extended author information available on the last page of the article
+
+103
+
+Page 2 of 23
+
+Journal of Network and Systems Management
+
+(2026) 34:103
+
+on resource-constrained devices, leading to a dependency on centralized learning
+schemes. However, heterogeneous devices and resources can cause unexpected challenges, such as latency and bottlenecks for the whole network, and data privacy can
+be compromised during the communication process. To address these challenges,
+especially the data privacy issue, federated learning (FL) has been proposed.
+FL, initially proposed by a Google research team in 2016, is considered a decentralized and distributed learning paradigm, in which the model learning process is
+moved from the centralized location onto the local device itself. Each participating
+device is responsible for individual model training using its on-device data and only
+requires contributing small update parameter to the central server. Afterward, the
+central server will aggregate all received local updates to generate new global model
+[1]. Overall, the process requires many rounds of training and communication to
+achieve convergence. In case of any local devices face issues during the training
+or transmission period, the number of learning rounds will be increased, and more
+resources will be consumed. Moreover, in conventional FL scheme, the aggregation
+is performed solely at a remote cloud server causing communication latency issue.
+To alleviate these issues, aggregation location causing less resources cost and latency
+is considered despite possessing less allocatable resources compared to remote cloud
+server [2].
+Mobile Edge Computing (MEC), proposed and standardized by the European Telecommunications Standards Institute (ETSI), unlocks the potential of servers in the
+vicinity of data sources with available computing, networking, and storage resources
+capabilities [3]. Thus, MEC mitigates the latency bottleneck of cloud computing and
+provides resources solution for resource-constrained devices with enabling offloading scheme [4]. Interestingly, the advantages of MEC deployment address the challenges of the conventional FL [5] as shown in Fig. 1. However, MEC resources are
+still considered limited, and the conventional offloading scheme can lead to serious
+==================== (필수 추가)electronics-15-04083.pdf ====================
+Article
+
+A Multi-Timescale Control Framework for Energy
+and SLA-Aware O-RAN Network Slicing
+Sovanndoeur Riel 1 , Seyha Ros 1 , Taikuong Iv 1 , Inseok Song 1 , Seungwoo Kang 1
+1
+
+2
+
+*
+
+and Seokhoon Kim 1,2, *
+
+Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea;
+riel.sovanndoeur.sch@gmail.com (S.R.); rosseyha003@gmail.com (S.R.); taikuongiv@sch.ac.kr (T.I.);
+sis5041@sch.ac.kr (I.S.); oooksw12@sch.ac.kr (S.K.)
+Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea
+Correspondence: seokhoon@sch.ac.kr
+
+Abstract
+The transition toward Open Radio Access Network (O-RAN) architecture has enabled
+unprecedented intelligence and flexibility in 5G and 6G network slicing. However, a fundamental challenge remains in managing the tension between radio unit energy efficiency
+and the strict Service Level Agreement (SLA) requirements of Ultra-Reliable Low-Latency
+Communication (URLLC) slices, particularly under highly dynamic traffic conditions.
+Existing O-RAN approaches suffer from a timescale conflict where Non-Real-Time (NonRT) policy planners optimize for long-term energy but fail to react to rapid traffic surges,
+while Near-Real-Time (Near-RT) controllers prioritize reliability at the cost of significant energy over-provisioning. To address this, we propose H-RLS, a hierarchical multi-timescale
+framework that decouples control into a Non-RT Proximal Policy Optimization (PPO)
+agent for strategic, energy-aware policy planning and a Near-RT Recursive Least Squares
+(RLS)-assisted xApp. By predicting millisecond-level delay risks, the xApp acts as a
+mathematically constrained safety net, applying bounded tactical adjustments when critical SLA violations are detected. Extensive evaluations across dynamic traffic transitions
+demonstrate that H-RLS maintains zero SLA violations. By actively preventing resource
+over-provisioning, the framework achieves the lowest composite Energy-SLA cost across
+all tested regimes, significantly minimizing dynamic power consumption while preserving
+Enhanced Mobile Broadband (eMBB) service integrity.
+Keywords: 6G; deep reinforcement learning; energy-SLA trade-off; hierarchical control;
+network slicing; O-RAN; PPO; recursive least squares
+
+1. Introduction
+
+Attribution (CC BY) license.
+
+The evolution toward 6G wireless networks demands unprecedented flexibility
+to support an explosion of heterogeneous services, most notably high-throughput Enhanced Mobile Broadband (eMBB) and strict Ultra-Reliable Low-Latency Communication
+(URLLC) [1,2]. Concurrently, the Open Radio Access Network (O-RAN) architecture introduces programmable intelligence via the RAN Intelligent Controller (RIC) framework,
+creating a disaggregated platform where control functions can be explicitly optimized [3–5].
+However, realizing intelligent network slicing in O-RAN presents a critical challenge in
+balancing base station energy efficiency with the strict Service Level Agreements (SLAs) of
+URLLC traffic [6–9]. Aggressive energy conservation often leads to unacceptable latency,
+whereas strict SLA protection typically requires resource over-provisioning that degrades
+both overall energy efficiency and eMBB performance [10,11].
+
+Electronics 2026, 15, 4083
+
+https://doi.org/10.3390/electronics15184083
+
+Academic Editor: Domenico Ursino
+Received: 31 July 2026
+Revised: 7 September 2026
+Accepted: 7 September 2026
+Published: 9 September 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+==================== (필수 추가)sensors-26-04969-v2.pdf ====================
+Article
+
+Hierarchical Model Selection and Control for Latency-Energy
+Optimization in MEC-Assisted Vehicular Networks
+Inseok Song 1 , Seungwoo Kang 1 , Seyha Ros 1
+1
+
+2
+
+*
+
+and Seokhoon Kim 1,2, *
+
+Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea;
+sis5041@sch.ac.kr (I.S.); oooksw12@sch.ac.kr (S.K.); rosseyha003@gmail.com (S.R.)
+Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea
+Correspondence: seokhoon@sch.ac.kr
+
+Abstract
+Multi-access edge computing (MEC) enables computation-intensive perception and
+decision-making tasks in vehicular networks to be offloaded to nearby edge servers. Existing approaches usually fix the artificial intelligence (AI) inference model, overlooking
+how model selection jointly affects latency, energy consumption, and service reliability. We
+propose a hierarchical model selection and control (HMSC) framework based on deep reinforcement learning (DRL) for MEC-assisted vehicular networks. The framework couples
+a vehicle-layer MAPPO component that provides a communication interface representation for subchannel assignment and energy accounting with a centralized MEC-layer soft
+actor-critic (SAC) agent that, under SDN orchestration, adaptively selects lightweight or
+high-fidelity AI models and allocates computational resources. Accordingly, the core contribution of this paper lies in MEC-side model-aware computation control under an explicitly
+defined subchannel-contention abstraction, rather than in physical-layer transmit-power
+optimization. Both layers are guided by a composite objective that integrates normalized end-to-end (E2E) latency, normalized energy consumption, and a deadline-violation
+penalty. Using a discrete-time simulation framework, HMSC reduces E2E latency compared
+with static inference and non-hierarchical DRL baselines and sustains a higher deadline
+satisfaction ratio (DSR) under constrained uplink throughput and varying traffic loads.
+The learned policy is load-aware, favoring high-fidelity inference under light load and
+lightweight inference under congestion; a post hoc analysis using YOLOv5-family accuracy
+reference further quantifies the inference-quality implications of this adaptive selection
+behavior. These results show that coordinated MEC-side control of AI model selection and
+computation, under a shared deadline-aware objective, provides a robust latency–energy
+trade-off for MEC-assisted vehicular networks.
+Keywords: vehicular networks; multi-access edge computing; hierarchical deep reinforcement
+learning; AI model selection; deadline-aware latency–energy optimization
+Academic Editor: Qiong Wu
+Received: 8 June 2026
+Revised: 4 August 2026
+Accepted: 4 August 2026
+Published: 5 August 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+
+Sensors 2026, 26, 4969
+
+1. Introduction
+The proliferation of intelligent transportation systems (ITS) and autonomous vehicles has accelerated the development of vehicular networks, in which vehicles communicate with other vehicles and surrounding infrastructure through Vehicle-to-Everything
+(V2X) technologies [1]. To ensure safe and efficient autonomous driving, vehicular communication systems must provide ultra-reliable and low-latency connectivity as well as
+energy-efficient computation [2,3]. However, the inherently dynamic topology of vehicular
+
+https://doi.org/10.3390/s26154969
+
+Sensors 2026, 26, 4969
+
+2 of 34
+
+networks, rapidly varying channel conditions, and the increasing computational demands
+==================== (필수 추가)symmetry-17-01700.pdf ====================
+Article
+
+DRL-Based Adaptive Time Threshold Client Selection FL
+Sreyleak Sam 1 , Taikuong Iv 1 , Rothny Mom 1 , Seungwoo Kang 1 , Inseok Song 1 , Seyha Ros 1 ,
+Sovanndoeur Riel 1 and Seokhoon Kim 1,2, *
+1
+
+2
+
+*
+
+Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea;
+samsreyleak12@gmail.com (S.S.); taikuong@sch.ac.kr (T.I.); rothnymom@sch.ac.kr (R.M.);
+oooksw12@sch.ac.kr (S.K.); sis5041@sch.ac.kr (I.S.); seyha@sch.ac.kr (S.R.); k3301@sch.ac.kr (S.R.)
+Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea
+Correspondence: seokhoon@sch.ac.kr
+
+Abstract
+Federated Learning (FL) has been proposed as a new machine learning paradigm to ensure
+data privacy by training the model in a decentralized manner. However, FL is challenged
+by device heterogeneity, asymmetric data contribution, and imbalanced datasets, which
+complicate system control and hinder performance due to long waiting times for aggregation. To tackle the FL challenges, we propose Adaptive Time Threshold Client Selection
+using DRL (ATCS-FL) to adjust the time threshold (α) in each communication round based
+on computing and resource capacity of each device and the volume of data updates. The
+Double Deep Q-Network (DDQN) model determines the appropriate α, according to the
+variations in local training time that achieves performance improvement alongside latency
+reduction. Based on the α, the server selects a subset of clients with adequate resources
+that can finish training within the α for participating in the training process. Our approach
+dynamically adjusts the α and adaptively selects the number of clients, effectively mitigates
+the impact of heterogeneous training speeds and significantly enhances communication
+efficiency. Our experiment utilizes CIFAR-10 and MNIST benchmarked datasets for image
+classification training with convolutional neural networks across non-IID distributed levels
+in FL. Specifically, ATCS-FL demonstrates performance improvement and latency reduction
+of 77% and 75%, respectively, compared to FedProx and FLASH-RL.
+Keywords: federated learning; non-IID; decentralize; deep reinforcement learning; privacy
+Academic Editor: Jie Yang
+Received: 5 August 2025
+Revised: 21 September 2025
+Accepted: 2 October 2025
+Published: 10 October 2025
+Citation: Sam, S.; Iv, T.; Mom, R.;
+Kang, S.; Song, I.; Ros, S.; Riel, S.; Kim,
+S. DRL-Based Adaptive Time
+Threshold Client Selection FL.
+Symmetry 2025, 17, 1700. https://
+doi.org/10.3390/sym17101700
+Copyright: © 2025 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+
+Symmetry 2025, 17, 1700
+
+1. Introduction
+Data has become increasingly valuable, and simultaneously, data privacy is required
+for the data-based learning scheme. To mitigate the challenges, General Data Protection
+Regulation (GDPR) was introduced and various privacy-preserving techniques, such as
+Federated Learning (FL), were proposed to protect sensitive information [1], especially
+from IoT devices [2–4]. FL is an advanced machine learning paradigm that solves privacy
+issues by training the model locally without sharing raw dataset. Only model parameters
+are transmitted to a central server for aggregation and global model updates.
+==================== AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf ====================
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 26, NO. 1, FIRST QUARTER 2024
+
+619
+
+AI-Empowered Fog/Edge Resource Management for
+IoT Applications: A Comprehensive Review,
+Research Challenges, and Future Perspectives
+Guneet Kaur Walia , Mohit Kumar , Member, IEEE, and Sukhpal Singh Gill
+
+Abstract—The proliferation of ubiquitous Internet of Things
+(IoT) sensors and smart devices in several domains embracing
+healthcare, Industry 4.0, transportation and agriculture are giving rise to a prodigious amount of data requiring ever-increasing
+computations and services from cloud to the edge of the network.
+Fog/Edge computing is a promising and distributed computing
+paradigm that has drawn extensive attention from both industry
+and academia. The infrastructural efficiency of these computing
+paradigms necessitates adaptive resource management mechanisms for offloading decisions and efficient scheduling. Resource
+Management (RM) is a non-trivial issue whose complexity is
+the result of heterogeneous resources, incoming transactional
+workload, edge node discovery, and Quality of Service (QoS)
+parameters at the same time, which makes the efficacy of
+resources even more challenging. Hence, the researchers have
+adopted Artificial Intelligence (AI)-based techniques to resolve
+the above-mentioned issues. This paper offers a comprehensive review of resource management issues and challenges in
+Fog/Edge paradigm by categorizing them into provisioning of
+computing resources, task offloading, resource scheduling, service
+placement, and load balancing. In addition, existing AI and
+non-AI based state-of-the-art solutions have been discussed,
+along with their QoS metrics, datasets analysed, limitations and
+challenges. The survey provides mathematical formulation corresponding to each categorized resource management issue. Our
+work sheds light on promising research directions on cuttingedge technologies such as Serverless computing, 5G, Industrial
+IoT (IIoT), blockchain, digital twins, quantum computing, and
+Software-Defined Networking (SDN), which can be integrated
+with the existing frameworks of fog/edge-of-things paradigms to
+improve business intelligence and analytics amongst IoT-based
+applications.
+Index Terms—Edge computing, resource management, fog
+computing, artificial intelligence, machine learning, cloud computing, IoT.
+
+I. I NTRODUCTION
+VER the past three decades, applications characterized
+by varying workloads and substantial datasets have
+been the driving force behind transformative developments
+
+in distributed computing. This computing paradigm gained
+prominence due to its capability to cater to both compute and
+data-intensive tasks, driven by its inherent characteristics such
+as fault tolerance, resource sharing, load balancing, robustness, scalability etc. However, there are challenges, including
+comprising data movement overhead, synchronization and
+the complexity involved in handling data distribution and
+communication amongst nodes, which makes it unsuitable
+for high-performance scientific and engineering applications.
+After that, High-Performance Computing (HPC) has been
+introduced to address the mentioned issues, and it plays a
+vital role in power systems by optimizing grid control, cost
+minimization, reducing losses and transmission investment
+planning [1]. This paradigm provides high-quality solutions
+within reasonable time, primarily due to its ability to deliver
+high computational performance. Market-driven advanced
+computing systems have strategically shifted from HPC to
+High Throughput Computing (HTC). This transition aims
+to enhance not only processing speed but also to address
+critical issues like cost efficiency, energy savings, system
+reliability, and security [2]. Nonetheless, the escalating trend
+of data sharing across networks makes it imperative to employ
+==================== A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf ====================
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 27, NO. 4, AUGUST 2025
+
+2129
+
+A Comprehensive Survey of Wireless
+Time-Sensitive Networking (TSN): Architecture,
+Technologies, Applications, and Open Issues
+Kouros Zanbouri , Graduate Student Member, IEEE, Md. Noor-A-Rahim , Jobish John , Member, IEEE,
+Cormac J. Sreenan , Senior Member, IEEE, H. Vincent Poor , Life Fellow, IEEE,
+and Dirk Pesch , Senior Member, IEEE
+
+Abstract—Time-sensitive networking (TSN) is expected to be a
+key component of critical machine-type communication networks
+in areas such as Industry 4.0, robotics and autonomous vehicles.
+With rising mobility requirements in industrial applications and
+the prevalence of wireless networks, wireless network integration
+into TSN is becoming increasingly important. This survey article
+presents a comprehensive review of the current literature on
+wireless TSN, including an overview of the architecture of a
+wireless TSN network and an examination of the various wireless
+technologies and protocols that can be or are used in such
+networks. In addition, the article discusses industrial applications
+of wireless TSN, among them industrial automation, robotics,
+and autonomous vehicles. The article concludes by summarizing
+the challenges and open issues related to the integration of TSN
+into wireless networks, and by offering suggestions for future
+research directions.
+Index Terms—Wireless TSN, TSN, 5G, 6G, Wi-Fi 7,
+IEEE 802.11be, industrial IoT, industry 4.0, industry 5.0,
+millimeter-wave, smart manufacturing, smart factory, wireless
+factory.
+
+I. I NTRODUCTION
+IME-CRITICAL communication has been a key feature of various communication networks such as in
+industrial automation systems [1], [2], in real-time applications for healthcare [3], autonomous driving [4], professional
+audio/video delivery in an Internet of Multimedia Things [5],
+smart-grids [6], and other applications, where highly reliable
+and timely data delivery are required to ensure high Quality
+of Service (QoS). In such networks, wireless communication
+
+T
+
+Received 3 December 2023; revised 13 May 2024 and 10 September 2024;
+accepted 18 October 2024. Date of publication 25 October 2024; date of
+current version 14 August 2025. This work was supported by the Science
+Foundation Ireland under Grant 13/RC/2077_P2. The work of H. Vincent Poor
+was supported by the U.S. National Science Foundation under Grant ECCS2335876. (Corresponding author: Md. Noor-A-Rahim.)
+Kouros Zanbouri, Md. Noor-A-Rahim, Cormac J. Sreenan, and Dirk Pesch
+are with the School of Computer Science and IT, University College Cork,
+Cork, T12 K8AF Ireland (e-mail: k.zanbouri@cs.ucc.ie; m.rahim@cs.ucc.ie;
+cjs@cs.ucc.ie; d.pesch@cs.ucc.ie).
+Jobish John is with the Center for Wireless Technology Eindhoven,
+Eindhoven University of Technology, 5600 MB Eindhoven, The Netherlands
+(e-mail: j.john@tue.nl).
+H. Vincent Poor is with the Department of Electrical and Computer
+Engineering, Princeton University, Princeton, NJ 08544 USA (e-mail:
+poor@princeton.edu).
+Digital Object Identifier 10.1109/COMST.2024.3486618
+
+links and device mobility can result in a significant degree of
+unreliability [7], [8].
+IEEE 802.1 Time-Sensitive Networking (TSN) is a collection of standards and tools to facilitate real-time deterministic
+communications with low latency and high reliability [9], [10].
+While TSN aims to be physical and data link layer agnostic, current implementations are essentially all based on
+Ethernet as the network medium. The market for time-sensitive
+==================== Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf ====================
+IEEE INTERNET OF THINGS JOURNAL, VOL. 12, NO. 24, 15 DECEMBER 2025
+
+53593
+
+Distributed Network Slicing for Time-Sensitive
+Edge Learning in Edge Computing-Supported
+IoT Networks
+Yingyu Li , Member, IEEE, Anqi Huang , Yong Xiao , Senior Member, IEEE,
+Xiaohu Ge , Senior Member, IEEE, Guangming Shi , Fellow, IEEE, and Walid Saad , Fellow, IEEE
+
+Abstract—Network slicing is one of the key enablers for B5G
+and 6G to support diversified Internet of Things (IoT) services
+and application scenarios. In this article, the problem of network
+slicing for supporting time-sensitive edge learning in massivescale IoT networks is studied. In particular, a novel distributed
+network slicing framework based on a new control plane entity,
+called D-orchestrator, is proposed. This framework can jointly
+optimize the allocation and orchestration of communication and
+edge computational resources without requiring exchanges of
+the local data or resource information between base stations
+(BSs) and edge servers. A distributed joint resource allocation
+algorithm is developed based on the distributed alternating
+direction method of multipliers (ADMM) with partial variable
+splitting (PVS) (DistADMM-PVS) that minimizes the average
+service response time of a set of service instances when the
+coordination among the D-orchestrator, BSs, and edge servers
+is perfectly synchronized. Motivated by the observation that the
+synchronization of coordination may result in high coordination
+delay that can be intolerable in many practical scenarios,
+particularly for large IoT networks, a novel asynchronized
+ADMM (AsyncADMM) algorithm is proposed. In AsyncADMM,
+Received 3 September 2025; revised 23 September 2025; accepted
+28 September 2025. Date of publication 14 October 2025; date of current
+version 8 December 2025. This work was supported in part by the National
+Natural Science Foundation of China (NSFC) under Grant 62301516, Grant
+62525109, Grant 62120106007, and Grant 62293483; in part by the Mobile
+Information Network National Science and Technology Key Project under
+Grant 2024ZD1300700; in part by Hubei Province International Joint Research
+Project under Grant 2024EHA036; and in part by the Interdisciplinary
+Research Program of Huazhong University of Science and Technology
+(HUST) under Grant 2024JCYJ022. An earlier version of this paper was
+presented at the Proceedings of the IEEE ICC, Dublin, Ireland, June 2020
+[DOI: 10.1109/JIOT.2025.3621568]. (Corresponding author: Xiaohu Ge.)
+Yingyu Li is with the School of Mechanical Engineering and Electronic
+Information, China University of Geosciences, Wuhan 430074, China (e-mail:
+liyingyu29@cug.edu.cn).
+Anqi Huang is with Huawei Company Ltd., Shanghai 201700, China (email: angela27.huang@gmail.com).
+Xiaohu Ge are with the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan 430074,
+China (e-mail: angela27.huang@gmail.com; xhge@hust.edu.cn).
+Yong Xiao is with the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan 430074,
+China, also with Peng Cheng Laboratory, Shenzhen 518055, China, and
+also with Pazhou Laboratory (Huangpu), Guangzhou 510555, China (e-mail:
+yongxiao@hust.edu.cn).
+Guangming Shi is with Peng Cheng Laboratory, Shenzhen, Guangdong 518055, China, also with the School of Artificial Intelligence,
+Xidian University, Xi’an, Shaanxi 710071, China, and also with Pazhou
+Laboratory (Huangpu), Guangzhou, Guangdong 510555, China (e-mail:
+gmshi@xidian.edu.cn).
+Walid Saad is with the Department of Electrical and Computer Engineering,
+Virginia Tech, Alexandria, VA 22305 USA (e-mail: walids@vt.edu).
+Digital Object Identifier 10.1109/JIOT.2025.3621568
+
+the D-orchestrator, BSs, and edge servers can be coordinated
+asynchronously. AsyncADMM is then shown to converge to the
+global optimal solution with improved scalability and negligible
+coordination delay. The performance of the proposed framework is evaluated using two months of traffic data collected
+in an in-campus smart transportation system supported by a
+==================== Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf ====================
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 28, 2026
+
+5049
+
+Edge-Cloud Collaborative Computing on Distributed
+Intelligence and Model Optimization: A Survey
+Jing Liu , Member, IEEE, Yao Du , Graduate Student Member, IEEE, Kun Yang , Jiaqi Wu , Yan Wang ,
+Xiping Hu , Senior Member, IEEE, Zehua Wang , Member, IEEE, Yang Liu , Member, IEEE,
+Peng Sun , Senior Member, IEEE, Azzedine Boukerche , Fellow, IEEE,
+and Victor C. M. Leung , Life Fellow, IEEE
+
+Abstract—Edge-cloud collaborative computing (ECCC) has
+emerged as a pivotal paradigm for addressing the computational demands of modern intelligent applications, integrating
+cloud resources with edge devices to enable efficient, lowlatency processing across distributed communication networks.
+Received 11 August 2025; revised 15 January 2026; accepted 21 February
+2026. Date of publication 2 March 2026; date of current version 6 March 2026.
+This work was supported in part by the DKU Professional Discretionary Fund
+under Grant 26AKUG0088 and Grant 00AKUG0343, in part by Guangdong
+Pearl River Talents Recruitment Program under Grant 2019ZT08X603, in part
+by Guangdong Pearl Rivers Talent Plan under Grant 2019JC01X235, in part by
+the National Natural Science Foundation of China under Grant 62576213 and
+Grant 62406075, in part by the Natural Sciences and Engineering Research
+Council (NSERC) of Canada under Grant RGPIN-2021-02970 and Grant
+DGECR-202100187, in part by the National Key Research and Development
+Program of China under Grant 2023YFC3604802, in part by Shanghai Key
+Technology Research and Development Program under Grant 25511107200,
+and in part by the Mitacs Project under Grant IT44479 and Grant QJLI
+GR037230. (Corresponding authors: Xiping Hu; Zehua Wang; Yang Liu;
+Peng Sun.)
+Jing Liu is with the Division of Natural and Applied Sciences, Duke
+Kunshan University, Kunshan 215316, China, also with the Department of
+Electrical and Computer Engineering, The University of British Columbia,
+Vancouver, BC V6T 1Z4, Canada, and also with the College of Future
+Information Technology, Fudan University, Shanghai 200433, China (e-mail:
+jing.liu@ieee.org).
+Yao Du and Zehua Wang are with the Department of Electrical and Computer Engineering, The University of British Columbia, Vancouver, BC V6T
+1Z4, Canada (e-mail: yaodu@ece.ubc.ca; zwang@ece.ubc.ca).
+Kun Yang is with the Ant Group and the College of Information Science
+and Electronic Engineering, Zhejiang University, Hangzhou 310013, China
+(e-mail: kunyang20@zju.edu.cn).
+Jiaqi Wu is with the Department of Automation, Tsinghua University,
+Beijing 100084, China, and also with the School of Artificial Intelligence,
+China University of Mining and Technology (Beijing), Beijing 100083, China
+(e-mail: wujiaqi@mail.tsinghua.edu.cn).
+Yan Wang is with the School of Data Science and Engineering, East China Normal University, Shanghai 200062, China (e-mail:
+yanwang@dase.ecnu.edu.cn).
+Xiping Hu is with the Academy of Artificial Intelligence, SMBU, Shenzhen,
+Guangdong 518115, China (e-mail: huxp@smbu.edu.cn).
+Yang Liu is with the College of Electronic and Information Engineering,
+Tongji University, Shanghai 201804, China (e-mail: yang liu@ieee.org).
+Peng Sun is with the Division of Natural and Applied Sciences, Duke Kunshan University, Kunshan 215316, China (e-mail: peng.sun568@duke.edu).
+Azzedine Boukerche is with the Paradise Research Laboratory,
+EECS, University of Ottawa, Ottawa, ON K1N 6N5, Canada (e-mail:
+boukerche@site.uottwa.ca).
+Victor C. M. Leung is with the Academy of Artificial Intelligence, SMBU,
+Shenzhen, Guangdong 518115, China, also with the College of Computer
+Science and Software Engineering, Shenzhen University, Shenzhen 518060,
+China, and also with the Department of Electrical and Computer Engineering,
+The University of British Columbia, Vancouver, BC V6T 1Z4, Canada (e-mail:
+vleung@ece.ubc.ca).
+This article has supplementary downloadable material available at
+https://doi.org/10.1109/COMST.2026.3669216, provided by the authors.
+Digital Object Identifier 10.1109/COMST.2026.3669216
+
+Recent advancements in AI, particularly deep learning and
+==================== Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf ====================
+VOL. 8, NO. 4, APRIL 2024
+
+5000304
+
+Sensor integration
+
+Edge Computing for Latency-Critical Task Offloading in Industry 5.0
+Bhabesh Mali1
+
+, Abhishek Hazra2
+
+, Nabajyoti Mazumdar3
+
+, and Mohan Gurusamy4*
+
+1 Department of Computer Science and Engineering, Indian Institute of Technology, Guwahati 781039, India
+2 Department of Computer Science and Engineering, Indian Institute of Information Technology Sricity, Sathyavedu 517646, India
+3 Department of Information Technology, Indian Institute of Information Technology, Allahabad, Prayagraj 211012, India
+4 Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117583
+∗ Senior Member, IEEE
+
+Manuscript received 20 February 2024; accepted 12 March 2024. Date of publication 20 March 2024; date of current version 2 April 2024.
+
+Abstract—Industry 5.0 is one of the emerging paradigms to boost industrial operations, businesses, and revolution to the next level.
+However, designing an efficient task priority assignment strategy
+and offloading them to the most rewarding Industrial edge computing (IEC) server remains challenging even in Industry 5.0. To address these challenges, we propose a novel task offloading framework called SparseMax_BP to optimize weighted energy consumption and execution delay in Industry 5.0. First, we classify Industrial Internet of Things generated tasks into local executable and
+IEC executable tasks using a probabilistic SparseMax function. Then, we transform our task-offloading problem
+into a device selection problem in the factor graph and utilize the advantage of the belief propagation technique for making task-offloading decisions. The effectiveness of the proposed strategy is also evaluated through
+extensive experimental study, providing robust evidence to support the validity and applicability of our approach.
+Index Terms—Sensor integration, industrial edge computing (IEC), Industry 5.0, SparseMax and belief propagation (BP), task offloading.
+
+I. INTRODUCTION
+Industry 5.0 aims to achieve a higher level of human-centric and
+automation in the Industrial Internet of Things (IIoT) through implementing the 6 Rs: recognize, realize, reconsider, reduce, recycle, and
+reuse [1]. Advancements in Industry 5.0 also result in large volumes
+and velocities of latency-critical data, including alerts relating to fire
+safety, periodic maintenance, faulty warnings, explosion risks, security
+alerts, etc., [2]. In such a time-bound environment, computing each
+task in a near-edge computing infrastructure becomes essential. However, efficient offloading of IIoT-generated tasks remains challenging
+because of limited computing resources on end devices. Industrial
+edge computing (IEC) provides a possible solution by processing
+data generated by IIoT devices locally, improving the functionality
+of industrial applications (such as petroleum and gas industries, and
+telemedicine) and enabling new use cases, such as cobots and automated manufacturing.
+The tradeoff between energy and latency is an open challenge in
+Industry 5.0, motivating researchers to propose efficient solutions.
+To solve this, several research have been made, for example, Tang
+et al. [3] have designed a user-fog-cloud architecture and formulated
+a priority-aware efficient task offloading strategy after composing a
+Lyapunov optimization technique. Hazra and Amgoth [4] have proposed a computation offloading strategy using a heuristic technique
+in industrial networks. However, existing works do not consider the
+task classification strategy using probability theory in Industry 5.0.
+Specially, probability theory provides a measure of confidence in
+Corresponding author: Abhishek Hazra (e-mail: abhishek.hazra1@gmail.com).
+Associate Editor: F. Falcone.
+Digital Object Identifier 10.1109/LSENS.2024.3379832
+
+task offloading decisions by estimating the chances of a certain event
+happening [5]. Moreover, they have not considered the importance
+of graph representation for complex networks and the advantages of
+message-passing techniques among industrial devices.
+Therefore, our work considers identifying the research gap in developing an effective task offloading strategy to handle IIoT-generated
+tasks in Industry 5.0. In particular, the objective is to efficiently
+execute priority-based IIoT tasks and optimize the weighted sum of
+energy consumption and execution delay while maintaining several

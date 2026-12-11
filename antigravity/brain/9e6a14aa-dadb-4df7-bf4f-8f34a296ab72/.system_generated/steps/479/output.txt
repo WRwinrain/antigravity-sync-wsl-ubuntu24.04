@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Tables checked: 67 | empty/mismatch rows: 0 | bad widths: 0
+Embedded word/media/chart_1.png: (3120, 1860), mode=RGBA, dpi=(299.9994, 299.9994)
+Embedded word/media/chart_2.png: (2931, 1191), mode=RGBA, dpi=(299.9994, 299.9994)
+Files matching *답변서*.docx:
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v11.docx (188,983 bytes)
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함is.docx (314,709 bytes)
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함sw.docx (358,322 bytes)
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v12-1.docx (96,884 bytes)
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx (204,935 bytes)
+  순천향대학교 연구 개발에 대한 문의사항 답변서_v13.docx (664,911 bytes)

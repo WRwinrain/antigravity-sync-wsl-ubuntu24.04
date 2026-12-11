@@ -1,0 +1,7 @@
+Created At: 2026-12-03T11:24:19+09:00
+Completed At: 2026-12-03T11:24:24+09:00
+Command exited with code 0.
+
+Command output:
+8x8 Alignment Metrics: {'status': 'WARN', 'total_zones': 64, 'valid_zones': 60, 'valid_ratio_pct': 93.8, 'in_bounds_zones': 30, 'in_bounds_ratio_pct': 50.0, 'fov_coverage_pct': 100.0, 'center_uv': [1223.8, 614.4], 'parallax_shift_px': {'du': 0.0, 'dv': -558.7, 'ref_depth_m': 0.299}, 'depth_stats': {'min_m': 0.258, 'median_m': 0.299, 'max_m': 0.342, 'std_m': 0.0258}, 'avg_signal': 154.11}
+MDV.sensors & MDV.io unit test: PASS

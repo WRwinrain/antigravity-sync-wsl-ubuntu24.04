@@ -1,0 +1,17 @@
+Created At: 2026-11-18T11:37:09+09:00
+Completed At: 2026-11-18T11:37:10+09:00
+Command exited with code 2.
+
+Command output:
+-rw-r--r-- 1 winrain winrain  2404 11월 18 11:18 /home/winrain/projects/MonoDistVision/1_main_unidepth.py
+-rw-r--r-- 1 winrain winrain  1370 11월 12 14:28 /home/winrain/projects/MonoDistVision/2_main_metric3d.py
+-rw-r--r-- 1 winrain winrain  1299 11월 12 13:59 /home/winrain/projects/MonoDistVision/3_main_zeodepth.py
+-rw-r--r-- 1 winrain winrain  2775 11월 13 18:02 /home/winrain/projects/MonoDistVision/4_main_depth_anything.py
+-rw-r--r-- 1 winrain winrain  1987 11월 12 14:01 /home/winrain/projects/MonoDistVision/5_main_nddepth.py
+-rw-r--r-- 1 winrain winrain  3921 11월 12 15:33 /home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py
+-rw-r--r-- 1 winrain winrain  1236 11월 12 14:28 /home/winrain/projects/MonoDistVision/7_main_metadepth.py
+-rw-r--r-- 1 winrain winrain 73943 11월 13 12:54 /home/winrain/projects/MonoDistVision/analyze_benchmark_results.py
+-rw-r--r-- 1 winrain winrain  1512 11월 12 21:23 /home/winrain/projects/MonoDistVision/excute_all.py
+-rw-r--r-- 1 winrain winrain 57056 11월 17 15:16 /home/winrain/projects/MonoDistVision/export_chart_datasets.py
+-rw-r--r-- 1 winrain winrain  5444 11월 18 10:44 /home/winrain/projects/MonoDistVision/generate_angle_mapping.py
+-rw-r--r-- 1 winrain winrain  8763 11월 16 15:03 /home/winrain/projects/MonoDistVision/test_single.py

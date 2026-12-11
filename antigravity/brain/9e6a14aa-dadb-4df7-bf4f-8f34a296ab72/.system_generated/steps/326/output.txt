@@ -1,0 +1,14 @@
+The search for ""2502.20110v1" OR "2502.20110" "Table I" "6.8" OR "7.8" OR "22.1" OR "A.Rel"" returned the following summary:
+This query points directly to quantitative performance results from **Table I** (and surrounding benchmark evaluations) in the arXiv paper **arXiv:2502.20110v1** ("*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*")[1][2]. 
+
+In this paper, zero-shot evaluations across multiple datasets (such as ETH3D, Sintel, KITTI, etc.) measure metrics like absolute relative error (**A.Rel**), depth accuracy ($\delta_1$), 3D geometry accuracy ($F_A$), and camera ray angular error ($\rho_A$)[3][4]. 
+
+Specifically, values like `22.1` or other specific decimals map to performance percentages or errors for models like **MASt3R**, **DepthPro**, or the **UniDepthV2** variants (Small, Base, Large) on challenging cross-dataset zero-shot evaluation domains (e.g., ETH3D or Sintel subsets)[4].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCMjWtXHXJyBC_a2nW33ym6VPn1eyKVy8Y9q4HjyUIDece0jg4R6grS7NoWDYWCQabzoqdYf_b1tJpAJiLFzIcnHmXoMqvZ9SaSVgFIu57Dp1zh8dRTA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKT-Jp9sqRoZUk8Z09aIdHSpV2nO7s5gLedsX3elKlxElqN6JniNXqSnMuyPto6yhpMiKJJcjFKXnw0J7wJHJDxD79zqmGwTthW6OqaTuMKTS2k-pCXdEg7A==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKT-Jp9sqRoZUk8Z09aIdHSpV2nO7s5gLedsX3elKlxElqN6JniNXqSnMuyPto6yhpMiKJJcjFKXnw0J7wJHJDxD79zqmGwTthW6OqaTuMKTS2k-pCXdEg7A==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE19VGRXC0FB0qbPEcFBUZbr8Gp0wauqMWmyIqW8FUQikJzBwiU0F5l6T_9YzFScjm8iRtWxUVOTQtenj6PX7IpB12LBCN9lQfbQ27KbfLobp2fr1lJBow_)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

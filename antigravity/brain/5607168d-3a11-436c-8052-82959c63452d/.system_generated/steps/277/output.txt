@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+순천향대학교 연구 개발에 대한 문의사항 답변서_v8.docx [Errno 2] No such file or directory: '/home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v8.docx'
+순천향대학교 연구 개발에 대한 문의사항 답변서_v9.docx 170285 5797d40649

@@ -1,0 +1,76 @@
+Created At: 2026-11-24T19:40:57+09:00
+Completed At: 2026-11-24T19:40:58+09:00
+Command exited with code 0.
+
+Command output:
+8:  * Very Short Range : 0.3m ~ 1.0m (0.3m, 0.5m, 0.7m: 단일 물체 sg / 1.0m: 단일 sg & 복수 mt)
+9:  * Short Range      : 1.5m ~ 3.0m (1.5m, 2.0m, 2.5m, 3.0m: 단일 sg & 복수 mt)
+14:  [5] NDDepth, [6] PatchRefinerV2, [7] MetaDepth
+17:  1) chart1_algorithm_range_performance  : 알고리즘별 전체 거리 / Short Range / Very Short Range 성능 비교
+74:    "PatchRefinerV2",
+79:    "MetaDepth",
+92:    "PatchRefinerV2",
+93:    "MetaDepth",
+97:VERY_SHORT_DISTANCES = [0.3, 0.5, 0.7, 1.0]
+98:SHORT_DISTANCES = [1.5, 2.0, 2.5, 3.0]
+99:ALL_DISTANCES = VERY_SHORT_DISTANCES + SHORT_DISTANCES
+118:    """거리(m)를 기준으로 'Very Short Range (0.3~1.0m)' 또는 'Short Range (1.5~3.0m)'를 분류합니다."""
+122:        return "Very Short Range (0.3~1.0m)"
+123:    return "Short Range (1.5~3.0m)"
+415:      1) 전 구간(Very Short Range & Short Range) 데이터가 모두 존재하는 모델을 우선하여
+452:    """1) chart1_algorithm_range_performance (알고리즘별 전체 거리 / Short Range / Very Short Range 성능)
+506:            "Short Range MAPE (1.5~3.0m, %)": stats["sr_mape"],
+507:            "Very Short Range MAPE (0.3~1.0m, %)": stats["vsr_mape"],
+510:            "Short Range 5% 이내 달성률 (%)": stats["sr_kpi"],
+511:            "Very Short Range 5% 이내 달성률 (%)": stats["vsr_kpi"],
+527:            "Short Range MAPE (1.5~3.0m, %)": stats["sr_mape"],
+528:            "Very Short Range MAPE (0.3~1.0m, %)": stats["vsr_mape"],
+530:            "Short Range 5% 이내 달성률 (%)": stats["sr_kpi"],
+531:            "Very Short Range 5% 이내 달성률 (%)": stats["vsr_kpi"],
+535:        .sort_values("Short Range MAPE (1.5~3.0m, %)")
+550:            "Short Range 통합 평균 MAPE (%)": stats["sr_mape"],
+551:            "Very Short Range 통합 평균 MAPE (%)": stats["vsr_mape"],
+553:            "Short Range 통합 중앙값 (%)": stats["sr_med"],
+554:            "Very Short Range 통합 중앙값 (%)": stats["vsr_med"],
+596:    # DepthAnythingV2의 최우수 모델(indoor-small)도 Short Range 참고용 컬럼으로 추가
+626:            "Short Range MAPE (1.5~3.0m, %)": round(float(sr_v.mean()), 2) if not sr_v.empty else np.nan,
+627:            "Very Short Range MAPE (0.3~1.0m, %)": round(float(vsr_v.mean()), 2) if not vsr_v.empty else np.nan,
+635:            ["7대 알고리즘", "Short Range MAPE (1.5~3.0m, %)", "Overall MAPE (%)"],
+647:      * Group 1 (상위 안정 그룹)   : Short Range(1.5~3.0m) 평균 MAPE < 35.0%
+648:      * Group 2 (중간 편차 그룹)   : Short Range(1.5~3.0m) 평균 MAPE 35.0% ~ 100.0%
+649:      * Group 3 (고편차·발산 그룹) : Short Range(1.5~3.0m) 평균 MAPE > 100.0% (실외 특화 또는 스케일 발산 모델)
+651:    - 목적: 최상위 안정 그룹(Group 1)조차 Very Short Range(0.3~1.0m)에서는 오차가 급증하여
+654:    # 각 설정(config_folder)별 Short Range MAPE 계산 후 Group 1/2/3 분류
+683:            "Short Range MAPE (1.5~3.0m, %)": round(sr_mape, 2) if pd.notna(sr_mape) else np.nan,
+684:            "Very Short Range MAPE (0.3~1.0m, %)": round(vsr_mape, 2) if pd.notna(vsr_mape) else np.nan,
+724:    # 구간 요약 행 추가 (Very Short Range 평균 vs Short Range 평균)
+728:    rows_3a.append(_agg_dist_row(sr_sub, "Short Range 평균 (1.5~3.0m)", "구간 종합 요약"))
+733:        .sort_values(["편차 그룹", "Short Range MAPE (1.5~3.0m, %)"])
+811:        sr_cols = [f"{d:.1f}m" for d in SHORT_DISTANCES if f"{d:.1f}m" in piv_4b.columns]
+812:        vsr_cols = [f"{d:.1f}m" for d in VERY_SHORT_DISTANCES if f"{d:.1f}m" in piv_4b.columns]
+814:        piv_4b["Short Range 평균 (1.5~3.0m)"] = piv_4b[sr_cols].mean(axis=1).round(2) if sr_cols else np.nan
+815:        piv_4b = piv_4b.sort_values("Short Range 평균 (1.5~3.0m)", ascending=True)
+828:      * 5-B: 전체 알고리즘 종합 (Short Range 1.5~3.0m)
+829:      * 5-C: 전체 알고리즘 종합 (Very Short Range 0.3~1.0m)
+875:    matrices["전체 알고리즘 종합 (대표모델, Short Range 1.5~3.0m)"] = _make_pitch_yaw_matrix(
+878:    matrices["전체 알고리즘 종합 (대표모델, Very Short Range 0.3~1.0m)"] = _make_pitch_yaw_matrix(
+907:    - Table 6-B: 알고리즘 × Track A/B/C/D 평균 오차율 (Short Range 1.5~3.0m)
+908:    - Table 6-C: 알고리즘 × Track A/B/C/D 평균 오차율 (Very Short Range 0.3~1.0m)
+948:            ("Short Range (1.5~3.0m)", grp[grp["distance_m"] >= 1.5]),
+949:            ("Very Short Range (0.3~1.0m)", grp[grp["distance_m"] <= 1.0]),
+983:      * 각 사전학습 모델의 Short Range MAPE(%), Very Short Range MAPE(%), Overall MAPE(%)를 병기하여
+1046:            "Short Range MAPE (1.5~3.0m, %)": round(best_sr_mape, 2) if pd.notna(best_sr_mape) else np.nan,
+1047:            "Very Short Range MAPE (0.3~1.0m, %)": round(best_vsr_mape, 2) if pd.notna(best_vsr_mape) else np.nan,
+1055:            ["평균 추론 시간 (ms)", "Short Range MAPE (1.5~3.0m, %)"],
+1083:            "Short Range MAPE (1.5~3.0m, %)": round(float(sr_v.mean()), 2) if not sr_v.empty else np.nan,
+1084:            "Very Short Range MAPE (0.3~1.0m, %)": round(float(vsr_v.mean()), 2) if not vsr_v.empty else np.nan,
+1092:            ["평균 추론 시간 (ms)", "Short Range MAPE (1.5~3.0m, %)"],
+1105:      * 0.3m, 0.5m, 0.7m는 sg만 존재하고, 1.0m(Very Short 경계) 및 1.5~3.0m(Short Range)에 sg와 mt가 모두 존재
+1212:    # 1) 알고리즘별 전체 거리 / Short Range / Very Short Range 성능
+1439:        section_title="1-A. [7대 알고리즘 대표 모델 기준] 전체 거리 vs Short Range(1.5~3.0m) vs Very Short Range(0.3~1.0m) 성능 비교",
+1465:        bar1.title = "7대 알고리즘별 전체 / Short Range / Very Short Range 평균 오차율(MAPE) 비교"
+1471:        # col 3: Overall MAPE, col 4: Short Range MAPE, col 5: Very Short Range MAPE
+1539:        section_title="3-A. 촬영 거리별(0.3m ~ 3.0m) 편차 그룹별(Group 1 / Group 2 / Group 3) 및 전체 중앙값 추이 (Very Short Range 한계 규명)",
+1721:        section_title="6-B. [Short Range 1.5~3.0m] 연산 방식 Track A / B / C / D별 알고리즘 비교 (MAPE %)",
+1729:        section_title="6-C. [Very Short Range 0.3~1.0m] 연산 방식 Track A / B / C / D별 알고리즘 비교 (MAPE %)",
+1763:        bar6_sr.title = "연산 방식(Track A / B / C / D)별 알고리즘 평균 오차율 비교 (Short Range 1.5~3.0m)"

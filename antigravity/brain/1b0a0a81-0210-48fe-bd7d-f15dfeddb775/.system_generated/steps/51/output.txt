@@ -1,0 +1,81 @@
+Created At: 2026-12-02T11:30:05+09:00
+Completed At: 2026-12-02T11:30:11+09:00
+Command exited with code 0.
+
+Command output:
+============================================================
+ ToF 센서 내부 파라미터(.txt) 생성기
+ (엔터를 누르면 VL53L5CX/VL53L8CX 기본값이 적용됩니다)
+============================================================
+1) 그리드 행(rows) 수 [기본값: 8]: 2) 그리드 열(cols) 수 [기본값: 8]: 3) FoV 입력 방식을 선택하세요:
+   [1] 수평/수직 FoV 직접 입력 (예: 45° x 45°)
+   [2] 대각선 FoV + 종횡비 입력 (예: 63°, 1:1)
+   선택 (1 또는 2) [기본값: 1]:    - 수평 FoV (fov_h_deg) [기본값: 45.0]:    - 수직 FoV (fov_v_deg) [기본값: 45.0]: 4) 각도 분할 방식(angle_mode):
+   - tangent : 핀홀/직선 투영 기준 등탄젠트 분할 (일반적인 권장값)
+   - uniform : 각도 공간 등간격 분할
+   angle_mode (tangent / uniform) [기본값: tangent]: 5) 좌우 반전 장착 여부 (flip_x) (y/n) [기본값: n]: 6) 상하 반전 장착 여부 (flip_y) (y/n) [기본값: n]: 7) 저장할 파일 경로 [기본값: /home/winrain/projects/MonoDistVision/test_input/tof_intrinsics.txt]: 
+[Done] ToF 센서 내부 파라미터 생성 완료!
+  - 저장 경로 : /tmp/tof_full_pipeline_test/test_input/tof_intrinsics.txt
+  - 스펙 요약 : 8x8, FoV H=45.00°, V=45.00°, Diag=60.72° (tangent)
+  - 각도 범위 : theta_x=[-19.92°, 19.92°], theta_y=[-19.92°, 19.92°]
+
+[Start] 총 1개 샘플 정합 검증 시작 (입력: /tmp/tof_full_pipeline_test/test_input -> 출력: /tmp/tof_full_pipeline_test/test_output)
+[Info] opencv-python(cv2)가 없어 PIL 폴백 렌더러로 오버레이를 생성합니다.
+[Done] sample_01 | Valid=63/64 | Saved -> /tmp/tof_full_pipeline_test/test_output/sample_01
+
+======================================================================
+ 8x8 ToF - RGB Alignment Verification Report (sample_01)
+======================================================================
+
+[1. Input Files]
+  - Image          : /tmp/tof_full_pipeline_test/test_input/sample_01.bmp
+  - Image Size     : 640 x 480 (W x H)
+  - ToF Data       : /tmp/tof_full_pipeline_test/test_input/sample_01_tof.txt (detected unit: mm, explicit status: True)
+  - Camera JSON    : /tmp/tof_full_pipeline_test/test_input/sample_01.json
+  - ToF Intrinsics : /tmp/tof_full_pipeline_test/test_input/tof_intrinsics.txt
+  - Extrinsics     : /tmp/tof_full_pipeline_test/test_input/extrinsics.txt
+  - Mono Depth Abs : /tmp/tof_full_pipeline_test/test_output/metric3d_depth/sample_01_metric3d_abs.npy
+  - Mono Depth Rel : /tmp/tof_full_pipeline_test/test_output/metric3d_depth/sample_01_metric3d_rel.npy
+
+[2. Camera Intrinsics & ToF Extrinsics]
+  - Camera K Source : sample_01.json:camera_intrinsics
+  - fx, fy          : 600.000, 600.000
+  - cx, cy          : 320.000, 240.000
+  - ToF Intr Source : tof_intrinsics.txt
+  - ToF Grid        : 8 x 8 (angle_mode=tangent)
+  - ToF FoV (deg)   : H=45.00, V=45.00, Diag=60.72
+  - Extr Source     : extrinsics.txt
+  - t_offset (m)    : dx=0.0300, dy=-0.0150, dz=0.0000
+  - r_offset (deg)  : pitch=0.50, yaw=-0.30, roll=0.00
+  - Distance Mode   : z_depth
+
+[3. Valid Zone & Distance Summary]
+  - Valid Zones (Total)     : 63 / 64 (98.4%)
+  - Valid Zones (In-Bounds) : 63 / 64
+  - Filter Rules            : status in (5, 9), dist in [0.05, 4.00] m
+  - Mean ToF Distance       : 1.5095 m
+  - Median ToF Distance     : 1.5095 m
+  - Min / Max ToF Distance  : 0.9190 m / 2.1000 m
+
+[4. Projected Image Coordinate Range]
+  - Center u range (px)     : 108.8 ~ 552.1 (image W=640)
+  - Center v range (px)     : 6.4 ~ 447.4 (image H=480)
+  - Clamped ROI Span (px)   : x=[77, 584] (79.2%), y=[0, 479] (99.8%)
+
+[5. Monocular Depth Calibration (Z_tof = s * D_mono + t)]
+  <Absolute Depth (.npy)>
+    - Method                : Huber-IRLS
+    - Matched Zones         : 63
+    - Scale (s)             : 0.978495
+    - Shift (t)             : 0.058903 m
+    - Fit RMSE / MAE        : 0.0430 m / 0.0374 m
+    - Fit AbsRel            : 0.0260
+  <Relative Depth (.npy)>
+    - Method                : Huber-IRLS
+    - Matched Zones         : 63
+    - Scale (s)             : 1.174766
+    - Shift (t)             : 0.939132 m
+    - Fit RMSE / MAE        : 0.0431 m / 0.0374 m
+    - Fit AbsRel            : 0.0260
+
+ALL CHECKS PASSED!

@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+FocalLength: 5.4 <class 'PIL.TiffImagePlugin.IFDRational'> False True
+FocalLengthIn35mmFilm: 23 <class 'int'>
+to_float(fl): 5.4
+to_float(fl35): 23.0

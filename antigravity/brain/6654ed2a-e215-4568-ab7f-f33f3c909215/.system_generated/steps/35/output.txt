@@ -1,0 +1,37 @@
+Created At: 2026-11-24T19:40:56+09:00
+Completed At: 2026-11-24T19:40:57+09:00
+Command exited with code 0.
+
+Command output:
+합계 5280
+drwxr-xr-x 2 winrain winrain    4096 11월 19 12:33 .
+drwxr-xr-x 3 winrain winrain    4096 11월 17 15:20 ..
+-rw-r--r-- 1 winrain winrain     607 11월 24 19:37 chart1_algorithm_all_backbones_aggregated.csv
+-rw-r--r-- 1 winrain winrain     854 11월 24 19:37 chart1_algorithm_detail_range_performance.csv
+-rw-r--r-- 1 winrain winrain     672 11월 18 17:25 chart1_algorithm_overall_error.csv
+-rw-r--r-- 1 winrain winrain     893 11월 24 19:37 chart1_algorithm_range_performance.csv
+-rw-r--r-- 1 winrain winrain    2903 11월 24 19:37 chart2_all_backbones_range_summary.csv
+-rw-r--r-- 1 winrain winrain    1255 11월 18 17:25 chart2_backbone_model_comparison.csv
+-rw-r--r-- 1 winrain winrain     867 11월 24 19:37 chart2_best_backbone_by_distance.csv
+-rw-r--r-- 1 winrain winrain     852 11월 24 19:37 chart2_best_backbone_by_distance_std.csv
+-rw-r--r-- 1 winrain winrain    3469 11월 24 19:37 chart3_deviation_group_members.csv
+-rw-r--r-- 1 winrain winrain     549 11월 18 17:25 chart3_distance_by_algorithm.csv
+-rw-r--r-- 1 winrain winrain     538 11월 18 17:25 chart3_distance_by_algorithm_std.csv
+-rw-r--r-- 1 winrain winrain    1430 11월 24 19:37 chart3_distance_overall_and_groups.csv
+-rw-r--r-- 1 winrain winrain    3233 11월 24 19:37 chart4_all_models_by_distance_matrix.csv
+-rw-r--r-- 1 winrain winrain    1616 11월 18 17:25 chart4_angle_accuracy_1d.csv
+-rw-r--r-- 1 winrain winrain     911 11월 18 17:25 chart4_angle_pitch_1d.csv
+-rw-r--r-- 1 winrain winrain    1007 11월 18 17:25 chart4_angle_yaw_1d.csv
+-rw-r--r-- 1 winrain winrain    1898 11월 24 19:37 chart4_best_model_per_distance.csv
+-rw-r--r-- 1 winrain winrain    5338 11월 24 19:37 chart5_angle_pitch_yaw_heatmap.csv
+-rw-r--r-- 1 winrain winrain    1607 11월 18 17:25 chart5_angle_pitch_yaw_matrix.csv
+-rw-r--r-- 1 winrain winrain     239 11월 24 19:37 chart6_track_abcd_comparison.csv
+-rw-r--r-- 1 winrain winrain     191 11월 24 19:37 chart6_track_abcd_short_range.csv
+-rw-r--r-- 1 winrain winrain    1214 11월 24 19:37 chart6_track_abcd_unidepth_da3_detail.csv
+-rw-r--r-- 1 winrain winrain     245 11월 24 19:37 chart6_track_abcd_very_short_range.csv
+-rw-r--r-- 1 winrain winrain    2487 11월 24 19:37 chart7_inference_time_all_tracks.csv
+-rw-r--r-- 1 winrain winrain    2565 11월 24 19:37 chart7_inference_time_and_tradeoff.csv
+-rw-r--r-- 1 winrain winrain     456 11월 18 17:25 chart7_single_vs_multi_object.csv
+-rw-r--r-- 1 winrain winrain 5275901 11월 18 17:25 chart8_gt_vs_estimated_scatter.csv
+-rw-r--r-- 1 winrain winrain     874 11월 24 19:37 chart8_single_vs_multi_by_distance.csv
+-rw-r--r-- 1 winrain winrain     825 11월 24 19:37 chart8_single_vs_multi_object.csv

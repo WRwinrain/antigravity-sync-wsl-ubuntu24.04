@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision:
+합계 124
+drwxr-xr-x 15 winrain winrain  4096 11월 12 14:26 .
+dr-xr-xr-x  3 winrain winrain    60 11월 12 14:26 ..
+drwxr-xr-x  2 winrain winrain  4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain  2404 11월 12 14:02 1_main_unidepth.py
+-rw-r--r--  1 winrain winrain  1369 11월 12 14:01 2_main_metric3d.py
+-rw-r--r--  1 winrain winrain  1299 11월 12 13:59 3_main_zeodepth.py
+-rw-r--r--  1 winrain winrain  2790 11월 12 14:26 4_main_depth_anything.py
+-rw-r--r--  1 winrain winrain  1987 11월 12 14:01 5_main_nddepth.py
+-rw-r--r--  1 winrain winrain  1451 11월 12 13:59 6_main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain  1235 11월 12 13:59 7_main_metadepth.py
+drwxr-xr-x  3 winrain winrain  4096 11월 12 14:26 MDV
+drwxrwxrwx  2 winrain winrain  4096 11월 12 14:26 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+-rw-r--r--  1 winrain winrain 23058 10월 22 10:31 code_artifact.md
+drwxr-xr-x  7 winrain winrain  4096 11월  5 13:41 dataset_manager
+drwxr-xr-x  7 winrain winrain  4096 11월 12 13:33 metadepth
+drwxr-xr-x  7 winrain winrain  4096 11월 12 13:33 nddepth
+-rw-r--r--  1 winrain winrain    88 11월 12 14:11 note
+drwxr-xr-x  5 winrain winrain  4096 11월 12 13:33 patchrefinerv2
+-rw-r--r--  1 winrain winrain    37 10월 21 20:11 requirements.txt
+drwxr-xr-x  2 winrain winrain  4096 11월 12 14:14 requires
+drwxr-xr-x 18 winrain winrain  4096 11월 12 12:48 test_dataset
+drwxr-xr-x  3 winrain winrain  4096 11월 12 13:22 test_result
+-rw-r--r--  1 winrain winrain  8150 11월 12 14:06 test_single.py
+drwxr-xr-x  7 winrain winrain  4096 10월 21 22:37 unidepth
+drwxr-xr-x  6 winrain winrain  4096 10월 22 13:49 zoedepth
+
+/home/winrain/projects/MonoDistVision/MDV:
+합계 200
+drwxr-xr-x  3 winrain winrain  4096 11월 12 14:26 .
+drwxr-xr-x 15 winrain winrain  4096 11월 12 14:26 ..
+-rw-r--r--  1 winrain winrain  1384 11월 12 13:59 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 11월 12 14:26 __pycache__
+-rw-r--r--  1 winrain winrain 22247 11월 12 14:26 analysis.py
+-rw-r--r--  1 winrain winrain  6347 11월 12 13:54 base.py
+-rw-r--r--  1 winrain winrain 13984 11월 12 14:25 depth_anything.py
+-rw-r--r--  1 winrain winrain 14326 11월 12 13:57 dist.py
+-rw-r--r--  1 winrain winrain  9931 11월 12 13:57 io.py
+-rw-r--r--  1 winrain winrain 11307 11월 12 13:56 metadepth.py
+-rw-r--r--  1 winrain winrain  6834 11월 12 13:55 metric3d.py
+-rw-r--r--  1 winrain winrain 38917 11월 12 13:56 nddepth.py
+-rw-r--r--  1 winrain winrain 20840 11월 12 13:56 patchrefinerv2.py
+-rw-r--r--  1 winrain winrain  4595 11월 12 13:55 unidepth.py
+-rw-r--r--  1 winrain winrain  3817 10월 20 11:22 util.py
+-rw-r--r--  1 winrain winrain  6070 10월 21 22:20 visualize.py
+-rw-r--r--  1 winrain winrain  3772 11월 12 13:55 zeodepth.py

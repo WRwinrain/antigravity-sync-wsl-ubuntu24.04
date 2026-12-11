@@ -1,0 +1,8 @@
+Created At: 2026-11-25T16:09:40+09:00
+Completed At: 2026-11-25T16:09:44+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/requires/3.environment_zeodepth.yml
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py

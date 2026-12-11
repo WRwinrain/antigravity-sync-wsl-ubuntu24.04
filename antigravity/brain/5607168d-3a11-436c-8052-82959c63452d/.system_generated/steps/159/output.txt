@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+SUCCESS: Rebuilt /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v6.docx (bullet-point style, 46 Q&A blocks).
+NARRATIVE ENDINGS IN BODY PARAGRAPHS: 0 []
+
+--- PREVIEW (1-1) ---
+[tbl] 연구개발 진행 결과 및 향후 개발 방향에 대한 질의사항 답변서단안 깊이 추정 알고리즘 검증 결과, SW 실용화 검토, ToF 보조 센서 도입, HW 확장성 분석
+[p] 1.  기존 논문 및 AI 알고리즘 검증 관련
+[p] ■ 1-1. 알고리즘 선정 배경 및 예상 결과
+[p] [섹션 요약]
+[p] • 사전 테스트에서 순수 단안 방식의 정확도가 낮게 나타나 HW 보조 센서 도입 필요성을 예상
+[p] • 본 과제 수행 시 논문 정확도보다 오픈소스 코드·공개 가중치 기반 실행 가능성을 중심으로 7종 알고리즘 선정·검증
+[p] • 실성능 분석 결과 SW 단독 적용 한계 확인 → ToF 보조 센서 결합 보정 방식 테스트 진행 중
+[p] • 기존 논문(픽셀 단위 깊이 오차 AbsRel)과 본 실험(3D 역투영 물체 길이 오차 MAPE)의 평가 지표 차이로 직접 비교 한계 존재
+[tbl] Q1. 이번에 검증한 7종의 AI 알고리즘은 기존 논문 및 공개 연구자료에서 어느 정도의 거리 추정 정확도를 보여주었는가?
+[p] A1. 검증 대상 7종(세부 버전 포함 8종)의 기존 논문 기준 깊이 오차(AbsRel) 요약
+[p] • 동일 도메인(In-domain): NYUv2, KITTI, UnrealStereo4K 등 학습 환경 기준 3.2~8.7% 오차 기록
+[p] • 미학습 실내(Zero-shot): SUN RGB-D, iBims-1, DIODE Indoor, ETH3D 기준 6.3~43.6% 오차 기록
+[p] • 세부 비교: 알고리즘별 논문 성능 및 자체 실험 결과(1.5~3.0m 최적 구간)는 아래 표 참조
+[tbl] 알고리즘명논문 In-domain (AbsRel)논문 실내 Zero-shot(AbsRel)자체 실험 결과(1.5~3.0m 최적)1. UniDepthV24.68% (NYU F...
+[tbl] Q2. 기존 논문에서 제시한 성능과 이번 실험에서 기대했던 성능은 어느 정도였는가?
+[p] A2. 논문 수치 기반 기대치 설정보다 산업용 카메라 실성능 기준선(Baseline) 확보에 중점

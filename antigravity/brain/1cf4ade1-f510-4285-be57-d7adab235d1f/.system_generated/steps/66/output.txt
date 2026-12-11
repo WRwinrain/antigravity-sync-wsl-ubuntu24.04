@@ -1,0 +1,74 @@
+Created At: 2026-12-03T18:52:24+09:00
+Completed At: 2026-12-03T18:52:26+09:00
+Command exited with code 0.
+
+Command output:
+ M MDV/__init__.py
+ M MDV/analysis.py
+ D MDV/base.py
+ D MDV/depth_anything.py
+ M MDV/dist.py
+ M MDV/io.py
+ D MDV/metadepth.py
+ D MDV/metric3d.py
+ D MDV/nddepth.py
+ D MDV/patchrefinerv2.py
+ D MDV/unidepth.py
+ D MDV/zoedepth.py
+ M README.md
+ D angle_mapping.json
+ M dataset_manager/app.py
+ M dataset_manager/routers/calibration.py
+ M dataset_manager/routers/images.py
+ M dataset_manager/routers/scenarios.py
+ M dataset_manager/schemas/models.py
+ M dataset_manager/services/calibration_service.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/calibration.js
+ M dataset_manager/static/js/canvas.js
+ M dataset_manager/static/js/explorer.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+ M dataset_manager/static/js/measurements.js
+ M dataset_manager/static/js/state.js
+ M execute_all.py
+ M export_chart_datasets.py
+ D generate_angle_mapping.py
+ D module_guide.md
+ M scripts/1.run_unidepth.py
+ M scripts/2.run_metric3d.py
+ M scripts/3.run_zoedepth.py
+ M scripts/4.run_depth_anything.py
+ M scripts/5.run_nddepth.py
+ M scripts/6.run_patchrefinerv2.py
+ M scripts/7.run_metadepth.py
+ D test/test_input/extrinsics.txt
+ D test/test_input/sample_01.bmp
+ D test/test_input/sample_01.json
+ D test/test_input/sample_01_tof.txt
+ D test/test_input/tof_intrinsics.txt
+ D test/test_metric3d_depth_export.py
+ D test/test_output/metric3d_depth/sample_01_metric3d_abs.npy
+ D test/test_output/metric3d_depth/sample_01_metric3d_rel.npy
+ D test/test_output/sample_01/alignment_overlay.png
+ D test/test_output/sample_01/alignment_report.txt
+ D test/test_output/sample_01/tof_heatmap_8x8.png
+ D test/test_output/sample_01/zone_projection_map.csv
+ D test/test_tof_8x8_alignment.py
+ D test/test_tof_intrinsics_gen.py
+ M version.md
+?? MDV/calibrators/
+?? MDV/estimators/
+?? MDV/sensors/
+?? dataset_manager/routers/sensor_calibration.py
+?? dataset_manager/services/sensor_service.py
+?? dataset_manager/services/storage_service.py
+?? dataset_manager/static/js/sensor_calibration.js
+?? module_guide_algorithm.md
+?? module_guide_sensor.md
+?? test/ToF_Sensor_Depth_Calibration_Report_EN.docx
+?? test/ToF_Sensor_Depth_Calibration_Report_KO.docx
+?? test/test_da3_sensor_distance.py
+?? test/test_input/01_1DToF_sample/
+?? test/test_input/02_8x8ToF_sample/
+?? test/test_output/da3_sensor_distance/

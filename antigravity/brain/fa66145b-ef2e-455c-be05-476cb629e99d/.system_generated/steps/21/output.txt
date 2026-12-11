@@ -1,0 +1,137 @@
+Command exited with code 0.
+
+Command output:
+from __future__ import annotations
+
+from typing import Any, Dict, Optional, Tuple
+
+import numpy as np
+
+from .tof_zone import ToFZoneHandler, _depth_to_bgr
+
+
+class ToF1DHandler(ToFZoneHandler):
+    """1D 단일 빔 ToF 센서(예: VL53L1X) 핸들러.
+
+    grid_shape=(1, 1) 모델로 일반화하여 8x8 Zone ToF와 동일한 투영/정합 파이프라인을 공유합니다.
+    """
+
+    sensor_type: str = "tof_1d"
+    supported_extensions: Tuple[str, ...] = (".txt", ".csv", ".json")
+    storage_mode: str = "inline"
+    default_calib_roi_scale: float = 0.6
+
+    def compute_intrinsics(self, spec: Dict[str, Any]) -> Dict[str, Any]:
+        patched = dict(spec or {})
+        patched["grid_shape"] = [1, 1]
+        if patched.get("fov_h_deg") is None:
+            patched["fov_h_deg"] = 27.0
+        if patched.get("fov_v_deg") is None:
+            patched["fov_v_deg"] = patched["fov_h_deg"]
+        return super().compute_intrinsics(patched)
+
+    def parse_measurement(
+        self,
+        raw_text: str,
+        spec: Optional[Dict[str, Any]] = None,
+        filename: str = "",
+        unit_override: str = "auto",
+    ) -> Dict[str, Any]:
+        patched = dict(spec or {})
+        patched["grid_shape"] = [1, 1]
+        patched.setdefault("valid_statuses", [0])
+        patched.setdefault("min_distance_m", 0.04)
+        patched.setdefault("max_distance_m", 4.0)
+        res = super().parse_measurement(
+            raw_text, spec=patched, filename=filename, unit_override=unit_override
+        )
+        res["sensor_data"]["sensor_type"] = self.sensor_type
+        return res
+
+    def render_overlay(
+        self,
+        image_bgr: np.ndarray,
+        projection: Dict[str, Any],
+        measurement: Dict[str, Any],
+        metrics: Dict[str, Any],
+    ) -> np.ndarray:
+        import cv2
+
+        canvas = image_bgr.copy()
+        overlay = image_bgr.copy()
+        zones = projection.get("zones", [])
+        if not zones:
+grep: MDV/sensors/__pycache__/tof_zone.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/sensors/__pycache__/tof_1d.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/sensors/__pycache__/tof_zone.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/sensors/__pycache__/tof_1d.cpython-312.pyc: 바이너리 파일 일치함
+MDV/sensors/tof_1d.py:19:    default_calib_roi_scale: float = 0.6
+MDV/sensors/tof_zone.py:482:    default_calib_roi_scale: float = 0.8
+MDV/sensors/tof_zone.py:494:        scale = float(self.default_calib_roi_scale if roi_scale is None else roi_scale)
+    v, w = v[order], w[order]
+    cdf = np.cumsum(w) / float(np.sum(w))
+    idx = min(int(np.searchsorted(cdf, 0.5)), len(v) - 1)
+    return float(v[idx])
+
+
+def _compute_ransac_local_weights(
+    x: np.ndarray,
+    y: np.ndarray,
+    uv: np.ndarray,
+    target_segments: Optional[Sequence[Tuple[Tuple[float, float], Tuple[float, float]]]],
+    image_width: int,
+    ratio_tol: float = 0.12,
+    sigma_ratio: float = 0.20,
+) -> Tuple[np.ndarray, int]:
+    """1D RANSAC 이상치 제거 + 타깃 선분 근접 가우시안 가중치."""
+    n = int(x.size)
+    if n <= 1:
+        return np.ones(n, dtype=np.float64), n
+
+    ratios = y / np.clip(x, 1e-9, None)
+    best_inliers = np.ones(n, dtype=bool)
+    best_count = 0
+    for r_cand in ratios:
+        if not (math.isfinite(float(r_cand)) and r_cand > 0):
+            continue
+        inliers = np.abs(ratios - r_cand) <= (r_cand * ratio_tol)
+        cnt = int(np.sum(inliers))
+        if cnt > best_count:
+            best_count = cnt
+            best_inliers = inliers
+
+    if best_count < 2:
+        best_inliers = np.ones(n, dtype=bool)
+        best_count = n
+
+    if target_segments and uv.shape[0] == n:
+        min_d = np.full(n, np.inf, dtype=np.float64)
+        for p1, p2 in target_segments:
+            min_d = np.minimum(min_d, _point_to_segment_dist(uv, p1, p2))
+        sigma_px = max(50.0, float(image_width) * float(sigma_ratio))
+PROCESS_RES: int = 504
+PREFER_CUDA: bool = True
+
+# 3D 거리 계산 설정 (MDV/dist.py 호환)
+USE_EDGE_FILTER: bool = True
+EDGE_KERNEL_SIZE: int = 3
+
+# [개선 옵션 1] 측정점 전경(Foreground) 우선 깊이 추출 설정 (모서리 Edge Bleeding 완화)
+FG_KERNEL_SIZE: int = 15  # 전경 탐색 국소 패치 크기 (홀수 px)
+FG_PERCENTILE: float = 20.0  # 패치 내 하위 백분위수(가까운 전경 선택, %)
+
+# [개선 옵션 2] 8x8 ToF RANSAC 이상치 제거 + 타깃 근접 국소 가중 보정 설정
+RANSAC_RATIO_TOL: float = 0.12  # Z_tof/d_mono 비율 기준 인라이어 허용 오차 (12%)
+LOCAL_WEIGHT_SIGMA_RATIO: float = 0.20  # 이미지 폭 대비 가우시안 근접 가중치 표준편차 비율
+
+# ToF ROI 및 보정 설정
+# 1D ToF(27° FoV)처럼 ROI가 매우 넓은 경우 중심부 비율로 축소해 배경 혼입을 줄일 수 있음 (1.0=전체 ROI, 0.5=중심 50%)
+ONE_D_ROI_SCALE: float = 0.6
+ZONE_ROI_SCALE: float = 0.8
+CALIB_ROBUST: bool = True  # 8x8 Affine 추정 시 Huber-IRLS 적용
+TARGET_ERR_PASS_PCT: float = 5.0  # 목표 정확도 기준 (5% 미만)
+
+ABLATION_MODES: Tuple[str, ...] = ("base", "opt1_fg", "opt2_local", "opt12_both")
+ABLATION_LABELS: Dict[str, str] = {
+    "base": "미적용 (Base)",
+    "opt1_fg": "1번만 (전경우선)",

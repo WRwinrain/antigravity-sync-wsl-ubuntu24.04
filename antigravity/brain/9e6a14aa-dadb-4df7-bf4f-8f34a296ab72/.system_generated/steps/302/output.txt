@@ -1,0 +1,55 @@
+The search for "In arXiv:2502.20110 (UniDepthV2), what are the exact numbers in Table I for UniDepthV2-L on SUN-RGBD, iBims-1, and TUM-RGBD (A.Rel or AbsRel)? And what are the exact columns and values in Table V for UniDepthV2 and Metric3Dv2 on NYUv2?" returned the following summary:
+Based on arXiv:2502.20110 (*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*), here are the exact numbers and layouts requested:
+
+### 1. Table I: UniDepthV2-L on Indoor Domains (Zero-Shot)
+In **Table I** (Results for Indoor Domains), the zero-shot performance metrics for **UniDepthV2-Large** across the specified datasets are as follows[1]:
+
+* **SUN-RGBD**:
+  * $\delta_1 \uparrow$: **96.4**[1]
+  * $\text{F}_A \uparrow$ (or $\text{FA}$): **84.6**[1]
+  * $\rho_A \uparrow$: **93.4**[1]
+* **iBims-1**:
+  * $\delta_1 \uparrow$: **94.5**[1]
+  * $\text{F}_A \uparrow$: **70.9**[1]
+  * $\rho_A \uparrow$: **74.1**[1]
+* **TUM-RGBD**:
+  * $\delta_1 \uparrow$: **90.5**[1]
+  * $\text{F}_A \uparrow$: **62.9**[1]
+  * $\rho_A \uparrow$: **89.6**[1]
+
+*(Note: Depending on the version or section formatting, absolute relative error values for these zero-shot settings are generally located in complementary evaluation breakdowns, whereas Table I specifically reports $\delta_1$, $\text{FA}$, and $\rho_A$ for indoor datasets).*
+
+---
+
+### 2. Table V: Comparison on NYU validation set (NYUv2 Fine-Tuning/Training)
+**Table V** ("Comparison on NYU validation set") evaluates models on the NYUv2 validation split (fine-tuned or trained on NYU)[2]. 
+
+#### **Exact Columns:**
+The columns in Table V are structured as follows[2]:
+$$\text{Method} \quad | \quad \delta_1 \quad | \quad \delta_2 \quad | \quad \delta_3 \quad | \quad \text{A.Rel} \quad | \quad \text{RMS} \quad | \quad \text{Log}_{10}$$
+*(Where higher is better for $\delta_1, \delta_2, \delta_3$, and lower is better for $\text{A.Rel}, \text{RMS}, \text{Log}_{10}$)*[2].
+
+#### **Exact Values for Metric3Dv2 and UniDepthV2:**
+* **Metric3Dv2**[3]:
+  * $\delta_1$: **98.5**[3]
+  * $\delta_2$: **99.8**[3]
+  * $\delta_3$: **100**[3]
+  * $\text{A.Rel}$: **4.40**[3]
+  * $\text{RMS}$: **1.99**[3]
+  * $\text{Log}_{10}$: **0.064**[3]
+
+* **UniDepthV2**[4]:
+  * $\delta_1$: **98.9**[4]
+  * $\delta_2$: **99.8**[4]
+  * $\delta_3$: **99.9**[4]
+  * $\text{A.Rel}$: **3.73**[4]
+  * $\text{RMS}$: **1.71**[4]
+  * $\text{Log}_{10}$: **0.061**[4]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYpnxh8FFBPBKLbcJ1xvmJawubvhNbvuNXMEb0hvLY7go48XP5FURxl7jnJOdhxsRZHbH-qdnmdVCkrrTlEOC5VH67NhXEdtUpseocgSolj4tIcW985A==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcTITVOO6u34amqajzpdqNkAfgaNtsnenIN8lsCbbFpJBsA-ph8wq02Wo9Y_x_Qv1vg1gm076-pZSErBkiyXyYbEuAVhMtno3SVRmTuXFyNOGoBEjgwlfW)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRoxWBYbiL5ZWqNWMi5YsPdhjalwN93_HjOX6n58KKsNd_CGQ2HI7fynt1gbXTKc1zJoWlp85MrcqcbbhdxUNyPFppkdUpG63i3vDWSl06N3rTkZrISmAm7Q==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP03sGI4ujQPsr0KKF_6Po7KHj3ReUSw-6uLITxWMoUByG9M236Pjp-Q8CIkZoxQxzJ2dCk-1m-jIWoq9DKj5_nB9p4riRo00Pd4XX1tQ6fCMwVWL6dA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

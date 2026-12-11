@@ -1,0 +1,18 @@
+The search for ""UniDepthV2-Large" "SUN" "iBims" "TUM" "A.Rel" OR "AbsRel" "2502.20110"" returned the following summary:
+The query relates to the research paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110), authored by Luigi Piccinelli, Christos Sakaridis, Yung-Hsu Yang, Mattia Segu, Siyuan Li, Wim Abbeloos, and Luc Van Gool (from ETH Zürich and INSAIT)[1][2]. 
+
+### Key Context of the Terms:
+* **UniDepthV2-Large:** A scaling variant of the UniDepthV2 model, which provides universal monocular metric depth estimation and 3D reconstruction from a single image without requiring prior camera or scene information[1][3]. 
+* **SUN, iBims, TUM:** These refer to standard indoor depth/3D datasets (*SUN-RGBD*, *iBims-1*, and *TUM-RGBD*) used as part of zero-shot evaluation benchmarks to test the cross-domain generalization capabilities of the model[4][3][5].
+* **A.Rel / AbsRel:** Absolute Relative Error (*AbsRel*), a standard metric used to quantitatively evaluate performance and error rates in monocular depth estimation tasks. 
+
+If you are looking for specific benchmark tables, code implementation, or further details from this paper, please specify what you need!
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWT0A95U9K4UfkS139_Iu7mVIA0UXaVmHPtZgBUDe1PoGqE6rIGc_9CmT6hvlxTpr6i_3uK6jQIzjno5lUwIvm-9pJc0w3QkBRXt_vZJwzDmqiUSAO)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAO5jy1Ak5kHzAS_UWYtvKaDLPLH5yxxcRH-laEbbLocOnagkET_XkDO2EXoTK7G1faTWQJeP4Onnl4AzfVLE7m4QQ1U6GfNwNgMYG1z6q3dpOhBJ0NMPg)
+[3] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp4hbuoepPDEXk-Dkeb-Qbku9VJxydS08AfhfEMDA1PEMcE38jN5jFjBEScWLoLXKT419ntDtcNPAEqb5-Drce0u3trpW3uEsuPq5xtzjdfJX5lKhr6CjyaHQBoQ==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAO5jy1Ak5kHzAS_UWYtvKaDLPLH5yxxcRH-laEbbLocOnagkET_XkDO2EXoTK7G1faTWQJeP4Onnl4AzfVLE7m4QQ1U6GfNwNgMYG1z6q3dpOhBJ0NMPg)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIwdQpKyBAA1zVY8_SvTp_Y48d3FUP1IvXCFLLjDBZ32wIeLliPzeJQl6BUDJH4SgY16NJ_zzGSsjYYfhkY64yrnFs0ttVBWNoySSNDfvfegMBwuEu)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,8 @@
+Created At: 2026-12-08T16:35:55+09:00
+Completed At: 2026-12-08T16:35:57+09:00
+Command exited with code 0.
+
+Command output:
+Successfully generated: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_KR_Draft.docx
+Embedded figures: 5
+File size: 1,213,984 bytes

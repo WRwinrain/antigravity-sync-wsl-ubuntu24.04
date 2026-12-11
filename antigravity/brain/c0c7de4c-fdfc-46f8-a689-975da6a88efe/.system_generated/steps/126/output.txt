@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Ep   1/500 | train_rew=-3193.58 | eps=0.990
+Ep 100/500 | train_rew=-543.38 | eps=0.366
+Ep 200/500 | train_rew= 379.48 | eps=0.134
+Ep 300/500 | train_rew= 852.17 | eps=0.050
+Ep 400/500 | train_rew= 573.34 | eps=0.050
+Ep 500/500 | train_rew= 609.96 | eps=0.050
+
+=== EVALUATION ON DEFAULT (30 EPISODES) ===
+CNC-Only (Q=0)           | rew= 820.24+-35.07 | miss= 7.49% T1=0.00% T2=14.05% | lat= 8.20 jit=1.44 | comp=97.60% coll=12.17% | devE=0.0912 eee=84.61%
+GCL-D3QN (NormQ=2.0)     | rew= 840.24+-32.00 | miss= 8.01% T1=0.00% T2=15.02% | lat= 7.71 jit=1.13 | comp=97.41% coll=12.70% | devE=0.0866 eee=84.47%

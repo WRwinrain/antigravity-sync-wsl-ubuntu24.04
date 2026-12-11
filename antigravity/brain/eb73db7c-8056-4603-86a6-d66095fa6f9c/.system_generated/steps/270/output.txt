@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/depth_anything_3/__pycache__/cfg.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/depth_anything_3/app/modules/file_handlers.py:28:from pillow_heif import register_heif_opener
+/home/winrain/projects/MonoDistVision/depth_anything_3/app/modules/file_handlers.py:30:register_heif_opener()
+/home/winrain/projects/MonoDistVision/depth_anything_3/cfg.py:25:    OmegaConf.register_new_resolver("eval", eval)
+grep: /home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/__pycache__/vision_transformer.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:104:        num_register_tokens=0,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:133:            num_register_tokens: (int) number of extra cls tokens (so-called "registers")
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:153:        self.num_register_tokens = num_register_tokens
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:165:        assert num_register_tokens >= 0
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:166:        self.register_tokens = (
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:167:            nn.Parameter(torch.zeros(1, num_register_tokens, embed_dim))
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:168:            if num_register_tokens
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:270:        if self.register_tokens is not None:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:274:                    self.register_tokens.expand(x.shape[0], -1, -1),
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:396:        outputs = [out[..., 1 + self.num_register_tokens :, :] for out in outputs]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:397:        aux_outputs = [out[..., 1 + self.num_register_tokens :, :] for out in aux_outputs]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:401:def vit_small(patch_size=16, num_register_tokens=0, depth=12, **kwargs):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:409:        num_register_tokens=num_register_tokens,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:415:def vit_base(patch_size=16, num_register_tokens=0, depth=12, **kwargs):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:423:        num_register_tokens=num_register_tokens,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:429:def vit_large(patch_size=16, num_register_tokens=0, depth=24, **kwargs):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:437:        num_register_tokens=num_register_tokens,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:443:def vit_giant2(patch_size=16, num_register_tokens=0, depth=40, **kwargs):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:453:        num_register_tokens=num_register_tokens,
+grep: /home/winrain/projects/MonoDistVision/depth_anything_3/model/__pycache__/gs_adapter.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/gs_adapter.py:50:            self.register_buffer(

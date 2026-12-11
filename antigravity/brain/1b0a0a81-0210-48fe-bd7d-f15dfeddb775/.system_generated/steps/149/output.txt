@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+[Start] 총 2개 샘플 처리 시작 (ablation=['base', 'opt1_fg', 'opt2_local', 'opt12_both'], dry_run=True)
+[Done] 01_1DToF_sample/001. Image_20260828160535698 | raw=17.90% | calib_abs(abs_scale__opt1_fg)=9.12% | calib_rel(rel_scale__opt1_fg)=9.05%
+[Done] 02_8x8ToF_sample/001. Image_20261202192350860 | raw=20.64% | calib_abs(abs_scale__opt1_fg)=12.07% | calib_rel(rel_scale__opt1_fg)=11.98%
+
+[Summary] 폴더별 요약 리포트 및 통합 리포트 저장 완료 -> /tmp/da3_ablation_verify/out/summary_report.txt
+
+=== SUMMARY ===
+========================================================================
+ 전체 비교 통합 요약 리포트 (4가지 개선 조합: base / opt1_fg / opt2_local / opt12_both)
+ Model: DA3 (da3nested-giant-large) | Goal Accuracy: Abs Error < 5.0%
+========================================================================
+
+[01_1DToF_sample] (sensor=tof_1d, images=1)
+  Method                   | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |     <5% Pass
+  ------------------------------------------------------------------------------------------
+  abs_raw__base            |       1 |      17.90% |     17.90% |           2.95 |   0/1   (  0.0%)
+  abs_raw__opt1_fg         |       1 |      17.89% |     17.89% |           2.95 |   0/1   (  0.0%)
+  abs_scale__base          |       1 |       9.13% |      9.13% |           1.51 |   0/1   (  0.0%)
+  abs_scale__opt1_fg       |       1 |       9.12% |      9.12% |           1.50 |   0/1   (  0.0%)
+  abs_scale__opt2_local    |       1 |       9.13% |      9.13% |           1.51 |   0/1   (  0.0%)
+  abs_scale__opt12_both    |       1 |       9.12% |      9.12% |           1.50 |   0/1   (  0.0%)
+  rel_scale__base          |       1 |       9.07% |      9.07% |           1.50 |   0/1   (  0.0%)
+  rel_scale__opt1_fg       |       1 |       9.05% |      9.05% |           1.49 |   0/1   (  0.0%)
+  rel_scale__opt2_local    |       1 |       9.07% |      9.07% |           1.50 |   0/1   (  0.0%)
+  rel_scale__opt12_both    |       1 |       9.05% |      9.05% |           1.49 |   0/1   (  0.0%)
+
+[02_8x8ToF_sample] (sensor=tof_zone, images=1)
+  Method                   | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |     <5% Pass
+  ------------------------------------------------------------------------------------------
+  abs_raw__base            |       1 |      20.64% |     20.64% |           3.41 |   0/1   (  0.0%)
+  abs_raw__opt1_fg         |       1 |      20.62% |     20.62% |           3.40 |   0/1   (  0.0%)
+  abs_scale__base          |       1 |      12.08% |     12.08% |           1.99 |   0/1   (  0.0%)
+  abs_affine__base         |       1 |      12.08% |     12.08% |           1.99 |   0/1   (  0.0%)
+  abs_scale__opt1_fg       |       1 |      12.07% |     12.07% |           1.99 |   0/1   (  0.0%)
+  abs_affine__opt1_fg      |       1 |      12.07% |     12.07% |           1.99 |   0/1   (  0.0%)
+  abs_scale__opt2_local    |       1 |      12.38% |     12.38% |           2.04 |   0/1   (  0.0%)
+  abs_affine__opt2_local   |       1 |      12.38% |     12.38% |           2.04 |   0/1   (  0.0%)
+  abs_scale__opt12_both    |       1 |      12.37% |     12.37% |           2.04 |   0/1   (  0.0%)
+  abs_affine__opt12_both   |       1 |      12.37% |     12.37% |           2.04 |   0/1   (  0.0%)
+  rel_scale__base          |       1 |      12.00% |     12.00% |           1.98 |   0/1   (  0.0%)
+  rel_affine__base         |       1 |      12.00% |     12.00% |           1.98 |   0/1   (  0.0%)
+  rel_scale__opt1_fg       |       1 |      11.98% |     11.98% |           1.98 |   0/1   (  0.0%)
+  rel_affine__opt1_fg      |       1 |      11.98% |     11.98% |           1.98 |   0/1   (  0.0%)
+  rel_scale__opt2_local    |       1 |      12.73% |     12.73% |           2.10 |   0/1   (  0.0%)
+  rel_affine__opt2_local   |       1 |      12.73% |     12.73% |           2.10 |   0/1   (  0.0%)
+  rel_scale__opt12_both    |       1 |      12.72% |     12.72% |           2.10 |   0/1   (  0.0%)
+  rel_affine__opt12_both   |       1 |      12.72% |     12.72% |           2.10 |   0/1   (  0.0%)
+

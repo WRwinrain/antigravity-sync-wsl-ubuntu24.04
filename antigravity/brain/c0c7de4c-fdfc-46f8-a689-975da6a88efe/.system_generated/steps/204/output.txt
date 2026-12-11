@@ -1,0 +1,17 @@
+Created At: 2026-12-07T16:32:50+09:00
+Completed At: 2026-12-07T16:32:53+09:00
+Command exited with code 0.
+
+Command output:
+Successfully generated: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+File size: 3.65 MB | Total refs: 35
+  Ref [26] present in refs: True | cited in body/tables: True
+  Ref [27] present in refs: True | cited in body/tables: True
+  Ref [28] present in refs: True | cited in body/tables: True
+  Ref [29] present in refs: True | cited in body/tables: True
+  Ref [30] present in refs: True | cited in body/tables: True
+  Ref [31] present in refs: True | cited in body/tables: True
+  Ref [32] present in refs: True | cited in body/tables: True
+  Ref [33] present in refs: True | cited in body/tables: True
+  Ref [34] present in refs: True | cited in body/tables: True
+  Ref [35] present in refs: True | cited in body/tables: True

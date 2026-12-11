@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 33
+    print(f"{c:45s} -> alg={info[\"algorithm\"]:28s} | track={info[\"track\"]} ({info[\"track_full\"]})")
+                                  ^
+SyntaxError: unexpected character after line continuation character

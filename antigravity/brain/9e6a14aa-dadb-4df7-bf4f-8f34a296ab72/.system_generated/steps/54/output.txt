@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+XLSX SHEETS: ['chart1_alg_range_perf', 'chart2_best_backbone_dist', 'chart3_distance_groups', 'chart4_best_model_per_dist', 'chart5_angle_heatmap', 'chart6_track_abcd', 'chart7_single_vs_multi', 'chart8_inference_time', 'chart9_vram_comparison']
+COLORS: ['1B365D', '1E293B', '1E4073', '202B38', '2563EB', '2C5282', '3568B5', '475569']
+HIGHLIGHTS: []
+FONTS: ['맑은 고딕']
+SIZES (half-pt): ['17', '18', '19', '21', '26']
+P_STYLES: []

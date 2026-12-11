@@ -1,0 +1,8 @@
+Created At: 2026-12-03T18:49:38+09:00
+Completed At: 2026-12-03T18:49:41+09:00
+Command exited with code 0.
+
+Command output:
+[OK] py_compile passed
+[OK] dataset_manager/static/js/sensor_calibration.js: 147 IDs verified, braces balanced
+[OK] dataset_manager/static/js/measurements.js: 13 IDs verified, braces balanced

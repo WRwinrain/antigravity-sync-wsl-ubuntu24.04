@@ -1,0 +1,6 @@
+Created At: 2026-11-26T11:18:19+09:00
+Completed At: 2026-11-26T11:18:22+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/version.md:44:  - 기존 `zeodepth`로 잘못 표기되어 있던 스크립트·설정 및 코드 내 명칭을 `zoedepth`로 수정 (`3.main_zoedepth.py`, `excute_all.py`, `export_chart_datasets.py` 등)

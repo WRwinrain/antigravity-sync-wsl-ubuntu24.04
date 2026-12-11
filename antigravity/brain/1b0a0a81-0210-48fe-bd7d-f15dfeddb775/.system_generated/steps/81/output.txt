@@ -1,0 +1,64 @@
+Created At: 2026-12-03T15:03:43+09:00
+Completed At: 2026-12-03T15:03:45+09:00
+Command exited with code 0.
+
+Command output:
+     1597      4 drwxr-xr-x   4 winrain  winrain      4096 12월  3 15:00 test/test_input
+    37708      4 drwxr-xr-x   7 winrain  winrain      4096 12월  3 14:22 test/test_input/01_1DToF_sample
+    95029      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:22 test/test_input/01_1DToF_sample/003.\ Image_20260828160813612
+    95044      4 -rw-r--r--   1 winrain  winrain      3916 12월  3 14:52 test/test_input/01_1DToF_sample/003.\ Image_20260828160813612/003.\ Image_20260828160813612.json
+    95032  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:22 test/test_input/01_1DToF_sample/003.\ Image_20260828160813612/003.\ Image_20260828160813612.bmp
+    95033  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:22 test/test_input/01_1DToF_sample/003.\ Image_20260828160813612/003.\ Image_20260828160813612.raw_backup
+    95046      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:22 test/test_input/01_1DToF_sample/004.\ Image_20260828160925872
+    95051      4 -rw-r--r--   1 winrain  winrain      3916 12월  3 14:52 test/test_input/01_1DToF_sample/004.\ Image_20260828160925872/004.\ Image_20260828160925872.json
+    95049  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:22 test/test_input/01_1DToF_sample/004.\ Image_20260828160925872/004.\ Image_20260828160925872.bmp
+    95050  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:22 test/test_input/01_1DToF_sample/004.\ Image_20260828160925872/004.\ Image_20260828160925872.raw_backup
+    60362      4 -rw-r--r--   1 winrain  winrain      2657 12월  3 14:56 test/test_input/01_1DToF_sample/01_1DToF_sample.json
+    44061      4 drwxr-xr-x   2 winrain  winrain      4096 11월 12 12:48 test/test_input/01_1DToF_sample/calibration
+    94389  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/007.\ Image_20261104121400640.bmp
+    94770      4 -rw-r--r--   1 winrain  winrain      3721 11월 11 22:29 test/test_input/01_1DToF_sample/calibration/calib_result.json
+    94771      4 -rw-r--r--   1 winrain  winrain        96 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/calib_config.json
+    94773  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/005.\ Image_20261104121104879.bmp
+    94775  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/003.\ Image_20261104120947519.bmp
+    94776  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/002.\ Image_20261104121645839.bmp
+    94777  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/001.\ Image_20261104121508400.bmp
+    94778  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/004.\ Image_20261104121029012.bmp
+    94779  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/01_1DToF_sample/calibration/006.\ Image_20261104121233789.bmp
+    94780     92 -rw-r--r--   1 winrain  winrain     91818 11월 11 22:29 test/test_input/01_1DToF_sample/calibration/calib_corners_cache.json
+    95020      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:22 test/test_input/01_1DToF_sample/002.\ Image_20260828160644358
+    95022  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:22 test/test_input/01_1DToF_sample/002.\ Image_20260828160644358/002.\ Image_20260828160644358.raw_backup
+    95021  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:22 test/test_input/01_1DToF_sample/002.\ Image_20260828160644358/002.\ Image_20260828160644358.bmp
+    95027      4 -rw-r--r--   1 winrain  winrain      3913 12월  3 14:48 test/test_input/01_1DToF_sample/002.\ Image_20260828160644358/002.\ Image_20260828160644358.json
+    94833      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:22 test/test_input/01_1DToF_sample/001.\ Image_20260828160535698
+    95019      4 -rw-r--r--   1 winrain  winrain      3916 12월  3 14:52 test/test_input/01_1DToF_sample/001.\ Image_20260828160535698/001.\ Image_20260828160535698.json
+    94886  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:22 test/test_input/01_1DToF_sample/001.\ Image_20260828160535698/001.\ Image_20260828160535698.bmp
+    94902  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:22 test/test_input/01_1DToF_sample/001.\ Image_20260828160535698/001.\ Image_20260828160535698.raw_backup
+    95144      4 drwxr-xr-x   7 winrain  winrain      4096 12월  3 14:56 test/test_input/02_8x8ToF_sample
+    95166      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:56 test/test_input/02_8x8ToF_sample/002.\ Image_20261202192414753
+    95169  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:56 test/test_input/02_8x8ToF_sample/002.\ Image_20261202192414753/002.\ Image_20261202192414753.raw_backup
+    95168  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:56 test/test_input/02_8x8ToF_sample/002.\ Image_20261202192414753/002.\ Image_20261202192414753.bmp
+    95170     24 -rw-r--r--   1 winrain  winrain     22364 12월  3 14:59 test/test_input/02_8x8ToF_sample/002.\ Image_20261202192414753/002.\ Image_20261202192414753.json
+    95175      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:56 test/test_input/02_8x8ToF_sample/004.\ Image_20261202192522257
+    95176  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:56 test/test_input/02_8x8ToF_sample/004.\ Image_20261202192522257/004.\ Image_20261202192522257.bmp
+    95178     24 -rw-r--r--   1 winrain  winrain     22365 12월  3 14:59 test/test_input/02_8x8ToF_sample/004.\ Image_20261202192522257/004.\ Image_20261202192522257.json
+    95177  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:56 test/test_input/02_8x8ToF_sample/004.\ Image_20261202192522257/004.\ Image_20261202192522257.raw_backup
+    95150     20 -rw-r--r--   1 winrain  winrain     17015 12월  3 14:55 test/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json
+    95146      4 drwxr-xr-x   2 winrain  winrain      4096 11월 12 12:48 test/test_input/02_8x8ToF_sample/calibration
+    95152  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/007.\ Image_20261104121400640.bmp
+    95153      4 -rw-r--r--   1 winrain  winrain      3721 11월 11 22:29 test/test_input/02_8x8ToF_sample/calibration/calib_result.json
+    95154      4 -rw-r--r--   1 winrain  winrain        96 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/calib_config.json
+    95155  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/005.\ Image_20261104121104879.bmp
+    95156  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/003.\ Image_20261104120947519.bmp
+    95157  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/002.\ Image_20261104121645839.bmp
+    95158  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/001.\ Image_20261104121508400.bmp
+    95159  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/004.\ Image_20261104121029012.bmp
+    95160  14692 -rw-r--r--   1 winrain  winrain  15040566 11월 11 22:22 test/test_input/02_8x8ToF_sample/calibration/006.\ Image_20261104121233789.bmp
+    95162     92 -rw-r--r--   1 winrain  winrain     91818 11월 11 22:29 test/test_input/02_8x8ToF_sample/calibration/calib_corners_cache.json
+    95141      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:56 test/test_input/02_8x8ToF_sample/001.\ Image_20261202192350860
+    95163  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:56 test/test_input/02_8x8ToF_sample/001.\ Image_20261202192350860/001.\ Image_20261202192350860.bmp
+    95164  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:56 test/test_input/02_8x8ToF_sample/001.\ Image_20261202192350860/001.\ Image_20261202192350860.raw_backup
+    95165     24 -rw-r--r--   1 winrain  winrain     22362 12월  3 14:59 test/test_input/02_8x8ToF_sample/001.\ Image_20261202192350860/001.\ Image_20261202192350860.json
+    95171      4 drwxr-xr-x   2 winrain  winrain      4096 12월  3 14:56 test/test_input/02_8x8ToF_sample/003.\ Image_20261202192438496
+    95174     24 -rw-r--r--   1 winrain  winrain     22365 12월  3 14:59 test/test_input/02_8x8ToF_sample/003.\ Image_20261202192438496/003.\ Image_20261202192438496.json
+    95172  14692 -rw-r--r--   1 winrain  winrain  15040566 12월  3 14:56 test/test_input/02_8x8ToF_sample/003.\ Image_20261202192438496/003.\ Image_20261202192438496.bmp
+    95173  14692 -rw-r--r--   1 winrain  winrain  15040524 12월  3 14:56 test/test_input/02_8x8ToF_sample/003.\ Image_20261202192438496/003.\ Image_20261202192438496.raw_backup

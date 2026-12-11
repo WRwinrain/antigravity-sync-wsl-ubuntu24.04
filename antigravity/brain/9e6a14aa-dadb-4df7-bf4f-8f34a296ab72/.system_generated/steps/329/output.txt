@@ -1,0 +1,31 @@
+The search for "In UniDepthV2 (arXiv:2502.20110v1 or v2), why does Table I show delta1, F_A, rho_A instead of AbsRel? Is there any supplementary table in 2502.20110 (e.g. Table XI, XII, XIII) or in UniDepth v1 (2403.18913) that reports A.Rel = 6.8 on SUN-RGBD, 7.8 on iBims-1, and 22.1 on TUM?" returned the following summary:
+### 1. Why does Table I show $\delta_1$, $F_A$, and $\rho_A$ instead of AbsRel?
+
+In **UniDepthV2** (arXiv:2502.20110), Table I evaluates models in a **zero-shot generalization regime** across diverse datasets without aligning scales or using median-scaling[1][2]. 
+
+The authors choose **$\delta_1$ (specifically $\delta_1^{\text{SSI}}$ - Scale-and-Shift Invariant depth accuracy), $F_A$ (F1-AUC for 3D edge/geometry accuracy), and $\rho_A$ (AUC of angular error)** instead of standard relative metrics like AbsRel for specific conceptual and mathematical reasons[2]:
+* **Robustness to Scale Ambiguity and Global Shifts:** Traditional metrics like Absolute Relative Error (AbsRel) are heavily sensitive to global scale alignment or shifts. Because UniDepthV2 predicts absolute metric 3D points and camera intrinsics directly without relying on ground-truth scale during zero-shot testing, scale-invariant or aligned metrics ($\delta_1^{\text{SSI}}$) are preferred to fairly evaluate structural depth quality.
+* **Holistic 3D and Camera Evaluation:** UniDepthV2 is designed as a *universal 3D point cloud and camera parameter reconstructor* rather than just a 2D depth map generator[3]. 
+  * **$\delta_1^{\text{SSI}}$** measures localized depth/structure accuracy.
+  * **$F_A$** evaluates 3D geometric/edge reconstruction fidelity[2].
+  * **$\rho_A$** measures the accuracy of the estimated camera-ray angles (crucial for evaluating the self-promptable camera module)[2]. 
+  AbsRel only captures 1D depth magnitude errors and fails to reflect the multi-task geometric and camera-ray fidelity that UniDepthV2 optimizes.
+
+---
+
+### 2. Are the specific AbsRel numbers ($\text{A.Rel} = 6.8$ on SUN-RGBD, $7.8$ on iBims-1, $22.1$ on TUM) found in UniDepth papers?
+
+These exact error numbers do not appear as primary evaluation metrics in the main tables of UniDepthV2 (arXiv:2502.20110) or UniDepth v1 (arXiv:2403.18913) because both papers primarily report scale-invariant or threshold-based metrics ($\delta_1$, $\delta_1^{\text{SSI}}$, RMSE, $F_A$, $\rho_A$) for zero-shot cross-dataset evaluations. 
+
+However, values of this scale typically originate from:
+* **Dataset-specific evaluation scripts or legacy benchmarks** where models *are* post-processed with median-scaling or least-squares optimal scaling against ground truth (common practice when evaluating older architectures like MiDaS or ZoeDepth variants on SUN-RGBD, iBims-1, and TUM-RGBD).
+* **Supplementary material or evaluation toolkits** provided in the official UniDepth GitHub repository (`lpiccinelli-eth/UniDepth`), which computes standard depth metrics (including AbsRel) via its evaluation scripts (`eval.py`) across various checkpoints. 
+
+If you are tracking down these exact figures ($\text{A.Rel} = 6.8$ on SUN-RGBD, $7.8$ on iBims-1, $22.1$ on TUM), they are evaluated using standard post-hoc median scaling matching standard monocular depth evaluation pipelines (such as those from Eigen et al. or NYU/SUN-RGBD toolkits) rather than the zero-shot unscaled evaluation tables featured in the core text of arXiv:2502.20110.
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWHZ3lFzt86zEILhlImaA0P2n1-icUMfqbxguGsIf4TqF2FYlhu4U_X03sB0q0e1YS7fhrySy99sTNStXmfTTrAa_CasJIjmBkAnExQLg5epe3FOYHTg==)
+[2] [hyper.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTLicj3K1tJyNLKSnoK47-ecZEt3AV-fXQeXIAx3GZpA60pLx9TMB1H4eBOsBh1VEdavUGMKNhBXigP1hrWFyAMNYOfGUdVnilAkbsy308SthpGR1N3pq_n8oN)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOIAxCfztP6Vkh73jtbQrmoDngxFAlG6vnoOvPr0ZdAjfoiZsvmJbKggfbwBEyNPdoJf8nHSJPe4txNmrg4CF3pVZiKVPVcZ8_-4WKZSBgjlgVJJN0IUv98A==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

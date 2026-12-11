@@ -1,0 +1,4 @@
+Command exited with code 1.
+
+Command output:
+find: ‘/home/winrain/miniconda3/envs/’: 그런 파일이나 디렉터리가 없습니다

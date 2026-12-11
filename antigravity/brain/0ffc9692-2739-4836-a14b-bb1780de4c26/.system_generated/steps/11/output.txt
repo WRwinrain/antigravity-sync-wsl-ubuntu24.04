@@ -1,0 +1,53 @@
+Created At: 2026-11-25T16:50:47+09:00
+Completed At: 2026-11-25T16:50:50+09:00
+Command exited with code 0.
+
+Command output:
+합계 240
+drwxr-xr-x  3 winrain winrain  4096 11월 25 16:10 .
+drwxr-xr-x 14 winrain winrain  4096 11월 25 16:34 ..
+-rw-r--r--  1 winrain winrain  2212 11월 24 14:51 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 11월 25 16:11 __pycache__
+-rw-r--r--  1 winrain winrain 32552 11월 24 15:23 analysis.py
+-rw-r--r--  1 winrain winrain 21715 11월 24 14:50 base.py
+-rw-r--r--  1 winrain winrain 18590 11월 24 14:52 depth_anything.py
+-rw-r--r--  1 winrain winrain 14326 11월 12 13:57 dist.py
+-rw-r--r--  1 winrain winrain 12683 11월 24 11:20 io.py
+-rw-r--r--  1 winrain winrain 11010 11월 24 14:53 metadepth.py
+-rw-r--r--  1 winrain winrain  5633 11월 24 14:52 metric3d.py
+-rw-r--r--  1 winrain winrain 37241 11월 24 14:53 nddepth.py
+-rw-r--r--  1 winrain winrain 20513 11월 24 14:53 patchrefinerv2.py
+-rw-r--r--  1 winrain winrain  4290 11월 24 14:51 unidepth.py
+-rw-r--r--  1 winrain winrain  7289 11월 24 14:54 util.py
+-rw-r--r--  1 winrain winrain 12140 11월 13 15:10 visualize.py
+-rw-r--r--  1 winrain winrain  3200 11월 24 14:52 zoedepth.py
+3.main_zoedepth.py:1:from MDV.zoedepth import ZoeDepthEstimator
+3.main_zoedepth.py:17:# ZoeDepth는 카메라 내부 파라미터(K) 자체 추정 기능이 없으므로 거리 계산 시
+3.main_zoedepth.py:20:    { "name": "ZoeDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_NK", "est_K": False, "est_pts": False },
+3.main_zoedepth.py:21:    { "name": "ZoeDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_N", "est_K": False, "est_pts": False },
+3.main_zoedepth.py:22:    { "name": "ZoeDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_K", "est_K": False, "est_pts": False },
+MDV/patchrefinerv2.py:228:    for name in ("estimator", "zoedepth.models", "midas"):
+MDV/__init__.py:4:# depth_algo/ 하위의 원본 알고리즘 패키지(unidepth, zoedepth, depth_anything_3, metadepth 등)를
+MDV/zoedepth.py:9:from zoedepth.models.builder import build_model
+MDV/zoedepth.py:10:from zoedepth.utils.config import get_config
+MDV/zoedepth.py:13:class ZoeDepthEstimator(BaseEstimator):
+MDV/zoedepth.py:14:  """ZoeDepth (ZoeD_NK, ZoeD_N, ZoeD_K) 단안 깊이 추정 모델 래퍼 클래스
+MDV/zoedepth.py:25:  # ZoeDepth 공식 모델 설정 카탈로그
+MDV/zoedepth.py:27:      {"name": "ZoeD_NK", "model_type": "zoedepth_nk"},  # 실내·실외 통합 (기본)
+MDV/zoedepth.py:28:      {"name": "ZoeD_N", "model_type": "zoedepth"},  # NYUv2 실내 특화
+MDV/zoedepth.py:29:      {"name": "ZoeD_K", "model_type": "zoedepth_k"},  # KITTI 실외 특화
+MDV/zoedepth.py:37:    """ZoeDepth 내부 추론 해상도(기본 384x512)를 반환합니다."""
+MDV/zoedepth.py:43:    """ZoeDepth 빌더를 통해 사전학습 가중치를 로드하고 디바이스에 배치합니다."""
+MDV/zoedepth.py:53:          f"ZoeDepth 모델 빌드 실패 [Model: {self.model_name}]: {e}"
+MDV/zoedepth.py:59:    """ZoeDepth 추론을 수행하고 표준화된 AlgorithmOutput 객체로 반환합니다.
+MDV/zoedepth.py:63:        intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택사항, ZoeDepth는 내부 미사용)
+MDV/zoedepth.py:73:    # 2. 추론 수행 (ZoeDepth infer_pil은 미터(m) 단위의 float32 (H, W) 배열 반환)
+MDV/zoedepth.py:79:          f"ZoeDepth 추론(infer_pil) 중 오류가 발생했습니다: {e}"
+excute_all.py:61:        "name": "ZoeDepth",
+excute_all.py:62:        "conda_env": "zoedepth",
+excute_all.py:63:        "env_aliases": ["zoedepth", "zoe", "3.zoedepth", "3_zoedepth", "zeodepth", "3.zeodepth", "3_zeodepth"],
+excute_all.py:65:            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_NK", "est_K": False, "est_pts": False},
+excute_all.py:66:            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_N",  "est_K": False, "est_pts": False},
+excute_all.py:67:            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_K",  "est_K": False, "est_pts": False},
+export_chart_datasets.py:13:  [1] UniDepthV2, [2] Metric3D_V2, [3] ZoeDepth, [4] DepthAnything(V2 & V3),
+export_chart_datasets.py:67:    "ZoeDepth_ZoeD_K",

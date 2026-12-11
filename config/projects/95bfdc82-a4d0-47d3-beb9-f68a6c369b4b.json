@@ -1,0 +1,16 @@
+{
+  "id": "95bfdc82-a4d0-47d3-beb9-f68a6c369b4b",
+  "name": "ns-3.47",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/winrain/projects/ns-3.47"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

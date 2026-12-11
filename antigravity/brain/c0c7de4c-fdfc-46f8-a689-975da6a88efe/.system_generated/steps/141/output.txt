@@ -1,0 +1,21 @@
+Created At: 2026-12-07T14:43:12+09:00
+Completed At: 2026-12-07T14:43:13+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/compare_scenarios.py:40:    "Greedy-Slot (Heuristic)": {"short_label": "Greedy-Slot", "color": "#9575cd"},
+/home/winrain/projects/mynetsim/compare_scenarios.py:43:    "Vanilla D3QN": {"short_label": "Vanilla D3QN", "color": "#ffa726"},
+/home/winrain/projects/mynetsim/compare_scenarios.py:44:    "GCL-D3QN (Proposed)": {"short_label": "GCL-D3QN", "color": "#d32f2f"},
+/home/winrain/projects/mynetsim/compare_scenarios.py:236:        if m_name in ("GCL-D3QN (Proposed)", "D3QN-MPCOS (Proposed)"):
+/home/winrain/projects/mynetsim/compare_scenarios.py:304:        is_prop = "Proposed" in method or method.startswith("GCL-D3QN")
+/home/winrain/projects/mynetsim/compare_scenarios.py:415:        is_prop = "Proposed" in method or method.startswith("GCL-D3QN")
+/home/winrain/projects/mynetsim/compare_scenarios.py:524:        (m for m in methods if "Proposed" in m or m.startswith("GCL-D3QN")), methods[-1]
+/home/winrain/projects/mynetsim/compare_scenarios.py:538:        label="GCL-D3QN EEE Power Saving (%)",
+/home/winrain/projects/mynetsim/compare_scenarios.py:602:                    "GCL-D3QN (Proposed)",
+/home/winrain/projects/mynetsim/compare_scenarios.py:617:            "(f) GCL-D3QN Multi-Scenario Convergence & Adaptability",
+/home/winrain/projects/mynetsim/compare_scenarios.py:795:        "Cross-Scenario Algorithm Performance & Multi-Environment Adaptability Analysis (GCL-D3QN vs. Baselines)",
+/home/winrain/projects/mynetsim/utils/visualizer.py:30:        "GCL-D3QN (Proposed)": ("#d32f2f", 2.4, "-"),
+/home/winrain/projects/mynetsim/utils/visualizer.py:31:        "Vanilla D3QN": ("#fb8c00", 2.0, "--"),
+/home/winrain/projects/mynetsim/utils/visualizer.py:75:                label=f"GCL-D3QN Moving Avg ({window} eps)",
+/home/winrain/projects/mynetsim/utils/visualizer.py:78:    ax.set_title("(a) DRL Reward Convergence (GCL-D3QN vs. Baselines)", fontsize=11, fontweight="bold")
+/home/winrain/projects/mynetsim/utils/visualizer.py:404:        "Comprehensive Benchmark Dashboard: TSN (IEEE 802.1Qbv TAS/GCL) & Edge Computing Co-Optimization (GCL-D3QN)",

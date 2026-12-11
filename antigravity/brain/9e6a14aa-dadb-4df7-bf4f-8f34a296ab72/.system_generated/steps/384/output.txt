@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+MOD docx: MISSING (No module named 'docx')
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-4foqxtwe because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+MOD matplotlib: OK
+MOD PIL: OK
+MOD numpy: OK
+BIN libreoffice: None
+BIN soffice: None
+BIN pdftoppm: /usr/bin/pdftoppm
+BIN fc-list: /usr/bin/fc-list
+KO FONTS: []
+v12-1 FILLS: ['1B365D', 'F8FAFC', 'FFFFFF']
+v12-1 TEXT COLORS: ['1B365D', '1E293B', '1E4073', '202B38', '2563EB', '2C5282', '3568B5', '475569', 'DCE6F2', 'FFFFFF']
+v12-1 EASTASIA FONTS: ['en-US', 'ko-KR', '굴림', '맑은 고딕']
+v12-1 pgSz: ['<w:pgSz w:w="11906" w:h="16838"/>']
+v12-1 pgMar: ['<w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="720" w:footer="720" w:gutter="0"/>']

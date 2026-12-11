@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Local-Only                   | Overall: 51.66% | T1:  0.00% | T2: 96.85% | T3:  0.00%
+Decoupled                    | Overall:  0.75% | T1:  0.00% | T2:  1.41% | T3:  0.00%
+Static Slicing               | Overall: 45.26% | T1: 78.86% | T2: 55.29% | T3:  0.00%
+Optimal Joint (D3QN Target)  | Overall:  0.00% | T1:  0.00% | T2:  0.00% | T3:  0.00%

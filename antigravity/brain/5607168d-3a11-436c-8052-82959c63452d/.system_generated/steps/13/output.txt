@@ -1,0 +1,100 @@
+Created At: 2026-12-09T11:46:46+09:00
+Completed At: 2026-12-09T11:46:46+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision:
+합계 388
+drwxr-xr-x 17 winrain winrain   4096 12월  9 11:43  .
+dr-xr-xr-x  3 winrain winrain     60 12월  9 11:47  ..
+drwxr-xr-x  8 winrain winrain   4096 12월  3 18:55  .git
+-rw-r--r--  1 winrain winrain    606 12월  1 13:43  .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37  .vscode
+drwxr-xr-x  6 winrain winrain   4096 12월  3 16:50  MDV
+-rw-r--r--  1 winrain winrain  11415 12월  3 18:03  README.md
+drwxrwxrwx  2 winrain winrain   4096 12월  3 17:55  __pycache__
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45  checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43  checkpoint
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41  dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17  depth_algo
+-rw-r--r--  1 winrain winrain  55138 12월  3 16:54  execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  3 17:55  export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34145 12월  3 18:53  module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  26605 12월  3 18:53  module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04  note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40  report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36  requires
+drwxrwxrwx  3 winrain winrain   4096 12월  2 13:21  scripts
+drwxr-xr-x  5 winrain winrain   4096 12월  4 14:29  test
+drwxr-xr-x  4 winrain winrain   4096 12월  4 15:01  test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38  test_result
+drwxr-xr-x  3 winrain winrain   4096 12월  2 11:04  venvs
+-rw-r--r--  1 winrain winrain  14661 12월  3 18:53  version.md
+-rw-r--r--  1 winrain winrain  61355 12월  9 11:42 '순천향대학교 연구 개발에 대한 문의사항 답변서_v2.docx'
+-rw-r--r--  1 winrain winrain     25 12월  9 11:43 '순천향대학교 연구 개발에 대한 문의사항 답변서_v2.docx:Zone.Identifier'
+
+/home/winrain/projects/MonoDistVision/MDV:
+합계 188
+drwxr-xr-x  6 winrain winrain  4096 12월  3 16:50 .
+drwxr-xr-x 17 winrain winrain  4096 12월  9 11:43 ..
+-rw-r--r--  1 winrain winrain  6512 12월  3 11:23 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 12월  3 17:28 __pycache__
+-rw-r--r--  1 winrain winrain 70109 12월  3 16:53 analysis.py
+drwxr-xr-x  3 winrain winrain  4096 12월  3 16:54 calibrators
+-rw-r--r--  1 winrain winrain 16345 12월  3 16:19 dist.py
+-rw-r--r--  1 winrain winrain 20988 11월 30 17:47 env.py
+drwxrwxrwx  3 winrain winrain  4096 12월  3 11:21 estimators
+-rw-r--r--  1 winrain winrain 21762 12월  3 16:48 io.py
+drwxr-xr-x  4 winrain winrain  4096 12월  3 14:40 sensors
+-rw-r--r--  1 winrain winrain  7289 11월 24 14:54 util.py
+-rw-r--r--  1 winrain winrain 12140 11월 13 15:10 visualize.py
+
+/home/winrain/projects/MonoDistVision/MDV/calibrators:
+합계 44
+drwxr-xr-x 3 winrain winrain  4096 12월  3 16:54 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain   755 12월  3 16:50 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 16:54 __pycache__
+-rw-r--r-- 1 winrain winrain  3576 12월  3 16:50 base.py
+-rw-r--r-- 1 winrain winrain  2968 12월  3 16:50 inverse.py
+-rw-r--r-- 1 winrain winrain 13785 12월  3 16:50 linear.py
+-rw-r--r-- 1 winrain winrain  1435 12월  3 16:50 registry.py
+
+/home/winrain/projects/MonoDistVision/report_chart_data/csv:
+합계 5300
+drwxr-xr-x 2 winrain winrain    4096 11월 25 10:48 .
+drwxr-xr-x 3 winrain winrain    4096 12월  1 11:40 ..
+-rw-r--r-- 1 winrain winrain     621 11월 25 23:08 chart1_algorithm_all_backbones_aggregated.csv
+-rw-r--r-- 1 winrain winrain     873 11월 25 23:08 chart1_algorithm_detail_range_performance.csv
+-rw-r--r-- 1 winrain winrain     672 11월 18 17:25 chart1_algorithm_overall_error.csv
+-rw-r--r-- 1 winrain winrain     910 11월 25 23:08 chart1_algorithm_range_performance.csv
+-rw-r--r-- 1 winrain winrain    3066 11월 25 23:08 chart2_all_backbones_range_summary.csv
+-rw-r--r-- 1 winrain winrain    1255 11월 18 17:25 chart2_backbone_model_comparison.csv
+-rw-r--r-- 1 winrain winrain     933 11월 25 23:08 chart2_best_backbone_by_distance.csv
+-rw-r--r-- 1 winrain winrain     917 11월 25 23:08 chart2_best_backbone_by_distance_std.csv
+-rw-r--r-- 1 winrain winrain    3664 11월 25 23:08 chart3_deviation_group_members.csv
+-rw-r--r-- 1 winrain winrain     549 11월 18 17:25 chart3_distance_by_algorithm.csv
+-rw-r--r-- 1 winrain winrain     538 11월 18 17:25 chart3_distance_by_algorithm_std.csv
+-rw-r--r-- 1 winrain winrain    1424 11월 25 23:08 chart3_distance_overall_and_groups.csv
+-rw-r--r-- 1 winrain winrain    3519 11월 25 23:08 chart4_all_models_by_distance_matrix.csv
+-rw-r--r-- 1 winrain winrain    1616 11월 18 17:25 chart4_angle_accuracy_1d.csv
+-rw-r--r-- 1 winrain winrain     911 11월 18 17:25 chart4_angle_pitch_1d.csv
+-rw-r--r-- 1 winrain winrain    1007 11월 18 17:25 chart4_angle_yaw_1d.csv
+-rw-r--r-- 1 winrain winrain    1877 11월 25 23:08 chart4_best_model_per_distance.csv
+-rw-r--r-- 1 winrain winrain    5219 11월 25 23:08 chart5_angle_pitch_yaw_heatmap.csv
+-rw-r--r-- 1 winrain winrain    1607 11월 18 17:25 chart5_angle_pitch_yaw_matrix.csv
+-rw-r--r-- 1 winrain winrain     236 11월 25 23:08 chart6_track_abcd_comparison.csv
+-rw-r--r-- 1 winrain winrain     233 11월 25 23:08 chart6_track_abcd_short_range.csv
+-rw-r--r-- 1 winrain winrain    1214 11월 25 23:08 chart6_track_abcd_unidepth_da3_detail.csv
+-rw-r--r-- 1 winrain winrain     244 11월 25 23:08 chart6_track_abcd_very_short_range.csv
+-rw-r--r-- 1 winrain winrain    2497 11월 24 20:53 chart7_inference_time_all_tracks.csv
+-rw-r--r-- 1 winrain winrain    2574 11월 24 20:53 chart7_inference_time_and_tradeoff.csv
+-rw-r--r-- 1 winrain winrain     977 11월 25 23:08 chart7_single_vs_multi_by_distance.csv
+-rw-r--r-- 1 winrain winrain     878 11월 25 23:08 chart7_single_vs_multi_object.csv
+-rw-r--r-- 1 winrain winrain 5275901 11월 18 17:25 chart8_gt_vs_estimated_scatter.csv
+-rw-r--r-- 1 winrain winrain    2640 11월 25 23:08 chart8_inference_time_all_tracks.csv
+-rw-r--r-- 1 winrain winrain    2777 11월 25 23:08 chart8_inference_time_and_tradeoff.csv
+-rw-r--r-- 1 winrain winrain     987 11월 24 20:53 chart8_single_vs_multi_by_distance.csv
+-rw-r--r-- 1 winrain winrain     893 11월 24 20:53 chart8_single_vs_multi_object.csv
+-rw-r--r-- 1 winrain winrain    3577 11월 25 23:08 chart9_vram_all_tracks.csv
+-rw-r--r-- 1 winrain winrain    2888 11월 25 23:08 chart9_vram_comparison.csv

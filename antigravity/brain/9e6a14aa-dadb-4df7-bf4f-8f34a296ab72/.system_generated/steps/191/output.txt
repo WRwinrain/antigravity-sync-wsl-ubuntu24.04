@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+Models in NEW (11/25) but NOT in OLD (11/24):
+  EXCLUDE: NDDepth NDDepth_K Orin FPS: 0.78
+  EXCLUDE: PatchRefinerV2 patchrefinerv2_u4k Orin FPS: 0.22
+
+=== MATCHED MODELS (IN OLD ERROR-RATE SET): AGX Orin vs PC FPS ===
+Algorithm        | Backbone                     | Track   | Orin FPS |  Orin ms |  PC FPS |  SR MAPE |  Overall
+--------------------------------------------------------------------------------------------------------------
+UniDepthV2       | unidepth-v2-vits14           | Track C |     5.98 |   167.22 |    6.55 |   55.75% |  113.91%
+Metric3D_V2      | metric3d_vit_small           | Track A |     4.79 |   208.97 |    7.39 |   43.23% |  118.69%
+Metric3D_V2      | metric3d_convnext_large      | Track A |     4.03 |   247.95 |    7.31 | 5300.89% | 7489.02%
+UniDepthV2       | unidepth-v2-vitb14           | Track C |     4.01 |   249.54 |    6.17 |   34.32% |   83.84%
+UniDepthV2       | unidepth-v2-vitl14           | Track C |     2.56 |   390.06 |    2.86 |   29.45% |   67.24%
+DepthAnythingV2  | dav2-metric-outdoor-small    | Track A |     2.47 |   405.56 |    3.07 |  243.39% |  581.61%
+DepthAnythingV2  | dav2-metric-indoor-small     | Track A |     2.45 |   407.96 |     2.9 |    34.6% |   86.61%
+DepthAnythingV3  | da3metric-large              | Track A |      2.1 |   476.75 |    2.28 |   55.15% |   94.02%
+DepthAnythingV2  | dav2-metric-outdoor-base     | Track A |     1.98 |   505.05 |    2.65 |  369.08% |  686.81%
+DepthAnythingV2  | dav2-metric-indoor-base      | Track A |     1.97 |   508.53 |    2.61 |   46.33% |   98.33%
+MetaDepth        | hyden_mogev2_metric_point    | Track D |     1.71 |   584.26 |    2.54 |   45.96% |   90.05%
+DepthAnythingV2  | dav2-metric-indoor-large     | Track A |     1.17 |   858.19 |    1.62 |   47.03% |   86.73%
+DepthAnythingV2  | dav2-metric-outdoor-large    | Track A |     1.15 |   866.79 |    1.64 |  459.48% |  836.09%
+Metric3D_V2      | metric3d_vit_large           | Track A |     1.14 |   875.57 |    1.79 |   41.92% |   55.48%
+ZoeDepth         | ZoeD_N                       | Track A |     1.07 |    931.9 |    1.49 |   95.55% |  175.87%
+NDDepth          | NDDepth_N                    | Track A |     1.04 |   957.49 |    1.69 |   26.35% |   80.05%
+ZoeDepth         | ZoeD_NK                      | Track A |     0.99 |  1014.75 |    1.76 |   49.33% |   63.29%
+Metric3D_V2      | metric3d_vit_giant2          | Track A |     0.43 |  2324.12 |    0.71 |  385.32% |  809.74%
+PatchRefinerV2   | patchrefinerv2_cityscapes    | Track A |     0.21 |  4805.35 |    0.29 |   334.1% |  633.03%
+DepthAnythingV3  | da3nested-giant-large        | Track A |     0.15 |  6457.06 |    0.23 |   31.43% |   41.34%

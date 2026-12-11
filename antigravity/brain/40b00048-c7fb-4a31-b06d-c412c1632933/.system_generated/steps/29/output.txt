@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+=== README.md ===
+9: - 공용 거리 센서 정합 코어(`MDV/sensors/`: `VL53L1X` 1D ToF, `VL53L5CX` 8×8 Zone ToF) 및 센서 기반 단안 깊이 보정 전략(`MDV/calibrators/`: `scale`, `affine`, `ransac_local_scale/affine`, `inv_affine`)
+21: | 1 | **UniDepth V2** | `scripts/1.run_unidepth.py` | 자동 다운로드 (HF) | O | O | `requires/1.requirements_unidepth.txt` |
+22: | 2 | **Metric3D V2** | `scripts/2.run_metric3d.py` | 자동 다운로드 (Torch Hub) | X (GT $K$ 필수) | X | `requires/2.requirements_metric3dv2.txt` |
+23: | 3 | **ZoeDepth** | `scripts/3.run_zoedepth.py` | 자동 다운로드 (Torch Hub) | X (GT $K$ 필수) | X | `requires/3.requirements_zoedepth.txt` |
+24: | 4 | **Depth Anything (V2/V3)** | `scripts/4.run_depth_anything.py` | 자동 다운로드 (HF) | V3 일부 지원 | X | `requires/4.requirements_depthanything.txt` |
+25: | 5 | **NDDepth** | `scripts/5.run_nddepth.py` | 수동 배치 ([안내](checkpoint/nddepth/README.md)) | X (GT $K$ 필수) | X | `requires/5.requirements_nddepth.txt` |
+26: | 6 | **PatchRefinerV2** | `scripts/6.run_patchrefinerv2.py` | 수동 배치 ([안내](checkpoint/patchrefinerv2/README.md)) | X (GT $K$ 필수) | X | `requires/6_requirements_patchrefinerv2.txt` |
+27: | 7 | **MetaDepth** | `scripts/7.run_metadepth.py` | 수동 배치 ([안내](checkpoint/metadepth/README.md)) | O | O | `requires/7.requirements_metadepth.txt` |
+53: │   │   ├── presets.json        # 센서 데이터시트 프리셋 (VL53L1X, VL53L5CX)
+=== module_guide_algorithm.md ===
+=== module_guide_sensor.md ===
+57: - 보정 수식 / 핵심 아이디어: {예: 타깃 근접 가중치 기반 Huber 회귀}

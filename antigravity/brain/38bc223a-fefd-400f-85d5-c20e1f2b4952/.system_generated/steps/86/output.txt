@@ -1,0 +1,8 @@
+Created At: 2026-11-26T09:54:58+09:00
+Completed At: 2026-11-26T09:55:00+09:00
+Command exited with code 0.
+
+Command output:
+grep: MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+Syntax OK

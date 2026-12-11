@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+WARN [밀한 3D]: 1
+OK [주요 약어 및 용어 정리]: True
+OK [지표 차이 및 참고 비교 안내]: True
+OK [비전공자를 위한 수식 쉬운 이해]: True
+OK [비전공자를 위한 보정 수식 쉬운 이해]: True
+OK [외부 파라미터(Extrinsics)란]: True
+OK [수행 일정 별도 기입 예정]: True
+OK [500×500~600×500급]: True
+OK [연구진 종합 의견 (연구 수행 배경·과정 및 향후 확장 의견)]: True
+Last 4 body elements:
+  <tbl> 개발 방향 구분실현 가능성예상 성능 및 한계점추가 개발 기간 및 필요사항① SW 단독 거리 추정 (종료)낮음 (단독 5% 어려
+  <p> 
+  <tbl> ■ 연구진 종합 의견 (연구 수행 배경·과정 및 향후 확장 의견)• 1. 연구 수행 기준 및 배경: [작성 가이드] 초기 단일
+  <p> 

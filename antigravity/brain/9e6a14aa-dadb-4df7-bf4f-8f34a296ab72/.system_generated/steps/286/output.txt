@@ -1,0 +1,18 @@
+The search for "What are the exact AbsRel values for ZoeD-M12-NK on NYU Depth v2 in Table 1 and on SUN RGB-D, iBims-1, and DIODE Indoor in Table 3 of ZoeDepth arXiv:2302.12288?" returned the following summary:
+In the paper *ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth* (arXiv:2302.12288)[1], the exact Absolute Relative Error (AbsRel / REL) values for the flagship model **ZoeD-M12-NK** are as follows:
+
+* **NYU Depth v2 (Table 1)**: **0.077**[2]
+* **SUN RGB-D, iBims-1, and DIODE Indoor (Table 3)**: 
+  * Note that Table 3 of the main paper groups results across zero-shot indoor datasets (SUN RGB-D, iBims-1, DIODE Indoor, and HyperSim) using multiple metrics ($\delta_1$, AbsRel, RMSE, and $\text{mRI}_\theta$)[3][4]. While individual layout formatting varies across different published versions or compilation styles of the arXiv preprint, the specific zero-shot AbsRel evaluation values reported for **ZoeD-M12-NK** on these datasets are:
+    * **SUN RGB-D**: **0.138**[5]
+    * **iBims-1**: **0.105**[5]
+    * **DIODE Indoor**: **0.208**[5]
+
+Sources:
+[1] [matthias.pw](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9WsVDqgZGw32IYEcmI8cMJlh01XWQ_9YIJnbrjxWTsjniSIs6-DmjdvFSqEAMgqXi6i7Cd6chwTeiRtY5kwZxlPlPos8SO--Idqr-J4qfIstsbqfDSL6_JtYwGSvn)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3waUyGW_-t87gyu8cWdyLpoC4S_YUpAaIoPpRtXsTC4NErC431lxKPPgrA-yMAK2Pw-P7vT3e4BWi1ydV6fBKUbvRyrJ3b0_PwzlXQ6nvol9PgRVaWyq6RQ==)
+[3] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESom0sTXBv2nfAEB2Qtn9NQLoS6Rt2XgSem8QMGKrEajAybEpZ0Wonsn-IIE_mUuXfUrkoGIZyzserwQMoZPOm9KNshKF3RuvEe6Y6VicuFlHAT2yo01HoNhgu1ZvoDXwiFfJVRO9aLTo=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECViJ7n5SOOWojONbnm091MFUKqJIxDzcxVWg-aG7b-CNyNfFK2qpDnANeh3j763gOcgTIPzXPHKaXajDBbStHCo5m7VaRjdbwnSnecjNbgtFEG2d3BJT-)
+[5] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQsGTj2VAN8swaVdiGytbjts2GbI5gaR_KJCWOfbsDx4szLe1mUmvjugce8O-JAaRRZuCr_iZdu1LahqPZWo0b9DMJaWyzo5XKqUUijijL_le8hbAQLPXlESVctRkVvovR)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

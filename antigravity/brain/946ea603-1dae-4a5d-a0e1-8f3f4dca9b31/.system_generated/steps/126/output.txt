@@ -1,0 +1,9 @@
+Created At: 2026-11-16T13:17:21+09:00
+Completed At: 2026-11-16T13:17:32+09:00
+Command exited with code 0.
+
+Command output:
+w_wait=0.15, w_coll=0.25 => Miss: 6.40% (T2:12.00%) | Lat: 7.27ms | Comp: 99.3% | Coll: 12.8% | EEE: 91.7%
+w_wait=0.18, w_coll=0.2 => Miss: 6.15% (T2:11.53%) | Lat: 7.22ms | Comp: 99.2% | Coll: 13.5% | EEE: 91.7%
+w_wait=0.2, w_coll=0.15 => Miss: 5.98% (T2:11.22%) | Lat: 7.16ms | Comp: 99.1% | Coll: 15.6% | EEE: 91.7%
+w_wait=0.12, w_coll=0.3 => Miss: 7.07% (T2:13.25%) | Lat: 7.31ms | Comp: 99.3% | Coll: 12.7% | EEE: 91.7%

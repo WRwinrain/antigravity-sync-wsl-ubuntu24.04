@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+test_dataset/test/:
+합계 16
+drwxr-xr-x 3 winrain winrain 4096 11월 11 13:25 .
+drwxr-xr-x 7 winrain winrain 4096 11월 11 13:25 ..
+drwxr-xr-x 2 winrain winrain 4096 11월 11 13:29 calibration
+-rw-r--r-- 1 winrain winrain  747 11월 11 13:29 test.json
+
+test_dataset/test/calibration/:
+합계 146956
+drwxr-xr-x 2 winrain winrain     4096 11월 11 13:29  .
+drwxr-xr-x 3 winrain winrain     4096 11월 11 13:25  ..
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '001. Image_20261111130624547.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '002. Image_20261111130757671.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '003. Image_20261111130853678.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '004. Image_20261111131043106.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '005. Image_20261111131204036.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '006. Image_20261111131536532.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '007. Image_20261111131700207.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '008. Image_20261111131844510.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '009. Image_20261111131954051.bmp'
+-rw-r--r-- 1 winrain winrain 15040566 11월 11 13:29 '010. Image_20261111132218076.bmp'
+-rw-r--r-- 1 winrain winrain       91 11월 11 13:26  calib_config.json
+-rw-r--r-- 1 winrain winrain    15384 11월 11 13:29  calib_corners_cache.json
+-rw-r--r-- 1 winrain winrain     4146 11월 11 13:29  calib_result.json

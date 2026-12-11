@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Pillow version: 10.2.0
+Tags in ExifTags: FocalLengthIn35mmFilm FocalLength
+Base getexif tags: ['Software']
+Sub IFD tags: ['FocalLengthIn35mmFilm', 'FocalLength']

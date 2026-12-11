@@ -1,0 +1,10 @@
+Created At: 2026-11-24T19:40:07+09:00
+Completed At: 2026-11-24T19:40:09+09:00
+Command exited with code 0.
+
+Command output:
+합계 64
+drwxr-xr-x  3 winrain winrain  4096 11월 17 15:20 .
+drwxr-xr-x 13 winrain winrain  4096 11월 24 17:12 ..
+-rw-r--r--  1 winrain winrain 52794 11월 24 19:37 benchmark_chart_datasets.xlsx
+drwxr-xr-x  2 winrain winrain  4096 11월 19 12:33 csv

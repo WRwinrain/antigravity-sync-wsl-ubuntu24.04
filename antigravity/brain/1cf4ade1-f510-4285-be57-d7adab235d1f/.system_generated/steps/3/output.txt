@@ -1,0 +1,83 @@
+Created At: 2026-12-03T17:57:53+09:00
+Completed At: 2026-12-03T17:57:55+09:00
+Command exited with code 0.
+
+Command output:
+현재 브랜치 main
+브랜치가 'origin/main'에 맞게 업데이트된 상태입니다.
+
+커밋하도록 정하지 않은 변경 사항:
+  (무엇을 커밋할지 바꾸려면 "git add/rm <파일>..."을 사용하십시오)
+  (작업 디렉토리의 변경을 무시하려면 "git restore <file>..."을 사용하시오)
+	수정함:        MDV/__init__.py
+	수정함:        MDV/analysis.py
+	삭제함:        MDV/base.py
+	삭제함:        MDV/depth_anything.py
+	수정함:        MDV/dist.py
+	수정함:        MDV/io.py
+	삭제함:        MDV/metadepth.py
+	삭제함:        MDV/metric3d.py
+	삭제함:        MDV/nddepth.py
+	삭제함:        MDV/patchrefinerv2.py
+	삭제함:        MDV/unidepth.py
+	삭제함:        MDV/zoedepth.py
+	수정함:        README.md
+	삭제함:        angle_mapping.json
+	수정함:        dataset_manager/app.py
+	수정함:        dataset_manager/routers/calibration.py
+	수정함:        dataset_manager/routers/images.py
+	수정함:        dataset_manager/routers/scenarios.py
+	수정함:        dataset_manager/schemas/models.py
+	수정함:        dataset_manager/services/calibration_service.py
+	수정함:        dataset_manager/static/index.html
+	수정함:        dataset_manager/static/js/calibration.js
+	수정함:        dataset_manager/static/js/canvas.js
+	수정함:        dataset_manager/static/js/explorer.js
+	수정함:        dataset_manager/static/js/i18n.js
+	수정함:        dataset_manager/static/js/main.js
+	수정함:        dataset_manager/static/js/measurements.js
+	수정함:        dataset_manager/static/js/state.js
+	수정함:        execute_all.py
+	수정함:        export_chart_datasets.py
+	삭제함:        generate_angle_mapping.py
+	수정함:        module_guide.md
+	수정함:        scripts/1.run_unidepth.py
+	수정함:        scripts/2.run_metric3d.py
+	수정함:        scripts/3.run_zoedepth.py
+	수정함:        scripts/4.run_depth_anything.py
+	수정함:        scripts/5.run_nddepth.py
+	수정함:        scripts/6.run_patchrefinerv2.py
+	수정함:        scripts/7.run_metadepth.py
+	삭제함:        test/test_input/extrinsics.txt
+	삭제함:        test/test_input/sample_01.bmp
+	삭제함:        test/test_input/sample_01.json
+	삭제함:        test/test_input/sample_01_tof.txt
+	삭제함:        test/test_input/tof_intrinsics.txt
+	삭제함:        test/test_metric3d_depth_export.py
+	삭제함:        test/test_output/metric3d_depth/sample_01_metric3d_abs.npy
+	삭제함:        test/test_output/metric3d_depth/sample_01_metric3d_rel.npy
+	삭제함:        test/test_output/sample_01/alignment_overlay.png
+	삭제함:        test/test_output/sample_01/alignment_report.txt
+	삭제함:        test/test_output/sample_01/tof_heatmap_8x8.png
+	삭제함:        test/test_output/sample_01/zone_projection_map.csv
+	삭제함:        test/test_tof_8x8_alignment.py
+	삭제함:        test/test_tof_intrinsics_gen.py
+	수정함:        version.md
+
+추적하지 않는 파일:
+  (커밋할 사항에 포함하려면 "git add <파일>..."을 사용하십시오)
+	MDV/calibrators/
+	MDV/estimators/
+	MDV/sensors/
+	dataset_manager/routers/sensor_calibration.py
+	dataset_manager/services/sensor_service.py
+	dataset_manager/static/js/sensor_calibration.js
+	test/ToF_Sensor_Depth_Calibration_Report_EN.docx
+	test/ToF_Sensor_Depth_Calibration_Report_KO.docx
+	test/test_da3_sensor_distance.py
+	test/test_input/01_1DToF_sample/
+	test/test_input/02_8x8ToF_sample/
+	test/test_output/da3_sensor_distance/
+
+커밋할 변경 사항을 추가하지 않았습니다 ("git add" 및/또는 "git commit -a"를
+사용하십시오)

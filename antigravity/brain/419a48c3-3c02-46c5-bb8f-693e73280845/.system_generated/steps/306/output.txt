@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:202:function openNewScenarioModal() {

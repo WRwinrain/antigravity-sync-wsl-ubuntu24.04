@@ -1,0 +1,17 @@
+Created At: 2026-11-19T11:42:19+09:00
+Completed At: 2026-11-19T11:42:19+09:00
+Task: 033f0576-067f-4f46-a16c-4ec442c3fc2b/task-67
+Status: DONE
+Log: file:///home/winrain/.gemini/antigravity/brain/033f0576-067f-4f46-a16c-4ec442c3fc2b/.system_generated/tasks/task-67.log
+Log output:
+<truncated 25 lines>
+21.0 |  79.7 |  60.1 |  41.3 |  47.2 | 220.6 |  56.8 | 106.2
+UniDepthV2_unidepth-v2-vitl14_pts            | 415.1 | 162.4 | 121.3 |  74.5 |  40.7 |  32.8 |  21.2 |  23.1 | 154.7 |  29.4 |  67.2
+UniDepthV2_unidepth-v2-vits14                | 535.1 | 296.8 | 434.1 | 282.4 | 174.5 | 121.6 |  58.0 |  45.1 | 349.6 |  99.5 | 174.9
+UniDepthV2_unidepth-v2-vits14_K              | 507.2 | 279.2 | 388.1 | 262.7 | 153.1 |  98.6 |  41.4 |  28.1 | 325.1 |  79.9 | 153.8
+UniDepthV2_unidepth-v2-vits14_K_pts          | 511.0 | 281.6 | 391.5 | 265.0 | 154.9 |  99.8 |  42.4 |  28.9 | 327.9 |  81.0 | 155.5
+UniDepthV2_unidepth-v2-vits14_pts            | 358.2 | 160.0 | 304.7 | 226.4 | 114.6 |  63.4 |  26.8 |  21.3 | 248.6 |  55.8 | 113.9
+ZeoDepth_ZoeD_N                              | 477.0 | 247.2 | 255.8 | 191.8 |  55.8 |  21.0 |  23.4 |  24.6 | 259.4 |  30.2 |  99.3
+ZeoDepth_ZoeD_NK                             | 512.7 | 251.3 | 255.6 | 186.4 |  46.0 |  16.1 |  22.1 |  23.2 | 263.4 |  25.9 |  97.5
+
+Last progress: 6s ago

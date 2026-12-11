@@ -1,0 +1,107 @@
+Created At: 2026-12-02T12:56:41+09:00
+Completed At: 2026-12-02T12:56:43+09:00
+Command exited with code 0.
+
+Command output:
+합계 424
+drwxr-xr-x 17 winrain winrain   4096 12월  2 11:30 .
+dr-xr-xr-x  3 winrain winrain     60 12월  2 12:56 ..
+drwxr-xr-x  8 winrain winrain   4096 12월  1 13:58 .git
+-rw-r--r--  1 winrain winrain    606 12월  1 13:43 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+drwxr-xr-x  3 winrain winrain   4096 11월 30 17:47 MDV
+-rw-r--r--  1 winrain winrain   9181 12월  1 13:53 README.md
+drwxrwxrwx  2 winrain winrain   4096 12월  2 11:30 __pycache__
+-rw-r--r--  1 winrain winrain 139440 11월 18 10:43 angle_mapping.json
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17 depth_algo
+-rw-r--r--  1 winrain winrain  48514 11월 30 17:49 execute_all.py
+-rw-r--r--  1 winrain winrain 102799 11월 26 11:21 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain   5444 11월 18 10:44 generate_angle_mapping.py
+-rw-r--r--  1 winrain winrain  32486 12월  1 13:53 module_guide.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36 requires
+drwxrwxrwx  2 winrain winrain   4096 12월  1 13:53 scripts
+drwxr-xr-x  5 winrain winrain   4096 12월  2 11:34 test
+drwxr-xr-x 28 winrain winrain   4096 12월  1 11:38 test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 test_result
+drwxr-xr-x  3 winrain winrain   4096 12월  2 11:04 venvs
+-rw-r--r--  1 winrain winrain   7095 11월 30 17:50 version.md
+.
+./requires
+./requires/0.requirements_common.txt
+./requires/7.requirements_metadepth.txt
+./requires/3.requirements_zoedepth.txt
+./requires/1.requirements_unidepth.txt
+./requires/2.requirements_metric3dv2.txt
+./requires/6_requirements_patchrefinerv2.txt
+./requires/5.requirements_nddepth.txt
+./requires/4.requirements_depthanything.txt
+./module_guide.md
+./MDV
+./MDV/dist.py
+./MDV/patchrefinerv2.py
+./MDV/base.py
+./MDV/unidepth.py
+./MDV/io.py
+./MDV/metadepth.py
+./MDV/__init__.py
+./MDV/visualize.py
+./MDV/depth_anything.py
+./MDV/nddepth.py
+./MDV/util.py
+./MDV/metric3d.py
+./MDV/analysis.py
+./MDV/env.py
+./MDV/zoedepth.py
+./dataset_manager
+./dataset_manager/app.py
+./dataset_manager/requirements.txt
+./dataset_manager/routers
+./dataset_manager/schemas
+./dataset_manager/services
+./dataset_manager/static
+./angle_mapping.json
+./note.md
+./generate_angle_mapping.py
+./test
+./test/test_tof_8x8_alignment.py
+./test/test_tof_intrinsics_gen.py
+./test/test_input
+./test/test_output
+./test/test_metric3d_depth_export.py
+./venvs
+./venvs/base
+./depth_algo
+./depth_algo/patchrefinerv2
+./depth_algo/depth_anything_3
+./depth_algo/metadepth
+./depth_algo/zoedepth
+./depth_algo/nddepth
+./depth_algo/unidepth
+./execute_all.py
+./export_chart_datasets.py
+./scripts
+./scripts/6.run_patchrefinerv2.py
+./scripts/2.run_metric3d.py
+./scripts/3.run_zoedepth.py
+./scripts/4.run_depth_anything.py
+./scripts/5.run_nddepth.py
+./scripts/7.run_metadepth.py
+./scripts/1.run_unidepth.py
+./test_result
+./README.md
+./report_chart_data
+./report_chart_data/csv
+./report_chart_data/benchmark_chart_datasets.xlsx
+./checkpoint
+./checkpoint/patchrefinerv2
+./checkpoint/metadepth
+./checkpoint/nddepth
+./version.md
+./checkerboard
+./checkerboard/app.py
+./checkerboard/requirements.txt

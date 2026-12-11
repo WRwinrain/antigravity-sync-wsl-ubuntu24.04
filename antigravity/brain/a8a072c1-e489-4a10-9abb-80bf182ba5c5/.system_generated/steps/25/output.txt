@@ -1,0 +1,6 @@
+Created At: 2026-12-03T17:32:00+09:00
+Completed At: 2026-12-03T17:32:03+09:00
+Command exited with code 0.
+
+Command output:
+Updated: 520, Skipped: 0, Errors: 0

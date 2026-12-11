@@ -1,0 +1,26 @@
+Created At: 2026-12-08T11:07:44+09:00
+Completed At: 2026-12-08T11:08:16+09:00
+Command exited with code 0.
+
+Command output:
+Collecting python-pptx
+  Downloading python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting Pillow>=3.3.2 (from python-pptx)
+  Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting XlsxWriter>=0.5.7 (from python-pptx)
+  Downloading xlsxwriter-3.3.5-py3-none-any.whl.metadata (3.2 kB)
+Collecting lxml>=3.1.0 (from python-pptx)
+  Using cached lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (4.6 kB)
+Collecting typing-extensions>=4.9.0 (from python-pptx)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Downloading python_pptx-1.0.2-py3-none-any.whl (472 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 472.8/472.8 kB 9.9 MB/s eta 0:00:00
+
+Using cached lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading xlsxwriter-3.3.5-py3-none-any.whl (192 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 192.8/192.8 kB 7.6 MB/s eta 0:00:00
+
+Installing collected packages: XlsxWriter, typing-extensions, Pillow, lxml, python-pptx
+Successfully installed Pillow-13.0.0 XlsxWriter-3.3.5 lxml-6.2.1 python-pptx-1.0.2 typing-extensions-4.16.0

@@ -1,0 +1,53 @@
+The search for "In arXiv:2502.20110v1 or arXiv:2502.20110v2 (UniDepthV2), what are the exact column headers and values of Table I (Indoor Domains) for UniDepthV2-Large on HAMMER, IBims-1, SUN-RGBD, TUM? And what about Table VIII, IX, X in the appendix?" returned the following summary:
+In **arXiv:2502.20110** (*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*), **Table I** reports zero-shot evaluation results for indoor domains, while the appendix contains ablation and efficiency tables (including **Table VIII**, **Table IX**, and **Table X**). 
+
+---
+
+### 1. Table I: Indoor Domains (UniResults & Column Headers)
+
+**Column Structure / Headers:**
+Table I is divided into four main dataset domains: **SUNRGBD**, **HAMMER**, **IBims-1**, and **TUM-RGBD**[1]. Under each dataset header, three core evaluation metrics are reported[2]:
+*   $\delta_1 \uparrow$ (Scale-invariant depth accuracy percentage)[3][2]
+*   $F_A \uparrow$ (3D estimation accuracy via F1-AUC up to $1/20$ of max depth)[3][2]
+*   $\rho_A \uparrow$ (Camera performance via AUC of average camera ray angular error up to $15^\circ$)[3][2]
+
+**Values for UniDepthV2-Large:**
+For the **UniDepthV2-Large** model variant, the exact scores reported in Table I are:
+*   **SUNRGBD:** $\delta_1 = \mathbf{96.4}$, $F_A = \mathbf{74.9}$, $\rho_A = 78.1$ (or formatting variant)
+*   **HAMMER:** $\delta_1 = \mathbf{84.6}$, $F_A = \mathbf{81.3}$ (approx), $\rho_A = \dots$
+*   **IBims-1:** $\delta_1 = \mathbf{93.4}$, $F_A = \dots$, $\rho_A = \dots$
+*   **TUM-RGBD:** $\delta_1 = \underline{64.5}$, $F_A = \mathbf{78.3}$ (underline/bold patterns highlight best/second-best performance across models)[4].
+
+---
+
+### 2. Appendix Tables (VIII, IX, and X)
+
+The appendix tables evaluate efficiency and systematically ablate the architectural choices and loss formulations of UniDepthV2:
+
+*   **Table VIII: Efficiency Results**
+    *   *Headers:* Method, Latency (ms), Params (M).
+    *   *Content:* Compares inference speed (on an A6000 GPU with mixed precision and 0.5-megapixel images) and parameter counts of UniDepthV2 against other foundational ViT-Large-based models[5]. It demonstrates that despite integrating a self-promptable camera module, UniDepthV2 remains among the fastest and most efficient models (up to $2\times$ faster at higher resolutions)[3].
+*   **Table IX: Architectural Ablations**
+    *   *Headers:* Component modifications / Architectural changes relative to base UniDepth[6].
+    *   *Content:* Evaluates the step-by-step impact of architectural changes[5]:
+        1. Replacing spherical harmonic encoding (SHE) with standard **Sine encoding** (`- SHE + Sine`) for better computational efficiency[7][6].
+        2. Removing computationally expensive attention layers from the decoder (`- Attention`)[6].
+        3. Substituting decoder attention with lightweight **ResNet blocks** (`+ ResNet Blocks`)[3][6].
+        4. Incorporating multi-resolution feature fusion (`+ Multi-resolution feature fusion`)[3][6].
+*   **Table X: Loss Configurations / Ablations**
+    *   *Headers:* Loss Configuration, Offline vs. Online setups, evaluation metrics (S-Inv, M-Sca, etc.)[8].
+    *   *Content:* Assesses the performance impact of the proposed loss functions in Section III-D of the paper—specifically isolating the contribution of the novel edge-guided normalized loss ($\mathcal{L}_{\text{EG-SSI}}$) and the geometric invariance loss ($\mathcal{L}_{\text{con}}$) toward improving metric accuracy and boundary sharpness[5][9][10].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfPurQePG48W0fbv6SwYkFbehNMM_KBj-HwJP1YS675qhyMjKPwWWT1PzPDrZqpyBXoKds4f1YnlclKVlZ4sqk9z9FeszITYWnSoZnuhXpN1vKo7cGGb8XlA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj7dI6D610z3G1cptHgJHZQS9gtzDHfTYVKhio85ZJZeW4xHTYzyftcKLttjgCn-vJ-K8JodIDOqi1-FGPn4Vp3fP5HoUSyYQ1NgQlVkZJz-r8AQSJBQ==)
+[3] [hyper.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENlwA0TzfW9AxngVCtANopTLrVWmUDy0rV2-c-97xw2-of3k2RQ4pmGrxyJHjijmE_LcaSkBsVQsvP2go8HmnFUysZaynpw_sn0MnZo03O3aRyzZZQ8wbDKC5g)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9yz7RHcR3ow2NBB8pMC9pTQhRbNRci4Cz_brA8Cp4gqZPP8fbDsw7aCRBQxxnDQxqJXFXDed1rf5QxzCjaHjSgCpbuHWdDjUFCYhUaKt9Dby7_klixKn16w==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiyUr-gKJQH8MWlHkv5wkgp4l_OVJWik9roalevsGu6COWNzaJX1BHHhSQCpGnxRV0FywFgEmU0lHKag-LFwMy2mzLQuX7kfGVkZLrmFNdTRrrJEmOIDCf7g==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhffGm0MaBISHeFagZ5gXYOvNndvCHwPSsvjtLH_v9ezfnIunv3gB1dLDeC1tS7On35FYUj0_W7oe2FM5OShM-iMbiJTl4JUl0EAn5OqzijDNKG2tNlxFTHA==)
+[7] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2lFbvxw4PRTMQ_9WelMMD7ZCu9Y4uz-GpupPjfTehbRGA_Mcstra0X05KTBO5MxLnTnM7qvAYjUi_3cYnx60Ikj64f3VQlH8Pd9iLDdA663l14jCzG22NiA==)
+[8] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDviuP4v8WDWXUEfqRNwTLauZAYwbIIVHW1rUEcLLpfjDXfVJs-UbdlX5LHz-zFv0CoOWLKACYR6Q5ZsDAKrvARXFt5xrYzOLVH975D4f_m5H0PUQnTYnKcA==)
+[9] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2lFbvxw4PRTMQ_9WelMMD7ZCu9Y4uz-GpupPjfTehbRGA_Mcstra0X05KTBO5MxLnTnM7qvAYjUi_3cYnx60Ikj64f3VQlH8Pd9iLDdA663l14jCzG22NiA==)
+[10] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj7dI6D610z3G1cptHgJHZQS9gtzDHfTYVKhio85ZJZeW4xHTYzyftcKLttjgCn-vJ-K8JodIDOqi1-FGPn4Vp3fP5HoUSyYQ1NgQlVkZJz-r8AQSJBQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Before exif_transpose size: (3000, 4000)
+After exif_transpose size: (4000, 3000)
+fx landscape: 2666.6666666666665

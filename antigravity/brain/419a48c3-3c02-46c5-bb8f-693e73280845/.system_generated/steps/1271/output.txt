@@ -1,0 +1,21 @@
+Created At: 2026-12-03T11:48:49+09:00
+Completed At: 2026-12-03T11:48:51+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/measurements.js:296:                        <input type="number" step="0.1" value="${p1X}" placeholder="X"
+dataset_manager/static/js/measurements.js:302:                        <input type="number" step="0.1" value="${p1Y}" placeholder="Y"
+dataset_manager/static/js/measurements.js:319:                        <input type="number" step="0.1" value="${p2X}" placeholder="X"
+dataset_manager/static/js/measurements.js:325:                        <input type="number" step="0.1" value="${p2Y}" placeholder="Y"
+dataset_manager/static/js/measurements.js:344:                    <input type="number" step="0.1" id="gt_cm_${idx}" value="${m.ground_truth_cm ?? ''}" 
+dataset_manager/static/js/measurements.js:383:        target[coordIdx] = Math.round(num * 100) / 100;
+dataset_manager/static/js/measurements.js:423:function nudgeSelectedMeasurementPoint(dx, dy) {
+dataset_manager/static/js/measurements.js:448:    const newX = Math.max(0, Math.min(maxW, Math.round((m[pointKey][0] + dx) * 10) / 10));
+dataset_manager/static/js/measurements.js:449:    const newY = Math.max(0, Math.min(maxH, Math.round((m[pointKey][1] + dy) * 10) / 10));
+MDV/dist.py:35:    x, y = int(round(pt[0])), int(round(pt[1]))
+MDV/dist.py:63:            nearest_idx = int(np.argmin(dist_sq))
+MDV/dist.py:100:            nearest_idx = int(np.argmin(dist_sq))
+MDV/dist.py:165:    x1, y1 = int(round(pt1[0])), int(round(pt1[1]))
+MDV/dist.py:166:    x2, y2 = int(round(pt2[0])), int(round(pt2[1]))
+MDV/dist.py:251:    x1, y1 = int(round(pt1[0])), int(round(pt1[1]))
+MDV/dist.py:252:    x2, y2 = int(round(pt2[0])), int(round(pt2[1]))

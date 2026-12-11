@@ -1,0 +1,45 @@
+Created At: 2026-11-24T15:27:33+09:00
+Completed At: 2026-11-24T15:27:34+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/checkpoint/metadepth:
+hyden_da2_reldepth_vitl_fp32_f809396504.pth
+hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+
+/home/winrain/projects/MonoDistVision/checkpoint/nddepth:
+kittieigen.pth
+kittiofficial_L.pth
+nyu.pth
+
+/home/winrain/projects/MonoDistVision/checkpoint/patchrefinerv2:
+prv2E_cityscapes.pth
+prv2M_u4k.pth
+
+/home/winrain/projects/MonoDistVision/test_dataset:
+CamA_D0.3_sg
+CamA_D0.5_sg
+CamA_D0.7_sg
+CamA_D1.0_mt
+CamA_D1.0_sg
+CamA_D1.5_mt
+CamA_D1.5_sg
+CamA_D2.0_mt
+CamA_D2.0_sg
+CamA_D2.5_mt
+CamA_D2.5_sg
+CamA_D3.0_mt
+CamA_D3.0_sg
+CamB_D0.3_sg
+CamB_D0.5_sg
+CamB_D0.7_sg
+CamB_D1.0_mt
+CamB_D1.0_sg
+CamB_D1.5_mt
+CamB_D1.5_sg
+CamB_D2.0_mt
+CamB_D2.0_sg
+CamB_D2.5_mt
+CamB_D2.5_sg
+CamB_D3.0_mt
+CamB_D3.0_sg

@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+{
+    "image_name": "001. sample.jpg",
+    "camera_intrinsics": {
+        "fx": 3094,
+        "fy": 3094,
+        "cx": 2142,
+        "cy": 2856,
+        "K_matrix": [
+            [
+                3094,
+                0,
+                2142
+            ],
+            [
+                0,
+                3094,
+                2856
+            ],
+            [
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "measurements": [
+        {
+            "measurement_id": "target_1",
+            "point1": [
+                857,
+                2475
+            ],
+            "point2": [
+                3401,
+                2475
+            ],
+            "ground_truth_m": 0.163,
+            "ground_truth_cm": 16.3,
+            "description": "물체 가로 길이"
+        },
+        {
+            "measurement_id": "target_2",
+            "point1": [
+                856,
+                2334
+            ],
+            "point2": [
+                3400,
+                2334
+            ],
+            "ground_truth_m": 0.163,
+            "ground_truth_cm": 16.3,
+            "description": "물체 가로 길이2"
+        }
+    ]
+}

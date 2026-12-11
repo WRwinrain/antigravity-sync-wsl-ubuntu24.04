@@ -1,0 +1,24 @@
+Created At: 2026-11-19T12:56:34+09:00
+Completed At: 2026-11-19T12:56:34+09:00
+Command exited with code 0.
+
+Command output:
+95:def extract_raw_name(name: str) -> str:
+101:def classify_range_group(distance_m: float) -> str:
+110:def unify_report_algorithm_family(algorithm: str) -> str:
+121:def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+155:def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+221:def load_angle_mapping(
+259:def load_and_preprocess_data(
+392:def select_best_configs_per_algorithm(
+433:def build_chart1_algorithm_range_performance(
+545:def build_chart2_best_backbone_by_distance(
+627:def build_chart3_distance_overall_and_groups(
+727:def build_chart4_best_model_per_distance(
+805:def build_chart5_angle_pitch_yaw_heatmap(
+887:def build_chart6_track_abcd_comparison(
+962:def build_chart7_inference_time_and_tradeoff(
+1085:def build_chart8_single_vs_multi_object(
+1166:def export_all_csvs(
+1239:def export_excel_workbook_with_charts(
+1876:def main() -> None:

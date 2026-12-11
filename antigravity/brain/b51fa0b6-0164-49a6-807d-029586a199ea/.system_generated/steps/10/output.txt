@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Total CSVs: 288
+Scenarios: ['CamA_D1.5_mt', 'CamA_D1.5_sg', 'CamA_D2.0_mt', 'CamA_D2.0_sg', 'CamA_D2.5_mt', 'CamA_D2.5_sg', 'CamA_D3.0_mt', 'CamA_D3.0_sg', 'CamB_D1.5_mt', 'CamB_D1.5_sg', 'CamB_D2.0_mt', 'CamB_D2.0_sg', 'CamB_D2.5_mt', 'CamB_D2.5_sg', 'CamB_D3.0_mt', 'CamB_D3.0_sg']
+Configs:
+  - Metric3D_V2_metric3d_convnext_large
+  - Metric3D_V2_metric3d_vit_giant2
+  - Metric3D_V2_metric3d_vit_large
+  - Metric3D_V2_metric3d_vit_small
+  - UniDepthV2_unidepth-v2-vitb14
+  - UniDepthV2_unidepth-v2-vitb14_K
+  - UniDepthV2_unidepth-v2-vitb14_K_pts
+  - UniDepthV2_unidepth-v2-vitb14_pts
+  - UniDepthV2_unidepth-v2-vitl14
+  - UniDepthV2_unidepth-v2-vitl14_K
+  - UniDepthV2_unidepth-v2-vitl14_K_pts
+  - UniDepthV2_unidepth-v2-vitl14_pts
+  - UniDepthV2_unidepth-v2-vits14
+  - UniDepthV2_unidepth-v2-vits14_K
+  - UniDepthV2_unidepth-v2-vits14_K_pts
+  - UniDepthV2_unidepth-v2-vits14_pts
+  - ZeoDepth_ZoeD_N
+  - ZeoDepth_ZoeD_NK
+Column sets: {('image_name', 'measurement_id', 'p1_z_m', 'p2_z_m', 'mean_z_m', 'estimated_m', 'ground_truth_m', 'error_m', 'error_rate_pct')}

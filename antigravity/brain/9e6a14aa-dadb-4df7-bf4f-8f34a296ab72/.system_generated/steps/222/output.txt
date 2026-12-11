@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+=== 01_1DToF_sample ===
+  001. Image_20260828160535698 min=1474mm med=1474mm max=1474mm
+  002. Image_20260828160644358 min=1446mm med=1446mm max=1446mm
+  003. Image_20260828160813612 min=1481mm med=1481mm max=1481mm
+  004. Image_20260828160925872 min=1468mm med=1468mm max=1468mm
+=== 02_8x8ToF_sample ===
+  001. Image_20261202192350860 min=993mm med=1502mm max=1545mm
+  002. Image_20261202192414753 min=966mm med=1510mm max=1557mm
+  003. Image_20261202192438496 min=991mm med=1508mm max=1548mm
+  004. Image_20261202192522257 min=974mm med=1500mm max=1572mm

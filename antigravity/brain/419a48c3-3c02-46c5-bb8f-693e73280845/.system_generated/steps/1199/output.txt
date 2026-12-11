@@ -1,0 +1,6 @@
+Created At: 2026-12-03T11:26:40+09:00
+Completed At: 2026-12-03T11:26:42+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager backend syntax check: PASS

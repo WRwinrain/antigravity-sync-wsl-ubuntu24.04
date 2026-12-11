@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r-- 1 winrain winrain  96884 12월 11 16:15 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12-1.docx'
+-rw-r--r-- 1 winrain winrain     25 12월 11 16:15 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12-1.docx:Zone.Identifier'
+-rw-r--r-- 1 winrain winrain 204935 12월 11 14:41 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx'
+Matches: ['순천향대학교 연구 개발에 대한 문의사항 답변서_v12-1.docx']
+Size: 96884 Media: [] Comments: False
+Tracked ins: 0 del: 0
+Media rIds: {}
+rId in doc: []
+Wrote /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/v12_1.txt: 592 lines, 62 tables
+Diff lines written: 145

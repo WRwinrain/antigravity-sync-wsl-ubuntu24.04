@@ -1,0 +1,15 @@
+Created At: 2026-11-16T12:49:11+09:00
+Completed At: 2026-11-16T12:49:15+09:00
+Command exited with code 0.
+
+Command output:
+Training episodes: 400
+  First 20: reward mean=-4815.71 std=298.89, miss=58.84%, tsn_comp=31.45%
+  Mid 200-220: reward mean=-1792.17 std=361.19, miss=40.43%, tsn_comp=10.31%
+  Last 50: reward mean=-1001.19 std=244.66, miss=35.96%, tsn_comp=6.31%
+Type 1: u={0.0: 3600}, slot={7: 2566, 5: 1019, 8: 15}, eee={1: 3600}
+   lat_mean=1.13ms, p95=1.68ms, miss=0.00%, tx=0.00ms, gcl=0.00ms, edge=0.00ms
+Type 2: u={1.0: 34, 0.75: 4982, 0.5: 4501, 0.25: 83}, slot={6: 2831, 7: 1066, 2: 816, 4: 1414, 3: 799, 5: 2181, 8: 493}, eee={1: 7331, 0: 2269}
+   lat_mean=17.82ms, p95=28.96ms, miss=65.06%, tx=2.18ms, gcl=7.30ms, edge=7.58ms
+Type 3: u={0.0: 4800}, slot={4: 2797, 6: 683, 7: 1320}, eee={0: 3875, 1: 925}
+   lat_mean=3.12ms, p95=4.82ms, miss=0.00%, tx=0.00ms, gcl=0.00ms, edge=0.00ms

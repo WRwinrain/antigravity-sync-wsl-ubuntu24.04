@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:1191:@app.delete("/api/image/delete")
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1849:            await fetch(`/api/image/delete?root_dir=${encodeURIComponent(getRootDir())}&scenario_name=${encodeURIComponent(scenarioName)}&img_id=${encodeURIComponent(imgId)}`, { method: 'DELETE' });
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:314:        await API.deleteReq(`/api/image/delete?root_dir=${encodeURIComponent(getRootDir())}&scenario_name=${encodeURIComponent(scenarioName)}&img_id=${encodeURIComponent(imgId)}`);

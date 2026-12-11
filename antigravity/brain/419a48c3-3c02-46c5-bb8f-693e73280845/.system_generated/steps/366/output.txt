@@ -1,0 +1,110 @@
+Command exited with code 0.
+
+Command output:
+{
+    "image_name": "001. Image_20261028152238773.bmp",
+    "raw_backup_file": "001. Image_20261028152238773.raw_backup",
+    "is_undistorted": true,
+    "camera_intrinsics": {
+        "fx": 3583.57,
+        "fy": 3584.98,
+        "cx": 1205.8,
+        "cy": 1038.13,
+        "K_matrix": [
+            [
+                3583.57,
+                0,
+                1205.8
+            ],
+            [
+                0,
+                3584.98,
+                1038.13
+            ],
+            [
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "distortion_applied": [
+        -0.031317,
+        0.187357,
+        0.001082,
+        -0.001366,
+        0.397943
+    ],
+    "measurements": [
+        {
+            "measurement_id": "target_1",
+            "point1": [
+                470,
+                820
+            ],
+            "point2": [
+                1118,
+                820
+            ],
+            "ground_truth_m": 0.257,
+            "ground_truth_cm": 25.7,
+            "description": "상자 가로 길이"
+        },
+        {
+            "measurement_id": "target_2",
+            "point1": [
+                427,
+                727
+            ],
+            "point2": [
+                1024,
+                727
+            ],
+            "ground_truth_m": 0.267,
+            "ground_truth_cm": 26.7,
+            "description": "멀티탭 가로 길이"
+        },
+        {
+            "measurement_id": "target_3",
+            "point1": [
+                1406,
+                913
+            ],
+            "point2": [
+                1406,
+                1512
+            ],
+            "ground_truth_m": 0.195,
+            "ground_truth_cm": 19.5,
+            "description": "녹색 손소독제 높이"
+        },
+        {
+            "measurement_id": "target_4",
+            "point1": [
+                1782,
+                957
+            ],
+            "point2": [
+                1782,
+                1401
+            ],
+            "ground_truth_m": 0.18,
+            "ground_truth_cm": 18,
+            "description": "투명 손소독제 높이"
+        },
+        {
+            "measurement_id": "target_5",
+            "point1": [
+                1901,
+                1265
+            ],
+            "point2": [
+                1657,
+                1251
+            ],
+            "ground_truth_m": 0.115,
+            "ground_truth_cm": 11.5,
+            "description": "투명 손소독제 가로 길이"
+        }
+    ]
+}

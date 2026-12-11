@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+합계 72
+drwxr-xr-x 18 winrain winrain 4096 11월 12 12:48 .
+drwxr-xr-x 11 winrain winrain 4096 11월 12 12:42 ..
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:48 CamA_D1.5_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:48 CamA_D1.5_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:45 CamA_D2.0_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:45 CamA_D2.0_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:43 CamA_D2.5_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:43 CamA_D2.5_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:42 CamA_D3.0_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:42 CamA_D3.0_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:48 CamB_D1.5_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:48 CamB_D1.5_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:45 CamB_D2.0_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:45 CamB_D2.0_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:43 CamB_D2.5_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:43 CamB_D2.5_sg
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:42 CamB_D3.0_mt
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:43 CamB_D3.0_sg

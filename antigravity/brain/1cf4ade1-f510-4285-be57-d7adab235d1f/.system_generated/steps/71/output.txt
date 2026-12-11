@@ -1,0 +1,102 @@
+Created At: 2026-12-03T18:52:36+09:00
+Completed At: 2026-12-03T18:52:36+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager/routers/calibration.py:39:def _clear_scenario_calib_k(root_dir: str, sc_name: str) -> None:
+dataset_manager/routers/calibration.py:67:def _reject_if_linked(root_dir: str, scenario_name: str) -> None:
+dataset_manager/routers/calibration.py:76:@router.get("/get-config")
+dataset_manager/routers/calibration.py:77:def get_calibration_config(root_dir: str, scenario_name: str):
+dataset_manager/routers/calibration.py:84:@router.post("/update-config")
+dataset_manager/routers/calibration.py:85:def update_calibration_config(payload: CalibrationConfigUpdateRequest):
+dataset_manager/routers/calibration.py:150:@router.post("/group/create")
+dataset_manager/routers/calibration.py:151:def create_calibration_group(payload: CalibrationGroupCreateRequest):
+dataset_manager/routers/calibration.py:191:@router.post("/group/delete")
+dataset_manager/routers/calibration.py:192:def delete_calibration_group(payload: CalibrationGroupDeleteRequest):
+dataset_manager/routers/calibration.py:239:@router.post("/copy-from-scenario")
+dataset_manager/routers/calibration.py:240:def copy_calibration_from_scenario_api(payload: CopyCalibrationRequest):
+dataset_manager/routers/calibration.py:255:@router.get("/get-saved-result")
+dataset_manager/routers/calibration.py:256:def get_saved_calibration_result(root_dir: str, scenario_name: str):
+dataset_manager/routers/calibration.py:342:@router.post("/upload")
+dataset_manager/routers/calibration.py:378:@router.delete("/delete-image")
+dataset_manager/routers/calibration.py:379:def delete_calib_image(root_dir: str, scenario_name: str, filename: str):
+dataset_manager/routers/calibration.py:398:@router.post("/batch-delete-images")
+dataset_manager/routers/calibration.py:399:def batch_delete_calib_images(payload: BatchDeleteCalibImagesRequest):
+dataset_manager/routers/calibration.py:440:@router.get("/image-file")
+dataset_manager/routers/calibration.py:441:def get_calib_image_file(root_dir: str, scenario_name: str, filename: str):
+dataset_manager/routers/calibration.py:454:@router.get("/corners-preview")
+dataset_manager/routers/calibration.py:455:def get_calib_corners_preview(root_dir: str, scenario_name: str, filename: str):
+dataset_manager/routers/calibration.py:482:@router.post("/compute")
+dataset_manager/routers/calibration.py:483:def compute_calibration(payload: CalibrationComputeRequest):
+dataset_manager/routers/calibration.py:545:@router.get("/undistort-preview")
+dataset_manager/routers/calibration.py:546:def get_undistort_preview(root_dir: str, scenario_name: str, filename: str):
+dataset_manager/routers/sensor_calibration.py:63:def _load_scenario_json(root_dir: str, scenario_name: str) -> Dict[str, Any]:
+dataset_manager/routers/sensor_calibration.py:72:def _save_scenario_json(
+dataset_manager/routers/sensor_calibration.py:79:def _find_image_file(img_folder: str, img_id: str) -> Optional[str]:
+dataset_manager/routers/sensor_calibration.py:89:def _build_coverage_measurement(
+dataset_manager/routers/sensor_calibration.py:107:def _draw_slot_on_composite_canvas(
+dataset_manager/routers/sensor_calibration.py:153:@router.get("/presets")
+dataset_manager/routers/sensor_calibration.py:154:def list_sensor_presets():
+dataset_manager/routers/sensor_calibration.py:158:@router.get("/format-guide")
+dataset_manager/routers/sensor_calibration.py:159:def get_sensor_format_guide(sensor_id: str = "vl53l5cx_8x8"):
+dataset_manager/routers/sensor_calibration.py:168:@router.get("/sample-download")
+dataset_manager/routers/sensor_calibration.py:169:def download_sensor_sample(sensor_id: str = "vl53l5cx_8x8"):
+dataset_manager/routers/sensor_calibration.py:192:@router.get("/get-config")
+dataset_manager/routers/sensor_calibration.py:193:def get_sensor_config(root_dir: str = "test_dataset", scenario_name: str = ""):
+dataset_manager/routers/sensor_calibration.py:212:@router.post("/slot/create")
+dataset_manager/routers/sensor_calibration.py:213:def create_sensor_slot(payload: SensorSlotCreateRequest):
+dataset_manager/routers/sensor_calibration.py:262:@router.post("/slot/rename")
+dataset_manager/routers/sensor_calibration.py:263:def rename_sensor_slot(payload: SensorSlotRenameRequest):
+dataset_manager/routers/sensor_calibration.py:284:@router.get("/slot/usage")
+dataset_manager/routers/sensor_calibration.py:285:def get_sensor_slot_usage(
+dataset_manager/routers/sensor_calibration.py:296:@router.post("/slot/delete")
+dataset_manager/routers/sensor_calibration.py:297:def delete_sensor_slot(payload: SensorSlotDeleteRequest):
+dataset_manager/routers/sensor_calibration.py:329:@router.post("/image-slot/create")
+dataset_manager/routers/sensor_calibration.py:330:def create_image_local_sensor_slot(payload: ImageLocalSensorCreateRequest):
+dataset_manager/routers/sensor_calibration.py:388:@router.delete("/image-slot/delete")
+dataset_manager/routers/sensor_calibration.py:389:def delete_image_sensor_slot(
+dataset_manager/routers/sensor_calibration.py:437:@router.post("/image-slot/restore")
+dataset_manager/routers/sensor_calibration.py:438:def restore_image_excluded_global_slots(payload: ImageLocalSensorRestoreRequest):
+dataset_manager/routers/sensor_calibration.py:487:@router.post("/compute-intrinsics")
+dataset_manager/routers/sensor_calibration.py:488:def compute_sensor_intrinsics(payload: SensorComputeIntrinsicsRequest):
+dataset_manager/routers/sensor_calibration.py:501:@router.post("/save-config")
+dataset_manager/routers/sensor_calibration.py:502:def save_sensor_config(payload: SensorConfigSaveRequest):
+dataset_manager/routers/sensor_calibration.py:589:@router.post("/batch-apply")
+dataset_manager/routers/sensor_calibration.py:590:def batch_apply_sensor_params(payload: SensorBatchApplyRequest):
+dataset_manager/routers/sensor_calibration.py:669:@router.post("/copy-from-scenario")
+dataset_manager/routers/sensor_calibration.py:670:def copy_sensor_from_scenario(payload: SensorCopyRequest):
+dataset_manager/routers/sensor_calibration.py:717:@router.post("/preview-manual")
+dataset_manager/routers/sensor_calibration.py:718:def preview_manual_sensor_measurement(payload: SensorManualPreviewRequest):
+dataset_manager/routers/sensor_calibration.py:756:@router.post("/preview-measurement")
+dataset_manager/routers/sensor_calibration.py:828:@router.post("/save-measurement")
+dataset_manager/routers/sensor_calibration.py:829:def save_sensor_measurement(payload: SensorSaveMeasurementRequest):
+dataset_manager/routers/sensor_calibration.py:895:@router.delete("/delete-measurement")
+dataset_manager/routers/sensor_calibration.py:896:def delete_sensor_measurement(
+dataset_manager/routers/sensor_calibration.py:924:@router.post("/overlay-preview")
+dataset_manager/routers/sensor_calibration.py:925:def render_sensor_overlay_preview(payload: SensorOverlayPreviewRequest):
+dataset_manager/routers/images.py:35:@router.post("/inspect-exif-batch")
+dataset_manager/routers/images.py:57:@router.post("/upload")
+dataset_manager/routers/images.py:206:@router.post("/restore-raw")
+dataset_manager/routers/images.py:207:def restore_image_from_raw(payload: ImageActionRequest):
+dataset_manager/routers/images.py:258:@router.post("/recalibrate-undistort")
+dataset_manager/routers/images.py:259:def recalibrate_and_undistort(payload: ImageActionRequest):
+dataset_manager/routers/images.py:317:@router.post("/batch-undistort")
+dataset_manager/routers/images.py:318:def batch_undistort_images(payload: BatchScenarioRequest):
+dataset_manager/routers/images.py:375:@router.post("/batch-restore-raw")
+dataset_manager/routers/images.py:376:def batch_restore_raw_images(payload: BatchScenarioRequest):
+dataset_manager/routers/images.py:425:@router.post("/batch-apply-scenario-k")
+dataset_manager/routers/images.py:426:def batch_apply_scenario_k(payload: BatchScenarioRequest):
+dataset_manager/routers/images.py:466:@router.get("/get")
+dataset_manager/routers/images.py:467:def get_image_data(root_dir: str, scenario_name: str, img_id: str):
+dataset_manager/routers/images.py:491:@router.get("/file")
+dataset_manager/routers/images.py:492:def get_image_file(
+dataset_manager/routers/images.py:501:@router.get("/raw-preview")
+dataset_manager/routers/images.py:502:def get_image_raw_preview(root_dir: str, scenario_name: str, img_id: str):
+dataset_manager/routers/images.py:515:@router.get("/undistort-preview")
+dataset_manager/routers/images.py:516:def get_image_undistort_preview(root_dir: str, scenario_name: str, img_id: str):
+dataset_manager/routers/images.py:557:@router.post("/update")
+dataset_manager/routers/images.py:558:def update_image_meta(payload: ImageMetaUpdateRequest):
+dataset_manager/routers/images.py:614:@router.delete("/delete")
+dataset_manager/routers/images.py:615:def delete_image(root_dir: str, scenario_name: str, img_id: str):
+dataset_manager/routers/images.py:624:@router.post("/batch-delete")
+dataset_manager/routers/images.py:625:def batch_delete_images(payload: BatchDeleteImagesRequest):

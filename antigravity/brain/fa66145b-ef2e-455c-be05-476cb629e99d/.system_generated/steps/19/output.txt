@@ -1,0 +1,67 @@
+Command exited with code 0.
+
+Command output:
+'AGX Orin 절대 깊이 추정 추론 시간 비교 분석 데이터'
+ MDV
+ README.md
+ __pycache__
+ checkerboard
+ checkpoint
+ dataset_manager
+ depth_algo
+ execute_all.py
+ export_chart_datasets.py
+ module_guide_algorithm.md
+ module_guide_sensor.md
+ note.md
+ report_chart_data
+ requires
+ scripts
+ test
+ test_dataset
+ test_result
+ venvs
+ version.md
+'순천향대학교 연구 개발에 대한 문의사항 답변서_v14.docx'
+'순천향대학교 연구 개발에 대한 문의사항 답변서_v15.docx'
+'절대 깊이 추정 비교분석 결과 데이터'
+./MDV/calibrators/base.py:84:    """모든 깊이 보정 전략(Scale, Affine, RANSAC-Local, Inverse-Depth 등)의 공통 인터페이스."""
+./MDV/calibrators/__init__.py:5:    RansacLocalAffineCalibrator,
+./MDV/calibrators/__init__.py:6:    RansacLocalScaleCalibrator,
+./MDV/calibrators/__init__.py:18:    "RansacLocalScaleCalibrator",
+./MDV/calibrators/__init__.py:19:    "RansacLocalAffineCalibrator",
+./MDV/calibrators/linear.py:46:def _compute_ransac_local_weights(
+./MDV/calibrators/linear.py:52:    ratio_tol: float = 0.12,
+./MDV/calibrators/linear.py:55:    """1D RANSAC 이상치 제거 + 타깃 선분 근접 가우시안 가중치."""
+./MDV/calibrators/linear.py:291:class RansacLocalScaleCalibrator(BaseDepthCalibrator):
+./MDV/calibrators/linear.py:292:    """1D RANSAC 이상치 제거 + 타깃 근접 가우시안 가중 Scale-only 보정."""
+./MDV/calibrators/linear.py:294:    calibrator_id = "ransac_local_scale"
+./MDV/calibrators/linear.py:298:    def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+./MDV/calibrators/linear.py:312:            raise ValueError("RansacLocalScaleCalibrator에는 SensorObservation이 필요합니다.")
+./MDV/calibrators/linear.py:317:        weights, n_inliers = _compute_ransac_local_weights(
+./MDV/calibrators/linear.py:337:            note=f"ransac_inliers={n_inliers}/{x.size}",
+./MDV/calibrators/linear.py:343:class RansacLocalAffineCalibrator(RobustAffineCalibrator):
+./MDV/calibrators/linear.py:344:    """1D RANSAC 이상치 제거 + 타깃 근접 가우시안 가중 Affine 보정."""
+./MDV/calibrators/linear.py:346:    calibrator_id = "ransac_local_affine"
+./MDV/calibrators/linear.py:350:    def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+./MDV/calibrators/linear.py:364:            raise ValueError("RansacLocalAffineCalibrator에는 SensorObservation이 필요합니다.")
+./MDV/calibrators/linear.py:369:        weights, n_inliers = _compute_ransac_local_weights(
+./MDV/calibrators/linear.py:378:            note_prefix=f"ransac_inliers={n_inliers}/{x.size}",
+./MDV/calibrators/registry.py:9:    RansacLocalAffineCalibrator,
+./MDV/calibrators/registry.py:10:    RansacLocalScaleCalibrator,
+./MDV/calibrators/registry.py:19:    "ransac_local_scale": RansacLocalScaleCalibrator,
+./MDV/calibrators/registry.py:20:    "ransac_local_affine": RansacLocalAffineCalibrator,
+./MDV/visualize.py:98:    font_scale = max(0.5, 0.6 * base_scale)
+./MDV/visualize.py:150:    cv2.addWeighted(overlay, 0.6, vis_img, 0.4, 0, vis_img)
+./MDV/visualize.py:160:        max(1, int(thickness * 0.8)),
+./MDV/sensors/tof_1d.py:19:    default_calib_roi_scale: float = 0.6
+./MDV/sensors/tof_zone.py:482:    default_calib_roi_scale: float = 0.8
+./MDV/analysis.py:658:            return ["scale", "affine", "ransac_local_scale", "ransac_local_affine"]
+./MDV/analysis.py:659:        return ["none", "scale", "affine", "ransac_local_scale", "ransac_local_affine"]
+./dataset_manager/routers/sensor_calibration.py:143:              (cx - int(r * 0.8), cy + int(font_scale * 8)),
+./dataset_manager/services/calibration_service.py:447:        0.8,
+./dataset_manager/services/calibration_service.py:751:      if abs(k3_val) <= 0.8
+./dataset_manager/services/calibration_service.py:772:          "desc": "고차 왜곡 발산 여부 (|k3| < 0.8 권장)",
+./test/test_da3_sensor_distance.py:71:# [개선 옵션 2] 8x8 ToF RANSAC 이상치 제거 + 타깃 근접 국소 가중 보정 설정
+./test/test_da3_sensor_distance.py:72:RANSAC_RATIO_TOL: float = 0.12  # Z_tof/d_mono 비율 기준 인라이어 허용 오차 (12%)
+./test/test_da3_sensor_distance.py:77:ONE_D_ROI_SCALE: float = 0.6

@@ -1,0 +1,12 @@
+The search for "In the Metric3D v2 paper (arXiv:2404.15506), what are the AbsRel errors of Metric3D v2 ViT-giant on DIODE Indoor and iBims-1, and does Table III report 0.081 or 0.051 on DIODE and 0.249 or 0.067 on iBims-1?" returned the following summary:
+In the Metric3D v2 paper (arXiv:2404.15506), the Absolute Relative (AbsRel) errors for the **Metric3D v2 ViT-giant** model (specifically listed as *Ours ViT-g CSTM image Unified* in Table III) are:
+
+* **DIODE Indoor:** **0.081**[1]
+* **iBims-1:** **0.249**[1]
+
+Therefore, **Table III does report 0.081 on DIODE and 0.249 on iBims-1** (rather than 0.051 or 0.067)[1].
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvlxAuQG19JyQfJ4DznqYy7rcXQl9teKVz5FjLmfadxZkycVbDzihoBIXp2FgLsyhKOAjt0PVZ4YJsmbjWepZDHWdBmPysxWdIDTkznDtBDAIuy0q9G6VxksU3msRLxRabOxD4aEc-S5ImNX0=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

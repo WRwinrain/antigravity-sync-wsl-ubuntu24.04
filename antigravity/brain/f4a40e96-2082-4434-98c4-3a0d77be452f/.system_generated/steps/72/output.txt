@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/checkerboard:
+합계 48
+drwxr-xr-x  3 winrain winrain  4096 11월 11 11:21 .
+drwxr-xr-x 15 winrain winrain  4096 11월 11 17:35 ..
+drwxr-xr-x  2 winrain winrain  4096 11월 11 15:40 __pycache__
+-rw-r--r--  1 winrain winrain 34644 11월 11 15:40 app.py
+
+/home/winrain/projects/MonoDistVision/requires:
+합계 28
+drwxr-xr-x  2 winrain winrain 4096 10월 29 15:14 .
+drwxr-xr-x 15 winrain winrain 4096 11월 11 17:35 ..
+-rw-r--r--  1 winrain winrain  280 10월 14 13:34 1_requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  186 10월 22 11:18 2_requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  454 10월 22 13:52 3_environment_zeodepth.yml
+-rw-r--r--  1 winrain winrain  229 10월 29 15:14 4_requirements_depth_anything_v2.txt
+-rw-r--r--  1 winrain winrain 2699 10월 29 15:00 5_requirements_nddepth.txt

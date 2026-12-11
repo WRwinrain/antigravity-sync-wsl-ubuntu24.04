@@ -1,0 +1,21 @@
+Created At: 2026-11-26T09:43:21+09:00
+Completed At: 2026-11-26T09:43:30+09:00
+The search for ""ShuweiShao/NDDepth" pytorch version requirements" returned the following summary:
+According to the official GitHub repository for **ShuweiShao/NDDepth** (`Normal-Distance Assisted Monocular Depth Estimation and Completion`), the recommended environment setup specifies the following versions[1]:
+
+* **Python:** `3.8`[1]
+* **PyTorch:** `1.10.0`[1]
+* **Torchvision:** Matching version for PyTorch 1.10.0[1]
+* **CUDA Toolkit:** `11.1` (recommended for GPU support)[1]
+
+You can set up the environment via Conda using their suggested installation command[1]:
+```bash
+conda create -n nddepth python=3.8
+conda activate nddepth
+conda install pytorch=1.10.0 torchvision cudatoolkit=11.1
+```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVfXHLWh3eN9wxmQNAioeNbYVxwlaljkz_24caDhsNcKKegvlpRu8IzTeeD7ym0YaSL-EkONMhDY1umKq9jb0So7ez6zzNuO3Q-YKpOQMkooauVsqlCFZeu64=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

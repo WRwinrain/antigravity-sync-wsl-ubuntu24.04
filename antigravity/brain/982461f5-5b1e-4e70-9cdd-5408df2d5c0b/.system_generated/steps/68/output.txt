@@ -1,0 +1,21 @@
+Created At: 2026-11-24T14:18:53+09:00
+Completed At: 2026-11-24T14:18:55+09:00
+Command exited with code 0.
+
+Command output:
+[OK] unidepth -> ['/home/winrain/projects/MonoDistVision/depth_algo/unidepth']
+[OK] zoedepth -> ['/home/winrain/projects/MonoDistVision/depth_algo/zoedepth']
+[OK] depth_anything_3 -> ['/home/winrain/projects/MonoDistVision/depth_algo/depth_anything_3']
+[OK] metadepth -> ['/home/winrain/projects/MonoDistVision/depth_algo/metadepth']
+[OK] depth_algo/nddepth/nddepth/networks/NewCRFDepth.py
+[OK] depth_algo/nddepth/nddepth_kittiofficial/networks/NewCRFDepth.py
+[OK] depth_algo/patchrefinerv2/upstream/configs/patchrefinerv2_u4k.yaml
+[OK] depth_algo/patchrefinerv2/upstream/configs/patchrefinerv2_cityscapes.yaml
+[OK] depth_algo/patchrefinerv2/upstream/estimator/models/builder.py
+[OK] depth_algo/patchrefinerv2/upstream/external/midas_hub/hubconf.py
+[OK] checkpoint/nddepth/nyu.pth
+[OK] checkpoint/patchrefinerv2/prv2E_cityscapes.pth
+[OK] checkpoint/metadepth/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+[OK] checkpoint/metadepth/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+[OK] requires/6_requirements_patchrefinerv2.txt
+[OK] requires/6_environment_patchrefinerv2.yml

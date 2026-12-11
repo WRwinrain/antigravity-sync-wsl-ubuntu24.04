@@ -1,0 +1,10 @@
+Created At: 2026-11-23T13:36:43+09:00
+Completed At: 2026-11-23T13:36:44+09:00
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/tsn_edge_env.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:121:            f_m_edge_ghz[:] = self.cfg.f_edge_ghz / float(self.M)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:132:                f_m_edge_ghz = self.cfg.f_edge_ghz * (weights / weight_sum)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:278:                (total_offload_workload / self.cfg.max_edge_cycles_per_cycle_mcycles)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:283:                1.0, total_offload_workload / self.cfg.max_edge_cycles_per_cycle_mcycles

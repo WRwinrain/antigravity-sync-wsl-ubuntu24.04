@@ -1,0 +1,9 @@
+Created At: 2026-12-08T14:01:10+09:00
+Completed At: 2026-12-08T14:01:11+09:00
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/scratch/run_p0_p1_experiments.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

@@ -1,0 +1,13 @@
+The search for ""HyDen" "ICLR 2026" "8.3" "19.1" OR "0.083" OR "0.191" "NYUv2" "ETH3D"" returned the following summary:
+This matches data from the paper **"Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-resolution Images"** presented at **ICLR 2026** (by Zaiwei Zhang, Marc Mapeke, Wei Ye, Rakesh Ranjan, and JQ Huang)[1]. 
+
+Specifically, the numbers `8.3` and `19.1` correspond to error metrics (such as RMSE or relative error percentages) reported in their quantitative evaluation tables for **Metric point map** estimation on benchmark datasets like **ETH3D** and **NYUv2**[2]. 
+
+In the paper's comparison table for metric point maps:
+* **Hyden-MoGe2** achieves competitive or state-of-the-art results (e.g., maintaining low latency and high accuracy across high-resolution multi-megapixel datasets like ETH3D and NYUv2)[1][2].
+
+Sources:
+[1] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUI29rxGBr5nASOMu_VIpnopqS4USCqqP2qF60vhDdRHYFpEoE0Z2ZrjZeE0qX1vbJ_6Gbn0qK0rxYUfvUw4izintSwb7s2u6sJUA7ZmTOrJhXP0PrS1vZWMJ0pqiZx46UZQ==)
+[2] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeS6gdo1Ax3jOZPcT1ZNNfpuS4zh5LECY7NFurBnm0QyZNgBjqSk0BBa0i4QjjfRCRtdEVCCwRiw7wR_bNJR3EAGV3NCYl96uUqKMow-d0ZsFPxi3n0PLVcwqDw-hSL-OZXbxzfkaproXzSo5tPatZbk3Iz30HkaU3lAV0v6HQIYLxPuj6tL1XtacXDZeqJmaouFLUcoy104O9d4L30v3TqqpD)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

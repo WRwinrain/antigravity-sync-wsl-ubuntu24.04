@@ -1,0 +1,36 @@
+Created At: 2026-12-08T13:15:46+09:00
+Completed At: 2026-12-08T13:15:49+09:00
+The search for "MDPI Sensors Scientific Reports impact factor turnaround time 2025 2026" returned the following summary:
+### **1. MDPI *Sensors***
+
+* **Impact Factor (JCR):** 
+  * **4.0** (released by Clarivate in June 2026 for the 2025 tracking year)[1]. 
+  * *Previous:* 3.5 (2024 JCR, released in 2025)[2].
+* **Turnaround / Review Time:**
+  * **Time to first decision:** Rapid, averaging around **17 to 18 days** (median)[3][4].
+  * **Total publication speed:** MDPI’s streamlined processing pipeline typically takes roughly 4 to 6 weeks from submission to final online publication, depending heavily on how quickly authors handle minor/major revisions (often given tight 5- to 10-day turnaround windows for revisions)[5].
+
+---
+
+### **2. *Scientific Reports* (Nature Portfolio)**
+
+* **Impact Factor (JCR):** 
+  * **4.9** (released by Clarivate in June 2026 for the 2025 tracking year)[6]. 
+  * *Previous:* 3.9 (2024 JCR, released in 2025)[7].
+* **Turnaround / Review Time:**
+  * **Time to first decision:** A median of about **12 days** for initial editorial triage/desk checks[6].
+  * **Time to acceptance/complete review:** Because *Scientific Reports* relies on external Editorial Board Members (EBMs) and traditional peer review to evaluate technical soundness[8], the full process takes longer than MDPI. The median time from submission to acceptance is roughly **126 to 140 days** (approx. 4 to 4.5 months)[8][9], and bottlenecks can occasionally happen during peak submission periods if finding available peer reviewers takes time[10].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERCs93_dqNrFBaY1h6Cug6y6Yxjp1SO_7oczODRNNaEytVCMPDFEjQq6o7qAlYypAS4F-LM_peD8rgBQra3e3iggogtPsT-GsmCQMuhCc4w2W-6DI=)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0BAO-ln8ObiHBgNbtXqEmh4oWNUihobPIpXGasYxxlc5FJNf_gFsV_MuhyMRYbfyItzwtZz7Jrzb2DdLhI-VIvOg01HoW8qO3b4Murt7foegdE1E=)
+[3] [casrai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_MISZqMbG-_NqYHKK5qB30lNB1ha73Nszw-GhVMtg3h_QrERVvpfxkcuQ3BQr_fP5BsNehCYfCkVYLC3jDk8nHkIemXRgRTJmqEEC7qMxEaohvKOSQFOu4F5T)
+[4] [scholarscolab.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMw3_6dl7_S0pgT2bk9ErhICp7-rga3nSqWsCoQtEf98ME0nMrAw-3eB5KCYXlHXWsEWfMXsqW-zcK6ufhkJM1SDdZLr-U8Fd2OLzJyg0wWjRJfQkxnobgoOvMdQ_Y4Q==)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvkNOeKHQeK4YRKdrCsp4EUg4wg-08kTxj4cdsgSOOjhxqbrc1chZt03yqNXLhMswTB66bo_yKgZYgnXm4ZilZbRffUIaRHmZ1BtG2w2exv22lVXW0boO_JcSZ4MFETyCfjuKcwv_dvuhFVX7z2ecvB3-wWA==)
+[6] [manusights.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb6_2486AaHyQh50mzhO1tEvXGoGTqUzpKWNZNDRtB5-ISDT17KuExICCAHct5jrmgETgu8BVhgw7fBqAR1KTyLI6rjXuRom87TUG7bWrfhuoYGSAmZ5_vBZQJgIaoau3s3AqZ4QZQNQesjuryiPqKAQ==)
+[7] [casrai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEByDFRGix39DQCLCBTaHXkgKmcGqyRiUHKzQ6kK3nEji7MEVjhyJMsbCZwBUKv_kXZJQpnaqKCz8QKEMgf0YGs-gO8FmAwfpPFpKamwTMNLCa224iU94XsAENfeJgkIGyl7oVUBq3VoQxEMxAj2K22Eap_VNDpSjY=)
+[8] [thesify.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoNKO7Wgm8SxmPZAIAqUNapPOjko6RQ9UC14ntzvWTGS0xX42S26EkckFaCOqdCZ-5c4I9WB1NO1-7uMqJA3PofbSNHSyjClI_uiSwYGA86uLKR3KLDePAx3buvE2_QHce_ns1iWE1)
+[9] [journalmetrics.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzFxWFztQAfoTlf2XdiVrQUiir4XgksUtsqjr0rmT5nAOor_3qn0sv1ykRy6ABva1hQP3RRB1O_5TejyzUrEY0qCfAmQf3Q3K-0MixgS3Fu8o-cRKBE7faf40k-CfDDAt1bHItT3m34PVJaJbhpA==)
+[10] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRLKLSIlrXa6rLINvU_5gaeMBUdMTw6Oq855PNOHRLwI0ts6HsVZAfhOyOwCuA2RvIyBUGTpxvr-d7chFUs7czQj3S6XhVv2oNEbpsgokZgsJO_F2NHk1w0LUl69pGGg5jDgLJKy9JuEuQT4LRX_RbvNgTO9Ze3OhGJnVeeBFyjXrbnAcnn-Dg7pBaHQCC70O4U8pfgpsZUQuXNu26oBc5yFDlCb3fQGX0IInC9JeWhpt6GcWk7YAyXAtYFfQ=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

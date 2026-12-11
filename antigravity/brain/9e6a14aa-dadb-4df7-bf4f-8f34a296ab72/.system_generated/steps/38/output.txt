@@ -1,0 +1,164 @@
+Command exited with code 0.
+
+Command output:
+MDV/calibrators:
+합계 44
+drwxr-xr-x 3 winrain winrain  4096 12월  3 16:54 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain   755 12월  3 16:50 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 16:54 __pycache__
+-rw-r--r-- 1 winrain winrain  3576 12월  3 16:50 base.py
+-rw-r--r-- 1 winrain winrain  2968 12월  3 16:50 inverse.py
+-rw-r--r-- 1 winrain winrain 13785 12월  3 16:50 linear.py
+-rw-r--r-- 1 winrain winrain  1435 12월  3 16:50 registry.py
+
+MDV/estimators:
+합계 164
+drwxrwxrwx 3 winrain winrain  4096 12월  3 11:21 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain  2416 12월  3 11:20 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 15:28 __pycache__
+-rw-r--r-- 1 winrain winrain 25665 12월  3 11:20 base.py
+-rw-r--r-- 1 winrain winrain 19787 12월  3 11:21 depth_anything.py
+-rw-r--r-- 1 winrain winrain 18343 12월  3 11:21 metadepth.py
+-rw-r--r-- 1 winrain winrain  7630 12월  3 11:21 metric3d.py
+-rw-r--r-- 1 winrain winrain 36051 12월  3 11:21 nddepth.py
+-rw-r--r-- 1 winrain winrain 20510 12월  3 11:21 patchrefinerv2.py
+-rw-r--r-- 1 winrain winrain  4287 12월  3 11:21 unidepth.py
+-rw-r--r-- 1 winrain winrain  3432 12월  3 11:21 zoedepth.py
+
+MDV/sensors:
+합계 84
+drwxr-xr-x 4 winrain winrain  4096 12월  3 14:40 .
+drwxr-xr-x 6 winrain winrain  4096 12월  3 16:50 ..
+-rw-r--r-- 1 winrain winrain   729 12월  3 16:49 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월  3 18:35 __pycache__
+-rw-r--r-- 1 winrain winrain  6090 12월  3 16:49 base.py
+-rw-r--r-- 1 winrain winrain  1456 12월  3 11:21 presets.json
+-rw-r--r-- 1 winrain winrain  4507 12월  3 14:40 registry.py
+drwxr-xr-x 2 winrain winrain  4096 12월  3 14:40 samples
+-rw-r--r-- 1 winrain winrain  5654 12월  3 18:29 tof_1d.py
+-rw-r--r-- 1 winrain winrain 32959 12월  3 18:29 tof_zone.py
+==> MDV/calibrators/linear.py <==
+from __future__ import annotations
+
+import math
+from typing import Optional, Sequence, Tuple
+
+import numpy as np
+
+from MDV.sensors.base import SensorObservation
+
+from .base import (
+    BaseDepthCalibrator,
+    CalibrationResult,
+    compute_fit_metrics,
+    extract_roi_medians,
+)
+
+
+def _point_to_segment_dist(
+    pts: np.ndarray,
+    p1: Tuple[float, float],
+    p2: Tuple[float, float],
+) -> np.ndarray:
+    a = np.asarray(p1, dtype=np.float64)
+    b = np.asarray(p2, dtype=np.float64)
+    ab = b - a
+    ab_len_sq = float(np.dot(ab, ab))
+    if ab_len_sq < 1e-9:
+        return np.linalg.norm(pts - a[None, :], axis=1)
+    t = np.clip(np.sum((pts - a[None, :]) * ab[None, :], axis=1) / ab_len_sq, 0.0, 1.0)
+    proj = a[None, :] + t[:, None] * ab[None, :]
+    return np.linalg.norm(pts - proj, axis=1)
+
+
+def _weighted_median(values: np.ndarray, weights: np.ndarray) -> float:
+    mask = np.isfinite(values) & np.isfinite(weights) & (weights > 0)
+    if not np.any(mask):
+        return float(np.median(values))
+    v, w = values[mask], weights[mask]
+    order = np.argsort(v)
+    v, w = v[order], w[order]
+    cdf = np.cumsum(w) / float(np.sum(w))
+    idx = min(int(np.searchsorted(cdf, 0.5)), len(v) - 1)
+    return float(v[idx])
+
+
+def _compute_ransac_local_weights(
+    x: np.ndarray,
+    y: np.ndarray,
+    uv: np.ndarray,
+    target_segments: Optional[Sequence[Tuple[Tuple[float, float], Tuple[float, float]]]],
+    image_width: int,
+    ratio_tol: float = 0.12,
+    sigma_ratio: float = 0.20,
+) -> Tuple[np.ndarray, int]:
+    """1D RANSAC 이상치 제거 + 타깃 선분 근접 가우시안 가중치."""
+    n = int(x.size)
+    if n <= 1:
+        return np.ones(n, dtype=np.float64), n
+
+    ratios = y / np.clip(x, 1e-9, None)
+
+==> MDV/calibrators/inverse.py <==
+from __future__ import annotations
+
+import math
+from typing import Optional, Sequence, Tuple
+
+import numpy as np
+
+from MDV.sensors.base import SensorObservation
+
+from .base import (
+    BaseDepthCalibrator,
+    CalibrationResult,
+    compute_fit_metrics,
+    extract_roi_medians,
+)
+
+
+class InverseAffineCalibrator(BaseDepthCalibrator):
+    """역깊이(Disparity, relative_inverse: Depth Anything V2 등) 전용 보정기.
+
+    역깊이 공간에서 선형 정렬(1 / Z_sensor ≈ a * d_inv + b)을 수행한 뒤
+    Z_cal = 1 / max(a * d_inv + b, eps)로 미터 깊이를 복원합니다.
+    관측치가 1개(1D ToF)인 경우에는 b=0으로 고정해 Scale-only 역수 복원을 수행합니다.
+    """
+
+    calibrator_id = "inv_affine"
+    supported_depth_types = ("relative_inverse",)
+    min_observations = 1
+
+    def calibrate(
+        self,
+        raw_depth: np.ndarray,
+        depth_type: str,
+        obs: Optional[SensorObservation],
+        *,
+        image_size: Tuple[int, int],
+        target_segments: Optional[Sequence[Tuple[Tuple[float, float], Tuple[float, float]]]] = None,
+    ) -> CalibrationResult:
+        if obs is None:
+            raise ValueError("InverseAffineCalibrator에는 SensorObservation이 필요합니다.")
+        x, y, _ = extract_roi_medians(raw_depth, obs)
+        if x.size == 0:
+            raise ValueError(f"센서 '{obs.sensor_id}'에서 매칭 가능한 유효 ROI가 없습니다.")
+
+        inv_y = 1.0 / np.clip(y, 1e-6, None)
+        note = ""
+        if x.size == 1 or float(np.std(x)) < 1e-4 or float(np.std(inv_y)) < 1e-4:
+            a = float(np.median(inv_y / np.clip(x, 1e-9, None)))
+            b = 0.0
+            note = "inv_scale_only"
+        else:
+            A = np.column_stack([x, np.ones_like(x)])
+            params, _, _, _ = np.linalg.lstsq(A, inv_y, rcond=None)
+            a, b = float(params[0]), float(params[1])
+            if not (math.isfinite(a) and math.isfinite(b) and a > 0):
+                a = float(np.median(inv_y / np.clip(x, 1e-9, None)))
+                b = 0.0
+                note = "non_positive_slope->inv_scale_fallback"
+
+        inv_pred_map = raw_depth.astype(np.float64) * a + b

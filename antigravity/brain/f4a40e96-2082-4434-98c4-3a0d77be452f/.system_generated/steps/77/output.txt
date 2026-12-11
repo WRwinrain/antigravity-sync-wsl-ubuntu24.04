@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+1:import io
+2:from fastapi import FastAPI, HTTPException, Query
+3:from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
+4:from reportlab.lib import pagesizes
+5:from reportlab.lib.units import mm
+6:from reportlab.pdfgen import canvas
+722:    import uvicorn

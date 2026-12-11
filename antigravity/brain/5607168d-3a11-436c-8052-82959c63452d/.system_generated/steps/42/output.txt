@@ -1,0 +1,35 @@
+Created At: 2026-12-09T11:48:06+09:00
+Completed At: 2026-12-09T11:48:07+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:179:    const intrWarn = document.getElementById('sensorIntrUnsavedWarn');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:258:    renderSensorIntrinsicsWorkspaceEditor(state.sensorDraftIntrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:499:    updateSensorIntrSummary(cfg.intrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:549:function updateSensorIntrSummary(intr) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:550:    const box = document.getElementById('sensorIntrSummaryBox');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:551:    const txt = document.getElementById('sensorIntrSummaryText');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:564:async function computeAndSaveSensorIntrinsics() {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:577:        renderSensorIntrinsicsWorkspaceEditor(state.sensorDraftIntrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:578:        updateSensorIntrSummary(state.sensorDraftIntrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:620:        renderSensorIntrinsicsWorkspaceEditor(state.sensorDraftIntrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:621:        updateSensorIntrSummary(state.sensorDraftIntrinsics);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:768:function renderSensorIntrinsicsWorkspaceEditor(intr) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:772:    const tbody = document.getElementById('sensorIntrinsicsTableBody');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1440:    const intrWarn = document.getElementById('imgSensorIntrUnsavedWarn');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1494:    const intrBadge = document.getElementById('imgSensorIntrBadge');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1495:    const intrSum = document.getElementById('imgSensorIntrSummaryText');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1496:    const intrSyncBadge = document.getElementById('imgSensorIntrSyncBadge');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1625:async function openImageSensorIntrModal() {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1665:    document.getElementById('imgSensorIntrModal').classList.remove('hidden');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1702:async function submitImageSensorIntrModal() {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1738:        closeModal('imgSensorIntrModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1745:function copyScenarioSensorIntrinsicsToImage() {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:610:    const senIntrBadge = document.getElementById('scSensorIntrStateBadge');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:613:        lock_batch_restore: "Batch restoring raw originals...",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:154:            const imgSenModal = document.getElementById('imgSensorIntrModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:166:                closeModal('imgSensorIntrModal');
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:252:                                        <tbody id="sensorIntrinsicsTableBody" class="divide-y divide-gray-800/80"></tbody>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:494:                                    <span id="imgSensorIntrSyncBadge" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-gray-800 text-gray-400">-</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:495:                                    <span id="imgSensorIntrBadge" class="text-[10px] font-mono text-teal-300">-</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:498:                            <div id="imgSensorIntrUnsavedWarn" class="hidden bg-amber-950/80 border border-amber-500/80 text-amber-200 px-2.5 py-1.5 rounded text-[10px] font-semibold" data-i18n="warn_sensor_intr_not_saved">

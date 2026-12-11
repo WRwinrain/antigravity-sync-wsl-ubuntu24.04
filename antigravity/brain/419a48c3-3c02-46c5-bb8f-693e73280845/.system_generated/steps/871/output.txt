@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+8:    <script src="https://cdn.tailwindcss.com"></script>
+572:    <script src="/static/js/i18n.js?v=3.9"></script>
+573:    <script src="/static/js/state.js?v=3.9"></script>
+574:    <script src="/static/js/api.js?v=3.9"></script>
+575:    <script src="/static/js/canvas.js?v=3.9"></script>
+576:    <script src="/static/js/explorer.js?v=3.9"></script>
+577:    <script src="/static/js/calibration.js?v=3.9"></script>
+578:    <script src="/static/js/measurements.js?v=3.9"></script>
+579:    <script src="/static/js/main.js?v=3.9"></script>

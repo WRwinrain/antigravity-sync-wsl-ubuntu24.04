@@ -1,0 +1,9 @@
+Created At: 2026-12-08T15:26:26+09:00
+Completed At: 2026-12-08T15:26:39+09:00
+Command exited with code 0.
+
+Command output:
+=== ZIP CONTENTS ===
+word/document.xml
+word/_rels/document.xml.rels
+Extracted 155 lines to /home/winrain/.gemini/antigravity/brain/d0f2f356-7cb7-433a-86be-d5e10ce0aec5/scratch/sensors_draft_extracted.txt

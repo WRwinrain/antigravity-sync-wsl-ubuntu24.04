@@ -1,0 +1,26 @@
+Created At: 2026-12-08T14:03:59+09:00
+Completed At: 2026-12-08T14:04:26+09:00
+The search for ""Deep Reinforcement Learning" "Edge Computing" "Survey" 2020 OR 2021 OR 2022 OR 2023 "IEEE Communications Surveys" DOI" returned the following summary:
+Here are prominent comprehensive survey papers published in ***IEEE Communications Surveys & Tutorials*** between 2020 and 2023 that focus on **Deep Reinforcement Learning (DRL)**, **Edge Computing**, and closely related paradigms like **Edge Intelligence (EI)** and the **Internet of Things (IoT)**, complete with their DOIs:
+
+1. **Convergence of Edge Computing and Deep Learning: A Comprehensive Survey**[1]
+   * **Focus:** Explores the integration of edge computing and deep learning (including edge intelligence and intelligent edge architectures such as computation offloading and resource management).
+   * **Year:** 2020[1]
+   * **DOI:** [10.1109/COMST.2020.2970550](https://doi.org/10.1109/COMST.2020.2970550)[1]
+
+2. **Deep Reinforcement Learning for Autonomous Internet of Things: Model, Applications and Challenges**[2]
+   * **Focus:** Provides a detailed tutorial on DRL and surveys its application across edge/fog/cloud servers for autonomous IoT environments, resource allocation, and task management.
+   * **Year:** 2020[2]
+   * **DOI:** [10.1109/COMST.2020.2988367](https://doi.org/10.1109/COMST.2020.2988367)[2]
+
+3. **Deep Reinforcement Learning Based Resource Allocation in Wireless Networks**[3]
+   * **Focus:** Comprehensive review of DRL algorithms applied to radio resource management, multi-access edge computing, and dynamic wireless environments.
+   * **Year:** 2020[3]
+   * **DOI:** [10.1109/COMST.2020.3010310](https://doi.org/10.1109/COMST.2020.3010310)[3]
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGknwvZYJ2j9K7YA6qu2dPSIkkoCPvpdaKMqXhCakzSMVWTWluX2xhFLwK-89yQ4Eai2NKJ9v4KdwflwrCww_qRfG7nb6LJME2OKDkuON2iEaPh6YxXykMtHoJuAra2VUYqrwa_YKdJeNQvm5HrDnyI70-EPf5CWI4PFAysg2otewO_CcCIP0F62RayJkRC4a78s35iOdDPrivOot6eOLZyXItjmj-5klhXpboaVV7z)
+[2] [laas.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy_lLm1GBmueaNdu1pJtMHMrofIszKAoDQgsCDyq6-v3mYdv6KWpa6vSU2yqLQ5Ko3rYa03ZlKLp_nqQr0jaEPn0oOlSFBUdESZaLGxJGIFClxe1Yt-0pcmVPdOWluuZ0RzRTL16sYsM4it8Lih4CqK3eDtp8EqdothN5a3v7ZH_ujfXDLBs1sizXe)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX9QVT3DJy5JKJAPFJ_b1M9UByTAOseNZnuGgODOWFUWqL9BDFL7nN0fJXWBpgvKnM4n71hsrSUfagKMs0yYKNOVlroS9zsSkpqjmrufK0zw_bmquiu10CKByjWgJr6vaClYuOuOsEbSnF2QL0lcfw15I864keck6Ny-M6a5RPe4Tw0wePCqErGDa7QGqZIbCGM7e5zmQPRrzrnMDKJVhOwjRxj2rHXzH3OplEM_2FAwQlDTKKG1FP5jVugsgo)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

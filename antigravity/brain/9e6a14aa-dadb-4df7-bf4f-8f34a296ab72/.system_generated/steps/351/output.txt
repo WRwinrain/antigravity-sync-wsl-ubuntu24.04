@@ -1,0 +1,19 @@
+The search for ""Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation" CVPR 2024 pages BibTeX" returned the following summary:
+Here is the BibTeX citation for the CVPR 2024 paper **"Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation"** (introducing *Marigold*)[1][2]:
+
+```bibtex
+@InProceedings{Ke_2024_CVPR,
+    author    = {Ke, Bingxin and Obukhov, Anton and Huang, Shengyu and Metzger, Nando and Daudt, Rodrigo Caye and Schindler, Konrad},
+    title     = {Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2024},
+    pages     = {9492-9502}
+}
+```
+
+Sources:
+[1] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH4tSu61RGCvYebKnwPBsOIc3mazTNxZCHjbXfMKDEtTQnoTr5WDvlnvWSCgUJqIaWRgD_FyI_BzyogK1FQN630jSK0S28jJrzr7a7hnX8yNN2F18dUEmDyxA=)
+[2] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOiMvxToqMOqfhyNcCMLgUPXZF-vAzCC0IgSMO36_YHCCnoGHaxYpVHgVO5oDnniNFAJIijGrQHvUZuC-KQ0TBG6KTe72K8UZA6iY52ifecm7AubvNxqsnerhDb9W_ZRUWjCkx8GFWIlRnXXRzw25DwfqIOxFNuMQGEERuXUOo_suwy2j5Bj0YAquniHZxN3qZoC1GmCVvOU6g5xBJO_7sedzZnZOlZop-FGN-3d7k-kR5DFhaTh8P0FWQeciAnp80Uh7rZZ2wD3i6Okd9Sw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

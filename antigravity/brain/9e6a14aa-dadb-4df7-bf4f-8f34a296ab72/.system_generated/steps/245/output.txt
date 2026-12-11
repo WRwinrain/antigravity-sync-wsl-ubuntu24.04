@@ -1,0 +1,12 @@
+The search for ""Towards Robust Monocular Depth Estimation: Mixing Datasets" Ranftl IEEE TPAMI volume pages year" returned the following summary:
+* **Journal:** IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)[1]
+* **Volume:** 44[1]
+* **Issue:** 3[2]
+* **Pages:** 1623–1637[1]
+* **Year:** 2022 (preprint/early access online in 2020; official publication year in volume 44 is 2022)[1][2]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt8Gh3io4bb41yGzOQ8ZEVaz98zf_ydmT3RrfGV--kd8ksWIJr976v2hN60MJY_TpfVRAMOg3ZvEiO3NpoOh_B-QsWizhFZ_hPTJc2KcUzEzJSsbOTEtcsNtyR6b_LkBrtJxLcq8fceGCJxHUHNQwvhasvIEBpo6TkzNhJbXUQk-66bD6dqcjSudDuJjB6WZzvRNp8H9doNeaMBjS7ly63ekd65O3-u3nna-XpyUmrkL35o1dL0F8FSH4t38BNoLqIq7i25drvZm4=)
+[2] [google.be](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz46BuDA4aCM_7llg4QcZyOVoxLT7uF7R8ho7dpqaBk5ehaQMI6AABpu-tIEnVt_hC9gy65n-dOKgkpklLk3Tlc1shA1aex1phpMMSxM2KRlOuryvwpdWsn3MnSibAZFdeqL_2L0S0kLGbwCZrY_19uA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

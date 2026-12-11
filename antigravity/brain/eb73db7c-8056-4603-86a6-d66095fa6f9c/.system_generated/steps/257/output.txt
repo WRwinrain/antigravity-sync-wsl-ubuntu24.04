@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/depth_anything_3/api.py

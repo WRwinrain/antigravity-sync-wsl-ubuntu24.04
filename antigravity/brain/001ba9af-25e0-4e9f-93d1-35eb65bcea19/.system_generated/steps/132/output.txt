@@ -1,0 +1,3 @@
+Created At: 2026-12-01T13:53:42+09:00
+Completed At: 2026-12-01T13:53:49+09:00
+Made 22 replacements in /home/winrain/projects/MonoDistVision/module_guide.md starting at line 23 (+22/-22 lines).

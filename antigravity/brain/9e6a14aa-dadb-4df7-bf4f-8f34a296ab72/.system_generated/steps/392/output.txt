@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+docx in venv: False
+lxml in venv: False
+/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf exists: True
+/mnt/c/Windows/Fonts/malgun.ttf exists: False
+/mnt/c/Windows/Fonts/malgunbd.ttf exists: False

@@ -1,0 +1,12 @@
+Created At: 2026-12-02T15:11:31+09:00
+Completed At: 2026-12-02T15:11:32+09:00
+Command exited with code 0.
+
+Command output:
+depth_algo/metadepth/da2/dpt.py:36:    "HyDenDepthAnything",
+depth_algo/metadepth/da2/dpt.py:900:        vit_internal_resolution: Optional[Tuple[int, int]] = None,
+depth_algo/metadepth/da2/dpt.py:911:            vit_internal_resolution: Internal resolution for ViT
+depth_algo/metadepth/da2/dpt.py:922:        self.vit_internal_resolution = vit_internal_resolution
+depth_algo/metadepth/da2/dpt.py:1099:        if not training and self.vit_internal_resolution is not None:
+depth_algo/metadepth/da2/dpt.py:1100:            target_w, target_h = self.vit_internal_resolution
+depth_algo/metadepth/da2/dpt.py:1183:class HyDenDepthAnything(DepthAnything):

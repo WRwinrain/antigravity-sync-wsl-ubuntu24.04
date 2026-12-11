@@ -1,0 +1,43 @@
+Created At: 2026-12-03T17:59:01+09:00
+Completed At: 2026-12-03T17:59:02+09:00
+Command exited with code 0.
+
+Command output:
++    parser.add_argument(
++        "--depth-extract-mode",
++        choices=("median", "foreground"),
++        default="median",
++        help="측정점 국소 패치 깊이 추출 방식 (기본값: median | foreground=모서리 배경번짐 완화 전경우선)",
++    )
++    parser.add_argument(
++        "--fg-percentile",
++        type=float,
++        default=20.0,
++        help="depth-extract-mode=foreground일 때 사용할 하위 백분위수 (기본값: 20.0)",
++    )
++    parser.add_argument(
++        "--depth-extract-modes",
++        type=str,
++        default=None,
++        help="복수 깊이 추출 방식 동시 비교 (예: 'median,foreground'). 지정 시 다중 조건 비교 모드 활성화",
++    )
++    parser.add_argument(
++        "--calibrators",
++        type=str,
++        default=None,
++        help="센서 보정 전략 지정 (예: 'auto', 'none,scale,ransac_local_scale', 'inv_affine'). 미지정 시 미보정",
++    )
+ 
+--
+     parser.add_argument("--worker-task-id", type=int, default=None, help=argparse.SUPPRESS)
+@@ -952,11 +1012,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
+     parser.add_argument("--save-dist-vis", type=int, default=1, help=argparse.SUPPRESS)
+     parser.add_argument("--save-est-k", type=int, default=1, help=argparse.SUPPRESS)
+     parser.add_argument("--save-depth-npy", type=int, default=0, help=argparse.SUPPRESS)
++    parser.add_argument("--save-calib-vis", type=int, default=0, help=argparse.SUPPRESS)
+     return parser
+ 
+ 
+-def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool]:
+-    """CLI `--save-images` 인자를 파싱하여 (depth_vis, dist_vis, est_k, depth_npy)를 반환합니다."""
++def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool, bool]:

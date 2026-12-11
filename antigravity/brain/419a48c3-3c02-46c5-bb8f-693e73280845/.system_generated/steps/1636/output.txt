@@ -1,0 +1,11 @@
+Created At: 2026-12-03T17:25:39+09:00
+Completed At: 2026-12-03T17:25:42+09:00
+Command exited with code 1.
+
+Command output:
+[OK] py_compile passed for all 6 Python files
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+  File "/home/winrain/projects/MonoDistVision/dataset_manager/services/sensor_service.py", line 7, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'

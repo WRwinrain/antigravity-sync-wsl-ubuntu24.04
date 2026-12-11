@@ -1,0 +1,33 @@
+Created At: 2026-12-03T10:42:28+09:00
+Completed At: 2026-12-03T10:42:32+09:00
+Command exited with code 0.
+
+Command output:
+dataset_manager
+dataset_manager/app.py
+dataset_manager/requirements.txt
+dataset_manager/routers
+dataset_manager/routers/__init__.py
+dataset_manager/routers/calibration.py
+dataset_manager/routers/images.py
+dataset_manager/routers/scenarios.py
+dataset_manager/schemas
+dataset_manager/schemas/__init__.py
+dataset_manager/schemas/models.py
+dataset_manager/services
+dataset_manager/services/__init__.py
+dataset_manager/services/calibration_service.py
+dataset_manager/services/image_service.py
+dataset_manager/static
+dataset_manager/static/css
+dataset_manager/static/css/style.css
+dataset_manager/static/index.html
+dataset_manager/static/js
+dataset_manager/static/js/api.js
+dataset_manager/static/js/calibration.js
+dataset_manager/static/js/canvas.js
+dataset_manager/static/js/explorer.js
+dataset_manager/static/js/i18n.js
+dataset_manager/static/js/main.js
+dataset_manager/static/js/measurements.js
+dataset_manager/static/js/state.js

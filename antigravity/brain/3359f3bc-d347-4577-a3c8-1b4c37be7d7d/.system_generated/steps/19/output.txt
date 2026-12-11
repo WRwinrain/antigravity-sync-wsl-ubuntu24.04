@@ -1,0 +1,55 @@
+Created At: 2026-11-26T09:22:02+09:00
+Completed At: 2026-11-26T09:22:08+09:00
+Command exited with code 0.
+
+Command output:
+from __future__ import annotations
+
+import argparse
+from dataclasses import dataclass
+import importlib
+import json
+import os
+from pathlib import Path
+import re
+import shlex
+import shutil
+import subprocess
+import sys
+import time
+from typing import Any, Dict, List, Optional, Sequence, Tuple
+
+# ==============================================================================
+# [사용자 설정] 1 ~ 7번 알고리즘 자체 실행 구성 및 가상환경(venv / uv / conda) 매핑
+# ==============================================================================
+# - 외부 1~7번 main 스크립트 파일을 참조하지 않고, 아래의 models 설정을 바탕으로
+#   각 알고리즘의 가상환경에서 MDV.analysis.run_benchmark를 직접 구동합니다.
+# - 가상환경은 프로젝트 폴더 내 `venvs/` (uv 또는 python -m venv) 및 시스템 Conda 환경을
+#   모두 자동 스캔하며, 환경이 실제로 감지된 알고리즘만 실행 화면에서 선택 가능하도록 활성화됩니다.
+TASKS: List[Dict[str, Any]] = [
+    {
+        "id": 1,
+        "name": "UniDepth V2",
+        "conda_env": "unidepth",
+        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth", "1.unidepth"],
+        "models": [
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": True},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": True},
+
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": True},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": True},
+
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": False},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": True},
+            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": True},
+        ],
+    },
+    {
+        "id": 2,
+        "name": "Metric3D V2",
+        "conda_env": "metric3d",

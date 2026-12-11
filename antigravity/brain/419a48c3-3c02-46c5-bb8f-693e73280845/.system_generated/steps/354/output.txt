@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:438:            if (info && info.has_exif_k) {

@@ -1,0 +1,93 @@
+Command exited with code 0.
+
+Command output:
+========================================================================
+ 전체 비교 통합 요약 리포트 (4가지 개선 조합: base / opt1_fg / opt2_local / opt12_both)
+ Model: DA3 (da3nested-giant-large) | Goal Accuracy: Abs Error < 5.0%
+========================================================================
+
+[01_1DToF_sample] (sensor=tof_1d, images=4)
+  Method                   | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |     <5% Pass
+  ------------------------------------------------------------------------------------------
+  abs_raw__base            |       4 |      21.42% |     33.55% |           3.61 |   0/4   (  0.0%)
+  abs_raw__opt1_fg         |       4 |      22.89% |     32.56% |           3.92 |   0/4   (  0.0%)
+  abs_scale__base          |       4 |      12.20% |     20.46% |           2.00 |   0/4   (  0.0%)
+  abs_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+  abs_scale__opt2_local    |       4 |      12.20% |     20.46% |           2.00 |   0/4   (  0.0%)
+  abs_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+  rel_scale__base          |       4 |      12.20% |     20.46% |           2.00 |   0/4   (  0.0%)
+  rel_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+  rel_scale__opt2_local    |       4 |      12.20% |     20.46% |           2.00 |   0/4   (  0.0%)
+  rel_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+
+[02_8x8ToF_sample] (sensor=tof_zone, images=4)
+  Method                   | Targets | Mean Err(%) | Max Err(%) | Mean |Err|(cm) |     <5% Pass
+  ------------------------------------------------------------------------------------------
+  abs_raw__base            |       4 |      23.72% |     40.99% |           3.72 |   0/4   (  0.0%)
+  abs_raw__opt1_fg         |       4 |      26.27% |     42.36% |           4.16 |   0/4   (  0.0%)
+  abs_scale__base          |       4 |      13.31% |     18.59% |           2.22 |   0/4   (  0.0%)
+  abs_affine__base         |       4 |      11.37% |     12.24% |           1.85 |   0/4   (  0.0%)
+  abs_scale__opt1_fg       |       4 |       7.37% |     11.01% |           1.19 |   1/4   ( 25.0%)
+  abs_affine__opt1_fg      |       4 |      10.17% |     11.65% |           1.68 |   0/4   (  0.0%)
+  abs_scale__opt2_local    |       4 |      12.64% |     18.26% |           2.12 |   0/4   (  0.0%)
+  abs_affine__opt2_local   |       4 |      11.10% |     12.37% |           1.80 |   0/4   (  0.0%)
+  abs_scale__opt12_both    |       4 |       6.73% |      9.95% |           1.10 |   1/4   ( 25.0%)
+  abs_affine__opt12_both   |       4 |       8.47% |      9.34% |           1.34 |   0/4   (  0.0%)
+  rel_scale__base          |       4 |      13.31% |     18.59% |           2.22 |   0/4   (  0.0%)
+  rel_affine__base         |       4 |      11.37% |     12.24% |           1.85 |   0/4   (  0.0%)
+  rel_scale__opt1_fg       |       4 |       7.37% |     11.01% |           1.19 |   1/4   ( 25.0%)
+  rel_affine__opt1_fg      |       4 |      10.17% |     11.65% |           1.68 |   0/4   (  0.0%)
+  rel_scale__opt2_local    |       4 |      12.64% |     18.26% |           2.12 |   0/4   (  0.0%)
+  rel_affine__opt2_local   |       4 |      11.10% |     12.37% |           1.80 |   0/4   (  0.0%)
+  rel_scale__opt12_both    |       4 |       6.73% |      9.95% |           1.10 |   1/4   ( 25.0%)
+  rel_affine__opt12_both   |       4 |       8.47% |      9.34% |           1.34 |   0/4   (  0.0%)
+=== CSVs ===
+chart1_algorithm_all_backbones_aggregated.csv
+chart1_algorithm_detail_range_performance.csv
+chart1_algorithm_overall_error.csv
+chart1_algorithm_range_performance.csv
+chart2_all_backbones_range_summary.csv
+chart2_backbone_model_comparison.csv
+chart2_best_backbone_by_distance.csv
+chart2_best_backbone_by_distance_std.csv
+chart3_deviation_group_members.csv
+chart3_distance_by_algorithm.csv
+chart3_distance_by_algorithm_std.csv
+chart3_distance_overall_and_groups.csv
+chart4_all_models_by_distance_matrix.csv
+chart4_angle_accuracy_1d.csv
+chart4_angle_pitch_1d.csv
+chart4_angle_yaw_1d.csv
+chart4_best_model_per_distance.csv
+chart5_angle_pitch_yaw_heatmap.csv
+chart5_angle_pitch_yaw_matrix.csv
+chart6_track_abcd_comparison.csv
+chart6_track_abcd_short_range.csv
+chart6_track_abcd_unidepth_da3_detail.csv
+chart6_track_abcd_very_short_range.csv
+chart7_inference_time_all_tracks.csv
+chart7_inference_time_and_tradeoff.csv
+chart7_single_vs_multi_object.csv
+chart8_gt_vs_estimated_scatter.csv
+chart8_single_vs_multi_by_distance.csv
+chart8_single_vs_multi_object.csv
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:2:DepthAnything,da3nested-giant-large,Track A,DepthAnythingV3,★ Best 대표모델,41.32,31.39,64.32,27.1,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:4:DepthAnything,da3nested-giant-large,Track B,DepthAnythingV3,-,63.88,37.94,123.94,44.5,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:11:MetaDepth,hyden_mogev2_metric_point,Track D,MetaDepth,★ Best 대표모델,90.05,45.96,192.17,56.59,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:12:Metric3D_V2,metric3d_vit_large,Track A,Metric3D_V2,★ Best 대표모델,55.49,41.91,86.95,48.06,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:13:Metric3D_V2,metric3d_vit_small,Track A,Metric3D_V2,-,118.68,43.23,293.42,55.46,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:14:Metric3D_V2,metric3d_vit_giant2,Track A,Metric3D_V2,-,809.8,385.33,1792.93,394.65,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:15:Metric3D_V2,metric3d_convnext_large,Track A,Metric3D_V2,-,7489.29,5301.24,12557.11,402.14,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:16:NDDepth,NDDepth_N,Track A,NDDepth,★ Best 대표모델,80.05,26.35,204.42,34.14,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:17:PatchRefinerV2,patchrefinerv2_cityscapes,Track A,PatchRefinerV2,★ Best 대표모델,633.09,334.14,1325.49,393.02,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:18:UniDepthV2,unidepth-v2-vitl14,Track C,UniDepthV2,★ Best 대표모델,67.23,29.45,154.74,32.65,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:19:UniDepthV2,unidepth-v2-vitb14,Track C,UniDepthV2,-,83.83,34.32,198.51,37.72,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:20:UniDepthV2,unidepth-v2-vitb14,Track B,UniDepthV2,-,116.06,52.58,263.08,65.2,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:21:UniDepthV2,unidepth-v2-vitb14,Track D,UniDepthV2,-,117.5,53.65,265.37,66.61,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:22:UniDepthV2,unidepth-v2-vitl14,Track B,UniDepthV2,-,104.78,55.61,218.65,67.03,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:23:UniDepthV2,unidepth-v2-vits14,Track C,UniDepthV2,-,113.91,55.75,248.61,65.87,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:24:UniDepthV2,unidepth-v2-vitl14,Track D,UniDepthV2,-,106.18,56.78,220.62,68.27,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:25:UniDepthV2,unidepth-v2-vitb14,Track A,UniDepthV2,-,141.06,73.61,297.26,86.06,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:26:UniDepthV2,unidepth-v2-vits14,Track B,UniDepthV2,-,153.84,79.89,325.13,102.21,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:27:UniDepthV2,unidepth-v2-vitl14,Track A,UniDepthV2,-,130.68,80.44,247.03,92.38,3084
+절대 깊이 추정 비교분석 결과 데이터/csv/chart2_all_backbones_range_summary.csv:28:UniDepthV2,unidepth-v2-vits14,Track D,UniDepthV2,-,155.48,81.05,327.89,103.07,3084

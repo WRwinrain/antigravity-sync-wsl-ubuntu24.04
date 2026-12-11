@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+SUCCESS: unified A-headers=45, unified body endings=145, oMath=26
+A-header distinct color sets: {('1E293B', '2563EB')}
+Remaining non-dot paragraphs: 15
+  [P17] • 기존 논문 제시 성능: In-domain 3.2~8.7%, 미학습 실내 Zero-shot 6.3~43.6%(AbsRel)
+  [P50] • 기준값 세팅 오차: 보급형 수동 계측 도구(레이저 측정기·줄자·각도기·자) 및 육안 정렬에 따른 기준값 오차
+  [P55] • 카메라·렌즈: Hikrobot 산업용 글로벌 셔터 카메라 + 12mm 렌즈
+  [P56] • 촬영 거리: Very Short(0.3~1.0m) 및 Short(1.5~3.0m) 총 8구간
+  [P57] • 촬영 각도: Pitch(-15°~+30° 4종) × Yaw(-30°~+30° 5종) 총 20개 매트릭스
+  [P58] • 대상 물체·배경: 단색 흰색 파티션 배경 + 무텍스처 소형 박스(단일 / 다중 3개)
+  [P59] • 조명: 일반 실내 고정 조명 사용(조명 변화별 비교 실험 미수행)
+  [P68] • 실제 계산 수식: Pi=xi+0.5-cxZifxyi+0.5-cyZifyZi, i=1,2 추정 길이 Lest=P1-P22
+  [P86] • 최적 구간 성능: 전체 구간 Depth Anything V3 41.32%, 2.0m 구간 ZoeDepth(ZoeD_NK) 16.09%·NDDepth(NDDep
+  [P96] • 5 FPS 이상 대역: UniDepthV2(vits14 Track C) 5.98 FPS(167.22ms)이나 Short Range 오차 55.75%(전체 11
+  [P97] • 준실시간 대역: Metric3D_V2(vit_small) 4.79 FPS(오차 43.23%), UniDepthV2(vitb14 Track C) 4.01 FPS
+  [P102] • 실험실 한계: 통제 환경에서도 초근접(0.3~1.0m) 최고 성능 모델(DA3 Track A) 평균 오차 64.32%(0.3m 98.03% ~ 1.0m 54.
+  [P132] • 1D ToF 샘플(4장, DA3): 미보정 21.42% → Scale 보정+전경 추출 10.62%(2/4장 5% 미만: 1.92%, 4.04%)
+  [P133] • 8×8 ToF 샘플(4장, DA3): 미보정 23.72% → Scale+전경 추출+RANSAC 국소 가중 6.73%(최대 9.95%, 개별 3.69%)
+  [P167] A7. [수행 일정 별도 기입 예정]

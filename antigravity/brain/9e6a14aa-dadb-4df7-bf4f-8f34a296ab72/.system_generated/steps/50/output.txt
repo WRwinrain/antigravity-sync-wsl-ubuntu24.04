@@ -1,0 +1,205 @@
+Command exited with code 0.
+
+Command output:
+=== MDV/sensors/tof_1d.py ===
+  L11:     """1D 단일 빔 ToF 센서(예: VL53L1X) 핸들러.
+  L19:     default_calib_roi_scale: float = 0.6
+  L24:         if patched.get("fov_h_deg") is None:
+  L25:             patched["fov_h_deg"] = 27.0
+  L26:         if patched.get("fov_v_deg") is None:
+  L27:             patched["fov_v_deg"] = patched["fov_h_deg"]
+  L39:         patched.setdefault("valid_statuses", [0])
+  L71:         blended = cv2.addWeighted(overlay, 0.20, canvas, 0.80, 0.0)
+  L85:                 lbl = f"1D ToF: {z['distance_m']:.3f}m ({z['distance_mm']:.0f}mm)" if z["is_valid"] else "1D ToF: INVALI
+  L95:         valid_st = sp.get("valid_statuses") or [0]
+  L97:             "# 1D ToF Sensor Measurement Sample (VL53L1X)",
+  L98:             f"# 단위: mm ([distance_mm] 또는 단순 숫자 1개만 입력 가능), 유효 상태: {valid_st}",
+  L99:             "# [target_status]와 [signal] 섹션은 선택 사항입니다.",
+  L101:             "[distance_mm]",
+  L104:             "[target_status]",
+  L117:             "valid_statuses": valid_st,
+  L120:                 f"• 섹션형(.txt): [distance_mm] 아래에 거리 1개, [target_status](선택, 유효값 {valid_st}), [signal](선택)\n"
+  L122:                 "• JSON(.json): {\"distance_mm\": 1050, \"target_status\": 0, \"signal\": 145.2}"
+  L126:                 f"• Sectioned (.txt): 1 value under [distance_mm], optional [target_status] (valid: {valid_st}), [signal
+  L128:                 "• JSON (.json): {\"distance_mm\": 1050, \"target_status\": 0, \"signal\": 145.2}"
+=== MDV/sensors/tof_zone.py ===
+  L36:     fov_h_deg: float,
+  L37:     fov_v_deg: float,
+  L47:         edge_ax = np.linspace(-fov_h_deg / 2.0, fov_h_deg / 2.0, n_cols + 1, dtype=np.float64)
+  L48:         edge_ay = np.linspace(-fov_v_deg / 2.0, fov_v_deg / 2.0, n_rows + 1, dtype=np.float64)
+  L57:         max_tx = math.tan(math.radians(fov_h_deg) / 2.0)
+  L58:         max_ty = math.tan(math.radians(fov_v_deg) / 2.0)
+  L91:     """NxM Zone ToF 센서(예: VL53L5CX, VL53L8CX) 공용 핸들러."""
+  L104:         fov_input_mode = str(spec.get("fov_input_mode") or "hv").strip().lower()
+  L109:         fov_h = spec.get("fov_h_deg")
+  L110:         fov_v = spec.get("fov_v_deg")
+  L111:         fov_diag = spec.get("fov_diag_deg")
+  L113:         if fov_input_mode == "diag" and fov_diag is not None:
+  L114:             fov_diag = float(fov_diag)
+  L116:                 half_tan_d = math.tan(math.radians(fov_diag) / 2.0)
+  L117:                 fov_h = math.degrees(2.0 * math.atan(half_tan_d * (ar_w / diag_norm)))
+  L118:                 fov_v = math.degrees(2.0 * math.atan(half_tan_d * (ar_h / diag_norm)))
+  L120:                 fov_h = fov_diag * (ar_w / diag_norm)
+  L121:                 fov_v = fov_diag * (ar_h / diag_norm)
+  L123:             fov_h = float(fov_h if fov_h is not None else 45.0)
+  L124:             fov_v = float(fov_v if fov_v is not None else 45.0)
+  L126:                 half_tan_h = math.tan(math.radians(fov_h) / 2.0)
+  L127:                 half_tan_v = math.tan(math.radians(fov_v) / 2.0)
+  L128:                 fov_diag = math.degrees(2.0 * math.atan(math.hypot(half_tan_h, half_tan_v)))
+  L130:                 fov_diag = math.hypot(fov_h, fov_v)
+  L136:             max_tx = math.tan(math.radians(fov_h) / 2.0)
+  L137:             max_ty = math.tan(math.radians(fov_v) / 2.0)
+  L150:             edge_ax = np.linspace(-fov_h / 2.0, fov_h / 2.0, n_cols + 1, dtype=np.float64)
+  L151:             edge_ay = np.linspace(-fov_v / 2.0, fov_v / 2.0, n_rows + 1, dtype=np.float64)
+  L168:             "fov_h_deg": round(float(fov_h), 4),
+  L169:             "fov_v_deg": round(float(fov_v), 4),
+  L170:             "fov_diag_deg": round(float(fov_diag), 4),
+  L221:         valid_statuses = [int(s) for s in (spec.get("valid_statuses") or [5, 9])]
+  L227:         status_vals: Optional[List[int]] = None
+  L236:         # 1) JSON 포맷 시도 (섹션 헤더 [distance_mm] 형태가 아닌 경우만)
+  L244:                     if "distance_mm" in parsed:
+  L245:                         dist_vals = np.asarray(parsed["distance_mm"], dtype=np.float64).ravel().tolist()
+  L246:                         explicit_unit = "mm"
+  L252:                     if "target_status" in parsed and parsed["target_status"] is not None:
+  L253:                         status_vals = [int(round(x)) for x in np.asarray(parsed["target_status"]).ravel().tolist()]
+  L261:             # 2) 섹션형 .txt ([distance_mm], [target_status], [signal]) 또는 일반 행렬/CSV 파싱
+  L282:                 if "distance_mm" in sections:
+  L283:                     dist_vals = _parse_number_tokens(sections["distance_mm"])
+  L284:                     explicit_unit = "mm"
+  L291:                 if "target_status" in sections:
+  L292:                     status_vals = [int(round(x)) for x in _parse_number_tokens(sections["target_status"])]
+  L293:                 elif "status" in sections:
+  L294:                     status_vals = [int(round(x)) for x in _parse_number_tokens(sections["status"])]
+  L310:         # 단위 판별 (auto / mm / m)
+  L312:         if unit_req in ("mm", "m"):
+  L314:         elif explicit_unit in ("mm", "m"):
+  L319:             used_unit = "mm" if med > 20.0 else "m"
+  L321:         dist_mm_arr = dist_arr if used_unit == "mm" else dist_arr * 1000.0
+  L322:         dist_m_arr = dist_mm_arr / 1000.0
+  L324:         has_explicit_status = False
+  L325:         if status_vals is not None and len(status_vals) == expected_n:
+  L326:             status_arr = np.asarray(status_vals, dtype=np.int32).reshape((n_rows, n_cols))
+  L327:             has_explicit_status = True
+  L329:             if status_vals is not None and len(status_vals) != expected_n:
+  L330:                 warnings.append(f"target_status 개수({len(status_vals)})가 맞지 않아 기본 유효 상태로 처리합니다.")
+  L331:             default_ok = valid_statuses[0] if valid_statuses else 5
+  L332:             status_arr = np.full((n_rows, n_cols), default_ok, dtype=np.int32)
+  L339:         status_ok = np.isin(status_arr, valid_statuses) if has_explicit_status else np.ones((n_rows, n_cols), dtype=bool
+  L340:         range_ok = (dist_m_arr >= min_d_m) & (dist_m_arr <= max_d_m) & np.isfinite(dist_m_arr)
+  L341:         valid_mask = status_ok & range_ok
+  L346:             warnings.append("유효 거리 범위 및 상태 기준을 통과한 존이 0개입니다. 단위(mm/m)가 맞는지 확인하세요.")
+  L348:         summary = {
+  L366:             "has_explicit_status": has_explicit_status,
+  L367:             "valid_statuses": valid_statuses,
+  L370:             "distance_mm": np.round(dist_mm_arr, 2).tolist(),
+  L371:             "target_status": status_arr.tolist(),
+  L374:             "summary": summary,
+  L398:             float(intrinsics.get("fov_h_deg", 45.0)),
+  L399:             float(intrinsics.get("fov_v_deg", 45.0)),
+  L405:         dist_mm = np.asarray(measurement["distance_mm"], dtype=np.float64).reshape((n_rows, n_cols))
+  L406:         dist_m = dist_mm / 1000.0
+  L407:         status_arr = np.asarray(
+  L408:             measurement.get("target_status") or np.zeros((n_rows, n_cols), dtype=np.int32),
+  L422:         t_vec = np.array([ext["dx_mm"], ext["dy_mm"], ext["dz_mm"]], dtype=np.float64) / 1000.0
+  L443:         for r in range(n_rows):
+  L444:             for c in range(n_cols):
+  L465:                     "distance_mm": round(float(dist_mm[r, c]), 1),
+  L466:                     "status": int(status_arr[r, c]),
+  L482:     default_calib_roi_scale: float = 0.8
+  L490:         roi_scale: Optional[float] = None,
+  L494:         scale = float(self.default_calib_roi_scale if roi_scale is None else roi_scale)
+  L498:         rois: List[List[int]] = []
+  L531:             rois.append([x1, y1, x2, y2])
+  L540:             rois_xyxy=np.asarray(rois, dtype=np.int32).reshape(-1, 4) if rois else np.zeros((0, 4), dtype=np.int32),
+  L580:             fov_coverage_pct = round(100.0 * (bw * bh) / (img_w * img_h), 1)
+  L583:             fov_coverage_pct = 0.0
+  L591:         du_px = round(fx * (ext["dx_mm"] / 1000.0) / max(med_z, 1e-3), 1)
+  L592:         dv_px = round(fy * (ext["dy_mm"] / 1000.0) / max(med_z, 1e-3), 1)
+  L603:             status = "FAIL"
+  L605:             status = "WARN"
+  L607:             status = "PASS"
+  L610:             "status": status,
+  L616:             "fov_coverage_pct": fov_coverage_pct,
+  L655:         blended = cv2.addWeighted(overlay, 0.20 if is_cov_only else 0.28, canvas, 0.80 if is_cov_only else 0.72, 0.0)
+  L659:         font_scale = max(0.35, min(0.65, img_w / 3200.0))
+  L686:         valid_st = sp.get("valid_statuses") or [5, 9]
+  L690:         for r in range(n_rows):
+  L691:             d_row = [str(1000 + r * 15 + c * 10) for c in range(n_cols)]
+  L692:             s_row = [str(valid_st[0]) for _ in range(n_cols)]
+  L693:             g_row = [f"{120.0 + r * 2.5 + c * 1.5:.1f}" for c in range(n_cols)]
+  L699:             f"# {n_rows}x{n_cols} Zone ToF Sensor Measurement Sample (VL53L5CX)",
+  L700:             f"# 단위: mm ([distance_mm] 또는 [distance_m]), 유효 상태: {valid_st}",
+  L701:             "# [target_status]와 [signal] 섹션은 선택 사항입니다.",
+  L703:             "[distance_mm]",
+  L706:             "[target_status]",
+  L719:             "valid_statuses": valid_st,
+  L722:                 f"• 섹션형(.txt): [distance_mm](필수), [target_status](선택, 유효값 {valid_st}), [signal](선택)\n"
+  L724:                 "• JSON(.json): {\"distance_mm\": [...], \"target_status\": [...], \"signal\": [...]}"
+  L728:                 f"• Sectioned (.txt): [distance_mm] (required), [target_status] (optional, valid: {valid_st}), [signal] 
+  L729:                 "• Plain matrix (.txt/.csv): whitespace or comma-separated numbers\n"
+  L730:                 "• JSON (.json): {\"distance_mm\": [...], \"target_status\": [...], \"signal\": [...]}"
+=== MDV/sensors/presets.json ===
+  L8:       "model_name": "VL53L1X",
+  L9:       "display_name": "1D ToF (VL53L1X)",
+  L14:         "fov_input_mode": "hv",
+  L15:         "fov_h_deg": 27.0,
+  L16:         "fov_v_deg": 27.0,
+  L17:         "fov_diag_deg": null,
+  L23:         "valid_statuses": [0],
+  L32:       "model_name": "VL53L5CX",
+  L33:       "display_name": "8x8 Zone ToF (VL53L5CX)",
+  L38:         "fov_input_mode": "hv",
+  L39:         "fov_h_deg": 45.0,
+  L40:         "fov_v_deg": 45.0,
+  L41:         "fov_diag_deg": 63.0,
+  L47:         "valid_statuses": [5, 9],
+=== MDV/calibrators/linear.py ===
+  L18: def _point_to_segment_dist(
+  L34: def _weighted_median(values: np.ndarray, weights: np.ndarray) -> float:
+  L46: def _compute_ransac_local_weights(
+  L52:     ratio_tol: float = 0.12,
+  L53:     sigma_ratio: float = 0.20,
+  L55:     """1D RANSAC 이상치 제거 + 타깃 선분 근접 가우시안 가중치."""
+  L66:         inliers = np.abs(ratios - r_cand) <= (r_cand * ratio_tol)
+  L80:         sigma_px = max(50.0, float(image_width) * float(sigma_ratio))
+  L91: def _apply_linear(raw_depth: np.ndarray, s: float, t: float) -> np.ndarray:
+  L97: class NoOpCalibrator(BaseDepthCalibrator):
+  L100:     calibrator_id = "none"
+  L104:     def calibrate(
+  L121:             calibrator_id=self.calibrator_id,
+  L137: class ScaleOnlyCalibrator(BaseDepthCalibrator):
+  L140:     calibrator_id = "scale"
+  L144:     def calibrate(
+  L165:             calibrator_id=self.calibrator_id,
+  L181: class RobustAffineCalibrator(BaseDepthCalibrator):
+  L182:     """Huber-IRLS 기반 Scale+Shift(Affine) 보정. 깊이 분산 부족 또는 s<=0 시 Scale-only 안전 폴백."""
+  L184:     calibrator_id = "affine"
+  L188:     def _fit_affine(
+  L204:         def _fallback(reason: str) -> CalibrationResult:
+  L214:                 calibrator_id=self.calibrator_id,
+  L258:             calibrator_id=self.calibrator_id,
+  L274:     def calibrate(
+  L291: class RansacLocalScaleCalibrator(BaseDepthCalibrator):
+  L292:     """1D RANSAC 이상치 제거 + 타깃 근접 가우시안 가중 Scale-only 보정."""
+  L294:     calibrator_id = "ransac_local_scale"
+  L298:     def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+  L299:         self.ratio_tol = ratio_tol
+  L300:         self.sigma_ratio = sigma_ratio
+  L302:     def calibrate(
+  L317:         weights, n_inliers = _compute_ransac_local_weights(
+  L318:             x, y, uv, target_segments, image_size[0], self.ratio_tol, self.sigma_ratio
+  L326:             calibrator_id=self.calibrator_id,
+  L337:             note=f"ransac_inliers={n_inliers}/{x.size}",
+  L343: class RansacLocalAffineCalibrator(RobustAffineCalibrator):
+  L344:     """1D RANSAC 이상치 제거 + 타깃 근접 가우시안 가중 Affine 보정."""
+  L346:     calibrator_id = "ransac_local_affine"
+  L350:     def __init__(self, ratio_tol: float = 0.12, sigma_ratio: float = 0.20):
+  L351:         self.ratio_tol = ratio_tol
+  L352:         self.sigma_ratio = sigma_ratio
+  L354:     def calibrate(
+  L369:         weights, n_inliers = _compute_ransac_local_weights(
+  L370:             x, y, uv, target_segments, image_size[0], self.ratio_tol, self.sigma_ratio
+  L378:             note_prefix=f"ransac_inliers={n_inliers}/{x.size}",
+c0fa6cf (HEAD -> main, origin/main) 센서 데이터 관리 및 보정 기능 추가
+e784efa 깊이 추정 정보 파일 저장 기능 추가 및 센서보정 테스트 코드 추가
+a321235 first commit

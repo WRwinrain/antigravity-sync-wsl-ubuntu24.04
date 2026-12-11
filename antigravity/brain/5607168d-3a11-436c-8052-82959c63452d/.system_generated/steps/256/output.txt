@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 13
+    print(f"[{i}] <{ch.tag.split(\"}\")[-1]}> draw={has_draw} | {txt[:70]}")
+                                  ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,17 @@
+The search for "site:arxiv.org/html/2404.15506 "DIODE" "iBims" "Table III" OR "8.1" OR "24.9"" returned the following summary:
+The query references **Table III** from the arXiv paper **[2404.15506](https://arxiv.org/abs/2404.15506)** (*Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation*)[1][2]. 
+
+In this paper, **Table III** ("Quantitative comparison with SoTA metric depth methods on 5 unseen benchmarks") reports zero-shot metric depth evaluation results (such as Absolute Relative error `AbsRel` and Root Mean Squared Error `RMS`) across datasets including **DIODE** (Indoor & Outdoor), **iBIMS-1**, **ETH3D**, and **NuScenes**[3][4]. 
+
+Depending on the specific variant or model backbone evaluated in Table III (e.g., ConvNeXt-Large vs. various ViT configurations), numerical entries like `8.1` or `24.9` typically correspond to performance metrics or error scaling values (such as percentage errors or RMS values multiplied by scaling factors) for specific outdoor/indoor test splits like DIODE-Outdoor or iBIMS-1. 
+
+You can view the full live HTML version of the paper and its data tables directly on arXiv:
+* [arXiv HTML version: 2404.15506](https://arxiv.org/html/2404.15506)[1]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0G6Z3C0a5PwbegvCppNW608KczutkWBeSA-af9Fh-UK59Q_tCzslxnbpvhSM8NsJcPefmTKuPbQi3nCoglFBMzuAEWp3prJ8At3HhMJ1Jrmi5cBf_ZQ==)
+[2] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNSAvLLMj8GO93CYx9hfr-RNOYs_zEyGVA5iLUJIi8llKZTQxMooXkEjmTcxhECkaxGnpBOqAGupwgVtno1iRw_lFx9PQ2JlBo2Ppukh2vPwJVYmlhfOpTw9menhXh7HVPpF-xcmvfYccfEpAfXxpzDhOKXFwb72sGXjA=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNumm2sd_dijc7elqhgOgEaIU5njNtoRhPCa9-k_oXuX-ZROibQ6PU8mgUzkuSwbJ2HLoQFOVApo7GjP_iR7TcWWnVs8UubiOrfo2XQi0StzJFyqbHXvaNng==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlctudh4QO9Y_9HMl2-mr3oZoaYopXf6TC-wSp5oK74z2UjInL9xmw-SPnueSy0nsRUaAeF76rkc8ZQwtfaa0-DLU7yG2knuHgN9rHAnKHhix6rHIg9dQ=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

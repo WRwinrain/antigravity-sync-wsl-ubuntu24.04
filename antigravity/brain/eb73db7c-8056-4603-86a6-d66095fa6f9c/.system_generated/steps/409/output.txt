@@ -1,0 +1,9 @@
+Created At: 2026-11-18T11:40:23+09:00
+Completed At: 2026-11-18T11:40:24+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/excute_all.py:7:        "name": "a.py (Anaconda 환경: env1)",
+/home/winrain/projects/MonoDistVision/excute_all.py:8:        # 아나콘다는 'conda run -n 환경이름' 명령어를 사용하면 경로를 몰라도 됨
+/home/winrain/projects/MonoDistVision/excute_all.py:10:        "cmd": ["conda", "run", "--no-capture-output", "-n", "env1", "python", "a.py"]
+/home/winrain/projects/MonoDistVision/excute_all.py:32:        print(f"\n[경로 오류] 실행 파일이나 conda 명령어를 찾을 수 없습니다: {task['cmd'][0]}", file=sys.stderr)

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:419:        enqueueCalibrationFiles(files);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:69:function enqueueCalibrationFiles(files) {

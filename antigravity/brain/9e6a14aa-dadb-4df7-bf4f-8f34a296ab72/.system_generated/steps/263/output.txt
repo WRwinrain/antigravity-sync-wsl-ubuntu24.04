@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+=== IN-TEXT CITATIONS ===
+L63 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[1~8]']: A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라 차이를 보였음. 학습 도메인에서는 UniDepthV2 4.68%, Depth Anything V2(ViT-L) 5.6%, NDDepth 8.7% 등의 결과가 보고되었으며, 미학습 환경에서는 UniDepthV2가 SUN RGB-D 6.8%, TUM-RGBD 22.1%를 기록함. 아래 표에서는 알고리즘별 공개 연구 결과와 본 과제의 1차 테스트 결과를 구분하여 제시함. 다만 공개 연구의 깊이 오차율(AbsRel)과 본 과제에서 측정한 절대거리(물체 치수) 오차율(MAPE)은 평가 대상과 방법이 다르므로 동일한 성능 지표로 직접 비교하지 않음 [1~8].
+L64 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[1, 6]']: • 학습 도메인 평가: 대상 데이터셋의 학습·검증 분할을 사용한 결과이며, 예를 들어 UniDepthV2-Large는 NYUv2 추가 학습 후 4.68%, NDDepth는 NYUv2에서 8.7%의 깊이 오차율을 기록함 [1, 6].
+L65 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[1]']: • 미학습 환경 평가(Zero-shot): 추가 학습 없이 다른 데이터셋에 적용한 결과임. 예를 들어 UniDepthV2-Large는 SUN RGB-D 6.8%, iBims-1 7.8%, TUM-RGBD 22.1%를 기록하여 환경별 차이가 확인됨 [1].
+L70 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[1]', '[1]', '[1]']: ROW 2: 1. UniDepthV2 [1] | 4.68% (NYUv2 추가 학습, [1] Table V) | 6.8% SUN / 7.8% iBims / 22.1% TUM (Large, [1] Table I) | 29.45% (대형 모델, 실측 카메라 내부 정보+3차원 좌표 결합)
+L71 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[2]', '[1]', '[2]']: ROW 3: 2. Metric3D v2 [2] | 4.70% (NYUv2 추가 학습, [1] Table V) | ViT-g: DIODE Indoor 8.1%, iBims-1 24.9% ([2] Table III) | 41.91% (대형 모델, 실측 카메라 내부 정보 적용)
+L72 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[3]', '[3]', '[3]']: ROW 4: 3. ZoeDepth [3] | 7.7% (NYUv2, M12-NK, [3] Table 1) | M12-NK: SUN 12.3%, iBims 18.6%, DIODE Indoor 33.1% ([3] Table 3) | 25.88% (실내·실외 통합 모델, 2.0m 구간 16.09%)
+L73 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[4]', '[5]', '[4]', '[4]']: ROW 5: 4-1. Depth Anything V2 [4] / 4-2. Depth Anything V3 [5] | NYU-D 5.6~7.3% (ViT-L~S, AbsRel, [4] Table 4) | 상대 깊이 모델 ViT-L: ETH3D 13.1%, DIODE 6.6% ([4] Table 2, 상대 깊이 정렬 평가) | 36.45% (실내 소형 모델)
+L74 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[5]']: ROW 6:  | 동일 학습 도메인 추가 학습 결과는 해당 논문에 별도 미기재 | DA3-metric: NYUv2 7.0%, SUN-RGBD 10.5%, DIODE 12.8% (AbsRel, [5] Table 11) | 31.39% (절대 깊이 모델)
+L75 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[6]', '[6]']: ROW 7: 5. NDDepth [6] | 8.7% (NYUv2, [6] Table 1) | 미학습 환경 대표 수치 미기재 | 26.35% (실내 모델, 2.0m 구간 17.14%)
+L76 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[7]', '[7]']: ROW 8: 6. PatchRefiner V2 [7] | 3.2% (UnrealStereo4K, PRV2-C, [7] Table 1) | 실내 미학습 깊이 정량 수치 미기재 | 334.14% (시험 모델, 실내 조건)
+L77 (A1. 기존 공개 연구에서 보고된 깊이 추정 오차율(AbsRel)은 모델의 학습 조건과 평가 데이터셋에 따라) ['[8]', '[8]']: ROW 9: 7. MetaDepth (HyDen) [8] | 동일 기준 깊이 결과 미기재 | HyDen-MoGe2: NYUv2 8.3%, ETH3D 19.1% (3D point map REL, [8] Table 1; 깊이 REL과 다른 지표) | 45.96% (단일 모델) / 3.0m 구간 22.39%
+L251 (A1. 물체 크기 추정 오차율은 두 지점의 깊이 추정값과 카메라 정보를 함께 활용하는 절대거리 산출 결과이므) ['[9]']: • 계산 원리 [9]: 픽셀 좌표 (u, v)와 광축 방향 깊이 Z를 이용하여 3차원 좌표 P = Z·K⁻¹[u, v, 1]ᵀ를 구함. 두 지점의 절대거리 L = ‖P₂ − P₁‖₂이며, 카메라 원점에서 지점까지의 직선 거리는 ‖P‖₂임.
+L309 (A2. 카메라 정보 활용 및 거리 보정 방식의 개선, 작업 환경 특화 추가 학습을 통해 정확도를 높일 가능성) ['[1, 3, 4]']: • 추가 학습(Fine-tuning): 산업용 카메라 영상과 정밀 깊이 기준값을 구축한 뒤 모델의 가중치를 갱신하는 방법임. 공개 연구의 환경별 학습 사례 [1, 3, 4]를 참고할 수 있으며, 본 과제에서는 아직 수행하지 않음.
+L362 (A6. 추가 개발로 개선 가능한 요인과 단안 카메라의 근본적인 거리 기준 모호성이 함께 존재함. 환경 특화 ) ['[9]']: • 근본적인 한계: 단일 2차원 영상에서는 가까운 작은 물체와 먼 큰 물체가 같은 크기로 관측될 수 있어 실제 거리 기준이 모호함 [9]. 학습된 절대 깊이 모델도 환경 변화에 따라 오차가 발생할 수 있음.
+L390 (A1. SW 단독 추정 결과에 실제 거리 기준을 제공하여 정확도를 개선하기 위해 ToF 센서를 도입함. 비용) ['[14]']: ROW 4: 1D ToF (VL53L1X) | 채택 | 단일 측정 구역 거리값 제공, 저비용 기준 보정 후보 [14].
+L391 (A1. SW 단독 추정 결과에 실제 거리 기준을 제공하여 정확도를 개선하기 위해 ToF 센서를 도입함. 비용) ['[14]']: ROW 5: 8×8 ToF (VL53L5CX) | 채택 | 64개 구역의 거리 분포 제공, 다중 구역 보정 후보 [14].
+L440 (A2. 1D와 8×8 Zone ToF의 측정 구역 수 차이가 보정 정확도와 안정성에 미치는 영향을 동일 조건) ['[14]']: • 1D ToF(VL53L1X): 단일 측정 구역의 실제 거리값으로 보정 가능한 수준과 단일 기준점의 한계를 확인함 [14].
+L441 (A2. 1D와 8×8 Zone ToF의 측정 구역 수 차이가 보정 정확도와 안정성에 미치는 영향을 동일 조건) ['[14]']: • 8×8 Zone ToF(VL53L5CX): 최대 64개 구역의 거리 분포를 활용하여 다중 위치 보정과 이상값 제거의 효과를 확인함 [14]. 두 센서의 세부 결합 방식은 3-3의 A3에 제시함.
+L496 (A3. 동일 장면의 이미지와 ToF 측정 데이터를 매칭한 뒤, 카메라–센서 간 위치·각도 보정과 센서 유형별) ['[9]']: ① 위치 정합 및 대응: 카메라–센서의 회전 R과 이동 t를 이용해 센서 측정 위치를 카메라 좌표계로 변환·투영하고, 해당 영상 영역의 AI 깊이 대표값과 대응시킴 [9]. 기존 구성은 1D 중심부 60%, 8×8 중심부 80%의 대표값을 활용함.
+L497 (A3. 동일 장면의 이미지와 ToF 측정 데이터를 매칭한 뒤, 카메라–센서 간 위치·각도 보정과 센서 유형별) ['[10~12]']: ② 센서별 깊이 보정: 1D는 단일 기준점으로 배율을 조정함. 역깊이 출력은 해당 출력 유형에 맞게 변환하며 단일 기준점만으로 배율과 오프셋을 동시에 독립 추정하지 않음. 8×8은 유효 구역을 이용해 배율 또는 강건 선형 회귀(Huber-IRLS), 이상값 제거(RANSAC ±12%)와 가까운 구역 우선 반영을 적용함 [10~12].
+L575 (A2. 보정된 깊이 지도와 카메라 내부 파라미터를 이용하면 영상에서 관측되는 지점의 3차원 좌표를 계산할 수) ['[9]']: • 원리: 카메라 좌표계에서 보정된 깊이와 픽셀 위치를 이용해 3차원 좌표(X, Y, Z)를 역투영함 [9].
+L585 (A3. 관측 가능한 두 지점의 3차원 좌표를 활용하면 가로·세로·높이 등 치수를 계산할 수 있고, 점군을 이) ['[2, 6]']: • 굴곡 및 표면: 일부 모델은 표면 법선 정보를 출력함 [2, 6]. 미세 굴곡·표면 오차는 현재 정량 검증되지 않음.
+L614 (A6. 단일 시점에서는 카메라에서 관측되는 표면의 좌표를 생성할 수 있음. 객체 전체를 복원하려면 여러 시점) ['[13]']: • 전체 복원: 카메라 위치·자세, 시점 간 충분한 중첩 영역 및 일관된 거리 기준을 확보하고 ICP 등 정합 기법 [13]과 표면 재구성 기술을 적용하는 별도 개발이 필요함.
+L668 (5.  향후 연구개발 방향에 대한 종합 의견 요청) ['[9]']: ② 단일 시점 점군 생성: 보정 깊이와 카메라 내부 파라미터를 이용해 관측 표면의 3차원 좌표를 도출함 [9].
+L669 (5.  향후 연구개발 방향에 대한 종합 의견 요청) ['[13]']: ③ 전체 형상 복원: 여러 시점의 좌표를 ICP 등으로 정합하고 점군의 이상값 제거 및 표면 재구성을 검토함 [13].
+L730 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[1]']: [1] Piccinelli et al. (2025). UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler. arXiv:2502.20110. https://arxiv.org/abs/2502.20110 (Tables I, V).
+L731 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[2]']: [2] Hu et al. (2024). Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation. arXiv:2404.15506. https://arxiv.org/abs/2404.15506 (Table III).
+L732 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[3]']: [3] Bhat et al. (2023). ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth. arXiv:2302.12288. https://arxiv.org/abs/2302.12288 (Tables 1, 3).
+L733 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[4]']: [4] Yang et al. (2024). Depth Anything V2. NeurIPS 2024. arXiv:2406.09414. https://arxiv.org/abs/2406.09414 (Table 4).
+L734 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[5]']: [5] Depth Anything 3: Recovering the Visual Space from Any Views (2025). arXiv:2511.10647. https://arxiv.org/abs/2511.10647 (Table 11).
+L735 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[6]']: [6] Shao, S., Pei, Z., Chen, W., Wu, X., & Li, Z. (2023). NDDepth: Normal-Distance Assisted Monocular Depth Estimation. ICCV 2023 (Table 1).
+L736 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[7]']: [7] PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation (2025). arXiv:2501.01121. https://arxiv.org/abs/2501.01121 (Table 1).
+L737 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[8]']: [8] Zhang, Z., Mapeke, M., Ye, W., Ranjan, R., & Huang, J. Q. (2026). Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-resolution Images. ICLR 2026 (Table 1).
+L738 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[9]']: [9] Hartley, R., & Zisserman, A. (2004). Multiple View Geometry in Computer Vision (2nd ed.). Cambridge University Press. (핀홀 카메라 원근 역투영 3차원 좌표 계산 수식, 단안 스케일 모호성 및 외부 파라미터 3D→2D 좌표 변환 수식)
+L739 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[10]']: [10] Fischler, M. A., & Bolles, R. C. (1981). Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography. Communications of the ACM, 24(6), 381–395. (센서 보정 이상치 제거 알고리즘 RANSAC)
+L740 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[11]']: [11] Huber, P. J. (1964). Robust Estimation of a Location Parameter. The Annals of Mathematical Statistics, 35(1), 73–101. / Holland, P. W., & Welsch, R. E. (1977). Robust regression using iteratively reweighted least-squares. Communications in Statistics - Theory and Methods, 6(9), 813–827. (강건 선형 회귀 보정 수식 Huber-IRLS)
+L741 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[12]']: [12] Ranftl, R., Lasinger, K., Hafner, D., Schindler, K., & Koltun, V. (2020). Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-shot Cross-dataset Transfer. IEEE TPAMI, 44(3), 1623–1637. (단안 깊이·역깊이 지도의 스케일 및 시프트 선형 정렬 보정 수식)
+L742 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[13]']: [13] Besl, P. J., & McKay, N. D. (1992). A Method for Registration of 3-D Shapes. IEEE TPAMI, 14(2), 239–256. (다중 시점 3D Point Cloud 정합 알고리즘 ICP)
+L743 (참고문헌 (외부 논문 정확도·수식·센서 사양 출처)) ['[14]']: [14] STMicroelectronics. VL53L1X Time-of-Flight Ranging Sensor Datasheet (DS12385) & VL53L5CX Time-of-Flight 8×8 Multizone Ranging Sensor Datasheet (DS13754). (1D ToF 및 8×8 Zone ToF 센서 사양)

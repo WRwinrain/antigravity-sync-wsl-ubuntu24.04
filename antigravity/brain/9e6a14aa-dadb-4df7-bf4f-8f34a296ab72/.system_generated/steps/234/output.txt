@@ -1,0 +1,23 @@
+The search for ""2502.20110" UniDepthV2 Piccinelli" returned the following summary:
+This query references the research paper titled **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** by Luigi Piccinelli, Christos Sakaridis, Yung-Hsu Yang, Mattia Segu, Siyuan Li, Wim Abbeloos, and Luc Van Gool (associated with ETH Zürich, INSAIT, and Toyota Motor Europe)[1][2]. 
+
+* **arXiv ID:** [2502.20110](https://arxiv.org/abs/2502.20110)[3]
+* **Core Focus:** Monocular Metric Depth Estimation (MMDE) and 3D scene reconstruction from a single image[1].
+
+### Key Highlights of UniDepthV2:
+1. **Self-Promptable Camera Module:** Predicts a dense camera representation to condition depth features without requiring explicit external camera parameters at inference time[1][4].
+2. **Pseudo-Spherical Output Representation:** Effectively disentangles camera and depth representations[1].
+3. **Key Improvements Over UniDepth v1:** 
+   * A revisited, simplified, and more efficient architectural design (including a multi-resolution decoder with convolutional layers and sine camera encodings)[3].
+   * A new **edge-guided loss** that sharpens and improves the localization of boundaries in metric depth maps[1].
+   * An **uncertainty-level output** to provide confidence measures for downstream applications[1][5].
+   * Improved robustness to variable input image shapes and resolutions[3].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEqeUWeQQ3W57sNVq9YibB52tbIcJPqMII9z2uy8q4X0nkqVGMxdeHtcBhE4d6wpprfTtDkEni69nvVOhlMGXNBRa-GMXFvz84oyGJCrV2h2ib4dMn)
+[2] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFESPhiwZmBgJWxU5ax6LnnPefo4G5vnTJXhG872Lsd3G24GxT5UBKCFDWpkFP4nkeG3lCClPHz0438v1_wXVSbQBRG1Rs9Kiy_UAWy8MvuBcP8qAT8QM-ntZIbBw==)
+[3] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFESPhiwZmBgJWxU5ax6LnnPefo4G5vnTJXhG872Lsd3G24GxT5UBKCFDWpkFP4nkeG3lCClPHz0438v1_wXVSbQBRG1Rs9Kiy_UAWy8MvuBcP8qAT8QM-ntZIbBw==)
+[4] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELbu8-ojSPd1sB6ta9DgyavsRRemPUl5YNeitOO7pxE8U_ABgo3v87jiLCW682l-89zxaEMUOqQd8TOfMoapqCaegDbX48WsvnHgr1NDtGVnu_bk2pYyfpa42gNY-I)
+[5] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELbu8-ojSPd1sB6ta9DgyavsRRemPUl5YNeitOO7pxE8U_ABgo3v87jiLCW682l-89zxaEMUOqQd8TOfMoapqCaegDbX48WsvnHgr1NDtGVnu_bk2pYyfpa42gNY-I)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

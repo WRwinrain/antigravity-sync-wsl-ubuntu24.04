@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+base_exif keys: []
+0x8769 in base_exif?: False
+_getexif keys: []
+sub_ifd keys if get_ifd(0x8769): []

@@ -1,0 +1,12 @@
+Created At: 2026-12-07T14:02:31+09:00
+Completed At: 2026-12-07T14:02:40+09:00
+Command exited with code 1.
+
+Command output:
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] name resolution에서 일시적인 실패)")': /simple/python-docx/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] name resolution에서 일시적인 실패)")': /simple/python-docx/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] name resolution에서 일시적인 실패)")': /simple/python-docx/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] name resolution에서 일시적인 실패)")': /simple/python-docx/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] name resolution에서 일시적인 실패)")': /simple/python-docx/
+ERROR: Could not find a version that satisfies the requirement python-docx (from versions: none)
+ERROR: No matching distribution found for python-docx

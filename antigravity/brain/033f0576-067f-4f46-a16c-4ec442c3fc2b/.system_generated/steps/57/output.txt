@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Total CSVs: 706
+Scenarios: ['CamA_D0.3_sg', 'CamA_D0.5_sg', 'CamA_D0.7_sg', 'CamA_D1.0_mt', 'CamA_D1.0_sg', 'CamA_D1.5_mt', 'CamA_D1.5_sg', 'CamA_D2.0_mt', 'CamA_D2.0_sg', 'CamA_D2.5_mt', 'CamA_D2.5_sg', 'CamA_D3.0_mt', 'CamA_D3.0_sg', 'CamB_D0.3_sg', 'CamB_D0.5_sg', 'CamB_D0.7_sg', 'CamB_D1.0_mt', 'CamB_D1.0_sg', 'CamB_D1.5_mt', 'CamB_D1.5_sg', 'CamB_D2.0_mt', 'CamB_D2.0_sg', 'CamB_D2.5_mt', 'CamB_D2.5_sg', 'CamB_D3.0_mt', 'CamB_D3.0_sg']
+Configs count: 30
+CSVs with inference_time_ms: 240 without: 466

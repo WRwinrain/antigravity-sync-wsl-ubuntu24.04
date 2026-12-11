@@ -1,0 +1,19 @@
+The search for ""6.8" "7.8" "22.1" "SUN" "iBims" "TUM" depth" returned the following summary:
+The terms provided (`6.8`, `7.8`, `22.1`, `SUN`, `iBims`, `TUM`, `depth`) typically appear together in academic literature evaluating **monocular depth estimation** or **RGB-D scene reconstruction** models (such as zero-shot generalizability tests on indoor datasets)[1][2]. 
+
+Here is what each component represents in this context:
+
+* **Datasets for Depth Evaluation:**
+  * **SUN** (SUN RGB-D): A large-scale indoor RGB-D dataset widely used for benchmarking 3D bounding box object detection and depth estimation[1][2].
+  * **iBims** (iBims-1 / Independent Benchmark Images and Matched Scans): A high-precision RGB-D dataset created by the Technical University of Munich (TUM) specifically designed to rigorously test single-image depth estimation (SIDE) algorithms for edge preservation, planarity, and absolute distance accuracy[3][4][1].
+  * **TUM** (TUM RGB-D): A benchmark dataset capturing indoor sequences using Microsoft Kinect or similar sensors, frequently used for evaluating visual SLAM and depth/geometry estimation accuracy[1][2].
+  * **TUM** is also tied institutionally to the origin of the *iBims-1* dataset, which was developed at the Technical University of Munich (specifically at the Chair of Remote Sensing Technology / *Lehrstuhl für Methodik der Fernerkundung*)[3].
+* **`6.8`, `7.8`, `22.1`, and `depth`:** These numeric values correspond to specific error metrics (such as Absolute Relative Error, Root Mean Squared Error, or Depth Boundary Error percentages) reported in evaluation tables when benchmarking computer vision models (like UniDepth, MiDaS, or DAGE) across zero-shot indoor evaluation splits like SUN RGB-D, iBims-1, and TUM-RGBD[1][2].
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8E2JQmVMFVayeFXWIffEo0ehjnSLSkfIEL8DfLnr6wyRyveOjvUBPKv2UutcTgUelTAOZa0N2Lu1_5Bo4CvRF5na-bJw7ut6IbDeQn-scrKLVNdzYc34ALTJFssI31FR-xzfAzyYoMRipah9-_YnRV8xiRV1b9yMzOlgjuKP7s2wBV85Zqe9oyUthPKjcoAFK3TAEQzeM-dZbHrCoC-amuMnXSjMljY1lHwNgUlMX6QgXBo4Z1WXRiyLRpObfJmmA6go-KGvuyjFdChZtWGriQnJ3nGIm)
+[2] [ethz.ch](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENPD-jeaXrLA7HZ3_Xo0qA6Qro_zZkgVSE5jVwgcGXB-_xv0WNrJbut78ARjB4W4JnDJfqRYrpG2CL00jBwb1ECzxFl7HV6uCqqy_psf9rPUwgABI_O17AfX6N-hdZO1VmOZEO4K4G-MZjBlSkSj2jAnpl3yHt4re_A9PGEpS-8GAjurq1m8A6bySKkmduDV-m1HSPpGzhhzAlX-LxD9UEGT2q95fTjrTqcci1g4P3aNxjYjOC3-THFpHAwdVPlOdTs4yYL4u7ShL6K8VSxIv-UwmhPhXj_FM4NbvDInjAze9tnGfEWthShyT53h9kS8kDCWo=)
+[3] [tum.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMCrU2pakPtbzMOwfBdfKrqEGxaPE3kpJNeLjVqBH-CRa0xUSFuJtn15Bez2xVTrx8c_4uSUKF4FAIdHpPjlY6vX-GvwbxJzuIKZfbuvUGOD6fEeI16Um5vbs9)
+[4] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFszbUUlMMXC37qWn1kRqDp3y--X83isjvjc3iRF7q-Flxfa-EJDOAQ02IwBsJSrnn_hKURWC4uyypZ7s3ORuKkrO6A4__1yK7geFSDHs37N-qjJDUhDtpKNqIMOBqpj0vYPyfwbOzvL0qc17JfIKIg333mWjz2Lbc7nfCnI6biEirl0PQPi-xa7RVVnAUHwXnGhTjPQvyTyAqWPCxtEAyDaHgtM3_UqWk4-iQnR-I8DayrQS4cuFmC_xS5puGMIR_D7zkW_Z_xCC9CJB4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

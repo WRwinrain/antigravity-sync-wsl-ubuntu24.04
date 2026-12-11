@@ -1,0 +1,8 @@
+Created At: 2026-12-02T11:10:22+09:00
+Completed At: 2026-12-02T11:10:29+09:00
+Command exited with code 0.
+
+Command output:
+[Start] 총 1개 샘플 정합 검증 시작 (입력: /tmp/tof_bmp_verify/in -> 출력: /tmp/tof_bmp_verify/out)
+[Info] opencv-python(cv2)가 없어 PIL 폴백 렌더러로 오버레이를 생성합니다.
+[Done] cam_01 | Valid=64/64 | Saved -> /tmp/tof_bmp_verify/out/cam_01

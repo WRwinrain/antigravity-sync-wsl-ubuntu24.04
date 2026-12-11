@@ -1,0 +1,17 @@
+The search for ""Metric3D v2" "0.081" OR "0.249" OR "8.1" OR "24.9" OR "0.051" OR "0.067" "DIODE" "iBims" "ViT-g"" returned the following summary:
+The query references performance figures, backbones, and zero-shot evaluation benchmarks associated with **Metric3D v2** (a geometric foundation model for monocular metric depth and surface normal estimation)[1]. 
+
+Specifically, the numbers and terms correspond to:
+* **Backbone (`ViT-g`):** Refers to the Vision Transformer giant-2 variant used as an encoder in top-tier Metric3D v2 configurations[2].
+* **Datasets (`DIODE`, `iBims` / `iBIMS-1`):** Standard zero-shot generalization transfer benchmarks utilized to evaluate metric depth accuracy (such as Absolute Relative Error [AbsRel] and Root Mean Square [RMS] error) and surface normal estimation without task-specific fine-tuning[3][4].
+* **Numerical Metrics (`0.051`, `0.067`, `0.081`, `0.249`, etc.):** Performance metrics (such as AbsRel error scores or threshold accuracies like $\delta_1$) reported in the evaluation tables (e.g., Table 1, Table 3, or Table 4) of the Metric3D v2 paper comparing zero-shot monocular depth and surface normal estimation against other state-of-the-art architectures[5][6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCFpJ673ciK83Kix5WsmvQICuRgF581RdieU4WgFYzpJagyuuTw93rHLLEe-qCF9hHzxIky05aVN_M80U5mA4TzJlEy2JERjArQ8xDDxoyPVBeaIqY1g==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFYKLTeAfqYQ9rGIrB-bWNP7eaLyWgkWksUgM_gExH4-Rg_lDTzQ9CUCXPDnJjZiq6WiBW4b4XiP3gt161TK2-foa4lBwvzHge8ZU0hm3Sv1fFYZZIs_u65Q==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaOtVm_1v8KHu5c1mR6m_Np784NIbqkyt__y3BQ9XAQxdqpR9CVg3tIPUa9xeRhJvadweBcAEUVx_Pnte7By0iJZ7GPNc_rawBMMUk5pYFIJ-9a19cQG0=)
+[4] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo8osOnMlMA5EjVmuI1qw20eLFTsyC7SRzwfo2myi7Es2xLrJ1ttWoJ2JXE41BEge7rjOkVGdmieGtZFQeJ4KDRlVKNsE8gn24JlRh6_xm-Fsjhv-riZSSR-FL_N_qzG8R2JiXmAYj25BJc_spUXQ2aowiMCLxCTFnE_k=)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaOtVm_1v8KHu5c1mR6m_Np784NIbqkyt__y3BQ9XAQxdqpR9CVg3tIPUa9xeRhJvadweBcAEUVx_Pnte7By0iJZ7GPNc_rawBMMUk5pYFIJ-9a19cQG0=)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWQ6f2MA3voBCD9yiQF4clyMs3Ip9be1sLUu8zI77HFmF7Mb97kXLoJc8U_8Qq9AwIjvK0GGHMErUi9E5ZWBNdNcEh3iATztTSN720zmU3MGcuTz25uGT3)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

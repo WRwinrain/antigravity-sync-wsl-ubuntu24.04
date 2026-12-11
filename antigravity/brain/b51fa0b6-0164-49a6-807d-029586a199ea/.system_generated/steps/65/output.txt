@@ -1,0 +1,54 @@
+Command exited with code 0.
+
+Command output:
+1872 analyze_benchmark_results.py
+    figures_dir = os.path.join(args.output_dir, "figures")
+    tables_dir = os.path.join(args.output_dir, "tables")
+    os.makedirs(figures_dir, exist_ok=True)
+    os.makedirs(tables_dir, exist_ok=True)
+
+    has_korean, font_name = configure_plot_style()
+
+    # 1. 전체 결과 CSV 로드 및 전처리 병합
+    df = load_and_merge_all_results(
+        result_dir=args.result_dir,
+        dataset_dir=args.dataset_dir,
+        angle_json_path=args.angle_json,
+    )
+
+    # 병합된 마스터 데이터프레임도 CSV로 저장 (추적성 확보)
+    master_csv_path = os.path.join(tables_dir, "merged_all_benchmark_records.csv")
+    df.to_csv(master_csv_path, index=False, encoding="utf-8-sig")
+
+    # 2. 시각화 그래프 5종 도출
+    saved_figures = [
+        plot_fig1_distance_error_trend(df, figures_dir, has_korean=has_korean),
+        plot_fig2_z_depth_vs_length_error_scatter(df, figures_dir, has_korean=has_korean),
+        plot_fig3_track_abc_comparison(df, figures_dir, has_korean=has_korean),
+        plot_fig4_angle_sensitivity_heatmap(df, figures_dir, has_korean=has_korean),
+        plot_fig5_single_vs_multi_boxplot(
+            df, figures_dir, has_korean=has_korean, clip_ymax=args.boxplot_ymax
+        ),
+    ]
+
+    # 3. 요약 결과표 3종 도출 및 저장
+    t1 = build_table1_overall_summary(df)
+    t2 = build_table2_focus_and_camera_validation(df)
+    t3 = build_table3_scenario_degradation(df)
+
+    saved_tables = [master_csv_path] + save_all_tables(t1, t2, t3, tables_dir)
+
+    # 4. 콘솔 리포트 출력
+    print_console_report(
+        df=df,
+        t1=t1,
+        t2=t2,
+        t3=t3,
+        saved_figures=saved_figures,
+        saved_tables=saved_tables,
+        font_name=font_name,
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+FOUND IN: word/_rels/document.xml.rels
+/usr/bin/pdftoppm

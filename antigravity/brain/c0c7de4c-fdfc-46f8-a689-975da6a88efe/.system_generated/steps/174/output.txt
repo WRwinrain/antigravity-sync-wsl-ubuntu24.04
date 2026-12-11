@@ -1,0 +1,3 @@
+Created At: 2026-12-07T15:23:30+09:00
+Completed At: 2026-12-07T15:23:31+09:00
+Applied 8 edits (8 replacements) in /home/winrain/.gemini/antigravity/brain/c0c7de4c-fdfc-46f8-a689-975da6a88efe/scratch/build_paper_docx.py (+166/-121 lines).

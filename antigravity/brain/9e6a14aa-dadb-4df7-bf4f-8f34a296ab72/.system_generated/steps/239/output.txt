@@ -1,0 +1,27 @@
+The search for "NDDepth "Normal-Distance Assisted Monocular Depth Estimation" Shao Pei ICCV 2023" returned the following summary:
+**NDDepth: Normal-Distance Assisted Monocular Depth Estimation** is a computer vision research paper authored by Shuwei Shao, Zhongcai Pei, Weihai Chen, Xingming Wu, and Zhengguo Li[1]. It was accepted as an **Oral presentation** at the **IEEE/CVF International Conference on Computer Vision (ICCV) 2023**[2][3]. 
+
+An extended version focusing on both monocular depth estimation and completion was later published in *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*[4][5].
+
+### Summary of the Paper
+
+* **Core Idea:** The paper presents a physics/geometry-driven deep learning framework for monocular depth estimation[6]. Instead of treating 3D scenes as arbitrary point clouds or purely relying on direct end-to-end depth regression, NDDepth assumes that indoor and outdoor 3D environments are largely constituted by **piece-wise planes**[6].
+* **Normal-Distance Head:** Rather than directly predicting a depth map, the network introduces a dedicated head that estimates pixel-level **surface normals** and **plane-to-origin distances**[6]. Depth at any given pixel position is then mathematically derived from these two geometric properties[6].
+* **Plane-Aware Consistency Constraint:** To ensure that the estimated surface normals and distances make geometric sense together, the model applies a specialized regularization constraint based on local planarity[6].
+* **Contrastive Iterative Refinement:** The framework also integrates a secondary, conventional depth head for enhanced robustness[6]. To bridge and optimize both pathways, a contrastive iterative refinement module fuses the outputs complementarily, guided by estimated depth uncertainties[6].
+* **Performance:** NDDepth demonstrated state-of-the-art performance upon its release, outperforming prior competitors across major benchmark datasets like **NYU-Depth-v2**, **KITTI**, and **SUN RGB-D** (notably achieving top rankings on the KITTI depth prediction online benchmark at the time of submission)[6][2].
+
+### Links and Resources
+* **Paper (ICCV Open Access):** [CVF Open Access Repository](https://openaccess.thecvf.com/content/ICCV2023/html/Shao_NDDepth_Normal-Distance_Assisted_Monocular_Depth_Estimation_ICCV_2023.html)[1]
+* **arXiv Preprint:** [arXiv:2309.10592](https://arxiv.org/abs/2309.10592)[2]
+* **Official Implementation (GitHub):** [ShaoShuwei/NDDepth](https://github.com/ShaoShuwei/NDDepth)[4]
+
+Sources:
+[1] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFLR7RbIcJqoCJjB5Q6vuChOP05Z_kimZ0KpFGYo0nrGTLk4hCORjHsQR3tKWA_a-UljbNj46kOvdr9mqFsHi_HnpHGwRgrCGCcmwJkO0F2wQpfBvKCesvUiTIGXPbyEkIdXHD)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGqNdBkOTK6QmtS2GlALAkaGM3_ygmkvrRUjoRTsz7KgWOLBNqEXO7Y2Ev4ZxAWubO5eHsLO5H2UQVPBDnGMg2A3MNmcYaHMOZXglDXeeT-vP7plaoWA==)
+[3] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF25yKQMoJWjE9DfnVNv05voIwTh1qSb4fQJZl6rPvViBA0OB06EYZ81_2gc0wrnySvwjBSufnjdvKLR8fikJWsVihaJDeVqrR7KmzKeTdaFPpQGy7T68gQPTt5PndUlnbN7QHPeU2XedKPPHWjk-ULTQFFt0M=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPLNAdMF8oXNhMVWHrfb59dYW5a-xbj2LGlSVBbWNVkcHci0vACGw0F3y2_ZdevXmQ3rcHMLLspDFKn7VJOlesZDtPKdRSt0IHASWKz1ZHX8YMguEl4S1M5-bY)
+[5] [sci-hub.box](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM4dMqAnP_qB3MYThGNfZB1w9SzfBj7UuuE6d7tmaRjhkYXHOgeSEzZVzwagXN71tFLQY-J2YwweycxvXsfiNMjTpl5U07EJdC6JeN-SmU68dYEJ_gdMyDgOeVUXQyH_ha6Xu4)
+[6] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz00spkiN9UKxzFbc_lW6VmdbRNwc3tdyQpi5VTy0NPZl1cpp3QxnrSLEFsaX28-CUAPZ-lRG8CHCvGbEu-jDCWiFgoGYOPVdsYGIor4azZ-4TPFXdcTaOVMlUJkPurxXmem-YuyUr3dUouOYwxEL1zPTkNTKK1z8ybMdI-Tw4Asckzn4U9onZ4M7FddAiBa0n5oWadTXCwIGNlRTfpO62sVhv56io8J093FzkByTuULU3yKeCtKsv1ONULelykIY=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

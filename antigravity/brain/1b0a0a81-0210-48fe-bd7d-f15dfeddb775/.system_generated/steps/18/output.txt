@@ -1,0 +1,57 @@
+Created At: 2026-12-02T10:51:22+09:00
+Completed At: 2026-12-02T10:51:30+09:00
+Command exited with code 0.
+
+Command output:
+[Start] 총 2개 샘플 정합 검증 시작 (입력: /tmp/tof_align_verify/test_input -> 출력: /tmp/tof_align_verify/test_output)
+[Info] opencv-python(cv2)가 없어 PIL 폴백 렌더러로 오버레이를 생성합니다.
+[Done] scene_01 | Valid=61/64 | Saved -> /tmp/tof_align_verify/test_output/scene_01
+[Done] scene_02 | Valid=54/64 | Saved -> /tmp/tof_align_verify/test_output/scene_02
+
+STDERR: Matplotlib created a temporary config/cache directory at /tmp/matplotlib-77gry1mt because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+--- scene_01 alignment_report.txt ---
+======================================================================
+ 8x8 ToF - RGB Alignment Verification Report (scene_01)
+======================================================================
+
+[1. Input Files]
+  - Image      : /tmp/tof_align_verify/test_input/scene_01.jpg
+  - Image Size : 640 x 480 (W x H)
+  - ToF Data   : /tmp/tof_align_verify/test_input/scene_01.txt (detected unit: mm, explicit status: True)
+  - Meta JSON  : /tmp/tof_align_verify/test_input/scene_01.json
+  - Mono Depth : /tmp/tof_align_verify/test_input/scene_01_depth.npy
+
+[2. Camera Intrinsics & ToF Extrinsics]
+  - K Source     : scene_01.json:camera_intrinsics
+  - fx, fy       : 600.000, 600.000
+  - cx, cy       : 320.000, 240.000
+  - ToF Grid     : 8 x 8 (angle_mode=tangent)
+  - ToF FoV (deg): H=45.00, V=45.00, Diag=60.72
+  - t_offset (m) : dx=0.0000, dy=0.0000, dz=0.0000
+  - r_offset(deg): pitch=0.00, yaw=0.00, roll=0.00
+  - Distance Mode: z_depth
+
+[3. Valid Zone & Distance Summary]
+  - Valid Zones (Total)     : 61 / 64 (95.3%)
+  - Valid Zones (In-Bounds) : 61 / 64
+  - Filter Rules            : status in (5, 9), dist in [0.05, 4.00] m
+  - Mean ToF Distance       : 1.6119 m
+  - Median ToF Distance     : 1.6127 m
+  - Min / Max ToF Distance  : 0.8254 m / 2.4000 m
+
+[4. Projected Image Coordinate Range]
+  - Center u range (px)     : 102.5 ~ 537.5 (image W=640)
+  - Center v range (px)     : 22.5 ~ 457.5 (image H=480)
+  - Clamped ROI Span (px)   : x=[71, 569] (77.8%), y=[0, 480] (100.0%)
+
+[5. Monocular Depth Calibration (Z_tof = s * D_mono + t)]
+  - Method                  : Huber-IRLS
+  - Matched Zones           : 61
+  - Scale (s)               : 1.979252
+  - Shift (t)               : 0.165307 m
+  - Fit RMSE / MAE          : 0.0576 m / 0.0503 m
+  - Fit AbsRel              : 0.0334
+
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-ch78ldou because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Parallax check PASSED: delta_u = 30.0000 px (expected 30.0000 px)

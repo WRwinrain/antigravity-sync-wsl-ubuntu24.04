@@ -1,0 +1,571 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 108 (l) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 112 (p) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 77 (M) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 101 (e) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 116 (t) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 97 (a) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 68 (D) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 104 (h) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 40 (() missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 72 (H) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 121 (y) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 110 (n) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45 (-) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 111 (o) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 71 (G) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50 (2) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 41 ()) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 114 (r) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 105 (i) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 99 (c) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51 (3) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 118 (v) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 95 (_) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 103 (g) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44 (,) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49892 (\N{HANGUL SYLLABLE SIL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52769 (\N{HANGUL SYLLABLE CEUG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 75 (K) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 65 (A) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 86 (V) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 100 (d) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 115 (s) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 109 (m) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45236 (\N{HANGUL SYLLABLE NAE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 85 (U) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49 (1) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52 (4) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 43 (+) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 78 (N) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 90 (Z) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 53685 (\N{HANGUL SYLLABLE TONG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 9312 (\N{CIRCLED DIGIT ONE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 183 (\N{MIDDLE DOT}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45824 (\N{HANGUL SYLLABLE DAE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54364 (\N{HANGUL SYLLABLE PYO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 55 (7) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47784 (\N{HANGUL SYLLABLE MO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45944 (\N{HANGUL SYLLABLE DEL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50724 (\N{HANGUL SYLLABLE O}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52264 (\N{HANGUL SYLLABLE CA}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50984 (\N{HANGUL SYLLABLE YUL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52629 (\N{HANGUL SYLLABLE CUG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 58 (:) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48 (0) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 126 (~) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54 (6) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 37 (%) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 53 (5) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 46 (.) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 57 (9) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45800 (\N{HANGUL SYLLABLE DAN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51068 (\N{HANGUL SYLLABLE IL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 56 (8) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47785 (\N{HANGUL SYLLABLE MOG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44592 (\N{HANGUL SYLLABLE GI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51456 (\N{HANGUL SYLLABLE JUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 80 (P) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 82 (R) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 102 (f) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50808 (\N{HANGUL SYLLABLE OE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51204 (\N{HANGUL SYLLABLE JEON}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50857 (\N{HANGUL SYLLABLE YONG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 9313 (\N{CIRCLED DIGIT TWO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54744 (\N{HANGUL SYLLABLE HEOM}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 8212 (\N{EM DASH}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 46020 (\N{HANGUL SYLLABLE DO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45936 (\N{HANGUL SYLLABLE DE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 53552 (\N{HANGUL SYLLABLE TEO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54617 (\N{HANGUL SYLLABLE HAG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49845 (\N{HANGUL SYLLABLE SEUB}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51032 (\N{HANGUL SYLLABLE YI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51201 (\N{HANGUL SYLLABLE JEOG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 53580 (\N{HANGUL SYLLABLE TE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 53944 (\N{HANGUL SYLLABLE TEU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49464 (\N{HANGUL SYLLABLE SE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48512 (\N{HANGUL SYLLABLE BU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44540 (\N{HANGUL SYLLABLE GEUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44144 (\N{HANGUL SYLLABLE GEO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51208 (\N{HANGUL SYLLABLE JEOL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44368 (\N{HANGUL SYLLABLE GYO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52404 (\N{HANGUL SYLLABLE CE}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 52824 (\N{HANGUL SYLLABLE CI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48152 (\N{HANGUL SYLLABLE BAN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44512 (\N{HANGUL SYLLABLE GYUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 48177 (\N{HANGUL SYLLABLE BAEG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 69 (E) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45230 (\N{HANGUL SYLLABLE NAJ}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51012 (\N{HANGUL SYLLABLE EUL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47197 (\N{HANGUL SYLLABLE ROG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50864 (\N{HANGUL SYLLABLE U}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 124 (|) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51008 (\N{HANGUL SYLLABLE EUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51004 (\N{HANGUL SYLLABLE EU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47196 (\N{HANGUL SYLLABLE RO}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 8251 (\N{REFERENCE MARK}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44396 (\N{HANGUL SYLLABLE GU}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44036 (\N{HANGUL SYLLABLE GAN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45436 (\N{HANGUL SYLLABLE NON}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 47928 (\N{HANGUL SYLLABLE MUN}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44618 (\N{HANGUL SYLLABLE GIP}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 98 (b) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51648 (\N{HANGUL SYLLABLE JI}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 45804 (\N{HANGUL SYLLABLE DAL}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 46972 (\N{HANGUL SYLLABLE RA}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51649 (\N{HANGUL SYLLABLE JIG}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51217 (\N{HANGUL SYLLABLE JEOB}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 44048 (\N{HANGUL SYLLABLE GAM}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 54616 (\N{HANGUL SYLLABLE HA}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 50506 (\N{HANGUL SYLLABLE ANH}) missing from current font.
+  fig.savefig(out, dpi=300)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:112: UserWarning: Glyph 51020 (\N{HANGUL SYLLABLE EUM}) missing from current font.
+  fig.savefig(out, dpi=300)
+Saved: /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/chart1_1_3_a1.png
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 108 (l) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 112 (p) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51089 (\N{HANGUL SYLLABLE JAG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50629 (\N{HANGUL SYLLABLE EOB}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54637 (\N{HANGUL SYLLABLE HANG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47785 (\N{HANGUL SYLLABLE MOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47 (/) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51201 (\N{HANGUL SYLLABLE JEOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49 (1) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50 (2) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 46 (.) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48 (0) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 8211 (\N{EN DASH}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54 (6) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 55 (7) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51 (3) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52 (4) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53685 (\N{HANGUL SYLLABLE TONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 72 (H) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 87 (W) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49468 (\N{HANGUL SYLLABLE SEN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49436 (\N{HANGUL SYLLABLE SEO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48372 (\N{HANGUL SYLLABLE BO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44592 (\N{HANGUL SYLLABLE GI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48152 (\N{HANGUL SYLLABLE BAN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52264 (\N{HANGUL SYLLABLE CA}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 45733 (\N{HANGUL SYLLABLE NEUNG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44160 (\N{HANGUL SYLLABLE GEOM}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51613 (\N{HANGUL SYLLABLE JEUNG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 40 (() missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48337 (\N{HANGUL SYLLABLE BYEONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 41 ()) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 124 (|) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 9312 (\N{CIRCLED DIGIT ONE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44 (,) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 9313 (\N{CIRCLED DIGIT TWO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 9314 (\N{CIRCLED DIGIT THREE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 56 (8) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 65 (A) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 73 (I) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 77 (M) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 97 (a) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 114 (r) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 105 (i) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 103 (g) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 111 (o) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 100 (d) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54632 (\N{HANGUL SYLLABLE HAM}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 215 (\N{MULTIPLICATION SIGN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 68 (D) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 183 (\N{MIDDLE DOT}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 84 (T) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 70 (F) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54869 (\N{HANGUL SYLLABLE HWAG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 46020 (\N{HANGUL SYLLABLE DO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44144 (\N{HANGUL SYLLABLE GEO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51204 (\N{HANGUL SYLLABLE JEON}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54980 (\N{HANGUL SYLLABLE HU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51208 (\N{HANGUL SYLLABLE JEOL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 45824 (\N{HANGUL SYLLABLE DAE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48143 (\N{HANGUL SYLLABLE MIC}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44618 (\N{HANGUL SYLLABLE GIP}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50724 (\N{HANGUL SYLLABLE O}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50984 (\N{HANGUL SYLLABLE YUL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49328 (\N{HANGUL SYLLABLE SAN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52636 (\N{HANGUL SYLLABLE CUL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44221 (\N{HANGUL SYLLABLE GYEONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47049 (\N{HANGUL SYLLABLE RYANG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54805 (\N{HANGUL SYLLABLE HYEONG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47784 (\N{HANGUL SYLLABLE MO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 45944 (\N{HANGUL SYLLABLE DEL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44368 (\N{HANGUL SYLLABLE GYO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44508 (\N{HANGUL SYLLABLE GYU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47141 (\N{HANGUL SYLLABLE RYEOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50976 (\N{HANGUL SYLLABLE YU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49440 (\N{HANGUL SYLLABLE SEON}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54253 (\N{HANGUL SYLLABLE POG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50504 (\N{HANGUL SYLLABLE AN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48516 (\N{HANGUL SYLLABLE BUN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49437 (\N{HANGUL SYLLABLE SEOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 74 (J) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 101 (e) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 116 (t) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 115 (s) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 110 (n) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 71 (G) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 88 (X) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 79 (O) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52572 (\N{HANGUL SYLLABLE COE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52376 (\N{HANGUL SYLLABLE CEO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49549 (\N{HANGUL SYLLABLE SOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52628 (\N{HANGUL SYLLABLE CU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 47200 (\N{HANGUL SYLLABLE RON}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44036 (\N{HANGUL SYLLABLE GAN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 8594 (\N{RIGHTWARDS ARROW}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 80 (P) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 83 (S) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54872 (\N{HANGUL SYLLABLE HWAN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54032 (\N{HANGUL SYLLABLE PAN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 8804 (\N{LESS-THAN OR EQUAL TO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53 (5) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 37 (%) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44428 (\N{HANGUL SYLLABLE GWEON}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51109 (\N{HANGUL SYLLABLE JANG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44396 (\N{HANGUL SYLLABLE GU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 38 (&) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53580 (\N{HANGUL SYLLABLE TE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53944 (\N{HANGUL SYLLABLE TEU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44208 (\N{HANGUL SYLLABLE GYEOL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 45804 (\N{HANGUL SYLLABLE DAL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53076 (\N{HANGUL SYLLABLE KO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 46300 (\N{HANGUL SYLLABLE DEU}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54868 (\N{HANGUL SYLLABLE HWA}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50836 (\N{HANGUL SYLLABLE YO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52649 (\N{HANGUL SYLLABLE CUNG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51313 (\N{HANGUL SYLLABLE JOG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51312 (\N{HANGUL SYLLABLE JO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 54952 (\N{HANGUL SYLLABLE HYO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48120 (\N{HANGUL SYLLABLE MI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 52404 (\N{HANGUL SYLLABLE CE}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48169 (\N{HANGUL SYLLABLE BANG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48156 (\N{HANGUL SYLLABLE BAL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 49373 (\N{HANGUL SYLLABLE SAENG}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 48277 (\N{HANGUL SYLLABLE BEOB}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 53664 (\N{HANGUL SYLLABLE TO}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51456 (\N{HANGUL SYLLABLE JUN}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/make_v13_charts.py:253: UserWarning: Glyph 51068 (\N{HANGUL SYLLABLE IL}) missing from current font.
+  fig.savefig(out, dpi=300, bbox_inches="tight", pad_inches=0.08)
+Saved: /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/chart2_3_3_a7.png

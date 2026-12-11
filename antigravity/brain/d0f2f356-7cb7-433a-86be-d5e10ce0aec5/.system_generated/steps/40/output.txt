@@ -1,0 +1,11 @@
+Created At: 2026-12-08T16:30:39+09:00
+Completed At: 2026-12-08T16:30:40+09:00
+Command exited with code 0.
+
+Command output:
+Local-Only               | episode_reward=-9533.51±293.58 | mean_latency_ms=21.97±0.35 | p99_latency_ms=52.53±0.64 | latency_jitter_ms=5.34±0.14 | total_energy_j=0.4196±0.0052 | eee_power_saving_pct=0.00±0.00 | deadline_miss_rate=62.39±1.16 | miss_rate_type1=45.42±5.88 | miss_rate_type2=99.96±0.14 | tsn_compliance_rate=100.00±0.00 | slot_collision_rate=0.00±0.00
+Decoupled (Best-Effort)  | episode_reward=-2827.93±123.45 | mean_latency_ms=14.33±0.23 | p99_latency_ms=15.32±0.25 | latency_jitter_ms=3.72±0.10 | total_energy_j=0.1702±0.0001 | eee_power_saving_pct=0.00±0.00 | deadline_miss_rate=44.67±2.08 | miss_rate_type1=100.00±0.00 | miss_rate_type2=46.25±3.90 | tsn_compliance_rate=0.76±0.40 | slot_collision_rate=98.42±0.65
+Greedy-Slot (Heuristic)  | episode_reward=153.09±57.97 | mean_latency_ms=14.37±0.22 | p99_latency_ms=28.48±0.49 | latency_jitter_ms=3.54±0.10 | total_energy_j=0.1463±0.0022 | eee_power_saving_pct=20.30±0.16 | deadline_miss_rate=27.68±2.03 | miss_rate_type1=45.42±5.88 | miss_rate_type2=34.88±2.90 | tsn_compliance_rate=77.35±2.20 | slot_collision_rate=41.67±0.00
+Vanilla D3QN             | episode_reward=279.57±74.63 | mean_latency_ms=8.75±0.13 | p99_latency_ms=17.42±0.38 | latency_jitter_ms=1.77±0.09 | total_energy_j=0.1127±0.0024 | eee_power_saving_pct=64.30±1.15 | deadline_miss_rate=24.52±1.89 | miss_rate_type1=0.00±0.00 | miss_rate_type2=45.97±3.54 | tsn_compliance_rate=71.61±1.88 | slot_collision_rate=40.06±0.96
+CNC-Only (No RL)         | episode_reward=820.24±35.67 | mean_latency_ms=8.20±0.23 | p99_latency_ms=18.30±0.93 | latency_jitter_ms=1.44±0.13 | total_energy_j=0.0912±0.0021 | eee_power_saving_pct=84.61±1.34 | deadline_miss_rate=7.49±1.60 | miss_rate_type1=0.00±0.00 | miss_rate_type2=14.05±3.00 | tsn_compliance_rate=97.60±0.84 | slot_collision_rate=12.17±0.70
+GCL-D3QN (Proposed)      | episode_reward=841.10±32.39 | mean_latency_ms=7.71±0.10 | p99_latency_ms=15.32±0.21 | latency_jitter_ms=1.13±0.05 | total_energy_j=0.0870±0.0025 | eee_power_saving_pct=84.49±1.31 | deadline_miss_rate=8.01±1.71 | miss_rate_type1=0.00±0.00 | miss_rate_type2=15.02±3.22 | tsn_compliance_rate=97.46±0.88 | slot_collision_rate=12.68±0.87

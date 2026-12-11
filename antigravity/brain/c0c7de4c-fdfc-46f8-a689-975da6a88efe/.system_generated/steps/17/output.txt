@@ -1,0 +1,38 @@
+Created At: 2026-12-07T12:57:20+09:00
+Completed At: 2026-12-07T12:57:21+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/result_scenarios/20261123_153120_scenario_comparison/plots:
+합계 16
+drwxr-xr-x 4 winrain winrain 4096 11월 23 15:31 .
+drwxr-xr-x 3 winrain winrain 4096 11월 23 15:31 ..
+drwxr-xr-x 2 winrain winrain 4096 11월 23 15:31 dashboard
+drwxr-xr-x 2 winrain winrain 4096 11월 23 15:31 individual
+
+/home/winrain/projects/mynetsim/results/20261123_163313_default/plots/individual:
+합계 1828
+drwxr-xr-x 2 winrain winrain   4096 11월 23 16:38 .
+drwxr-xr-x 4 winrain winrain   4096 11월 23 16:33 ..
+-rw-r--r-- 1 winrain winrain 536249 11월 23 16:38 01_reward_convergence.png
+-rw-r--r-- 1 winrain winrain 105043 11월 23 16:38 02_overall_deadline_miss_rate.png
+-rw-r--r-- 1 winrain winrain 104134 11월 23 16:38 03_traffic_class_deadline_miss_rate.png
+-rw-r--r-- 1 winrain winrain 112797 11월 23 16:38 04_latency_and_component_breakdown.png
+-rw-r--r-- 1 winrain winrain 104610 11월 23 16:38 05_mec_cpu_utilization.png
+-rw-r--r-- 1 winrain winrain 119317 11월 23 16:38 06_mec_energy_and_usage_ratio.png
+-rw-r--r-- 1 winrain winrain 119186 11월 23 16:38 07_mec_fairness_and_efficiency.png
+-rw-r--r-- 1 winrain winrain 134219 11월 23 16:38 08_device_energy_breakdown_and_usage.png
+-rw-r--r-- 1 winrain winrain 101223 11월 23 16:38 09_eee_idle_power_saving_rate.png
+-rw-r--r-- 1 winrain winrain 118341 11월 23 16:38 10_tsn_gcl_compliance_and_collision.png
+-rw-r--r-- 1 winrain winrain 112456 11월 23 16:38 11_tsn_gcl_wait_delay_and_jitter.png
+-rw-r--r-- 1 winrain winrain 172603 11월 23 16:38 12_tsn_shared_slots_load_heatmap.png
+
+/home/winrain/projects/mynetsim/results/20261123_163313_default/raw_data/evaluation:
+합계 29732
+drwxr-xr-x 2 winrain winrain     4096 11월 23 16:38 .
+drwxr-xr-x 4 winrain winrain     4096 11월 23 16:33 ..
+-rw-r--r-- 1 winrain winrain 27149532 11월 23 16:38 benchmark_device_task_logs.csv
+-rw-r--r-- 1 winrain winrain    75941 11월 23 16:38 benchmark_episode_metrics.csv
+-rw-r--r-- 1 winrain winrain  2518226 11월 23 16:38 benchmark_step_metrics.csv
+-rw-r--r-- 1 winrain winrain     3449 11월 23 16:38 benchmark_summary_metrics.csv
+-rw-r--r-- 1 winrain winrain   679951 11월 23 16:38 benchmark_tsn_slot_utilization.csv

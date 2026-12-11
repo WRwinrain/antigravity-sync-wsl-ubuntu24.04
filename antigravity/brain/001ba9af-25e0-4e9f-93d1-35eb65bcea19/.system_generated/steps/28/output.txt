@@ -1,0 +1,22 @@
+Created At: 2026-12-01T13:32:53+09:00
+Completed At: 2026-12-01T13:32:54+09:00
+Command exited with code 0.
+
+Command output:
+MDV/patchrefinerv2.py:29:    get_checkpoint_dir,
+MDV/patchrefinerv2.py:36:CHECKPOINT_DIR = get_checkpoint_dir("patchrefinerv2")
+MDV/patchrefinerv2.py:256:    with patch("torch.hub.load", load_local), \
+MDV/patchrefinerv2.py:257:         patch("torch.hub.load_state_dict_from_url", no_download), \
+MDV/patchrefinerv2.py:258:         patch("torch.hub.download_url_to_file", no_download), \
+MDV/base.py:28:def get_checkpoint_dir(algo_name: str) -> Path:
+MDV/unidepth.py:45:            self.model = target_config["cls"].from_pretrained(target_config["hub_id"])
+MDV/metadepth.py:19:    get_checkpoint_dir,
+MDV/metadepth.py:25:_CHECKPOINT_DIR = get_checkpoint_dir("metadepth")
+MDV/__init__.py:33:        get_checkpoint_dir,
+MDV/__init__.py:88:    "get_checkpoint_dir": (".base", "get_checkpoint_dir"),
+MDV/depth_anything.py:267:        self.processor = AutoImageProcessor.from_pretrained(
+MDV/depth_anything.py:270:        self.model = AutoModelForDepthEstimation.from_pretrained(self.spec.hub_id)
+MDV/depth_anything.py:326:        self.model = DepthAnything3.from_pretrained(self.spec.hub_id)
+MDV/nddepth.py:45:    get_checkpoint_dir,
+MDV/nddepth.py:54:_CHECKPOINT_DIR = get_checkpoint_dir("nddepth")
+MDV/metric3d.py:44:            self.model = torch.hub.load("yvanyin/metric3d", target_config["hub_name"], pretrain=True, trust_repo=True)

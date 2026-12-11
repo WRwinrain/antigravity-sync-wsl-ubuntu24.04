@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:333:                        <input type="checkbox" id="toggleCalibEnable" onchange="toggleCalibrationMode(this.checked)" class="sr-only peer">
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1749:        async function toggleCalibrationMode(enable) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:508:async function toggleCalibrationMode(enable) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:382:                        <input type="checkbox" id="toggleCalibEnable" onchange="toggleCalibrationMode(this.checked)" class="sr-only peer">

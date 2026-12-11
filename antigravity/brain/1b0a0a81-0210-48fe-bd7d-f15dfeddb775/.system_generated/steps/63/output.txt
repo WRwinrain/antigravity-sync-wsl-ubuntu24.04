@@ -1,0 +1,10 @@
+Created At: 2026-12-02T11:33:27+09:00
+Completed At: 2026-12-02T11:33:28+09:00
+Command exited with code 0.
+
+Command output:
+
+[Done] ToF 센서 내부 파라미터 생성 완료!
+  - 저장 경로 : /home/winrain/projects/MonoDistVision/test/test_input/tof_intrinsics.txt
+  - 스펙 요약 : 8x8, FoV H=45.00°, V=45.00°, Diag=60.72° (tangent)
+  - 각도 범위 : theta_x=[-19.92°, 19.92°], theta_y=[-19.92°, 19.92°]

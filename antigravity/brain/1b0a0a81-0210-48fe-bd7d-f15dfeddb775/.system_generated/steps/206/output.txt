@@ -1,0 +1,8 @@
+Created At: 2026-12-03T16:20:45+09:00
+Completed At: 2026-12-03T16:20:47+09:00
+Command exited with code 0.
+
+Command output:
+py_compile PASSED for MDV/dist.py, MDV/analysis.py, execute_all.py
+2D & 3D unit tests PASSED: z_med=1.50m, z_fg=1.35m | dist_med=1.50cm, dist_fg=1.35cm
+execute_all.py --help CLI check PASSED

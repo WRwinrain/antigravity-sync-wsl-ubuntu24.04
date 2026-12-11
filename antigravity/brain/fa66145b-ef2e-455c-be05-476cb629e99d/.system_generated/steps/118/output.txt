@@ -1,0 +1,144 @@
+Command exited with code 0.
+
+Command output:
+MDV/estimators/:
+__init__.py  base.py		metadepth.py  nddepth.py	 unidepth.py
+__pycache__  depth_anything.py	metric3d.py   patchrefinerv2.py  zoedepth.py
+
+scripts/:
+1.run_unidepth.py  4.run_depth_anything.py  7.run_metadepth.py
+2.run_metric3d.py  5.run_nddepth.py	    __pycache__
+3.run_zoedepth.py  6.run_patchrefinerv2.py
+=== INVERSE.PY ===
+from __future__ import annotations
+
+import math
+from typing import Optional, Sequence, Tuple
+
+import numpy as np
+
+from MDV.sensors.base import SensorObservation
+
+from .base import (
+    BaseDepthCalibrator,
+    CalibrationResult,
+    compute_fit_metrics,
+    extract_roi_medians,
+)
+
+
+class InverseAffineCalibrator(BaseDepthCalibrator):
+    """역깊이(Disparity, relative_inverse: Depth Anything V2 등) 전용 보정기.
+
+    역깊이 공간에서 선형 정렬(1 / Z_sensor ≈ a * d_inv + b)을 수행한 뒤
+    Z_cal = 1 / max(a * d_inv + b, eps)로 미터 깊이를 복원합니다.
+    관측치가 1개(1D ToF)인 경우에는 b=0으로 고정해 Scale-only 역수 복원을 수행합니다.
+    """
+
+    calibrator_id = "inv_affine"
+    supported_depth_types = ("relative_inverse",)
+    min_observations = 1
+
+    def calibrate(
+        self,
+        raw_depth: np.ndarray,
+        depth_type: str,
+        obs: Optional[SensorObservation],
+        *,
+        image_size: Tuple[int, int],
+        target_segments: Optional[Sequence[Tuple[Tuple[float, float], Tuple[float, float]]]] = None,
+    ) -> CalibrationResult:
+        if obs is None:
+            raise ValueError("InverseAffineCalibrator에는 SensorObservation이 필요합니다.")
+        x, y, _ = extract_roi_medians(raw_depth, obs)
+        if x.size == 0:
+            raise ValueError(f"센서 '{obs.sensor_id}'에서 매칭 가능한 유효 ROI가 없습니다.")
+
+        inv_y = 1.0 / np.clip(y, 1e-6, None)
+        note = ""
+        if x.size == 1 or float(np.std(x)) < 1e-4 or float(np.std(inv_y)) < 1e-4:
+            a = float(np.median(inv_y / np.clip(x, 1e-9, None)))
+            b = 0.0
+            note = "inv_scale_only"
+        else:
+            A = np.column_stack([x, np.ones_like(x)])
+            params, _, _, _ = np.linalg.lstsq(A, inv_y, rcond=None)
+            a, b = float(params[0]), float(params[1])
+            if not (math.isfinite(a) and math.isfinite(b) and a > 0):
+                a = float(np.median(inv_y / np.clip(x, 1e-9, None)))
+                b = 0.0
+                note = "non_positive_slope->inv_scale_fallback"
+
+        inv_pred_map = raw_depth.astype(np.float64) * a + b
+        valid_px = np.isfinite(raw_depth) & (raw_depth > 0) & (inv_pred_map > 1e-4)
+        depth_m = np.where(valid_px, 1.0 / np.clip(inv_pred_map, 1e-4, None), 0.0).astype(np.float32)
+
+        pred_z = 1.0 / np.clip(a * x + b, 1e-4, None)
+        rmse, mae, abs_rel = compute_fit_metrics(pred_z, y)
+        return CalibrationResult(
+            calibrator_id=self.calibrator_id,
+            sensor_id=obs.sensor_id,
+            sensor_type=obs.sensor_type,
+            depth_m=depth_m,
+            scale_s=a,
+            shift_t=b,
+            n_matched=int(x.size),
+            n_inliers=int(x.size),
+            tof_rmse_m=rmse,
+            tof_mae_m=mae,
+            tof_abs_rel=abs_rel,
+            note=note,
+            matched_mono=x,
+            matched_sensor=y,
+        )
+=== SUPPORTS_REL ===
+grep: MDV/estimators/patchrefinerv2.py:339:    MODEL_CONFIGS = [
+MDV/estimators/base.py:59:def get_depth_npy_filename(depth_type: Optional[str]) -> str:
+MDV/estimators/base.py:60:    """depth_type에 대응하는 표준 .npy 파일명을 반환합니다."""
+MDV/estimators/base.py:61:    key = DEPTH_TYPE_METRIC if depth_type is None else str(depth_type).strip()
+MDV/estimators/base.py:64:            f"지원하지 않는 depth_type입니다: '{key}' (지원: {VALID_DEPTH_TYPES})"
+MDV/estimators/base.py:69:def infer_depth_type_from_filename(path_or_name: Union[str, Path]) -> Optional[str]:
+MDV/estimators/base.py:70:    """표준 깊이 .npy 파일명으로부터 depth_type을 역추론합니다."""
+MDV/estimators/base.py:87:    depth_type: str = DEPTH_TYPE_METRIC  # 기존 호출 호환용 메타데이터. 표준 predict는 metric만 반환.
+MDV/estimators/base.py:89:    relative_depth_type: Optional[str] = None  # "relative_depth" | "relative_inverse_depth" | "canonical_depth" | None
+MDV/estimators/base.py:101:    deMDV/estimators/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함pth_type: str  # "relative_depth" | "relative_inverse_depth" | "canonical_depth"
+
+MDV/estimators/base.py:238:    SUPPORTS_RELATIVE_DEPTH: bool = False # 상대 깊이(Relative Depth) 추론 지원 여부
+MDV/estimators/base.py:240:    MODEL_CONFIGS: List[Dict[str, Any]] = []  # 지원하는 모델 설정 목록 (자식 클래스에서 정의)
+MDV/estimators/base.py:246:       self.model_configs: List[Dict[str, Any]] = list(self.MODEL_CONFIGS)
+MDV/estimators/base.py:252:        for cfg in cls.MODEL_CONFIGS:
+MDV/estimators/base.py:261:        configs = getattr(self, "model_configs", None) or self.MODEL_CONFIGS
+MDV/estimators/unidepth.py:17:    MODEL_CONFIGS = [
+grep: MDV/estimators/__pycache__/depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/depth_anything.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/patchrefinerv2.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metric3d.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/zoedepth.cpython-312.pyc: 바이너리 파일 일치함
+MDV/estimators/metadepth.py:52:    SUPPORTS_RELATIVE_DEPTH = True  # 모델별 세부 지원 여부는 validate_config()에서 검증
+MDV/estimators/metadepth.py:55:    MODEL_CONFIGS: List[Dict[str, Any]] = [
+MDV/estimators/metadepth.py:60:            "depth_type": DEPTH_TYPE_METRIC,
+MDV/estimators/metadepth.py:71:            "depth_type": DEPTH_TYPE_RELATIVE,
+MDV/estimators/metadepth.py:89:        for entry in cls.MODEL_CONFIGS:
+MDV/estimators/metadepth.py:94:            valid_names = [entry["name"] for entry in cls.MODEL_CONFIGS]
+MDV/estimators/metadepth.py:104:        is_metric = cfg["depth_type"] == "metric"
+MDV/estimators/metadepth.py:150:        self.SUPPORTS_METRIC_DEPTH = self.config["depth_type"] == "metric"
+MDV/estimators/metadepth.py:151:        self.SUPPORTS_RELATIVE_DEPTH = not self.SUPPORTS_METRIC_DEPTH
+MDV/estimators/metadepth.py:153:            None if self.SUPPORTS_METRIC_DEPTH else self.config["depth_type"]
+MDV/estimators/metadepth.py:226:            from metadepth.mogev2 import HyDenMoGe, MODEL_CONFIGS
+MDV/estimators/metadepth.py:234:        config = copy.deepcopy(MODEL_CONFIGS["vitl_dinov2"])
+MDV/estimators/metadepth.py:379:        if not self.SUPPORTS_RELATIVE_DEPTH:
+MDV/estimators/metadepth.py:410:            depth_type=self.config["depth_type"],
+MDV/estimators/depth_anything.py:38:    depth_type: str
+MDV/estimators/depth_anything.py:43:        return self.depth_type == DEPTH_TYPE_METRIC
+MDV/estimators/depth_anything.py:47:        return self.depth_type != DEPTH_TYPE_METRIC
+MDV/estimators/depth_anything.py:110:    SUPPORTS_RELATIVE_DEPTH = True  # 모델별 세부 지원 여부는 validate_config()에서 검증
+MDV/estimators/depth_anything.py:113:    MODEL_CONFIGS: List[Dict[str, Any]] = [
+MDV/estimators/depth_anything.py:118:            "depth_type": spec.depth_type,
+MDV/estimators/depth_anything.py:151:        self.SUPPORTS_RELATIVE_DEPTH = bool(self.spec.supports_relative)
+MDV/estimators/depth_anything.py:152:        self.RELATIVE_DEPTH_TYPE = None if self.spec.supports_metric else self.spec.depth_type
+MDV/estimators/depth_anything.py:245:        depth_type = self.spec.depth_type
+MDV/estimators/depth_anything.py:248:        if depth_type != "metric":

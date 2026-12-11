@@ -1,0 +1,15 @@
+Created At: 2026-11-25T16:50:35+09:00
+Completed At: 2026-11-25T16:50:38+09:00
+Command exited with code 0.
+
+Command output:
+합계 36
+drwxr-xr-x  2 winrain winrain 4096 11월 25 16:34 .
+drwxr-xr-x 14 winrain winrain 4096 11월 25 16:34 ..
+-rw-r--r--  1 winrain winrain  227 11월 25 16:48 1.requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  207 11월 25 16:48 2.requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  180 11월 25 16:34 3.requirements_zoedepth.txt
+-rw-r--r--  1 winrain winrain  241 11월 25 16:34 4.requirements_depthanything.txt
+-rw-r--r--  1 winrain winrain  158 11월 25 16:34 5.requirements_nddepth.txt
+-rw-r--r--  1 winrain winrain  269 11월 25 16:43 6_requirements_patchrefinerv2.txt
+-rw-r--r--  1 winrain winrain   42 11월 25 16:41 7.requirements_metadepth.txt

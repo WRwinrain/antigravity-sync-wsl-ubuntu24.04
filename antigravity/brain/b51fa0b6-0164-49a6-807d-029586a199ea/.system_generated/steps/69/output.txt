@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+#!/usr/bin/env python3$
+# -*- coding: utf-8 -*-$
+"""$
+M-kM-^KM-(M-lM-^UM-^H M-lM- M-^HM-kM-^LM-^@ M-jM-9M-^JM-lM-^]M-4 M-lM-6M-^TM-lM- M-^U(Monocular Metric Depth Estimation) M-kM-2M-$M-lM-9M-^XM-kM-'M-^HM-mM-^AM-, M-mM-^FM-5M-mM-^UM-) M-kM-6M-^DM-lM-^DM-^] M-lM-^JM-$M-mM-^AM-,M-kM-&M-=M-mM-^JM-8$
+================================================================================$
+- M-lM-^^M-^EM-kM- M-%:$
+  1) angle_mapping.json (M-lM-^KM-^\M-kM-^BM-^XM-kM-&M-,M-lM-^XM-$M-kM-3M-^D M-lM-^]M-4M-kM-/M-8M-lM-'M-^@ M-lM-4M-,M-lM-^XM-^A M-jM-0M-^AM-kM-^OM-^D Pitch/Yaw M-kM-'M-$M-mM-^UM-^Q)$
+  2) test_result/{M-lM-^KM-^\M-kM-^BM-^XM-kM-&M-,M-lM-^XM-$M-kM-*M-^E}/{M-lM-^DM-$M-lM- M-^U_M-mM-^OM-4M-kM-^MM-^TM-kM-*M-^E}/result_{M-lM-^KM-^\M-kM-^BM-^XM-kM-&M-,M-lM-^XM-$M-kM-*M-^E}_{M-lM-^DM-$M-lM- M-^U_M-mM-^OM-4M-kM-^MM-^TM-kM-*M-^E}_result.csv$
+  3) test_dataset/{M-lM-^KM-^\M-kM-^BM-^XM-kM-&M-,M-lM-^XM-$M-kM-*M-^E}/{M-lM-^]M-4M-kM-/M-8M-lM-'M-^@_M-mM-^OM-4M-kM-^MM-^TM-kM-*M-^E}/{M-lM-^]M-4M-kM-/M-8M-lM-'M-^@_M-mM-^OM-4M-kM-^MM-^TM-kM-*M-^E}.json (M-lM-^DM- M-mM-^CM-^]M-lM- M-^A M-kM-3M-4M-lM-!M-0 M-lM-0M-8M-lM-!M-0: KM-mM-^VM-^IM-kM- M-, M-kM-0M-^O M-mM-^TM-=M-lM-^EM-^@ M-lM-"M-^LM-mM-^QM-^\)$
+$
+- M-lM-6M-^\M-kM- M-%:$
+  1) M-lM-^KM-^\M-jM-0M-^AM-mM-^YM-^T M-jM-7M-8M-kM-^^M-^XM-mM-^TM-^D 5M-lM-"M-^E (analysis_output/figures/*.png, 300 DPI)$
+     - fig1_distance_error_trend.png$
+     - fig2_z_depth_vs_length_error_scatter.png$
+     - fig3_track_abc_comparison.png$
+     - fig4_angle_sensitivity_heatmap.png$
+     - fig5_single_vs_multi_boxplot.png$
+  2) M-lM-^ZM-^TM-lM-^UM-= M-jM-2M-0M-jM-3M-<M-mM-^QM-^\ 3M-lM-"M-^E (analysis_output/tables/*.csv, *.xlsx, *.md)$
+     - table1_overall_algorithm_summary.{csv,xlsx,md}$
+     - table2_focus_and_camera_validation.{csv,xlsx,md}$
+     - table3_scenario_degradation_summary.{csv,xlsx,md}$
+     - benchmark_summary_all.xlsx (3M-lM-"M-^E M-mM-^QM-^\ M-mM-^FM-5M-mM-^UM-) M-lM-^WM-^QM-lM-^EM-^@ M-lM-^[M-^LM-mM-^AM-,M-kM-6M-^A)$
+"""$
+$
+from __future__ import annotations$
+$
+import argparse$
+import glob$
+import json$
+import math$
+import os$
+import platform$
+import re$
+import warnings$
+from typing import Any, Dict, List, Optional, Tuple$
+$
+import numpy as np$
+import pandas as pd$
+import matplotlib$
+matplotlib.use("Agg")$
+import matplotlib.pyplot as plt$
+import matplotlib.font_manager as fm$
+from matplotlib.colors import LinearSegmentedColormap$
+from matplotlib.lines import Line2D$
+import seaborn as sns$
+$
+warnings.filterwarnings("ignore", category=FutureWarning)$
+warnings.filterwarnings("ignore", category=UserWarning)$
+$
+$
+# ==============================================================================$
+# 0. M-lM-^CM-^AM-lM-^HM-^X M-kM-0M-^O M-lM-^UM-^LM-kM- M-$M-lM-'M-^D M-kM-*M-(M-kM-^MM-8/M-mM-^JM-8M-kM-^^M-^Y M-jM-7M-^\M-lM-9M-^Y M-lM- M-^UM-lM-^]M-^X$
+# ==============================================================================$
+$
+# M-kM-*M-(M-kM-^MM-8 M-jM-0M-^@M-lM-$M-^QM-lM-9M-^XM-kM-*M-^E M-lM-^^M-^PM-lM-2M-4M-jM-0M-^@ '_K'M-kM-!M-^\ M-kM-^AM-^]M-kM-^BM-^XM-kM-^JM-^T M-lM-^XM-^HM-lM-^YM-8 M-kM-*M-)M-kM-!M-^] (est_K=FalseM-lM-^]M-8 M-lM-^KM-$M-lM-8M-! K M-kM-*M-(M-kM-^MM-8)$
+KNOWN_MODEL_NAMES_ENDING_WITH_K = {$
+    "ZeoDepth_ZoeD_K",$
+    "ZoeDepth_ZoeD_K",$
+    "NDDepth_NDDepth_K",$
+}$

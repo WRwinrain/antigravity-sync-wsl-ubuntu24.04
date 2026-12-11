@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+     23 pipes=16
+     44 pipes=17
+     23 pipes=15

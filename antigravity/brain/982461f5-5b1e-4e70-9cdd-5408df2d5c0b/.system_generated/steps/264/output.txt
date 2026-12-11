@@ -1,0 +1,13 @@
+Created At: 2026-11-25T16:11:05+09:00
+Completed At: 2026-11-25T16:11:08+09:00
+Command exited with code 0.
+
+Command output:
+[OK] /home/winrain/projects/MonoDistVision/MDV/zoedepth.py
+[OK] /home/winrain/projects/MonoDistVision/3.main_zoedepth.py
+[OK] /home/winrain/projects/MonoDistVision/excute_all.py
+[OK] /home/winrain/projects/MonoDistVision/export_chart_datasets.py
+/home/winrain/projects/MonoDistVision/excute_all.py:63:        "env_aliases": ["zoedepth", "zoe", "3.zoedepth", "3_zoedepth", "zeodepth", "3.zeodepth", "3_zeodepth"],
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:66:    "ZeoDepth_ZoeD_K",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:81:    "ZeoDepth",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:131:    if algorithm == "ZeoDepth":

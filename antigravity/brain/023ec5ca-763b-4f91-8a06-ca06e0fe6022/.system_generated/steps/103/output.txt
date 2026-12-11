@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+cpu 200 steps: 3429.902523999772 ms
+cuda 200 steps: 2473.0515549999836 ms

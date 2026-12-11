@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+test_result:
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월  1 11:38 .
+drwxr-xr-x 19 winrain winrain 4096 12월 11 22:33 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+
+'절대 깊이 추정 비교분석 결과 데이터':
+합계 64
+drwxr-xr-x  3 winrain winrain  4096 12월 11 17:33 .
+drwxr-xr-x 19 winrain winrain  4096 12월 11 22:33 ..
+-rw-r--r--  1 winrain winrain 53239 11월 19 13:32 benchmark_chart_datasets.xlsx
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33 csv
+./test/test_output/da3_sensor_distance/summary_report.txt:9:  abs_raw__base            |       4 |      21.42% |     33.55% |           3.61 |   0/4   (  0.0%)
+./test/test_output/da3_sensor_distance/summary_report.txt:12:  abs_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/summary_report.txt:14:  abs_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/summary_report.txt:16:  rel_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/summary_report.txt:18:  rel_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/01_raw_absolute/summary_report.txt:9:  abs_raw__base            |       4 |      21.42% |     33.55% |           3.61 |   0/4   (  0.0%)
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/summary_report.txt:10:  abs_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/summary_report.txt:12:  abs_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/002. Image_20260828160644358/result_report.txt:27:  abs_scale__opt1_fg       | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/002. Image_20260828160644358/result_report.txt:29:  abs_scale__opt12_both    | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt:27:  abs_scale__opt1_fg       | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt:29:  abs_scale__opt12_both    | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+./test/test_output/da3_sensor_distance/02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt:33:  abs_affine__opt1_fg      | target_1  |   16.50 |    18.42 |    +1.92 |  11.62% |  1.496/1.494  | FAIL
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/summary_report.txt:10:  rel_scale__opt1_fg       |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/summary_report.txt:12:  rel_scale__opt12_both    |       4 |      10.62% |     18.65% |           1.62 |   2/4   ( 50.0%)
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/01_1DToF_sample/002. Image_20260828160644358/result_report.txt:27:  rel_scale__opt1_fg       | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/01_1DToF_sample/002. Image_20260828160644358/result_report.txt:29:  rel_scale__opt12_both    | target_1  |   22.00 |    22.89 |    +0.89 |   4.04% |  1.376/1.382  | PASS
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/result_report.txt:27:  rel_scale__opt1_fg       | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/result_report.txt:29:  rel_scale__opt12_both    | target_1  |   16.50 |    16.18 |    -0.32 |   1.92% |  1.317/1.289  | PASS
+./test/test_output/da3_sensor_distance/03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt:33:  rel_affine__opt1_fg      | target_1  |   16.50 |    18.42 |    +1.92 |  11.62% |  1.496/1.494  | FAIL
+./venvs/base/lib/python3.10/site-packages/matplotlib/_cm_listed.py:1319:    [0.77308416590170936, 0.81243524735466011,  0.83480172950579679],
+./venvs/base/lib/python3.10/site-packages/matplotlib/_cm_listed.py:1494:    [0.32451307931207785, 0.11263459791730848,  0.48017007211645196],
+./venvs/base/lib/python3.10/site-packages/matplotlib/_cm_listed.py:1500:    [0.30842444457210105, 0.096259385340577736, 0.44047194882050544],
+./venvs/base/lib/python3.10/site-packages/matplotlib/_cm_listed.py:1716:    [0.77945862731506643, 0.55007308413977274,  0.43712979856444761],
+./venvs/base/lib/python3.10/site-packages/matplotlib/_cm_listed.py:2276:    [0.67419, 0.36912, 0.30842],
+./venvs/base/lib/python3.10/site-packages/matplotlib/tests/test_path.py:302:         [1.35080645, 1.921875],
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:123:1997-06-01,25.13742446899414,0.10878564417362213,9.929201126098633,63.396705627441406,0.07708299905061722,,,4.3084282875061035,885.1400146484375,1442.0699462890625
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:169:2000-04-01,63.157623291015625,0.947104275226593,21.920852661132812,45.03520965576172,2.7593750953674316,,,30.027847290039062,1452.4300537109375,3860.659912109375
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:176:2000-09-01,63.94328689575195,0.3931553065776825,18.95485496520996,25.980575561523438,1.921875,,,38.555137634277344,1436.510009765625,3672.820068359375
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:192:2001-09-01,52.33213424682617,0.23680917918682098,16.081575393676758,13.6312894821167,0.2985000014305115,,,11.92334270477295,1040.93994140625,1498.800048828125
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:226:2003-11-01,52.405128479003906,0.3192576766014099,16.303056716918945,21.423110961914062,2.698499917984009,,,20.621614456176758,1058.199951171875,1960.260009765625
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:228:2003-12-01,53.74093246459961,0.32628077268600464,17.35569190979004,24.272485733032227,2.63100004196167,,,19.5084171295166,1111.9200439453125,2003.3699951171875
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:244:2004-12-01,57.60344696044922,0.9832708239555359,18.939943313598633,29.918479919433594,2.2144999504089355,,96.49149322509766,31.357276916503906,1211.9200439453125,2175.43994140625
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:302:2008-08-01,74.37141418457031,5.176827907562256,20.285959243774414,24.712379455566406,4.040500164031982,,231.8768768310547,42.83000183105469,1282.8299560546875,2367.52001953125
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:336:2010-09-01,85.6181411743164,8.664690971374512,19.10737419128418,19.168588638305664,7.853000164031982,,263.1581726074219,26.149999618530273,1141.199951171875,2368.6201171875
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:340:2010-12-01,94.08943176269531,9.84980583190918,21.909496307373047,21.423206329345703,9.0,,297.28228759765625,30.780000686645508,1257.6400146484375,2652.8701171875
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:346:2011-05-01,108.73165130615234,10.621461868286133,19.7490291595459,19.135168075561523,9.834500312805176,,264.7747802734375,34.630001068115234,1345.199951171875,2835.300048828125
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:349:2011-07-01,117.571044921875,11.923834800720215,21.778095245361328,17.562105178833008,11.12600040435791,,302.14715576171875,27.709999084472656,1292.280029296875,2756.3798828125
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:350:2011-08-01,111.14454650878906,11.75130844116211,21.142244338989258,15.623312950134277,10.761500358581543,,270.7507629394531,25.239999771118164,1218.8900146484375,2579.4599609375
+./venvs/base/lib/python3.10/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv:372:2012-12-01,126.98394775390625,16.39484405517578,22.13326644897461,13.19808578491211,12.543499946594238,,354.0440368652344,37.68000030517578,1426.18994140625,3019.510009765625

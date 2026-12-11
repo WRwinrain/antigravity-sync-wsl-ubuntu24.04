@@ -1,0 +1,15 @@
+The search for ""2406.09414" "Depth Anything V2" "Table 4" "NYU-D" "ViT-S" "ViT-L" "0.056" OR "0.073"" returned the following summary:
+In **Table 4** of the paper *“Depth Anything V2”* (arXiv:2406.09414)[1][2], which evaluates fine-tuned in-domain metric depth estimation models on the **NYU-D** (indoor) dataset[3][2], the numbers **0.056** and **0.073** correspond to the **AbsRel** (Absolute Relative Error) evaluation metric for different encoder configurations:
+
+* **0.056** is the AbsRel error achieved by **Ours (ViT-L)** (Large encoder)[4].
+* **0.073** is the AbsRel error achieved by **Ours (ViT-S)** (Small encoder)[4].
+
+*(Note: In the same table and dataset comparison, the intermediate ViT-B variant records an AbsRel of 0.063)[4].*
+
+Sources:
+[1] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr3cwT_e80YAsJt5bQHUgolBI887l9mP0EglyBUQvNVDean5TlXENytfpO1I36eZVxiDCF-XKcxvMTHdrilX_YpS-rmCHNEEN_c0kCU5DxigeGWOUhrsA7mFQqVqI7MyB-2ygsrXDYrIaEa9VJk_eXlg==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHov_xw0JYo2BtGOj6mzOYsFYXJzSaianGtPNSltK_NJm0WZTBsiKbYgjrynuFOy3_9IDY8Oap4907NB5EUzeU46hXIjje49wLlfz8JkGBE138k_CNJttO-)
+[3] [neurips.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbGEtVDuiL7bmv3M5B0a0FYczCiM4RhHyPyga_zczNbD9FcAq_e5C0wubBgNCx63aynqPzyx64y5MgpVHcQ8WPt1aYi2M_gnjnICcjR25eDvpKG-axhZOiVYWqt9pzyqoZ)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHov_xw0JYo2BtGOj6mzOYsFYXJzSaianGtPNSltK_NJm0WZTBsiKbYgjrynuFOy3_9IDY8Oap4907NB5EUzeU46hXIjje49wLlfz8JkGBE138k_CNJttO-)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

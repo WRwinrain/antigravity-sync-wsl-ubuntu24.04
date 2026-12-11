@@ -1,0 +1,183 @@
+Created At: 2026-11-24T14:08:04+09:00
+Completed At: 2026-11-24T14:08:04+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:1:from MDV.unidepth import UnidepthEstimator  # 향후 Metric3DEstimator 등 추가
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:15:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:16:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vits14", "est_K": True, "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:17:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": True },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:18:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vits14", "est_K": True, "est_pts": True },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:20:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:21:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:22:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": True },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:23:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": True },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:25:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:26:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": False },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:27:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": True },
+/home/winrain/projects/MonoDistVision/1_main_unidepth.py:28:    { "name": "UniDepthV2", "cls": UnidepthEstimator, "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": True },
+/home/winrain/projects/MonoDistVision/5_main_nddepth.py:1:from MDV.nddepth import NDDepthEstimator
+/home/winrain/projects/MonoDistVision/5_main_nddepth.py:18:#   - 체크포인트는 nddepth/model_zoo/ 에서 자동 탐색합니다.
+/home/winrain/projects/MonoDistVision/5_main_nddepth.py:22:#       checkpoint_path: 체크포인트 경로 직접 지정 (None 이면 자동 탐색)
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:2:from MDV.patchrefinerv2 import PatchRefinerV2Estimator
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:20:#       * "patchrefinerv2_u4k"        : patchrefinerv2/checkpoints/ 내 U4K 가중치(prv2M_u4k.pth 등) 자동 선택
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:21:#       * "patchrefinerv2_cityscapes" : patchrefinerv2/checkpoints/ 내 Cityscapes 가중치(prv2E_cityscapes.pth 등) 자동 선택
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:22:#       * "patchrefinerv2_auto"       : 폴더에 가중치가 1개만 있을 때 자동 감지
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:24:#       python 6_main_patchrefinerv2.py --checkpoint prv2M_u4k.pth
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:25:#       python 6_main_patchrefinerv2.py --variant cityscapes
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:27:    #{ "name": "PatchRefinerV2", "cls": PatchRefinerV2Estimator, "model_name": "patchrefinerv2_u4k", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:28:    { "name": "PatchRefinerV2", "cls": PatchRefinerV2Estimator, "model_name": "patchrefinerv2_cityscapes", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:37:        "--checkpoint",
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:38:        help="patchrefinerv2/checkpoints 내의 체크포인트 파일명 또는 경로 직접 지정 (예: prv2M_u4k.pth)",
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:60:    # CLI 인자(--checkpoint, --variant 등)가 주어지면 해당 단일 설정으로 오버라이드
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:62:        args.checkpoint
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:69:            f"patchrefinerv2_{variant}"
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:71:            else "patchrefinerv2_auto"
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:74:        if args.checkpoint:
+/home/winrain/projects/MonoDistVision/6_main_patchrefinerv2.py:75:            kwargs["checkpoint_path"] = args.checkpoint
+/home/winrain/projects/MonoDistVision/7_main_metadepth.py:1:from MDV.metadepth import MetaDepthEstimator
+/home/winrain/projects/MonoDistVision/7_main_metadepth.py:15:#   - 기본 체크포인트: metadepth/checkpoints/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+/home/winrain/projects/MonoDistVision/excute_all.py:22:        "script": "1_main_unidepth.py",
+/home/winrain/projects/MonoDistVision/excute_all.py:23:        "conda_env": "unidepth",
+/home/winrain/projects/MonoDistVision/excute_all.py:24:        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:40:        "env_aliases": ["zeodepth", "zoedepth", "zoe", "3_zeodepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:61:        "script": "5_main_nddepth.py",
+/home/winrain/projects/MonoDistVision/excute_all.py:62:        "conda_env": "nddepth",
+/home/winrain/projects/MonoDistVision/excute_all.py:63:        "env_aliases": ["nddepth", "nd_depth", "5_nddepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:69:        "script": "6_main_patchrefinerv2.py",
+/home/winrain/projects/MonoDistVision/excute_all.py:70:        "conda_env": "patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all.py:72:            "patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all.py:76:            "6_patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all.py:83:        "script": "7_main_metadepth.py",
+/home/winrain/projects/MonoDistVision/excute_all.py:84:        "conda_env": "metadepth",
+/home/winrain/projects/MonoDistVision/excute_all.py:86:            "metadepth",
+/home/winrain/projects/MonoDistVision/excute_all.py:90:            "7_metadepth",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:22:        "script": "1_main_unidepth.py",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:23:        "conda_env": "unidepth",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:24:        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth"],
+/home/winrain/projects/MonoDistVision/excute_all_save.py:40:        "env_aliases": ["zeodepth", "zoedepth", "zoe", "3_zeodepth"],
+/home/winrain/projects/MonoDistVision/excute_all_save.py:61:        "script": "5_main_nddepth.py",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:62:        "conda_env": "nddepth",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:63:        "env_aliases": ["nddepth", "nd_depth", "5_nddepth"],
+/home/winrain/projects/MonoDistVision/excute_all_save.py:69:        "script": "6_main_patchrefinerv2.py",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:70:        "conda_env": "patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:72:            "patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:76:            "6_patchrefinerv2",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:83:        "script": "7_main_metadepth.py",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:84:        "conda_env": "metadepth",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:86:            "metadepth",
+/home/winrain/projects/MonoDistVision/excute_all_save.py:90:            "7_metadepth",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1237:    _save(c6_detail, "chart6_track_abcd_unidepth_da3_detail.csv", index=True)
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:306:    """Depth Anything V3 (depth_anything_3 공식 API 백엔드) 래퍼 클래스.
+/home/winrain/projects/MonoDistVision/MDV/depth_anything.py:329:        from depth_anything_3.api import DepthAnything3
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:18:_METADEPTH_SOURCE_DIR = Path(__file__).resolve().parents[1] / "metadepth"
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:21:    / "checkpoints"
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:30:    ``metadepth/`` directory. Weights are read only from checkpoint_path,
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:31:    MDV_METADEPTH_CHECKPOINT, or the default ``metadepth/checkpoints/`` path
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:48:        checkpoint_path: Optional[Union[str, Path]] = None,
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:61:            checkpoint_path
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:65:        self.checkpoint_path = Path(local_path).expanduser().resolve()
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:73:        """Build the official HyDen architecture and load a local checkpoint."""
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:76:        if not self.checkpoint_path.is_file():
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:78:                f"MetaDepth checkpoint not found: {self.checkpoint_path}. "
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:86:            from metadepth.mogev2 import HyDenMoGe, MODEL_CONFIGS
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:98:        checkpoint = torch.load(
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:99:            self.checkpoint_path, map_location="cpu", weights_only=True, mmap=True
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:101:        # Match the checkpoint layouts supported by upstream's local loader.
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:102:        state_dict = checkpoint.get("model", checkpoint) if isinstance(checkpoint, dict) else checkpoint
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:104:            raise ValueError("MetaDepth checkpoint must contain a model state dictionary.")
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:122:                "Incompatible MetaDepth metric-point checkpoint: "
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:3:프로젝트 루트의 `nddepth/` 폴더에 들어있는 공식 구현(NewCRFDepth)을 MDV 표준
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:8:`nddepth/<variant>/networks/NewCRFDepth.py` 는 패키지가 아니라 단독 스크립트
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:15:  1. `nddepth/<variant>` 를 일시적으로 sys.path 에 추가하고,
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:20:(원본 `nddepth/` 트리의 소스 코드는 전혀 수정하지 않습니다.)
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:23:구현을 그대로 사용합니다. 자세한 내용은 requires/4_requirements_nddepth.txt 참고.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:46:_NDDEPTH_ROOT = _PROJECT_ROOT / "nddepth"
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:50:    _NDDEPTH_ROOT / "model_zoo",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:51:    _PROJECT_ROOT / "model_zoo",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:190:  nddepth_kittiofficial/networks/checkpoint.py 가 모듈 상단에서 import 하지만,
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:383:    - nddepth_kittiofficial: `networks/checkpoint.py` 가 모듈 상단에서 import 하는
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:389:  if variant != "nddepth_kittiofficial":
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:405:  원본 `nddepth/<variant>/utils.py` 의 `DN_to_depth` 와 수식·형상이 동일합니다.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:496:      "MDV.nddepth 가 주입한 추론 전용 utils stub "
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:497:      "(원본 nddepth/utils.py 의 학습 전용 의존성 회피)"
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:510:  """`nddepth/<variant>/networks/NewCRFDepth.py` 의 NewCRFDepth 클래스를 로드합니다.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:532:        f"프로젝트 루트에 nddepth/{variant}/networks/NewCRFDepth.py 가 있는지 "
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:539:  if variant == "nddepth_kittiofficial":
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:559:        "(requires/4_requirements_nddepth.txt 참고)."
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:592:    `nddepth/model_zoo/` 아래에 두거나 `checkpoint_path` 로 직접 지정하세요.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:607:  # variant: nddepth/ 하위 소스 폴더명
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:611:          "name": "nddepth_nyu",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:613:          "variant": "nddepth",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:618:          "checkpoint": "nyu.pth",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:622:          "name": "nddepth_kittieigen",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:624:          "variant": "nddepth",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:629:          "checkpoint": "kittieigen.pth",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:633:          "name": "nddepth_kittiofficial",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:635:          "variant": "nddepth_kittiofficial",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:640:          "checkpoint": "kittiofficial.pth",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:647:      model_name: str = "nddepth_nyu",
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:649:      checkpoint_path: Optional[str] = None,
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:662:        checkpoint_path: 체크포인트(.pth) 경로. None 이면 자동 탐색.
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:710:    self.checkpoint_path = (
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:711:        str(checkpoint_path) if checkpoint_path is not None else None
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:758:  def _resolve_checkpoint(self) -> Path:
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:759:    if self.checkpoint_path is not None:
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:760:      ckpt = Path(self.checkpoint_path)
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:769:    filename = self.config["checkpoint"]
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:785:        f"내려받은 파일을 '{_NDDEPTH_ROOT / 'model_zoo' / filename}' 로 저장하거나, "
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:786:        "NDDepthEstimator(checkpoint_path=...) 로 직접 경로를 지정해주세요."
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:794:    ckpt_path = self._resolve_checkpoint()
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:840:      checkpoint = torch.load(
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:845:      checkpoint = torch.load(str(ckpt_path), map_location="cpu")
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:851:    if isinstance(checkpoint, dict):
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:852:      state_dict = checkpoint.get("model", checkpoint.get("state_dict", checkpoint))
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:854:      state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:1:"""PatchRefinerV2 adapter for MonoDistVision; pretrained local checkpoints only."""
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:28:ALGORITHM_DIR = ROOT / "patchrefinerv2"
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:30:CHECKPOINT_DIR = ALGORITHM_DIR / "checkpoints"
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:32:    "u4k": UPSTREAM / "configs" / "patchrefinerv2_u4k.yaml",
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:33:    "cityscapes": UPSTREAM / "configs" / "patchrefinerv2_cityscapes.yaml",
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:35:LOGGER = logging.getLogger("patchrefinerv2.mdv")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:53:def checkpoint_state(checkpoint):
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:54:    """Unwrap official full-training and student-only inference checkpoints."""
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:55:    state = checkpoint
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:62:        raise CheckpointError("The checkpoint does not contain a nonempty model state dictionary.")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:127:def read_checkpoint(path):
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:147:        raise CheckpointReadError(f"Cannot read checkpoint {path.name}: {exc}") from exc
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:148:    return checkpoint_state(raw)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:151:def discover_checkpoint(checkpoint_path=None, variant="auto", directory=None):
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:156:    explicit = checkpoint_path or os.environ.get("MDV_PATCHREFINERV2_CHECKPOINT")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:169:            f"No pretrained PatchRefinerV2 checkpoint in {folder}. Copy the official U4K "
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:175:            state = read_checkpoint(path)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:177:            validate_checkpoint_state(state, detected)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:197:            f"Multiple compatible checkpoints: {choices}. Select one with --checkpoint <filename> "
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:200:    raise CheckpointError("No compatible checkpoint. " + " | ".join(rejected))
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:229:    for name in ("estimator", "zoedepth.models", "midas"):
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:243:    """Load the pinned MiDaS code locally; a full checkpoint supplies every weight."""
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:255:        raise RuntimeError("Backbone weight downloads are disabled; supply a complete PatchRefinerV2 checkpoint.")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:286:def validate_checkpoint_state(state, variant):
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:287:    """Reject partial or different architectures before checkpoint auto-selection."""
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:295:            f"Not a complete {variant} inference checkpoint: missing={missing[:6]}, "
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:340:    def __init__(self, model_name="patchrefinerv2_auto", device=None, checkpoint_path=None,
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:345:        valid_names = {"patchrefinerv2_auto", "patchrefinerv2_u4k", "patchrefinerv2_cityscapes"}
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:348:        prefix = "patchrefinerv2_"
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:361:        self.checkpoint = discover_checkpoint(checkpoint_path, variant)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:362:        self.model_name = "patchrefinerv2_" + self.checkpoint.variant
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:368:        state = read_checkpoint(self.checkpoint.path)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:369:        if variant_from_state(state) != self.checkpoint.variant:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:370:            raise CheckpointError("The checkpoint changed after selection.")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:371:        model = build_network(self.checkpoint.variant)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:389:        LOGGER.info("Loaded %s with all required inference weights from %s", self.model_name, self.checkpoint.path)
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:7:from unidepth.models import UniDepthV2#, UniDepthV1
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:8:from unidepth.utils.camera import Pinhole
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:20:            #{"version": "v1", "name": "unidepth-v1-vits14", "hub_id": "lpiccinelli/unidepth-v1-vits14", "cls": UniDepthV1},
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:21:            #{"version": "v1", "name": "unidepth-v1-vitb14", "hub_id": "lpiccinelli/unidepth-v1-vitb14", "cls": UniDepthV1},
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:22:            {"version": "v2", "name": "unidepth-v2-vits14", "hub_id": "lpiccinelli/unidepth-v2-vits14", "cls": UniDepthV2},
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:23:            {"version": "v2", "name": "unidepth-v2-vitb14", "hub_id": "lpiccinelli/unidepth-v2-vitb14", "cls": UniDepthV2},
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:24:            {"version": "v2", "name": "unidepth-v2-vitl14", "hub_id": "lpiccinelli/unidepth-v2-vitl14", "cls": UniDepthV2},
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:9:from zoedepth.models.builder import build_model
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:10:from zoedepth.utils.config import get_config
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:29:        {"name": "ZoeD_NK", "model_type": "zoedepth_nk"},  # 실내·실외 통합 (기본)
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:30:        {"name": "ZoeD_N", "model_type": "zoedepth"},  # NYUv2 실내 특화
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:31:        {"name": "ZoeD_K", "model_type": "zoedepth_k"},  # KITTI 실외 특화

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/bash-completion/completions/pytest
+/home/winrain/.cache/conda

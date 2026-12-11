@@ -1,0 +1,5 @@
+Command exited with code 1.
+
+Command output:
+5.2.1
+base

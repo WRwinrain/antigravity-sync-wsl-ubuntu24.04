@@ -1,0 +1,36 @@
+Created At: 2026-12-07T13:01:57+09:00
+Completed At: 2026-12-07T13:01:58+09:00
+Command exited with code 1.
+
+Command output:
+=== TRAINING CONVERGENCE ===
+--- 20261123_151142_default ---
+  GCL-D3QN          : n=300 ep1-50= -1980.9 ep200-250=   526.9 ep450-500=   572.6 std_last50= 125.2
+  DQN               : n=300 ep1-50= -2670.2 ep200-250=  -770.5 ep450-500=  -768.9 std_last50= 347.8
+  DDQN              : n=300 ep1-50= -2729.2 ep200-250=  -994.0 ep450-500=  -728.9 std_last50= 376.3
+  Vanilla D3QN      : n=300 ep1-50= -2717.0 ep200-250=  -706.5 ep450-500=  -501.8 std_last50= 208.0
+--- 20261123_151531_heavy_vision ---
+  GCL-D3QN          : n=300 ep1-50= -4510.8 ep200-250= -1486.6 ep450-500= -1398.0 std_last50= 163.9
+  DQN               : n=300 ep1-50= -6312.3 ep200-250= -4304.2 ep450-500= -4466.2 std_last50=1145.9
+  DDQN              : n=300 ep1-50= -6341.9 ep200-250= -4617.9 ep450-500= -3899.8 std_last50= 321.4
+  Vanilla D3QN      : n=300 ep1-50= -6166.9 ep200-250= -3859.3 ep450-500= -3922.4 std_last50= 958.2
+--- 20261123_151932_strict_deadline ---
+  GCL-D3QN          : n=300 ep1-50= -2402.8 ep200-250=    59.5 ep450-500=    96.0 std_last50= 142.5
+  DQN               : n=300 ep1-50= -3116.2 ep200-250= -2334.2 ep450-500= -2278.0 std_last50= 408.9
+  DDQN              : n=300 ep1-50= -3129.1 ep200-250= -2315.8 ep450-500= -2076.7 std_last50= 356.4
+  Vanilla D3QN      : n=300 ep1-50= -3215.4 ep200-250= -2056.9 ep450-500= -1770.8 std_last50= 408.0
+--- 20261123_152311_congested_edge ---
+  GCL-D3QN          : n=300 ep1-50= -3120.4 ep200-250=  -670.4 ep450-500=  -601.7 std_last50= 156.9
+  DQN               : n=300 ep1-50= -3990.2 ep200-250= -2475.7 ep450-500= -2330.0 std_last50= 436.8
+  DDQN              : n=300 ep1-50= -4181.3 ep200-250= -2283.5 ep450-500= -2254.0 std_last50= 603.5
+  Vanilla D3QN      : n=300 ep1-50= -4179.5 ep200-250= -2644.8 ep450-500= -2272.8 std_last50= 525.9
+--- 20261123_152650_large_scale ---
+  GCL-D3QN          : n=300 ep1-50= -2794.1 ep200-250=  -393.9 ep450-500=  -283.1 std_last50= 121.8
+  DQN               : n=300 ep1-50= -3986.0 ep200-250= -3126.3 ep450-500= -2847.5 std_last50=1056.0
+  DDQN              : n=300 ep1-50= -4200.3 ep200-250= -3035.6 ep450-500= -2750.9 std_last50= 661.3
+  Vanilla D3QN      : n=300 ep1-50= -4113.5 ep200-250= -2074.0 ep450-500= -2308.9 std_last50= 617.1
+
+=== EVAL EPISODE STD CHECK (default) ===
+Traceback (most recent call last):
+  File "<string>", line 32, in <module>
+KeyError: 'reward'

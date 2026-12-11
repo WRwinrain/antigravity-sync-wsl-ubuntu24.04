@@ -1,0 +1,75 @@
+Created At: 2026-12-02T12:57:13+09:00
+Completed At: 2026-12-02T12:57:13+09:00
+Command exited with code 0.
+
+Command output:
+execute_all.py:639:    save_depth_vis: bool,
+execute_all.py:640:    save_dist_vis: bool,
+execute_all.py:641:    save_est_k: bool,
+execute_all.py:656:        "1" if save_depth_vis else "0",
+execute_all.py:658:        "1" if save_dist_vis else "0",
+execute_all.py:660:        "1" if save_est_k else "0",
+execute_all.py:684:    save_depth_vis: bool,
+execute_all.py:685:    save_dist_vis: bool,
+execute_all.py:686:    save_est_k: bool,
+execute_all.py:789:        save_depth_vis=save_depth_vis,
+execute_all.py:790:        save_dist_vis=save_dist_vis,
+execute_all.py:791:        save_est_k=save_est_k,
+execute_all.py:890:                save_depth_vis=bool(args.save_depth_vis),
+execute_all.py:891:                save_dist_vis=bool(args.save_dist_vis),
+execute_all.py:892:                save_est_k=bool(args.save_est_k),
+execute_all.py:969:        save_depth_vis, save_dist_vis, save_est_k = parse_cli_image_option(args.save_images)
+execute_all.py:971:        save_depth_vis, save_dist_vis, save_est_k = prompt_image_saving_selection()
+execute_all.py:974:    if save_depth_vis and save_dist_vis:
+execute_all.py:976:    elif save_depth_vis:
+execute_all.py:978:    elif save_dist_vis:
+execute_all.py:1022:            save_depth_vis=save_depth_vis,
+execute_all.py:1023:            save_dist_vis=save_dist_vis,
+execute_all.py:1024:            save_est_k=save_est_k,
+execute_all.py:1036:        print(f" - 이미지 저장   : depth={save_depth_vis}, dist={save_dist_vis}")
+MDV/analysis.py:231:    save_depth_vis: bool = True,
+MDV/analysis.py:232:    save_dist_vis: bool = True,
+MDV/analysis.py:233:    save_est_k: bool = True,
+MDV/analysis.py:238:        vis_mode: 거리 측정 시각화 저장 모드 (save_dist_vis=True일 때 적용)
+MDV/analysis.py:243:        save_depth_vis: 이미지별 깊이 추정 시각화(depth_result.png) 저장 여부
+MDV/analysis.py:244:        save_dist_vis: 이미지별 거리 추정 오버레이(dist_result*.png) 저장 여부
+MDV/analysis.py:245:        save_est_k: 이미지별 추론 K 행렬(intrinsics_estimated.txt) 저장 여부
+MDV/analysis.py:259:    if save_depth_vis:
+MDV/analysis.py:269:        save_est_k
+MDV/analysis.py:381:        if save_dist_vis and vis_mode in ("individual", "both"):
+MDV/analysis.py:395:    if save_dist_vis and multi_vis_items and vis_mode in ("combined", "both"):
+MDV/analysis.py:481:    save_depth_vis: bool = True,
+MDV/analysis.py:482:    save_dist_vis: bool = True,
+MDV/analysis.py:483:    save_est_k: bool = True,
+MDV/analysis.py:495:                      "save_depth_vis" (bool), "save_dist_vis" (bool), "save_est_k" (bool)
+MDV/analysis.py:502:        save_depth_vis: 이미지별 깊이 추정 시각화(depth_result.png) 저장 여부.
+MDV/analysis.py:503:        save_dist_vis: 이미지별 거리 추정 오버레이(dist_result*.png) 저장 여부.
+MDV/analysis.py:504:        save_est_k: 이미지별 추론 K 행렬(intrinsics_estimated.txt) 저장 여부.
+MDV/analysis.py:537:            cfg_save_depth_vis = cfg.get("save_depth_vis", save_depth_vis)
+MDV/analysis.py:538:            cfg_save_dist_vis = cfg.get("save_dist_vis", save_dist_vis)
+MDV/analysis.py:539:            cfg_save_est_k = cfg.get("save_est_k", save_est_k)
+MDV/analysis.py:551:                f" save=[depth:{cfg_save_depth_vis}, dist:{cfg_save_dist_vis}, K:{cfg_save_est_k}])"
+MDV/analysis.py:679:                            save_depth_vis=cfg_save_depth_vis,
+MDV/analysis.py:680:                            save_dist_vis=cfg_save_dist_vis,
+MDV/analysis.py:681:                            save_est_k=cfg_save_est_k,
+MDV/base.py:39:    depth_type: str = "metric"  # 기존 호출 호환용 메타데이터. 표준 predict는 metric만 반환.
+MDV/base.py:50:    depth_type: str
+MDV/depth_anything.py:5:  predict_relative() 인터페이스를 유지합니다.
+MDV/depth_anything.py:35:    depth_type: str
+MDV/depth_anything.py:40:        return self.depth_type == "metric"
+MDV/depth_anything.py:48:        "relative_inverse_depth",
+MDV/depth_anything.py:61:        "v3", f"depth-anything/DA3-{_size.upper()}", "relative_depth", True
+MDV/depth_anything.py:64:    "v3", "depth-anything/DA3MONO-LARGE", "relative_depth", False
+MDV/depth_anything.py:108:            "depth_type": spec.depth_type,
+MDV/depth_anything.py:194:                f"'{self.model_name}'은 상대 깊이 모델입니다. predict_relative()를 사용하세요."
+MDV/depth_anything.py:202:    def predict_relative(
+MDV/depth_anything.py:219:        depth_type = self.spec.depth_type
+MDV/depth_anything.py:222:        if depth_type != "metric":
+MDV/depth_anything.py:224:                depth=depth, intrinsics=k, depth_type=depth_type, points=None
+MDV/depth_anything.py:236:            depth_type=depth_type,
+MDV/dist.py:151:    if getattr(output, "depth_type", "metric") != "metric":
+MDV/dist.py:241:    if getattr(output, "depth_type", "metric") != "metric":
+MDV/metadepth.py:53:            "depth_type": "metric",
+MDV/patchrefinerv2.py:233:            if location and not Path(location).resolve().is_relative_to(UPSTREAM):
+MDV/patchrefinerv2.py:290:                  and not key.endswith(("relative_position_index", "attn_mask"))]
+MDV/patchrefinerv2.py:376:        unexpected = [key for key in unexpected if not key.endswith(("relative_position_index", "attn_mask"))]

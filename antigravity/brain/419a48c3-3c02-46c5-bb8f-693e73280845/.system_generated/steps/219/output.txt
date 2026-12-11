@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+ls: '/home/winrain/miniconda3/bin/python'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+ls: '/home/winrain/anaconda3/bin/python'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+ls: '/home/winrain/.conda/envs'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+ls: '/home/winrain/venv'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다

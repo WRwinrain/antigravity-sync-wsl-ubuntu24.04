@@ -1,0 +1,45 @@
+Created At: 2026-12-03T10:42:44+09:00
+Completed At: 2026-12-03T10:42:46+09:00
+Command exited with code 0.
+
+Command output:
+MDV/patchrefinerv2.py:383:        except torch.cuda.OutOfMemoryError:
+MDV/patchrefinerv2.py:412:            except torch.cuda.OutOfMemoryError:
+MDV/base.py:220:    if isinstance(exc, torch.cuda.OutOfMemoryError):
+MDV/depth_anything.py:371:                extrinsics: Optional[torch.Tensor] = None,
+MDV/depth_anything.py:389:                    extrinsics,
+MDV/util.py:152:        sensor_width_mm = 9.8
+MDV/util.py:153:        fx = (focal_mm / sensor_width_mm) * w
+MDV/util.py:155:        source = f"EXIF FocalLength ({focal_mm}mm, SensorWidth ~{sensor_width_mm}mm 추정)"
+test/test_tof_8x8_alignment.py:3:8x8 ToF 존 센서(예: VL53L5CX/L8CX)와 단안 RGB 카메라 이미지 간의 정합(Alignment) 검증 스크립트.
+test/test_tof_8x8_alignment.py:6:1. `test_input/` 폴더에서 이미지, 8x8 ToF 데이터(.txt/.csv/.json), 선택적 카메라 메타데이터(.json),
+test/test_tof_8x8_alignment.py:8:2. ToF 센서 스펙(FoV, grid_shape, angle_mode 등)으로부터 각 존의 수평/수직 각도 및 3D 단위 광선 벡터를 계산합니다.
+test/test_tof_8x8_alignment.py:10:   근거리 시차(Δu = fx * b / Z)가 포함된 8x8 격자(중심점 및 ROI)를 이미지 평면에 투영합니다.
+test/test_tof_8x8_alignment.py:13:5. `test_output/` 폴더에 오버레이 이미지, 8x8 히트맵, 요약 리포트(.txt), 존별 매핑 테이블(.csv)을 저장합니다.
+test/test_tof_8x8_alignment.py:56:OVERRIDE_TOF_PATH: Optional[str] = None
+test/test_tof_8x8_alignment.py:69:# ToF 센서 데이터시트 스펙 (VL53L5CX / VL53L8CX 기본: 8x8, 45° x 45° 또는 대각 63°)
+test/test_tof_8x8_alignment.py:70:TOF_GRID_SHAPE: Tuple[int, int] = (8, 8)  # (rows, cols)
+test/test_tof_8x8_alignment.py:71:TOF_FOV_DEG: Tuple[float, float] = (45.0, 45.0)  # (fov_h_deg, fov_v_deg)
+test/test_tof_8x8_alignment.py:72:TOF_FOV_DIAG_DEG: Optional[float] = None  # 설정 시 aspect_ratio와 함께 H/V FoV 자동 계산
+test/test_tof_8x8_alignment.py:73:TOF_ASPECT_RATIO: Tuple[float, float] = (1.0, 1.0)  # (width_ratio, height_ratio)
+test/test_tof_8x8_alignment.py:74:TOF_ANGLE_MODE: str = "tangent"  # "tangent" (핀홀 등탄젠트) 또는 "uniform" (등각도)
+test/test_tof_8x8_alignment.py:75:TOF_FLIP_X: bool = False  # 센서 좌우 반전 장착 시 True
+test/test_tof_8x8_alignment.py:76:TOF_FLIP_Y: bool = False  # 센서 상하 반전 장착 시 True
+test/test_tof_8x8_alignment.py:78:# ToF 데이터 해석 옵션
+test/test_tof_8x8_alignment.py:79:TOF_DISTANCE_UNIT: str = "auto"  # "auto" (중앙값 > 20이면 mm로 간주), "mm", "m"
+test/test_tof_8x8_alignment.py:80:TOF_DISTANCE_MODE: str = "z_depth"  # "z_depth" (광축 수직거리 Z, VL53L5CX/L8CX 기본) 또는 "radial" (광선 직선거리 R)
+test/test_tof_8x8_alignment.py:82:# 카메라 기준 ToF 센서 외부 파라미터 (OpenCV 카메라 좌표계: +X 오른쪽, +Y 아래, +Z 전방)
+test/test_tof_8x8_alignment.py:83:# P_cam = R_offset @ P_tof + t_offset_m
+test/test_tof_8x8_alignment.py:84:# 예: ToF가 카메라 광학 중심보다 오른쪽 3cm, 위쪽 1cm에 있으면 [0.03, -0.01, 0.0]
+test/test_tof_8x8_alignment.py:88:# 유효 존(Valid Zone) 필터링 기준 (VL53L5CX/L8CX: status 5 또는 9가 유효)
+test/test_tof_8x8_alignment.py:103:TOF_EXTS = (".txt", ".csv", ".json")
+test/test_tof_8x8_alignment.py:114:    tof_path: Path
+test/test_tof_8x8_alignment.py:116:    tof_intrinsics_path: Optional[Path] = None
+test/test_tof_8x8_alignment.py:117:    extrinsics_path: Optional[Path] = None
+test/test_tof_8x8_alignment.py:123:class ExtrinsicsConfig:
+test/test_tof_8x8_alignment.py:131:class ToFZoneIntrinsics:
+test/test_tof_8x8_alignment.py:144:class ToFMeasurement:
+test/test_tof_8x8_alignment.py:158:    tof_m: float
+test/test_tof_8x8_alignment.py:186:def _is_tof_json(json_path: Path) -> bool:
+test/test_tof_8x8_alignment.py:187:    """JSON 파일이 카메라 메타데이터가 아닌 ToF 데이터인지 판별합니다."""
+test/test_tof_8x8_alignment.py:197:    tof_keys = {

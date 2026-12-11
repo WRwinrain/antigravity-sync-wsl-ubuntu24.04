@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+합계 96
+drwxr-xr-x 23 winrain winrain 4096 11월 12 12:48  .
+drwxr-xr-x 18 winrain winrain 4096 11월 12 12:48  ..
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '001. Image_20261104133854631'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '002. Image_20261104134215933'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '003. Image_20261104134355990'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '004. Image_20261104134603926'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '005. Image_20261104134732718'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '006. Image_20261104134909535'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '007. Image_20261104135032354'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '008. Image_20261104135424881'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '009. Image_20261104135541840'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '010. Image_20261104135838436'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '011. Image_20261104135935706'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '012. Image_20261104140040869'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '013. Image_20261104140315404'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '014. Image_20261104140506435'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '015. Image_20261104132405955'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '016. Image_20261104132554161'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '017. Image_20261104132712864'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '018. Image_20261104132819655'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '019. Image_20261104133005383'
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48 '020. Image_20261104133500364'
+-rw-r--r--  1 winrain winrain  789 11월 10 19:20  CamA_D1.5_mt.json
+drwxr-xr-x  2 winrain winrain 4096 11월 12 12:48  calibration

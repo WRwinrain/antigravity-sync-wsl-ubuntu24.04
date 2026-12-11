@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/checker/index.html starting at line 330 (+4/-3 lines).

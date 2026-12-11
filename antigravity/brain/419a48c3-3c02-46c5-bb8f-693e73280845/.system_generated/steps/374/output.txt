@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_dataset/T1_sample/001. sample/001. sample.jpg has_exif_fl: False
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/001. Image_20261028152238773/001. Image_20261028152238773.bmp has_exif_fl: False

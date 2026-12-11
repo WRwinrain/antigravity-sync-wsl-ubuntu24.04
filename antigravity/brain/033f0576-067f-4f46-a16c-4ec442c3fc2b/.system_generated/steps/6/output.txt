@@ -1,0 +1,78 @@
+Created At: 2026-11-17T15:09:06+09:00
+Completed At: 2026-11-17T15:09:09+09:00
+Command exited with code 0.
+
+Command output:
+합계 128
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:19 .
+drwxr-xr-x 18 winrain winrain 4096 11월 12 16:56 ..
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-base
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-indoor-small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-base
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV2_dav2-metric-outdoor-small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 14:17 DepthAnythingV3_da3metric-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 15:53 DepthAnythingV3_da3nested-giant-large
+drwxr-xr-x 22 winrain winrain 4096 11월 13 16:21 DepthAnythingV3_da3nested-giant-large_K
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:44 MetaDepth_hyden_mogev2_metric_point_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 19:05 Metric3D_V2_metric3d_convnext_large
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:55 Metric3D_V2_metric3d_vit_giant2
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:49 Metric3D_V2_metric3d_vit_large
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:45 Metric3D_V2_metric3d_vit_small
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:45 NDDepth_NDDepth_N
+drwxr-xr-x 22 winrain winrain 4096 11월 13 10:44 PatchRefinerV2_patchrefinerv2_cityscapes
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:10 UniDepthV2_unidepth-v2-vitb14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:14 UniDepthV2_unidepth-v2-vitb14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:24 UniDepthV2_unidepth-v2-vitb14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:19 UniDepthV2_unidepth-v2-vitb14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:28 UniDepthV2_unidepth-v2-vitl14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:34 UniDepthV2_unidepth-v2-vitl14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:44 UniDepthV2_unidepth-v2-vitl14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:39 UniDepthV2_unidepth-v2-vitl14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 16:52 UniDepthV2_unidepth-v2-vits14
+drwxr-xr-x 22 winrain winrain 4096 11월 12 16:56 UniDepthV2_unidepth-v2-vits14_K
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:05 UniDepthV2_unidepth-v2-vits14_K_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 17:01 UniDepthV2_unidepth-v2-vits14_pts
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:06 ZeoDepth_ZoeD_N
+drwxr-xr-x 22 winrain winrain 4096 11월 12 18:00 ZeoDepth_ZoeD_NK
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-indoor-base/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-indoor-base_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,1.641344,1.456583,1.548963,0.306478,0.22,0.086478,39.3084
+001. Image_20261104134205072,target_2,1.456583,1.59697,1.526776,0.227041,0.18,0.047041,26.1339
+001. Image_20261104134205072,target_3,1.59697,1.65478,1.625875,0.248903,0.22,0.028903,13.1379
+001. Image_20261104134205072,target_4,1.65478,1.641344,1.648062,0.188673,0.18,0.008673,4.8181
+
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-indoor-large/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-indoor-large_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,1.580015,1.240718,1.410367,0.40997,0.22,0.18997,86.3502
+001. Image_20261104134205072,target_2,1.240718,1.451009,1.345864,0.263379,0.18,0.083379,46.3219
+001. Image_20261104134205072,target_3,1.451009,1.481653,1.466331,0.219964,0.22,3.6e-05,0.0163
+001. Image_20261104134205072,target_4,1.481653,1.580015,1.530834,0.201938,0.18,0.021938,12.188
+
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-indoor-small/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-indoor-small_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,1.405582,1.266389,1.335985,0.251976,0.22,0.031976,14.5347
+001. Image_20261104134205072,target_2,1.266389,1.405246,1.335818,0.209109,0.18,0.029109,16.1715
+001. Image_20261104134205072,target_3,1.405246,1.459598,1.432422,0.220189,0.22,0.000189,0.0858
+001. Image_20261104134205072,target_4,1.459598,1.405582,1.43259,0.171918,0.18,0.008082,4.4898
+
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-outdoor-base/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-outdoor-base_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,8.496922,7.860885,8.178903,1.426372,0.22,1.206372,548.351
+001. Image_20261104134205072,target_2,7.860885,7.352324,7.606605,1.010316,0.18,0.830316,461.2868
+001. Image_20261104134205072,target_3,7.352324,7.599568,7.475946,1.139871,0.22,0.919871,418.1231
+001. Image_20261104134205072,target_4,7.599568,8.496922,8.048245,1.295807,0.18,1.115807,619.893
+
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-outdoor-large/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-outdoor-large_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,7.007831,6.797523,6.902677,1.084421,0.22,0.864421,392.9188
+001. Image_20261104134205072,target_2,6.797523,7.292056,7.04479,0.958562,0.18,0.778562,432.5347
+001. Image_20261104134205072,target_3,7.292056,7.782494,7.537275,1.229868,0.22,1.009868,459.031
+001. Image_20261104134205072,target_4,7.782494,7.007831,7.395162,1.143081,0.18,0.963081,535.045
+
+==> test_result/CamA_D1.5_sg/DepthAnythingV2_dav2-metric-outdoor-small/result_CamA_D1.5_sg_DepthAnythingV2_dav2-metric-outdoor-small_result.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct
+001. Image_20261104134205072,target_1,4.521099,4.372766,4.446932,0.701746,0.22,0.481746,218.9754
+001. Image_20261104134205072,target_2,4.372766,4.311923,4.342344,0.504898,0.18,0.324898,180.4988
+001. Image_20261104134205072,target_3,4.311923,4.340054,4.325988,0.641744,0.22,0.421744,191.7018

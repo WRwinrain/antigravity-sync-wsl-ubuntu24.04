@@ -1,0 +1,16 @@
+{
+  "id": "b1be588c-d170-4f08-9217-228630b1aabe",
+  "name": "mynetsim",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/winrain/projects/mynetsim"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

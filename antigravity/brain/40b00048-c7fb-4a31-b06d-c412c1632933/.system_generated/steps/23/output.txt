@@ -1,0 +1,46 @@
+Command exited with code 0.
+
+Command output:
+=== FILES IN 순천향대학교 연구 개발에 대한 문의사항 답변서_v9.docx ===
+['[Content_Types].xml', '_rels/.rels', 'word/_rels/document.xml.rels', 'word/footnotes.xml', 'word/endnotes.xml', 'word/footer1.xml', 'word/media/image1.png', 'word/theme/theme1.xml', 'word/settings.xml', 'customXml/item1.xml', 'customXml/itemProps1.xml', 'word/numbering.xml', 'word/styles.xml', 'word/webSettings.xml', 'word/fontTable.xml', 'docProps/core.xml', 'docProps/app.xml', 'customXml/_rels/item1.xml.rels', 'word/document.xml']
+Body children count: 314
+[0] TBL (rows=1): 연구개발 진행 결과 및 향후 개발 방향에 대한 질의사항 답변서단안 깊이 추정 알고리즘 검증 결과, SW 실용화 검토, ToF 보조 센서 도입, 
+[1] P (style=None, img=False): 
+[2] P (style=None, img=False): ■ 주요 약어 정리
+[3] TBL (rows=16): 약어 / 기호원어 (한글명)
+[4] P (style=None, img=False): 
+[5] P (style=None, img=False): 1.  기존 논문 및 AI 알고리즘 검증 관련
+[6] P (style=None, img=False): ■ 1-1. 알고리즘 선정 배경 및 예상 결과
+[7] P (style=None, img=False): [섹션 요약]
+[8] P (style=None, img=False): • 초기 사전 테스트에서 순수 단안 방식의 정확도가 낮게 나타나 HW 보조 센서 도입이 필요할 것으로 사전에 판단함.
+[9] P (style=None, img=False): • 기존 논문 성능 분석보다 실제 산업용 카메라 환경에서의 실성능 기준선(Baseline) 확보를 우선으로 7종 알고리즘 검증을 수행함.
+[10] P (style=None, img=False): • 실성능 분석 결과 현 단계에서 SW 단독 적용에는 한계가 있는 것으로 판단되어 ToF 보조 센서 결합 보정 방식을 테스트 중임.
+[11] P (style=None, img=False): • 기존 논문(픽셀 단위 깊이 오차 AbsRel)과 본 실험(3D 역투영 물체 길이 오차 MAPE)은 평가 지표가 달라 개략적인 참고 수준으로만
+[12] TBL (rows=1): Q1. 이번에 검증한 7종의 AI 알고리즘은 기존 논문 및 공개 연구자료에서 어느 정도의 거리 추정 정확도를 보여주었는가?
+[13] P (style=None, img=False): A1. 검증 대상 7종(세부 버전 포함 8종)의 기존 논문 기준 깊이 오차(AbsRel) 요약함.
+[14] P (style=None, img=False): • 동일 도메인(In-domain): NYUv2, KITTI, UnrealStereo4K 등 학습 환경 기준 3.2~8.7% 오차 기록함.
+[15] P (style=None, img=False): • 미학습 실내(Zero-shot): SUN RGB-D, iBims-1, DIODE Indoor, ETH3D 기준 6.3~43.6% 오차 기록함
+[16] P (style=None, img=False): • 세부 비교: 알고리즘별 논문 성능(AbsRel) 및 자체 실험 결과(물체 길이 MAPE, 1.5~3.0m)는 아래 표 참조함.
+[17] TBL (rows=8): 알고리즘명논문 In-domain (AbsRel)논문 실내 Zero-shot(AbsRel)자체 실험 결과(물체 길이 MAPE, 1.5~3.0m)
+[18] P (style=None, img=False): • 지표 차이 및 비교 시 유의사항: 위 표의 기존 논문 수치는 이미지 전체 픽셀의 절대 깊이 오차(AbsRel)인 반면, 자체 실험 결과는 3
+[19] P (style=None, img=False): 
+[20] TBL (rows=1): Q2. 기존 논문에서 제시한 성능과 이번 실험에서 기대했던 성능은 어느 정도였는가?
+[21] P (style=None, img=False): A2. 논문 수치 기반 기대치 설정보다 산업용 카메라 실성능 기준선(Baseline) 확보에 중점을 둠.
+[22] P (style=None, img=False): • 기존 논문 제시 성능: In-domain 3.2~8.7%, 미학습 실내 Zero-shot 6.3~43.6%(AbsRel)
+[23] P (style=None, img=False): • 검증 추진 방향: 사전 테스트에서 SW 단독 한계를 확인함에 따라 논문 성능 재현보다 실성능 기준선(Baseline) 확보를 우선으로 7종 
+[24] P (style=None, img=False): • 실험 목적: 사전 테스트에서 SW 단독 적용의 한계를 확인해 HW 보조 센서 도입이 필요할 것으로 판단했고, 이에 논문 성능 분석보다 7종 
+[25] TBL (rows=1): Q3. 기존 논문의 결과를 검토했을 때 당사가 요구하는 수준의 거리 추정 정확도를 확보할 수 있다고 판단하였는가?
+[26] P (style=None, img=False): A3. 사전 테스트 결과상 SW 단독으로는 목표 정확도(5% 이내) 확보가 어려울 것으로 예상됨.
+[27] P (style=None, img=False): • 사전 판단: 논문 정확도 사전 검토보다 실행 가능성 중심으로 선정했으며, 사전 테스트에서 낮은 정확도가 확인됨에 따라 HW 보조 센서 도입 
+[28] P (style=None, img=False): • 본 검증 결과: 7종 확대 검증에서도 순수 SW 단독으로는 목표 정확도 확보에 한계가 확인되어, 현재 ToF 보조 센서 결합 보정 방식을 테
+[29] P (style=None, img=False): ■ 1-2. 기존 논문의 성능이 좋지 않았을 경우
+[30] P (style=None, img=False): [섹션 요약]
+[31] P (style=None, img=False): • 기존 논문 성능 분석보다 실성능 기준선(Baseline) 확보 및 HW 보조 센서 도입 검토를 우선으로 7종 알고리즘 검증을 수행함.
+[32] P (style=None, img=False): • 논문 정확도 기준의 개선 가능성 사전 검토는 수행하지 않았으며, 사전 테스트 결과를 바탕으로 HW 보조 센서 도입 필요성을 사전에 판단함.
+[33] P (style=None, img=False): • 알고리즘별 Jetson AGX Orin 추론 속도(FPS)·정확도 트레이드오프 파악 및 ToF 보정용 기준선(Baseline) 확보를 목적으
+[34] TBL (rows=1): Q1. 기존 논문에서도 거리 추정 정확도가 낮았다면 해당 알고리즘을 선정하여 검증한 이유는 무엇인가?
+[35] P (style=None, img=False): A1. 논문 정확도보다 재학습 없는 자체 검증 실행 가능성을 우선 기준으로 선정함.
+[36] P (style=None, img=False): • 주요 선정 기준: 오픈소스 코드 및 사전학습 가중치가 공개되어 즉시 실행 가능한 알고리즘 위주 선정함.
+[37] P (style=None, img=False): • 요청 모델 포함: 일부 알고리즘(MetaDepth, Depth Anything 등)은 요청에 따라 검증 대상에 포함.
+[38] TBL (rows=1): Q2. 당사의 산업용 카메라 및 촬영 환경에서는 기존 논문보다 성능이 개선될 가능성이 있다고 판단한 것인가?
+[39] P (style=None, img=False): A2. 논문 정확도 기준의 개선 가능성 사전 검토 미수행함.

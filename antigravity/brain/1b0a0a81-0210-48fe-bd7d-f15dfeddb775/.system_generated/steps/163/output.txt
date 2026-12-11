@@ -1,0 +1,90 @@
+Created At: 2026-12-03T16:12:55+09:00
+Completed At: 2026-12-03T16:12:56+09:00
+Command exited with code 0.
+
+Command output:
+MDV/dist.py:7:def extract_robust_value(
+MDV/dist.py:10:    kernel_size: int = 3,
+MDV/dist.py:24:        kernel_size (int, optional): 국소 필터링 윈도우 크기 (홀수). 기본값은 3.
+MDV/dist.py:40:        if kernel_size <= 1:
+MDV/dist.py:43:        r = kernel_size // 2
+MDV/dist.py:81:        if kernel_size <= 1:
+MDV/dist.py:84:        r = kernel_size // 2
+MDV/dist.py:119:def cal_dist_pts(
+MDV/dist.py:123:    use_edge_filter: bool = True,
+MDV/dist.py:124:    kernel_size: int = 3,
+MDV/dist.py:134:        use_edge_filter (bool, optional): True 설정 시 국소 윈도우 에지 보정을 수행하고, 
+MDV/dist.py:136:        kernel_size (int, optional): 에지 보정 시 참조할 윈도우 크기 (홀수). 기본값은 3.
+MDV/dist.py:178:    if use_edge_filter:
+MDV/dist.py:179:        p1_3d = extract_robust_value(pts, (x1, y1), kernel_size=kernel_size)
+MDV/dist.py:180:        p2_3d = extract_robust_value(pts, (x2, y2), kernel_size=kernel_size)
+MDV/dist.py:186:        raise ValueError(f"pt1 ({x1}, {y1}) 및 주변 커널(size={kernel_size}) 내에 유효한 3D 좌표가 없습니다 (NaN/Masked).")
+MDV/dist.py:188:        raise ValueError(f"pt2 ({x2}, {y2}) 및 주변 커널(size={kernel_size}) 내에 유효한 3D 좌표가 없습니다 (NaN/Masked).")
+MDV/dist.py:205:def cal_dist_depth(
+MDV/dist.py:210:    use_edge_filter: bool = True,
+MDV/dist.py:211:    kernel_size: int = 3,
+MDV/dist.py:224:        use_edge_filter (bool, optional): True 설정 시 국소 윈도우 에지 보정을 거치고, 
+MDV/dist.py:226:        kernel_size (int, optional): 에지 보정 시 참조할 윈도우 크기 (홀수). 기본값은 3.
+MDV/dist.py:272:    if use_edge_filter:
+MDV/dist.py:273:        z1 = extract_robust_value(depth_map, (x1, y1), kernel_size=kernel_size)
+MDV/dist.py:274:        z2 = extract_robust_value(depth_map, (x2, y2), kernel_size=kernel_size)
+MDV/dist.py:280:        raise ValueError(f"pt1 ({x1}, {y1}) 및 주변 커널(size={kernel_size}) 내에 유효한 깊이값이 없습니다 (NaN/Masked).")
+MDV/dist.py:282:        raise ValueError(f"pt2 ({x2}, {y2}) 및 주변 커널(size={kernel_size}) 내에 유효한 깊이값이 없습니다 (NaN/Masked).")
+grep: MDV/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/dist.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/dist.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/__init__.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/dist.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/__init__.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/__init__.cpython-310.pyc: 바이너리 파일 일치함
+MDV/__init__.py:21:        resolve_kernel_size,
+MDV/__init__.py:37:    from .dist import cal_dist_depth, cal_dist_pts, extract_robust_value
+MDV/__init__.py:103:    "extract_robust_value": (".dist", "extract_robust_value"),
+MDV/__init__.py:104:    "cal_dist_pts": (".dist", "cal_dist_pts"),
+MDV/__init__.py:105:    "cal_dist_depth": (".dist", "cal_dist_depth"),
+MDV/__init__.py:126:    "resolve_kernel_size": (".analysis", "resolve_kernel_size"),
+MDV/estimators/base.py:522:    def get_effective_kernel_size(
+MDV/estimators/base.py:523:        self, src_h: int, src_w: int, base_kernel_size: int = 3
+MDV/estimators/base.py:528:            return max(1, int(base_kernel_size) | 1)
+MDV/estimators/base.py:530:        return max(3, int(round(base_kernel_size * scale)) | 1)
+grep: MDV/estimators/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+MDV/estimators/nddepth.py:223:      kernel_size: int,
+MDV/estimators/nddepth.py:252:        kernel_size,
+MDV/analysis.py:17:from .dist import cal_dist_depth, cal_dist_pts
+MDV/analysis.py:142:def resolve_kernel_size(
+MDV/analysis.py:145:    kernel_size_cfg: Union[int, str] = "auto",
+MDV/analysis.py:146:    base_kernel_size: int = 3,
+MDV/analysis.py:149:    if isinstance(kernel_size_cfg, int) and kernel_size_cfg > 0:
+MDV/analysis.py:150:        return max(1, int(kernel_size_cfg) | 1)
+MDV/analysis.py:153:    if hasattr(estimator, "get_effective_kernel_size"):
+MDV/analysis.py:154:        return estimator.get_effective_kernel_size(
+MDV/analysis.py:155:            src_h, src_w, base_kernel_size=base_kernel_size
+MDV/analysis.py:160:        return max(3, int(round(base_kernel_size * scale)) | 1)
+MDV/analysis.py:161:    return max(3, int(base_kernel_size) | 1)
+MDV/analysis.py:284:    kernel_size: int = 3,
+MDV/analysis.py:418:                calc_res = cal_dist_pts(output, pt1, pt2, kernel_size=kernel_size)
+MDV/analysis.py:425:                calc_res = cal_dist_depth(
+MDV/analysis.py:426:                    output, pt1, pt2, intrinsics=active_k, kernel_size=kernel_size
+MDV/analysis.py:532:        kernel_info = run.get("kernel_size_info", "")
+MDV/analysis.py:590:    kernel_size: Union[int, str] = "auto",
+MDV/analysis.py:606:                      "kernel_size" ("auto" 또는 홀수 정수),
+MDV/analysis.py:614:        kernel_size: 기본 커널 크기 설정 ("auto"이면 모델 내부 추론 해상도 비율에 맞춰 자동 조절).
+MDV/analysis.py:651:            cfg_kernel_size = cfg.get("kernel_size", kernel_size)
+MDV/analysis.py:672:                f" est_K={est_K}, est_pts={est_pts}, kernel_size={cfg_kernel_size},"
+MDV/analysis.py:800:                    eff_kernel = resolve_kernel_size(
+MDV/analysis.py:801:                        estimator, rgb_arr.shape, kernel_size_cfg=cfg_kernel_size
+MDV/analysis.py:817:                            kernel_size=eff_kernel,
+MDV/analysis.py:877:                        "kernel_size_info": "",
+MDV/analysis.py:906:                    else str(cfg_kernel_size)
+MDV/analysis.py:923:                    "kernel_size_info": f"{kernel_info_str}px ({cfg_kernel_size})",
+execute_all.py:844:        if "kernel_size" in m_spec:
+execute_all.py:845:            cfg_entry["kernel_size"] = m_spec["kernel_size"]

@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+'/home/winrain/projects/MonoDistVision/test_dataset/CamA_D1.5_mt/001. Image_20261104133854631':
+합계 29400
+drwxr-xr-x  2 winrain winrain     4096 11월 12 12:48  .
+drwxr-xr-x 23 winrain winrain     4096 11월 12 12:48  ..
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:58 '001. Image_20261104133854631.bmp'
+-rw-r--r--  1 winrain winrain     5890 11월 10 20:33 '001. Image_20261104133854631.json'
+-rw-r--r--  1 winrain winrain 15040524 11월 10 19:58 '001. Image_20261104133854631.raw_backup'
+
+/home/winrain/projects/MonoDistVision/test_dataset/CamA_D1.5_mt/calibration:
+합계 102952
+drwxr-xr-x  2 winrain winrain     4096 11월 12 12:48  .
+drwxr-xr-x 23 winrain winrain     4096 11월 12 12:48  ..
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '001. Image_20261104121403606.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '002. Image_20261104121511657.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '003. Image_20261104121649713.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '004. Image_20261104120954267.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '005. Image_20261104121034964.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '006. Image_20261104121106284.bmp'
+-rw-r--r--  1 winrain winrain 15040566 11월 10 19:19 '007. Image_20261104121235733.bmp'
+-rw-r--r--  1 winrain winrain       96 11월 10 19:18  calib_config.json
+-rw-r--r--  1 winrain winrain    91949 11월 10 19:20  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     3721 11월 10 19:20  calib_result.json

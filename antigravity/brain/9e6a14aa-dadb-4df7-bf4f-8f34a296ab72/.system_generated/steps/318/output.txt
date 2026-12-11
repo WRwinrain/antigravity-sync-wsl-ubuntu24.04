@@ -1,0 +1,15 @@
+The search for "In arXiv:2502.20110 (UniDepthV2), does any table in the main paper or appendix/supplementary report A.Rel (AbsRel) for UniDepthV2-Large on SUN-RGBD, iBims-1, and TUM-RGBD? What are the exact numbers?" returned the following summary:
+In arXiv:2502.20110 (**UniDepthV2**), the zero-shot evaluation tables (such as the main zero-shot comparison tables evaluating generalization across diverse datasets) do **not** report the **AbsRel (Absolute Relative Error)** metric for UniDepthV2-Large on **SUN-RGBD**, **iBims-1**, and **TUM-RGBD**. 
+
+Instead, the paper evaluates zero-shot performance across its ten test datasets using scale-invariant and geometric metrics tailored for universal monocular metric depth estimation without test-time scaling or alignment—specifically:
+* $\delta_1^{\text{SSI}}$ (Scale-Shift-Invariant depth accuracy)[1]
+* $F_A$ (F1-AUC up to $1/20$ of max depth for edges)[1]
+* $\rho_A$ (AUC of angular error up to $15^\circ$)[1]
+
+Absolute Relative Error (AbsRel) is omitted from these main zero-shot evaluation tables because metrics like AbsRel are sensitive to global scale shifts unless explicitly aligned, whereas UniDepthV2 focuses on direct, unaligned metric 3D point cloud and absolute depth prediction evaluated via scale-shift-invariant and geometric metrics[2][1]. Therefore, exact numbers for AbsRel on SUN-RGBD, iBims-1, and TUM-RGBD are not provided in the main paper or supplementary tables for UniDepthV2-Large.
+
+Sources:
+[1] [hyper.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4N6yYqYhw2dC7cRd5yCtIP9UgBiDqp4zAYiGHIX5tkhIxJn8wXsGM2Cdg5eTGJqUO9kvD0TLGQsAHREphHiVTn8puX_HnGccQUsnNyvk6WKGPqID1Kds9jx4q)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHSDm0y9wpEh3KferiragB5OAVDLhs0_iZwxjUTDRa7hsMi8JqY7QGA5c1-gqAXPIlbOSzR-MuKtE0cMC6xgHwjRDJP6rWaJNyDkOHVn77rcoT7jx2sg5_Sw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

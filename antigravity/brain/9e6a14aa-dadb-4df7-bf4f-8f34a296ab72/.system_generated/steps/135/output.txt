@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r-- 1 winrain winrain 188983 12월 11 15:53 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11.docx'
+-rw-r--r-- 1 winrain winrain 314709 12월 11 13:29 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함is.docx'
+-rw-r--r-- 1 winrain winrain 314709 12월 11 13:29 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함is.docx'
+-rw-r--r-- 1 winrain winrain 358322 12월 11 14:46 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함sw.docx'
+-rw-r--r-- 1 winrain winrain 358322 12월 11 14:46 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11_수정사항 피드백 메모 포함sw.docx'
+-rw-r--r-- 1 winrain winrain 204935 12월 11 14:41 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx'
+-rw-r--r-- 1 winrain winrain     25 12월 11 16:05  순천향대학교_연구_개발에_대한_문의사항_답변서_v11_수정사항_메모_포함sw.docx:Zone.Identifier

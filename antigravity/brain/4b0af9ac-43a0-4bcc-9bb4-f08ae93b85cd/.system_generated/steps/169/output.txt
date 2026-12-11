@@ -1,0 +1,24 @@
+Created At: 2026-12-08T14:56:02+09:00
+Completed At: 2026-12-08T14:56:03+09:00
+Command exited with code 0.
+
+Command output:
+=== CHECK: TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx ===
+  Embedded images: 18
+  Remaining GHz/s: 0
+  Remaining 2.93 ms: 0
+  Remaining 36.66: 0
+  Remaining 7.49% in Table 9 check -> 8.01% count: 9
+  Total references: 35
+  Pre-2020 references: []
+  Missing user folder papers: []
+=== CHECK: TSN_GCL_D3QN_Sensors_Draft.docx ===
+  Embedded images: 0
+  Remaining GHz/s: 0
+  Remaining 2.93 ms: 0
+  Remaining 36.66: 0
+  Remaining 7.49% in Table 9 check -> 8.01% count: 5
+  Total references: 35
+  Pre-2020 references: []
+  Missing user folder papers: []
+Sensors English Abstract word count: 184

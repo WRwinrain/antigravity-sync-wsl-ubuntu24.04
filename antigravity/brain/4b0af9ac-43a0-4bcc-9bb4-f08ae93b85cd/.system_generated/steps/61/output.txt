@@ -1,0 +1,22 @@
+Created At: 2026-12-08T14:02:44+09:00
+Completed At: 2026-12-08T14:02:47+09:00
+The search for "IEEE Std 802.1Q-2022 AND IEEE Std 802.3-2022 full citation title publication date" returned the following summary:
+Here are the full citation titles, approval dates, and publication dates for **IEEE Std 802.1Q-2022** and **IEEE Std 802.3-2022**:
+
+### 1. IEEE Std 802.1Q-2022
+* **Full Citation Title:** *IEEE Standard for Local and Metropolitan Area Networks—Bridges and Bridged Networks*[1]
+* **Approval Date:** September 21, 2022 *(IEEE SA Standards Board)*[1]
+* **Publication Date:** December 22, 2022[2]
+
+### 2. IEEE Std 802.3-2022
+* **Full Citation Title:** *IEEE Standard for Ethernet*[3]
+* **Approval Date:** May 13, 2022 *(IEEE SA Standards Board)*[4]
+* **Publication Date:** July 29, 2022[4]
+
+Sources:
+[1] [iteh.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBRk9355N4H2Ve9G8DPiqePDAZFFw0dyuzPo86iahFqZ3L_-k0fNHgVRTNZ69CWoqio2zigSxN26_OKEeQxQW6tv5G2s547JrpxNfNwi7xWKP60OD54tkIL69ElQB2Ep4DSUbxMOLo7Let25jlO5ejngznCDfcSW2iFKvcAyoU48eLwuPF7oDEVw2gZkXgGTpkNu5jw0rJRyBUiqihea8=)
+[2] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpEAqjunXaHdOW2K8vXr4I9R9E2nP6VVJ8Xph7t3JnoCKDYwnQzsl0KPYNktZGneIy-R3zJ6-bfUtaZCQlvPKnSxWgSHXRfuld-qUCzv7Ta4H4GdHZJsdINPbtIw7hueOXd9mkCGCNkhM=)
+[3] [antpedia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHus92ZSw4d3PsjQUvizZAxxXBPBf216zEAtVYM4pw9gLKnKSt0Y9hpdQBJDKEdHpy9gGBfj6ZOefANRR1Oj5utlY941hE7aJYxgmaKruqgCpK8epFakwkGk-GmuHRYYKViyCYX-ONsl3vVTKiX4yamadF5XG2SaimzOczFEWwdip9qYg==)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7voRqhw7Bgw8karnsGRJcpjAzP21dUPAle0mu-JY7aWM2ONQ1KGJaryAqKJvV3IWNAQEeVpY-TKXecg9yxF3GWvePMZE8W_zVbLV8GjeO5G7Wekx4SiAXl281lt6TkyG1)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

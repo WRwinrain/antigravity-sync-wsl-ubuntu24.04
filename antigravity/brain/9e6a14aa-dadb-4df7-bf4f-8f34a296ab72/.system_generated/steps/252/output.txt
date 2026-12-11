@@ -1,0 +1,10 @@
+The search for ""2502.20110" "4.68" OR "4.70" OR "6.8" OR "7.8" OR "22.1" UniDepthV2" returned the following summary:
+The query references the research paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110)[1]. 
+
+Specifically, the numbers like **`4.68`** correspond to quantitative evaluation metrics (such as Absolute Relative Error or Root Mean Square Error metrics) reported in benchmark evaluations—such as the KITTI Eigen-split validation set comparison where UniDepthV2 achieves an RMSE of `4.68`[2].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo_gc_SakcSZfQfuO3nlcinaXmVUPfETy9NFiQracBeKUr8CGoxDKPpsQwRTMs0hbBl_snjQZOXQ0w7z8fsRE23CRzW6sjHdRfKjPK9rnuKbdIM7C9)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJkDxYcQQnkpR0RlpBvgQFblNQpV0sWww7QmecHUUJSni490Uh0MS601WYs9yRogg-JhrIeRPtY7JVa7nDX6kNkRlQiPPAZJ36gsOSQyU941FdHxUv)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

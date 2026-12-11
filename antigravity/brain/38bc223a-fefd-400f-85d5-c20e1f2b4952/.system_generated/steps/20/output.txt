@@ -1,0 +1,6 @@
+Created At: 2026-11-26T09:38:52+09:00
+Completed At: 2026-11-26T09:38:54+09:00
+Command exited with code 127.
+
+Command output:
+bash: 줄 1: /home/winrain/miniconda3/envs/nddepth/bin/python: 그런 파일이나 디렉터리가 없습니다

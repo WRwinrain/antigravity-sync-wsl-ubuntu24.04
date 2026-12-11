@@ -1,0 +1,11 @@
+Created At: 2026-12-03T16:18:32+09:00
+Completed At: 2026-12-03T16:18:33+09:00
+Command exited with code 0.
+
+Command output:
+26:#   각 알고리즘의 가상환경에서 MDV.analysis.run_benchmark를 직접 구동합니다.
+786:    알고리즘별 main 파일을 참조하지 않고 Estimator 클래스를 동적 로드하여 run_benchmark를 직접 실행합니다.
+811:    from MDV.analysis import run_benchmark
+844:        if "kernel_size" in m_spec:
+845:            cfg_entry["kernel_size"] = m_spec["kernel_size"]
+882:    run_benchmark(

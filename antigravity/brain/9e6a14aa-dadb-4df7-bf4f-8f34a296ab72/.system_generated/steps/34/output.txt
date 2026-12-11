@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Dumped test/ToF_Sensor_Depth_Calibration_Report_KO.docx -> 61 lines
+Dumped benchmark_csvs.txt

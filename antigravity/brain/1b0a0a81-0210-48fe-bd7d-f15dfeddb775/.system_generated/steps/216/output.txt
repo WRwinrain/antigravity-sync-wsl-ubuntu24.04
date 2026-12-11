@@ -1,0 +1,9 @@
+Created At: 2026-12-03T16:25:23+09:00
+Completed At: 2026-12-03T16:25:30+09:00
+Command exited with code 0.
+
+Command output:
+Generated KO: /home/winrain/projects/MonoDistVision/test/ToF_Sensor_Depth_Calibration_Report_KO.docx (1,525,498 bytes)
+Generated EN: /home/winrain/projects/MonoDistVision/test/ToF_Sensor_Depth_Calibration_Report_EN.docx (1,524,908 bytes)
+VALIDATED ToF_Sensor_Depth_Calibration_Report_KO.docx: 5 XML parts, 3 embedded PNGs
+VALIDATED ToF_Sensor_Depth_Calibration_Report_EN.docx: 5 XML parts, 3 embedded PNGs

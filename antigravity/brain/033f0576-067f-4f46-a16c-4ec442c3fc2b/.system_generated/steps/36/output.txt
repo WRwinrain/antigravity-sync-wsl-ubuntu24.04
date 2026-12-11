@@ -1,0 +1,16 @@
+Created At: 2026-11-17T15:12:26+09:00
+Completed At: 2026-11-17T15:12:27+09:00
+Command exited with code 0.
+
+Command output:
+합계 33064
+drwxr-xr-x 2 winrain winrain     4096 11월 13 18:00 .
+drwxr-xr-x 4 winrain winrain     4096 11월 13 17:59 ..
+-rw-r--r-- 1 winrain winrain    23521 11월 17 14:29 benchmark_summary_report.md
+-rw-r--r-- 1 winrain winrain 33763874 11월 17 14:28 merged_all_benchmark_records.csv
+-rw-r--r-- 1 winrain winrain     5104 11월 17 14:29 table1_overall_algorithm_summary.csv
+-rw-r--r-- 1 winrain winrain     6286 11월 17 14:29 table1_overall_algorithm_summary.md
+-rw-r--r-- 1 winrain winrain     8940 11월 17 14:29 table2_focus_and_camera_validation.csv
+-rw-r--r-- 1 winrain winrain    11293 11월 17 14:29 table2_focus_and_camera_validation.md
+-rw-r--r-- 1 winrain winrain     4784 11월 17 14:29 table3_scenario_degradation_summary.csv
+-rw-r--r-- 1 winrain winrain     5844 11월 17 14:29 table3_scenario_degradation_summary.md

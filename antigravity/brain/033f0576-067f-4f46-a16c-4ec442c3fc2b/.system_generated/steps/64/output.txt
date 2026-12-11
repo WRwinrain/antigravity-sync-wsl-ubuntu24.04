@@ -1,0 +1,22 @@
+Created At: 2026-11-19T11:41:52+09:00
+Completed At: 2026-11-19T11:41:52+09:00
+Task: 033f0576-067f-4f46-a16c-4ec442c3fc2b/task-62
+Status: DONE
+Log: file:///home/winrain/.gemini/antigravity/brain/033f0576-067f-4f46-a16c-4ec442c3fc2b/.system_generated/tasks/task-62.log
+Log output:
+<truncated 17 lines>
+       : mean=  175.71 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14_K_pts          : mean=  178.03 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14_pts            : mean=  176.65 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14                : mean=  298.17 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_K              : mean=  310.08 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_K_pts          : mean=  334.89 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_pts            : mean=  356.04 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14                : mean=  202.37 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_K              : mean=  202.45 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_K_pts          : mean=  193.28 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_pts            : mean=  197.51 ms (N_imgs=200)
+  ZeoDepth_ZoeD_N                              : mean=  738.75 ms (N_imgs=200)
+  ZeoDepth_ZoeD_NK                             : mean=  853.06 ms (N_imgs=200)
+
+Last progress: 7s ago

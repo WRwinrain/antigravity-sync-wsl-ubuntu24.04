@@ -1,0 +1,9 @@
+Created At: 2026-11-16T14:25:04+09:00
+Completed At: 2026-11-16T14:25:05+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/config.py:62:    type1_deadline_ms: float = 2.0
+/home/winrain/projects/mynetsim/config.py:69:    type2_deadline_range_ms: Tuple[float, float] = (10.0, 20.0)
+/home/winrain/projects/mynetsim/config.py:76:    type3_deadline_range_ms: Tuple[float, float] = (50.0, 100.0)
+/home/winrain/projects/mynetsim/config.py:164:        "type2_deadline_range_ms": (8.0, 14.0),

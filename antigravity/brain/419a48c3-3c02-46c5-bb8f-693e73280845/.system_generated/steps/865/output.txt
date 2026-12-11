@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Total keys in KO: 239
+Total keys in EN: 239
+JS keys missing in KO: {'2d', 'div'}
+JS keys missing in EN: {'2d', 'div'}

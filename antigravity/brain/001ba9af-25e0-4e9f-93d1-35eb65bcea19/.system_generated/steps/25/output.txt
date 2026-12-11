@@ -1,0 +1,45 @@
+Created At: 2026-12-01T13:32:47+09:00
+Completed At: 2026-12-01T13:32:49+09:00
+Command exited with code 0.
+
+Command output:
+MDV/patchrefinerv2.py:1:"""PatchRefinerV2 adapter for MonoDistVision; pretrained local checkpoints only."""
+MDV/patchrefinerv2.py:6:from functools import lru_cache
+MDV/patchrefinerv2.py:29:    get_checkpoint_dir,
+MDV/patchrefinerv2.py:36:CHECKPOINT_DIR = get_checkpoint_dir("patchrefinerv2")
+MDV/patchrefinerv2.py:59:def checkpoint_state(checkpoint):
+MDV/patchrefinerv2.py:60:    """Unwrap official full-training and student-only inference checkpoints."""
+MDV/patchrefinerv2.py:62:        state = unwrap_state_dict(checkpoint)
+MDV/patchrefinerv2.py:64:        raise CheckpointError("The checkpoint does not contain a nonempty model state dictionary.") from exc
+MDV/patchrefinerv2.py:126:def read_checkpoint(path):
+MDV/patchrefinerv2.py:146:        raise CheckpointReadError(f"Cannot read checkpoint {path.name}: {exc}") from exc
+MDV/patchrefinerv2.py:147:    return checkpoint_state(raw)
+MDV/patchrefinerv2.py:150:def discover_checkpoint(checkpoint_path=None, variant="auto", directory=None):
+MDV/patchrefinerv2.py:155:    explicit = checkpoint_path or os.environ.get("MDV_PATCHREFINERV2_CHECKPOINT")
+MDV/patchrefinerv2.py:168:            f"No pretrained PatchRefinerV2 checkpoint in {folder}. Copy the official U4K "
+MDV/patchrefinerv2.py:169:            "or Cityscapes .pth file there with its original filename; no weights are downloaded."
+MDV/patchrefinerv2.py:174:            state = read_checkpoint(path)
+MDV/patchrefinerv2.py:176:            validate_checkpoint_state(state, detected)
+MDV/patchrefinerv2.py:196:            f"Multiple compatible checkpoints: {choices}. Select one with --checkpoint <filename> "
+MDV/patchrefinerv2.py:199:    raise CheckpointError("No compatible checkpoint. " + " | ".join(rejected))
+MDV/patchrefinerv2.py:225:    for path in reversed((UPSTREAM, UPSTREAM / "external", UPSTREAM / "external" / "midas_hub")):
+MDV/patchrefinerv2.py:242:    """Load the pinned MiDaS code locally; a full checkpoint supplies every weight."""
+MDV/patchrefinerv2.py:243:    hub_file = UPSTREAM / "external" / "midas_hub" / "hubconf.py"
+MDV/patchrefinerv2.py:244:    spec = importlib.util.spec_from_file_location("mdv_patchrefiner_midas_hub", hub_file)
+MDV/patchrefinerv2.py:253:    def no_download(*args, **kwargs):
+MDV/patchrefinerv2.py:254:        raise RuntimeError("Backbone weight downloads are disabled; supply a complete PatchRefinerV2 checkpoint.")
+MDV/patchrefinerv2.py:256:    with patch("torch.hub.load", load_local), \
+MDV/patchrefinerv2.py:257:         patch("torch.hub.load_state_dict_from_url", no_download), \
+MDV/patchrefinerv2.py:258:         patch("torch.hub.download_url_to_file", no_download), \
+MDV/patchrefinerv2.py:270:@lru_cache(maxsize=2)
+MDV/patchrefinerv2.py:285:def validate_checkpoint_state(state, variant):
+MDV/patchrefinerv2.py:286:    """Reject partial or different architectures before checkpoint auto-selection."""
+MDV/patchrefinerv2.py:294:            f"Not a complete {variant} inference checkpoint: missing={missing[:6]}, "
+MDV/patchrefinerv2.py:345:    def __init__(self, model_name="patchrefinerv2_auto", device=None, checkpoint_path=None,
+MDV/patchrefinerv2.py:363:        self.checkpoint = discover_checkpoint(checkpoint_path, variant)
+MDV/patchrefinerv2.py:364:        self.model_name = "patchrefinerv2_" + self.checkpoint.variant
+MDV/patchrefinerv2.py:370:        state = read_checkpoint(self.checkpoint.path)
+MDV/patchrefinerv2.py:371:        if variant_from_state(state) != self.checkpoint.variant:
+MDV/patchrefinerv2.py:372:            raise CheckpointError("The checkpoint changed after selection.")
+MDV/patchrefinerv2.py:373:        model = build_network(self.checkpoint.variant)
+MDV/patchrefinerv2.py:390:            torch.cuda.empty_cache()

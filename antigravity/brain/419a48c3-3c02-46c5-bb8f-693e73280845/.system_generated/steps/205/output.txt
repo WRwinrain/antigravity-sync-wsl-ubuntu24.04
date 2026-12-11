@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:1:async function uploadTestImageFile(file, applyUndist, targetScenario = null) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:459:            await uploadTestImageFile(f, applyUndist, scName);

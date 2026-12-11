@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Media files: ['word/media/image1.png']
+Extracted: /home/winrain/.gemini/antigravity/brain/5607168d-3a11-436c-8052-82959c63452d/scratch/v8_media/image1.png

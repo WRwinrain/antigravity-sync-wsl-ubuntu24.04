@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_dataset/test/test.json True
+/home/winrain/projects/MonoDistVision/test_dataset/T2_sample/T2_sample.json True

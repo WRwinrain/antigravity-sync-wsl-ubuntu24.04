@@ -1,0 +1,20 @@
+Created At: 2026-12-01T14:08:56+09:00
+Completed At: 2026-12-01T14:08:59+09:00
+Command exited with code 0.
+
+Command output:
+55618269 results/20261123_152650_large_scale/raw_data/evaluation/benchmark_device_task_logs.csv
+38087566 results/20261123_151531_heavy_vision/raw_data/evaluation/benchmark_device_task_logs.csv
+34013072 backup/results/20261123_150521_large_scale/raw_data/evaluation/benchmark_device_task_logs.csv
+28292790 results/20261123_152311_congested_edge/raw_data/evaluation/benchmark_device_task_logs.csv
+28064122 results/20261123_151932_strict_deadline/raw_data/evaluation/benchmark_device_task_logs.csv
+27152488 results/20261123_151142_default/raw_data/evaluation/benchmark_device_task_logs.csv
+27149532 results/20261123_163313_default/raw_data/evaluation/benchmark_device_task_logs.csv
+27104640 results/20261123_154651_default/raw_data/evaluation/benchmark_device_task_logs.csv
+23187931 backup/results/20261123_145220_heavy_vision/raw_data/evaluation/benchmark_device_task_logs.csv
+17286528 backup/results/20261123_150117_congested_edge/raw_data/evaluation/benchmark_device_task_logs.csv
+16917209 backup/results/20261123_145740_strict_deadline/raw_data/evaluation/benchmark_device_task_logs.csv
+16591093 backup/results/20261123_144744_default/raw_data/evaluation/benchmark_device_task_logs.csv
+10584499 results/20261123_154651_default/raw_data/training/d3qn_training_steps.csv
+5357457 results/20261123_163313_default/raw_data/training/d3qn_training_steps.csv
+5257707 backup/results/20261123_145740_strict_deadline/raw_data/training/d3qn_training_steps.csv

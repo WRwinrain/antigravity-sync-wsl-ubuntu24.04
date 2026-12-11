@@ -1,0 +1,44 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/images.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/calibration.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/calibration.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/routers/__pycache__/images.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:71:  calib_k = sc_cfg.get("calibrated_intrinsics")
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:83:        sc_cfg.get("calibrated_intrinsics", {})
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:88:        sc_cfg.get("calibrated_intrinsics", {})
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:169:      fallback_k=sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix"),
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:216:      or sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:258:  calib_k = sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:332:              fallback_k=sc_cfg.get("calibrated_intrinsics", {}).get(
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:365:  calib_k = sc_cfg.get("calibrated_intrinsics")
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py:453:      "calibrated_intrinsics", {}
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:37:                data.get("calibrated_intrinsics") and data.get("distortion")
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:128:      "calibrated_intrinsics": None,
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:247:    if cfg.get("calibrated_intrinsics") and scale != 1.0:
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py:248:      _scale_intrinsics_dict(cfg["calibrated_intrinsics"], scale)
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py:281:      sc_cfg["calibrated_intrinsics"] = res["camera_intrinsics"]
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py:300:  cam_k = sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:469:                data.get("calibrated_intrinsics") and data.get("distortion")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:540:          "calibrated_intrinsics": None,
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:766:      sc_cfg["calibrated_intrinsics"] = res["camera_intrinsics"]
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:785:  cam_k = sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:857:  calib_k = sc_cfg.get("calibrated_intrinsics")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:868:    calib_w = sc_cfg.get("calibrated_intrinsics", {}).get(
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:871:    calib_h = sc_cfg.get("calibrated_intrinsics", {}).get(
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:987:      or sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:1032:  calib_k = sc_cfg.get("calibrated_intrinsics", {}).get("K_matrix")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:1129:  calib_k = sc_cfg.get("calibrated_intrinsics")
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:1224:    if cfg.get("calibrated_intrinsics") and scale != 1.0:
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:1225:      k_obj = cfg["calibrated_intrinsics"]
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1146:                    const isCalibReady = state.scenarioData && state.scenarioData.calibrated_intrinsics && state.scenarioData.distortion;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1293:            const k = info.camera_intrinsics || info.calibrated_intrinsics || {};
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1738:            if (!state.scenarioData || !state.scenarioData.calibrated_intrinsics) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1741:            const k = state.scenarioData.calibrated_intrinsics;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:436:    if (!state.scenarioData || !state.scenarioData.calibrated_intrinsics) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:440:    const k = state.scenarioData.calibrated_intrinsics;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:437:        const isCalibReady = scData && scData.calibrated_intrinsics && scData.distortion;
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js:237:    const k = info.camera_intrinsics || info.calibrated_intrinsics || {};

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:240:            await handleIncomingFiles(files, scenarioName, mode);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:378:async function handleIncomingFiles(files, targetScenario = null, targetMode = null) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js:484:        await handleIncomingFiles(files);

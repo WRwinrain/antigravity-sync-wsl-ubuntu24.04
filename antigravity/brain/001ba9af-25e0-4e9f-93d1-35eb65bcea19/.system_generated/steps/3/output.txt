@@ -1,0 +1,840 @@
+Created At: 2026-12-01T12:00:05+09:00
+Completed At: 2026-12-01T12:00:08+09:00
+Command exited with code 0.
+
+Command output:
+.
+./.gitignore
+./.vscode
+./.vscode/launch.json
+./.vscode/settings.json
+./1.main_unidepth.py
+./2.main_metric3d.py
+./3.main_zoedepth.py
+./4.main_depth_anything.py
+./5.main_nddepth.py
+./6.main_patchrefinerv2.py
+./7.main_metadepth.py
+./MDV
+./MDV/__init__.py
+./MDV/__pycache__
+./MDV/__pycache__/__init__.cpython-310.pyc
+./MDV/__pycache__/__init__.cpython-312.pyc
+./MDV/__pycache__/__init__.cpython-39.pyc
+./MDV/__pycache__/analysis.cpython-310.pyc
+./MDV/__pycache__/analysis.cpython-312.pyc
+./MDV/__pycache__/analysis.cpython-39.pyc
+./MDV/__pycache__/base.cpython-310.pyc
+./MDV/__pycache__/base.cpython-312.pyc
+./MDV/__pycache__/base.cpython-39.pyc
+./MDV/__pycache__/depth_anything.cpython-310.pyc
+./MDV/__pycache__/depth_anything.cpython-312.pyc
+./MDV/__pycache__/depth_anything.cpython-39.pyc
+./MDV/__pycache__/depth_anything_v2.cpython-310.pyc
+./MDV/__pycache__/depth_anything_v2.cpython-39.pyc
+./MDV/__pycache__/depth_anything_v3.cpython-310.pyc
+./MDV/__pycache__/depth_anything_v3.cpython-39.pyc
+./MDV/__pycache__/dist.cpython-310.pyc
+./MDV/__pycache__/dist.cpython-312.pyc
+./MDV/__pycache__/dist.cpython-39.pyc
+./MDV/__pycache__/env.cpython-312.pyc
+./MDV/__pycache__/io.cpython-310.pyc
+./MDV/__pycache__/io.cpython-312.pyc
+./MDV/__pycache__/io.cpython-39.pyc
+./MDV/__pycache__/metadepth.cpython-310.pyc
+./MDV/__pycache__/metadepth.cpython-312.pyc
+./MDV/__pycache__/metric3d.cpython-310.pyc
+./MDV/__pycache__/metric3d.cpython-312.pyc
+./MDV/__pycache__/nddepth.cpython-310.pyc
+./MDV/__pycache__/nddepth.cpython-312.pyc
+./MDV/__pycache__/patchrefinerv2.cpython-310.pyc
+./MDV/__pycache__/patchrefinerv2.cpython-312.pyc
+./MDV/__pycache__/unidepth.cpython-310.pyc
+./MDV/__pycache__/unidepth.cpython-312.pyc
+./MDV/__pycache__/util.cpython-310.pyc
+./MDV/__pycache__/util.cpython-312.pyc
+./MDV/__pycache__/util.cpython-39.pyc
+./MDV/__pycache__/visualize.cpython-310.pyc
+./MDV/__pycache__/visualize.cpython-312.pyc
+./MDV/__pycache__/visualize.cpython-39.pyc
+./MDV/__pycache__/zeodepth.cpython-310.pyc
+./MDV/__pycache__/zeodepth.cpython-312.pyc
+./MDV/__pycache__/zeodepth.cpython-39.pyc
+./MDV/__pycache__/zoedepth.cpython-312.pyc
+./MDV/__pycache__/zoedepth.cpython-39.pyc
+./MDV/analysis.py
+./MDV/base.py
+./MDV/depth_anything.py
+./MDV/dist.py
+./MDV/env.py
+./MDV/io.py
+./MDV/metadepth.py
+./MDV/metric3d.py
+./MDV/nddepth.py
+./MDV/patchrefinerv2.py
+./MDV/unidepth.py
+./MDV/util.py
+./MDV/visualize.py
+./MDV/zoedepth.py
+./__pycache__
+./__pycache__/0_dev_test.cpython-312.pyc
+./__pycache__/1.main_unidepth.cpython-312.pyc
+./__pycache__/1_main_unidepth.cpython-312.pyc
+./__pycache__/2.main_metric3d.cpython-312.pyc
+./__pycache__/2_main_metric3d.cpython-312.pyc
+./__pycache__/3.main_zeodepth.cpython-312.pyc
+./__pycache__/3.main_zoedepth.cpython-312.pyc
+./__pycache__/3_main_zeodepth.cpython-312.pyc
+./__pycache__/4.main_depth_anything.cpython-312.pyc
+./__pycache__/4_main_depth_anything.cpython-312.pyc
+./__pycache__/4_main_depth_anything_v2.cpython-312.pyc
+./__pycache__/4_main_depth_anything_v3.cpython-312.pyc
+./__pycache__/5.main_nddepth.cpython-312.pyc
+./__pycache__/5_main_nddepth.cpython-312.pyc
+./__pycache__/6.main_patchrefinerv2.cpython-312.pyc
+./__pycache__/6_main_patchrefinerv2.cpython-312.pyc
+./__pycache__/7.main_metadepth.cpython-312.pyc
+./__pycache__/7_main_metadepth.cpython-312.pyc
+./__pycache__/analyze_benchmark_results.cpython-312.pyc
+./__pycache__/append_zoed_k_to_charts.cpython-312.pyc
+./__pycache__/excute_all.cpython-312.pyc
+./__pycache__/excute_all_save.cpython-312.pyc
+./__pycache__/execute_all.cpython-312.pyc
+./__pycache__/export_chart_datasets.cpython-312.pyc
+./__pycache__/generate_angle_mapping.cpython-312.pyc
+./__pycache__/test_dav2_large_profile.cpython-312.pyc
+./__pycache__/test_single.cpython-312.pyc
+./angle_mapping.json
+./checkerboard
+./checkerboard/__pycache__
+./checkerboard/__pycache__/app.cpython-310.pyc
+./checkerboard/__pycache__/app.cpython-312.pyc
+./checkerboard/__pycache__/main.cpython-310.pyc
+./checkerboard/app.py
+./checkerboard/requirements.txt
+./checkpoint
+./checkpoint/metadepth
+./checkpoint/metadepth/README.md
+./checkpoint/metadepth/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+./checkpoint/metadepth/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+./checkpoint/nddepth
+./checkpoint/nddepth/README.md
+./checkpoint/nddepth/kittieigen.pth
+./checkpoint/nddepth/kittiofficial.pth
+./checkpoint/nddepth/nyu.pth
+./checkpoint/patchrefinerv2
+./checkpoint/patchrefinerv2/README.md
+./checkpoint/patchrefinerv2/prv2E_cityscapes.pth
+./checkpoint/patchrefinerv2/prv2M_u4k.pth
+./dataset_manager
+./dataset_manager/__pycache__
+./dataset_manager/__pycache__/app.cpython-312.pyc
+./dataset_manager/app.py
+./dataset_manager/requirements.txt
+./dataset_manager/routers
+./dataset_manager/routers/__init__.py
+./dataset_manager/routers/__pycache__
+./dataset_manager/routers/calibration.py
+./dataset_manager/routers/images.py
+./dataset_manager/routers/scenarios.py
+./dataset_manager/schemas
+./dataset_manager/schemas/__init__.py
+./dataset_manager/schemas/__pycache__
+./dataset_manager/schemas/models.py
+./dataset_manager/services
+./dataset_manager/services/__init__.py
+./dataset_manager/services/__pycache__
+./dataset_manager/services/calibration_service.py
+./dataset_manager/services/image_service.py
+./dataset_manager/static
+./dataset_manager/static/css
+./dataset_manager/static/index.html
+./dataset_manager/static/js
+./depth_algo
+./depth_algo/depth_anything_3
+./depth_algo/depth_anything_3/__pycache__
+./depth_algo/depth_anything_3/api.py
+./depth_algo/depth_anything_3/cfg.py
+./depth_algo/depth_anything_3/configs
+./depth_algo/depth_anything_3/model
+./depth_algo/depth_anything_3/registry.py
+./depth_algo/depth_anything_3/specs.py
+./depth_algo/depth_anything_3/utils
+./depth_algo/metadepth
+./depth_algo/metadepth/LICENSE
+./depth_algo/metadepth/__init__.py
+./depth_algo/metadepth/__pycache__
+./depth_algo/metadepth/cnn
+./depth_algo/metadepth/da2
+./depth_algo/metadepth/mogev2
+./depth_algo/nddepth
+./depth_algo/nddepth/nddepth
+./depth_algo/nddepth/nddepth_kittiofficial
+./depth_algo/patchrefinerv2
+./depth_algo/patchrefinerv2/.env
+./depth_algo/patchrefinerv2/upstream
+./depth_algo/unidepth
+./depth_algo/unidepth/layers
+./depth_algo/unidepth/models
+./depth_algo/unidepth/ops
+./depth_algo/unidepth/utils
+./depth_algo/zoedepth
+./depth_algo/zoedepth/models
+./depth_algo/zoedepth/utils
+./execute_all.py
+./export_chart_datasets.py
+./generate_angle_mapping.py
+./module_guide.md
+./note.md
+./report_chart_data
+./report_chart_data/.gitkeep
+./report_chart_data/benchmark_chart_datasets.xlsx
+./report_chart_data/csv
+./report_chart_data/csv/chart1_algorithm_all_backbones_aggregated.csv
+./report_chart_data/csv/chart1_algorithm_detail_range_performance.csv
+./report_chart_data/csv/chart1_algorithm_overall_error.csv
+./report_chart_data/csv/chart1_algorithm_range_performance.csv
+./report_chart_data/csv/chart2_all_backbones_range_summary.csv
+./report_chart_data/csv/chart2_backbone_model_comparison.csv
+./report_chart_data/csv/chart2_best_backbone_by_distance.csv
+./report_chart_data/csv/chart2_best_backbone_by_distance_std.csv
+./report_chart_data/csv/chart3_deviation_group_members.csv
+./report_chart_data/csv/chart3_distance_by_algorithm.csv
+./report_chart_data/csv/chart3_distance_by_algorithm_std.csv
+./report_chart_data/csv/chart3_distance_overall_and_groups.csv
+./report_chart_data/csv/chart4_all_models_by_distance_matrix.csv
+./report_chart_data/csv/chart4_angle_accuracy_1d.csv
+./report_chart_data/csv/chart4_angle_pitch_1d.csv
+./report_chart_data/csv/chart4_angle_yaw_1d.csv
+./report_chart_data/csv/chart4_best_model_per_distance.csv
+./report_chart_data/csv/chart5_angle_pitch_yaw_heatmap.csv
+./report_chart_data/csv/chart5_angle_pitch_yaw_matrix.csv
+./report_chart_data/csv/chart6_track_abcd_comparison.csv
+./report_chart_data/csv/chart6_track_abcd_short_range.csv
+./report_chart_data/csv/chart6_track_abcd_unidepth_da3_detail.csv
+./report_chart_data/csv/chart6_track_abcd_very_short_range.csv
+./report_chart_data/csv/chart7_inference_time_all_tracks.csv
+./report_chart_data/csv/chart7_inference_time_and_tradeoff.csv
+./report_chart_data/csv/chart7_single_vs_multi_by_distance.csv
+./report_chart_data/csv/chart7_single_vs_multi_object.csv
+./report_chart_data/csv/chart8_gt_vs_estimated_scatter.csv
+./report_chart_data/csv/chart8_inference_time_all_tracks.csv
+./report_chart_data/csv/chart8_inference_time_and_tradeoff.csv
+./report_chart_data/csv/chart8_single_vs_multi_by_distance.csv
+./report_chart_data/csv/chart8_single_vs_multi_object.csv
+./report_chart_data/csv/chart9_vram_all_tracks.csv
+./report_chart_data/csv/chart9_vram_comparison.csv
+./requires
+./requires/0.requirements_common.txt
+./requires/1.requirements_unidepth.txt
+./requires/2.requirements_metric3dv2.txt
+./requires/3.requirements_zoedepth.txt
+./requires/4.requirements_depthanything.txt
+./requires/5.requirements_nddepth.txt
+./requires/6_requirements_patchrefinerv2.txt
+./requires/7.requirements_metadepth.txt
+./test_dataset
+./test_dataset/.gitkeep
+./test_dataset/CamA_D0.3_sg
+./test_dataset/CamA_D0.3_sg/001. Image_20261111163900062
+./test_dataset/CamA_D0.3_sg/002. Image_20261111164034792
+./test_dataset/CamA_D0.3_sg/003. Image_20261111164108818
+./test_dataset/CamA_D0.3_sg/004. Image_20261111164157566
+./test_dataset/CamA_D0.3_sg/005. Image_20261111164225725
+./test_dataset/CamA_D0.3_sg/006. Image_20261111164329471
+./test_dataset/CamA_D0.3_sg/007. Image_20261111164412913
+./test_dataset/CamA_D0.3_sg/008. Image_20261111164532396
+./test_dataset/CamA_D0.3_sg/009. Image_20261111164601097
+./test_dataset/CamA_D0.3_sg/010. Image_20261111164659509
+./test_dataset/CamA_D0.3_sg/011. Image_20261111164729239
+./test_dataset/CamA_D0.3_sg/012. Image_20261111164839489
+./test_dataset/CamA_D0.3_sg/013. Image_20261111164919555
+./test_dataset/CamA_D0.3_sg/014. Image_20261111165113972
+./test_dataset/CamA_D0.3_sg/015. Image_20261111165348831
+./test_dataset/CamA_D0.3_sg/016. Image_20261111165610799
+./test_dataset/CamA_D0.3_sg/017. Image_20261111165720845
+./test_dataset/CamA_D0.3_sg/018. Image_20261111165752628
+./test_dataset/CamA_D0.3_sg/019. Image_20261111165832140
+./test_dataset/CamA_D0.3_sg/020. Image_20261111165907598
+./test_dataset/CamA_D0.3_sg/CamA_D0.3_sg.json
+./test_dataset/CamA_D0.3_sg/calibration
+./test_dataset/CamA_D0.5_sg
+./test_dataset/CamA_D0.5_sg/001. Image_20261110160227318
+./test_dataset/CamA_D0.5_sg/002. Image_20261110160302687
+./test_dataset/CamA_D0.5_sg/003. Image_20261110160338413
+./test_dataset/CamA_D0.5_sg/004. Image_20261110160440020
+./test_dataset/CamA_D0.5_sg/005. Image_20261110160516879
+./test_dataset/CamA_D0.5_sg/006. Image_20261110161207282
+./test_dataset/CamA_D0.5_sg/007. Image_20261110161304681
+./test_dataset/CamA_D0.5_sg/008. Image_20261110161645881
+./test_dataset/CamA_D0.5_sg/009. Image_20261110161707278
+./test_dataset/CamA_D0.5_sg/010. Image_20261110161856606
+./test_dataset/CamA_D0.5_sg/011. Image_20261110161925246
+./test_dataset/CamA_D0.5_sg/012. Image_20261110162048320
+./test_dataset/CamA_D0.5_sg/013. Image_20261110162108479
+./test_dataset/CamA_D0.5_sg/014. Image_20261110162158968
+./test_dataset/CamA_D0.5_sg/015. Image_20261110162211803
+./test_dataset/CamA_D0.5_sg/016. Image_20261110162506822
+./test_dataset/CamA_D0.5_sg/017. Image_20261110162546765
+./test_dataset/CamA_D0.5_sg/018. Image_20261110162612452
+./test_dataset/CamA_D0.5_sg/019. Image_20261110162705702
+./test_dataset/CamA_D0.5_sg/020. Image_20261110162738273
+./test_dataset/CamA_D0.5_sg/CamA_D0.5_sg.json
+./test_dataset/CamA_D0.5_sg/calibration
+./test_dataset/CamA_D0.7_sg
+./test_dataset/CamA_D0.7_sg/001. Image_20261110135926956
+./test_dataset/CamA_D0.7_sg/002. Image_20261110140110943
+./test_dataset/CamA_D0.7_sg/003. Image_20261110140218895
+./test_dataset/CamA_D0.7_sg/004. Image_20261110140319926
+./test_dataset/CamA_D0.7_sg/005. Image_20261110140358194
+./test_dataset/CamA_D0.7_sg/006. Image_20261110140551620
+./test_dataset/CamA_D0.7_sg/007. Image_20261110140718013
+./test_dataset/CamA_D0.7_sg/008. Image_20261110140833396
+./test_dataset/CamA_D0.7_sg/009. Image_20261110140915579
+./test_dataset/CamA_D0.7_sg/010. Image_20261110141047662
+./test_dataset/CamA_D0.7_sg/011. Image_20261110141118366
+./test_dataset/CamA_D0.7_sg/012. Image_20261110141247794
+./test_dataset/CamA_D0.7_sg/013. Image_20261110141324106
+./test_dataset/CamA_D0.7_sg/014. Image_20261110141512161
+./test_dataset/CamA_D0.7_sg/015. Image_20261110141541154
+./test_dataset/CamA_D0.7_sg/016. Image_20261110141827546
+./test_dataset/CamA_D0.7_sg/017. Image_20261110141924339
+./test_dataset/CamA_D0.7_sg/018. Image_20261110142009792
+./test_dataset/CamA_D0.7_sg/019. Image_20261110142157670
+./test_dataset/CamA_D0.7_sg/020. Image_20261110142314527
+./test_dataset/CamA_D0.7_sg/CamA_D0.7_sg.json
+./test_dataset/CamA_D0.7_sg/calibration
+./test_dataset/CamA_D1.0_mt
+./test_dataset/CamA_D1.0_mt/001. Image_20261104151024003
+./test_dataset/CamA_D1.0_mt/002. Image_20261104151133475
+./test_dataset/CamA_D1.0_mt/003. Image_20261104151227095
+./test_dataset/CamA_D1.0_mt/004. Image_20261104151347633
+./test_dataset/CamA_D1.0_mt/005. Image_20261104151442504
+./test_dataset/CamA_D1.0_mt/006. Image_20261104152512321
+./test_dataset/CamA_D1.0_mt/007. Image_20261104153058723
+./test_dataset/CamA_D1.0_mt/008. Image_20261104153330631
+./test_dataset/CamA_D1.0_mt/009. Image_20261104153544197
+./test_dataset/CamA_D1.0_mt/010. Image_20261104154516411
+./test_dataset/CamA_D1.0_mt/011. Image_20261104154716061
+./test_dataset/CamA_D1.0_mt/012. Image_20261104154929386
+./test_dataset/CamA_D1.0_mt/013. Image_20261104155050117
+./test_dataset/CamA_D1.0_mt/014. Image_20261104155226727
+./test_dataset/CamA_D1.0_mt/015. Image_20261104155359047
+./test_dataset/CamA_D1.0_mt/016. Image_20261104155727186
+./test_dataset/CamA_D1.0_mt/017. Image_20261104155832999
+./test_dataset/CamA_D1.0_mt/018. Image_20261104155914351
+./test_dataset/CamA_D1.0_mt/019. Image_20261104155956350
+./test_dataset/CamA_D1.0_mt/020. Image_20261104160036398
+./test_dataset/CamA_D1.0_mt/CamA_D1.0_mt.json
+./test_dataset/CamA_D1.0_mt/calibration
+./test_dataset/CamA_D1.0_sg
+./test_dataset/CamA_D1.0_sg/001. Image_20261104160030072
+./test_dataset/CamA_D1.0_sg/002. Image_20261104151006319
+./test_dataset/CamA_D1.0_sg/003. Image_20261104151120461
+./test_dataset/CamA_D1.0_sg/004. Image_20261104151219275
+./test_dataset/CamA_D1.0_sg/005. Image_20261104151325558
+./test_dataset/CamA_D1.0_sg/006. Image_20261104151431319
+./test_dataset/CamA_D1.0_sg/007. Image_20261104152503175
+./test_dataset/CamA_D1.0_sg/008. Image_20261104153050543
+./test_dataset/CamA_D1.0_sg/009. Image_20261104153321374
+./test_dataset/CamA_D1.0_sg/010. Image_20261104153533850
+./test_dataset/CamA_D1.0_sg/011. Image_20261104154506458
+./test_dataset/CamA_D1.0_sg/012. Image_20261104154708890
+./test_dataset/CamA_D1.0_sg/013. Image_20261104154918952
+./test_dataset/CamA_D1.0_sg/014. Image_20261104155036756
+./test_dataset/CamA_D1.0_sg/015. Image_20261104155217714
+./test_dataset/CamA_D1.0_sg/016. Image_20261104155349995
+./test_dataset/CamA_D1.0_sg/017. Image_20261104155718973
+./test_dataset/CamA_D1.0_sg/018. Image_20261104155821993
+./test_dataset/CamA_D1.0_sg/019. Image_20261104155903497
+./test_dataset/CamA_D1.0_sg/020. Image_20261104155950216
+./test_dataset/CamA_D1.0_sg/CamA_D1.0_sg.json
+./test_dataset/CamA_D1.0_sg/calibration
+./test_dataset/CamA_D1.5_mt
+./test_dataset/CamA_D1.5_mt/001. Image_20261104133854631
+./test_dataset/CamA_D1.5_mt/002. Image_20261104134215933
+./test_dataset/CamA_D1.5_mt/003. Image_20261104134355990
+./test_dataset/CamA_D1.5_mt/004. Image_20261104134603926
+./test_dataset/CamA_D1.5_mt/005. Image_20261104134732718
+./test_dataset/CamA_D1.5_mt/006. Image_20261104134909535
+./test_dataset/CamA_D1.5_mt/007. Image_20261104135032354
+./test_dataset/CamA_D1.5_mt/008. Image_20261104135424881
+./test_dataset/CamA_D1.5_mt/009. Image_20261104135541840
+./test_dataset/CamA_D1.5_mt/010. Image_20261104135838436
+./test_dataset/CamA_D1.5_mt/011. Image_20261104135935706
+./test_dataset/CamA_D1.5_mt/012. Image_20261104140040869
+./test_dataset/CamA_D1.5_mt/013. Image_20261104140315404
+./test_dataset/CamA_D1.5_mt/014. Image_20261104140506435
+./test_dataset/CamA_D1.5_mt/015. Image_20261104132405955
+./test_dataset/CamA_D1.5_mt/016. Image_20261104132554161
+./test_dataset/CamA_D1.5_mt/017. Image_20261104132712864
+./test_dataset/CamA_D1.5_mt/018. Image_20261104132819655
+./test_dataset/CamA_D1.5_mt/019. Image_20261104133005383
+./test_dataset/CamA_D1.5_mt/020. Image_20261104133500364
+./test_dataset/CamA_D1.5_mt/CamA_D1.5_mt.json
+./test_dataset/CamA_D1.5_mt/calibration
+./test_dataset/CamA_D1.5_sg
+./test_dataset/CamA_D1.5_sg/001. Image_20261104134205072
+./test_dataset/CamA_D1.5_sg/002. Image_20261104134343534
+./test_dataset/CamA_D1.5_sg/003. Image_20261104134552334
+./test_dataset/CamA_D1.5_sg/004. Image_20261104134719788
+./test_dataset/CamA_D1.5_sg/005. Image_20261104134902308
+./test_dataset/CamA_D1.5_sg/006. Image_20261104135023547
+./test_dataset/CamA_D1.5_sg/007. Image_20261104135414971
+./test_dataset/CamA_D1.5_sg/008. Image_20261104135530317
+./test_dataset/CamA_D1.5_sg/009. Image_20261104135829133
+./test_dataset/CamA_D1.5_sg/010. Image_20261104135926410
+./test_dataset/CamA_D1.5_sg/011. Image_20261104140030973
+./test_dataset/CamA_D1.5_sg/012. Image_20261104140250283
+./test_dataset/CamA_D1.5_sg/013. Image_20261104140450015
+./test_dataset/CamA_D1.5_sg/014. Image_20261104132340054
+./test_dataset/CamA_D1.5_sg/015. Image_20261104132507376
+./test_dataset/CamA_D1.5_sg/016. Image_20261104132634142
+./test_dataset/CamA_D1.5_sg/017. Image_20261104132807932
+./test_dataset/CamA_D1.5_sg/018. Image_20261104132956369
+./test_dataset/CamA_D1.5_sg/019. Image_20261104133452181
+./test_dataset/CamA_D1.5_sg/020. Image_20261104133846341
+./test_dataset/CamA_D1.5_sg/CamA_D1.5_sg.json
+./test_dataset/CamA_D1.5_sg/calibration
+./test_dataset/CamA_D2.0_mt
+./test_dataset/CamA_D2.0_mt/001. Image_20261104105809983
+./test_dataset/CamA_D2.0_mt/002. Image_20261104105919461
+./test_dataset/CamA_D2.0_mt/003. Image_20261104110017529
+./test_dataset/CamA_D2.0_mt/004. Image_20261104110112583
+./test_dataset/CamA_D2.0_mt/005. Image_20261104110155957
+./test_dataset/CamA_D2.0_mt/006. Image_20261104110655304
+./test_dataset/CamA_D2.0_mt/007. Image_20261104110738636
+./test_dataset/CamA_D2.0_mt/008. Image_20261104111150916
+./test_dataset/CamA_D2.0_mt/009. Image_20261104111250580
+./test_dataset/CamA_D2.0_mt/010. Image_20261104111429216
+./test_dataset/CamA_D2.0_mt/011. Image_20261104111532638
+./test_dataset/CamA_D2.0_mt/012. Image_20261104112215386
+./test_dataset/CamA_D2.0_mt/013. Image_20261104112325008
+./test_dataset/CamA_D2.0_mt/014. Image_20261104112513642
+./test_dataset/CamA_D2.0_mt/015. Image_20261104112611959
+./test_dataset/CamA_D2.0_mt/016. Image_20261104113334825
+./test_dataset/CamA_D2.0_mt/017. Image_20261104114838744
+./test_dataset/CamA_D2.0_mt/018. Image_20261104114958780
+./test_dataset/CamA_D2.0_mt/019. Image_20261104115050597
+./test_dataset/CamA_D2.0_mt/020. Image_20261104115134023
+./test_dataset/CamA_D2.0_mt/CamA_D2.0_mt.json
+./test_dataset/CamA_D2.0_mt/calibration
+./test_dataset/CamA_D2.0_sg
+./test_dataset/CamA_D2.0_sg/001. Image_20261104105520757
+./test_dataset/CamA_D2.0_sg/002. Image_20261104105907921
+./test_dataset/CamA_D2.0_sg/003. Image_20261104110008474
+./test_dataset/CamA_D2.0_sg/004. Image_20261104110103862
+./test_dataset/CamA_D2.0_sg/005. Image_20261104110147700
+./test_dataset/CamA_D2.0_sg/006. Image_20261104110645771
+./test_dataset/CamA_D2.0_sg/007. Image_20261104110730920
+./test_dataset/CamA_D2.0_sg/008. Image_20261104111140456
+./test_dataset/CamA_D2.0_sg/009. Image_20261104111237912
+./test_dataset/CamA_D2.0_sg/010. Image_20261104111419704
+./test_dataset/CamA_D2.0_sg/011. Image_20261104111514767
+./test_dataset/CamA_D2.0_sg/012. Image_20261104112203870
+./test_dataset/CamA_D2.0_sg/013. Image_20261104112310978
+./test_dataset/CamA_D2.0_sg/014. Image_20261104112457521
+./test_dataset/CamA_D2.0_sg/015. Image_20261104112603620
+./test_dataset/CamA_D2.0_sg/016. Image_20261104113255814
+./test_dataset/CamA_D2.0_sg/017. Image_20261104114831182
+./test_dataset/CamA_D2.0_sg/018. Image_20261104114949143
+./test_dataset/CamA_D2.0_sg/019. Image_20261104115042845
+./test_dataset/CamA_D2.0_sg/020. Image_20261104115127990
+./test_dataset/CamA_D2.0_sg/CamA_D2.0_sg.json
+./test_dataset/CamA_D2.0_sg/calibration
+./test_dataset/CamA_D2.5_mt
+./test_dataset/CamA_D2.5_mt/001. Image_20261103163552928
+./test_dataset/CamA_D2.5_mt/002. Image_20261103163757295
+./test_dataset/CamA_D2.5_mt/003. Image_20261103163933315
+./test_dataset/CamA_D2.5_mt/004. Image_20261103164037306
+./test_dataset/CamA_D2.5_mt/005. Image_20261103164128906
+./test_dataset/CamA_D2.5_mt/006. Image_20261103164450370
+./test_dataset/CamA_D2.5_mt/007. Image_20261103164612608
+./test_dataset/CamA_D2.5_mt/008. Image_20261103164813459
+./test_dataset/CamA_D2.5_mt/009. Image_20261103164852370
+./test_dataset/CamA_D2.5_mt/010. Image_20261103165101975
+./test_dataset/CamA_D2.5_mt/011. Image_20261103165139587
+./test_dataset/CamA_D2.5_mt/012. Image_20261103165514352
+./test_dataset/CamA_D2.5_mt/013. Image_20261103165604844
+./test_dataset/CamA_D2.5_mt/014. Image_20261103165800250
+./test_dataset/CamA_D2.5_mt/015. Image_20261103165835773
+./test_dataset/CamA_D2.5_mt/016. Image_20261103170026210
+./test_dataset/CamA_D2.5_mt/017. Image_20261103170151880
+./test_dataset/CamA_D2.5_mt/018. Image_20261103170259023
+./test_dataset/CamA_D2.5_mt/019. Image_20261103170352060
+./test_dataset/CamA_D2.5_mt/020. Image_20261103170440043
+./test_dataset/CamA_D2.5_mt/CamA_D2.5_mt.json
+./test_dataset/CamA_D2.5_mt/calibration
+./test_dataset/CamA_D2.5_sg
+./test_dataset/CamA_D2.5_sg/001. Image_20261103165543894
+./test_dataset/CamA_D2.5_sg/002. Image_20261103165749132
+./test_dataset/CamA_D2.5_sg/003. Image_20261103165827605
+./test_dataset/CamA_D2.5_sg/004. Image_20261103170014944
+./test_dataset/CamA_D2.5_sg/005. Image_20261103170142493
+./test_dataset/CamA_D2.5_sg/006. Image_20261103170250078
+./test_dataset/CamA_D2.5_sg/007. Image_20261103170343408
+./test_dataset/CamA_D2.5_sg/008. Image_20261103170431135
+./test_dataset/CamA_D2.5_sg/009. Image_20261103163538608
+./test_dataset/CamA_D2.5_sg/010. Image_20261103163745668
+./test_dataset/CamA_D2.5_sg/011. Image_20261103163918943
+./test_dataset/CamA_D2.5_sg/012. Image_20261103164024653
+./test_dataset/CamA_D2.5_sg/013. Image_20261103164117704
+./test_dataset/CamA_D2.5_sg/014. Image_20261103164431368
+./test_dataset/CamA_D2.5_sg/015. Image_20261103164558931
+./test_dataset/CamA_D2.5_sg/016. Image_20261103164800357
+./test_dataset/CamA_D2.5_sg/017. Image_20261103164842449
+./test_dataset/CamA_D2.5_sg/018. Image_20261103165045581
+./test_dataset/CamA_D2.5_sg/019. Image_20261103165131452
+./test_dataset/CamA_D2.5_sg/020. Image_20261103165504269
+./test_dataset/CamA_D2.5_sg/CamA_D2.5_sg.json
+./test_dataset/CamA_D2.5_sg/calibration
+./test_dataset/CamA_D3.0_mt
+./test_dataset/CamA_D3.0_mt/001. Image_20261103145926782
+./test_dataset/CamA_D3.0_mt/002. Image_20261103152446134
+./test_dataset/CamA_D3.0_mt/003. Image_20261103152647576
+./test_dataset/CamA_D3.0_mt/004. Image_20261103152810297
+./test_dataset/CamA_D3.0_mt/005. Image_20261103153014281
+./test_dataset/CamA_D3.0_mt/006. Image_20261103153505915
+./test_dataset/CamA_D3.0_mt/007. Image_20261103153708287
+./test_dataset/CamA_D3.0_mt/008. Image_20261103153951996
+./test_dataset/CamA_D3.0_mt/009. Image_20261103154418270
+./test_dataset/CamA_D3.0_mt/010. Image_20261103154634291
+./test_dataset/CamA_D3.0_mt/011. Image_20261103154855269
+./test_dataset/CamA_D3.0_mt/012. Image_20261103155044531
+./test_dataset/CamA_D3.0_mt/013. Image_20261103155228846
+./test_dataset/CamA_D3.0_mt/014. Image_20261103155950071
+./test_dataset/CamA_D3.0_mt/015. Image_20261103160157124
+./test_dataset/CamA_D3.0_mt/016. Image_20261103160625885
+./test_dataset/CamA_D3.0_mt/017. Image_20261103160725050
+./test_dataset/CamA_D3.0_mt/018. Image_20261103160836744
+./test_dataset/CamA_D3.0_mt/019. Image_20261103161043279
+./test_dataset/CamA_D3.0_mt/020. Image_20261103161157794
+./test_dataset/CamA_D3.0_mt/CamA_D3.0_mt.json
+./test_dataset/CamA_D3.0_mt/calibration
+./test_dataset/CamA_D3.0_sg
+./test_dataset/CamA_D3.0_sg/001. Image_20261103145848679
+./test_dataset/CamA_D3.0_sg/002. Image_20261103152427364
+./test_dataset/CamA_D3.0_sg/003. Image_20261103152627078
+./test_dataset/CamA_D3.0_sg/004. Image_20261103152800520
+./test_dataset/CamA_D3.0_sg/005. Image_20261103152913639
+./test_dataset/CamA_D3.0_sg/006. Image_20261103153456344
+./test_dataset/CamA_D3.0_sg/007. Image_20261103153652168
+./test_dataset/CamA_D3.0_sg/008. Image_20261103153938840
+./test_dataset/CamA_D3.0_sg/009. Image_20261103154409052
+./test_dataset/CamA_D3.0_sg/010. Image_20261103154625822
+./test_dataset/CamA_D3.0_sg/011. Image_20261103154843188
+./test_dataset/CamA_D3.0_sg/012. Image_20261103155035413
+./test_dataset/CamA_D3.0_sg/013. Image_20261103155214099
+./test_dataset/CamA_D3.0_sg/014. Image_20261103155939722
+./test_dataset/CamA_D3.0_sg/015. Image_20261103160148668
+./test_dataset/CamA_D3.0_sg/016. Image_20261103160604440
+./test_dataset/CamA_D3.0_sg/017. Image_20261103160709177
+./test_dataset/CamA_D3.0_sg/018. Image_20261103160822981
+./test_dataset/CamA_D3.0_sg/019. Image_20261103161034634
+./test_dataset/CamA_D3.0_sg/020. Image_20261103161142946
+./test_dataset/CamA_D3.0_sg/CamA_D3.0_sg.json
+./test_dataset/CamA_D3.0_sg/calibration
+./test_dataset/CamB_D0.3_sg
+./test_dataset/CamB_D0.3_sg/001. Image_20261111163558790
+./test_dataset/CamB_D0.3_sg/002. Image_20261111162026943
+./test_dataset/CamB_D0.3_sg/003. Image_20261111162143325
+./test_dataset/CamB_D0.3_sg/004. Image_20261111162249743
+./test_dataset/CamB_D0.3_sg/005. Image_20261111162323026
+./test_dataset/CamB_D0.3_sg/006. Image_20261111162400644
+./test_dataset/CamB_D0.3_sg/007. Image_20261111162451048
+./test_dataset/CamB_D0.3_sg/008. Image_20261111162552043
+./test_dataset/CamB_D0.3_sg/009. Image_20261111162653355
+./test_dataset/CamB_D0.3_sg/010. Image_20261111162727913
+./test_dataset/CamB_D0.3_sg/011. Image_20261111162824163
+./test_dataset/CamB_D0.3_sg/012. Image_20261111162856490
+./test_dataset/CamB_D0.3_sg/013. Image_20261111162954138
+./test_dataset/CamB_D0.3_sg/014. Image_20261111163022250
+./test_dataset/CamB_D0.3_sg/015. Image_20261111163123963
+./test_dataset/CamB_D0.3_sg/016. Image_20261111163154078
+./test_dataset/CamB_D0.3_sg/017. Image_20261111163412442
+./test_dataset/CamB_D0.3_sg/018. Image_20261111163439584
+./test_dataset/CamB_D0.3_sg/019. Image_20261111163507408
+./test_dataset/CamB_D0.3_sg/020. Image_20261111163538042
+./test_dataset/CamB_D0.3_sg/CamB_D0.3_sg.json
+./test_dataset/CamB_D0.3_sg/calibration
+./test_dataset/CamB_D0.5_sg
+./test_dataset/CamB_D0.5_sg/001. Image_20261110160218171
+./test_dataset/CamB_D0.5_sg/002. Image_20261110160253838
+./test_dataset/CamB_D0.5_sg/003. Image_20261110160328635
+./test_dataset/CamB_D0.5_sg/004. Image_20261110160431403
+./test_dataset/CamB_D0.5_sg/005. Image_20261110160508607
+./test_dataset/CamB_D0.5_sg/006. Image_20261110161200090
+./test_dataset/CamB_D0.5_sg/007. Image_20261110161256425
+./test_dataset/CamB_D0.5_sg/008. Image_20261110161637136
+./test_dataset/CamB_D0.5_sg/009. Image_20261110161658654
+./test_dataset/CamB_D0.5_sg/010. Image_20261110161848779
+./test_dataset/CamB_D0.5_sg/011. Image_20261110161915460
+./test_dataset/CamB_D0.5_sg/012. Image_20261110162040031
+./test_dataset/CamB_D0.5_sg/013. Image_20261110162058733
+./test_dataset/CamB_D0.5_sg/014. Image_20261110162150696
+./test_dataset/CamB_D0.5_sg/015. Image_20261110162202990
+./test_dataset/CamB_D0.5_sg/016. Image_20261110162456504
+./test_dataset/CamB_D0.5_sg/017. Image_20261110162538114
+./test_dataset/CamB_D0.5_sg/018. Image_20261110162602433
+./test_dataset/CamB_D0.5_sg/019. Image_20261110162650486
+./test_dataset/CamB_D0.5_sg/020. Image_20261110162733214
+./test_dataset/CamB_D0.5_sg/CamB_D0.5_sg.json
+./test_dataset/CamB_D0.5_sg/calibration
+./test_dataset/CamB_D0.7_sg
+./test_dataset/CamB_D0.7_sg/001. Image_20261110135917267
+./test_dataset/CamB_D0.7_sg/002. Image_20261110140057060
+./test_dataset/CamB_D0.7_sg/003. Image_20261110140210259
+./test_dataset/CamB_D0.7_sg/004. Image_20261110140311785
+./test_dataset/CamB_D0.7_sg/005. Image_20261110140349861
+./test_dataset/CamB_D0.7_sg/006. Image_20261110140552329
+./test_dataset/CamB_D0.7_sg/007. Image_20261110140708999
+./test_dataset/CamB_D0.7_sg/008. Image_20261110140824387
+./test_dataset/CamB_D0.7_sg/009. Image_20261110140905581
+./test_dataset/CamB_D0.7_sg/010. Image_20261110141038819
+./test_dataset/CamB_D0.7_sg/011. Image_20261110141109962
+./test_dataset/CamB_D0.7_sg/012. Image_20261110141238590
+./test_dataset/CamB_D0.7_sg/013. Image_20261110141316947
+./test_dataset/CamB_D0.7_sg/014. Image_20261110141502454
+./test_dataset/CamB_D0.7_sg/015. Image_20261110141532910
+./test_dataset/CamB_D0.7_sg/016. Image_20261110141819032
+./test_dataset/CamB_D0.7_sg/017. Image_20261110141917063
+./test_dataset/CamB_D0.7_sg/018. Image_20261110142000732
+./test_dataset/CamB_D0.7_sg/019. Image_20261110142204219
+./test_dataset/CamB_D0.7_sg/020. Image_20261110142307313
+./test_dataset/CamB_D0.7_sg/CamB_D0.7_sg.json
+./test_dataset/CamB_D0.7_sg/calibration
+./test_dataset/CamB_D1.0_mt
+./test_dataset/CamB_D1.0_mt/001. Image_20261104151020831
+./test_dataset/CamB_D1.0_mt/002. Image_20261104151129687
+./test_dataset/CamB_D1.0_mt/003. Image_20261104151224529
+./test_dataset/CamB_D1.0_mt/004. Image_20261104151345058
+./test_dataset/CamB_D1.0_mt/005. Image_20261104151438671
+./test_dataset/CamB_D1.0_mt/006. Image_20261104152507971
+./test_dataset/CamB_D1.0_mt/007. Image_20261104153054859
+./test_dataset/CamB_D1.0_mt/008. Image_20261104153327185
+./test_dataset/CamB_D1.0_mt/009. Image_20261104153541303
+./test_dataset/CamB_D1.0_mt/010. Image_20261104154514839
+./test_dataset/CamB_D1.0_mt/011. Image_20261104154711931
+./test_dataset/CamB_D1.0_mt/012. Image_20261104154925592
+./test_dataset/CamB_D1.0_mt/013. Image_20261104155046673
+./test_dataset/CamB_D1.0_mt/014. Image_20261104155222310
+./test_dataset/CamB_D1.0_mt/015. Image_20261104155354409
+./test_dataset/CamB_D1.0_mt/016. Image_20261104155723412
+./test_dataset/CamB_D1.0_mt/017. Image_20261104155828010
+./test_dataset/CamB_D1.0_mt/018. Image_20261104155910817
+./test_dataset/CamB_D1.0_mt/019. Image_20261104155952249
+./test_dataset/CamB_D1.0_mt/020. Image_20261104160032482
+./test_dataset/CamB_D1.0_mt/CamB_D1.0_mt.json
+./test_dataset/CamB_D1.0_mt/calibration
+./test_dataset/CamB_D1.0_sg
+./test_dataset/CamB_D1.0_sg/001. Image_20261104151002098
+./test_dataset/CamB_D1.0_sg/002. Image_20261104151116521
+./test_dataset/CamB_D1.0_sg/003. Image_20261104151216070
+./test_dataset/CamB_D1.0_sg/004. Image_20261104151322205
+./test_dataset/CamB_D1.0_sg/005. Image_20261104151425910
+./test_dataset/CamB_D1.0_sg/006. Image_20261104152501069
+./test_dataset/CamB_D1.0_sg/007. Image_20261104153047277
+./test_dataset/CamB_D1.0_sg/008. Image_20261104153317637
+./test_dataset/CamB_D1.0_sg/009. Image_20261104153528093
+./test_dataset/CamB_D1.0_sg/010. Image_20261104154505317
+./test_dataset/CamB_D1.0_sg/011. Image_20261104154705326
+./test_dataset/CamB_D1.0_sg/012. Image_20261104154914270
+./test_dataset/CamB_D1.0_sg/013. Image_20261104155032884
+./test_dataset/CamB_D1.0_sg/014. Image_20261104155213843
+./test_dataset/CamB_D1.0_sg/015. Image_20261104155345236
+./test_dataset/CamB_D1.0_sg/016. Image_20261104155711749
+./test_dataset/CamB_D1.0_sg/017. Image_20261104155817769
+./test_dataset/CamB_D1.0_sg/018. Image_20261104155859700
+./test_dataset/CamB_D1.0_sg/019. Image_20261104155944232
+./test_dataset/CamB_D1.0_sg/020. Image_20261104160023763
+./test_dataset/CamB_D1.0_sg/CamB_D1.0_sg.json
+./test_dataset/CamB_D1.0_sg/calibration
+./test_dataset/CamB_D1.5_mt
+./test_dataset/CamB_D1.5_mt/001. Image_20261104140035730
+./test_dataset/CamB_D1.5_mt/002. Image_20261104140311759
+./test_dataset/CamB_D1.5_mt/003. Image_20261104140502978
+./test_dataset/CamB_D1.5_mt/004. Image_20261104132402306
+./test_dataset/CamB_D1.5_mt/005. Image_20261104132549628
+./test_dataset/CamB_D1.5_mt/006. Image_20261104132711388
+./test_dataset/CamB_D1.5_mt/007. Image_20261104132816889
+./test_dataset/CamB_D1.5_mt/008. Image_20261104133001695
+./test_dataset/CamB_D1.5_mt/009. Image_20261104133456989
+./test_dataset/CamB_D1.5_mt/010. Image_20261104133852693
+./test_dataset/CamB_D1.5_mt/011. Image_20261104134212476
+./test_dataset/CamB_D1.5_mt/012. Image_20261104134352442
+./test_dataset/CamB_D1.5_mt/013. Image_20261104134602370
+./test_dataset/CamB_D1.5_mt/014. Image_20261104134728642
+./test_dataset/CamB_D1.5_mt/015. Image_20261104134906252
+./test_dataset/CamB_D1.5_mt/016. Image_20261104135029224
+./test_dataset/CamB_D1.5_mt/017. Image_20261104135421312
+./test_dataset/CamB_D1.5_mt/018. Image_20261104135538239
+./test_dataset/CamB_D1.5_mt/019. Image_20261104135833151
+./test_dataset/CamB_D1.5_mt/020. Image_20261104135930225
+./test_dataset/CamB_D1.5_mt/CamB_D1.5_mt.json
+./test_dataset/CamB_D1.5_mt/calibration
+./test_dataset/CamB_D1.5_sg
+./test_dataset/CamB_D1.5_sg/001. Image_20261104134205108
+./test_dataset/CamB_D1.5_sg/002. Image_20261104134340926
+./test_dataset/CamB_D1.5_sg/003. Image_20261104134552619
+./test_dataset/CamB_D1.5_sg/004. Image_20261104134716283
+./test_dataset/CamB_D1.5_sg/005. Image_20261104134859356
+./test_dataset/CamB_D1.5_sg/006. Image_20261104135020794
+./test_dataset/CamB_D1.5_sg/007. Image_20261104135410493
+./test_dataset/CamB_D1.5_sg/008. Image_20261104135526668
+./test_dataset/CamB_D1.5_sg/009. Image_20261104135823111
+./test_dataset/CamB_D1.5_sg/010. Image_20261104135921277
+./test_dataset/CamB_D1.5_sg/011. Image_20261104140025983
+./test_dataset/CamB_D1.5_sg/012. Image_20261104140243765
+./test_dataset/CamB_D1.5_sg/013. Image_20261104140446549
+./test_dataset/CamB_D1.5_sg/014. Image_20261104132337677
+./test_dataset/CamB_D1.5_sg/015. Image_20261104132504741
+./test_dataset/CamB_D1.5_sg/016. Image_20261104132631002
+./test_dataset/CamB_D1.5_sg/017. Image_20261104132805585
+./test_dataset/CamB_D1.5_sg/018. Image_20261104132953266
+./test_dataset/CamB_D1.5_sg/019. Image_20261104133448834
+./test_dataset/CamB_D1.5_sg/020. Image_20261104133842908
+./test_dataset/CamB_D1.5_sg/CamB_D1.5_sg.json
+./test_dataset/CamB_D1.5_sg/calibration
+./test_dataset/CamB_D2.0_mt
+./test_dataset/CamB_D2.0_mt/001. Image_20261104105807710
+./test_dataset/CamB_D2.0_mt/002. Image_20261104105916002
+./test_dataset/CamB_D2.0_mt/003. Image_20261104110013909
+./test_dataset/CamB_D2.0_mt/004. Image_20261104110108829
+./test_dataset/CamB_D2.0_mt/005. Image_20261104110151633
+./test_dataset/CamB_D2.0_mt/006. Image_20261104110651525
+./test_dataset/CamB_D2.0_mt/007. Image_20261104110735101
+./test_dataset/CamB_D2.0_mt/008. Image_20261104111147399
+./test_dataset/CamB_D2.0_mt/009. Image_20261104111245852
+./test_dataset/CamB_D2.0_mt/010. Image_20261104111425279
+./test_dataset/CamB_D2.0_mt/011. Image_20261104111529260
+./test_dataset/CamB_D2.0_mt/012. Image_20261104112211531
+./test_dataset/CamB_D2.0_mt/013. Image_20261104112320985
+./test_dataset/CamB_D2.0_mt/014. Image_20261104112509656
+./test_dataset/CamB_D2.0_mt/015. Image_20261104112608273
+./test_dataset/CamB_D2.0_mt/016. Image_20261104113334037
+./test_dataset/CamB_D2.0_mt/017. Image_20261104114835299
+./test_dataset/CamB_D2.0_mt/018. Image_20261104114954820
+./test_dataset/CamB_D2.0_mt/019. Image_20261104115046777
+./test_dataset/CamB_D2.0_mt/020. Image_20261104115130417
+./test_dataset/CamB_D2.0_mt/CamB_D2.0_mt.json
+./test_dataset/CamB_D2.0_mt/calibration
+./test_dataset/CamB_D2.0_sg
+./test_dataset/CamB_D2.0_sg/001. Image_20261104105727725
+./test_dataset/CamB_D2.0_sg/002. Image_20261104105904644
+./test_dataset/CamB_D2.0_sg/003. Image_20261104110005620
+./test_dataset/CamB_D2.0_sg/004. Image_20261104110100391
+./test_dataset/CamB_D2.0_sg/005. Image_20261104110143909
+./test_dataset/CamB_D2.0_sg/006. Image_20261104110642145
+./test_dataset/CamB_D2.0_sg/007. Image_20261104110727305
+./test_dataset/CamB_D2.0_sg/008. Image_20261104111137613
+./test_dataset/CamB_D2.0_sg/009. Image_20261104111234975
+./test_dataset/CamB_D2.0_sg/010. Image_20261104111416554
+./test_dataset/CamB_D2.0_sg/011. Image_20261104111511735
+./test_dataset/CamB_D2.0_sg/012. Image_20261104112200876
+./test_dataset/CamB_D2.0_sg/013. Image_20261104112312696
+./test_dataset/CamB_D2.0_sg/014. Image_20261104112459040
+./test_dataset/CamB_D2.0_sg/015. Image_20261104112559464
+./test_dataset/CamB_D2.0_sg/016. Image_20261104113254945
+./test_dataset/CamB_D2.0_sg/017. Image_20261104114827023
+./test_dataset/CamB_D2.0_sg/018. Image_20261104114946854
+./test_dataset/CamB_D2.0_sg/019. Image_20261104115041052
+./test_dataset/CamB_D2.0_sg/020. Image_20261104115124232
+./test_dataset/CamB_D2.0_sg/CamB_D2.0_sg.json
+./test_dataset/CamB_D2.0_sg/calibration
+./test_dataset/CamB_D2.5_mt
+./test_dataset/CamB_D2.5_mt/001. Image_20261103164850576
+./test_dataset/CamB_D2.5_mt/002. Image_20261103165100243
+./test_dataset/CamB_D2.5_mt/003. Image_20261103165138048
+./test_dataset/CamB_D2.5_mt/004. Image_20261103165511969
+./test_dataset/CamB_D2.5_mt/005. Image_20261103165601341
+./test_dataset/CamB_D2.5_mt/006. Image_20261103165757779
+./test_dataset/CamB_D2.5_mt/007. Image_20261103165832331
+./test_dataset/CamB_D2.5_mt/008. Image_20261103170023307
+./test_dataset/CamB_D2.5_mt/009. Image_20261103170148451
+./test_dataset/CamB_D2.5_mt/010. Image_20261103170256149
+./test_dataset/CamB_D2.5_mt/011. Image_20261103170348972
+./test_dataset/CamB_D2.5_mt/012. Image_20261103170437141
+./test_dataset/CamB_D2.5_mt/013. Image_20261103163549870
+./test_dataset/CamB_D2.5_mt/014. Image_20261103163754433
+./test_dataset/CamB_D2.5_mt/015. Image_20261103163930331
+./test_dataset/CamB_D2.5_mt/016. Image_20261103164034432
+./test_dataset/CamB_D2.5_mt/017. Image_20261103164125232
+./test_dataset/CamB_D2.5_mt/018. Image_20261103164448086
+./test_dataset/CamB_D2.5_mt/019. Image_20261103164609634
+./test_dataset/CamB_D2.5_mt/020. Image_20261103164811122
+./test_dataset/CamB_D2.5_mt/CamB_D2.5_mt.json
+./test_dataset/CamB_D2.5_mt/calibration
+./test_dataset/CamB_D2.5_sg
+./test_dataset/CamB_D2.5_sg/001. Image_20261104112312696
+./test_dataset/CamB_D2.5_sg/002. Image_20261104112459040
+./test_dataset/CamB_D2.5_sg/003. Image_20261104112559464
+./test_dataset/CamB_D2.5_sg/004. Image_20261104113254945
+./test_dataset/CamB_D2.5_sg/005. Image_20261104114827023
+./test_dataset/CamB_D2.5_sg/006. Image_20261104114946854
+./test_dataset/CamB_D2.5_sg/007. Image_20261104115041052
+./test_dataset/CamB_D2.5_sg/008. Image_20261104115124232
+./test_dataset/CamB_D2.5_sg/009. Image_20261104105727725
+./test_dataset/CamB_D2.5_sg/010. Image_20261104105904644
+./test_dataset/CamB_D2.5_sg/011. Image_20261104110005620
+./test_dataset/CamB_D2.5_sg/012. Image_20261104110100391
+./test_dataset/CamB_D2.5_sg/013. Image_20261104110143909
+./test_dataset/CamB_D2.5_sg/014. Image_20261104110642145
+./test_dataset/CamB_D2.5_sg/015. Image_20261104110727305
+./test_dataset/CamB_D2.5_sg/016. Image_20261104111137613
+./test_dataset/CamB_D2.5_sg/017. Image_20261104111234975
+./test_dataset/CamB_D2.5_sg/018. Image_20261104111416554
+./test_dataset/CamB_D2.5_sg/019. Image_20261104111511735
+./test_dataset/CamB_D2.5_sg/020. Image_20261104112200876
+./test_dataset/CamB_D2.5_sg/CamB_D2.5_sg.json
+./test_dataset/CamB_D2.5_sg/calibration
+./test_dataset/CamB_D3.0_mt
+./test_dataset/CamB_D3.0_mt/001. Image_20261103145926261
+./test_dataset/CamB_D3.0_mt/002. Image_20261103151308623
+./test_dataset/CamB_D3.0_mt/003. Image_20261103151705638
+./test_dataset/CamB_D3.0_mt/004. Image_20261103151903141
+./test_dataset/CamB_D3.0_mt/005. Image_20261103152015872
+./test_dataset/CamB_D3.0_mt/006. Image_20261103153502953
+./test_dataset/CamB_D3.0_mt/007. Image_20261103153704973
+./test_dataset/CamB_D3.0_mt/008. Image_20261103153949306
+./test_dataset/CamB_D3.0_mt/009. Image_20261103154416266
+./test_dataset/CamB_D3.0_mt/010. Image_20261103154631279
+./test_dataset/CamB_D3.0_mt/011. Image_20261103154852111
+./test_dataset/CamB_D3.0_mt/012. Image_20261103155041425
+./test_dataset/CamB_D3.0_mt/013. Image_20261103155225862
+./test_dataset/CamB_D3.0_mt/014. Image_20261103155948966
+./test_dataset/CamB_D3.0_mt/015. Image_20261103160154327
+./test_dataset/CamB_D3.0_mt/016. Image_20261103160625899
+./test_dataset/CamB_D3.0_mt/017. Image_20261103160720531
+./test_dataset/CamB_D3.0_mt/018. Image_20261103160832339
+./test_dataset/CamB_D3.0_mt/019. Image_20261103161040320
+./test_dataset/CamB_D3.0_mt/020. Image_20261103161154661
+./test_dataset/CamB_D3.0_mt/CamB_D3.0_mt.json
+./test_dataset/CamB_D3.0_mt/calibration
+./test_dataset/CamB_D3.0_sg
+./test_dataset/CamB_D3.0_sg/001. Image_20261103145847674
+./test_dataset/CamB_D3.0_sg/002. Image_20261103151248598
+./test_dataset/CamB_D3.0_sg/003. Image_20261103151649097
+./test_dataset/CamB_D3.0_sg/004. Image_20261103152029629
+./test_dataset/CamB_D3.0_sg/005. Image_20261103152129783
+./test_dataset/CamB_D3.0_sg/006. Image_20261103153453179
+./test_dataset/CamB_D3.0_sg/007. Image_20261103153649126
+./test_dataset/CamB_D3.0_sg/008. Image_20261103153935495
+./test_dataset/CamB_D3.0_sg/009. Image_20261103154406049
+./test_dataset/CamB_D3.0_sg/010. Image_20261103154622741
+./test_dataset/CamB_D3.0_sg/011. Image_20261103154841311
+./test_dataset/CamB_D3.0_sg/012. Image_20261103155032813
+./test_dataset/CamB_D3.0_sg/013. Image_20261103155213066
+./test_dataset/CamB_D3.0_sg/014. Image_20261103155934952
+./test_dataset/CamB_D3.0_sg/015. Image_20261103160145298
+./test_dataset/CamB_D3.0_sg/016. Image_20261103160559097
+./test_dataset/CamB_D3.0_sg/017. Image_20261103160704253
+./test_dataset/CamB_D3.0_sg/018. Image_20261103160818484
+./test_dataset/CamB_D3.0_sg/019. Image_20261103161030504
+./test_dataset/CamB_D3.0_sg/020. Image_20261103161141247
+./test_dataset/CamB_D3.0_sg/CamB_D3.0_sg.json
+./test_dataset/CamB_D3.0_sg/calibration
+./test_result
+./test_result/.gitkeep
+./venvs
+./venvs/.gitkeep
+./version.md

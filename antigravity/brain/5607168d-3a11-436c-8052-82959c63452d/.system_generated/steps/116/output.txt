@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+SUCCESS: Rebuilt /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v3.docx with 47 1:1 Q&A pairs.
+  File "<string>", line 18
+    print(f"[{tag}{f\" fill=#{fill}\" if fill else \"\"}] {txt[:110]}..." if len(txt) > 110 else f"[{tag}{f\" fill=#{fill}\" if fill else \"\"}] {txt}")
+                     ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,96 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:24:    """Generates and caches 2D spatial positions for patches in a grid.
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:30:        position_cache: Dictionary storing precomputed position tensors for different
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:35:        """Initializes the position generator with an empty cache."""
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:36:        self.position_cache: Dict[Tuple[int, int], torch.Tensor] = {}
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:53:        if (height, width) not in self.position_cache:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:57:            self.position_cache[height, width] = positions
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:59:        cached_positions = self.position_cache[height, width]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:60:        return cached_positions.view(1, height * width, 2).expand(batch_size, -1, -1).clone()
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:77:        frequency_cache: Cache for storing precomputed frequency components.
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:83:        self.base_frequency = frequency
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:84:        self.scaling_factor = scaling_factor
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:85:        self.frequency_cache: Dict[Tuple, Tuple[torch.Tensor, torch.Tensor]] = {}
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:101:        cache_key = (dim, seq_len, device, dtype)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:102:        if cache_key not in self.frequency_cache:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:105:            inv_freq = 1.0 / (self.base_frequency**exponents)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:111:            # Compute and cache frequency components
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:116:            self.frequency_cache[cache_key] = (cos_components, sin_components)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:118:        return self.frequency_cache[cache_key]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:156:        return (tokens * cos) + (self._rotate_features(tokens) * sin)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:184:        cos_comp, sin_comp = self._compute_frequency_components(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:192:        vertical_features = self._apply_1d_rope(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/layers/rope.py:195:        horizontal_features = self._apply_1d_rope(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:140:        self.patch_start_idx = 1
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:142:        self.num_features = self.embed_dim = (
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:145:        self.alt_start = alt_start
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:146:        self.qknorm_start = qknorm_start
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:147:        self.rope_start = rope_start
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:148:        self.cat_token = cat_token
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:149:        self.num_tokens = 1
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:150:        self.n_blocks = depth
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:151:        self.num_heads = num_heads
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:152:        self.patch_size = patch_size
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:153:        self.num_register_tokens = num_register_tokens
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:154:        self.interpolate_antialias = interpolate_antialias
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:155:        self.interpolate_offset = interpolate_offset
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:157:        self.patch_embed = embed_layer(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:160:        num_patches = self.patch_embed.num_patches
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:161:        self.cls_token = nn.Parameter(torch.zeros(1, 1, embed_dim))
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:162:        if self.alt_start != -1:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:163:            self.camera_token = nn.Parameter(torch.randn(1, 2, embed_dim))
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:164:        self.pos_embed = nn.Parameter(torch.zeros(1, num_patches + self.num_tokens, embed_dim))
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:166:        self.register_tokens = (
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:194:        if self.rope_start != -1:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:195:            self.rope = RotaryPositionEmbedding2D(frequency=rope_freq) if rope_freq > 0 else None
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:196:            self.position_getter = PositionGetter() if self.rope is not None else None
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:198:            self.rope = None
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:213:                rope=self.rope if i >= rope_start and rope_start != -1 else None,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:217:        self.blocks = nn.ModuleList(blocks_list)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:218:        self.norm = norm_layer(embed_dim)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:223:        N = self.pos_embed.shape[1] - 1
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:225:            return self.pos_embed
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:226:        pos_embed = self.pos_embed.float()
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:230:        w0 = w // self.patch_size
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:231:        h0 = h // self.patch_size
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:235:        if self.interpolate_offset:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:240:            sx = float(w0 + self.interpolate_offset) / M
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:241:            sy = float(h0 + self.interpolate_offset) / M
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:249:            antialias=self.interpolate_antialias,
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:257:        cls_token = self.cls_token.expand(B, S, -1)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:258:        cls_token = cls_token.reshape(B * S, -1, self.embed_dim)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:264:        x = self.patch_embed(x)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:266:            x = torch.where(masks.unsqueeze(-1), self.mask_token.to(x.dtype).unsqueeze(0), x)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:267:        cls_token = self.prepare_cls_token(B, S)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:269:        x = x + self.interpolate_pos_encoding(x, w, h)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:270:        if self.register_tokens is not None:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:274:                    self.register_tokens.expand(x.shape[0], -1, -1),
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:285:        if self.rope is not None:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:286:            pos = self.position_getter(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:287:                B * S, H // self.patch_size, W // self.patch_size, device=device
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:291:            if self.patch_start_idx > 0:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:293:                pos_special = torch.zeros(B * S, self.patch_start_idx, 2).to(device).to(pos.dtype)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:302:        x = self.prepare_tokens_with_masks(x)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:303:        output, total_block_len, aux_output = [], len(self.blocks), []
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:305:        pos, pos_nodiff = self._prepare_rope(B, S, H, W, x.device)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:307:        for i, blk in enumerate(self.blocks):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:308:            if i < self.rope_start or self.rope is None:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:314:            if self.alt_start != -1 and (i == self.alt_start - 1) and x.shape[1] >= THRESH_FOR_REF_SELECTION and kwargs.get("cam_token", None) is None:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:323:            if self.alt_start != -1 and i == self.alt_start:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:328:                    ref_token = self.camera_token[:, :1].expand(B, -1, -1)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:329:                    src_token = self.camera_token[:, 1:].expand(B, S - 1, -1)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:333:            if self.alt_start != -1 and i >= self.alt_start and i % 2 == 1:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:334:                x = self.process_attention(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:338:                x = self.process_attention(x, blk, "local", pos=l_pos)
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:342:                out_x = torch.cat([local_x, x], dim=-1) if self.cat_token else x
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:344:                if x.shape[1] >= THRESH_FOR_REF_SELECTION and self.alt_start != -1 and 'b_idx' in locals():
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:379:        outputs, aux_outputs = self._get_intermediate_layers_not_chunked(
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:383:        if outputs[0][1].shape[-1] == self.embed_dim:
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:384:            outputs = [self.norm(out[1]) for out in outputs]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:385:        elif outputs[0][1].shape[-1] == (self.embed_dim * 2):
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:388:                    [out[1][..., : self.embed_dim], self.norm(out[1][..., self.embed_dim :])],
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:395:        aux_outputs = [self.norm(out) for out in aux_outputs]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:396:        outputs = [out[..., 1 + self.num_register_tokens :, :] for out in outputs]
+/home/winrain/projects/MonoDistVision/depth_anything_3/model/dinov2/vision_transformer.py:397:        aux_outputs = [out[..., 1 + self.num_register_tokens :, :] for out in aux_outputs]

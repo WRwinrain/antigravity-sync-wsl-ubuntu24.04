@@ -1,0 +1,21 @@
+Created At: 2026-12-03T11:21:01+09:00
+Completed At: 2026-12-03T11:21:05+09:00
+Command exited with code 0.
+
+Command output:
+Updated MDV/estimators/patchrefinerv2.py
+Updated MDV/estimators/unidepth.py
+Updated MDV/estimators/metadepth.py
+Updated MDV/estimators/depth_anything.py
+Updated MDV/estimators/nddepth.py
+Updated MDV/estimators/metric3d.py
+Updated MDV/estimators/zoedepth.py
+Updated execute_all.py
+Updated scripts/6.run_patchrefinerv2.py
+Updated scripts/2.run_metric3d.py
+Updated scripts/3.run_zoedepth.py
+Updated scripts/4.run_depth_anything.py
+Updated scripts/5.run_nddepth.py
+Updated scripts/7.run_metadepth.py
+Updated scripts/1.run_unidepth.py
+Updated test/test_metric3d_depth_export.py

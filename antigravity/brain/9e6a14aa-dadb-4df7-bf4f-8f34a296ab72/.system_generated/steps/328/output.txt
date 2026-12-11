@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+L731: • 평가용 정밀 측정 장비 확보 협의: 정확한 거리·각도 기준값(GT)을 확보하기 위해 광학 레일/슬라이더, 정밀 각도 조절 스테이지, 고정밀 레이저 거리계, 치수 검증용 표준 기준 타깃 등 정량 평가 계측 도구 확보 방안에 대한 논의가 필요함.
+L732: 
+L733: [PAGE_BREAK_BEFORE] 참고문헌 (외부 논문 정확도·수식·센서 사양 출처)
+L734: [1] Piccinelli, L., Sakaridis, C., Yang, Y.-H., Segu, M., Li, S., Abbeloos, W., & Van Gool, L. (2025). UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler. arXiv preprint arXiv:2502.20110. (UniDepthV2 기존 논문 정확도)
+L735: [2] Hu, M., Yin, W., Zhang, C., Cai, Z., Long, X., Wang, K., Chen, H., Yu, G., Shen, C., & Shen, S. (2024). Metric3Dv2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation. IEEE TPAMI / arXiv:2404.15506. (Metric3D v2 기존 논문 정확도, 파인튜닝 개선폭 및 표면 법선 추정)
+L736: [3] Bhat, S. F., Birkl, R., Wofk, D., Wonka, P., & Müller, M. (2023). ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth. arXiv preprint arXiv:2302.12288. (ZoeDepth 기존 논문 정확도 및 파인튜닝 사례)
+L737: [4] Yang, L., Kang, B., Huang, Z., Zhao, Z., Xu, X., Feng, J., & Zhao, H. (2024). Depth Anything V2. Advances in Neural Information Processing Systems (NeurIPS 2024). (Depth Anything V2 기존 논문 정확도)
+L738: [5] Lin, H., Chen, S., Liew, J. H., Chen, D. Y., Li, Z., Zhao, Y., Peng, S., Guo, H., Zhou, X., Shi, G., Feng, J., & Kang, B. (2025/2026). Depth Anything 3: Recovering the Visual Space from Any Views. ICLR 2026. (Depth Anything V3 기존 논문 정확도)
+L739: [6] Shao, S., Pei, Z., Chen, W., Wu, X., & Li, Z. (2023). NDDepth: Normal-Distance Assisted Monocular Depth Estimation. Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV 2023). (NDDepth 기존 논문 정확도 및 표면 법선 활용)
+L740: [7] Li, Z., Cui, W., Bhat, S. F., & Wonka, P. (2025). PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation. arXiv preprint arXiv:2501.01121 (ICLR 2026). (PatchRefiner V2 기존 논문 정확도)
+L741: [8] Zhang, Z., et al. (2026). HyDen: A Hybrid Dual-Path Encoder for Monocular Geometry of High-resolution Images (MetaDepth Framework). ICLR 2026. (MetaDepth / HyDen 기존 논문 정확도 및 파인튜닝 사례)
+L742: [9] Hartley, R., & Zisserman, A. (2004). Multiple View Geometry in Computer Vision (2nd ed.). Cambridge University Press. (핀홀 카메라 원근 역투영 3차원 좌표 계산 수식, 단안 스케일 모호성 및 외부 파라미터 3D→2D 좌표 변환 수식)
+L743: [10] Fischler, M. A., & Bolles, R. C. (1981). Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography. Communications of the ACM, 24(6), 381–395. (센서 보정 이상치 제거 알고리즘 RANSAC)
+L744: [11] Huber, P. J. (1964). Robust Estimation of a Location Parameter. The Annals of Mathematical Statistics, 35(1), 73–101. / Holland, P. W., & Welsch, R. E. (1977). Robust regression using iteratively reweighted least-squares. Communications in Statistics - Theory and Methods, 6(9), 813–827. (강건 선형 회귀 보정 수식 Huber-IRLS)
+L745: [12] Ranftl, R., Lasinger, K., Hafner, D., Schindler, K., & Koltun, V. (2020). Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-shot Cross-dataset Transfer. IEEE TPAMI, 44(3), 1623–1637. (단안 깊이·역깊이 지도의 스케일 및 시프트 선형 정렬 보정 수식)
+L746: [13] Besl, P. J., & McKay, N. D. (1992). A Method for Registration of 3-D Shapes. IEEE TPAMI, 14(2), 239–256. (다중 시점 3D Point Cloud 정합 알고리즘 ICP)
+L747: [14] STMicroelectronics. VL53L1X Time-of-Flight Ranging Sensor Datasheet (DS12385) & VL53L5CX Time-of-Flight 8×8 Multizone Ranging Sensor Datasheet (DS13754). (1D ToF 및 8×8 Zone ToF 센서 사양)

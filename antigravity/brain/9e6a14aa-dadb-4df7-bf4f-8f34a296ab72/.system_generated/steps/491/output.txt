@@ -1,0 +1,88 @@
+Command exited with code 0.
+
+Command output:
+Total paragraphs with OMML in v11.docx: 21
+
+[1] P TEXT: • 물체 크기 계산 수식 (카메라 원근 역투영) [9]: Pi=xi+0.5-cxZifxyi+0.5-cyZifyZi, i=1,2  →  추정 길이 Lest=P1-P22
+   OMATH: Pi=xi+0.5-cxZifxyi+0.5-cyZifyZi, i=1,2 | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:bCs /><ns1:i /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:a
+   OMATH: Lest=P1-P22 | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rP
+
+[2] P TEXT: • 거리 정확도와의 비례 관계: 카메라와 대상 물체가 정면으로 평행하게 놓인 이상적 조건(Z1≈ Z2= Z)에서는 LestLgt≈ZestZgt 관계가 성립하여 Zest≈Zgt×LestLgt 및 Zest-ZgtZgt≈Lest-LgtLgt 를 간접적으로 추정할 수 있음.
+   OMATH: Z1≈ Z2= Z | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:d><ns0:dPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:dPr><ns0:e><ns0:sSup><ns0:sSupPr><
+   OMATH: LestLgt≈ZestZgt | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:f><ns0:fPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:fPr><ns0:num><ns0:sSub><ns0:sSubPr
+   OMATH: Zest≈Zgt×LestLgt | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rP
+   OMATH: Zest-ZgtZgt≈Lest-LgtLgt | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:f><ns0:fPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:fPr><ns0:num><ns0:d><ns0:dPr><ns0:
+
+[3] P TEXT: • 직접 지표로 단정하기 어려운 이유: 실제 촬영에서는 카메라가 비스듬히 기울어지거나(Z1≠Z2) 대상 물체 끝점에 배경 거리가 섞이는 모서리 경계 번짐(Edge Bleeding)이 발생해 ΔZ 오차가 혼입되므로, 물체 크기 추정 오차율과 실제 거리 추정 오차율 사이에 차이가 발생함.
+   OMATH: Z1≠Z2 | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:i /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rP
+   OMATH: ΔZ | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:eastAsia="맑은 고딕" ns1:hAnsi="Cambria Math" ns1:cs="맑은 고딕" /><ns1:color ns1:val="1E293B" /><ns1:sz ns1:val="19" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr><ns0:t>ΔZ</ns0:t></ns0:r></ns0:oMath>
+
+[4] P TEXT: P1, P2
+   OMATH: P1, P2 | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>P</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[5] P TEXT: (xi, yi)
+   OMATH: (xi, yi) | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>(</ns0:t></ns0:r><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSu
+
+[6] P TEXT: fx, fy
+   OMATH: fx, fy | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>f</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns1:rP
+
+[7] P TEXT: cx, cy
+   OMATH: cx, cy | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>c</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns1:rP
+
+[8] P TEXT: Zi
+   OMATH: Zi | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>Z</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns1:rP
+
+[9] P TEXT: Zest, Zgt
+   OMATH: Zest, Zgt | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>Z</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[10] P TEXT: Lest, Lgt
+   OMATH: Lest, Lgt | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>L</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[11] P TEXT: ΔZ
+   OMATH: ΔZ | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>Δ</ns0:t></ns0:r><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>Z</ns0:t></ns0:r></ns0:oMath>
+
+[12] P TEXT: ◦ 1단계 — 3차원→2차원 좌표 정합 및 측정 구역 매칭 (Pcam = R · Ptof + t) [9]: 유효 거리(0.04~4.0m) 내의 정상 센서 값만 추린 뒤, 카메라와 센서 사이의 장착 위치·각도 차이(외부 파라미터)를 반영해 센서가 잰 3차원 지점을 카메라 사진 위 픽셀 위치로 옮김. 이후 해당 측정 구역 중
+   OMATH: Pcam = R · Ptof + t | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr><ns0:t>P</ns0:t></ns0:
+
+[13] P TEXT: ◦ 2단계 — 1D ToF 단일 배율 보정 (s = Ztofdmono,  Dcal = s · Dmono) [12]: 측정 지점이 1개이므로 센서가 잰 실제 거리와 AI 추정 거리의 비율(배율)을 구해 사진 전체 AI 깊이 지도에 똑같이 곱해 크기를 맞춤(Depth Anything V2처럼 거리의 역수를 출력하는 알고리즘은
+   OMATH: s = Ztofdmono,  Dcal = s · Dmono | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr><ns0:t>s</ns0:t></ns0:r><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /><ns1:lang ns1:eastAsia="ko
+
+[14] P TEXT: ◦ 3단계 — 8×8 Zone ToF 다중 구역 보정 (Dcal = s · Dmono + t) [10~12]: 카메라 시야 안에 들어오는 약 33~36개 유효 측정 구역을 활용해 아래 3가지 기법을 조합하여 정밀 보정함.
+   OMATH: Dcal = s · Dmono + t | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /><ns1:lang ns1:eastAsia="ko-KR" /></ns1:rPr><ns0:t>D</ns0:t></ns0:
+
+[15] P TEXT: Ptof, Pcam
+   OMATH: Ptof, Pcam | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>P</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[16] P TEXT: R, t
+   OMATH: R, t | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>R</ns0:t></ns0:r><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t xml:space="preserve">, </ns0:t></ns0:r><ns
+
+[17] P TEXT: Ztof
+   OMATH: Ztof | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>Z</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[18] P TEXT: dmono
+   OMATH: dmono | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>d</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[19] P TEXT: Dmono, Dcal
+   OMATH: Dmono, Dcal | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:sSub><ns0:sSubPr><ns0:ctrlPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr></ns0:ctrlPr></ns0:sSubPr><ns0:e><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>D</ns0:t></ns0:r></ns0:e><ns0:sub><ns0:r><ns0:rP
+
+[20] P TEXT: s, t
+   OMATH: s, t | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>s</ns0:t></ns0:r><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t xml:space="preserve">, </ns0:t></ns0:r><ns
+
+[21] P TEXT: a, b
+   OMATH: a, b | XML: <ns0:oMath xmlns:ns0="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:ns1="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:r><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t>a</ns0:t></ns0:r><ns0:r><ns0:rPr><ns0:sty ns0:val="p" /></ns0:rPr><ns1:rPr><ns1:rFonts ns1:ascii="Cambria Math" ns1:hAnsi="Cambria Math" /></ns1:rPr><ns0:t xml:space="preserve">, </ns0:t></ns0:r><ns
+
+=== ALL FORMULA LINES IN v13_extracted.txt ===
+L31: FPS | Frames Per Second (초당 처리 프레임 수) — 1초당 처리 가능한 이미지 수(1,000ms ÷ 1장 처리 시간)
+L65: • 미학습 환경 평가 (Zero-shot): 추가 학습 없이 다른 데이터셋에 적용한 결과임. 예를 들어 ZoeDepth(M12-NK)는 SUN RGB-D 12.3%, iBims-1 18.6%, DIODE Indoor 33.1%를 기록했고 [3], Depth Anything V3(DA3-metric)는 NYUv2 7.0%, SUN-RGBD 10.5%, DIODE Indoor 12.8%를 기록함 [5]. UniDepthV2-Large 역시 임계 정확도(δ₁, 오차 ±25% 이내 픽셀 비율)가 SUN-RGBD 96.4%에서 HAMMER 64.5%까지 환경별로 크게 달라짐 [1].
+L69: 1. UniDepthV2 [1] | 4.68%(NYUv2 추가 학습, [1] Table III) | δ₁ 정확도: SUN-RGBD 96.4%, iBims-1 94.5%, TUM-RGBD 90.5%, HAMMER 64.5% (Large, [1] Table I, AbsRel 미기재) | 29.45%(대형 모델, 실측 K+3차원 좌표)
+L168: • 계산 원리 [9]: 영상 픽셀 좌표 (u, v)와 카메라 광축 방향 깊이 Z, 실측 내부 파라미터 K를 이용해 3차원 좌표 P = Z·K⁻¹[u, v, 1]ᵀ를 복원함. 두 지점 사이 절대거리는 L = ‖P₂ − P₁‖₂이며, 카메라 원점에서 지점까지의 직선 거리는 ‖P‖₂임.
+L170: 쉬운 해설 — 깊이 오차와 물체 크기(절대거리) 오차의 관계 / 카메라 설정값과 물체 양 끝점 위치가 정확하고, 양 끝점의 깊이 추정값이 모두 실제보다 20% 멀게 추정되었다고 가정하면(예: 실제 1.0m → 추정 1.2m), 영상에서 같은 크기로 보이는 물체는 더 멀리 있다고 계산되므로 물체 크기 역시 실제보다 20% 크게 산출됨. / 이처럼 물체 크기 오차율은 깊이 정확도와 밀접하게 연동되지만, 실제 촬영에서는 촬영 각도(양 끝점 깊이 차 ΔZ), 물체 경계 번짐(배경 깊이 혼입), 수동 치수·끝점 지정 오차가 함께 반영되므로 2차 테스트에서는 깊이 오차율과 절대거리 오차율을 각각 분리 측정함.
+L173: P₁, P₂ | 역투영 3차원 좌표 | m | 카메라를 원점으로 계산한 영상 내 두 지점의 3차원 공간 좌표(가로, 세로, 깊이)
+L175: K | 카메라 내부 파라미터 행렬 | px | 카메라 보정으로 구한 초점거리(fx, fy)와 광축 중심점(cx, cy)을 묶은 렌즈 고유 행렬
+L176: Z | 광축 방향 깊이 | m | 카메라 렌즈 정면 방향의 거리 성분(카메라 원점과의 직선 거리 ‖P‖₂와 구분)
+L177: ΔZ | 두 지점의 깊이 차이 | m | 촬영 각도 등에 따라 발생하는 물체 양 끝점 간 광축 방향 깊이 차이
+L178: L | 두 지점 간 절대거리 | m | 복원된 두 3차원 좌표(P₁, P₂) 사이의 실제 직선 길이(물체 치수)
+L323: • 카메라–센서 위치·각도 보정 (외부 파라미터): 카메라 렌즈 중심과 ToF 센서 사이의 실제 설치 위치 차이(가로 dx, 세로 dy, 앞뒤 dz, mm 단위)와 기울기 차이(상하 pitch, 좌우 yaw, 회전 roll, ° 단위)를 반영해, 센서가 잰 위치가 카메라 영상 속 어느 픽셀에 해당하는지 정확히 맞춘 뒤 보정에 활용함.
+L325: ① 위치 정합 및 영역 대응: 외부 파라미터(회전 R, 이동 t)를 이용해 센서 측정 위치를 카메라 영상 좌표로 투영하고 해당 영역의 AI 깊이 대표값과 대응시킴 [9]. 현재 구성은 1D 중심부 60%, 8×8 중심부 80% 영역의 대표값을 활용함.
+L365: A2. 가능함. 보정된 깊이 지도와 실측 카메라 내부 파라미터(K)를 이용하면 카메라에서 관측되는 객체 표면의 모든 유효 픽셀에 대해 3차원 좌표(X, Y, Z)를 계산해 개략적인 표면 형태를 생성할 수 있음. 다만 본 과제에서 실제 3D 표면 복원 정확도는 아직 정량 검증하지 않음.
+L366: • 생성 원리 [9]: 픽셀 좌표 (u, v)와 보정 깊이 Z를 역투영(P = Z·K⁻¹[u, v, 1]ᵀ)하여 카메라 좌표계 기준 3차원 점군을 생성하며, UniDepthV2·MetaDepth 등 일부 모델은 3차원 좌표를 직접 출력함.

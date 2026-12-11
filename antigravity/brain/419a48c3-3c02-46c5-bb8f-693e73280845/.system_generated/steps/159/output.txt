@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_vit_small/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_vit_small/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_vit_small/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_pts/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_pts/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_pts/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_K_pts/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_K_pts/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitb14_K_pts/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/DepthAnythingV2_dav2-metric-indoor-large/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/DepthAnythingV2_dav2-metric-indoor-large/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/DepthAnythingV2_dav2-metric-indoor-large/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_convnext_large/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_convnext_large/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/Metric3D_V2_metric3d_convnext_large/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitl14_K/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitl14_K/001. sample/depth_result.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/UniDepthV2_unidepth-v2-vitl14_K/001. sample/dist_result_target_1.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/DepthAnythingV3_da3metric-large/001. sample/dist_result_target_2.png
+/home/winrain/projects/MonoDistVision/test_result/T1_sample/DepthAnythingV3_da3metric-large/001. sample/depth_result.png

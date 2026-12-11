@@ -1,0 +1,65 @@
+Created At: 2026-12-02T12:57:27+09:00
+Completed At: 2026-12-02T12:57:28+09:00
+Command exited with code 0.
+
+Command output:
+MDV/analysis.py:58:    supports_est_k = getattr(model_cls, "SUPPORTS_EST_K", True)
+MDV/analysis.py:59:    requires_gt_k = getattr(model_cls, "REQUIRES_GT_K", False)
+MDV/analysis.py:60:    supports_est_pts = getattr(model_cls, "SUPPORTS_EST_PTS", True)
+MDV/analysis.py:611:                requires_gt_k = getattr(estimator, "REQUIRES_GT_K", False)
+MDV/base.py:39:    depth_type: str = "metric"  # 기존 호출 호환용 메타데이터. 표준 predict는 metric만 반환.
+MDV/base.py:50:    depth_type: str
+MDV/base.py:175:class BaseEstimator(ABC):
+MDV/base.py:179:    SUPPORTS_EST_K: bool = False      # 모델 자체 카메라 K 추정 지원 여부
+MDV/base.py:180:    REQUIRES_GT_K: bool = False       # 추론 또는 거리 역투영에 데이터셋 GT K 필수 여부
+MDV/base.py:181:    SUPPORTS_EST_PTS: bool = False    # 3D 포인트 클라우드(points) 직접 출력 지원 여부
+MDV/depth_anything.py:7:  표준 규격에 따라 points=None 을 반환합니다 (SUPPORTS_EST_PTS = False).
+MDV/depth_anything.py:35:    depth_type: str
+MDV/depth_anything.py:40:        return self.depth_type == "metric"
+MDV/depth_anything.py:92:class DepthAnythingEstimator(BaseEstimator):
+MDV/depth_anything.py:99:    SUPPORTS_EST_K = False
+MDV/depth_anything.py:100:    REQUIRES_GT_K = True
+MDV/depth_anything.py:101:    SUPPORTS_EST_PTS = False
+MDV/depth_anything.py:108:            "depth_type": spec.depth_type,
+MDV/depth_anything.py:137:        self.SUPPORTS_EST_K = bool(self.spec.estimates_intrinsics)
+MDV/depth_anything.py:138:        self.REQUIRES_GT_K = not bool(self.spec.estimates_intrinsics)
+MDV/depth_anything.py:139:        self.SUPPORTS_EST_PTS = False
+MDV/depth_anything.py:219:        depth_type = self.spec.depth_type
+MDV/depth_anything.py:222:        if depth_type != "metric":
+MDV/depth_anything.py:224:                depth=depth, intrinsics=k, depth_type=depth_type, points=None
+MDV/depth_anything.py:236:            depth_type=depth_type,
+MDV/depth_anything.py:240:class DepthAnythingV2Estimator(DepthAnythingEstimator):
+MDV/depth_anything.py:248:    SUPPORTS_EST_K = False
+MDV/depth_anything.py:249:    REQUIRES_GT_K = True
+MDV/depth_anything.py:250:    SUPPORTS_EST_PTS = False
+MDV/depth_anything.py:297:class DepthAnythingV3Estimator(DepthAnythingEstimator):
+MDV/depth_anything.py:306:    SUPPORTS_EST_K = True  # 모델별 세부 지원 여부는 validate_config()에서 검증
+MDV/depth_anything.py:307:    REQUIRES_GT_K = False
+MDV/depth_anything.py:308:    SUPPORTS_EST_PTS = False
+MDV/dist.py:151:    if getattr(output, "depth_type", "metric") != "metric":
+MDV/dist.py:241:    if getattr(output, "depth_type", "metric") != "metric":
+MDV/metadepth.py:31:class MetaDepthEstimator(BaseEstimator):
+MDV/metadepth.py:45:    SUPPORTS_EST_K = True
+MDV/metadepth.py:46:    REQUIRES_GT_K = False
+MDV/metadepth.py:47:    SUPPORTS_EST_PTS = True
+MDV/metadepth.py:53:            "depth_type": "metric",
+MDV/metric3d.py:9:class Metric3DEstimator(BaseEstimator):
+MDV/metric3d.py:16:    SUPPORTS_EST_K = False
+MDV/metric3d.py:17:    REQUIRES_GT_K = True
+MDV/metric3d.py:18:    SUPPORTS_EST_PTS = False
+MDV/nddepth.py:632:class NDDepthEstimator(BaseEstimator):
+MDV/nddepth.py:650:  SUPPORTS_EST_K = False
+MDV/nddepth.py:651:  REQUIRES_GT_K = True
+MDV/nddepth.py:652:  SUPPORTS_EST_PTS = False
+MDV/patchrefinerv2.py:332:class PatchRefinerV2Estimator(BaseEstimator):
+MDV/patchrefinerv2.py:335:    SUPPORTS_EST_K = False
+MDV/patchrefinerv2.py:336:    REQUIRES_GT_K = True
+MDV/patchrefinerv2.py:337:    SUPPORTS_EST_PTS = False
+MDV/unidepth.py:12:class UnidepthEstimator(BaseEstimator):
+MDV/unidepth.py:13:    SUPPORTS_EST_K = True
+MDV/unidepth.py:14:    REQUIRES_GT_K = False
+MDV/unidepth.py:15:    SUPPORTS_EST_PTS = True
+MDV/zoedepth.py:13:class ZoeDepthEstimator(BaseEstimator):
+MDV/zoedepth.py:21:  SUPPORTS_EST_K = False
+MDV/zoedepth.py:22:  REQUIRES_GT_K = True
+MDV/zoedepth.py:23:  SUPPORTS_EST_PTS = False

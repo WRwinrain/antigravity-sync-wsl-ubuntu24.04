@@ -1,0 +1,18 @@
+Created At: 2026-12-08T13:53:32+09:00
+Completed At: 2026-12-08T13:53:45+09:00
+Command exited with code 0.
+
+Command output:
+합계 59372
+-rw-r--r--  1 winrain winrain  4699036 12월  7 16:04 '(우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf'
+-rw-r--r--  1 winrain winrain  3720872 12월  7 16:14 '(필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf'
+-rw-r--r--  1 winrain winrain  5561828 12월  7 16:11 '(필수 추가)electronics-15-04083.pdf'
+-rw-r--r--  1 winrain winrain 17421836 12월  7 16:11 '(필수 추가)sensors-26-04969-v2.pdf'
+-rw-r--r--  1 winrain winrain  3954084 12월  7 16:11 '(필수 추가)symmetry-17-01700.pdf'
+drwxr-xr-x  2 winrain winrain     4096 12월  7 16:26  .
+drwxr-xr-x 13 winrain winrain     4096 12월  8 13:47  ..
+-rw-r--r--  1 winrain winrain 13720049 12월  7 16:17  AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf
+-rw-r--r--  1 winrain winrain  2420917 12월  7 16:21  A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf
+-rw-r--r--  1 winrain winrain  2326443 12월  7 16:21  Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf
+-rw-r--r--  1 winrain winrain  5637620 12월  7 16:16  Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+-rw-r--r--  1 winrain winrain  1303237 12월  7 16:20  Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf

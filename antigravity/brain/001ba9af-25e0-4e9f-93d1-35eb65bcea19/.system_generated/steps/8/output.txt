@@ -1,0 +1,16 @@
+Created At: 2026-12-01T12:00:23+09:00
+Completed At: 2026-12-01T12:00:25+09:00
+Command exited with code 0.
+
+Command output:
+./checkpoint/metadepth/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+./checkpoint/metadepth/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+./checkpoint/nddepth/kittieigen.pth
+./checkpoint/nddepth/kittiofficial.pth
+./checkpoint/nddepth/nyu.pth
+./checkpoint/patchrefinerv2/prv2E_cityscapes.pth
+./checkpoint/patchrefinerv2/prv2M_u4k.pth
+./report_chart_data/.gitkeep
+./test_dataset/.gitkeep
+./test_result/.gitkeep
+./venvs/.gitkeep

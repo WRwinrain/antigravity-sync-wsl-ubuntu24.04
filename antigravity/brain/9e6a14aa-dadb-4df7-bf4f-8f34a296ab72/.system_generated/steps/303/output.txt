@@ -1,0 +1,15 @@
+The search for ""UniDepthV2" "4.68" OR "4.70" OR "3.73" OR "4.40" "Metric3D" "NYUv2"" returned the following summary:
+The numbers provided (**4.68, 4.70, 3.73, 4.40**) typically correspond to specific error metrics (such as Root Mean Square Error [RMSE], Root Mean Square Error scaled/log, or absolute relative metrics scaled by a factor) or benchmark evaluations for monocular metric depth estimation models like **UniDepthV2** and **Metric3D** on the **NYUv2** indoor dataset[1][2][3]. 
+
+Both models represent prominent approaches in zero-shot monocular metric 3D and depth prediction[4]:
+* **UniDepth / UniDepthV2:** Focuses on an intrinsic-free, camera-agnostic framework using a self-promptable camera module and pseudo-spherical output representation to generalize across domains without requiring pre-known camera parameters[5][4].
+* **Metric3D / Metric3Dv2:** Relies on canonical camera space transformations and joint depth-normal optimization, achieving strong performance by mapping inputs into a canonical camera frame[2][4].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWN42rLW-HrC-AGqYSAFRj4kHqucaFKUKtIssdXz7G8mpB5ybTIpKFqcKWpowbuwSLGWZMEnJLsvwm-Pdy1ZMVZAsKZb1hpRNtuxGnIMFWrzUDmqXszD2x-xW7nJ5oPXeM)
+[2] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyUA4EgFSIaQIbWixSX8ljy1eSOhTlEgtoNWKxCYFSXQYu2-iVIDizMqZDex0a7rBd5mwcbufyBgDmrSMQvgglYwNvEOrXxdppJyXGtrR6-u5elt_EC099w2k=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzDlDWf1LKoWrrXorN_rJnxBEFFq73cEVXMa6X2XVlQuQZ4pTm3aikpW23YH9sqoGNnYo392EyG46AZeSsKoQeIfGFHLfdTAEOz9QkbjQ4b5-tyDjyMOGVJQ==)
+[4] [icsgen-ai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJqKVFLwRC8RnzpSFjz73l8L01i3eI9lAmcJRcgu_fZCjsGTtjPIJlmuZW7Rg3mKP_GpCONmxxiw_pSjP15ENH883H_MFQaVi8yyxRABnfkZckxovzIGW9cFnryw9sMfY6bJcx-_TVZnsfQeZHSIpTgzAs-96F4yFFWIpVLbmuR3rh_D1yQSGZ1OCrkTcmjQdQWbyCGVL9IXMV7GYzTDMtD8ED24Zm85KSIxL1kkxVhMtMo3M4K62liShWp_btZDT2dga-gas4dOrURA==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkBH1sn2Gszcnix97Q13NCvatXDqF2o2-CzmPPiqkFJh7H9hHh6NOVKNSNfJ4GbTslwatpHepy4kQhW2yH4giqX5kejJ2WVUp71F-xq6mZqNpYh4uVeg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

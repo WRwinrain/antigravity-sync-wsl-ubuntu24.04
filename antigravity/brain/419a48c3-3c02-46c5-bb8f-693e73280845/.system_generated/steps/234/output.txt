@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+['Base', 'GPS', 'GPSTAGS', 'IFD', 'IntEnum', 'Interop', 'LightSource', 'TAGS', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'annotations']
+Exif 34665
+GPSInfo 34853
+Makernote 37500
+Interop 40965
+IFD1 -1

@@ -1,0 +1,50 @@
+Created At: 2026-12-03T11:13:50+09:00
+Completed At: 2026-12-03T11:13:51+09:00
+Command exited with code 0.
+
+Command output:
+execute_all.py:163:def discover_scenarios(dataset_dir: Path) -> List[str]:
+execute_all.py:316:def resolve_scenario_selection(
+execute_all.py:318:    all_scenarios: Sequence[str],
+execute_all.py:322:    if not all_scenarios:
+execute_all.py:328:            return list(all_scenarios)
+execute_all.py:332:        return list(all_scenarios)
+execute_all.py:334:    valid_indices = list(range(1, len(all_scenarios) + 1))
+execute_all.py:337:        return [all_scenarios[i - 1] for i in chosen_indices]
+execute_all.py:339:        name_map = {sc.lower(): sc for sc in all_scenarios}
+execute_all.py:557:def prompt_scenario_selection(all_scenarios: Sequence[str]) -> List[str]:
+execute_all.py:560:    print(f" [3단계] 실행할 시나리오 선택 (총 {len(all_scenarios)}개)")
+execute_all.py:564:    for i in range(0, len(all_scenarios), 2):
+execute_all.py:565:        left_str = f"[{i + 1:>2}] {all_scenarios[i]}"
+execute_all.py:566:        if i + 1 < len(all_scenarios):
+execute_all.py:567:            right_str = f"[{i + 2:>2}] {all_scenarios[i + 1]}"
+execute_all.py:572:    print(f"  [ 0 / all / Enter] 전체 시나리오 실행 (1 ~ {len(all_scenarios)})")
+execute_all.py:582:            chosen_scenarios = resolve_scenario_selection(ans, all_scenarios, default_all=True)
+execute_all.py:583:            if len(chosen_scenarios) == len(all_scenarios):
+execute_all.py:584:                print(f"  → 선택된 시나리오: 전체 ({len(chosen_scenarios)}개 시나리오)")
+execute_all.py:585:            elif len(chosen_scenarios) <= 6:
+execute_all.py:587:                    f"  → 선택된 시나리오 ({len(chosen_scenarios)}개): "
+execute_all.py:588:                    f"{', '.join(chosen_scenarios)}"
+execute_all.py:591:                preview = ", ".join(chosen_scenarios[:5])
+execute_all.py:593:                    f"  → 선택된 시나리오 ({len(chosen_scenarios)}개): "
+execute_all.py:594:                    f"{preview} 외 {len(chosen_scenarios) - 5}개"
+execute_all.py:596:            return chosen_scenarios
+execute_all.py:730:    selected_scenarios: Sequence[str],
+execute_all.py:731:    all_scenarios_count: int,
+execute_all.py:765:    if len(selected_scenarios) < all_scenarios_count:
+execute_all.py:767:            "--worker-scenarios-json",
+execute_all.py:768:            json.dumps(list(selected_scenarios), ensure_ascii=False),
+execute_all.py:777:    selected_scenarios: Optional[List[str]],
+execute_all.py:854:    if selected_scenarios is not None:
+execute_all.py:855:        if len(selected_scenarios) == 1:
+execute_all.py:857:            target_sc_name = selected_scenarios[0]
+execute_all.py:859:            orig_get_scenario_dirs = mdv_io.get_scenario_dirs
+execute_all.py:860:            wanted_order = list(selected_scenarios)
+execute_all.py:863:            def _filtered_get_scenario_dirs(
+execute_all.py:865:                run_single_scenario: bool = False,
+execute_all.py:866:                target_scenario_name: str = "",
+execute_all.py:869:                    orig_get_scenario_dirs(
+execute_all.py:871:                        run_single_scenario=False,
+execute_all.py:872:                        target_scenario_name="",
+execute_all.py:879:            mdv_io.get_scenario_dirs = _filtered_get_scenario_dirs
+execute_all.py:880:            mdv_analysis.get_scenario_dirs = _filtered_get_scenario_dirs

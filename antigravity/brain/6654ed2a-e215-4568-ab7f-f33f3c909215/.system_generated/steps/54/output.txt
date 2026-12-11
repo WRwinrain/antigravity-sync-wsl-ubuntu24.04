@@ -1,0 +1,8 @@
+Created At: 2026-11-25T10:43:19+09:00
+Completed At: 2026-11-25T10:43:23+09:00
+Command exited with code 0.
+
+Command output:
+Total CSVs: 780, with VRAM columns: 52
+Sample: /home/winrain/projects/MonoDistVision/test_result/CamA_D2.5_mt/PatchRefinerV2_patchrefinerv2_cityscapes/result_CamA_D2.5_mt_PatchRefinerV2_patchrefinerv2_cityscapes_result.csv
+Header: image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb

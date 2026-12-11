@@ -1,0 +1,17 @@
+Created At: 2026-12-07T13:27:13+09:00
+Completed At: 2026-12-07T13:27:14+09:00
+Task: c0c7de4c-fdfc-46f8-a689-975da6a88efe/task-57
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/c0c7de4c-fdfc-46f8-a689-975da6a88efe/.system_generated/tasks/task-57.log
+Log output:
+<truncated 32 lines>
+     ] Ep [  1/500] | Reward: -3300.78 | Miss:  37.5% | Lat: 17.91ms | Jitter: 6.17ms | IdleNet:  41.7% | Eps: 0.990
+[DQN         ] Ep [ 50/500] | Reward: -2218.97 | Miss:  41.7% | Lat: 15.01ms | Jitter: 5.59ms | IdleNet:  37.3% | Eps: 0.605
+[DQN         ] Ep [100/500] | Reward: -1911.47 | Miss:  42.2% | Lat: 13.88ms | Jitter: 5.58ms | IdleNet:  35.0% | Eps: 0.366
+[DQN         ] Ep [150/500] | Reward:  -953.82 | Miss:  35.5% | Lat: 11.54ms | Jitter: 4.03ms | IdleNet:  39.0% | Eps: 0.221
+[DQN         ] Ep [200/500] | Reward:  -654.55 | Miss:  33.2% | Lat: 10.48ms | Jitter: 3.32ms | IdleNet:  39.2% | Eps: 0.134
+[DQN         ] Ep [250/500] | Reward:  -372.08 | Miss:  32.7% | Lat: 10.34ms | Jitter: 3.28ms | IdleNet:  39.0% | Eps: 0.081
+[DQN         ] Ep [300/500] | Reward:  -354.10 | Miss:  34.5% | Lat: 10.29ms | Jitter: 3.21ms | IdleNet:  38.2% | Eps: 0.050
+[DQN         ] Ep [350/500] | Reward:  -475.70 | Miss:  33.7% | Lat: 10.16ms | Jitter: 3.08ms | IdleNet:  41.1% | Eps: 0.050
+
+Last progress: 4s ago

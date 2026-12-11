@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+Metric3D_V2_metric3d_convnext_large           -> alg=Metric3D_V2 (convnext_large) | track=Track A (Track A (Calibrated K + Depth))
+Metric3D_V2_metric3d_vit_giant2               -> alg=Metric3D_V2 (vit_giant2)     | track=Track A (Track A (Calibrated K + Depth))
+Metric3D_V2_metric3d_vit_large                -> alg=Metric3D_V2 (vit_large)      | track=Track A (Track A (Calibrated K + Depth))
+Metric3D_V2_metric3d_vit_small                -> alg=Metric3D_V2 (vit_small)      | track=Track A (Track A (Calibrated K + Depth))
+UniDepthV2_unidepth-v2-vitb14                 -> alg=UniDepthV2 (vitb14)          | track=Track A (Track A (Calibrated K + Depth))
+UniDepthV2_unidepth-v2-vitb14_K               -> alg=UniDepthV2 (vitb14)          | track=Track B (Track B (Estimated K + Depth))
+UniDepthV2_unidepth-v2-vitb14_K_pts           -> alg=UniDepthV2 (vitb14)          | track=Track D (Track D (Estimated K + 3D Pts))
+UniDepthV2_unidepth-v2-vitb14_pts             -> alg=UniDepthV2 (vitb14)          | track=Track C (Track C (Calibrated K + 3D Pts))
+UniDepthV2_unidepth-v2-vitl14                 -> alg=UniDepthV2 (vitl14)          | track=Track A (Track A (Calibrated K + Depth))
+UniDepthV2_unidepth-v2-vitl14_K               -> alg=UniDepthV2 (vitl14)          | track=Track B (Track B (Estimated K + Depth))
+UniDepthV2_unidepth-v2-vitl14_K_pts           -> alg=UniDepthV2 (vitl14)          | track=Track D (Track D (Estimated K + 3D Pts))
+UniDepthV2_unidepth-v2-vitl14_pts             -> alg=UniDepthV2 (vitl14)          | track=Track C (Track C (Calibrated K + 3D Pts))
+UniDepthV2_unidepth-v2-vits14                 -> alg=UniDepthV2 (vits14)          | track=Track A (Track A (Calibrated K + Depth))
+UniDepthV2_unidepth-v2-vits14_K               -> alg=UniDepthV2 (vits14)          | track=Track B (Track B (Estimated K + Depth))
+UniDepthV2_unidepth-v2-vits14_K_pts           -> alg=UniDepthV2 (vits14)          | track=Track D (Track D (Estimated K + 3D Pts))
+UniDepthV2_unidepth-v2-vits14_pts             -> alg=UniDepthV2 (vits14)          | track=Track C (Track C (Calibrated K + 3D Pts))
+ZeoDepth_ZoeD_N                               -> alg=ZeoDepth (ZoeD_N)            | track=Track A (Track A (Calibrated K + Depth))
+ZeoDepth_ZoeD_NK                              -> alg=ZeoDepth (ZoeD_NK)           | track=Track A (Track A (Calibrated K + Depth))
+ZeoDepth_ZoeD_K                               -> alg=ZeoDepth (ZoeD_K)            | track=Track A (Track A (Calibrated K + Depth))
+NDDepth_NDDepth_K                             -> alg=NDDepth (K)                  | track=Track A (Track A (Calibrated K + Depth))
+DepthAnythingV3_da3nested-giant-large_K       -> alg=DepthAnythingV3 (da3nested-giant-large) | track=Track B (Track B (Estimated K + Depth))
+MetaDepth_hyden_mogev2_metric_point_K_pts     -> alg=MetaDepth (mogev2_metric_point) | track=Track D (Track D (Estimated K + 3D Pts))
+Angle mapping entries: 320 Dataset meas entries: 2152 Dataset K entries: 320

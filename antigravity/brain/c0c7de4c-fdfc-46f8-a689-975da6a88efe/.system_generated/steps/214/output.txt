@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+=== 1. MULTI-SEED VALIDATION (default, 500 eps) ===
+seed= 100 | Vanilla D3QN | rew=  -8.45+-94.31 | miss=30.39% T1=0.00% T2=56.99% | lat= 9.31 p99=18.55 jit=2.37 | comp=63.48% devE=0.1366 eee=49.16%
+seed= 100 | GCL-D3QN     | rew= 841.11+-31.69 | miss= 7.92% T1=0.00% T2=14.84% | lat= 7.72 p99=15.35 jit=1.14 | comp=97.47% devE=0.0878 eee=84.45%
+seed=2024 | Vanilla D3QN | rew= 187.93+-81.73 | miss=26.93% T1=0.00% T2=50.49% | lat= 8.96 p99=17.27 jit=1.89 | comp=69.91% devE=0.1365 eee=44.81%
+seed=2024 | GCL-D3QN     | rew= 841.48+-31.93 | miss= 7.96% T1=0.00% T2=14.92% | lat= 7.71 p99=15.30 jit=1.13 | comp=97.48% devE=0.0870 eee=84.40%
+
+=== 2. LAMBDA_Q SENSITIVITY (default, seed=42, 500 eps) ===
+lam_q=0.5 | GCL-D3QN     | rew= 823.28+-35.96 | miss= 7.69% T1=0.00% T2=14.42% | lat= 8.15 p99=18.09 jit=1.42 | comp=97.70% devE=0.0895 eee=84.43%
+lam_q=3.0 | GCL-D3QN     | rew= 838.16+-32.32 | miss= 8.26% T1=0.00% T2=15.48% | lat= 7.71 p99=15.30 jit=1.13 | comp=97.31% devE=0.0851 eee=84.43%

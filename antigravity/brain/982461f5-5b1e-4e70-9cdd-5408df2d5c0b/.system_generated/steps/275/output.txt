@@ -1,0 +1,38 @@
+Created At: 2026-11-26T11:18:07+09:00
+Completed At: 2026-11-26T11:18:10+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/excute_all.py:29:        "env_aliases": ["unidepth", "unidepthv2", "1_unidepth", "1.unidepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:51:        "env_aliases": ["metric3d", "metric3dv2", "metric3d_v2", "2_metric3d", "2.metric3d"],
+/home/winrain/projects/MonoDistVision/excute_all.py:63:        "env_aliases": ["zoedepth", "zoe", "3.zoedepth", "3_zoedepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:74:        "env_aliases": [
+/home/winrain/projects/MonoDistVision/excute_all.py:102:        "env_aliases": ["nddepth", "nd_depth", "5_nddepth", "5.nddepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:113:        "env_aliases": [
+/home/winrain/projects/MonoDistVision/excute_all.py:130:        "env_aliases": [
+/home/winrain/projects/MonoDistVision/excute_all.py:251:                    aliased_env = DetectedEnv(
+/home/winrain/projects/MonoDistVision/excute_all.py:258:                    venv_map.setdefault(child.name.lower(), aliased_env)
+/home/winrain/projects/MonoDistVision/excute_all.py:358:    aliases = [primary_env] + [str(a) for a in task.get("env_aliases", [])]
+/home/winrain/projects/MonoDistVision/excute_all.py:361:    aliases.append(f"{task_id}_{primary_env}")
+/home/winrain/projects/MonoDistVision/excute_all.py:362:    aliases.append(f"{task_id}.{primary_env}")
+/home/winrain/projects/MonoDistVision/excute_all.py:365:    for cand in aliases:
+/home/winrain/projects/MonoDistVision/excute_all.py:371:    for cand in aliases:
+/home/winrain/projects/MonoDistVision/excute_all.py:377:    for cand in aliases:
+/home/winrain/projects/MonoDistVision/excute_all.py:383:    for cand in aliases:
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:42:for _np_alias, _py_type in (
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52:    if not hasattr(np, _np_alias):
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:53:        setattr(np, _np_alias, _py_type)
+/home/winrain/projects/MonoDistVision/module_guide.md:182:  - `cls.get_available_models(include_aliases=False)`: 인스턴스 생성 전 지원 모델명 목록 조회
+/home/winrain/projects/MonoDistVision/module_guide.md:183:  - `self._resolve_model_config(model_name=None)`: `MODEL_CONFIGS`에서 `name` 또는 `aliases` 매칭 및 미지원 시 지원 목록 포함 `ValueError` 발생
+/home/winrain/projects/MonoDistVision/version.md:44:  - 기존 `zeodepth`로 잘못 표기되어 있던 스크립트·설정 및 코드 내 명칭을 `zoedepth`로 수정 (`3.main_zoedepth.py`, `excute_all.py`, `export_chart_datasets.py` 등)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:33:    est_pts = cfg.get("est_pts", cfg.get("ets_pts", False))
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:532:            est_pts = cfg.get("est_pts", cfg.get("ets_pts", False))
+/home/winrain/projects/MonoDistVision/MDV/base.py:191:    def get_available_models(cls, include_aliases: bool = False) -> List[str]:
+/home/winrain/projects/MonoDistVision/MDV/base.py:196:            if include_aliases:
+/home/winrain/projects/MonoDistVision/MDV/base.py:197:                names.extend(cfg.get("aliases", ()))
+/home/winrain/projects/MonoDistVision/MDV/base.py:201:        """model_configs에서 model_name(또는 aliases)에 해당하는 설정 딕셔너리를 찾아 반환합니다."""
+/home/winrain/projects/MonoDistVision/MDV/base.py:205:            if target == cfg["name"] or target in cfg.get("aliases", ()):
+/home/winrain/projects/MonoDistVision/MDV/base.py:210:            valid_names.extend(cfg.get("aliases", ()))
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:660:          "aliases": ("NDDepth_N",),  # 실내(NYUv2)
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:671:          "aliases": ("NDDepth_K",),  # 실외(KITTI Eigen split)
+/home/winrain/projects/MonoDistVision/MDV/nddepth.py:682:          "aliases": ("NDDepth_KO",),  # 실외(KITTI Official benchmark)

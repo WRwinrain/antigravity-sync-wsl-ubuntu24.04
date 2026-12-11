@@ -1,0 +1,425 @@
+Created At: 2026-12-03T17:58:36+09:00
+Completed At: 2026-12-03T17:58:38+09:00
+Command exited with code 0.
+
+Command output:
+diff --git a/MDV/__init__.py b/MDV/__init__.py
+index 7dbd075..8d80bfe 100644
+--- a/MDV/__init__.py
++++ b/MDV/__init__.py
+@@ -22,7 +22,7 @@ if TYPE_CHECKING:
+         run_benchmark,
+         validate_model_config,
+     )
+-    from .base import (
++    from .estimators.base import (
+         CHECKPOINT_DIR,
+         DEPTH_ALGO_DIR,
+         PROJECT_ROOT,
+@@ -53,6 +53,8 @@ if TYPE_CHECKING:
+     )
+     from .io import (
+         extract_k_from_meta,
++        extract_sensor_from_meta,
++        extract_shooting_angle_from_meta,
+         get_image_folders,
+         get_scenario_dirs,
+         load_image_and_meta,
+@@ -81,16 +83,16 @@ if TYPE_CHECKING:
+ # 불필요하게 torch/matplotlib 등이 즉시 로드되지 않도록 합니다.
+ _LAZY_EXPORTS: Dict[str, Tuple[str, str]] = {
+     # base
+-    "PROJECT_ROOT": (".base", "PROJECT_ROOT"),
+-    "DEPTH_ALGO_DIR": (".base", "DEPTH_ALGO_DIR"),
+-    "CHECKPOINT_DIR": (".base", "CHECKPOINT_DIR"),
+-    "get_algo_dir": (".base", "get_algo_dir"),
+-    "get_checkpoint_dir": (".base", "get_checkpoint_dir"),
+-    "AlgorithmOutput": (".base", "AlgorithmOutput"),
+-    "BaseEstimator": (".base", "BaseEstimator"),
+-    "clear_vram_cache": (".base", "clear_vram_cache"),
+-    "is_cuda_oom_error": (".base", "is_cuda_oom_error"),
+-    "select_device": (".base", "select_device"),
++    "PROJECT_ROOT": (".estimators.base", "PROJECT_ROOT"),
++    "DEPTH_ALGO_DIR": (".estimators.base", "DEPTH_ALGO_DIR"),
++    "CHECKPOINT_DIR": (".estimators.base", "CHECKPOINT_DIR"),
++    "get_algo_dir": (".estimators.base", "get_algo_dir"),
++    "get_checkpoint_dir": (".estimators.base", "get_checkpoint_dir"),
++    "AlgorithmOutput": (".estimators.base", "AlgorithmOutput"),
++    "BaseEstimator": (".estimators.base", "BaseEstimator"),
++    "clear_vram_cache": (".estimators.base", "clear_vram_cache"),
++    "is_cuda_oom_error": (".estimators.base", "is_cuda_oom_error"),
++    "select_device": (".estimators.base", "select_device"),
+     # util
+     "extract_camera_intrinsics": (".util", "extract_camera_intrinsics"),
+     "validate_intrinsics_matrix": (".util", "validate_intrinsics_matrix"),
+@@ -111,6 +113,8 @@ _LAZY_EXPORTS: Dict[str, Tuple[str, str]] = {
+     "get_image_folders": (".io", "get_image_folders"),
+     "load_scenario_meta": (".io", "load_scenario_meta"),
+     "extract_k_from_meta": (".io", "extract_k_from_meta"),
++    "extract_sensor_from_meta": (".io", "extract_sensor_from_meta"),
++    "extract_shooting_angle_from_meta": (".io", "extract_shooting_angle_from_meta"),
+     "load_image_and_meta": (".io", "load_image_and_meta"),
+     "save_estimated_intrinsics": (".io", "save_estimated_intrinsics"),
+     "save_results_csv": (".io", "save_results_csv"),
+diff --git a/MDV/dist.py b/MDV/dist.py
+index 8595fb3..2a83e2d 100644
+--- a/MDV/dist.py
++++ b/MDV/dist.py
+@@ -1,7 +1,7 @@
+ import numpy as np
+ from typing import Dict, Any, Optional, Tuple
+ 
+-from MDV.base import AlgorithmOutput
++from MDV.estimators.base import AlgorithmOutput
+ 
+ 
+ def extract_robust_value(
+@@ -9,10 +9,12 @@ def extract_robust_value(
+     pt: Tuple[int, int],
+     kernel_size: int = 3,
+     depth_thresh: float = 0.20,
++    depth_extract_mode: str = "median",
++    fg_percentile: float = 20.0,
+ ) -> np.ndarray:
+     """
+     물체 외곽 경계의 깊이 불연속성(Edge Bleeding) 노이즈 및 마스킹(NaN) 픽셀을 완화하기 위해
+-    국소 패치 영역 내에서 기준 깊이 편차 이내의 유효 픽셀 중앙값(Median)을 추출합니다.
++    국소 패치 영역 내에서 유효 픽셀 깊이를 추출합니다.
+ 
+     중심 픽셀이 NaN(또는 Z <= 0)으로 마스킹되어 있더라도, 커널 윈도우 내에 유효한 픽셀이
+     존재하면 중심에서 가장 가까운 유효 픽셀을 기준 깊이로 삼아 대체(Fallback) 추출을 수행합니다.
+@@ -23,6 +25,10 @@ def extract_robust_value(
+         pt (Tuple[int, int]): 대상 픽셀 좌표 (x, y).
+         kernel_size (int, optional): 국소 필터링 윈도우 크기 (홀수). 기본값은 3.
+         depth_thresh (float, optional): 중심 깊이 대비 배경 이상치로 분리할 허용 비율 (0.20 = 20%). 기본값은 0.20.
++        depth_extract_mode (str, optional): 패치 내 깊이 집계 방식.
++            - "median" (기본값): 중심 깊이 기준 ±depth_thresh 이내 유효 픽셀의 중앙값
++            - "foreground": 모서리 배경 번짐(Edge Bleeding) 완화를 위해 패치 내 하위 fg_percentile(가까운 전경) 선택
++        fg_percentile (float, optional): depth_extract_mode="foreground"일 때 사용할 하위 백분위수 (0~100). 기본값은 20.0.
+ 
+     Returns:
+         np.ndarray | float:
+@@ -32,6 +38,10 @@ def extract_robust_value(
+     Raises:
+         ValueError: data_map의 형태가 (3, H, W) 또는 (H, W)가 아닐 경우 발생.
+     """
++    mode = str(depth_extract_mode).strip().lower()
++    if mode not in ("median", "foreground"):
++        raise ValueError(f"depth_extract_mode는 'median' 또는 'foreground'여야 합니다: {depth_extract_mode}")
++
+     x, y = int(round(pt[0])), int(round(pt[1]))
+ 
+     # Case 1: 3D 포인트 클라우드 (3, H, W)
+@@ -52,6 +62,16 @@ def extract_robust_value(
+         if not np.any(finite_mask):
+             return data_map[:, y, x].astype(np.float32)
+ 
++        if mode == "foreground":
++            z_valid = z_patch[finite_mask]
++            z_cut = float(np.percentile(z_valid, fg_percentile))
++            fg_mask = finite_mask & (z_patch <= z_cut + 1e-6)
++            if np.any(fg_mask):
++                x_val = float(np.median(patch[0][fg_mask]))
++                y_val = float(np.median(patch[1][fg_mask]))
++                z_val = float(np.median(patch[2][fg_mask]))
++                return np.array([x_val, y_val, z_val], dtype=np.float32)
++
+         center_pt = data_map[:, y, x]
+         center_z = float(center_pt[2])
+ 
+@@ -90,6 +110,9 @@ def extract_robust_value(
+         if not np.any(finite_mask):
+             return float(data_map[y, x])
+ 
++        if mode == "foreground":
++            return float(np.percentile(patch[finite_mask], fg_percentile))
++
+         center_z = float(data_map[y, x])
+ 
+         # 중심 픽셀이 NaN이거나 유효하지 않으면 패치 내에서 중심과 가장 가까운 유효 픽셀을 기준으로 선택
+@@ -123,6 +146,8 @@ def cal_dist_pts(
+     use_edge_filter: bool = True,
+     kernel_size: int = 3,
+     scale_factor: float = 1.0,
++    depth_extract_mode: str = "median",
++    fg_percentile: float = 20.0,
+ ) -> Dict[str, Any]:
+     """
+     AlgorithmOutput의 3D points 데이터를 기반으로 두 픽셀 좌표 사이의 물리적 절대 거리를 계산합니다.
+@@ -176,8 +201,20 @@ def cal_dist_pts(
+ 
+     # 1. 3D 좌표 추출 (보정 사용 여부 분기)
+     if use_edge_filter:
+-        p1_3d = extract_robust_value(pts, (x1, y1), kernel_size=kernel_size)
+-        p2_3d = extract_robust_value(pts, (x2, y2), kernel_size=kernel_size)
++        p1_3d = extract_robust_value(
++            pts,
++            (x1, y1),
++            kernel_size=kernel_size,
++            depth_extract_mode=depth_extract_mode,
++            fg_percentile=fg_percentile,
++        )
++        p2_3d = extract_robust_value(
++            pts,
++            (x2, y2),
++            kernel_size=kernel_size,
++            depth_extract_mode=depth_extract_mode,
++            fg_percentile=fg_percentile,
++        )
+     else:
+         p1_3d = pts[:, y1, x1].astype(np.float32)
+         p2_3d = pts[:, y2, x2].astype(np.float32)
+@@ -210,6 +247,8 @@ def cal_dist_depth(
+     use_edge_filter: bool = True,
+     kernel_size: int = 3,
+     scale_factor: float = 1.0,
++    depth_extract_mode: str = "median",
++    fg_percentile: float = 20.0,
+ ) -> Dict[str, Any]:
+     """
+     AlgorithmOutput의 2D depth 맵과 카메라 파라미터(K)를 바탕으로
+@@ -270,8 +309,20 @@ def cal_dist_depth(
+ 
+     # 1. 깊이(Z) 값 추출 (보정 사용 여부 분기)
+     if use_edge_filter:
+-        z1 = extract_robust_value(depth_map, (x1, y1), kernel_size=kernel_size)
+-        z2 = extract_robust_value(depth_map, (x2, y2), kernel_size=kernel_size)
++        z1 = extract_robust_value(
++            depth_map,
++            (x1, y1),
++            kernel_size=kernel_size,
++            depth_extract_mode=depth_extract_mode,
++            fg_percentile=fg_percentile,
++        )
++        z2 = extract_robust_value(
++            depth_map,
++            (x2, y2),
++            kernel_size=kernel_size,
++            depth_extract_mode=depth_extract_mode,
++            fg_percentile=fg_percentile,
++        )
+     else:
+         z1 = float(depth_map[y1, x1])
+         z2 = float(depth_map[y2, x2])
+diff --git a/MDV/io.py b/MDV/io.py
+index 47a5e42..554bcd4 100644
+--- a/MDV/io.py
++++ b/MDV/io.py
+@@ -7,6 +7,10 @@ import numpy as np
+ from PIL import Image, ImageOps
+ 
+ 
++RESERVED_SCENARIO_SUBDIRS = frozenset({"calibration", "sensor_calibration"})
++VALID_IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".bmp", ".webp")
++
++
+ def get_scenario_dirs(
+     dataset_dir: str,
+     run_single_scenario: bool = False,
+@@ -44,7 +48,8 @@ def get_image_folders(scenario_path: str) -> List[str]:
+     return sorted([
+         d
+         for d in os.listdir(scenario_path)
+-        if os.path.isdir(os.path.join(scenario_path, d)) and d != "calibration"
++        if os.path.isdir(os.path.join(scenario_path, d))
++        and d not in RESERVED_SCENARIO_SUBDIRS
+     ])
+ 
+ 
+@@ -90,6 +95,131 @@ def extract_k_from_meta(
+     return None
+ 
+ 
++def extract_sensor_from_meta(
++    img_meta: Dict[str, Any],
++    scenario_meta: Optional[Dict[str, Any]] = None,
++) -> Dict[str, Any]:
++    """이미지 및 시나리오 메타데이터에서 센서 내부/외부 파라미터와 측정 데이터를 추출합니다.
++
++    우선순위 (extract_k_from_meta와 동일 패턴):
++    1) 이미지 개별 sensor_intrinsics / sensor_extrinsics 우선
++    2) (Fallback) 시나리오 공통 sensor_calibration.intrinsics / extrinsics
++    """
++    sc_sensor = (scenario_meta or {}).get("sensor_calibration") or {}
++    img_intr = img_meta.get("sensor_intrinsics")
++    img_extr = img_meta.get("sensor_extrinsics")
++
++    intrinsics = img_intr if img_intr is not None else sc_sensor.get("intrinsics")
++    extrinsics = img_extr if img_extr is not None else sc_sensor.get("extrinsics")
++    sensor_data = img_meta.get("sensor_data")
++
++    return {
++        "enabled": bool(
++            (scenario_meta or {}).get("use_sensor_calibration", False)
++            or intrinsics is not None
++            or sensor_data is not None
++        ),
++        "sensor_id": sc_sensor.get("sensor_id"),
++        "sensor_type": (sensor_data or {}).get("sensor_type") or sc_sensor.get("sensor_type"),
++        "intrinsics": intrinsics,
++        "extrinsics": extrinsics,
++        "sensor_data": sensor_data,
++    }
++
++
++def extract_all_sensors_from_meta(
++    img_meta: Dict[str, Any],
++    scenario_meta: Optional[Dict[str, Any]] = None,
++) -> List[Dict[str, Any]]:
++    """이미지 및 시나리오 메타데이터에서 사용 가능한 모든 센서 정보를 리스트로 추출합니다.
++
++    v3.0 다중 센서 구조(`img_meta["sensors"]` 딕셔너리)와
++    기존 v2.0 단일 센서 구조(`sensor_data` + `sensor_calibration`)를 모두 호환합니다.
++    """
++    bundles: List[Dict[str, Any]] = []
++
++    # 1) v3.0 다중 센서 구조 우선 확인
++    img_sensors = img_meta.get("sensors")
++    sc_sensors = (scenario_meta or {}).get("sensors") or {}
++    if isinstance(img_sensors, dict) and img_sensors:
++        for sensor_id, entry in img_sensors.items():
++            if not isinstance(entry, dict):
++                continue
++            sc_entry = sc_sensors.get(sensor_id) if isinstance(sc_sensors, dict) else {}
++            sc_entry = sc_entry if isinstance(sc_entry, dict) else {}
++            intrinsics = entry.get("intrinsics") if entry.get("intrinsics") is not None else sc_entry.get("intrinsics")
++            extrinsics = entry.get("extrinsics") if entry.get("extrinsics") is not None else sc_entry.get("extrinsics")
++            sensor_data = entry.get("sensor_data")
++            sensor_type = (
++                entry.get("sensor_type")
++                or (sensor_data or {}).get("sensor_type")
++                or sc_entry.get("sensor_type")
++            )
++            if sensor_data is None:
++                continue
++            bundles.append({
++                "enabled": True,
++                "sensor_id": str(sensor_id),
++                "sensor_type": sensor_type,
++                "intrinsics": intrinsics,
++                "extrinsics": extrinsics,
++                "sensor_data": sensor_data,
++            })
++        if bundles:
++            return bundles
++
++    # 2) v2.0 단일 센서 구조 폴백
++    single = extract_sensor_from_meta(img_meta, scenario_meta)
++    if single.get("enabled") and single.get("sensor_data") is not None:
++        s_type = single.get("sensor_type") or "unknown_sensor"
++        s_id = single.get("sensor_id") or s_type
++        single["sensor_id"] = str(s_id)
++        single["sensor_type"] = str(s_type)
++        bundles.append(single)
++
++    return bundles
++
++
++def format_shooting_angle_tag(
++    angle_info: Optional[Dict[str, Optional[float]]],
++) -> str:
++    """촬영 각도 딕셔너리를 분석용 그룹 라벨 문자열(예: 'P0_Y15_R0')로 변환합니다."""
++    if not angle_info:
++        return "unknown"
++
++    def _fmt(val: Optional[float]) -> str:
++        if val is None:
++            return "NA"
++        v = float(val)
++        return f"{int(round(v))}" if abs(v - round(v)) < 1e-3 else f"{v:.1f}"
++
++    p = angle_info.get("pitch_deg")
++    y = angle_info.get("yaw_deg")
++    r = angle_info.get("roll_deg")
++    if p is None and y is None and r is None:
++        return "unknown"
++    return f"P{_fmt(p)}_Y{_fmt(y)}_R{_fmt(r)}"
++
++
++def extract_shooting_angle_from_meta(
++    img_meta: Dict[str, Any],
++) -> Optional[Dict[str, Optional[float]]]:
++    """이미지 메타데이터에서 촬영 각도(pitch_deg, yaw_deg, roll_deg)를 추출합니다."""
++    raw = img_meta.get("shooting_angle")
++    if not isinstance(raw, dict):
++        return None
++    pitch = raw.get("pitch_deg")
++    yaw = raw.get("yaw_deg")
++    roll = raw.get("roll_deg")
++    if pitch is None and yaw is None and roll is None:
++        return None
++    return {
++        "pitch_deg": float(pitch) if pitch is not None else None,
++        "yaw_deg": float(yaw) if yaw is not None else None,
++        "roll_deg": float(roll) if roll is not None else None,
++    }
++
++
+ def load_image_and_meta(
+     image_folder_path: str,
+     scenario_meta: Optional[Dict[str, Any]] = None,
+@@ -150,7 +280,7 @@ def save_depth_npy(
+       - relative_inverse_depth -> depth_rel_inv.npy
+       - canonical_depth        -> depth_rel_canon.npy
+     """
+-    from .base import get_depth_npy_filename
++    from .estimators.base import get_depth_npy_filename
+ 
+     arr = np.asarray(depth, dtype=np.float32)
+     if arr.ndim == 3 and arr.shape[0] == 1:
+@@ -178,7 +308,7 @@ def load_depth_npy(
+     Returns:
+         Tuple[depth_float32_hw, inferred_depth_type, resolved_npy_path]
+     """
+-    from .base import (
++    from .estimators.base import (
+         DEPTH_TYPE_TO_FILENAME,
+         VALID_DEPTH_TYPES,
+         get_depth_npy_filename,
+@@ -219,7 +349,7 @@ def load_depth_npy(
+ 
+ 
+ def save_results_csv(csv_path: str, results_history: List[Dict[str, Any]]) -> None:
+-    """측정된 상세 오차 결과, 지점별 깊이(Z) 값, 추론 소요 시간 및 VRAM 사용량을 CSV 파일로 저장합니다."""
++    """측정된 상세 오차 결과, 촬영 각도, 센서/보정 조건, 추론 소요 시간 및 VRAM 사용량을 CSV 파일로 저장합니다."""
+     fieldnames = [
+         "image_name",
+         "measurement_id",
+@@ -235,6 +365,19 @@ def save_results_csv(csv_path: str, results_history: List[Dict[str, Any]]) -> No
+         "model_vram_mb",
+         "peak_vram_allocated_mb",
+         "peak_vram_reserved_mb",
++        "shooting_pitch_deg",
++        "shooting_yaw_deg",
++        "shooting_roll_deg",
++        "shooting_angle_tag",
++        "depth_mode",
++        "sensor_id",
++        "sensor_type",
++        "calibrator_id",
++        "depth_extract_mode",
++        "calib_scale_s",
++        "calib_shift_t",
++        "calib_inliers",
++        "calib_tof_rmse_m",
+     ]
+ 
+     os.makedirs(os.path.dirname(csv_path), exist_ok=True)
+@@ -375,6 +518,17 @@ def save_summary_txt(
+                 f"- 실제 GPU 점유 VRAM (Reserved) : 평균 {mean_res:.2f} MB /"
+                 f" 최대 {max_res:.2f} MB ({max_res / 1024.0:.2f} GB)\n"
+             )
++        angle_stats_map = (analysis_summary or {}).get("angle_stats", {})
++        if angle_stats_map:
++            f.write("=" * 70 + "\n")
++            f.write("[3] 촬영 각도별(Shooting-Angle-wise) 오차 통계\n")
++            f.write("-" * 70 + "\n")
++            for angle_tag, a_stats in angle_stats_map.items():
++                f.write(
++                    f"▶ Angle [{angle_tag}] (샘플 {a_stats['count']}건): "
++                    f"평균 오차 {a_stats['mean_error_m']:.4f} m ({a_stats['mean_error_rate']:.2f}%) | "
++                    f"최대 오차 {a_stats['max_item']['error_m']:.4f} m ({a_stats['max_item']['error_rate_pct']:.2f}%)\n"
++                )
+         f.write("=" * 70 + "\n")
+ 
+ 

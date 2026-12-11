@@ -1,0 +1,16 @@
+The search for ""UniDepthV2" "6.8" "7.8" "22.1" OR "0.068" "0.078" "0.221"" returned the following summary:
+The numbers **6.8**, **7.8**, and **22.1** (or their decimal equivalents **0.068**, **0.078**, **0.221**) correspond to evaluation metrics or percentage performance changes typically found in performance tables or benchmarks for **UniDepthV2** (*Universal Monocular Metric Depth Estimation Made Simpler*)[1][2]. 
+
+Depending on the specific table context from the paper and its related downstream integrations (such as *SpatialTrackerV2*[2] or zero-shot outdoor/indoor evaluations[3]):
+
+1. **Error Metrics / Percentages:** In monocular metric depth estimation and 3D tracking evaluations, numbers in these ranges frequently represent error rates or performance deltas (e.g., Absolute Relative Error ($\text{AbsRel}$) percentages or relative error reductions like a **22.1%** reduction in depth error)[2].
+2. **Benchmark Tables:** In zero-shot cross-dataset evaluations or ablation studies for UniDepthV2 variants (Small, Base, Large), metrics like $\delta_1$ accuracy, RMSE, or specific error thresholds populate these rows and columns alongside backbones like ViT-L/14[4][5].
+
+Sources:
+[1] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9LD6dacQ7usg03YEj8EAy-BiXOmgdIJx26ToQQZub-CRjToEuQuV3q-jpZIHGZZmFWwmanNAcY9da3II9ynhsgWUusMRKsx6gnQ3kUTHoBh2_B53_ZgUhc7X2Bg8=)
+[2] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyfFxaXB0VpdtAGjUFm-9mzoM_hkkucI0EnhV1HosYclojNa7UPMlCzVmY5zUamr1L9ePA3T4fp28LCwBmi8OG8yGlwfIUoF1ozkB74UMvQhC-zCkozqQvuNvOxwV4c26HufPPNhWPpEk0j0mduvYTG5oEzr6cOM9M1guNhgg6UfVmxiitKykHP56ihTOLqF6qs3sfEx0U0GYg1skKd5BarhgaES7GvF8z0ZgIlyY_wz15nmbylTR0PduV7dkGPpbxGLPBDS-KuAXfLTLDrg==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMJLm9Ghs6ZtuXL-4lA4Sfql4kIQte7IG_NG5s3pzXjqD6DG_PCK2EGndka5xTRdrAPKrR2-yNwq5iKZxJ0C-xIEQYt1VIgDzZ6thCUWEvvucIHAkO5lvm)
+[4] [ethz.ch](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk9ily-a56jKU5aBcGfKPt2wS0z0QUG4hsxGMMArRAjS8Of5ZYMNuui_loQVmres60XkH5u7cPIH61hGBXkqWv-Wu1umWu046M6AI1yxbSsXP23RLQujO7_F8lzqwtKeGojD7CESS-WfCwYUj4aDkRArlfkOi358gJDvNFbCbF9zwttNAwTbYw8ksJvxTjhksi_BmFXpUygzSh5RTRp5Qnk9dOfM48zHTDDMXY8r4cvCKpQwTEs3BbsiHdrLOCIdQT7FzY798jscSQx5Ya9-PJUb9ksNGj_WWehcnHWvmQbE9oypfUd4NUnmI8RNZUxcCtwno=)
+[5] [openbayes.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXAkQxY-EwtK96GsgEz4CuI_-X8pHJTziDwZ9tRY1xL1ruqHxFDDF9OkCEvyWMgvHDngtMFOjHmGBsXdLSqo1fphhQarno2GTP5uUYo31RZLpQbaFhIjyKRj9vhvrOTfOFBdU=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+[Start] 총 2개 샘플 처리 시작 (dry_run=True)
+[Done] 01_1DToF_sample/001. Image_20260828160535698 | raw=17.90% | calib_abs(abs_scale)=9.13% | calib_rel(rel_scale)=9.07%
+[Done] 02_8x8ToF_sample/001. Image_20261202192350860 | raw=20.64% | calib_abs(abs_scale)=12.08% | calib_rel(rel_scale)=12.00%
+
+[Summary] 폴더별 요약 리포트 및 통합 리포트 저장 완료 -> /tmp/da3_v2_verify/out/summary_report.txt
+
+=== GENERATED TREE ===
+  01_raw_absolute/01_1DToF_sample/001. Image_20260828160535698/01_distance_result.png
+  01_raw_absolute/01_1DToF_sample/001. Image_20260828160535698/02_depth_map.png
+  01_raw_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt
+  01_raw_absolute/02_8x8ToF_sample/001. Image_20261202192350860/01_distance_result.png
+  01_raw_absolute/02_8x8ToF_sample/001. Image_20261202192350860/02_depth_map.png
+  01_raw_absolute/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt
+  01_raw_absolute/summary_report.txt
+  02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/01_distance_result.png
+  02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/02_tof_overlay.png
+  02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/03_depth_map.png
+  02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/04_calibration_fit.png
+  02_calibrated_from_absolute/01_1DToF_sample/001. Image_20260828160535698/result_report.txt
+  02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/01_distance_result.png
+  02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/02_tof_overlay.png
+  02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/03_depth_map.png
+  02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/04_calibration_fit.png
+  02_calibrated_from_absolute/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt
+  02_calibrated_from_absolute/summary_report.txt
+  03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/01_distance_result.png
+  03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/02_tof_overlay.png
+  03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/03_depth_map.png
+  03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/04_calibration_fit.png
+  03_calibrated_from_relative/01_1DToF_sample/001. Image_20260828160535698/result_report.txt
+  03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/01_distance_result.png
+  03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/02_tof_overlay.png
+  03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/03_depth_map.png
+  03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/04_calibration_fit.png
+  03_calibrated_from_relative/02_8x8ToF_sample/001. Image_20261202192350860/result_report.txt
+  03_calibrated_from_relative/summary_report.txt
+  summary_report.txt

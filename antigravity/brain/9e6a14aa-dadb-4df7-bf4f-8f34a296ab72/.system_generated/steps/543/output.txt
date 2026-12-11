@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 51
+    print(f"Unexpanded [[ tokens: {re.findall(r\"\\[\\[[^\\]]+\\]\\]\", raw15)}")
+                                                ^
+SyntaxError: unexpected character after line continuation character

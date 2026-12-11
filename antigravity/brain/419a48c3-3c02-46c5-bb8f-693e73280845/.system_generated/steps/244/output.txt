@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+Loaded getexif keys: ['ExifOffset', 'Make']
+Loaded sub IFD keys: ['FocalLength', 'FocalLengthIn35mmFilm']
+  FocalLength : (54, 10) <class 'tuple'>
+  FocalLengthIn35mmFilm : 24 <class 'int'>
+loaded._getexif():
+  ExifOffset : 44 <class 'int'>
+  Make : Apple <class 'str'>
+  FocalLength : (54, 10) <class 'tuple'>
+  FocalLengthIn35mmFilm : 24 <class 'int'>

@@ -1,0 +1,9 @@
+Created At: 2026-12-03T11:33:49+09:00
+Completed At: 2026-12-03T11:33:50+09:00
+Command exited with code 0.
+
+Command output:
+56:        calib_mode_title: "체커보드 캘리브레이션 모드",
+122:        calib_node_name: "🎯 카메라 캘리브레이션",
+330:        calib_mode_title: "Checkerboard Calibration Mode",
+396:        calib_node_name: "🎯 Camera Calibration",

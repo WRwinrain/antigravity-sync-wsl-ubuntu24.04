@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+ko keys count: 179
+en keys count: 177
+Missing in en: {'정면', '예', '원본', '보정본', '휠', '드래그', '상태', '경로', '우클릭'}
+Missing in ko: {'Wheel', 'Front', 'Drag', 'Enabled', 'Root', 'Corrected', 'Original'}

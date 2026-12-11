@@ -1,0 +1,6 @@
+Created At: 2026-11-19T16:45:34+09:00
+Completed At: 2026-11-19T16:45:35+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:348:        named_variant = model_name.removeprefix("patchrefinerv2_")

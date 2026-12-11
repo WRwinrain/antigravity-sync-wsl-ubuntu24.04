@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Extracted media: /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx_image1.png
+Wrote /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/v12.txt: 594 lines
+Wrote /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/queries_1201.txt: 83 lines

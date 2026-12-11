@@ -1,0 +1,38 @@
+Created At: 2026-11-23T12:12:11+09:00
+Completed At: 2026-11-23T12:12:12+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/results/20261123_112707_congested_edge/plots/individual:
+합계 1336
+drwxr-xr-x 2 winrain winrain   4096 11월 23 11:32 .
+drwxr-xr-x 4 winrain winrain   4096 11월 23 11:27 ..
+-rw-r--r-- 1 winrain winrain 190843 11월 23 11:31 01_reward_convergence.png
+-rw-r--r-- 1 winrain winrain  96048 11월 23 11:31 02_overall_deadline_miss_rate.png
+-rw-r--r-- 1 winrain winrain  98368 11월 23 11:31 03_traffic_class_deadline_miss_rate.png
+-rw-r--r-- 1 winrain winrain  91240 11월 23 11:31 04_latency_and_component_breakdown.png
+-rw-r--r-- 1 winrain winrain  88535 11월 23 11:31 05_mec_cpu_utilization.png
+-rw-r--r-- 1 winrain winrain  99727 11월 23 11:31 06_mec_energy_and_usage_ratio.png
+-rw-r--r-- 1 winrain winrain 113088 11월 23 11:31 07_mec_fairness_and_efficiency.png
+-rw-r--r-- 1 winrain winrain 112221 11월 23 11:31 08_device_energy_breakdown_and_usage.png
+-rw-r--r-- 1 winrain winrain  86565 11월 23 11:31 09_eee_idle_power_saving_rate.png
+-rw-r--r-- 1 winrain winrain 110108 11월 23 11:31 10_tsn_gcl_compliance_and_collision.png
+-rw-r--r-- 1 winrain winrain 104138 11월 23 11:32 11_tsn_gcl_wait_delay_and_jitter.png
+-rw-r--r-- 1 winrain winrain 141835 11월 23 11:32 12_tsn_shared_slots_load_heatmap.png
+
+/home/winrain/projects/mynetsim/results/20261123_112707_congested_edge/raw_data/evaluation:
+합계 18812
+drwxr-xr-x 2 winrain winrain     4096 11월 23 11:31 .
+drwxr-xr-x 4 winrain winrain     4096 11월 23 11:27 ..
+-rw-r--r-- 1 winrain winrain 17286528 11월 23 11:31 benchmark_device_task_logs.csv
+-rw-r--r-- 1 winrain winrain    43633 11월 23 11:31 benchmark_episode_metrics.csv
+-rw-r--r-- 1 winrain winrain  1404607 11월 23 11:31 benchmark_step_metrics.csv
+-rw-r--r-- 1 winrain winrain     2269 11월 23 11:31 benchmark_summary_metrics.csv
+-rw-r--r-- 1 winrain winrain   511828 11월 23 11:31 benchmark_tsn_slot_utilization.csv
+
+/home/winrain/projects/mynetsim/results/20261123_112707_congested_edge/raw_data/training:
+합계 4816
+drwxr-xr-x 2 winrain winrain    4096 11월 23 11:31 .
+drwxr-xr-x 4 winrain winrain    4096 11월 23 11:27 ..
+-rw-r--r-- 1 winrain winrain  132327 11월 23 11:31 d3qn_training_episodes.csv
+-rw-r--r-- 1 winrain winrain 4787065 11월 23 11:31 d3qn_training_steps.csv

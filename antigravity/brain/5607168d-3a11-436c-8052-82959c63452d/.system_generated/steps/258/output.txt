@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[209] <tbl> draw=False | Q7. 향후 테스트별 목적, 예상 결과, 성능 평가 기준 및 세부 일정을 어떻게 수립하고 있는가?
+[211] <p> draw=True | 

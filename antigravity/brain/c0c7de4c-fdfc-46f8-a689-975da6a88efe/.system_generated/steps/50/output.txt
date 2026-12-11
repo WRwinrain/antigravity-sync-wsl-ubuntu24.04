@@ -1,0 +1,6 @@
+Created At: 2026-12-07T13:22:48+09:00
+Completed At: 2026-12-07T13:22:51+09:00
+Command exited with code 0.
+
+Command output:
+torch: 2.15.0+cu132 cuda: True device: NVIDIA GeForce RTX 3060

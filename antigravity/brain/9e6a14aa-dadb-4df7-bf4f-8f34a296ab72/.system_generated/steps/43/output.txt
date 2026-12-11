@@ -1,0 +1,88 @@
+Command exited with code 0.
+
+Command output:
+=== MDV/estimators/base.py ===
+  L91:     inference_time_s: Optional[float] = None  # 순수 모델 추론 소요 시간 (단위: 초)
+  L104:     inference_time_s: Optional[float] = None
+  L394:             t0 = time.perf_counter()
+  L408:             result.inference_time_s = time.perf_counter() - t0
+  L433:             t0 = time.perf_counter()
+  L447:             result.inference_time_s = time.perf_counter() - t0
+  L472:         t0 = time.perf_counter()
+  L475:         result.inference_time_s = time.perf_counter() - t0
+=== MDV/analysis.py ===
+  L171:     """측정 항목 리스트에 대한 오차 통계, 평균 깊이(Z) 및 이미지별 추론 시간(FPS 포함) 통계를 계산합니다."""
+  L187:         t_s = it.get("inference_time_s")
+  L244:         "mean_inference_time_s": mean_inf_s,
+  L245:         "mean_inference_time_ms": mean_inf_s * 1000.0 if mean_inf_s is not None else None,
+  L246:         "min_inference_time_s": float(np.min(inf_times)) if inf_times else None,
+  L247:         "max_inference_time_s": float(np.max(inf_times)) if inf_times else None,
+  L248:         "total_inference_time_s": float(np.sum(inf_times)) if inf_times else None,
+  L249:         "fps": (1.0 / mean_inf_s) if (mean_inf_s is not None and mean_inf_s > 0) else None,
+  L307:     fg_percentile: float = 20.0,
+  L442:                     fg_percentile=fg_percentile,
+  L457:                     fg_percentile=fg_percentile,
+  L484:         inf_time_s = getattr(output, "inference_time_s", None)
+  L502:             "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+  L503:             "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+  L514:             "calibrator_id": cmeta.get("calibrator_id", "none"),
+  L576:         mean_inf_s = run.get("mean_inference_time_s")
+  L577:         fps = run.get("fps")
+  L588:             f" | 평균추론: {mean_inf_s:.4f}s ({mean_inf_s * 1000.0:.1f}ms, 약 {fps:.2f} FPS)"
+  L589:             if mean_inf_s is not None and fps is not None
+  L644: def _resolve_calibrator_ids(
+  L645:     calibrators_cfg: Optional[Union[str, Sequence[str]]],
+  L648:     """요청된 calibrators 설정을 현재 모델 출력 depth_type에 맞는 보정기 ID 리스트로 해석합니다."""
+  L649:     if calibrators_cfg is None:
+  L651:     raw_list = _normalize_str_list(calibrators_cfg, default=("none",))
+  L682:         if calib_res.calibrator_id == "inv_affine":
+  L687:             eq_lbl = f"{calib_res.calibrator_id}: Z={calib_res.scale_s:.3f}*D{calib_res.shift_t:+.3f}m"
+  L692:         ax.set_title(f"{calib_res.sensor_id} | {calib_res.calibrator_id} (RMSE={rmse_cm:.2f} cm)")
+  L765:             "calibrator_id": meta.get("calibrator_id", "none"),
+  L811:     fg_percentile: float = 20.0,
+  L812:     calibrators: Optional[Union[str, Sequence[str]]] = None,
+  L874:             cfg_fg_percentile = float(cfg.get("fg_percentile", fg_percentile))
+  L875:             cfg_calibrators_raw = cfg.get("calibrators", calibrators)
+  L883:                 cfg_calibrators_raw is not None
+  L884:                 and _normalize_str_list(cfg_calibrators_raw, ("none",)) != ["none"]
+  L902:                 f" extract={cfg_extract_modes}, calibrators={cfg_calibrators_raw or ['none']},"
+  L1030:                             "inference_time_s": getattr(output, "inference_time_s", None),
+  L1062:                                 fg_percentile=cfg_fg_percentile,
+  L1067:                                     "calibrator_id": "none",
+  L1089:                             cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
+  L1110:                                         "calibrator_id": "none",
+  L1134:                                         fg_percentile=cfg_fg_percentile,
+  L1144:                                 from .calibrators import get_calibrator
+  L1160:                                         obs = handler.extract_calibration_observations(
+  L1172:                                             calibrator = get_calibrator(cal_id)
+  L1173:                                             if not calibrator.supports(out_depth_type, int(obs.depths_m.size)):
+  L1175:                                             calib_res = calibrator.calibrate(
+  L1191:                                             inference_time_s=getattr(output, "inference_time_s", None),
+  L1203:                                                 "calibrator_id": cal_id,
+  L1235:                                                 fg_percentile=cfg_fg_percentile,
+  L1307:                                 "calibrators": cfg_calibrators_raw,
+  L1309:                                 "fg_percentile": cfg_fg_percentile,
+  L1340:                         "mean_inference_time_s": best_tot.get("mean_inference_time_s") if best_tot else None,
+  L1341:                         "fps": best_tot.get("fps") if best_tot else None,
+  L1349:                         float(m["inference_time_s"])
+  L1351:                         if m.get("inference_time_s") is not None and np.isfinite(m["inference_time_s"]) and m["inference_time_s"] > 0
+  L1384:                         "mean_inference_time_s": mean_rel_t,
+  L1385:                         "fps": (1.0 / mean_rel_t) if (mean_rel_t is not None and mean_rel_t > 0) else None,
+  L1430:                     "mean_inference_time_s": tot_stats.get("mean_inference_time_s") if tot_stats else None,
+  L1431:                     "fps": tot_stats.get("fps") if tot_stats else None,
+=== MDV/dist.py ===
+  L13:     fg_percentile: float = 20.0,
+  L30:             - "foreground": 모서리 배경 번짐(Edge Bleeding) 완화를 위해 패치 내 하위 fg_percentile(가까운 전경) 선택
+  L31:         fg_percentile (float, optional): depth_extract_mode="foreground"일 때 사용할 하위 백분위수 (0~100). 기본값은 20.0.
+  L42:     if mode not in ("median", "foreground"):
+  L43:         raise ValueError(f"depth_extract_mode는 'median' 또는 'foreground'여야 합니다: {depth_extract_mode}")
+  L65:         if mode == "foreground":
+  L67:             z_cut = float(np.percentile(z_valid, fg_percentile))
+  L113:         if mode == "foreground":
+  L114:             return float(np.percentile(patch[finite_mask], fg_percentile))
+  L150:     fg_percentile: float = 20.0,
+  L209:             fg_percentile=fg_percentile,
+  L216:             fg_percentile=fg_percentile,
+  L251:     fg_percentile: float = 20.0,
+  L317:             fg_percentile=fg_percentile,
+  L324:             fg_percentile=fg_percentile,

@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+L22:   6) chart6_track_abcd_comparison        : 연산 방식 Track A, B, C, D별 비교 성능
+L95: TRACK_ORDER = ["Track A", "Track B", "Track C", "Track D"]
+L169:     """{설정_폴더명}에서 algorithm, algorithm_group(7대 분류), backbone_model, track(Track A~D)을 분리합니다."""
+L203:         track = "Track A"
+L205:         track = "Track B"
+L207:         track = "Track C"
+L209:         track = "Track D"
+L214:         suffix_tag = " [Track D: K+Pts]"
+L216:         suffix_tag = " [Track C: Pts]"
+L218:         suffix_tag = " [Track B: K]"
+L220:         suffix_tag = " [Track A]"
+L973:     """6) chart6_track_abcd_comparison (Track A, B, C, D별 비교 성능)
+L974:     - Table 6-A: 알고리즘 × Track A/B/C/D 평균 오차율 (Overall 0.3~3.0m)
+L975:     - Table 6-B: 알고리즘 × Track A/B/C/D 평균 오차율 (Short Range 1.5~3.0m)
+L976:     - Table 6-C: 알고리즘 × Track A/B/C/D 평균 오차율 (Very Short Range 0.3~1.0m)
+L979:     # 이상치 모델(convnext_large, outdoor 등)이 Track A 평균을 왜곡하지 않도록
+L985:         # 알고리즘별 최우수 백본(Best backbone per track) 기준으로 Track A~D 비교
+L1008:     # 6-D: UniDepthV2 백본별(vits14, vitb14, vitl14) & DepthAnythingV3 (nested-giant-large) Track A~D 직접 비교
+L1020:             ta = float(t_means.get("Track A", np.nan))
+L1021:             tb = float(t_means.get("Track B", np.nan))
+L1022:             tc = float(t_means.get("Track C", np.nan))
+L1023:             td = float(t_means.get("Track D", np.nan))
+L1028:                 "Track A (실측K+Depth, %)": round(ta, 2) if pd.notna(ta) else np.nan,
+L1029:                 "Track B (추정K+Depth, %)": round(tb, 2) if pd.notna(tb) else np.nan,
+L1030:                 "Track C (실측K+3D Pts, %)": round(tc, 2) if pd.notna(tc) else np.nan,
+L1031:                 "Track D (추정K+3D Pts, %)": round(td, 2) if pd.notna(td) else np.nan,
+L1032:                 "3D Pts 개선효과 (Track A - Track C, %p)": round(ta - tc, 2)
+L1131:     - Table 8-B: 전체 설정별(backbone_model × Track A~D) 세부 추론 시간 및 정확도 비교
+L1251:     - Table 9-B: 전체 설정별(backbone_model × Track A~D) 세부 VRAM 사용량 및 정확도 일람
+L1459:     # 6) Track A, B, C, D별 비교 성능

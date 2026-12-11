@@ -1,0 +1,8 @@
+Created At: 2026-12-08T17:06:49+09:00
+Completed At: 2026-12-08T17:06:50+09:00
+Command exited with code 0.
+
+Command output:
+-rw-rw-rw- 1 winrain winrain 3832335 12월  8 14:55 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+-rw-rw-rw- 1 winrain winrain 1192167 12월  8 16:45 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_v2.docx
+-rw-r--r-- 1 winrain winrain   81272 12월  8 16:28 /home/winrain/projects/mynetsim/sensors-template.docx

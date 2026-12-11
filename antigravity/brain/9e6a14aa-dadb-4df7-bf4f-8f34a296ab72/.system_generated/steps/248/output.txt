@@ -1,0 +1,29 @@
+The search for ""A Method for Registration of 3-D Shapes" Besl McKay 1992 IEEE TPAMI 14 239 256" returned the following summary:
+This is a citation for one of the most foundational and highly cited papers in computer vision, computer graphics, and robotics[1]:
+
+* **Title:** "A Method for Registration of 3-D Shapes"[2]
+* **Authors:** Paul J. Besl and Neil D. McKay[3]
+* **Journal:** *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*[4]
+* **Publication Year:** February 1992[5]
+* **Volume / Issue / Pages:** Vol. 14, No. 2, pp. 239–256[5]
+* **DOI:** [10.1109/34.121791](https://doi.org/10.1109/34.121791)[4]
+
+### Core Summary
+This paper formally introduced the **Iterative Closest Point (ICP)** algorithm, a general-purpose, representation-independent method used to align 3-D shapes (such as point clouds, free-form curves, and surfaces) in a common coordinate system[4][2]. 
+
+Key aspects of the paper include:
+* **The ICP Algorithm:** It iteratively computes the closest points between a target (model) shape and a source (data) shape, then calculates the optimal rigid-body transformation (rotation and translation across all 6 degrees of freedom) that minimizes the mean-square distance between them[4][1].
+* **Convergence Proof:** The authors proved that the ICP algorithm monotonically converges to a local minimum of a mean-square distance metric[4][1].
+* **Versatility:** The method works with various geometric representations (point sets, parametric curves/surfaces, implicit curves/surfaces, and triangle meshes) as long as a closest-point procedure is defined[6].
+
+It remains a cornerstone reference for 3D scanning, simultaneous localization and mapping (SLAM), medical image registration, and geometric computer vision.
+
+Sources:
+[1] [chapterpal.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFblxGGhB_P7S8FAjhn6DbNSYJmz_vPX-y3JCTqcxEwF4jUQEQWl4VAscm9jkEBf7u2ra_GFlGn-FAzN3m7YcE8izg8uEzRNcGsR2_keYfe_Z0c9DtYI6_944KL-2_896uBO7TThBGyOLeURWYTzgbEVNBG21l0257EMFDCvMKMNpHt7A==)
+[2] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnM4nHd9GoLT4GwMDzBIqWZ3AMeyPhztLCa_w4rh4fBJNxUfAnk-rJgqrutUCq4S7WiNKMT3MbVQkS0dbrJgLdtwWbQ2Bc4xONxYVxLxP_c4gEPRvUwfbTS_AgGU02kVd2IJkxAdWRiRBKJA8Y3h_CkMud8ZomV-V-p5i_mUZmBWKPBn1CwNkOSbWfV-k6pK9CfReYNNNLpQOA_XCu0MQYLFwWW7b3pkh-NIopjxVUBsxDCzf08Mqm)
+[3] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbgtfI4snWcv7g-fsFyuaYF4lgj7aOTq8jyGoSlfq4l183JH6yLlHtOlMwKxdPILw3bKgI0ys61A2_prWof5YDkF3n1-EuxC7LMDXq-tZfWGw_kEfo-XbRjpO5m1wuGwdkOFfvr63YCnnm5UGYKzX8gqjUhKdvIttk45W25GB8_SycR9T-VwHdG9PR2prCXVxad_Y=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLUfRvpMNrpbF8TalRIxben1YWs2bYpTSAci5eISNRMBZSvHI_Iq5BdLy5_8rF6M95gSUHr48ivdjl0BpbvTzMVQZHcURfVRe0zxnWitfutGvduNjI951qbczpJWJ9KC1liELb3homxZX6OQW4wo2tRokc1faMQHK2T27Y72JoSIELFtTpjTZhHKSv8hmA)
+[5] [jst.go.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVFxrhvuGx7JBrweyc4jtjJ4yvCZDIngHIK9epjYdLRvvZgWDl8_sq6uNsLFEYAwDSCYrDG_VRzUQ38436ZMu6ea_RPuvlJbtWqrCMqTkQ1l2KwjOjlVyVABb3dCmePvQizr3weYI8DZMUleWD4p1Dy86HaBvXeA==)
+[6] [stanford.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd0Vky6Dv3DcElieKVSS0jB1GU74d674zsYUC1BqkTbAJ6o-c4iqVIartuoL1hkGDbKtelFxgUgW5ns4QYlE7RamyjpND2S6YGlTQAgP5-C-NN0QCvcBoClrq5FYH5d_SXCCO9ni3MeqJqqN_aU-XkcriOeggI5Gt30oNA49iPPnlS)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

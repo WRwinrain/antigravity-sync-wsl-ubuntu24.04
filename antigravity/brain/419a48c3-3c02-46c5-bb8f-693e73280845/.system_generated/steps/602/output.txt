@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:149:function populateImageMetadataForm(meta) {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js:427:        populateImageMetadataForm(state.imageData);
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:463:        populateImageMetadataForm(state.imageData);

@@ -1,0 +1,49 @@
+Created At: 2026-11-24T14:08:28+09:00
+Completed At: 2026-11-24T14:08:32+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/nddepth/nddepth:
+합계 100
+drwxr-xr-x 4 winrain winrain  4096 11월 12 13:33 .
+drwxr-xr-x 7 winrain winrain  4096 11월 12 13:33 ..
+drwxr-xr-x 2 winrain winrain  4096 11월 12 13:33 dataloaders
+-rw-r--r-- 1 winrain winrain  8517 11월 12 13:33 eval.py
+-rw-r--r-- 1 winrain winrain  5554 11월 12 13:33 inference_single_image.py
+drwxr-xr-x 3 winrain winrain  4096 11월 12 13:33 networks
+-rw-r--r-- 1 winrain winrain  9128 11월 12 13:33 test.py
+-rw-r--r-- 1 winrain winrain 29482 11월 12 13:33 train.py
+-rw-r--r-- 1 winrain winrain 18208 11월 12 13:33 utils.py
+
+/home/winrain/projects/MonoDistVision/nddepth/nddepth_kittiofficial:
+합계 88
+drwxr-xr-x 4 winrain winrain  4096 11월 12 13:33 .
+drwxr-xr-x 7 winrain winrain  4096 11월 12 13:33 ..
+drwxr-xr-x 2 winrain winrain  4096 11월 12 13:33 dataloaders
+-rw-r--r-- 1 winrain winrain  7424 11월 12 13:33 eval.py
+-rw-r--r-- 1 winrain winrain  5554 11월 12 13:33 inference_single_image.py
+drwxr-xr-x 2 winrain winrain  4096 11월 12 13:33 networks
+-rw-r--r-- 1 winrain winrain  5220 11월 12 13:33 test.py
+-rw-r--r-- 1 winrain winrain 28440 11월 12 13:33 train.py
+-rw-r--r-- 1 winrain winrain 19647 11월 12 13:33 utils.py
+
+/home/winrain/projects/MonoDistVision/patchrefinerv2/upstream:
+합계 40
+drwxr-xr-x 6 winrain winrain 4096 11월 12 13:33 .
+drwxr-xr-x 6 winrain winrain 4096 11월 23 18:19 ..
+-rw-r--r-- 1 winrain winrain  225 11월 12 13:33 .gitignore
+-rw-r--r-- 1 winrain winrain 5489 11월 12 13:33 README.md
+drwxr-xr-x 2 winrain winrain 4096 11월 12 13:33 configs
+-rw-r--r-- 1 winrain winrain  705 11월 12 13:33 environment.yml
+drwxr-xr-x 7 winrain winrain 4096 11월 23 18:19 estimator
+drwxr-xr-x 6 winrain winrain 4096 11월 12 13:33 external
+drwxr-xr-x 2 winrain winrain 4096 11월 12 13:33 tools
+
+/home/winrain/projects/MonoDistVision/zoedepth:
+합계 24
+drwxr-xr-x  6 winrain winrain 4096 10월 22 13:49 .
+drwxr-xr-x 17 winrain winrain 4096 11월 23 18:46 ..
+drwxr-xr-x  2 winrain winrain 4096 10월 22 13:49 data
+drwxr-xr-x  7 winrain winrain 4096 10월 22 13:51 models
+drwxr-xr-x  2 winrain winrain 4096 10월 22 13:49 trainers
+drwxr-xr-x  4 winrain winrain 4096 10월 22 13:51 utils

@@ -1,0 +1,78 @@
+Created At: 2026-11-19T13:02:30+09:00
+Completed At: 2026-11-19T13:02:30+09:00
+Command exited with code 0.
+
+Command output:
+103:    if pd.isna(distance_m):
+375:        df["error_rate_pct"].notna(),
+380:        df["error_rate_pct"].notna(),
+407:    for alg_name, grp in df.groupby(group_col, dropna=True):
+409:        for cfg, c_grp in grp.groupby("config_folder", dropna=True):
+452:        diff_vsr_sr = (vsr_mape - sr_mape) if (pd.notna(vsr_mape) and pd.notna(sr_mape)) else np.nan
+463:            "all_mape": round(all_mape, 2) if pd.notna(all_mape) else np.nan,
+464:            "sr_mape": round(sr_mape, 2) if pd.notna(sr_mape) else np.nan,
+465:            "vsr_mape": round(vsr_mape, 2) if pd.notna(vsr_mape) else np.nan,
+466:            "diff_vsr_sr": round(diff_vsr_sr, 2) if pd.notna(diff_vsr_sr) else np.nan,
+467:            "all_med": round(all_med, 2) if pd.notna(all_med) else np.nan,
+468:            "sr_med": round(sr_med, 2) if pd.notna(sr_med) else np.nan,
+469:            "vsr_med": round(vsr_med, 2) if pd.notna(vsr_med) else np.nan,
+470:            "sr_kpi": round(sr_kpi, 2) if pd.notna(sr_kpi) else np.nan,
+471:            "vsr_kpi": round(vsr_kpi, 2) if pd.notna(vsr_kpi) else np.nan,
+472:            "all_kpi": round(all_kpi, 2) if pd.notna(all_kpi) else np.nan,
+519:        .sort_values("Short Range MAPE (1.5~3.0m, %)")
+573:        grp_d = sub.groupby("distance_m")["error_rate_pct"]
+590:                grp_v2 = sub_v2.groupby("distance_m")["error_rate_pct"]
+597:    for (alg7, alg_sub, bb, trk, cfg), grp in df.groupby(
+619:        df_2c = df_2c.sort_values(
+643:    for cfg, grp in df.groupby("config_folder", dropna=True):
+668:            "Short Range MAPE (1.5~3.0m, %)": round(sr_mape, 2) if pd.notna(sr_mape) else np.nan,
+669:            "Very Short Range MAPE (0.3~1.0m, %)": round(vsr_mape, 2) if pd.notna(vsr_mape) else np.nan,
+670:            "Overall MAPE (0.3~3.0m, %)": round(all_mape, 2) if pd.notna(all_mape) else np.nan,
+672:            if (pd.notna(vsr_mape) and pd.notna(sr_mape) and sr_mape > 0)
+718:        .sort_values(["편차 그룹", "Short Range MAPE (1.5~3.0m, %)"])
+744:        for cfg, c_grp in d_sub.groupby("config_folder", dropna=True):
+787:    piv_4b = df.pivot_table(
+800:        piv_4b = piv_4b.sort_values("Short Range 평균 (1.5~3.0m)", ascending=True)
+838:            mat = target_df.pivot_table(
+904:            target_df.groupby(["algorithm", "backbone_model", "track"], as_index=False)["error_rate_pct"]
+907:        piv = cfg_means.pivot_table(
+928:    for (alg, bb), grp in multi_track_algs.groupby(["algorithm", "backbone_model"]):
+936:            t_means = rng_sub.groupby("track")["error_rate_pct"].mean()
+945:                "Track A (실측K+Depth, %)": round(ta, 2) if pd.notna(ta) else np.nan,
+946:                "Track B (추정K+Depth, %)": round(tb, 2) if pd.notna(tb) else np.nan,
+947:                "Track C (실측K+3D Pts, %)": round(tc, 2) if pd.notna(tc) else np.nan,
+948:                "Track D (추정K+3D Pts, %)": round(td, 2) if pd.notna(td) else np.nan,
+950:                if (pd.notna(ta) and pd.notna(tc))
+978:            .drop_duplicates(subset=["scenario", "config_folder", "image_name"])
+986:    for (alg, bb), grp in df.groupby(["algorithm", "backbone_model"], dropna=False):
+1001:        for trk, t_grp in grp.groupby("track"):
+1006:            if pd.isna(best_sr_mape) or (pd.notna(sr_m) and sr_m < best_sr_mape):
+1017:        mean_s = (mean_ms / 1000.0) if pd.notna(mean_ms) else np.nan
+1018:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+1024:            "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
+1025:            "평균 추론 시간 (s)": round(mean_s, 3) if pd.notna(mean_s) else np.nan,
+1026:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+1027:            "추론 시간 중앙값 (ms)": round(med_ms, 2) if pd.notna(med_ms) else np.nan,
+1028:            "추론 시간 표준편차 (ms)": round(std_ms, 2) if pd.notna(std_ms) else np.nan,
+1029:            "최소 추론 시간 (ms)": round(min_ms, 2) if pd.notna(min_ms) else np.nan,
+1030:            "최대 추론 시간 (ms)": round(max_ms, 2) if pd.notna(max_ms) else np.nan,
+1031:            "Short Range MAPE (1.5~3.0m, %)": round(best_sr_mape, 2) if pd.notna(best_sr_mape) else np.nan,
+1032:            "Very Short Range MAPE (0.3~1.0m, %)": round(best_vsr_mape, 2) if pd.notna(best_vsr_mape) else np.nan,
+1033:            "Overall MAPE (0.3~3.0m, %)": round(best_all_mape, 2) if pd.notna(best_all_mape) else np.nan,
+1039:        df_7a = df_7a.sort_values(
+1047:    for (alg, bb, trk, cfg), grp in df.groupby(
+1060:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+1066:            "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
+1067:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+1076:        df_7b = df_7b.sort_values(
+1119:        diff_m = (mt_m - sg_m) if (pd.notna(sg_m) and pd.notna(mt_m)) else np.nan
+1129:            "1.0~3.0m Single(sg) MAPE (%)": round(sg_m, 2) if pd.notna(sg_m) else np.nan,
+1130:            "1.0~3.0m Multi(mt) MAPE (%)": round(mt_m, 2) if pd.notna(mt_m) else np.nan,
+1131:            "다중 물체 오차 상승폭 (mt-sg, %p)": round(diff_m, 2) if pd.notna(diff_m) else np.nan,
+1132:            "1.0m(VSR) Single MAPE (%)": round(sg_10_m, 2) if pd.notna(sg_10_m) else np.nan,
+1133:            "1.0m(VSR) Multi MAPE (%)": round(mt_10_m, 2) if pd.notna(mt_10_m) else np.nan,
+1134:            "1.5~3.0m(SR) Single MAPE (%)": round(sg_sr_m, 2) if pd.notna(sg_sr_m) else np.nan,
+1135:            "1.5~3.0m(SR) Multi MAPE (%)": round(mt_sr_m, 2) if pd.notna(mt_sr_m) else np.nan,
+1194:        df_to_save.to_csv(path, index=index, encoding="utf-8-sig")
+1357:                if pd.isna(val):
+1786:    valid_time_rows = int(c7_backbone["평균 추론 시간 (ms)"].notna().sum()) if not c7_backbone.empty else 0

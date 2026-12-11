@@ -1,0 +1,20 @@
+Created At: 2026-12-08T14:54:00+09:00
+Completed At: 2026-12-08T14:54:01+09:00
+Task: 4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/task-134
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/4b0af9ac-43a0-4bcc-9bb4-f08ae93b85cd/.system_generated/tasks/task-134.log
+Log output:
+<truncated 4 lines>
+congested_edge   | Rew=-4117.58+-188.8 | Miss=58.56+-2.22% (T1=100.0, T2=72.30) | Lat=17.00+-0.29 | P99=18.13 | Jit=3.93 | T1Jit=7.50 | TSN=19.43% | Coll=71.00% | E=0.1702J
+large_scale      | Rew=-3012.46+-106.2 | Miss=51.19+-1.40% (T1=100.0, T2=62.37) | Lat=15.80+-0.21 | P99=18.98 | Jit=4.75 | T1Jit=6.38 | TSN= 7.71% | Coll=90.95% | E=0.3402J
+
+=== [2] Table 9 theta_ctrl Sensitivity on Actual GCL-D3QN (500 ep, seed=42) ===
+--- default ---
+  theta=0.65 | All= 9.35% | T1= 0.00% | T2=17.53% | Rew= 818.53 | Lat= 7.81ms | Jit=1.13ms
+  theta=0.75 | All= 8.79% | T1= 0.00% | T2=16.49% | Rew= 829.27 | Lat= 7.76ms | Jit=1.13ms
+  theta=0.85 | All= 8.01% | T1= 0.00% | T2=15.02% | Rew= 841.10 | Lat= 7.71ms | Jit=1.13ms
+  theta=0.95 | All= 7.14% | T1= 0.00% | T2=13.40% | Rew= 853.05 | Lat= 7.65ms | Jit=1.12ms
+  theta=1.05 | All= 7.84% | T1= 6.22% | T2=12.36% | Rew= 860.63 | Lat= 7.61ms | Jit=1.11ms
+  theta=1.15 | All= 9.39% | T1=14.56% | T2=12.15% | Rew= 858.91 | Lat= 7.60ms | Jit=1.11ms
+
+Last progress: 28s ago

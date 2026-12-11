@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+=== word/footer1.xml ===
+-  PAGE 1 -

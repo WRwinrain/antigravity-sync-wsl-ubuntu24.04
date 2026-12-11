@@ -1,0 +1,14 @@
+Created At: 2026-12-08T14:02:44+09:00
+Completed At: 2026-12-08T14:02:51+09:00
+The search for ""Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning" authors year venue DOI" returned the following summary:
+* **Authors:** Adrien Roberty, Quentin Besnard, Siwar Ben Hadj Said, Frédéric Ridouard, Henri Bauer, and Annie Geniet[1]
+* **Year:** 2024[2]
+* **Venue:** NOMS 2024–2024 IEEE Network Operations and Management Symposium (pp. 1–7)[3][2]
+* **DOI:** [10.1109/NOMS59830.2024.10575623](https://doi.org/10.1109/NOMS59830.2024.10575623)[3]
+
+Sources:
+[1] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG7JcLcXY3G659JQcUFwXGdeUiFoVDpGV3voLVpXJW_w0L0eAmIJwotE_yJr6x1xCa-EZrvcVdPOwFDh831N_y-ux5fBKpfSvAm-EWPLmlezTpce9sdy30tjt1XGZeCvSZbFk=)
+[2] [sci-hub.box](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaXHoy0W2B_7SVT9tKiwC-lA8i0lgFn5wACVH49-EZXZWw5FqliECHgOD4ZRTfaPZjvREuK06BYU27yqvzEoxyUD7Feg8rwhOpXldiHrIe5mSMQQH3pGvNIdb8SrO1cfVYdDrgDfQZM54=)
+[3] [univ-poitiers.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjzJ2qtVFzCLfzz7rffyMC7fnC0ehNX1lTeWFiVe0zE1IJEAuXBe44ijKJD2EGyNU1EJLsFNrKQ0YAMADpu734m-t7biSuFecpU2m_7gyiQ0__4tDEE1ytoqY0ydYclVVzMEKaDpKqFrlQD2nuaBF4YKpJ8kyhQIEsQ4r5d20zbOuoMkcDFpcvza4zlMBlzcVKuaIuQRK8gVCh2a20rlPUnxUEPZgLfXc1gw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

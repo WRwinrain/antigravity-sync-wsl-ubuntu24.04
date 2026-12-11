@@ -1,0 +1,150 @@
+Command exited with code 0.
+
+Command output:
+tof_zone L482:     default_calib_roi_scale: float = 0.8
+tof_zone L490:         roi_scale: Optional[float] = None,
+tof_zone L494:         scale = float(self.default_calib_roi_scale if roi_scale is None else roi_scale)
+=== MDV/estimators/unidepth.py ===
+  L54:     def predict(self,
+  L55:         rgb_img: np.ndarray, intrinsics: np.ndarray = None
+  L56:     ) -> AlgorithmOutput:
+  L57:         """UniDepth 추론을 수행하고 AlgorithmOutput 객체로 반환합니다.
+  L58: 
+  L59:         Args:
+  L60:             rgb_img: (H, W, 3) NumPy uint8 RGB 이미지 배열
+  L61:             intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택사항)
+  L62: 
+  L63:         Returns:
+  L64:             AlgorithmOutput(depth, points, intrinsics, confidence)
+  L65:         """
+  L66:         k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+  L67:         
+  L68:         # 1. 넘파이 이미지 [H, W, C] -> PyTorch 텐서 [C, H, W]
+  L69:         rgb_tensor = torch.from_numpy(rgb_img).permute(2, 0, 1).to(self.device)
+  L70: 
+  L71:         # 2. 카메라 파라미터(K) 객체 주입 여부 확인
+  L72:         camera = None
+  L73:         if k_valid is not None:
+  L74:             k_matrix = torch.from_numpy(k_valid).float()
+  L75:             camera = Pinhole(K=k_matrix.to(self.device))
+  L76: 
+  L77:         # 3. 추론 수행
+  L78:         try:
+  L79:             with torch.inference_mode():
+  L80:                 if camera is not None:
+  L81:                     predictions = self.model.infer(rgb_tensor, camera)
+  L82:                 else:
+  L83:                     predictions = self.model.infer(rgb_tensor)
+  L84:         except Exception as e:
+  L85:             raise RuntimeError(f"추론(infer) 연산 중 오류가 발생했습니다: {e}") from e
+  L86:         finally:
+  L87:             del rgb_tensor
+  L88:             if camera is not None:
+  L89:                 del camera
+  L90: 
+  L91:         # 4. 결과값 추출 및 NumPy 형변환
+  L92:         depth_np = predictions["depth"].squeeze().detach().cpu().numpy().astype(np.float32)
+  L93:         k_mat = predictions["intrinsics"].squeeze().detach().cpu().numpy().astype(np.float32)
+  L94:         points_np = predictions["points"].squeeze(0).detach().cpu().numpy().astype(np.float32)
+  L95:         del predictions
+  L96:         
+  L97:         return AlgorithmOutput(
+  L98:             depth = depth_np,
+=== MDV/estimators/metric3d.py ===
+  L145:     def predict(
+  L146:         self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+  L147:     ) -> AlgorithmOutput:
+  L148:         """Metric3D 절대 깊이(Metric Depth, m) 추론을 수행하고 AlgorithmOutput 객체로 반환합니다.
+  L149: 
+  L150:         Args:
+  L151:             rgb_img: (H, W, 3) NumPy uint8 RGB 이미지 배열
+  L152:             intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (★필수★)
+  L153: 
+  L154:         Returns:
+  L155:             AlgorithmOutput(depth=depth_final, intrinsics=intrinsics, points=None)
+  L156:         """
+  L157:         k_original = self._validate_predict_inputs(
+  L158:             rgb_img, intrinsics, require_intrinsics=True
+  L159:         )
+  L160:         depth_final = self._infer_depth(rgb_img, k_original)
+  L161:         return AlgorithmOutput(
+  L162:             depth=depth_final,
+  L163:             intrinsics=k_original,
+  L164:             points=None,
+  L165:         )
+  L166: 
+  L167:     def predict_relative(
+  L168:         self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+  L169:     ) -> RelativeDepthOutput:
+  L170:         """Metric3D 표준 캐노니컬 카메라(f=1000.0) 기준 캐노니컬 깊이를 추론합니다.
+  L171: 
+  L172:         실제 카메라 K를 사용하지 않고 표준 캐노니컬 공간의 순수 깊이(depth_type='canonical_depth')를 반환합니다.
+  L173:         """
+  L174:         k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+  L175:         h, w = rgb_img.shape[:2]
+  L176:         k_canonical = self._build_canonical_k(w, h, canonical_focal=self.CANONICAL_FOCAL)
+  L177:         rel_depth = self._infer_depth(rgb_img, k_canonical)
+  L178:         return RelativeDepthOutput(
+  L179:             depth=rel_depth,
+  L180:             intrinsics=k_valid,
+  L181:             depth_type=DEPTH_TYPE_CANONICAL,
+  L182:             points=None,
+  L183:             canonical_focal=self.CANONICAL_FOCAL,
+  L184:         )
+  L167:     def predict_relative(
+  L168:         self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+  L169:     ) -> RelativeDepthOutput:
+  L170:         """Metric3D 표준 캐노니컬 카메라(f=1000.0) 기준 캐노니컬 깊이를 추론합니다.
+  L171: 
+  L172:         실제 카메라 K를 사용하지 않고 표준 캐노니컬 공간의 순수 깊이(depth_type='canonical_depth')를 반환합니다.
+  L173:         """
+  L174:         k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+  L175:         h, w = rgb_img.shape[:2]
+  L176:         k_canonical = self._build_canonical_k(w, h, canonical_focal=self.CANONICAL_FOCAL)
+  L177:         rel_depth = self._infer_depth(rgb_img, k_canonical)
+  L178:         return RelativeDepthOutput(
+  L179:             depth=rel_depth,
+  L180:             intrinsics=k_valid,
+  L181:             depth_type=DEPTH_TYPE_CANONICAL,
+  L182:             points=None,
+  L183:             canonical_focal=self.CANONICAL_FOCAL,
+  L184:         )
+=== MDV/estimators/zoedepth.py ===
+  L59:   def predict(
+  L60:       self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+  L61:   ) -> AlgorithmOutput:
+  L62:     """ZoeDepth 추론을 수행하고 표준화된 AlgorithmOutput 객체로 반환합니다.
+  L63: 
+  L64:     Args:
+  L65:         rgb_img: (H, W, 3) NumPy uint8 RGB 이미지 배열
+  L66:         intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택사항, ZoeDepth는 내부 미사용)
+  L67: 
+  L68:     Returns:
+  L69:         AlgorithmOutput(depth=depth_np, intrinsics=intrinsics, points=None)
+  L70:     """
+  L71:     k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+  L72: 
+  L73:     # 1. 넘파이 배열 -> PIL 이미지 변환 (infer_pil 인터페이스 활용)
+  L74:     pil_img = Image.fromarray(rgb_img)
+  L75: 
+  L76:     # 2. 추론 수행 (ZoeDepth infer_pil은 미터(m) 단위의 float32 (H, W) 배열 반환)
+  L77:     try:
+  L78:       with torch.no_grad():
+  L79:         depth_np = self.model.infer_pil(pil_img)
+  L80:     except Exception as e:
+  L81:       raise RuntimeError(
+  L82:           f"ZoeDepth 추론(infer_pil) 중 오류가 발생했습니다: {e}"
+  L83:       ) from e
+  L84: 
+  L85:     depth_np = depth_np.astype(np.float32)
+  L86: 
+  L87:     # 3. 자체 지원하지 않는 points는 None, intrinsics는 입력값(있을 시) 또는 None 반환
+  L88:     return AlgorithmOutput(
+  L89:         depth=depth_np,
+  L90:         intrinsics=k_valid,
+  L91:         points=None,
+  L92:     )
+=== test_dataset/01_1DToF_sample/01_1DToF_sample.json ===
+keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration']
+=== test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json ===
+keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration']

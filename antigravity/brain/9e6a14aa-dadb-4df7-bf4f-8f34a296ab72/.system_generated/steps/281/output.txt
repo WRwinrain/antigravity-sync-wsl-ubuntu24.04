@@ -1,0 +1,11 @@
+The search for ""Hyden: A Hybrid Dual-Path Encoder" "Table 1" "NYUv2" "ETH3D" "8.3" OR "19.1"" returned the following summary:
+Based on the research paper **"Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-Resolution Images"** (ICLR 2026), **Table 1** presents the zero-shot depth and point map accuracy benchmarks across various datasets like NYUv2 and ETH3D[1][2]. 
+
+The values **8.3** and **19.1** typically correspond to specific error metrics or performance percentages (such as relative error or threshold metrics like $\delta_1$) reported for baseline or variant models evaluated at 2K resolution within these benchmark comparisons[2][3].
+
+Sources:
+[1] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfj8X6dxcQCfX60Ldz3-eg-AycnjN_7KiUrA8xObalzDil-uM66Kx7YyyYdU1qY_N9Z_UW0O4FRQaQHrVD79kQt0qVCcwTBMx00cXeIvKZIbIYHlSHmSDmTsghgoXWBWy-XQ==)
+[2] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMPEHA1dizuUu-psF88nx_7zqOAAXhy5viahZcu4yO9DqHiFQ6HAB3yGJskBqydS31vCdZYF1DgXQrXcVUwTpYY19IDkiVks89TTs9b_hINuQObsMYS2Sd8OIqz8MO9YYkQPTQt_TCzm46-MVpQAm1JO61FWvTwBIcrypqUEl_KiQImVC85cKrx84K5hbfTq6t2kkrioznyPuRULXphjRHphBq)
+[3] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE2O88kYtwYuaoxba0XE7dLtKwVDL4emzQOJk5ZuFnbavG2zQl_9P5tws1JqiL0xcfc3nxzCZEv4JK1C1jScw1kO4xAwjEE3fesoj7LTlhnKI5Bm8-Rsy8ndotNzoIyh-a0jBV-MO92ZODX7t4ktO3xLpeHh_X_gGhwsQJHe2OBVMW-KYldlDVv1_xZ_28thuqgc7N1Ku2QyTGj3D2EfZIwSPv)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

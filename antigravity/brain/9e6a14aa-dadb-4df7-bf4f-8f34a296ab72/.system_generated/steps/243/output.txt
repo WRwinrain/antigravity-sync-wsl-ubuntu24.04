@@ -1,0 +1,21 @@
+The search for ""2511.10647" authors "Depth Anything 3"" returned the following summary:
+The authors of the paper *"Depth Anything 3: Recovering the Visual Space from Any Views"* (arXiv:2511.10647) are[1][2]:
+
+1. **Haotong Lin** (ByteDance Seed) *[Equal contribution]*[2]
+2. **Sili Chen** (ByteDance Seed) *[Equal contribution]*[2]
+3. **Jun Hao Liew** (ByteDance Seed) *[Equal contribution]*[2]
+4. **Donny Y. Chen** (ByteDance Seed) *[Equal contribution]*[2]
+5. **Zhenyu Li** (ByteDance Seed)[2]
+6. **Yang Zhao** (ByteDance Seed)[2]
+7. **Sida Peng** (Zhejiang University)[2]
+8. **Hengkai Guo** (ByteDance Intelligent Creation)[2]
+9. **Xiaowei Zhou** (Zhejiang University)[2]
+10. **Guang Shi** (ByteDance Seed)[2]
+11. **Jiashi Feng** (ByteDance Seed)[2]
+12. **Bingyi Kang** (ByteDance Seed) *[Project lead & Corresponding author, Equal contribution]*[2]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFihLsZg6g8uU2rj4iyh6KDixOxr_WJNVLtRTiVEBa7ZoN6gg8aqOKuVsmaPIz0sGOqZw3aF-xb_iPETwWTUtlBd7sQAPtoTXs0aAXEeaKmRXhr2ome3g==)
+[2] [iclr.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2o-b021xgBo7_FmvpesQh75-v6h-KPcjyKOy9igjCupNIPJ94uBZxatYGOCNfTYtsPWV6ZMmaRE8WCnEZcAM-cwjVoSMJsyM34J5Q8WtS5Shu2l87auNJ1ErJwfK5Zxj0OtfF-4UbZQhkmaFXZWap-oGparRLJbD4_35X054KLI_QfFgadNRXpiCGSbg6Eke5_RiLeMZ31FVzaPjv9CqFikru)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,13 @@
+Created At: 2026-11-24T14:18:34+09:00
+Completed At: 2026-11-24T14:18:37+09:00
+Command exited with code 1.
+
+Command output:
+py_compile OK
+Traceback (most recent call last):
+  File "<string>", line 15, in <module>
+  File "/home/winrain/projects/MonoDistVision/MDV/__init__.py", line 10, in <module>
+    from .base import (
+  File "/home/winrain/projects/MonoDistVision/MDV/base.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+v11 vs is diff lines: 0
+
+v11 vs sw diff lines: 0

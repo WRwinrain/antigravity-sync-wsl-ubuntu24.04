@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+11-18 chart1_algorithm_overall_error.csv hits: []
+11-18 chart2_backbone_model_comparison.csv hits: ['36.45']
+11-18 chart3_distance_by_algorithm.csv hits: []
+11-18 chart3_distance_by_algorithm_std.csv hits: []
+11-18 chart4_angle_accuracy_1d.csv hits: []
+11-18 chart4_angle_pitch_1d.csv hits: []
+11-18 chart4_angle_yaw_1d.csv hits: []
+11-18 chart5_angle_pitch_yaw_matrix.csv hits: ['36.45']
+11-24 chart7_inference_time_all_tracks.csv hits: ['130.68', '67.23', '63.88', '41.32', '334.1', '1325.36']
+11-24 chart7_inference_time_and_tradeoff.csv hits: ['67.23', '41.32', '4.77', '334.1', '1325.36']
+11-24 chart8_single_vs_multi_by_distance.csv hits: []
+11-24 chart8_single_vs_multi_object.csv hits: ['16.31', '13.35', '4.77']

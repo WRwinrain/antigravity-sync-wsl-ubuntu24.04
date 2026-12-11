@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+default          | CNC-Only(Q=0): rew= 820.24 miss= 7.49% T1=0.00% T2=14.05% lat= 8.20 jit=1.44 comp=97.60% coll=12.17% eee=84.61%
+heavy_vision     | CNC-Only(Q=0): rew= 346.13 miss=16.62% T1=0.00% T2=23.74% lat=10.13 jit=2.13 comp=84.70% coll=44.74% eee=69.52%
+strict_deadline  | CNC-Only(Q=0): rew= 431.26 miss=11.57% T1=0.00% T2=28.93% lat= 8.44 jit=1.82 comp=98.15% coll= 5.99% eee=82.59%
+congested_edge   | CNC-Only(Q=0): rew= 404.69 miss=20.89% T1=0.00% T2=39.18% lat=10.54 jit=2.28 comp=95.80% coll=16.51% eee=71.23%
+large_scale      | CNC-Only(Q=0): rew= 848.25 miss=10.38% T1=0.00% T2=20.75% lat= 7.85 jit=1.55 comp=83.12% coll=43.76% eee=76.32%

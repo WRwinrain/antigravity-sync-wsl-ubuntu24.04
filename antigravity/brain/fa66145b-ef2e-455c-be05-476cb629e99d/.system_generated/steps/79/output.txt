@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== v15 ===
+  8×8 Zone ToF              : 14
+  8×8 Zone\(                : 3
+  8×8 Zone(?![ \(]*ToF)     : 5
+  (?<!·)8×8 ToF             : 7
+  1D·8×8 ToF                : 10
+  1D·8×8(?! ToF)            : 6
+  Point Cloud               : 20
+  점군                        : 10
+=== v16 ===
+  8×8 Zone ToF              : 4
+  8×8 Zone\(                : 0
+  8×8 Zone(?![ \(]*ToF)     : 0
+  (?<!·)8×8 ToF             : 24
+  1D·8×8 ToF                : 10
+  1D·8×8(?! ToF)            : 7
+  Point Cloud               : 28
+  점군                        : 1

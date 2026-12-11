@@ -1,0 +1,29 @@
+Created At: 2026-12-08T14:03:08+09:00
+Completed At: 2026-12-08T14:03:16+09:00
+The search for ""A Survey on Computation Offloading in Mobile Edge Computing" 2020 OR 2021 OR 2022 OR 2023 IEEE DOI" returned the following summary:
+While foundational surveys on computation offloading in Mobile Edge Computing (MEC) such as those by Mach & Becvar[1] or Mao et al.[2] were published earlier (e.g., 2017), several key survey papers closely matching this topic were published or finalized between **2020 and 2023**[3][4]. 
+
+Below are prominent survey articles from that window along with their publication details and DOIs:
+
+### 1. Machine Learning-Based Perspective (Published in 2020)
+* **Title:** *A Survey on the Computation Offloading Approaches in Mobile Edge Computing: A Machine Learning-based Perspective*[3]
+* **Authors:** A. Shakarami, M. Ghobaei-Arani, and A. Shahidinejad[3]
+* **Journal:** *Computer Networks* (Elsevier)[3]
+* **Published / Online Date:** August/December 2020[3]
+* **DOI:** [10.1016/j.comnet.2020.107496](https://doi.org/10.1016/j.comnet.2020.107496)[3]
+
+### 2. UAV-Enabled MEC Perspective (Published in 2022)
+* **Title:** *Survey on Computation Offloading in UAV-Enabled Mobile Edge Computing*[4]
+* **Authors:** S. M. Asiful Huda and Sangman Moh[4]
+* **Journal:** *Journal of Network and Computer Applications* (Elsevier)[4]
+* **Published Date:** May 2022[5]
+* **DOI:** [10.1016/j.jnca.2022.103341](https://doi.org/10.1016/j.jnca.2022.103341)[4]
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX3ISpNzUF7qIGA63bXcMoRpwD3md6_b9vRPrIP-QjK14PWBUBoweckpZNE8gSoa5Z1E7Lu0znqIFV6efkESc5Gcl5qoigwTBbKn6HdHktmtB0dGFGLDlq4h88Rozp0D4alJWWCEk6hpTvsrBDKtXq8nY2pS9md9nD4h3EmRMoIqAFBatMX8Ao5vv7HEgmOKmI8kZBjSW-H_shtJA3Xm8FCjG3J-dUjQkg)
+[2] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0V3Y3wjQ-EsRbMMHo2NRUuIYPxvPzDxIUeNYSWAOKzQI7gO743ZrDC_DgFRmqo7bpl8KuMwflSiiVGynI0NIXKkCAIRBk3gH2GMZJnNKa6Wzi2Ff202iKGjHyFuy8d9_-XlB8O7VcYGGrUnUWLwwusayV)
+[3] [deakin.edu.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzEd6G5tzXjYOyFFJDMoH07cSA7sxaIOLv3l2cbaqj0EQ_CDUUORqwIMKzwGompfSR0_7bKNjSlEsXIVb1wssP4dt5iKDayEhk2Y3Cdi3JvP4fkn7fKehKNraIvN9XvSEgOjzozSK9W6U3MhslquFJ8isH8MH61HnLo5b00m9ljM-nOWZ1NjkJRqDqdEfK2ZJczMQ51xHCfQ52Sa9FYPrh_dtm6xdkmK7u0PMY4v5jteYw9hb9zeuYDAHXAI4KKkpyoqkrbVdQVlJs6IfeTJBfDuIGtJZhRmo4YXRZFNsPAuUZFl_jBxo=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-AVL8kN4IJX3azG3cBGa6As_KbY4cx8AGuhdqh3D4PEdDNqCQbo5tnLPZ0xpfdoCg0J2ESVl3_DC9goOfGVmxXq0gZ9-ffgzzIC4Cr10UcVOR5pVkE8Y_7oLmI7x02H5D-WceUCvEOsk83VORu1hMTCqdbsyakZV0oFZ4ZV5Z6G8ArcUG_V89KWVVJAj5zbxdPtHUPkMie-S5IokMarJkYF88cWE36K5BUj0o4JU=)
+[5] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH28aABLoXEzfA4wnS2WHkqbLdMHvVevDcdEbb9dtNj5uSLnSiOjpxbBM5Mi95dxmzoM1O3WBSVqEBdZHgZEQ63_tLM608WfZiJruVtyrvTda6sx8M0ckUeTzLEBVI=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

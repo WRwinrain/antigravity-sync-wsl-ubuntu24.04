@@ -1,0 +1,15 @@
+Task: 419a48c3-3c02-46c5-bb8f-693e73280845/task-165
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/419a48c3-3c02-46c5-bb8f-693e73280845/.system_generated/tasks/task-165.log
+Log output:
+<truncated 8 lines>
+ts/MonoDistVision/MDV/util.py:94:            "FocalLength": focal_mm,
+/home/winrain/projects/MonoDistVision/MDV/util.py:95:            "FocalLengthIn35mmFilm": focal_35mm,
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:129:  focal_35mm = to_float(exif_dict.get("FocalLengthIn35mmFilm"))
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py.bak:130:  focal_mm = to_float(exif_dict.get("FocalLength"))
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/services/__pycache__/image_service.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/dataset_manager/services/__pycache__/image_service.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/dataset_manager/services/image_service.py:90:  focal_35mm = to_float(exif_dict.get("FocalLengthIn35mmFilm"))
+/home/winrain/projects/MonoDistVision/dataset_manager/services/image_service.py:91:  focal_mm = to_float(exif_dict.get("FocalLength"))
+
+Last progress: 3s ago

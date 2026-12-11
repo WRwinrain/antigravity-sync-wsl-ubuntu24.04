@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision:
+합계 128
+drwxr-xr-x 11 winrain winrain  4096 11월 12 12:42 .
+dr-xr-xr-x  3 winrain winrain    60 11월 12 12:59 ..
+drwxr-xr-x  2 winrain winrain  4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain  5886 10월 22 14:44 0_dev_test.py
+-rw-r--r--  1 winrain winrain 15805 11월 12 12:53 1_main_unidepth.py
+-rw-r--r--  1 winrain winrain 14756 10월 29 15:27 2_main_metric3d.py
+-rw-r--r--  1 winrain winrain 14576 10월 22 14:40 3_main_zeodepth.py
+drwxr-xr-x  3 winrain winrain  4096 11월 12 12:44 MDV
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+-rw-r--r--  1 winrain winrain 23058 10월 22 10:31 code_artifact.md
+drwxr-xr-x  7 winrain winrain  4096 11월  5 13:41 dataset_manager
+-rw-r--r--  1 winrain winrain    56 10월 22 14:08 note
+-rw-r--r--  1 winrain winrain    37 10월 21 20:11 requirements.txt
+drwxr-xr-x  2 winrain winrain  4096 11월 12 12:41 requires
+drwxr-xr-x 18 winrain winrain  4096 11월 12 12:48 test_dataset
+drwxr-xr-x  3 winrain winrain  4096 11월 12 12:53 test_result
+drwxr-xr-x  7 winrain winrain  4096 10월 21 22:37 unidepth
+drwxr-xr-x  6 winrain winrain  4096 10월 22 13:49 zoedepth
+
+/home/winrain/projects/MonoDistVision/MDV:
+합계 76
+drwxr-xr-x  3 winrain winrain  4096 11월 12 12:44 .
+drwxr-xr-x 11 winrain winrain  4096 11월 12 12:42 ..
+-rw-r--r--  1 winrain winrain   511 11월 12 12:44 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 11월 12 12:53 __pycache__
+-rw-r--r--  1 winrain winrain  4857 10월 29 15:20 base.py
+-rw-r--r--  1 winrain winrain 10827 10월 29 15:17 dist.py
+-rw-r--r--  1 winrain winrain 10444 10월 21 20:11 dist.py.bak
+-rw-r--r--  1 winrain winrain  6305 10월 22 13:41 metric3d.py
+-rw-r--r--  1 winrain winrain  3902 10월 22 11:28 unidepth.py
+-rw-r--r--  1 winrain winrain  3817 10월 20 11:22 util.py
+-rw-r--r--  1 winrain winrain  6070 10월 21 22:20 visualize.py
+-rw-r--r--  1 winrain winrain  3467 10월 22 13:49 zeodepth.py

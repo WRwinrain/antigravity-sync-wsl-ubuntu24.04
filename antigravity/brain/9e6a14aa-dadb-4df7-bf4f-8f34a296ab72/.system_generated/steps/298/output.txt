@@ -1,0 +1,19 @@
+The search for "In the UniDepthV2 paper (arXiv:2502.20110), what does Table V show? Does UniDepthV2 report 4.68% and Metric3D v2 report 4.70% on NYUv2, and does Table I report 6.8% SUN RGB-D, 7.8% iBims-1, 22.1% TUM-RGBD?" returned the following summary:
+In the **UniDepthV2** paper (*arXiv:2502.20110*):
+
+1. **What does Table V show?**
+   **Table V** shows the results for models **fine-tuned on the NYU training set** and evaluated on its validation split, following standard evaluation protocols[1]. *(Note: In the same section, Table V/VI evaluate architectural or fine-tuning specializations to specific downstream domains like NYUv2 and KITTI).*
+
+2. **Does UniDepthV2 report 4.68% and Metric3D v2 report 4.70% on NYUv2?**
+   **No.** For fine-tuning performance on NYUv2 (found in Table V of the paper), UniDepthV2 achieves an Absolute Relative (AbsRel) error of **3.73%** (or 0.037), while Metric3Dv2 reports an AbsRel of **4.40%** (0.044)[2]. The numbers 4.68% and 4.70% do not correspond to these reported values in Table V.
+
+3. **Does Table I report 6.8% SUN RGB-D, 7.8% iBims-1, 22.1% TUM-RGBD?**
+   **No.** **Table I** ("Results for Indoor Domains") presents zero-shot evaluation metrics across indoor datasets such as SUN RGB-D, iBims-1, and TUM-RGBD using standard depth metrics (like $\delta_1$, AbsRel, etc.)[3][4], rather than percentages matching those specific error rates or improvements across all three datasets in that format.
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkfWsUz_sq2hm_JJpaNU3fAgqSqMKLGSEIwdrrowUy7FgF2tZ11ppO8HaRPdj5yjAp47eL9D14QeoV-ZCYEGxNeYIzcCimbZgi_5h9Dd4PAcNEvP4p4KVTJA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh9sSCoSE_WyHATh5D3CzT50t0dgO3rH_IInJ_QoY8uKfNKen-a7szfqmMOJljfGPXRFdCV_eNGf26Ib_asbsb2D7Qc5XaJ1Yogy93z1nV_9ym5oSoeA==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaIK5xWQdvp61IFom7swzmdcL9GLZQzwGqTUSb_TS70CfI6lrZP_odgOovIcIgq5RsQpKtewTwL5EW_Tm540YoZ0ofN88BLgf503yOVUNwUUYYqtoUMei5uA==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHmfyOCcftmDrk3oqiwLRAPCU3OeuotnL2ihP9zMxiWLYWFQqZc6mnRMtNk8TwysxeHvxYA9RfWe_FDfSFGiJu6fst9xqzKVxsD7mylFNgKBrKPN7neg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

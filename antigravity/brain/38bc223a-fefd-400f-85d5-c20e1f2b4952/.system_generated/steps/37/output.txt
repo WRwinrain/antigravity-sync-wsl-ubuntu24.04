@@ -1,0 +1,23 @@
+Created At: 2026-11-26T09:43:17+09:00
+Completed At: 2026-11-26T09:43:17+09:00
+Command exited with code 0.
+
+Command output:
+depth_algo/nddepth/:
+합계 16
+drwxr-xr-x 4 winrain winrain 4096 11월 24 14:17 .
+drwxrwxrwx 8 winrain winrain 4096 11월 24 14:17 ..
+drwxr-xr-x 3 winrain winrain 4096 11월 24 14:17 nddepth
+drwxr-xr-x 3 winrain winrain 4096 11월 24 14:17 nddepth_kittiofficial
+
+requires/:
+합계 36
+drwxr-xr-x  2 winrain winrain 4096 11월 25 16:34 .
+drwxr-xr-x 14 winrain winrain 4096 11월 26 09:25 ..
+-rw-r--r--  1 winrain winrain  227 11월 25 16:48 1.requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  150 11월 25 16:55 2.requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  180 11월 25 16:34 3.requirements_zoedepth.txt
+-rw-r--r--  1 winrain winrain  241 11월 25 16:34 4.requirements_depthanything.txt
+-rw-r--r--  1 winrain winrain  101 11월 25 16:55 5.requirements_nddepth.txt
+-rw-r--r--  1 winrain winrain  212 11월 25 16:55 6_requirements_patchrefinerv2.txt
+-rw-r--r--  1 winrain winrain   42 11월 25 16:41 7.requirements_metadepth.txt

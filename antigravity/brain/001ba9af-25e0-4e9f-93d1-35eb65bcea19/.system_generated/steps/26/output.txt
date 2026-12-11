@@ -1,0 +1,25 @@
+Created At: 2026-12-01T13:32:48+09:00
+Completed At: 2026-12-01T13:32:49+09:00
+Command exited with code 0.
+
+Command output:
+MDV/patchrefinerv2.py:155:    explicit = checkpoint_path or os.environ.get("MDV_PATCHREFINERV2_CHECKPOINT")
+MDV/patchrefinerv2.py:220:    runtime_temp = ALGORITHM_DIR / ".env" / "tmp"
+MDV/patchrefinerv2.py:221:    runtime_temp.mkdir(parents=True, exist_ok=True)
+MDV/patchrefinerv2.py:222:    os.environ["TMP"] = os.environ["TEMP"] = str(runtime_temp)
+MDV/patchrefinerv2.py:223:    os.environ["WANDB_MODE"] = "disabled"
+MDV/patchrefinerv2.py:224:    tempfile.tempdir = str(runtime_temp)
+MDV/patchrefinerv2.py:259:         patch.dict(os.environ, {"HF_HUB_OFFLINE": "1", "WANDB_MODE": "disabled"}):
+MDV/metadepth.py:76:            or os.environ.get("MDV_METADEPTH_CHECKPOINT")
+MDV/__init__.py:38:    from .env import (
+MDV/__init__.py:80:# PyTorch/NumPy 등이 없는 공용 환경(예: MDV_env)에서 `from MDV.env import ...`를 호출해도
+MDV/__init__.py:128:    "DEFAULT_VENVS_DIR": (".env", "DEFAULT_VENVS_DIR"),
+MDV/__init__.py:129:    "DetectedEnv": (".env", "DetectedEnv"),
+MDV/__init__.py:130:    "discover_all_envs": (".env", "discover_all_envs"),
+MDV/__init__.py:131:    "find_conda_executable": (".env", "find_conda_executable"),
+MDV/__init__.py:132:    "get_installed_conda_envs": (".env", "get_installed_conda_envs"),
+MDV/__init__.py:133:    "get_installed_local_venvs": (".env", "get_installed_local_venvs"),
+MDV/__init__.py:134:    "match_environment": (".env", "match_environment"),
+MDV/__init__.py:135:    "match_task_environment": (".env", "match_task_environment"),
+MDV/__init__.py:136:    "build_clean_subprocess_env": (".env", "build_clean_subprocess_env"),
+MDV/__init__.py:137:    "build_env_command": (".env", "build_env_command"),

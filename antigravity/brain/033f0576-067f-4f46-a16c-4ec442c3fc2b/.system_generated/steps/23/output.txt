@@ -1,0 +1,6 @@
+Created At: 2026-11-17T15:10:36+09:00
+Completed At: 2026-11-17T15:10:38+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/.cache/conda

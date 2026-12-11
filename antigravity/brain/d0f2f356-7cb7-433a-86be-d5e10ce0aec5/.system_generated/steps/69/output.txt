@@ -1,0 +1,51 @@
+Created At: 2026-12-08T17:01:17+09:00
+Completed At: 2026-12-08T17:01:30+09:00
+The search for ""3GPP TS 22.104" "motion control" "machine vision" OR "video" latency industrial automation" returned the following summary:
+**3GPP TS 22.104** (*Service requirements for cyber-physical control applications in vertical domains*)[1] is the foundational Stage 1 specification defining the Key Performance Indicators (KPIs)—including strict end-to-end latency, reliability, and jitter boundaries—for industrial automation, smart manufacturing, and IIoT over 5G systems[2][3]. 
+
+Within this specification, industrial use cases are categorized into demanding classes that directly map to **motion control**, **machine vision**, and **real-time video feedback loops**[4].
+
+---
+
+### 1. Motion Control Requirements in TS 22.104
+Motion control (such as axis synchronization, multi-axis robots, and fast machine tool automation) represents one of the most stringent categories in 5G vertical requirements[5]. 
+
+* **Transfer Interval (Cycle Time):** Typically demands ultra-short periodic intervals ranging from **0.5 ms to 2 ms** (or up to 10 ms for broader machine control)[4].
+* **End-to-End Latency:** Must strictly remain **below or equal to the target transfer interval** (often sub-millisecond to a few milliseconds over-the-air)[5][4].
+* **Reliability:** Frequently requires extreme reliability targets of **$\ge 99.9999\%$** (six nines) because dropped packets or excess jitter can cause physical damage, safety shutdowns, or catastrophic tracking errors[5][4].
+* **Time Synchronization:** Requires tight clock synchronization precision ($\le 1\,\mu\text{s}$, often sub-microsecond budgets like $\sim 900\text{ ns}$ for the 5G system) to align with Time-Sensitive Networking (TSN) standards[6].
+
+---
+
+### 2. Machine Vision and Video Traffic Requirements in TS 22.104
+Machine vision, AI-based quality inspection, real-time remote steering, and closed-loop video monitoring involve massive uplink data volumes paired with tight deterministic boundaries[7][8]. TS 22.104 segregates these into specific use-case groupings:
+
+* **Stationary Robot Motion Control (Machine Vision assisted):** Combines high-speed optical feedback with physical adjustments[9]. 
+* **Video-Operated Remote Control / Real-Time Streaming:** 
+  * *Periodic/Aperiodic Video Transmission:* Unlike consumer video streaming, industrial machine vision and guidance video loops require bounded latencies to prevent control divergence. 
+  * *Latency Profiles:* Depending on whether it is closed-loop control assisted by vision or high-rate streaming back to a control system (e.g., Use Case 2 and Use Case 4 in TS 22.104 Annex A), end-to-end latency targets span from **10 ms to 100 ms** (for remote/mobile robot operation) down to lower bounds when tightly coupled with local edge processing (MEC)[4][6].
+  * *Data Rates & Asymmetry:* Machine vision places heavy demands on **uplink throughput** (multi-megabit to gigabit streams for 4K/8K uncompressed or lightly compressed video feeds) while requiring the network to simultaneously guarantee low downlink control latencies[10][7].
+
+---
+
+### Summary Table of Core Performance Metrics (Ref. 3GPP TS 22.104)
+
+| Application Archetype | Target Transfer Interval / Cycle Time | End-to-End Latency Bound | Reliability Target | Key Traffic Characteristic |
+| :--- | :--- | :--- | :--- | :--- |
+| **Precise Motion Control** (Robotics/Axes) | $0.5\text{ ms} - 2\text{ ms}$ | $\le$ Transfer Interval ($\le 1\text{ ms}$ typical)[4] | $\ge 99.9999\%$[5][4] | Highly periodic, deterministic, ultra-low jitter |
+| **Machine Control / Discrete Automation** | $1\text{ ms} - 10\text{ ms}$[4] | $\le$ Transfer Interval[4] | $\ge 99.9999\%$[4] | Closed-loop feedback |
+| **Video-Operated Remote Control / Vision** | $10\text{ ms} - 100\text{ ms}$[4] | Bounded (strict upper limits)[4] | $\ge 99.9999\%$[4] | High uplink data volume, heavy streaming |
+
+Sources:
+[1] [3gpp-explorer.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpxNoJLkAKBXJMykGVY7iYwLrMCvAZGa-VsPQVNVzKTvgQj8Oldf0bQNexaK1xXZw4l0GrXGq3SiDICINcleFbogJ0XxUGYE94cx5VvheY3buyO5mm7gRPsSBsYM0I9EvwytHx)
+[2] [5g-acia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7a-VjXXN5ahg1mzxoC3G_cJGzPP8gsdpT62p_CcdDoDrV-AXVoIWPBaWCq4-mMGHp3yYgKSGhnT9WHH8_1dGKvraXoOJwf9PGMQHo3pCymidUf8NEBv8htA_qzC4QnoutoK5GLQx6DQCerCiDPd1bIuLU2LqrFI66A2yOD0Sao8dMCvbVYarTa5w=)
+[3] [etri.re.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV7Jv5bu2sJTu9W3SFGkd3E_5UOdJyOYMdc9UGV847OfvyIyjWbLdmAgGyMDY7nc3QD-wolK_bS-OSH2RmwKp0isWP8BTI6jk1eB6jviX0fOF3Gx_uL3jqLOfzSC11RUVeGqblpuG6Wgi4kGd-UTG7QYgZf6jnuJQ=)
+[4] [etsi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQNT34BG2N5hFl2O47QTOW6lquvro8LrpyHKn0mg4AzmXiDa95ify0I9pnZHvNIaZgaj5F2tOjHv56vCD1RSyv0zm14JvzCzrydsnsOq6vdH5_yy-G1YXQpdz8EmYsMm8BmO2gE8lyXFR1uissufkc_4aYJKSRhDPF6LKz7nupU91JrvH6kWmR8hiauyAg3Mo=)
+[5] [qualcomm.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiLz7lluY2t-O_1I48nUbv_GyDzwaUcF_DJf7r_d6XejA5usV4LScKSSUIozZ5Xkwqxsov8kGdMECVKbVAqPANvQadGGz03zN8hUjmUyTc51oztX7V1JsVzo_J-GJvi4-ByLWy8umFRuMBKSplyEz9tfUoqHZZXRFd-b0ZZh6W42hhFhiCh6Uq7CwdOui-tl2e0BECvr1X5-nEC5JFUUXbS9cbAqXc)
+[6] [astri.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdL_QdfnQoQatsDArlAmOizVU_zkBcXEAR937XUtrHgtB9GxGXGTbkjAoKrZcYUa6t6oDh3EtZL5z4fpVao82OQqeuy1-lm8Zh4GD8Bx1lh29RmUXRtb8A7lbqj0iAp6SGx4W0AnTfhCy4YfhsWNYWLuaxOdqbUC4PoXTQdKjpkBRsAASxjWkJnfjR75o3Hx5l8nPe4Yf8RvCGUog=)
+[7] [itu.int](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdMBJ9heniSNenPiNsgxTFfl0JmSkfMtvlOSgaPmZoiOLUyCWG6Omxw4enBA4LwygNQey2hpiEGNcYxNSna6GP8dbM_bL7w-YEFf7Owl_K6DWP3Mefeo42gZiPHUOz5wFz9uGPoYGR0RtvY9LuLgW_plzUB5KXF0M7seAV3jCTYukTMudVIJ4evw27f2Zyd1v5SwZfsBnxFMEBr5xzn6diE2eF0Fp6p3cLK2jCF_aA2bkENCEYsLJykZlr-IpghnGj8Fl4AUbRCqR9WLAQnWsabZhm4Gtm15R1E2lNFDdULxqt-J5r4ZXXOVDsQEUGlB-Z1KF9sWMnTE1GGtMyD2di)
+[8] [qualcomm.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiLz7lluY2t-O_1I48nUbv_GyDzwaUcF_DJf7r_d6XejA5usV4LScKSSUIozZ5Xkwqxsov8kGdMECVKbVAqPANvQadGGz03zN8hUjmUyTc51oztX7V1JsVzo_J-GJvi4-ByLWy8umFRuMBKSplyEz9tfUoqHZZXRFd-b0ZZh6W42hhFhiCh6Uq7CwdOui-tl2e0BECvr1X5-nEC5JFUUXbS9cbAqXc)
+[9] [netmanias.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPTaSdFk2yQ7Le-ta64r_kRliJ1X_JB8ocRDOfZIp-8mSa_1boyeqAw9lGGhcci51Vv6MdzEWjF2zHwkba-tl3TPmDSFazV_1vVDhoh9N4ZTaBLOgrpm_Y_Vd8xo4UTRlwdihbdJCFYaq7PnxqHpR8CyxS0X-3yYUvW-4s-8K5j2W9JHx8WgjukZE-bhb9mQtahjNeFbKL91xe4QwYjTKajJooeEitx1w5nnCAYIIFIdYrPm3sXn9_gOt3X4MNi7O6NPlRbhCQWySVepcqMLM=)
+[10] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuvJY1JvYUErVHCGwpAqitbPhiWgmWehLqhIbzQj8ybiPr_er1CaFHmmPK3cjce4Nnd6y7HDWoSND9wW1xHu3iKRgc6pR7RL9dQ56qnfAUb4TvRMC3vBTNF8SOAJh-ow==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

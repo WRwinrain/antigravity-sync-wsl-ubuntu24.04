@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Size: 188983
+Media: ['word/media/image1.png']
+Has comments: False
+Has commentsExtended: False
+Saved media: /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/v11_image1.png
+Image rIds: {'rId8': 'media/image1.png'}
+Tracked ins: 0 del: 0
+Wrote /home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/v11.txt: 590 lines, 60 tables

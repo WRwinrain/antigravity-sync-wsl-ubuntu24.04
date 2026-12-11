@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Ep   1/500 | train_rew=-3193.58 | eps=0.990
+Ep 100/500 | train_rew=-588.88 | eps=0.366
+Ep 200/500 | train_rew= 289.22 | eps=0.134
+Ep 300/500 | train_rew= 733.47 | eps=0.050
+Ep 400/500 | train_rew= 493.07 | eps=0.050
+Ep 500/500 | train_rew= 542.03 | eps=0.050
+
+=== OPTION B EVALUATION ON DEFAULT (30 EPISODES) ===
+CNC-Shield Only (Q=0)      | rew= 820.48+-29.25 | miss= 7.50% T1=0.00% T2=14.06% | lat= 7.86 jit=1.21 | comp=97.51% coll=12.14% | devE=0.1702 eee= 0.00%
+GCL-D3QN (Option B)        | rew= 776.50+-31.86 | miss=11.82% T1=0.00% T2=22.16% | lat= 7.98 jit=1.17 | comp=97.23% coll=12.64% | devE=0.1018 eee=52.00%

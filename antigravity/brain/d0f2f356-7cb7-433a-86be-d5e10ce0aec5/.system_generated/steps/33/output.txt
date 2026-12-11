@@ -1,0 +1,10 @@
+Created At: 2026-12-08T16:30:04+09:00
+Completed At: 2026-12-08T16:30:04+09:00
+Command exited with code 0.
+
+Command output:
+합계 16
+drwxrwxrwx 4 winrain winrain 4096 12월  7 14:44 .
+drwxrwxrwx 4 winrain winrain 4096 12월  7 14:44 ..
+drwxrwxrwx 2 winrain winrain 4096 12월  7 14:50 evaluation
+drwxrwxrwx 2 winrain winrain 4096 12월  7 14:50 training

@@ -1,0 +1,17 @@
+Created At: 2026-12-07T13:02:09+09:00
+Completed At: 2026-12-07T13:02:10+09:00
+Command exited with code 1.
+
+Command output:
+20261123_151142_default episodes= 300 eval_eps= 30 seed= 42 M= 15 f_edge= 50.0
+20261123_151531_heavy_vision episodes= 300 eval_eps= 30 seed= 42 M= 20 f_edge= 50.0
+20261123_151932_strict_deadline episodes= 300 eval_eps= 30 seed= 42 M= 15 f_edge= 50.0
+20261123_152311_congested_edge episodes= 300 eval_eps= 30 seed= 42 M= 15 f_edge= 30.0
+20261123_152650_large_scale episodes= 300 eval_eps= 30 seed= 42 M= 30 f_edge= 60.0
+20261123_154651_default episodes= 1000 eval_eps= 30 seed= 42 M= 15 f_edge= 50.0
+20261123_163313_default episodes= 500 eval_eps= 30 seed= 42 M= 15 f_edge= 50.0
+
+eval ep columns: ['scenario', 'method', 'eval_episode', 'episode_reward', 'mean_latency_ms', 'p99_latency_ms', 'latency_jitter_ms', 'type1_jitter_ms', 'deadline_miss_rate', 'miss_rate_type1']
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+KeyError: 'cumulative_reward'

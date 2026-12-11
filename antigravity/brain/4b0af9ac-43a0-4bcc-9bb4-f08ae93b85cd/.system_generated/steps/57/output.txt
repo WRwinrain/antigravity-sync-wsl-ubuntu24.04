@@ -1,0 +1,22 @@
+Created At: 2026-12-08T14:02:22+09:00
+Completed At: 2026-12-08T14:02:28+09:00
+The search for ""Time-Sensitive Networking" "survey" 2021 OR 2022 OR 2023 "IEEE"" returned the following summary:
+An example of a prominent IEEE survey paper on Time-Sensitive Networking (TSN) matching your criteria published within that timeframe is:
+
+* **Title:** *Timely Survey of Time-Sensitive Networking: Past and Future Directions*[1]
+* **Authors:** Youhwan Seol, Doyeon Hyeon, Junhong Min, Moonbeom Kim, and Jeongyeup Paek[1]
+* **Journal:** *IEEE Access*, Vol. 9, pp. 142506–142527[2]
+* **Publication Date:** October 2021[3]
+* **DOI:** [10.1109/ACCESS.2021.3120769](https://doi.org/10.1109/ACCESS.2021.3120769)[1]
+
+### Abstract & Overview Highlights
+* **Scope:** Provides a comprehensive review of over 170 academic papers focusing on TSN, examining its role and significance in industrial automation and the Internet of Things (IoT)[1].
+* **Core Focus:** Categorizes methodologies and research trends, evaluates core TSN functions (such as time synchronization, traffic scheduling, and shaping), and analyzes network management frameworks[1].
+* **Future Directions:** Discusses open research challenges and outlines pathways for upcoming TSN implementations across various deterministic networking verticals[1].
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrwPIB9TEOHk1Qiv1VB3BjmvmA4oWECFE-xtcW8ZmaEEduP6OfA8FywMooj54ecABWGyw_16Ep0bqlxw8trVYTbELNiJoJhT99cUPPm29n0_kRJVzbWEbRMGNrxN_YwtCgPttY6XaSpWuOIKqct9MKh7yDtBNc0-ZzCAu2JFbXz8Gbmm0PyvN-TiRvIKNuf1Jfqg==)
+[2] [cau.ac.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpZkEtqagb7C7ff4FIW6onrSMfF9tWcwCmz4mt5FDnBeRsMObcpFr7rqdYzUY9V1-2snZcHym_5xQyvrGjbm7XJ3_JCofqXqFw2H-Jgw==)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHNY0VnFFfOKV8z1wZQR-KaPlBOnnPPO-ZPRruV_KSVuoT5YnSDUcjMvcDHZdLGjlQjSUMmIiwIWvOmXxrgJMAfvLLW6PjgIg-I3z8C_XN5OT-N_TXY5L9pazM4NavWx_ilWZ_uCsJgoQsCTRJOvgbZg7CPWLR7zCTJtlGZ1oaDN6DloL4_S9f9IB6IL5wR8FjsQ2mK-Gbclkr8dm_uCX3xZgvzZPvsBydpsXzpA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

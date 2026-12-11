@@ -1,0 +1,7 @@
+Created At: 2026-11-17T15:17:47+09:00
+Completed At: 2026-11-17T15:17:52+09:00
+Command exited with code 0.
+
+Command output:
+Total CSV files found: 466
+Sample check on 20 CSVs: 3340 rows, unmatched angles: 0

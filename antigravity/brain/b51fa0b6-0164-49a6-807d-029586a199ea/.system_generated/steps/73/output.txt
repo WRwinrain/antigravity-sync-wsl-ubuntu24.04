@@ -1,0 +1,103 @@
+Command exited with code 0.
+
+Command output:
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+단안 절대 깊이 추정(Monocular Metric Depth Estimation) 벤치마크 통합 분석 스크립트
+================================================================================
+- 입력:
+  1) angle_mapping.json (시나리오별 이미지 촬영 각도 Pitch/Yaw 매핑)
+  2) test_result/{시나리오명}/{설정_폴더명}/result_{시나리오명}_{설정_폴더명}_result.csv
+  3) test_dataset/{시나리오명}/{이미지_폴더명}/{이미지_폴더명}.json (선택적 보조 참조: K행렬 및 픽셀 좌표)
+
+- 출력:
+  1) 시각화 그래프 5종 (analysis_output/figures/*.png, 300 DPI)
+     - fig1_distance_error_trend.png
+     - fig2_z_depth_vs_length_error_scatter.png
+     - fig3_track_abc_comparison.png
+     - fig4_angle_sensitivity_heatmap.png
+     - fig5_single_vs_multi_boxplot.png
+  2) 요약 결과표 3종 (analysis_output/tables/*.csv, *.xlsx, *.md)
+     - table1_overall_algorithm_summary.{csv,xlsx,md}
+     - table2_focus_and_camera_validation.{csv,xlsx,md}
+     - table3_scenario_degradation_summary.{csv,xlsx,md}
+     - benchmark_summary_all.xlsx (3종 표 통합 엑셀 워크북)
+"""
+
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import math
+import os
+import platform
+import re
+import warnings
+from typing import Any, Dict, List, Optional, Tuple
+
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import matplotlib.font_manager as fm
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.lines import Line2D
+import seaborn as sns
+
+warnings.filterwarnings("ignore", category=FutureWarning)
+warnings.filterwarnings("ignore", category=UserWarning)
+
+
+# ==============================================================================
+# 0. 상수 및 알려진 모델/트랙 규칙 정의
+# ==============================================================================
+
+# 모델 가중치명 자체가 '_K'로 끝나는 예외 목록 (est_K=False인 실측 K 모델)
+KNOWN_MODEL_NAMES_ENDING_WITH_K = {
+    "ZeoDepth_ZoeD_K",
+    "ZoeDepth_ZoeD_K",
+    "NDDepth_NDDepth_K",
+}
+
+KNOWN_ALGORITHM_PREFIXES = [
+    "DepthAnythingV2",
+    "DepthAnythingV3",
+    "PatchRefinerV2",
+    "Metric3D_V2",
+    "UniDepthV2",
+    "UniDepthV1",
+    "MetaDepth",
+    "ZeoDepth",
+    "ZoeDepth",
+    "NDDepth",
+]
+
+TRACK_LABELS = {
+    "Track A": "Track A (Calibrated K + Depth)",
+    "Track B": "Track B (Estimated K + Depth)",
+    "Track C": "Track C (Calibrated K + 3D Pts)",
+    "Track D": "Track D (Estimated K + 3D Pts)",
+}
+
+TRACK_ORDER = ["Track A", "Track B", "Track C", "Track D"]
+TRACK_FULL_ORDER = [TRACK_LABELS[k] for k in TRACK_ORDER]
+
+PITCH_ORDER = [30, 15, 0, -15]
+YAW_ORDER = [-30, -15, 0, 15, 30]
+DISTANCE_ORDER = [1.5, 2.0, 2.5, 3.0]
+
+
+# ==============================================================================
+# 1. 폰트 및 시각화 스타일 초기화
+# ==============================================================================
+
+def configure_plot_style() -> Tuple[bool, str]:
+    """OS별 한글 폰트를 탐색하여 설정하고 출판 품질의 Matplotlib/Seaborn 테마를 적용합니다.
+
+    Returns:
+        Tuple[has_korean_font, selected_font_name]
+    """
+    sns.set_theme(style="whitegrid", context="paper", font_scale=1.15)

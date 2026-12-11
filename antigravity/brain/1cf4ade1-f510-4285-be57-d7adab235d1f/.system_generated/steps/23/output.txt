@@ -1,0 +1,634 @@
+Created At: 2026-12-03T17:58:37+09:00
+Completed At: 2026-12-03T17:58:38+09:00
+Command exited with code 0.
+
+Command output:
+diff --git a/execute_all.py b/execute_all.py
+index 691e9f2..51cf3bd 100644
+--- a/execute_all.py
++++ b/execute_all.py
+@@ -33,20 +33,20 @@ TASKS: List[Dict[str, Any]] = [
+         "conda_env": "unidepth",
+         "env_aliases": ["unidepth", "unidepthv2", "1_unidepth", "1.unidepth"],
+         "models": [
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": True},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": True},
+-
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": True},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": True},
+-
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": False},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": True},
+-            {"name": "UniDepthV2", "module": "MDV.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": True},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": False, "est_pts": True},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vits14", "est_K": True,  "est_pts": True},
++
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": False, "est_pts": True},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitb14", "est_K": True,  "est_pts": True},
++
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": False},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": False, "est_pts": True},
++            {"name": "UniDepthV2", "module": "MDV.estimators.unidepth", "cls_name": "UnidepthEstimator", "model_name": "unidepth-v2-vitl14", "est_K": True,  "est_pts": True},
+         ],
+     },
+     {
+@@ -55,10 +55,10 @@ TASKS: List[Dict[str, Any]] = [
+         "conda_env": "metric3d",
+         "env_aliases": ["metric3d", "metric3dv2", "metric3d_v2", "2_metric3d", "2.metric3d"],
+         "models": [
+-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_small",      "est_K": False, "est_pts": False},
+-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_large",      "est_K": False, "est_pts": False},
+-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_giant2",     "est_K": False, "est_pts": False},
+-            {"name": "Metric3D_V2", "module": "MDV.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_convnext_large", "est_K": False, "est_pts": False},
++            {"name": "Metric3D_V2", "module": "MDV.estimators.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_small",      "est_K": False, "est_pts": False},
++            {"name": "Metric3D_V2", "module": "MDV.estimators.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_large",      "est_K": False, "est_pts": False},
++            {"name": "Metric3D_V2", "module": "MDV.estimators.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_vit_giant2",     "est_K": False, "est_pts": False},
++            {"name": "Metric3D_V2", "module": "MDV.estimators.metric3d", "cls_name": "Metric3DEstimator", "model_name": "metric3d_convnext_large", "est_K": False, "est_pts": False},
+         ],
+     },
+     {
+@@ -67,9 +67,9 @@ TASKS: List[Dict[str, Any]] = [
+         "conda_env": "zoedepth",
+         "env_aliases": ["zoedepth", "zeodepth", "zoe", "3.zoedepth", "3_zoedepth"],
+         "models": [
+-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_NK", "est_K": False, "est_pts": False},
+-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_N",  "est_K": False, "est_pts": False},
+-            {"name": "ZoeDepth", "module": "MDV.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_K",  "est_K": False, "est_pts": False},
++            {"name": "ZoeDepth", "module": "MDV.estimators.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_NK", "est_K": False, "est_pts": False},
++            {"name": "ZoeDepth", "module": "MDV.estimators.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_N",  "est_K": False, "est_pts": False},
++            {"name": "ZoeDepth", "module": "MDV.estimators.zoedepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_K",  "est_K": False, "est_pts": False},
+         ],
+     },
+     {
+@@ -89,16 +89,16 @@ TASKS: List[Dict[str, Any]] = [
+         ],
+         "models": [
+             # Depth Anything V2 (Metric Indoor / Outdoor)
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-small",  "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-base",   "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-large",  "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-small", "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-base",  "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV2", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-large", "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-small",  "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-base",   "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-indoor-large",  "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-small", "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-base",  "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV2", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV2Estimator", "model_name": "dav2-metric-outdoor-large", "est_K": False, "est_pts": False},
+             # Depth Anything V3 (Metric / Nested)
+-            {"name": "DepthAnythingV3", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3metric-large",       "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV3", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3nested-giant-large", "est_K": False, "est_pts": False},
+-            {"name": "DepthAnythingV3", "module": "MDV.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3nested-giant-large", "est_K": True,  "est_pts": False},
++            {"name": "DepthAnythingV3", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3metric-large",       "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV3", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3nested-giant-large", "est_K": False, "est_pts": False},
++            {"name": "DepthAnythingV3", "module": "MDV.estimators.depth_anything", "cls_name": "DepthAnythingV3Estimator", "model_name": "da3nested-giant-large", "est_K": True,  "est_pts": False},
+         ],
+     },
+     {
+@@ -107,9 +107,9 @@ TASKS: List[Dict[str, Any]] = [
+         "conda_env": "nddepth",
+         "env_aliases": ["nddepth", "nd_depth", "5_nddepth", "5.nddepth"],
+         "models": [
+-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_N",  "est_K": False, "est_pts": False},
+-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_K",  "est_K": False, "est_pts": False},
+-            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_KO", "est_K": False, "est_pts": False},
++            {"name": "NDDepth", "module": "MDV.estimators.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_N",  "est_K": False, "est_pts": False},
++            {"name": "NDDepth", "module": "MDV.estimators.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_K",  "est_K": False, "est_pts": False},
++            {"name": "NDDepth", "module": "MDV.estimators.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_KO", "est_K": False, "est_pts": False},
+         ],
+     },
+     {
+@@ -125,8 +125,8 @@ TASKS: List[Dict[str, Any]] = [
+             "6.patchrefinerv2",
+         ],
+         "models": [
+-            {"name": "PatchRefinerV2", "module": "MDV.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_u4k",        "est_K": False, "est_pts": False},
+-            {"name": "PatchRefinerV2", "module": "MDV.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_cityscapes", "est_K": False, "est_pts": False},
++            {"name": "PatchRefinerV2", "module": "MDV.estimators.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_u4k",        "est_K": False, "est_pts": False},
++            {"name": "PatchRefinerV2", "module": "MDV.estimators.patchrefinerv2", "cls_name": "PatchRefinerV2Estimator", "model_name": "patchrefinerv2_cityscapes", "est_K": False, "est_pts": False},
+         ],
+     },
+     {
+@@ -142,7 +142,7 @@ TASKS: List[Dict[str, Any]] = [
+             "7.metadepth",
+         ],
+         "models": [
+-            {"name": "MetaDepth", "module": "MDV.metadepth", "cls_name": "MetaDepthEstimator", "model_name": "hyden_mogev2_metric_point", "est_K": True, "est_pts": True},
++            {"name": "MetaDepth", "module": "MDV.estimators.metadepth", "cls_name": "MetaDepthEstimator", "model_name": "hyden_mogev2_metric_point", "est_K": True, "est_pts": True},
+         ],
+     },
+ ]
+@@ -608,33 +608,36 @@ _SAVE_OPTION_KEYWORD_MAP: Dict[str, int] = {
+     "intrinsics": 3,
+     "npy": 4,
+     "depth_npy": 4,
++    "calib": 5,
++    "tof": 5,
++    "calib_vis": 5,
+ }
+ 
+ 
+-def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool]:
+-    """이미지별 추가 저장 항목 입력('0', '1,2', '1-4', '1,4', 'depth,npy', 'all' 등)을 파싱합니다.
++def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool, bool]:
++    """이미지별 추가 저장 항목 입력('0', '1,2', '1-5', '1,4,5', 'depth,npy,calib', 'all' 등)을 파싱합니다.
+ 
+     Returns:
+-        (save_depth_vis, save_dist_vis, save_est_k, save_depth_npy)
++        (save_depth_vis, save_dist_vis, save_est_k, save_depth_npy, save_calib_vis)
+     """
+     text = raw_input.strip().lower()
+     if text in ("", "0", "n", "no", "false", "f", "x", "none"):
+-        return False, False, False, False
++        return False, False, False, False, False
+     if text in ("a", "all", "*", "전체", "y", "yes", "true", "t", "o", "full"):
+-        return True, True, True, True
++        return True, True, True, True, True
+ 
+     tokens = [tok.strip() for tok in re.split(r"[,\s]+", text) if tok.strip()]
+     if not tokens:
+-        return False, False, False, False
++        return False, False, False, False, False
+ 
+     selected: set[int] = set()
+-    valid_ids = {1, 2, 3, 4}
++    valid_ids = {1, 2, 3, 4, 5}
+ 
+     for tok in tokens:
+         if tok in ("0", "none"):
+             if len(tokens) > 1:
+                 raise ValueError("0(저장 안 함)은 다른 저장 항목과 함께 선택할 수 없습니다.")
+-            return False, False, False, False
++            return False, False, False, False, False
+ 
+         if tok in _SAVE_OPTION_KEYWORD_MAP:
+             selected.add(_SAVE_OPTION_KEYWORD_MAP[tok])
+@@ -649,7 +652,7 @@ def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool]:
+             invalid = [n for n in nums if n not in valid_ids]
+             if invalid:
+                 raise ValueError(
+-                    f"유효하지 않은 저장 항목 범위입니다: '{tok}' (선택 가능: 0 또는 1~4)"
++                    f"유효하지 않은 저장 항목 범위입니다: '{tok}' (선택 가능: 0 또는 1~5)"
+                 )
+             selected.update(nums)
+             continue
+@@ -658,16 +661,16 @@ def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool]:
+             num = int(tok)
+             if num not in valid_ids:
+                 raise ValueError(
+-                    f"유효하지 않은 저장 항목 번호입니다: '{num}' (선택 가능: 0 또는 1~4)"
++                    f"유효하지 않은 저장 항목 번호입니다: '{num}' (선택 가능: 0 또는 1~5)"
+                 )
+             selected.add(num)
+             continue
+ 
+         raise ValueError(
+-            f"인식할 수 없는 입력입니다: '{tok}' (예: 0, 1,2, 1-4, 1,4, all, depth,npy)"
++            f"인식할 수 없는 입력입니다: '{tok}' (예: 0, 1,2, 1-5, 1,4,5, all, depth,npy,calib)"
+         )
+ 
+-    return (1 in selected, 2 in selected, 3 in selected, 4 in selected)
++    return (1 in selected, 2 in selected, 3 in selected, 4 in selected, 5 in selected)
+ 
+ 
+ def format_save_options_label(
+@@ -675,6 +678,7 @@ def format_save_options_label(
+     save_dist_vis: bool,
+     save_est_k: bool,
+     save_depth_npy: bool,
++    save_calib_vis: bool = False,
+ ) -> str:
+     """선택된 이미지별 저장 항목을 사람이 읽기 쉬운 문자열로 반환합니다."""
+     items: List[str] = []
+@@ -686,13 +690,15 @@ def format_save_options_label(
+         items.append("intrinsics_estimated.txt")
+     if save_depth_npy:
+         items.append("depth_*.npy")
++    if save_calib_vis:
++        items.append("tof_overlay+calib_fit.png")
+     if not items:
+         return "저장 안 함 (CSV 및 TXT 통계 리포트만 생성 - 공간 절약)"
+     return " + ".join(items)
+ 
+ 
+-def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool]:
+-    """대화형 콘솔 화면에서 이미지별 추가 결과 저장 항목(시각화/K/.npy)을 복수/범위 선택받습니다."""
++def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool, bool]:
++    """대화형 콘솔 화면에서 이미지별 추가 결과 저장 항목(시각화/K/.npy/보정그래프)을 복수/범위 선택받습니다."""
+     print("\n" + "-" * 78)
+     print(" [4단계] 이미지별 추가 결과 저장 항목 선택 (복수/범위 선택 가능)")
+     print("-" * 78)
+@@ -701,8 +707,9 @@ def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool]:
+     print("  [2] 거리 측정 오버레이 이미지 (dist_result.png)")
+     print("  [3] 추정 카메라 파라미터      (intrinsics_estimated.txt, est_K=True 시)")
+     print("  [4] 순수 깊이 배열           (depth_metric.npy / depth_rel_*.npy)")
+-    print("  [all / a / y]   전체 항목 저장 (1 ~ 4)")
+-    print("  ※ 입력 예시: 0 (저장 안 함) | 1,2 (시각화만) | 1,4 (깊이+npy) | 1-4 또는 all (전체)")
++    print("  [5] 센서 보정 시각화         (tof_overlay.png + calib_fit.png, 보정 실행 시)")
++    print("  [all / a / y]   전체 항목 저장 (1 ~ 5)")
++    print("  ※ 입력 예시: 0 (저장 안 함) | 1,2 (시각화만) | 2,5 (거리+보정) | 1-5 또는 all (전체)")
+ 
+     while True:
+         try:
+@@ -735,6 +742,11 @@ def build_worker_python_args(
+     save_depth_npy: bool,
+     dataset_dir: str,
+     output_dir: str,
++    save_calib_vis: bool = False,
++    depth_extract_mode: str = "median",
++    depth_extract_modes: Optional[str] = None,
++    fg_percentile: float = 20.0,
++    calibrators: Optional[str] = None,
+ ) -> List[str]:
+     """execute_all.py 자신을 워커 모드로 호출하기 위한 Python CLI 인자 리스트를 생성합니다."""
+     worker_args = [
+@@ -754,7 +766,17 @@ def build_worker_python_args(
+         "1" if save_est_k else "0",
+         "--save-depth-npy",
+         "1" if save_depth_npy else "0",
++        "--save-calib-vis",
++        "1" if save_calib_vis else "0",
++        "--depth-extract-mode",
++        str(depth_extract_mode),
++        "--fg-percentile",
++        str(fg_percentile),
+     ]
++    if depth_extract_modes:
++        worker_args.extend(["--depth-extract-modes", str(depth_extract_modes)])
++    if calibrators:
++        worker_args.extend(["--calibrators", str(calibrators)])
+ 
+     if selected_model_indices is not None and len(selected_model_indices) < total_models_count:
+         worker_args.extend([
+@@ -781,6 +803,11 @@ def execute_worker_task(
+     save_dist_vis: bool,
+     save_est_k: bool,
+     save_depth_npy: bool = False,
++    save_calib_vis: bool = False,
++    depth_extract_mode: str = "median",
++    depth_extract_modes: Optional[str] = None,
++    fg_percentile: float = 20.0,
++    calibrators: Optional[str] = None,
+ ) -> None:
+     """각 알고리즘의 가상환경 내부에서 실행되는 워커 진입점입니다.
+     알고리즘별 main 파일을 참조하지 않고 Estimator 클래스를 동적 로드하여 run_benchmark를 직접 실행합니다.
+@@ -843,6 +870,10 @@ def execute_worker_task(
+             cfg_entry["predict_kwargs"] = dict(m_spec["predict_kwargs"])
+         if "kernel_size" in m_spec:
+             cfg_entry["kernel_size"] = m_spec["kernel_size"]
++        if "depth_extract_mode" in m_spec:
++            cfg_entry["depth_extract_mode"] = m_spec["depth_extract_mode"]
++        if "fg_percentile" in m_spec:
++            cfg_entry["fg_percentile"] = m_spec["fg_percentile"]
+         if "vis_mode" in m_spec:
+             cfg_entry["vis_mode"] = m_spec["vis_mode"]
+ 
+@@ -889,6 +920,11 @@ def execute_worker_task(
+         save_dist_vis=save_dist_vis,
+         save_est_k=save_est_k,
+         save_depth_npy=save_depth_npy,
++        save_calib_vis=save_calib_vis,
++        depth_extract_mode=depth_extract_mode,
++        depth_extract_modes=depth_extract_modes,
++        fg_percentile=fg_percentile,
++        calibrators=calibrators,
+     )
+ 
+ 
+@@ -943,6 +979,30 @@ def build_arg_parser() -> argparse.ArgumentParser:
+         default=DEFAULT_OUTPUT_DIR,
+         help=f"추론 결과 저장 루트 폴더 (기본값: {DEFAULT_OUTPUT_DIR})",
+     )
++    parser.add_argument(
++        "--depth-extract-mode",
++        choices=("median", "foreground"),
++        default="median",
++        help="측정점 국소 패치 깊이 추출 방식 (기본값: median | foreground=모서리 배경번짐 완화 전경우선)",
++    )
++    parser.add_argument(
++        "--fg-percentile",
++        type=float,
++        default=20.0,
++        help="depth-extract-mode=foreground일 때 사용할 하위 백분위수 (기본값: 20.0)",
++    )
++    parser.add_argument(
++        "--depth-extract-modes",
++        type=str,
++        default=None,
++        help="복수 깊이 추출 방식 동시 비교 (예: 'median,foreground'). 지정 시 다중 조건 비교 모드 활성화",
++    )
++    parser.add_argument(
++        "--calibrators",
++        type=str,
++        default=None,
++        help="센서 보정 전략 지정 (예: 'auto', 'none,scale,ransac_local_scale', 'inv_affine'). 미지정 시 미보정",
++    )
+ 
+     # 내부 서브프로세스 워커 전용 인자
+     parser.add_argument("--worker-task-id", type=int, default=None, help=argparse.SUPPRESS)
+@@ -952,11 +1012,12 @@ def build_arg_parser() -> argparse.ArgumentParser:
+     parser.add_argument("--save-dist-vis", type=int, default=1, help=argparse.SUPPRESS)
+     parser.add_argument("--save-est-k", type=int, default=1, help=argparse.SUPPRESS)
+     parser.add_argument("--save-depth-npy", type=int, default=0, help=argparse.SUPPRESS)
++    parser.add_argument("--save-calib-vis", type=int, default=0, help=argparse.SUPPRESS)
+     return parser
+ 
+ 
+-def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool]:
+-    """CLI `--save-images` 인자를 파싱하여 (depth_vis, dist_vis, est_k, depth_npy)를 반환합니다."""
++def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool, bool]:
++    """CLI `--save-images` 인자를 파싱하여 (depth_vis, dist_vis, est_k, depth_npy, calib_vis)를 반환합니다."""
+     return parse_save_options(opt_str)
+ 
+ 
+@@ -987,6 +1048,11 @@ def main() -> None:
+                 save_dist_vis=bool(args.save_dist_vis),
+                 save_est_k=bool(args.save_est_k),
+                 save_depth_npy=bool(args.save_depth_npy),
++                save_calib_vis=bool(args.save_calib_vis),
++                depth_extract_mode=str(args.depth_extract_mode),
++                depth_extract_modes=args.depth_extract_modes,
++                fg_percentile=float(args.fg_percentile),
++                calibrators=args.calibrators,
+             )
+         except KeyboardInterrupt:
+             sys.exit(130)
+@@ -1063,17 +1129,17 @@ def main() -> None:
+ 
+     # 5. 이미지별 추가 결과 저장 항목 선택 (CLI 인자 또는 대화형 입력)
+     if args.save_images is not None:
+-        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy = parse_cli_image_option(
++        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy, save_calib_vis = parse_cli_image_option(
+             args.save_images
+         )
+     else:
+-        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy = (
++        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy, save_calib_vis = (
+             prompt_image_saving_selection()
+         )
+ 
+     # 실행 설정 최종 요약 출력
+     img_mode_label = format_save_options_label(
+-        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy
++        save_depth_vis, save_dist_vis, save_est_k, save_depth_npy, save_calib_vis
+     )
+ 
+     sc_summary_label = (
+@@ -1119,8 +1185,13 @@ def main() -> None:
+             save_dist_vis=save_dist_vis,
+             save_est_k=save_est_k,
+             save_depth_npy=save_depth_npy,
++            save_calib_vis=save_calib_vis,
+             dataset_dir=args.dataset_dir,
+             output_dir=args.output_dir,
++            depth_extract_mode=str(args.depth_extract_mode),
++            depth_extract_modes=args.depth_extract_modes,
++            fg_percentile=float(args.fg_percentile),
++            calibrators=args.calibrators,
+         )
+ 
+         print("\n" + "#" * 78)
+diff --git a/export_chart_datasets.py b/export_chart_datasets.py
+index b617ad2..33429b8 100644
+--- a/export_chart_datasets.py
++++ b/export_chart_datasets.py
+@@ -231,38 +231,67 @@ def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+     }
+ 
+ 
+-def load_angle_mapping(
+-    angle_json_path: str,
++def load_dataset_shooting_angles(
++    dataset_dir: str = "test_dataset",
+ ) -> Tuple[Dict[Tuple[str, str], Dict[str, Any]], Dict[Tuple[str, str], Dict[str, Any]]]:
+-    """angle_mapping.json을 로드하여 (scenario, folder_name) 및 (scenario, raw_name) 매핑 딕셔너리를 반환합니다."""
++    """test_dataset/ 하위의 각 이미지 메타 JSON에서 shooting_angle(pitch_deg, yaw_deg, roll_deg)을 로드하여
++    (scenario, folder_name) 및 (scenario, raw_name) 매핑 딕셔너리를 반환합니다.
++    """
+     by_folder: Dict[Tuple[str, str], Dict[str, Any]] = {}
+     by_raw: Dict[Tuple[str, str], Dict[str, Any]] = {}
+ 
+-    if not os.path.exists(angle_json_path):
+-        print(f"[경고] '{angle_json_path}' 파일이 존재하지 않습니다. pitch/yaw 컬럼은 NaN으로 처리됩니다.")
+-        return by_folder, by_raw
+-
+-    try:
+-        with open(angle_json_path, "r", encoding="utf-8") as f:
+-            data = json.load(f)
+-    except Exception as exc:
+-        print(f"[경고] '{angle_json_path}' 파싱 실패 ({exc}). pitch/yaw 컬럼은 NaN으로 처리됩니다.")
++    if not dataset_dir or not os.path.isdir(dataset_dir):
++        print(
++            f"[경고] 데이터셋 디렉터리 '{dataset_dir}'를 찾을 수 없습니다. "
++            "결과 CSV의 shooting_* 컬럼만 사용합니다."
++        )
+         return by_folder, by_raw
+ 
+-    for scenario_name, items in data.items():
+-        if not isinstance(items, list):
++    for scenario_name in sorted(os.listdir(dataset_dir)):
++        scenario_path = os.path.join(dataset_dir, scenario_name)
++        if not os.path.isdir(scenario_path) or scenario_name.startswith("."):
+             continue
+-        for item in items:
+-            if not isinstance(item, dict):
++
++        for entry_name in sorted(os.listdir(scenario_path)):
++            if entry_name == "calibration" or entry_name.startswith("."):
++                continue
++            img_dir = os.path.join(scenario_path, entry_name)
++            if not os.path.isdir(img_dir):
++                continue
++
++            json_path = os.path.join(img_dir, f"{entry_name}.json")
++            if not os.path.isfile(json_path):
++                # 폴더명과 JSON 파일명이 다를 경우 내부 첫 번째 .json 탐색
++                cand_jsons = sorted(glob.glob(os.path.join(img_dir, "*.json")))
++                if not cand_jsons:
++                    continue
++                json_path = cand_jsons[0]
++
++            try:
++                with open(json_path, "r", encoding="utf-8") as f:
++                    meta = json.load(f)
++            except Exception:
++                continue
++
++            if not isinstance(meta, dict):
++                continue
++            raw_ang = meta.get("shooting_angle")
++            if not isinstance(raw_ang, dict):
++                continue
++
++            pitch = raw_ang.get("pitch_deg")
++            yaw = raw_ang.get("yaw_deg")
++            roll = raw_ang.get("roll_deg")
++            if pitch is None and yaw is None and roll is None:
+                 continue
+-            folder_name = str(item.get("folder_name", "")).strip()
+-            raw_name = str(item.get("raw_name", "")).strip() or extract_raw_name(folder_name)
++
+             info = {
+-                "pitch": item.get("pitch", np.nan),
+-                "yaw": item.get("yaw", np.nan),
++                "pitch": float(pitch) if pitch is not None else np.nan,
++                "yaw": float(yaw) if yaw is not None else np.nan,
++                "roll": float(roll) if roll is not None else np.nan,
+             }
+-            if folder_name:
+-                by_folder[(scenario_name, folder_name)] = info
++            by_folder[(scenario_name, entry_name)] = info
++            raw_name = extract_raw_name(entry_name)
+             if raw_name:
+                 by_raw[(scenario_name, raw_name)] = info
+ 
+@@ -271,9 +300,12 @@ def load_angle_mapping(
+ 
+ def load_and_preprocess_data(
+     result_dir: str = "test_result",
+-    angle_json_path: str = "angle_mapping.json",
++    dataset_dir: str = "test_dataset",
+ ) -> pd.DataFrame:
+-    """test_result/ 하위의 모든 result_*_result.csv를 재귀적으로 탐색하여 통합 DataFrame으로 병합·전처리합니다."""
++    """test_result/ 하위의 모든 result_*_result.csv를 재귀적으로 탐색하여 통합 DataFrame으로 병합·전처리합니다.
++    촬영 각도(pitch/yaw/roll)는 결과 CSV의 shooting_* 컬럼을 1순위로 사용하고,
++    누락된 경우 dataset_dir 내 이미지 메타 JSON의 shooting_angle을 폴백으로 참조합니다.
++    """
+     if not os.path.exists(result_dir):
+         raise FileNotFoundError(f"결과 디렉터리를 찾을 수 없습니다: '{result_dir}'")
+ 
+@@ -285,7 +317,7 @@ def load_and_preprocess_data(
+             f"'{result_dir}' 하위에서 'result_*_result.csv' 파일을 찾을 수 없습니다."
+         )
+ 
+-    angle_by_folder, angle_by_raw = load_angle_mapping(angle_json_path)
++    angle_by_folder, angle_by_raw = load_dataset_shooting_angles(dataset_dir)
+     frames: List[pd.DataFrame] = []
+ 
+     for csv_path in csv_files:
+@@ -322,30 +354,62 @@ def load_and_preprocess_data(
+         if "method" not in df_part.columns:
+             df_part["method"] = cfg_meta["track"]
+ 
++        csv_pitches = (
++            pd.to_numeric(df_part["shooting_pitch_deg"], errors="coerce").tolist()
++            if "shooting_pitch_deg" in df_part.columns
++            else [np.nan] * len(df_part)
++        )
++        csv_yaws = (
++            pd.to_numeric(df_part["shooting_yaw_deg"], errors="coerce").tolist()
++            if "shooting_yaw_deg" in df_part.columns
++            else [np.nan] * len(df_part)
++        )
++        csv_rolls = (
++            pd.to_numeric(df_part["shooting_roll_deg"], errors="coerce").tolist()
++            if "shooting_roll_deg" in df_part.columns
++            else [np.nan] * len(df_part)
++        )
++
+         pitches: List[float] = []
+         yaws: List[float] = []
+-        for img_val in df_part.get("image_name", pd.Series(dtype=str)):
+-            img_str = str(img_val).strip()
+-            img_clean = (
+-                os.path.splitext(img_str)[0]
+-                if img_str.lower().endswith((".bmp", ".png", ".jpg", ".jpeg", ".tif", ".tiff"))
+-                else img_str
+-            )
+-            raw_str = extract_raw_name(img_clean)
+-
+-            ang = angle_by_folder.get((scenario_name, img_clean))
+-            if ang is None:
+-                ang = angle_by_raw.get((scenario_name, raw_str))
+-
+-            if ang is not None:
+-                pitches.append(float(ang["pitch"]) if ang.get("pitch") is not None else np.nan)
+-                yaws.append(float(ang["yaw"]) if ang.get("yaw") is not None else np.nan)
+-            else:
+-                pitches.append(np.nan)
+-                yaws.append(np.nan)
++        rolls: List[float] = []
++        img_series = df_part["image_name"] if "image_name" in df_part.columns else pd.Series([""] * len(df_part))
++
++        for img_val, c_p, c_y, c_r in zip(img_series, csv_pitches, csv_yaws, csv_rolls):
++            # 1순위: 결과 CSV 자체의 shooting_pitch_deg / shooting_yaw_deg / shooting_roll_deg
++            p_val = float(c_p) if pd.notna(c_p) else np.nan
++            y_val = float(c_y) if pd.notna(c_y) else np.nan
++            r_val = float(c_r) if pd.notna(c_r) else np.nan
++
++            # 2순위: CSV에 각도가 누락된 경우 test_dataset/ 이미지 메타 JSON의 shooting_angle 참조
++            if pd.isna(p_val) or pd.isna(y_val) or pd.isna(r_val):
++                img_str = str(img_val).strip()
++                img_clean = (
++                    os.path.splitext(img_str)[0]
++                    if img_str.lower().endswith((".bmp", ".png", ".jpg", ".jpeg", ".tif", ".tiff"))
++                    else img_str
++                )
++                raw_str = extract_raw_name(img_clean)
++
++                ang = angle_by_folder.get((scenario_name, img_clean))
++                if ang is None:
++                    ang = angle_by_raw.get((scenario_name, raw_str))
++
++                if ang is not None:
++                    if pd.isna(p_val) and pd.notna(ang.get("pitch")):
++                        p_val = float(ang["pitch"])
++                    if pd.isna(y_val) and pd.notna(ang.get("yaw")):
++                        y_val = float(ang["yaw"])
++                    if pd.isna(r_val) and pd.notna(ang.get("roll")):
++                        r_val = float(ang["roll"])
++
++            pitches.append(p_val)
++            yaws.append(y_val)
++            rolls.append(r_val)
+ 
+         df_part["pitch"] = pitches
+         df_part["yaw"] = yaws
++        df_part["roll"] = rolls
+         frames.append(df_part)
+ 
+     if not frames:
+@@ -361,6 +425,10 @@ def load_and_preprocess_data(
+         "distance_m",
+         "pitch",
+         "yaw",
++        "roll",
++        "shooting_pitch_deg",
++        "shooting_yaw_deg",
++        "shooting_roll_deg",
+         "inference_time_s",
+         "inference_time_ms",
+         "model_vram_mb",
+@@ -2135,9 +2203,9 @@ def main() -> None:
+         help="알고리즘 평가 결과 루트 폴더 경로 (기본값: test_result)",
+     )
+     parser.add_argument(
+-        "--angle-json",
+-        default="angle_mapping.json",
+-        help="촬영 각도 매핑 JSON 파일 경로 (기본값: angle_mapping.json)",
++        "--dataset-dir",
++        default="test_dataset",
++        help="데이터셋 루트 폴더 경로 (CSV에 각도 컬럼이 없을 때 이미지 메타 JSON의 shooting_angle 참조, 기본값: test_dataset)",
+     )
+     parser.add_argument(
+         "--output-dir",
+@@ -2153,7 +2221,7 @@ def main() -> None:
+     # 1. 데이터 로드 및 전처리
+     df = load_and_preprocess_data(
+         result_dir=args.result_dir,
+-        angle_json_path=args.angle_json,
++        dataset_dir=args.dataset_dir,
+     )
+     print(f"• 통합 로드 완료  : 총 {len(df):,} 행")
+     print(f"  - 시나리오 수   : {df['scenario'].nunique()} 개")

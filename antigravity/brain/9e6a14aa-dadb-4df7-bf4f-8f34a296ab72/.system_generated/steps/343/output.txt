@@ -1,0 +1,15 @@
+The search for "site:research-collection.ethz.ch "UniDepthV2" "6.8" OR "7.8" OR "22.1" OR "4.68" OR "Table I" OR "Table V"" returned the following summary:
+In the research paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (authored by Luigi Piccinelli, Christos Sakaridis, Yung-Hsu Yang, Mattia Segù, Siyuan Li, Wim Abbeloos, and Luc Van Gool)[1][2], **Table V** corresponds to the **Architectural ablations**[2]. 
+
+This table evaluates the impact of various architectural additions (“+”) and subtractions (“-”) relative to the original UniDepth model[3][2]:
+* **`- SHE + Sine`**: Evaluates camera encoding using Sine encoding instead of the Spherical Harmonic Transform (SHE) of the pinhole-based pencil of rays[2].
+* **`- Attention`**: Evaluates the removal of attention layers from the decoder[2].
+* **`+ ResNet Blocks`**: Evaluates substituting the decoder's attention layers with simpler ResNet blocks[2].
+* **`+ Multi-resol.`**: Evaluates multi-resolution architectural components[2].
+
+Sources:
+[1] [scholarscouncil.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXptm_dPt5NvJo9JJRzPRYaOcrBWelRw_Y5uK09tHEUhKJRA8mIEefdlWuTpTuaXN20C1IW6tHQ7cVLOxMKbfZCC7PJQzbM4l52BBIKCEOIzF82J0UIjr6pSBSyN7duu4gbmgt2e7Am0anmFjOWzW1zVXfYzI0RgMwhIQdAYeol6Ei)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgROyUyS9l11NCTQSEyW0cZFu5FdEXX7B2zeI-NQy9SvRm6ZzY7KhbutDSW2llB2cw_wUPq6Clhv-xipVViI5ssrpkkOgMNM1Mvtv6h9NO_JG9PlhGO_Vd)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn8CTmOEzlIhJXWLOovaoFphAcJPDxfkODY5ZwHubKUqMhB26gO8zDzUW7nd9CQY0oG494iL00oZ4MeovnnUOSRdb7_M64H05_knN1oDGXyVnxt7REVRN04apy_B0DXP-2uPePIRGGxG5dLI4HgwHaeuvadfCPdHf1nVTIFhBSu1LSi7GsWsrxreZr6cNmQ0ooNP9Skjwe3KOn_NXRIvvJ50tW9CnIFgJFkrgJ)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

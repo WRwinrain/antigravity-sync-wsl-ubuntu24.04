@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+25.88%	18
+16.09%	13
+64.32%	16
+21.42%	8
+약 1.5m 내외	8
+Marigold \[15\]	9
+최저 1.92%	6
+독립 산출함	3
+검증함	12
+Zone ToF	14
+SW·HW 결합	9
+HW·AI 결합	3
+HW + AI	2
+3D 좌표	5
+3차원 좌표	25
+점군	10
+Point Cloud	20

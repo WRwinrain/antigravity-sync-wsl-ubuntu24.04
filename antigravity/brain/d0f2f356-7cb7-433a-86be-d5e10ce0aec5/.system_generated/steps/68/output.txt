@@ -1,0 +1,56 @@
+Created At: 2026-12-08T17:01:17+09:00
+Completed At: 2026-12-08T17:01:23+09:00
+The search for ""IEC/IEEE 60802" "traffic types" isochronous cyclic asynchronous TSN industrial automation" returned the following summary:
+The **IEC/IEEE 60802** standard (the *Time-Sensitive Networking Profile for Industrial Automation*) serves as a foundational blueprint for converging Operational Technology (OT) traffic on a single, deterministic Ethernet network[1][2]. 
+
+To achieve convergence without letting heavy-duty automation traffic collide with background IT data, IEC/IEEE 60802 categorizes network traffic into distinct **traffic types**[2]. Each type has specific requirements regarding latency, jitter, determinism, and reliability, allowing network engineers to map them onto proper TSN mechanisms (such as scheduled traffic, credit-based shaping, and preemption)[2][3].
+
+---
+
+### Key Traffic Types Defined in IEC/IEEE 60802
+
+1. **Isochronous Cyclic Real-Time (Isochronous / Scheduled Traffic)**
+   * **Characteristics:** Highly periodic, ultra-low latency, rigid deadlines, and zero packet-loss tolerance[4][5]. 
+   * **Application:** Hard real-time control loops, multi-axis motion control, synchronized drives, and robotics where feedback loops operate on tight sub-millisecond cycles[6][5].
+   * **TSN Mapping:** Typically mapped to IEEE 802.1Qbv (**Enhancements for Scheduled Traffic / Time-Aware Shaper**), utilizing strict time-slots (gate control lists) synchronized via gPTP (IEEE 802.1AS).
+
+2. **Cyclic-Synchronous / Cyclic-Asynchronous Real-Time (Cyclic Traffic)**
+   * **Characteristics:** Periodic data exchange, but with slightly more relaxed jitter/latency constraints compared to isochronous traffic[6][5]. It can be deterministic or have bounded latency without strict microsecond-level phase locking across all devices.
+   * **Application:** Standard PLC-to-PLC communication, closed-loop process control, and standard sensor/actuator data collection[6].
+   * **TSN Mapping:** Handled via scheduled traffic or credit-based shapers (IEEE 802.1Qav) depending on the deterministic envelope required[3].
+
+3. **Alarms and Events (Aperiodic / Event-Driven Real-Time)**
+   * **Characteristics:** Sporadic or event-triggered[6]. They are unpredictable in *when* they occur, but once triggered, they require rapid, bounded delivery (high priority) to prevent safety incidents or equipment damage.
+   * **Application:** Emergency stops, safety-rated interlocks, sequence-of-events logging, and hardware alarm triggers[6].
+   * **TSN Mapping:** Prioritized using strict priority queues, often augmented by frame preemption (IEEE 802.1Qbu / 802.3br) so that an emergency event can interrupt a lower-priority transmission instantly[4].
+
+4. **Configuration and Diagnostics**
+   * **Characteristics:** Periodic or sporadic management traffic used to configure, parameterize, and monitor industrial assets[2][6]. Lower priority than control data, but still requires reliable delivery.
+   * **Application:** Device parameterization (e.g., via OPC UA, PROFINET, EtherNet/IP configuration tools), firmware updates, and topology discovery.
+   * **TSN Mapping:** Mapped to non-critical or medium-priority queues with bounded latency expectations.
+
+5. **Network Control**
+   * **Characteristics:** Essential control plane traffic required to maintain the health, synchronization, and topology of the network itself[6].
+   * **Application:** Precision time protocol (gPTP / IEEE 802.1AS) sync messages, spanning tree protocols, and network management/routing updates.
+   * **TSN Mapping:** Given high-priority treatment to ensure that control-plane degradation does not jeopardize the data-plane.
+
+6. **Best Effort (Non-Real-Time / IT Traffic)**
+   * **Characteristics:** Unbounded latency, non-deterministic, packet loss tolerant[3]. 
+   * **Application:** Standard IT traffic, file transfers (FTP), web server hosting (HTTP/HTTPS), video surveillance, and general office communication coexisting on the converged network[6][7].
+   * **TSN Mapping:** Standard IEEE 802.1Q best-effort queues; shaped or throttled so they never starve industrial OT traffic[3].
+
+---
+
+### Summary of Convergence Goals
+By clearly defining these traffic types, IEC/IEEE 60802 ensures that **isochronous motion control, cyclic automation data, safety alarms, and best-effort IT video/data** can safely share a single wire[1][2][6]. Implementers rely on these profiles to configure bridges and end stations uniformly, guaranteeing that high-priority deterministic traffic always meets its deadlines regardless of what background IT traffic is doing[2].
+
+Sources:
+[1] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQgr6bZoViJzZe7_VRxoNPKIEqHfSCEsoQFVRXWJrdm5OWQNT3i5KqIg_tGdY_jx3YTREF9BwiNgGIoxDX-OxeckEu0nkIc5Qu1mLpSbsFJ_zNd-PZ-4NXulA-QKnuNQ==)
+[2] [iteh.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVv0ZbCPuq-qrpFZzWplYPr4p-dD7ZlqBC58Yr0dPeVJBYc3eGPtqYI4fBKX59WTBD8uotfKIdTrCASknRnQ5g1HP81p6hstwdFIqruDt9vfcaMRrZ9u82z83_feQbEszyKnFPlq1UD08coIPlBor9xOE20b4JJw1r8x0-iGe5ugNvN0Efm6n82C5_RA77ynRYWnTAn1bqr7CZCCtWEg==)
+[3] [iotdigitaltwinplm.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYT8SzZ-UCmmh8nm7P03ZKQJaNdILCL_FsKA8A6v3U6L6baMiHQ8j2GNvpVnriW0b677LQZcb6-Bv4pNYvVPFaBFXOcJPt_Cy4dfMczDWihCUshVpDy5qX8oqn558rLreMeKhzHqIUyz-hjoCMmjJvUCdrlgBtxOS9TbLHrhq9)
+[4] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8EI5Jpz8f1fHzWr_C6RZV4TAhhHEsg8edwVfwAd5KNwO6_KVpDI1Ju3tqCe4uURY-YSL2HSrQemITebO4iSrQAtKc3e6ph1G7RgyfqRBP9iaUECsqOUEzjYt01vS4Ms27cdsJHLPE1Er-hm9pkV_G0kFvzfs32vYkdYae8I6eLjz-fuYn6GVVUgRPIw==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhQVJGGisLakdCTqzztW2JSRq6M52idlzdUpxdEcEwvdeeQRobjKsm8Q6IlXDnW_ZJU1Erh2szbdTfha5Ox0A50KudBVLDfbdpRRSjeHvgiENKcYcSdYLsPQ==)
+[6] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNPwSehBHowiWtuV0tpqz0S1bcz1MBP3EfZKlGaQy3lia9DC4DvlGT3DVxGnzEo0NXYyrP-XnWXeq5qLfEKPPFECzyJ8X1mf8sp0CNwF2kHZQKylRbGXs8KPzppwOcdCBqORJRRDAJMtV6K6rXYGOiaJXoOeOdr2WNgxdiAUzMeqmolE2pZPPyFsI7Yb4=)
+[7] [industrialethernet.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlBJV7meqA0yQv520idrZZKjpAyFOPXp_ccLxfyr7nnKvIQBfX1BfJMbRBocfPfFLvNMwCzFynOdClYyUby6AJlJJkesFMMCeTYvSsODa1x3w16KWnPO98pmtYw4xusKo5RGkR7rArqGdPjbGas0RpEfBsTdUFu5At59qRxrYut_vBmIhlwVE=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

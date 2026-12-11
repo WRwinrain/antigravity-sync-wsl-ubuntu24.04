@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+base_exif: [274]
+sub_ifd: []
+_getexif tags: {'Orientation': 1}

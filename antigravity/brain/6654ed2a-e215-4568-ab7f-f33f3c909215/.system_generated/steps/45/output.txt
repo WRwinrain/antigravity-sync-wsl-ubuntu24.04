@@ -1,0 +1,65 @@
+Created At: 2026-11-25T10:42:55+09:00
+Completed At: 2026-11-25T10:42:57+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:141:            if "mmap" not in message and "memory map" not in message:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:143:            LOGGER.warning("Memory mapping unavailable for %s; retrying without mmap: %s", path.name, exc)
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:383:        except torch.cuda.OutOfMemoryError:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:386:            LOGGER.warning("GPU memory could not hold the model; falling back to CPU.")
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:412:            except torch.cuda.OutOfMemoryError:
+/home/winrain/projects/MonoDistVision/MDV/patchrefinerv2.py:433:                raise RuntimeError("PatchRefinerV2 exhausted memory with a single patch. No prediction was saved.")
+/home/winrain/projects/MonoDistVision/MDV/base.py:41:    model_vram_mb: Optional[float] = None  # 모델 가중치 상주 VRAM (단위: MB)
+/home/winrain/projects/MonoDistVision/MDV/base.py:42:    peak_vram_allocated_mb: Optional[float] = None  # 추론 중 순수 알고리즘 텐서 피크 VRAM (단위: MB)
+/home/winrain/projects/MonoDistVision/MDV/base.py:43:    peak_vram_reserved_mb: Optional[float] = None  # 추론 중 PyTorch가 실제 GPU에서 점유/예약한 피크 VRAM (단위: MB)
+/home/winrain/projects/MonoDistVision/MDV/base.py:53:    model_vram_mb: Optional[float] = None
+/home/winrain/projects/MonoDistVision/MDV/base.py:54:    peak_vram_allocated_mb: Optional[float] = None
+/home/winrain/projects/MonoDistVision/MDV/base.py:55:    peak_vram_reserved_mb: Optional[float] = None
+/home/winrain/projects/MonoDistVision/MDV/base.py:60:    `torch.cuda.is_available()` 가 True 라도, 설치된 torch 빌드가 해당 GPU의
+/home/winrain/projects/MonoDistVision/MDV/base.py:63:    (예: torch 2.14+cu130 빌드 + Pascal 세대 GPU인 Quadro P4000 = sm_61)
+/home/winrain/projects/MonoDistVision/MDV/base.py:87:                gpu_name = torch.cuda.get_device_name(0)
+/home/winrain/projects/MonoDistVision/MDV/base.py:89:                gpu_cc = f"sm_{major}{minor}"
+/home/winrain/projects/MonoDistVision/MDV/base.py:91:                gpu_name, gpu_cc = "unknown", "unknown"
+/home/winrain/projects/MonoDistVision/MDV/base.py:99:                f"         GPU         : {gpu_name} ({gpu_cc})\n"
+/home/winrain/projects/MonoDistVision/MDV/base.py:103:                "         -> GPU 를 쓰려면 이 GPU 아키텍처를 포함한 torch 빌드로"
+/home/winrain/projects/MonoDistVision/MDV/base.py:109:    """예외 트레이스백이 붙잡고 있는 스택 프레임 내 GPU 텐서 참조를 즉시 해제합니다."""
+/home/winrain/projects/MonoDistVision/MDV/base.py:147:def clear_vram_cache() -> None:
+/home/winrain/projects/MonoDistVision/MDV/base.py:164:    """발생한 예외가 CUDA Out-Of-Memory(VRAM 부족) 에러인지 판별합니다."""
+/home/winrain/projects/MonoDistVision/MDV/base.py:165:    if isinstance(exc, torch.cuda.OutOfMemoryError):
+/home/winrain/projects/MonoDistVision/MDV/base.py:169:        if "out of memory" in str(exc).lower():
+/home/winrain/projects/MonoDistVision/MDV/base.py:172:    return "cuda out of memory" in msg or "cuda error: out of memory" in msg or "cudart_types.html" in msg
+/home/winrain/projects/MonoDistVision/MDV/base.py:256:        """모델을 지정된 디바이스로 이동하며, GPU VRAM 부족(OOM) 시 자동으로 CPU로 폴백합니다."""
+/home/winrain/projects/MonoDistVision/MDV/base.py:269:                    f"[VRAM Warning] '{self.model_name}' 모델 가중치가 현재 GPU VRAM 용량을 초과하여 "
+/home/winrain/projects/MonoDistVision/MDV/base.py:272:                clear_vram_cache()
+/home/winrain/projects/MonoDistVision/MDV/base.py:277:                clear_vram_cache()
+/home/winrain/projects/MonoDistVision/MDV/base.py:283:        """GPU에 상주하는 모델 가중치/버퍼의 VRAM 용량(MB)을 계산합니다."""
+/home/winrain/projects/MonoDistVision/MDV/base.py:288:        # da3nested 등 이미지 간 CPU 스와핑 최적화가 적용된 모델은 추론 시 GPU에 올라가는 최대 브랜치 가중치 크기를 계산
+/home/winrain/projects/MonoDistVision/MDV/base.py:317:        """모든 세대 GPU(GTX 970/1050/1650 ~ RTX 3060/3070/4080) 호환 안전 추론 래퍼.
+/home/winrain/projects/MonoDistVision/MDV/base.py:320:        2단계: 추론 중 VRAM 부족(OOM) 발생 시 트레이스백 프레임 해제 및 캐시 정리 후 FP16(autocast) 재시도
+/home/winrain/projects/MonoDistVision/MDV/base.py:321:        3단계: FP16에서도 VRAM이 부족할 경우 모델을 CPU로 내려 완주
+/home/winrain/projects/MonoDistVision/MDV/base.py:322:        4단계: 매 이미지 추론 종료 즉시 미사용 VRAM 캐시 정리
+/home/winrain/projects/MonoDistVision/MDV/base.py:324:        clear_vram_cache()
+/home/winrain/projects/MonoDistVision/MDV/base.py:331:                alloc_before = torch.cuda.memory_allocated(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:332:                torch.cuda.reset_peak_memory_stats(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:340:                peak_alloc = torch.cuda.max_memory_allocated(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:341:                peak_reserved = torch.cuda.max_memory_reserved(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:342:                result.model_vram_mb = self._measure_model_weight_mb(alloc_before)
+/home/winrain/projects/MonoDistVision/MDV/base.py:343:                result.peak_vram_allocated_mb = peak_alloc / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/base.py:344:                result.peak_vram_reserved_mb = peak_reserved / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/base.py:346:                result.model_vram_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:347:                result.peak_vram_allocated_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:348:                result.peak_vram_reserved_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:351:            clear_vram_cache()
+/home/winrain/projects/MonoDistVision/MDV/base.py:357:            clear_vram_cache()
+/home/winrain/projects/MonoDistVision/MDV/base.py:361:                f"    [VRAM Warning] '{self.model_name}' 기본 추론 중 VRAM 부족 감지 -> "
+/home/winrain/projects/MonoDistVision/MDV/base.py:370:                alloc_before = torch.cuda.memory_allocated(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:371:                torch.cuda.reset_peak_memory_stats(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:379:                peak_alloc = torch.cuda.max_memory_allocated(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:380:                peak_reserved = torch.cuda.max_memory_reserved(self.device)
+/home/winrain/projects/MonoDistVision/MDV/base.py:381:                result.model_vram_mb = self._measure_model_weight_mb(alloc_before)
+/home/winrain/projects/MonoDistVision/MDV/base.py:382:                result.peak_vram_allocated_mb = peak_alloc / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/base.py:383:                result.peak_vram_reserved_mb = peak_reserved / (1024.0 * 1024.0)
+/home/winrain/projects/MonoDistVision/MDV/base.py:385:                result.model_vram_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:386:                result.peak_vram_allocated_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:387:                result.peak_vram_reserved_mb = 0.0
+/home/winrain/projects/MonoDistVision/MDV/base.py:390:            clear_vram_cache()

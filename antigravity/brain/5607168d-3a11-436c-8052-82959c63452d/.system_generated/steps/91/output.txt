@@ -1,0 +1,18 @@
+Created At: 2026-12-09T12:50:46+09:00
+Completed At: 2026-12-09T12:50:33+09:00
+Command exited with code 0.
+
+Command output:
+SUCCESS: Updated /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v2.docx
+CHECK [11/18]: 0
+CHECK [11/25]: 0
+CHECK [Desktop PC]: 0
+CHECK [작성 예정]: 0
+--- TABLE 44 ---
+모델 및 백본 구성 | Jetson AGX Orin FPS (추론시간) | 참고 PC FPS | Short Range 오차 (전체 오차) | 목표(5 FPS / 5%) 충족 평가
+UniDepthV2 (vits14, Track C) | 5.98 FPS (167.22 ms) | 6.55 FPS | 55.75% (전체 113.91%) | 속도 충족 / 정확도 미달
+Metric3D_V2 (vit_small, Track A) | 4.79 FPS (208.97 ms) | 7.39 FPS | 43.23% (전체 118.68%) | 속도 근접 / 정확도 미달
+UniDepthV2 (vitb14, Track C) | 4.01 FPS (249.54 ms) | 6.17 FPS | 34.32% (전체 83.83%) | 속도-정확도 준실시간 균형점
+UniDepthV2 (vitl14, Track C) | 2.56 FPS (390.06 ms) | 2.86 FPS | 29.45% (전체 67.23%) | 속도·오차 기준 미달
+NDDepth (NDDepth_N, Track A) | 1.04 FPS (957.49 ms) | 1.69 FPS | 26.35% (2.0m 17.14%) | 정확도 상위 / 속도·오차 미달
+ZoeDepth (ZoeD_NK, Track A) | 0.99 FPS (1,014.75 ms) | 1.76 FPS | 25.88% (2.0m 16.09%) | 정확도 최상위 / 속도·오차 미달

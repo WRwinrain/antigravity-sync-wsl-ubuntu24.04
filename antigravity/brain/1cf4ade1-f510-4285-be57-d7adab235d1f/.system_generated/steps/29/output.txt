@@ -1,0 +1,25 @@
+Created At: 2026-12-03T17:58:51+09:00
+Completed At: 2026-12-03T17:58:53+09:00
+Command exited with code 0.
+
+Command output:
++    "calib": 5,
++    "tof": 5,
++    "calib_vis": 5,
+-def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool]:
+-    """이미지별 추가 저장 항목 입력('0', '1,2', '1-4', '1,4', 'depth,npy', 'all' 등)을 파싱합니다.
++def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool, bool]:
++    """이미지별 추가 저장 항목 입력('0', '1,2', '1-5', '1,4,5', 'depth,npy,calib', 'all' 등)을 파싱합니다.
+-def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool]:
+-    """대화형 콘솔 화면에서 이미지별 추가 결과 저장 항목(시각화/K/.npy)을 복수/범위 선택받습니다."""
++def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool, bool]:
++    """대화형 콘솔 화면에서 이미지별 추가 결과 저장 항목(시각화/K/.npy/보정그래프)을 복수/범위 선택받습니다."""
++    parser.add_argument(
++    parser.add_argument(
++    parser.add_argument(
++    parser.add_argument(
++    parser.add_argument("--save-calib-vis", type=int, default=0, help=argparse.SUPPRESS)
+-def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool]:
+-    """CLI `--save-images` 인자를 파싱하여 (depth_vis, dist_vis, est_k, depth_npy)를 반환합니다."""
++def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool, bool]:
++    """CLI `--save-images` 인자를 파싱하여 (depth_vis, dist_vis, est_k, depth_npy, calib_vis)를 반환합니다."""

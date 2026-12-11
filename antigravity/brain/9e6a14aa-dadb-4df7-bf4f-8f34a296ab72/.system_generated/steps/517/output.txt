@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 63
+    print(f"  omath count : v13={len(d13[\"omaths\"])}  |  v14={len(d14[\"omaths\"])}")
+                                          ^
+SyntaxError: unexpected character after line continuation character

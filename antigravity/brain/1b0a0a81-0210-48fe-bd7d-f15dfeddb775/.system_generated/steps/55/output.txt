@@ -1,0 +1,24 @@
+Created At: 2026-12-02T11:32:49+09:00
+Completed At: 2026-12-02T11:32:51+09:00
+Command exited with code 0.
+
+Command output:
+합계 124
+drwxr-xr-x  4 winrain winrain  4096 12월  2 11:30 .
+drwxr-xr-x 17 winrain winrain  4096 12월  2 11:30 ..
+drwxr-xr-x  2 winrain winrain  4096 12월  2 11:13 test_input
+-rw-r--r--  1 winrain winrain 11704 12월  2 11:27 test_metric3d_depth_export.py
+drwxr-xr-x  2 winrain winrain  4096 12월  2 11:09 test_output
+-rw-r--r--  1 winrain winrain 78900 12월  2 11:29 test_tof_8x8_alignment.py
+-rw-r--r--  1 winrain winrain 12660 12월  2 11:27 test_tof_intrinsics_gen.py
+test/test_input:
+합계 14704
+drwxr-xr-x 2 winrain winrain     4096 12월  2 11:13 .
+drwxr-xr-x 4 winrain winrain     4096 12월  2 11:30 ..
+-rw-r--r-- 1 winrain winrain 15040566 12월  2 11:10 sample_01.bmp
+-rw-r--r-- 1 winrain winrain     3128 12월  2 11:10 sample_01.json
+
+test/test_output:
+합계 8
+drwxr-xr-x 2 winrain winrain 4096 12월  2 11:09 .
+drwxr-xr-x 4 winrain winrain 4096 12월  2 11:30 ..

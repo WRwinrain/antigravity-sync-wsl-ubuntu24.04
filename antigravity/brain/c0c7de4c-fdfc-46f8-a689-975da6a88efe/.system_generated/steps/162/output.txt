@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+default         th=0.65 | rew= 788.87 | tot_miss= 9.64% | T1_miss= 0.00% | T2_miss=18.07% | T1_jit=0.0713ms
+default         th=0.75 | rew= 804.52 | tot_miss= 8.62% | T1_miss= 0.00% | T2_miss=16.17% | T1_jit=0.0966ms
+default         th=0.85 | rew= 820.24 | tot_miss= 7.49% | T1_miss= 0.00% | T2_miss=14.05% | T1_jit=0.1073ms
+default         th=0.95 | rew= 833.01 | tot_miss= 6.56% | T1_miss= 0.00% | T2_miss=12.29% | T1_jit=0.1068ms
+default         th=1.05 | rew= 840.63 | tot_miss= 7.17% | T1_miss= 6.22% | T2_miss=11.11% | T1_jit=0.1034ms
+default         th=1.15 | rew= 838.83 | tot_miss= 8.78% | T1_miss=14.56% | T2_miss=11.01% | T1_jit=0.1092ms
+strict_deadline th=0.65 | rew= 327.41 | tot_miss=17.16% | T1_miss= 0.00% | T2_miss=42.89% | T1_jit=0.0698ms
+strict_deadline th=0.75 | rew= 379.71 | tot_miss=14.39% | T1_miss= 0.00% | T2_miss=35.99% | T1_jit=0.0943ms
+strict_deadline th=0.85 | rew= 431.26 | tot_miss=11.57% | T1_miss= 0.00% | T2_miss=28.93% | T1_jit=0.1056ms
+strict_deadline th=0.95 | rew= 471.62 | tot_miss= 9.30% | T1_miss= 0.00% | T2_miss=23.25% | T1_jit=0.1073ms
+strict_deadline th=1.05 | rew= 490.63 | tot_miss=10.51% | T1_miss= 5.62% | T2_miss=20.64% | T1_jit=0.1020ms
+strict_deadline th=1.15 | rew= 489.12 | tot_miss=13.26% | T1_miss=13.18% | T2_miss=19.96% | T1_jit=0.1047ms
+Saved /home/winrain/.gemini/antigravity/brain/c0c7de4c-fdfc-46f8-a689-975da6a88efe/scratch/fig_threshold_sensitivity.png

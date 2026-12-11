@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+합계 24
+drwxr-xr-x  3 winrain winrain  4096 11월 11 11:13 .
+drwxr-xr-x 15 winrain winrain  4096 11월 11 11:13 ..
+drwxr-xr-x  2 winrain winrain  4096 11월 11 11:12 __pycache__
+-rw-r--r--  1 winrain winrain 11531 11월 11 11:12 main.py

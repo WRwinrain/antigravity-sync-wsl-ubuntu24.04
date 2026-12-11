@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+results/20261102_174830_default/plots:
+합계 16
+drwxr-xr-x 4 winrain winrain 4096 11월  2 17:48 .
+drwxr-xr-x 4 winrain winrain 4096 11월  2 17:48 ..
+drwxr-xr-x 2 winrain winrain 4096 11월  2 17:51 dashboard
+drwxr-xr-x 2 winrain winrain 4096 11월  2 17:51 individual
+
+results/20261102_174830_default/raw_data:
+합계 16
+drwxr-xr-x 4 winrain winrain 4096 11월  2 17:48 .
+drwxr-xr-x 4 winrain winrain 4096 11월  2 17:48 ..
+drwxr-xr-x 2 winrain winrain 4096 11월  2 17:51 evaluation
+drwxr-xr-x 2 winrain winrain 4096 11월  2 17:51 training

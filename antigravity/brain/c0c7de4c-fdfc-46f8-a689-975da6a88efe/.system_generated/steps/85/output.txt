@@ -1,0 +1,9 @@
+Created At: 2026-12-07T14:02:25+09:00
+Completed At: 2026-12-07T14:02:26+09:00
+Command exited with code 0.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'docx'
+/usr/bin/pdftoppm

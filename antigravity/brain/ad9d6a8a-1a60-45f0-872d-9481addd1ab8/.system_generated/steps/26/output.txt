@@ -1,0 +1,461 @@
+Created At: 2026-11-16T14:32:26+09:00
+Completed At: 2026-11-16T14:32:31+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/agents/baselines.py:89:class GreedyLeastLoadedPolicy(BenchmarkPolicy):
+/home/winrain/projects/mynetsim/agents/baselines.py:91:    [확장 비교 알고리즘 예시] Greedy-Slot Policy:
+/home/winrain/projects/mynetsim/agents/baselines.py:93:    - 도착 시각 직후 열리는 공유 슬롯 중 누적 할당 부하가 가장 적은 슬롯을 탐욕적(Greedy)으로 선택
+/home/winrain/projects/mynetsim/agents/baselines.py:96:    name = "Greedy-Slot (Heuristic)"
+/home/winrain/projects/mynetsim/agents/baselines.py:97:    short_label = "Greedy-Slot"
+/home/winrain/projects/mynetsim/agents/baselines.py:142:    trained_agent: D3QNAgent, include_greedy: bool = True
+/home/winrain/projects/mynetsim/agents/baselines.py:153:    if include_greedy:
+/home/winrain/projects/mynetsim/agents/baselines.py:154:        policies.append(GreedyLeastLoadedPolicy())
+/home/winrain/projects/mynetsim/agents/d3qn_agent.py:2:[강화학습 에이전트] D3QN-MPCOS 에이전트 (Double DQN 손실 함수 및 Epsilon-Greedy 탐색)
+/home/winrain/projects/mynetsim/agents/d3qn_agent.py:24:    - Epsilon-Greedy 탐색 및 감쇄 스케줄링 (1.0 -> 0.05)
+/home/winrain/projects/mynetsim/agents/__init__.py:9:    GreedyLeastLoadedPolicy,
+/home/winrain/projects/mynetsim/agents/__init__.py:26:    "GreedyLeastLoadedPolicy",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/fu.py:23:from sympy.strategies.tree import greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/fu.py:1648:    fRL1 = greedy(RL1, measure)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/fu.py:1649:    fRL2 = greedy(RL2, measure)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/radsimp.py:71:    this function is greedy so it will care only about a single symbol at time,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/radsimp.py:631:    """A non-greedy collection of terms with similar number coefficients in
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/trigsimp.py:24:from sympy.strategies.tree import greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/simplify/trigsimp.py:1225:    e = greedy(tree, objective=Lops)(e)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tests/test_tree.py:1:from sympy.strategies.tree import treeapply, greedy, allresults, brute
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tests/test_tree.py:61:def test_greedy():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tests/test_tree.py:64:    fn = greedy(tree, objective=lambda x: -x)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tests/test_tree.py:69:    lowest = greedy(tree)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tests/test_tree.py:72:    highest = greedy(tree, objective=lambda x: -x)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:43:def greedy(tree, objective=identity, **kwargs):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:79:    >>> from sympy.strategies.tree import greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:85:    >>> fn = greedy(tree)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:94:    >>> fn = greedy(tree, objective=lambda x: -x)  # maximize
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:103:    This is a greedy algorithm.  In the example:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/strategies/tree.py:131:    See sympy.strategies.greedy for details on input
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/rootoftools.py:324:        poly = PurePoly(f, x, greedy=False, expand=expand)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/rootoftools.py:1194:        poly = PurePoly(expr, x, greedy=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyutils.py:259:    elif opt.greedy is not False:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:4:    Options, Expand, Gens, Wrt, Sort, Order, Field, Greedy, Domain,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:142:def test_Greedy_preprocess():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:143:    assert Greedy.preprocess(False) is False
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:144:    assert Greedy.preprocess(True) is True
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:146:    assert Greedy.preprocess(0) is False
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:147:    assert Greedy.preprocess(1) is True
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:149:    raises(OptionError, lambda: Greedy.preprocess(x))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:152:def test_Greedy_postprocess():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:153:    opt = {'greedy': True}
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:154:    Greedy.postprocess(opt)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyoptions.py:156:    assert opt == {'greedy': True}
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polytools.py:385:    raises(OptionError, lambda: Poly(x + 2, x, domain=ZZ, greedy=True))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polytools.py:388:    raises(OptionError, lambda: Poly(x + 2, x, domain=ZZ, greedy=False))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polytools.py:3342:    assert cancel(f, greedy=False) == x - sqrt(2)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polytools.py:3347:    assert cancel(f, greedy=False) == x + sqrt(2)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/tests/test_polyutils.py:255:    assert dict_from_expr(sqrt(2), greedy=False) == ({(): sqrt(2)}, ())
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:103:    * Greedy --- boolean option
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:375:class Greedy(BooleanOption, metaclass=OptionType):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:376:    """``greedy`` option to polynomial manipulation functions. """
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:378:    option = 'greedy'
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:403:    excludes = ['field', 'greedy', 'split', 'gaussian', 'extension']
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:518:    excludes = ['field', 'greedy', 'domain', 'gaussian', 'extension',
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:533:    excludes = ['field', 'greedy', 'domain', 'split', 'extension',
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:549:    excludes = ['greedy', 'domain', 'split', 'gaussian', 'modulus',
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:582:    excludes = ['greedy', 'split', 'domain', 'gaussian', 'extension']
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polyoptions.py:608:    excludes = ['greedy', 'domain', 'split', 'gaussian', 'extension']
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py:6849:        F = Poly(f, greedy=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py:7015:                F = Poly(f, greedy=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py:7205:                F = Poly(f, greedy=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/polys/polytools.py:7237:        F = Poly(f, greedy=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:9:def egyptian_fraction(r, algorithm="Greedy"):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:19:    algorithm : { "Greedy", "Graham Jewett", "Takenouchi", "Golomb" }, optional
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:20:        Denotes the algorithm to be used (the default is "Greedy").
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:48:    1) Greedy Algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:85:    If the given rational is greater than or equal to 1, a greedy algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:90:    example, if r is 8/3, using the Greedy algorithm, we get [1, 2, 3, 4,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:93:    remainder of 31/420, which yields [14, 420] by the Greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:101:    .. [2] https://en.wikipedia.org/wiki/Greedy_algorithm_for_Egyptian_fractions
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:129:    if algorithm == "Greedy":
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:130:        postfix = egypt_greedy(x, y)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:142:def egypt_greedy(x, y):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/egyptian_fraction.py:154:        return [y//x + 1] + egypt_greedy(num, denom)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/tests/test_egyptian_fraction.py:9:    def test_equality(r, alg="Greedy"):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/tests/test_egyptian_fraction.py:16:    assert egyptian_fraction(Rational(7, 13), "Greedy") == [2, 26]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/tests/test_egyptian_fraction.py:17:    assert egyptian_fraction(Rational(23, 101), "Greedy") == \
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/sympy/ntheory/tests/test_egyptian_fraction.py:39:    for m in ["Greedy", "Graham Jewett", "Takenouchi", "Golomb"]:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/jinja2/lexer.py:496:        # assemble the root lexing rule. because "|" is ungreedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:75:    t(approx.simulated_annealing_tsp, H, "greedy", source=1, seed=seed)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:76:    t(approx.threshold_accepting_tsp, H, "greedy", source=1, seed=seed)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:81:            G, "greedy", weight, seed=seed
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:88:            G, "greedy", weight, seed=seed
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:97:    t(nx.algorithms.tree.greedy_branching, G, seed=seed)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/tests/test_all_random_functions.py:103:        nx.algorithms.connectivity.edge_augmentation.greedy_k_edge_augmentation,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/utils/mapped_queue.py:21:    In `greedy_modularity_communities()` the following code is
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/tests/test_group.py:319:    def test_prominent_group_greedy_algorithm(self):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/tests/test_group.py:321:        Group betweenness centrality in a greedy algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/tests/test_group.py:325:        b, g = nx.prominent_group(G, k, normalized=True, endpoints=True, greedy=True)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:284:    G, k, weight=None, C=None, endpoints=False, normalized=True, greedy=False
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:326:    greedy : bool, optional (default=False)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:327:       Using a naive greedy algorithm in order to find non-optimal prominent
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:422:        G, k, DF_tree, max_GBC, 1, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:458:def _dfbnb(G, k, DF_tree, max_GBC, root, D, max_group, nodes, greedy):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:473:    node_p, node_m, DF_tree = _heuristic(k, root, DF_tree, D, nodes, greedy)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:476:    # that node first if greedy then only expand the plus node
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:477:    if greedy:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:479:            G, k, DF_tree, max_GBC, node_p, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:487:            G, k, DF_tree, max_GBC, node_p, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:490:            G, k, DF_tree, max_GBC, node_m, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:494:            G, k, DF_tree, max_GBC, node_m, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:497:            G, k, DF_tree, max_GBC, node_p, D, max_group, nodes, greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:502:def _heuristic(k, root, DF_tree, D, nodes, greedy):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:574:    # Insert minus node only if isn't greedy type algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/centrality/group.py:575:    if not greedy:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/bipartite/matching.py:237:    # initialize greedy matching (redundant, but faster than full search)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:1:"""Greedy coloring test suite."""
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:33:            coloring = nx.coloring.greedy_color(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:49:            coloring = nx.coloring.greedy_color(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:66:                nx.coloring.greedy_color,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:76:            nx.coloring.greedy_color,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:83:        colors_1 = nx.coloring.greedy_color(graph, "largest_first")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:84:        colors_2 = nx.coloring.greedy_color(graph, nx.coloring.strategy_largest_first)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:90:        c1 = nx.coloring.greedy_color(graph, lambda g, c: rs(g, c, seed=1))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/tests/test_coloring.py:442:            node_iterator = nx.algorithms.coloring.greedy_coloring.strategy_saturation_largest_first(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/__init__.py:1:from networkx.algorithms.coloring.greedy_coloring import *
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/__init__.py:4:__all__ = ["greedy_color", "equitable_color"]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:2:Greedy graph coloring using various strategies.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:12:    "greedy_color",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:123:    """Uses a greedy independent set removal strategy to determine the
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:266:def greedy_color(G, strategy="largest_first", interchange=False):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:267:    """Color a graph using various strategies of greedy graph coloring.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:322:    >>> d = nx.coloring.greedy_color(G, strategy="largest_first")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:365:        return _greedy_coloring_with_interchange(G, nodes)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/coloring/greedy_coloring.py:442:def _greedy_coloring_with_interchange(G, nodes):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:12:- Greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:47:    "greedy_tsp",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:220:     - greedy_tsp
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:259:        Provided options include :func:`christofides`, :func:`greedy_tsp`,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:295:    >>> method = lambda G, weight: SA_tsp(G, "greedy", weight=weight, temp=500)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:306:    ...     init_cycle="greedy",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:946:def greedy_tsp(G, weight="weight", source=None):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:952:    It uses a simple greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1000:    >>> cycle = approx.greedy_tsp(G, source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1009:    This implementation of a greedy algorithm is based on the following:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1015:    A greedy algorithm does not always give the best solution.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1083:    init_cycle : list of all nodes or "greedy"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1086:        If "greedy", use `greedy_tsp(G, weight)`.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1174:    >>> cycle = approx.simulated_annealing_tsp(G, "greedy", source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1196:    constructed by a simple greedy algorithm. At every iteration, the
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1218:    if init_cycle == "greedy":
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1219:        # Construct an initial solution using a greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1220:        cycle = greedy_tsp(G, weight=weight, source=source)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1310:    init_cycle : list or "greedy"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1313:        If "greedy", use `greedy_tsp(G, weight)`.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1402:    >>> cycle = approx.threshold_accepting_tsp(G, "greedy", source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1424:    constructed by a simple greedy algorithm. At every iteration, it
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1453:    if init_cycle == "greedy":
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1454:        # Construct an initial solution using a greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/traveling_salesman.py:1455:        cycle = greedy_tsp(G, weight=weight, source=source)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:135:class TestGreedyTSP(TestBase):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:136:    def test_greedy(self):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:137:        cycle = nx_app.greedy_tsp(self.DG, source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:141:        cycle = nx_app.greedy_tsp(self.DG2, source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:145:        cycle = nx_app.greedy_tsp(self.UG, source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:149:        cycle = nx_app.greedy_tsp(self.UG2, source="D")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:154:        pytest.raises(nx.NetworkXError, nx_app.greedy_tsp, self.incompleteUG)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:155:        pytest.raises(nx.NetworkXError, nx_app.greedy_tsp, self.incompleteDG)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:158:        nx_app.greedy_tsp(self.unweightedUG)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:159:        nx_app.greedy_tsp(self.unweightedDG)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:164:        cycle = nx_app.greedy_tsp(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:171:        cycle = nx_app.greedy_tsp(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:179:        cycle = self.tsp(self.DG, "greedy", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:193:        cycle = self.tsp(self.DG2, "greedy", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:197:        cycle = self.tsp(self.DG2, "greedy", move="1-0", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:202:        cycle = self.tsp(self.UG, "greedy", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:206:        cycle = self.tsp(self.UG2, "greedy", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:210:        cycle = self.tsp(self.UG2, "greedy", move="1-0", source="D", seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:220:        pytest.raises(nx.NetworkXError, self.tsp, self.incompleteUG, "greedy", source=0)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:221:        pytest.raises(nx.NetworkXError, self.tsp, self.incompleteDG, "greedy", source=0)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:226:        cycle = self.tsp(G, "greedy")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:230:        self.tsp(self.unweightedUG, "greedy")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:231:        self.tsp(self.unweightedDG, "greedy")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:237:        cycle = self.tsp(G, "greedy", source=1, seed=42)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:249:            self.DG2, "greedy", source="D", move="1-0", alpha=1, N_inner=1, seed=42
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:278:            "greedy",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:304:        return nx_app.simulated_annealing_tsp(G, "greedy", weight, source=4, seed=1)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:359:        (nx_app.greedy_tsp, {}),
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:362:            {"init_cycle": "greedy"},
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_traveling_salesman.py:366:            {"init_cycle": "greedy"},
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:22:@pytest.mark.parametrize("method", ("greedy++", "fista"))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:37:@pytest.mark.parametrize("method", ("greedy++", "fista"))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:38:def test_greedy_plus_plus_complete_graph(method):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:52:def test_greedy_plus_plus_close_cliques():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:55:    greedy_pp, S_pp = approx.densest_subgraph(G, iterations=186, method="greedy++")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:57:    assert greedy_pp == pytest.approx(best_density)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:90:def test_greedy_plus_plus_bipartite_and_clique():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:95:        G, iterations=1, method="greedy++"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:101:        G, iterations=10, method="greedy++"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:128:def test_greedy_plus_plus_edgeless_cornercase(iterations):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:130:    assert approx.densest_subgraph(G, iterations=iterations, method="greedy++") == (
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_density.py:135:    assert approx.densest_subgraph(G, iterations=iterations, method="greedy++") == (
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_dominating_set.py:48:        """Tests that the greedy cost function considers nodes dominated by
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/tests/test_maxcut.py:64:    # Greedy one exchange should find the optimal solution for this graph (14)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/maxcut.py:74:    Use a greedy one exchange strategy to find a locally maximal cut
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:10:def _greedy_plus_plus(G, iterations):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:18:    loads = {node: 0 for node in G.nodes}  # Load vector for Greedy++.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:211:ALGORITHMS = {"greedy++": _greedy_plus_plus, "fista": _fista}
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:236:        options: 'greedy++' by Boob et al. [2]_ and 'fista' by Harb et al. [3]_.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:279:    **Charikar's Greedy Peeling:**
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:284:    known as the greedy "peeling" algorithm. The algorithm creates an
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:292:    **Greedy++:**
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:293:    Boob et al. [2]_ generalized this algorithm into Greedy++, an iterative
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:294:    algorithm that runs several rounds of "peeling". In fact, Greedy++ with 1
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/approximation/density.py:367:    .. [1] Charikar, Moses. "Greedy approximation algorithms for finding dense
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:261:            aug_edges = greedy_k_edge_augmentation(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1158:def greedy_k_edge_augmentation(G, k, avail=None, weight=None, seed=None):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1159:    """Greedy algorithm for finding a k-edge-augmentation
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1183:        Edges in the greedy augmentation of G
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1191:    This algorithm is greedy and does not provide optimality guarantees. It
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1202:    >>> sorted(greedy_k_edge_augmentation(G, k=2))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1204:    >>> sorted(greedy_k_edge_augmentation(G, k=1, avail=[]))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1209:    >>> sorted(greedy_k_edge_augmentation(G, k=4, avail=avail, seed=2))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1211:    >>> sorted(greedy_k_edge_augmentation(G, k=4, avail=avail, seed=3))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/connectivity/edge_augmentation.py:1228:    # Greedy: order lightest edges. Use degree sum to tie-break
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:23:__all__ = ["greedy_source_expansion"]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:26:def _clauset_greedy_source_expansion(G, *, source, cutoff=None):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:136:    "clauset": _clauset_greedy_source_expansion,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:140:def greedy_source_expansion(G, *, source, cutoff=None, method="clauset"):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:143:    Find the local community around a source node using Greedy Source
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:144:    Expansion. Greedy Source Expansion generally identifies a local community
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:185:        The algorithm to use to carry out greedy source expansion.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:196:    >>> nx.community.greedy_source_expansion(G, source=16)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/local.py:206:    the source node, and the presence of ties between nodes during the greedy expansion process.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:11:    "greedy_node_swap_bipartition",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:68:    greedy node swapping, (see `greedy_node_swap_bipartition`).
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:238:def greedy_node_swap_bipartition(G, *, init_split=None, max_iter=10):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:239:    """Split the nodes into two communities based on greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:263:        node swap greedy modularity maximization algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/bipartitions.py:274:    >>> left, right = nx.community.greedy_node_swap_bipartition(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:6:def test_greedy_source_expansion_karate_club():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:9:    community = nx.community.greedy_source_expansion(G, source=16)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:16:def test_greedy_source_expansion_cutoff():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:19:    community = nx.community.greedy_source_expansion(G, source=16, cutoff=3)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:24:def test_greedy_source_expansion_invalid_method():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:28:        nx.community.greedy_source_expansion(G, source=16, cutoff=3, method="invalid")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:31:def test_greedy_source_expansion_connected_component():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:35:    community = nx.community.greedy_source_expansion(G, source=0)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:39:def test_greedy_source_expansion_directed_graph():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:56:    community = nx.community.greedy_source_expansion(G, source=0)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:60:def test_greedy_source_expansion_multigraph():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:67:    community = nx.community.greedy_source_expansion(G, source=16)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:72:def test_greedy_source_expansion_empty_graph():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_local.py:76:    assert nx.community.greedy_source_expansion(G, source=0) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:5:    greedy_modularity_communities,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:6:    naive_greedy_modularity_communities,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:11:    "func", (greedy_modularity_communities, naive_greedy_modularity_communities)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:25:    "func", (greedy_modularity_communities, naive_greedy_modularity_communities)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:47:def test_greedy_modularity_communities_components():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:51:    assert greedy_modularity_communities(G) == [{4, 5, 6}, {0, 1}, {2, 3}]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:53:    assert greedy_modularity_communities(G, best_n=3) == [{4, 5, 6}, {0, 1}, {2, 3}]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:54:    assert greedy_modularity_communities(G, best_n=2) == [{0, 1, 4, 5, 6}, {2, 3}]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:55:    assert greedy_modularity_communities(G, best_n=1) == [{0, 1, 2, 3, 4, 5, 6}]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:58:def test_greedy_modularity_communities_relabeled():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:64:    assert greedy_modularity_communities(G) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:67:def test_greedy_modularity_communities_directed():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:83:    assert greedy_modularity_communities(G) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:91:    assert greedy_modularity_communities(G) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:95:    "func", (greedy_modularity_communities, naive_greedy_modularity_communities)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:121:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:123:        greedy_modularity_communities(G, weight="weight", resolution=0.99) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:145:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:151:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:154:def test_greedy_modularity_communities_multigraph():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:174:    assert greedy_modularity_communities(G) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:179:    assert greedy_modularity_communities(G) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:182:def test_greedy_modularity_communities_multigraph_weighted():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:209:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:214:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:219:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:247:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:279:    assert greedy_modularity_communities(G, weight="weight") == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:287:    assert greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:288:    assert naive_greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:292:    assert greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:293:    assert naive_greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:297:    assert greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:298:    assert naive_greedy_modularity_communities(G, resolution=gamma) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:306:    assert greedy_modularity_communities(G, cutoff=8) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:310:    assert greedy_modularity_communities(G, cutoff=4) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:314:    assert greedy_modularity_communities(G, cutoff=1) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:323:    assert greedy_modularity_communities(G, best_n=best_n) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:328:    assert greedy_modularity_communities(G, best_n=best_n) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:333:    assert greedy_modularity_communities(G, best_n=best_n) == expected
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:336:def test_greedy_modularity_communities_corner_cases():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:338:    assert nx.community.greedy_modularity_communities(G) == []
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_modularity_max.py:340:    assert nx.community.greedy_modularity_communities(G) == [{0}, {1}, {2}]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:7:    greedy_node_swap_bipartition,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:131:## Test Node Swap Greedy Bipartition
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:134:def test_greedy_bipartition():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:136:    split = nx.community.greedy_node_swap_bipartition(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:141:def test_greedy_non_disjoint_partition():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:145:        nx.community.greedy_node_swap_bipartition(G, init_split=split)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:148:def test_greedy_node_swap_too_many_blocks():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:152:        nx.community.greedy_node_swap_bipartition(G, init_split=split)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:155:def test_greedy_multigraph_disallowed():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/tests/test_bipartitions.py:157:        nx.community.greedy_node_swap_bipartition(nx.MultiGraph())
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:10:    "greedy_modularity_communities",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:11:    "naive_greedy_modularity_communities",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:15:def _greedy_modularity_communities_generator(G, weight=None, resolution=1):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:18:    This function performs Clauset-Newman-Moore greedy modularity maximization [2]_
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:22:    Greedy modularity maximization begins with each node in its own community
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:226:def greedy_modularity_communities(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:233:    r"""Find communities in G using greedy modularity maximization.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:235:    This function uses Clauset-Newman-Moore greedy modularity maximization [2]_
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:238:    Greedy modularity maximization begins with each node in its own community
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:291:    >>> c = nx.community.greedy_modularity_communities(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:327:    community_gen = _greedy_modularity_communities_generator(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:359:def naive_greedy_modularity_communities(G, resolution=1, weight=None):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:360:    r"""Find communities in G using greedy modularity maximization.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:365:    Greedy modularity maximization begins with each node in its own community
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:396:    >>> c = nx.community.naive_greedy_modularity_communities(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/modularity_max.py:402:    greedy_modularity_communities
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/community/label_propagation.py:288:    colors = nx.coloring.greedy_color(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/branchings.py:42:    "greedy_branching",
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/branchings.py:103:def greedy_branching(G, attr="weight", default=1, kind="max", seed=None):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/branchings.py:105:    Returns a branching obtained through a greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/branchings.py:125:        The type of optimum to search for: 'min' or 'max' greedy branching.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:70:# appears in figure G (this is greedy_subopt_branching_1a below), but with the
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:106:# Two suboptimal maximal branchings on G1 obtained from a greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:108:greedy_subopt_branching_1a = [
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:118:greedy_subopt_branching_1b = [
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:186:def test_greedy_suboptimal_branching1a():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:187:    G = build_branching(greedy_subopt_branching_1a)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:192:def test_greedy_suboptimal_branching1b():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:193:    G = build_branching(greedy_subopt_branching_1b)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:198:def test_greedy_max1():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:202:    B = branchings.greedy_branching(G)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:203:    # There are only two possible greedy branchings. The sorting is such
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:205:    B_ = build_branching(greedy_subopt_branching_1b)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:209:def test_greedy_branching_kwarg_kind():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:212:        B = branchings.greedy_branching(G, kind="lol")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:215:def test_greedy_branching_for_unsortable_nodes():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:221:    B = branchings.greedy_branching(G, kind="max").edges(data=True)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:229:def test_greedy_max2():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:234:    B = branchings.greedy_branching(G, default=6)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:251:def test_greedy_max3():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:255:    B = branchings.greedy_branching(G, attr=None)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:272:def test_greedy_min():
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:274:    B = branchings.greedy_branching(G, kind="min")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/networkx/algorithms/tree/tests/test_branchings.py:620:    nx.algorithms.tree.greedy_branching(graph.copy())
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/fontTools/ttLib/tables/_g_l_y_f.py:1079:            deltas = self.compileDeltasGreedy(flags, deltas)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/fontTools/ttLib/tables/_g_l_y_f.py:1087:    def compileDeltasGreedy(self, flags, deltas):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/fontTools/ttLib/tables/_g_l_y_f.py:1088:        # Implements greedy algorithm for packing coordinate deltas:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:26:__all__ = ["SACEstimator", "SACStats", "MSPS", "SACTradeOffStats", "SACGreedyOrderMeta"]
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:166:class SACGreedyOrderMeta:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:168:    Stores metadata for Greedy-order SAC.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:191:    detailed statistics and metadata information for operators of each module and provides a greedy order for selecting
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:193:    vs recomputation time for the obtained greedy order. Using ``RuntimeEstimator`` under the hood, it supports two
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:199:        sac_mod_greedy_order_meta (Dict[str, SACGreedyOrderMeta]): Dictionary from module FQN to ``SACGreedyOrderMeta``.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:227:        self.sac_mod_greedy_order_meta: dict[str, SACGreedyOrderMeta] = {}
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:270:        #    - ``SACGreedyOrderMeta`` using the computed SAC statistics
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:281:            self.sac_mod_greedy_order_meta[mod_fqn] = self._get_greedy_order_meta(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:468:    def _get_greedy_order_meta(self, sac_stats: SACStats) -> SACGreedyOrderMeta:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:549:        return SACGreedyOrderMeta(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:556:        greedy_order_meta: SACGreedyOrderMeta,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:568:            greedy_order_meta.stored_ops,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:569:            greedy_order_meta.recomputed_ops,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:570:            greedy_order_meta.inplace_op_groups,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:571:            greedy_order_meta.random_ops_group,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:572:            greedy_order_meta.msps_meta,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:597:        # greedy order of their ``MSPS``.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:757:        greedy_order_meta: SACGreedyOrderMeta,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:765:            greedy_order_meta (SACGreedyOrderMeta): The SAC greedy order metadata.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:810:            greedy_order_meta.stored_ops,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:811:            greedy_order_meta.recomputed_ops,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:812:            greedy_order_meta.inplace_op_groups,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:813:            greedy_order_meta.random_ops_group,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:814:            greedy_order_meta.msps_meta,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:894:                greedy_order_meta=self.sac_mod_greedy_order_meta[mod_fqn],
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/sac_estimator.py:926:                self.sac_mod_greedy_order_meta[mod_fqn], sac_stats, print_tabular
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/_tools/__init__.py:9:    SACGreedyOrderMeta,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/pipelining/_p2p.py:74:    greedy matching combines only disjoint pairs.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/pipelining/schedules.py:4421:    a greedy scheduler could be implemented for unequal/unbalanced time.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:46:# When False, prefers the greedy algorithm for faster planning. Uses the graph-based algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:91:    - **Greedy**: Uses a heuristic approach that makes locally optimal choices
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:104:       → Use the specified algorithm (True = graph-based, False = greedy)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:107:       → Use greedy algorithm for faster planning
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:125:                       If False, forces the use of the greedy algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:1387:    def generate_greedy_transform_infos(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:1445:        # placements, here we use a greedy search with step by step state
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:1538:    # 3. Otherwise → use greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:1569:            transform_infos = drp.generate_greedy_transform_infos(src_spec, dst_spec)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/tensor/_redistribute.py:1571:        transform_infos = drp.generate_greedy_transform_infos(src_spec, dst_spec)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/distributed/optim/zero_redundancy_optimizer.py:305:    ``ZeroRedundancyOptimizer`` uses a sorted-greedy algorithm to pack a number
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/partitioners.py:72:    greedy_knapsack,
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/partitioners.py:3409:    if SOLVER == "greedy":
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/partitioners.py:3410:        return greedy_knapsack(memory, runtimes, max_memory)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/config.py:217:# quantized DP solution ("dp"). The other approaches are a "greedy", an "ilp"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/autograd_cache.py:501:    - The config field value is a string (built-in option like "flops", "greedy")
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_functorch/_activation_checkpointing/knapsack.py:4:def greedy_knapsack(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/functional.py:240:        ``torch.backends.opt_einsum.strategy = 'auto'``. The default strategy is 'auto', and we also support 'greedy' and
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/sparse/_semi_structured_conversions.py:298:    def greedy_prune_tile(tile):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/sparse/_semi_structured_conversions.py:312:            greedy_prune_tile(tile)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/bucketing.py:617:def greedy_bucket_collective_by_mb(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/bucketing.py:744:    return greedy_bucket_collective_by_mb(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/bucketing.py:779:    return greedy_bucket_collective_by_mb(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/bucketing.py:793:    return greedy_bucket_collective_by_mb(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/group_batch_fusion.py:1541:def find_independent_subset_greedy(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/group_batch_fusion.py:1680:            for subset in find_independent_subset_greedy(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/fx_passes/overlap_preserving_bucketer.py:493:            # Greedy optimization: stop after consecutive failures
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/runtime/proton_utils.py:114:    # Assign CTAs to slots using interval scheduling (greedy)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/codegen/triton.py:8082:        # every new node will increase the peak memory and our greedy approach would
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/memory.py:667:    A bfs-based greedy topological order. LPMF stands for "Least Peak Memory First".
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/_inductor/memory.py:680:    The greedy approach select as follows:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/backends/opt_einsum/__init__.py:64:    if _strategy not in ["auto", "greedy", "optimal"]:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/backends/opt_einsum/__init__.py:66:            f"`strategy` must be one of the following: [auto, greedy, optimal] but is {_strategy}"
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/fx/experimental/accelerator_partitioner.py:405:        It uses greedy approach. The result may not be the best.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/fx/experimental/accelerator_partitioner.py:499:        It uses a greedy approach to find a next available set of devices to place all split
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/torch/ao/ns/fx/graph_matcher.py:75:            # Check for potential fusions. For now, we are greedy
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:330:def _greedy_path(input_sets, output_set, idx_dict, memory_limit):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:354:        The greedy contraction order within the memory limit constraint.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:361:    >>> _greedy_path(isets, oset, idx_sizes, 5000)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:635:def einsum_path(*operands, optimize='greedy', einsum_call=False):
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:637:    einsum_path(subscripts, *operands, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:648:    optimize : {bool, list, tuple, 'greedy', 'optimal'}
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:657:        * if True defaults to the 'greedy' algorithm
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:662:        * 'greedy' An algorithm that chooses the best pair contraction
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:668:        Default is 'greedy'.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:701:    >>> path_info = np.einsum_path('ij,jk,kl->il', a, b, c, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:724:    ...                            optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:748:        path_type = 'greedy'
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:830:    elif path_type == "greedy":
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:831:        path = _greedy_path(
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1295:    optimize : {False, True, 'greedy', 'optimal'}, optional
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1297:        will occur if False and True will default to the 'greedy' algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1407:    Typically a 'greedy' algorithm is applied which empirical tests have shown
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1570:    might be achieved by repeatedly computing a 'greedy' path or pre-computing
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1588:    Greedy `einsum` (faster optimal path approximation): ~160ms
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/einsumfunc.py:1591:    ...     _ = np.einsum('ijk,ilm,njm,nlk,abc->',a,a,a,a,a, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_umath.py:3991:        class GreedyArray:
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_umath.py:3995:        greedy = GreedyArray()
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_umath.py:3996:        assert_(np.negative(greedy) is greedy)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_umath.py:3998:            np.add(greedy, opt_out)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_umath.py:4000:            np.add(greedy, 1, out=opt_out)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:739:                               optimize='greedy'), 20)
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:995:        opt = np.einsum(*args, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1200:        path, path_str = np.einsum_path(*outer_test, optimize=('greedy', 0))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1207:        path, path_str = np.einsum_path(*long_test, optimize=('greedy', 0))
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1218:        path, path_str = np.einsum_path(*long_test1, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1228:        path, path_str = np.einsum_path(*long_test2, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1241:        path, path_str = np.einsum_path(*edge_test1, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1249:        path, path_str = np.einsum_path(*edge_test2, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1257:        path, path_str = np.einsum_path(*edge_test3, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1265:        path, path_str = np.einsum_path(*edge_test4, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/tests/test_einsum.py:1274:        path, path_str = np.einsum_path(*edge_test4, optimize='greedy')
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs.py:2110:    optimize : {False, True, 'greedy', 'optimal'}, optional
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/numpy/_core/_add_newdocs.py:2112:        will occur if False and True will default to the 'greedy' algorithm.
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/setuptools/_vendor/wheel/wheelfile.py:21:# Non-greedy matching of an optional build number may be too clever (more
+/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/setuptools/_distutils/command/build_py.py:280:            # (so greedy closed-source bastards can distribute Python
+/home/winrain/projects/mynetsim/main.py:14:  3) 세부 파라미터 오버라이드 및 추가 비교 알고리즘(Greedy-Slot) 포함 실행:
+/home/winrain/projects/mynetsim/main.py:15:     python3 main.py --scenario default --num-devices 20 --f-edge 40.0 --include-greedy
+/home/winrain/projects/mynetsim/main.py:81:        "--include-greedy",
+/home/winrain/projects/mynetsim/main.py:84:        help="비교 알고리즘에 확장 예시 정책(Greedy-Slot Heuristic)을 기본 포함",
+/home/winrain/projects/mynetsim/main.py:122:        trained_agent, include_greedy=bool(args.include_greedy)

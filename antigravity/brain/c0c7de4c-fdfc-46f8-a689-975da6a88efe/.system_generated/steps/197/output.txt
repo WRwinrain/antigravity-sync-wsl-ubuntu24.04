@@ -1,0 +1,185 @@
+Created At: 2026-12-07T16:26:36+09:00
+Completed At: 2026-12-07T16:26:37+09:00
+Command exited with code 0.
+
+Command output:
+13684
+
+Fig. 1.
+
+IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY, VOL. 73, NO. 9, SEPTEMBER 2024
+
+System model.
+
+dueling DQN and deep deterministic policy gradient (DDPG) to
+optimize energy consumption, bandwidth allocation and buffer
+queue for total cost minimization [19]. Furthermore, Cheng
+et al. employ multi-agent DDPG (MADDPG) to study the
+joint task partition and power control for long-term system
+utility maximization, wherein the utility is defined based on
+the execution delay and energy consumption [20]. To reduce
+the average task delay for industrial Internet of things, Tuong
+et al. jointly optimize subchannel assignment, offloading decision, and computation resource allocation via convex optimization and multi-agent DRL (MADRL) [21]. Liu et al. propose MADRL-based end-edge orchestrated resource allocation
+algorithm to optimize the computing decision, computation
+capacity, and transmit power in IWNs [22]. More recently,
+Xu et al. employ digital twin to virtualize the heterogeneous
+computation resources and employ MADRL for heterogeneous
+task and edge-end resource collaborative scheduling [23]. Similarly, Li et al. investigate adaptive digital twin for UAV-assisted
+sensing, communication, and computation network and employ
+multi-agent PPO to minimize the beam pattern performance
+of MIMO radars and the computation offloading energy consumption simultaneously [24]. Moreover, Peng et al. investigate
+the joint optimization of latency, energy consumption, and age
+of information in cloud-edge-end scenario, and employ D3QN
+to approximate the optimal solution [25]. Similarly, Hu et al.
+employ DDPG and D3QN to solve the average long-term service
+cost minimization problem for cloud-edge-end scenario [26].
+Jiang et al. present a novel advantage AC (A2C) framework
+to optimize the locations of UAVs, offloading decision, computation resource and IRS-assisted signal transmission for total energy consumption minimization [27]. Furthermore, Zhou
+et al. employ asynchronous advantage AC (A3C) framework to
+jointly optimize the offloading decision, service caching, and
+resource allocation for cost minimization while ensuring the
+delay requirements of mobile users [28]. More recently, Wei et
+al. combine soft AC (SAC) and MADRL for many-to-many task
+offloading to jointly optimize offloading decision, task partition
+and CPU resources while maximizing the trading objective in
+the long-term [29].
+To summarize, for whatever scenarios, the problems are indeed joint computation offloading and communication resource
+allocation problems, wherein the tasks, computation resources
+
+and communication resources are all possible to be heterogeneous. The optimization objectives include delay and/or energy minimization, energy efficiency maximization, etc. The
+optimization variables include transmit power, end/edge/cloud
+computing decision, offloading ratio, bandwidth, CPU cycle,
+channel/subcarrier and their combinations. Obviously, tasks,
+computation resources and communication resources are complexly coupled with each other, making the problem not easy to
+solve. Thus, the above works all employ DRL to deal with the
+complex tasks and resources in the dynamic wireless environment.
+The employed DRL algorithms can adopt offline training
+online execution policy (e.g., DQN, DDQN, D3QN, DDPG, and
+SAC) or online training online execution policy (e.g., A2C, A3C
+and PPO). These algorithms can be further applied for singleagent and multi-agent schemes, wherein the computational complexities are different and suitable for different applications.
+It should be noted that the application of DRL algorithms for
+IWNs should fully consider the computational complexity and
+the communication cost as iEDs are generally task-specific and
+resource-limited. For example, when applying distributed PPO
+algorithm, which requires multiple CPUs for parallel online
+training, the computation and communication costs are generally unacceptable for iEDs. Motivated by this, we employ
+single-agent DRL algorithm adopting offline training and online execution policy for multi-priority computation offloading
+scheme in time-sensitive and interference-limited IWNs.
+III. SYSTEM MODEL
+As depicted in Fig. 1, a time-sensitive and interference-limited
+IWN corresponding to WIA-NR [27] is established to support
+the industrial measurement and control in process manufacturing. There are M iEDs and N iBSs, where each iBS is enhanced
+with an MEC server and all iBS employ wired connections to an
+industrial gateway for centralized scheduling and management.
+To accomplish a complex work, iEDs with different industrial
+tasks (i.e., control commands delivery, sensing data reporting,
+and audio/video transmission) cooperate with each other. As
+the computation resources of iEDs are limited, they can offload
+tasks to iBSs for edge computing. The computing decision is
+denoted as
+dm,n ∈ {0, 1},
+
+(1)
+
+where dm,n = 1 indicates iEDm (m = 1, . . ., M ) selects iBSn
+(n = 1, . . ., N ) for computation offloading and otherwise not.
+Due to the limited communication capability of iED, each iED
+can only associate with only one iBS. Thus, we have
+N
+
+
+dm,n ≤ 1,
+
+(2)
+
+n=1
+
+More specifically, the offloading ratio from iEDm to iBSn
+is denoted as
+0 ≤ um,n ≤ 1,
+
+(3)
+
+where um,n = 0 indicates none offloading, namely full local computing; um,n ∈ (0, 1) indicates partial offloading
+
+Authorized licensed use limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:02:54 UTC from IEEE Xplore. Restrictions apply.
+
+XU et al.: D3QN-BASED MULTI-PRIORITY COMPUTATION OFFLOADING FOR TIME-SENSITIVE AND INTERFERENCE-LIMITED (IWNS
+
+and um,n = 1 indicates total offloading, namely full edge
+computing.
+Furthermore, when iEDm decides to perform computation
+offloading, its transmit power pm is constrained by
+0 ≤ pm ≤ Pmax , m = 1, . . .M,
+
+(4)
+
+where Pmax is the maximum transmit power subject to the
+equipped hardware.
+Meanwhile, to protect other iEDs from co-channel interference during the computation offloading of iEDm and satisfy
+the interference-limited requirement of the IWN, the transmit
+power of iEDm is also constrained by
+0 ≤ pm ≤
+
+Ip
+, m = 1, . . .M, m = m,
+gm,m
+
+(5)
+
+where Ip is the peak co-channel interference power that each
+iED can tolerate, and gm,m is the channel power gain from the
+offloading iEDm to iEDm .
+In this way, the communication rate between iEDm and iBSn
+for computation offloading is calculated as
+⎛
+⎞
+⎜
+⎟
+⎜
+⎟
+dm,n pm gm,n
+⎜
+⎟
+Rm,n = Bm,n log2 ⎜1 + M
+⎟ , (6)
+⎜
+⎟
+
+2
+⎝
+dm ,n pm gm ,n + σn ⎠
+m =1
+m =m
+
+where Bm,n is the bandwidth, σn2 is the noise at iBSn , gm,n and
+gm ,n are the channel power gains from iEDm and iEDm to
+iBSn , respectively. In (6), we consider the interferences from
+all iEDs that decide to offload tasks to the MEC-enhanced iBSs.
+Obviously, when many iEDs perform computation offloading simultaneously, namely high-concurrent computation offloading,
+they must compete communication and computation resources
+and interfere with each other.
+For edge computing with partial or total task, when iEDm
+selects iBSn for computation offloading, it first offloads task
+through the uplink to iBSn for real-time computing and decision, and then downloads the result through the downlink.
+As the decision size is much smaller than the original task
+size, the downlink delay is small enough to be ignored. In this
+way, the edge computing delay by the selected iBSn includes
+communication delay and computing delay, i.e.,
+Edge
+=
+τm,n
+
+um,n Tm
+um,n Tm Cm
++
+,
+Rm,n
+fm,n
+
+where Fn is the total computation resource of iBSn .
+Obviously, fm,n is subject to the computation resource of
+iBSn , i.e.,
+0 ≤ fm,n ≤ Fn .
+
+(9)

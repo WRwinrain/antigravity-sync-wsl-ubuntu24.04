@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+=== 1-3 A1 table (P194~P248) first col ===
+  [P193] 구분 / AI 알고리즘
+  [P194] 1차 테스트 대표 모델
+  [P195] 1.5~3.0m 근거리평균 오차율 (MAPE)
+  [P196] 0.3~1.0m 초근접평균 오차율 (MAPE)
+  [P197] 0.3~3.0m 전체평균 오차율 (MAPE)
+  [P199] 1. ZoeDepth
+  [P201] 25.88%
+  [P202] 263.40%
+  [P203] 97.50%
+  [P204] 1.5~3.0m 최저, 2.0m 단일 16.09%
+  [P205] 2. NDDepth
+  [P207] 26.35%
+  [P208] 204.42%
+  [P209] 80.05%
+  [P211] 3. UniDepthV2
+  [P213] 29.45%
+  [P214] 154.74%
+  [P215] 67.23%
+  [P217] 4-2. Depth Anything V3
+  [P219] 31.39%
+  [P220] 64.32%
+  [P221] 41.32%
+  [P223] 4-1. Depth Anything V2
+  [P225] 36.45%
+  [P226] 207.05%
+  [P227] 92.63%
+  [P229] 5. Metric3D v2
+  [P231] 41.91%
+  [P232] 86.95%
+  [P233] 55.49%
+  [P235] 6. MetaDepth (HyDen)
+  [P237] 45.96%
+  [P238] 192.17%
+  [P239] 90.05%
+  [P240] 3.0m 단일 구간 22.39%
+  [P241] 7. PatchRefiner V2
+  [P243] 334.14%
+  [P244] 1,325.49%
+  [P245] 633.09%
+
+=== Footnote style (※) ===
+  [P491] <w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:pPr><w:spacing w:before="20" w:after="55" w:line="265" w:lineRule="auto"/><w:ind w:left="200"/><w:rPr><w:lang w:eastAsia="ko-KR"/></w:rPr></w:pPr><w:r><w:rPr><w:rFonts w:ascii="맑은 고딕" w:eastAsia="맑은 고딕" w:hAnsi="맑은 고딕" w:cs="맑은 고딕"/><w:color w:val="64748B"/><w:sz w:val="17"/><w:szCs w:val="17"/><w:lang w:eastAsia="ko-KR"/></w:rPr><w:t>※ 각 알고리즘 대표 모델 및 주요 경량·중형 모델 기준(실외 전용 추가 변형 모델 제외). 1차 오차율과 동일 평가 기준의 사전 학습 모델만 수록함.</w:t></w:r></w:p>
+
+=== P322 (after 1-3 A5 table) & P765~P770 (around end of Section 5) ===
+  [P321] 
+  [P322] • 나머지 4종 요약 및 원인 해석: 물체 수가 늘면 가려짐과 경계 간섭이 증가하여 Metric3D v2(41.19%→43.16%, +1.98%p)와 PatchRefiner V2(
+  [P764] ⑤ SW·HW 기반3D 형상 재구성
+  [P765] 중장기 검토
+  [P766] 단일 시점 Point Cloud 생성 기반 존재. 실제 3D 표면 복원 오차 미검증 및 다중 시점 정합 개발 필요.
+  [P767] 3단계 총 약 6개월 (1개월 환경 구축 + 1개월 단일 시점 + 4개월 다중 시점 정합, 기간 협의 필요)
+  [P768] 
+  [P769] 6.  의사결정 필요 사항
+  [P770] ▸ 1. 연구 추진 방향 결정(상시 SW·HW 결합 운용 vs 고정 환경 초기 보정 후 SW 단독 운용)

@@ -1,0 +1,29 @@
+Created At: 2026-12-08T14:03:27+09:00
+Completed At: 2026-12-08T14:03:46+09:00
+The search for ""DVFS" "partial offloading" "mobile edge computing" 2020 OR 2021 OR 2022 OR 2023 "IEEE" DOI" returned the following summary:
+Here are representative IEEE publications from **2020 to 2023** focusing on **DVFS**, **partial offloading**, and **mobile edge computing (MEC)**, complete with their DOIs:
+
+1. **Paper 1:**
+   * **Title:** *Energy-Optimized Partial Computation Offloading in Mobile-Edge Computing with Genetic Simulated-Annealing-Based Particle Swarm Optimization*[1]
+   * **Authors:** J. Bi, H. Yuan, S. Duanmu, M. Zhou, and A. Abusorrah[1]
+   * **Journal:** *IEEE Internet of Things Journal*, vol. 8, no. 5, pp. 3774–3785, March 1, 2021[2][1]
+   * **DOI:** [10.1109/JIOT.2020.3024223](https://doi.org/10.1109/JIOT.2020.3024223)[2]
+
+2. **Paper 2:**
+   * **Title:** *Multi-hop Multi-task Partial Computation Offloading in Collaborative Edge Computing*[3]
+   * **Authors:** X. Chen, L. Jiao, W. Li, and X. Fu
+   * **Journal:** *IEEE Transactions on Parallel and Distributed Systems*, vol. 32, no. 5, pp. 1133–1145, May 1, 2021[3]
+   * **DOI:** [10.1109/TPDS.2020.3039130](https://doi.org/10.1109/TPDS.2020.3039130)
+
+3. **Paper 3:**
+   * **Title:** *Energy Efficient Computation Offloading with DVFS Using Deep Reinforcement Learning for Time-Critical IoT Applications in Edge Computing*[1]
+   * **Authors:** S. Panda, M. Lin, and T. Zhou[1]
+   * **Journal:** *IEEE Internet of Things Journal*, vol. 10, no. 8, pp. 6611–6621, April 15, 2023[1]
+   * **DOI:** [10.1109/JIOT.2022.3225219](https://doi.org/10.1109/JIOT.2022.3225219)
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDBAeS0AHL1_WA7Snfbfv0NdIGjvxe1zxGzcU4e0lTFR4wiM55rCHNS083i1Y22x8L9vWmfkpwjArk6P39vVsi5dnIGEGgfLdZg3qTxz3E5GZYzlfW385VzRc5w3SfNQ==)
+[2] [koreascience.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_-zG096YiWuq98gU4QJByzh-d4MdHUGs7BZ0Ji9J-tAikLSfCohLHMLn32vEwOca64O6OKnaVA0pTgDcEru9xEPG-k25NBPPjRLxyjnFAxUbJpr6uPMNt_oWWEE_NiRRugBUrzxefbeS2fYBrLXKfRX0gZme20Q==)
+[3] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRhDAvLScYINR2K_IPqZLHgICG0vi1WwvDK1AwAx8-zVrzQvjIKWja2qrslgogL10_z_YeqTukbBzDEQPvzgqVs6Y_IwEPA4PhYzJrawQ0NmsI8sZsR8m2zCHVIFy3Ll3pLhY6bEGQTDglpcMa11FR6lqp0RO5KjD68A=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

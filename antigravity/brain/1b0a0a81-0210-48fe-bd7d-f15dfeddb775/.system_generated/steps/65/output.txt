@@ -1,0 +1,18 @@
+Created At: 2026-12-02T11:33:40+09:00
+Completed At: 2026-12-02T11:33:45+09:00
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-jy2alm79 because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[Info] '/home/winrain/projects/MonoDistVision/test/test/test_input' 폴더에서 처리할 테스트 데이터를 찾지 못했습니다.
+       아래 형식으로 파일을 배치한 뒤 다시 실행하세요:
+       - 이미지         : sample_01.bmp (또는 .png / .jpg / .jpeg)
+       - 카메라 K       : sample_01.json (선택)
+       - 8x8 ToF 측정치 : sample_01_tof.txt (또는 sample_01.txt / .csv)
+       - 센서 내부파라미터: tof_intrinsics.txt (선택, test_tof_intrinsics_gen.py로 생성)
+       - 외부 파라미터   : extrinsics.txt (선택)
+       - Metric3D 깊이  : sample_01_metric3d_abs.npy / _rel.npy (선택)
+--- REPORT ---
+cat: test/test_output/sample_01/alignment_report.txt: 그런 파일이나 디렉터리가 없습니다

@@ -1,0 +1,52 @@
+Created At: 2026-12-03T17:32:14+09:00
+Completed At: 2026-12-03T17:32:16+09:00
+Command exited with code 0.
+
+Command output:
+Verified: 520, Mismatches: 0, Distinct angle tags: 20
+Sample tags: [('P-15_Y-15_R0', 26), ('P-15_Y-30_R0', 26), ('P-15_Y0_R0', 26), ('P-15_Y15_R0', 26), ('P-15_Y30_R0', 26)]
+{
+    "image_name": "002. Image_20261111164034792.bmp",
+    "raw_backup_file": "002. Image_20261111164034792.raw_backup",
+    "has_exif_k": false,
+    "is_undistorted": true,
+    "camera_intrinsics": {
+        "fx": 3616.77,
+        "fy": 3619.06,
+        "cx": 1227.84,
+        "cy": 1061.22,
+        "K_matrix": [
+            [
+                3616.77,
+                0,
+                1227.84
+            ],
+            [
+                0,
+                3619.06,
+                1061.22
+            ],
+            [
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "distortion_applied": [
+        -0.0489,
+        0.200221,
+        0.001665,
+        -0.000643,
+        0.121268
+    ],
+    "shooting_angle": {
+        "pitch_deg": 0,
+        "yaw_deg": 15,
+        "roll_deg": 0
+    },
+    "measurements": [
+        {
+            "measurement_id": "target_1",
+            "point1": [
+                946,

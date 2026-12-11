@@ -1,0 +1,9 @@
+Created At: 2026-12-03T11:21:02+09:00
+Completed At: 2026-12-03T11:21:07+09:00
+Command exited with code 0.
+
+Command output:
+Compiled 25 files successfully.
+MDV/io.py:147:    filename을 생략하면 MDV.base.get_depth_npy_filename(depth_type) 규칙을 따릅니다:
+MDV/estimators/nddepth.py:502:      "MDV.nddepth 가 주입한 추론 전용 utils stub "
+test/test_metric3d_depth_export.py:7:2. 기존 `MDV.metric3d.Metric3DEstimator`를 사용해 추론을 수행합니다.

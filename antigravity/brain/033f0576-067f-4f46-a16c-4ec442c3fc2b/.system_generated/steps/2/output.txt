@@ -1,0 +1,56 @@
+Created At: 2026-11-17T15:08:42+09:00
+Completed At: 2026-11-17T15:08:46+09:00
+Command exited with code 0.
+
+Command output:
+합계 312
+drwxr-xr-x 17 winrain winrain  4096 11월 13 15:23 .
+dr-xr-xr-x  3 winrain winrain    60 11월 17 15:08 ..
+drwxr-xr-x  2 winrain winrain  4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain  2405 11월 12 16:50 1_main_unidepth.py
+-rw-r--r--  1 winrain winrain  1370 11월 12 14:28 2_main_metric3d.py
+-rw-r--r--  1 winrain winrain  1299 11월 12 13:59 3_main_zeodepth.py
+-rw-r--r--  1 winrain winrain  2775 11월 13 18:02 4_main_depth_anything.py
+-rw-r--r--  1 winrain winrain  1987 11월 12 14:01 5_main_nddepth.py
+-rw-r--r--  1 winrain winrain  3921 11월 12 15:33 6_main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain  1236 11월 12 14:28 7_main_metadepth.py
+drwxr-xr-x  3 winrain winrain  4096 11월 12 14:26 MDV
+drwxrwxrwx  2 winrain winrain  4096 11월 16 15:03 __pycache__
+drwxr-xr-x  4 winrain winrain  4096 11월 13 17:59 analysis_output
+-rw-r--r--  1 winrain winrain 73943 11월 13 12:54 analyze_benchmark_results.py
+-rw-r--r--  1 winrain winrain 85810 11월 12 21:03 angle_mapping.json
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+-rw-r--r--  1 winrain winrain 29607 11월 16 15:04 code_artifact.md
+drwxr-xr-x  7 winrain winrain  4096 11월  5 13:41 dataset_manager
+drwxr-xr-x  9 winrain winrain  4096 11월 13 14:38 depth_anything_3
+-rw-r--r--  1 winrain winrain  1512 11월 12 21:23 excute_all.py
+-rw-r--r--  1 winrain winrain  5444 11월 12 21:03 generate_angle_mapping.py
+drwxr-xr-x  7 winrain winrain  4096 11월 12 13:33 metadepth
+drwxr-xr-x  7 winrain winrain  4096 11월 12 13:33 nddepth
+-rw-r--r--  1 winrain winrain    91 11월 13 15:17 note
+drwxr-xr-x  5 winrain winrain  4096 11월 12 13:33 patchrefinerv2
+drwxr-xr-x  2 winrain winrain  4096 11월 13 15:25 requires
+drwxr-xr-x 28 winrain winrain  4096 11월 17 11:18 test_dataset
+drwxr-xr-x 18 winrain winrain  4096 11월 12 16:56 test_result
+-rw-r--r--  1 winrain winrain  8763 11월 16 15:03 test_single.py
+drwxr-xr-x  7 winrain winrain  4096 10월 21 22:37 unidepth
+drwxr-xr-x  6 winrain winrain  4096 10월 22 13:49 zoedepth
+합계 72
+drwxr-xr-x 18 winrain winrain 4096 11월 12 16:56 .
+drwxr-xr-x 17 winrain winrain 4096 11월 13 15:23 ..
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:18 CamA_D1.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:19 CamA_D1.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:21 CamA_D2.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:23 CamA_D2.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:25 CamA_D2.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:27 CamA_D2.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:28 CamA_D3.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:30 CamA_D3.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:32 CamB_D1.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:33 CamB_D1.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:35 CamB_D2.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:37 CamB_D2.0_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:39 CamB_D2.5_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:40 CamB_D2.5_sg
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:42 CamB_D3.0_mt
+drwxr-xr-x 32 winrain winrain 4096 11월 13 16:44 CamB_D3.0_sg

@@ -1,0 +1,16 @@
+Created At: 2026-12-03T17:26:31+09:00
+Completed At: 2026-12-03T17:26:34+09:00
+Command exited with code 1.
+
+Command output:
+[OK] py_compile passed for all 6 Python files
+[OK] Camera K global sync protects manual override: {'synced_count': 1, 'skipped_manual_ids': ['img_02']}
+[OK] Sensor global sync protects manual extrinsics: {'synced_count': 2, 'skipped_manual_ids': ['img_02'], 'skipped_intr_ids': [], 'skipped_extr_ids': ['img_02']}
+[OK] MDV/io.py extract_all_sensors_from_meta compatible: ['front_8x8']
+[OK] Safe slot deletion (Snapshot Freeze) verified: {'removed_count': 1, 'preserved_count': 1}
+[OK] i18n.js KO/EN parity: 429 keys match 100%
+[OK] sensor_calibration.js: 139 IDs verified, braces balanced (545/545)
+[OK] measurements.js: 13 IDs verified, braces balanced (182/182)
+Traceback (most recent call last):
+  File "<stdin>", line 148, in <module>
+AssertionError: Missing HTML IDs in dataset_manager/static/js/calibration.js: ['copyCalibTargetName', 'calibConfigModal', 'modalPatW', 'modalPatH', 'modalSqSize']

@@ -1,0 +1,16 @@
+The search for ""NDDepth" "0.087" OR "8.7" NYUv2 Table 1 Shao" returned the following summary:
+The values **0.087** and **8.7** (often represented as percentages like **8.7%**) correspond to the **Absolute Relative Error (Abs Rel)** performance metric reported for **NDDepth** (by Shuwei Shao et al.) on the **NYU-Depth-v2** dataset in **Table 1** (Quantitative depth comparison) of their paper (*NDDepth: Normal-Distance Assisted Monocular Depth Estimation*, ICCV 2023 / IEEE TPAMI 2024)[1][2][3].
+
+Specifically, when using the **Swin-Large** backbone configuration for the NYUv2 dataset evaluation, NDDepth achieves:
+* **Abs Rel:** `0.087` (or `8.7%`)[4]
+* **Sq Rel:** `0.041`[4]
+* **RMSE:** `0.311`[4]
+* **$\delta_1$:** `0.936`[4]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeJwd2CCZ7ZdSZgjaSgQ1ATB-nJaeAP8rMLcYvCdznyHP3LCfiYX73RGr3ZwWNXSrQu8TIagoQ-07kWO-1i6A5FtuBeD6PHd9eXZOz7kgUa-25JAb-rQ==)
+[2] [nih.gov](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuxkJs1msyo5LrKDrXQGV2t7juBAOGsSRGM7f0ZLJw7UNm30gfxeK4sIcnY9xGmOfHHYcNEMz_6E9uA6u6RLqFPnRa9_Teas1UezzXV1AKby5dYihrrEh5IaaasBSLDw==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFokVjGzBjOo7KTNxETXx3DPlBnf_aIvcNNd8UWE9G1fiwqbHycRN1Z5otKx92oMohxQYp9AaUpFi9hxpZP0WadlFLJ_tCp0e9Mlfxh2yLLaRvYfQUxYN4F2w==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh8D4XYQLfeuENrmz6zB9BxkVBwPs7HXCWtFBNyg7VyO1i8EQ0fD6o1A6_xu_dgujng_P_lndrt0yqhGSenepVXEbTJzkGoD0ErohxA3DLIxAxhdNT0sAyZCgU)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

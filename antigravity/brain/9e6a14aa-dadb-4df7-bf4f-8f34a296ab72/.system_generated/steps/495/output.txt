@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 12
+    print(f"\n=== OMATH #{idx}: {\"\".join(omaths[idx].itertext())} ===")
+                                  ^
+SyntaxError: unexpected character after line continuation character

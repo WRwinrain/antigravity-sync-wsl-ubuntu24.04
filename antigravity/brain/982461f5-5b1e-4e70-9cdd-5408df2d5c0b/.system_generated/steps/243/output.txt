@@ -1,0 +1,22 @@
+Created At: 2026-11-25T16:09:58+09:00
+Completed At: 2026-11-25T16:10:01+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:1:from MDV.zeodepth import ZoeDepthEstimator
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:20:    { "name": "ZeoDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_NK", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:21:    { "name": "ZeoDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_N", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/3.main_zeodepth.py:22:    { "name": "ZeoDepth", "cls": ZoeDepthEstimator, "model_name": "ZoeD_K", "est_K": False, "est_pts": False },
+/home/winrain/projects/MonoDistVision/excute_all.py:62:        "conda_env": "zeodepth",
+/home/winrain/projects/MonoDistVision/excute_all.py:63:        "env_aliases": ["zeodepth", "zoedepth", "zoe", "3_zeodepth", "3.zeodepth", "3_zoedepth"],
+/home/winrain/projects/MonoDistVision/excute_all.py:65:            {"name": "ZeoDepth", "module": "MDV.zeodepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_NK", "est_K": False, "est_pts": False},
+/home/winrain/projects/MonoDistVision/excute_all.py:66:            {"name": "ZeoDepth", "module": "MDV.zeodepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_N",  "est_K": False, "est_pts": False},
+/home/winrain/projects/MonoDistVision/excute_all.py:67:            {"name": "ZeoDepth", "module": "MDV.zeodepth", "cls_name": "ZoeDepthEstimator", "model_name": "ZoeD_K",  "est_K": False, "est_pts": False},
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:13:  [1] UniDepthV2, [2] Metric3D_V2, [3] ZeoDepth, [4] DepthAnything(V2 & V3),
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:66:    "ZeoDepth_ZoeD_K",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:81:    "ZeoDepth",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:90:    "ZeoDepth",
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:132:        return "ZeoDepth"
+/home/winrain/projects/MonoDistVision/module_guide.md:52:├── 3.main_zeodepth.py          # ZoeDepth 벤치마크 실행 스크립트
+/home/winrain/projects/MonoDistVision/module_guide.md:69:│   └── {algo}.py               # 개별 깊이 추정 알고리즘 어댑터 (unidepth, metric3d, zeodepth 등)
+/home/winrain/projects/MonoDistVision/module_guide.md:409:├── 3.main_zeodepth.py          # ZoeDepth benchmark script

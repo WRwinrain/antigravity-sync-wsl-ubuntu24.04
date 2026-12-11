@@ -1,0 +1,34 @@
+Created At: 2026-11-26T09:52:55+09:00
+Completed At: 2026-11-26T09:52:55+09:00
+Command exited with code 0.
+
+Command output:
+grep: MDV/__pycache__/nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/nddepth.cpython-310.pyc: 바이너리 파일 일치함
+MDV/nddepth.py:702:      valid_range: Optional[Tuple[float, float]] = None,
+MDV/nddepth.py:719:        valid_range: (min_m, max_m) 장면의 기대 깊이 범위.
+MDV/nddepth.py:748:    # max_depth 가 아니라 valid_range(후처리 클리핑)를 사용하세요.
+MDV/nddepth.py:750:    self.valid_range = self._resolve_valid_range(valid_range)
+MDV/nddepth.py:751:    self.min_depth = self.valid_range[0]
+MDV/nddepth.py:766:  def _resolve_valid_range(
+MDV/nddepth.py:767:      self, valid_range: Optional[Tuple[float, float]]
+MDV/nddepth.py:770:    if valid_range is None:
+MDV/nddepth.py:773:    if len(valid_range) != 2:
+MDV/nddepth.py:774:      raise ValueError("valid_range 는 (min_m, max_m) 두 값이어야 합니다.")
+MDV/nddepth.py:776:    lo, hi = float(valid_range[0]), float(valid_range[1])
+MDV/nddepth.py:779:          f"valid_range 는 0 < min < max 를 만족해야 합니다. 입력: {valid_range}"
+MDV/nddepth.py:784:          f"valid_range 의 최대값({hi}m)이 '{self.config['name']}' 모델의 학습 "
+MDV/nddepth.py:864:        f"유효범위={self.valid_range[0]:.2f}~{self.valid_range[1]:.2f}m)"
+MDV/nddepth.py:1009:    lo, hi = self.valid_range
+MDV/nddepth.py:1013:    # valid_range 로 후처리 클리핑 (모델 스케일은 그대로)
+MDV/nddepth.py:1025:    """클리핑 전 원시 깊이 분포와 valid_range 이탈 비율을 출력합니다."""
+MDV/nddepth.py:1036:          "나타나는 전형적인 증상입니다. valid_range 클리핑은 이상치만 막아줄 뿐 "
+5.main_nddepth.py:25:#       valid_range: 출력 깊이맵 후처리 클리핑 범위(m). 모델 max_depth 와 무관.
+5.main_nddepth.py:28:    { "name": "NDDepth", "cls": NDDepthEstimator, "model_name": "NDDepth_N", "est_K": False, "est_pts": False, "kwargs": {"valid_range": (0.3, 3.0)} },
+5.main_nddepth.py:29:    #{ "name": "NDDepth", "cls": NDDepthEstimator, "model_name": "NDDepth_K", "est_K": False, "est_pts": False, "kwargs": {"valid_range": (0.3, 3.0)} },
+5.main_nddepth.py:30:    #{ "name": "NDDepth", "cls": NDDepthEstimator, "model_name": "NDDepth_KO", "est_K": False, "est_pts": False, "kwargs": {"valid_range": (0.3, 3.0)} },
+excute_all.py:104:            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_N",  "est_K": False, "est_pts": False, "kwargs": {"valid_range": [0.3, 3.0]}},
+excute_all.py:105:            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_K",  "est_K": False, "est_pts": False, "kwargs": {"valid_range": [0.3, 3.0]}},
+excute_all.py:106:            {"name": "NDDepth", "module": "MDV.nddepth", "cls_name": "NDDepthEstimator", "model_name": "NDDepth_KO", "est_K": False, "est_pts": False, "kwargs": {"valid_range": [0.3, 3.0]}},
+excute_all.py:1039:            if "valid_range" in kw and isinstance(kw["valid_range"], list):
+excute_all.py:1040:                kw["valid_range"] = tuple(kw["valid_range"])

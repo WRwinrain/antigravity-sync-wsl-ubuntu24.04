@@ -1,0 +1,47 @@
+Created At: 2026-12-03T11:17:32+09:00
+Completed At: 2026-12-03T11:17:33+09:00
+Command exited with code 0.
+
+Command output:
+execute_all.py:14:from MDV.env import (
+execute_all.py:811:    from MDV.analysis import run_benchmark
+execute_all.py:812:    import MDV.analysis as mdv_analysis
+execute_all.py:813:    import MDV.io as mdv_io
+scripts/6.run_patchrefinerv2.py:8:from MDV.env import ensure_env
+scripts/6.run_patchrefinerv2.py:12:from MDV.patchrefinerv2 import PatchRefinerV2Estimator
+scripts/6.run_patchrefinerv2.py:13:from MDV.analysis import run_benchmark
+scripts/2.run_metric3d.py:8:from MDV.env import ensure_env
+scripts/2.run_metric3d.py:11:from MDV.metric3d import Metric3DEstimator
+scripts/2.run_metric3d.py:12:from MDV.analysis import run_benchmark
+scripts/3.run_zoedepth.py:8:from MDV.env import ensure_env
+scripts/3.run_zoedepth.py:11:from MDV.zoedepth import ZoeDepthEstimator
+scripts/3.run_zoedepth.py:12:from MDV.analysis import run_benchmark
+scripts/4.run_depth_anything.py:8:from MDV.env import ensure_env
+scripts/4.run_depth_anything.py:11:from MDV.depth_anything import DepthAnythingV2Estimator, DepthAnythingV3Estimator
+scripts/4.run_depth_anything.py:12:from MDV.analysis import run_benchmark
+scripts/5.run_nddepth.py:8:from MDV.env import ensure_env
+scripts/5.run_nddepth.py:11:from MDV.nddepth import NDDepthEstimator
+scripts/5.run_nddepth.py:12:from MDV.analysis import run_benchmark
+scripts/7.run_metadepth.py:8:from MDV.env import ensure_env
+scripts/7.run_metadepth.py:11:from MDV.metadepth import MetaDepthEstimator
+scripts/7.run_metadepth.py:12:from MDV.analysis import run_benchmark
+scripts/1.run_unidepth.py:8:from MDV.env import ensure_env
+scripts/1.run_unidepth.py:11:from MDV.unidepth import UnidepthEstimator  # 향후 Metric3DEstimator 등 추가
+scripts/1.run_unidepth.py:12:from MDV.analysis import run_benchmark
+test/test_metric3d_depth_export.py:226:        from MDV.base import select_device
+test/test_metric3d_depth_export.py:227:        from MDV.metric3d import Metric3DEstimator
+MDV/dist.py:4:from MDV.base import AlgorithmOutput
+MDV/patchrefinerv2.py:24:from MDV.base import (
+MDV/patchrefinerv2.py:31:from MDV.util import unwrap_state_dict
+MDV/base.py:16:from MDV.util import validate_intrinsics_matrix
+MDV/unidepth.py:10:from MDV.base import AlgorithmOutput, BaseEstimator
+MDV/metadepth.py:15:from MDV.base import (
+MDV/metadepth.py:24:from MDV.util import unwrap_state_dict
+MDV/__init__.py:80:# PyTorch/NumPy 등이 없는 공용 환경(예: MDV_env)에서 `from MDV.env import ...`를 호출해도
+MDV/depth_anything.py:17:from MDV.base import (
+MDV/depth_anything.py:28:from MDV.util import (
+MDV/nddepth.py:40:from MDV.base import (
+MDV/nddepth.py:48:from MDV.util import resize_depth_map, unwrap_state_dict
+MDV/metric3d.py:6:from MDV.base import (
+MDV/metric3d.py:12:from MDV.util import resize_depth_map, scale_intrinsics
+MDV/zoedepth.py:4:from MDV.base import AlgorithmOutput, BaseEstimator

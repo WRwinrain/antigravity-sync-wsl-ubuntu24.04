@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+Configs in Short Range (30): 30
+Configs in Very Short Range (24): 24
+Missing in Very Short Range: ['DepthAnythingV2_dav2-metric-indoor-base', 'DepthAnythingV2_dav2-metric-indoor-large', 'DepthAnythingV2_dav2-metric-indoor-small', 'DepthAnythingV2_dav2-metric-outdoor-base', 'DepthAnythingV2_dav2-metric-outdoor-large', 'DepthAnythingV2_dav2-metric-outdoor-small']
+
+Inference time (ms) per config:
+  DepthAnythingV3_da3metric-large              : mean=  537.84 ms (N_imgs=200)
+  DepthAnythingV3_da3nested-giant-large        : mean= 5194.28 ms (N_imgs=200)
+  DepthAnythingV3_da3nested-giant-large_K      : mean= 4879.05 ms (N_imgs=200)
+  MetaDepth_hyden_mogev2_metric_point_K_pts    : mean= 3142.98 ms (N_imgs=200)
+  Metric3D_V2_metric3d_convnext_large          : mean=  205.60 ms (N_imgs=200)
+  Metric3D_V2_metric3d_vit_giant2              : mean= 1683.45 ms (N_imgs=200)
+  Metric3D_V2_metric3d_vit_large               : mean=  561.08 ms (N_imgs=200)
+  Metric3D_V2_metric3d_vit_small               : mean=  184.94 ms (N_imgs=200)
+  NDDepth_NDDepth_N                            : mean= 3372.80 ms (N_imgs=200)
+  PatchRefinerV2_patchrefinerv2_cityscapes     : mean= 1778.65 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14                : mean=  180.25 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14_K              : mean=  175.71 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14_K_pts          : mean=  178.03 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitb14_pts            : mean=  176.65 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14                : mean=  298.17 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_K              : mean=  310.08 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_K_pts          : mean=  334.89 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vitl14_pts            : mean=  356.04 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14                : mean=  202.37 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_K              : mean=  202.45 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_K_pts          : mean=  193.28 ms (N_imgs=200)
+  UniDepthV2_unidepth-v2-vits14_pts            : mean=  197.51 ms (N_imgs=200)
+  ZeoDepth_ZoeD_N                              : mean=  738.75 ms (N_imgs=200)
+  ZeoDepth_ZoeD_NK                             : mean=  853.06 ms (N_imgs=200)

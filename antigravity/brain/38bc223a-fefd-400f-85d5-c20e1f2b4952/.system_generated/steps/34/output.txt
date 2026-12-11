@@ -1,0 +1,6 @@
+Created At: 2026-11-26T09:42:59+09:00
+Completed At: 2026-11-26T09:43:12+09:00
+Command exited with code 0.
+
+Command output:
+python: 3.10.22 torch: 2.14.1+cu130 cuda: 13.0 gpu: NVIDIA GeForce RTX 3060 cc: (8, 6)

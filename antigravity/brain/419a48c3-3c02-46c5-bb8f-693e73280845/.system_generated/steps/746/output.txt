@@ -1,0 +1,4 @@
+Command exited with code 127.
+
+Command output:
+bash: 줄 1: /home/winrain/miniconda3/envs/unidepth/bin/python: 그런 파일이나 디렉터리가 없습니다

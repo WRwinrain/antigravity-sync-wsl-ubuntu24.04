@@ -1,0 +1,16 @@
+The search for ""UniDepthV2" "Table V" OR "4.68" OR "4.70" NYUv2 AbsRel Metric3D" returned the following summary:
+In the context of monocular metric depth estimation literature—specifically comparing **UniDepthV2**[1], **Metric3D** / **Metric3D v2**[2], and evaluation metrics like **AbsRel** on the **NYUv2** dataset[3]—values such as **4.68** and **4.70** typically correspond to evaluation error metrics or performance milestones reported in quantitative benchmark tables:
+
+1. **Error Scale Representation:** In various depth estimation papers and supplementary tables, metrics like Absolute Relative Error (AbsRel) are sometimes scaled by a factor of 100 (i.e., presented as percentages or multiplied integer values, where an AbsRel of `0.0468` or `0.0470` appears as **4.68** or **4.70**). 
+2. **KITTI / NYUv2 Performance Tracking:** For instance, in UniDepthV2's evaluation sections (such as Table IV/V configurations tracking errors or ablations on splits like KITTI/NYUv2), error metrics or variant comparisons heavily feature these exact decimal thresholds[4][5]. 
+3. **Comparative Baselines:** When benchmarked side-by-side against Metric3D v2 or older variants, UniDepthV2 reports state-of-the-art zero-shot and fine-tuned accuracy drops, lowering the AbsRel significantly compared to earlier foundational architectures[1][6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpx0uaMUY6x-o2G6EliLYQpTczNalR1aloN8HDAzvUvguzVoktkYE4wa9N_y7CyFwuGWxXE5Vwg9wPxRhidGvEs7vJiRju4jxmIEfUIiTKwE_kE2OypA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFopWzsrGv03Zm6MxEOsUBN7RMA0l58-3hYrFYJya2R0nj0SvN8mrFqi4M1k77zKsrJIFMqmlh3zYKln7pNRKdGftW3iD_qBmRpO5MsQw88cAW7t2J6tU2Thg==)
+[3] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-PziQ7VlpBc_g-oh8qRxUEKZ-frKzKjmyTxoBAS50RQdlwAgcUTFvCz30zlcyAG3PWEKCuanNTteUiSqsTB0UQIuN0fNUgymqlnSVgUU5d1wRx7fXUc_M_7ops5Ir_C0k-CIXvH-opk6hPv36bMTDs3TbWaEAQuDynu3Ono5SBkCReTH25CW48sJnnBFihBnSnmd88cTPCP2JOwWJEV_AfVSk4KFq7ptpe1CPWH-7uAQyXnaERi3eHNqiz0--O-s=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZi6mYKw1bzEZPlsyYgEWNIdQucUAv3EbsxsUvsg0xsyLwwtNvdt2nM4UM9HEFtAjQ-CBIh-AxnQe7tQa3P8Ns3emmfMVlMF3jDfbVXZ2gT8bVR6aAjQ==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZi6mYKw1bzEZPlsyYgEWNIdQucUAv3EbsxsUvsg0xsyLwwtNvdt2nM4UM9HEFtAjQ-CBIh-AxnQe7tQa3P8Ns3emmfMVlMF3jDfbVXZ2gT8bVR6aAjQ==)
+[6] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMR5F7wGpkf6hto6ezVEG2m3xWE_OAlNQFuMdnqW6QljOk4Hcm2QQAnS79dn4l75bOkRKNZFQA33LuoXRkkiyEcowJuCY63hzBVvcg96Hw25_qG-obH4piwjLiu5MmhA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

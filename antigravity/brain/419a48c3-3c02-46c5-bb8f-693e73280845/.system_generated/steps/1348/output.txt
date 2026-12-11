@@ -1,0 +1,6 @@
+Created At: 2026-12-03T13:00:37+09:00
+Completed At: 2026-12-03T13:00:40+09:00
+Command exited with code 0.
+
+Command output:
+Missing (35): ['alert_no_sensor_scenarios', 'alert_sc_name_required', 'badge_linked_origin_hint', 'btn_back_to_scenarios', 'btn_batch_apply_sensor_extr', 'btn_batch_apply_sensor_intr', 'btn_copy_sc_intrinsics', 'btn_copy_sensor_from_sc', 'btn_jump_calib_source', 'btn_save_angle', 'btn_save_cam_k', 'btn_save_gt', 'btn_save_img_sen_extr', 'btn_save_img_sen_intr', 'btn_save_sensor_extr', 'calib_groups_summary_title', 'calib_link_banner_msg', 'confirm_overwrite_sensor_copy', 'explorer_images_header', 'explorer_no_images', 'explorer_no_search_match', 'img_sensor_intrinsics_title', 'img_undist_section_title', 'modal_copy_sensor_desc', 'modal_copy_sensor_title', 'placeholder_explorer_search', 'sc_sensor_avg_valid', 'sc_sensor_summary_title', 'sc_toggle_cam_label', 'sc_toggle_sen_label', 'toast_no_sc_sensor_intr', 'toast_sc_intr_copied', 'toast_sensor_copied', 'tooltip_delete_blocked_linked', 'tooltip_no_raw_backup']

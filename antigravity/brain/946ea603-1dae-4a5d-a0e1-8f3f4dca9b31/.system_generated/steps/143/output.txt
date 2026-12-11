@@ -1,0 +1,35 @@
+Created At: 2026-11-16T14:14:08+09:00
+Completed At: 2026-11-16T14:14:10+09:00
+Command exited with code 0.
+
+Command output:
+=== 20261116_134620_default (M=15, F_edge=50.0, mix=[0.2, 0.5, 0.3], t2_pay=[200.0, 600.0], t2_dl=[10.0, 20.0], eps=500) ===
+  Local-Only     | Rew:-8163.25 | Miss:53.03% (T1: 0.0 T2: 99.4 T3: 0.0) | Lat:20.20ms (Jit:18.26) | MEC:  0.0% | DevE:0.3930J | EEE:  0.0% | TSN:100.0% | Coll:  0.0% | Inf: 0.00ms
+  Decoupled      | Rew:  139.76 | Miss:22.31% (T1: 0.0 T2: 41.8 T3: 0.0) | Lat:14.48ms (Jit:8.21) | MEC: 99.8% | DevE:0.0988J | EEE:  0.0% | TSN:  1.3% | Coll: 97.4% | Inf: 0.01ms
+  Static Slicing | Rew:-1348.04 | Miss:53.16% (T1:79.5 T2: 69.9 T3: 0.0) | Lat:11.71ms (Jit:7.98) | MEC: 60.6% | DevE:0.2443J | EEE:  0.0% | TSN: 85.9% | Coll: 53.3% | Inf: 0.01ms
+  Greedy-Slot    | Rew:  267.05 | Miss:18.66% (T1: 0.0 T2: 35.0 T3: 0.0) | Lat:13.08ms (Jit:7.29) | MEC: 87.1% | DevE:0.1563J | EEE: 25.0% | TSN: 77.3% | Coll: 41.7% | Inf: 0.04ms
+  D3QN-MPCOS     | Rew:  809.89 | Miss: 9.56% (T1: 0.0 T2: 17.9 T3: 0.0) | Lat: 7.36ms (Jit:4.94) | MEC: 92.9% | DevE:0.1047J | EEE: 59.8% | TSN: 83.9% | Coll: 36.9% | Inf: 3.45ms
+=== 20261116_135021_heavy_vision (M=20, F_edge=50.0, mix=[0.15, 0.7, 0.15], t2_pay=[800.0, 1600.0], t2_dl=[10.0, 20.0], eps=500) ===
+  Local-Only     | Rew:-51699.88 | Miss:70.00% (T1: 0.0 T2:100.0 T3: 0.0) | Lat:76.28ms (Jit:51.36) | MEC:  0.0% | DevE:1.6456J | EEE:  0.0% | TSN:100.0% | Coll:  0.0% | Inf: 0.00ms
+  Decoupled      | Rew:-37752.71 | Miss:85.00% (T1: 0.0 T2:100.0 T3:100.0) | Lat:73.73ms (Jit:38.14) | MEC:100.0% | DevE:0.1500J | EEE:  0.0% | TSN:  0.0% | Coll:100.0% | Inf: 0.01ms
+  Static Slicing | Rew:-21834.45 | Miss:82.65% (T1:84.3 T2:100.0 T3: 0.0) | Lat:39.67ms (Jit:23.79) | MEC:100.0% | DevE:0.8961J | EEE:  0.0% | TSN: 27.5% | Coll: 65.0% | Inf: 0.01ms
+  Greedy-Slot    | Rew:-23318.53 | Miss:84.20% (T1: 0.0 T2:100.0 T3:94.7) | Lat:52.76ms (Jit:27.05) | MEC:100.0% | DevE:0.5114J | EEE: 15.3% | TSN:  0.0% | Coll: 58.8% | Inf: 0.06ms
+  D3QN-MPCOS     | Rew:-18410.51 | Miss:70.00% (T1: 0.0 T2:100.0 T3: 0.0) | Lat:34.64ms (Jit:21.48) | MEC:100.0% | DevE:0.5587J | EEE: 64.5% | TSN: 12.0% | Coll: 53.2% | Inf: 4.17ms
+=== 20261116_135508_strict_deadline (M=15, F_edge=50.0, mix=[0.4, 0.4, 0.2], t2_pay=[200.0, 600.0], t2_dl=[8.0, 14.0], eps=500) ===
+  Local-Only     | Rew:-7366.62 | Miss:40.00% (T1: 0.0 T2:100.0 T3: 0.0) | Lat:15.44ms (Jit:17.77) | MEC:  0.0% | DevE:0.3216J | EEE:  0.0% | TSN:100.0% | Coll:  0.0% | Inf: 0.00ms
+  Decoupled      | Rew:  249.83 | Miss:17.26% (T1: 0.0 T2: 43.1 T3: 0.0) | Lat: 8.44ms (Jit:6.71) | MEC: 89.1% | DevE:0.1008J | EEE:  0.0% | TSN:  7.4% | Coll: 85.6% | Inf: 0.01ms
+  Static Slicing | Rew:-3029.11 | Miss:72.72% (T1:90.2 T2: 91.6 T3: 0.0) | Lat:10.13ms (Jit:7.45) | MEC: 46.3% | DevE:0.2080J | EEE:  0.0% | TSN: 87.6% | Coll: 53.3% | Inf: 0.01ms
+  Greedy-Slot    | Rew:   21.96 | Miss:21.65% (T1: 0.0 T2: 54.1 T3: 0.0) | Lat: 8.48ms (Jit:6.63) | MEC: 65.6% | DevE:0.1440J | EEE: 18.6% | TSN: 85.2% | Coll: 22.2% | Inf: 0.04ms
+  D3QN-MPCOS     | Rew:  568.80 | Miss: 9.34% (T1: 0.0 T2: 23.3 T3: 0.0) | Lat: 4.88ms (Jit:3.94) | MEC: 74.8% | DevE:0.0857J | EEE: 58.9% | TSN: 86.5% | Coll: 28.0% | Inf: 3.41ms
+=== 20261116_135952_congested_edge (M=25, F_edge=35.0, mix=[0.2, 0.55, 0.25], t2_pay=[200.0, 600.0], t2_dl=[10.0, 20.0], eps=500) ===
+  Local-Only     | Rew:-8697.56 | Miss:55.67% (T1: 0.0 T2: 99.4 T3: 0.0) | Lat:21.12ms (Jit:18.37) | MEC:  0.0% | DevE:0.6780J | EEE:  0.0% | TSN:100.0% | Coll:  0.0% | Inf: 0.00ms
+  Decoupled      | Rew:-8617.94 | Miss:62.48% (T1: 0.0 T2:100.0 T3:27.0) | Lat:34.47ms (Jit:20.63) | MEC:100.0% | DevE:0.1654J | EEE:  0.0% | TSN:  0.0% | Coll:100.0% | Inf: 0.02ms
+  Static Slicing | Rew:-6699.04 | Miss:73.64% (T1:96.4 T2: 97.1 T3: 0.0) | Lat:19.31ms (Jit:13.51) | MEC:100.0% | DevE:0.4190J | EEE:  0.0% | TSN: 80.5% | Coll: 72.0% | Inf: 0.01ms
+  Greedy-Slot    | Rew:-4902.07 | Miss:56.41% (T1: 0.0 T2: 99.9 T3: 1.8) | Lat:26.56ms (Jit:15.65) | MEC:100.0% | DevE:0.2694J | EEE: 22.6% | TSN: 60.2% | Coll: 65.0% | Inf: 0.06ms
+  D3QN-MPCOS     | Rew:-1567.16 | Miss:50.76% (T1: 0.0 T2: 90.6 T3: 0.0) | Lat:12.14ms (Jit:8.90) | MEC:100.0% | DevE:0.3238J | EEE: 33.9% | TSN: 66.0% | Coll: 59.8% | Inf: 5.08ms
+=== 20261116_140510_large_scale (M=30, F_edge=60.0, mix=[0.2, 0.5, 0.3], t2_pay=[200.0, 600.0], t2_dl=[10.0, 20.0], eps=500) ===
+  Local-Only     | Rew:-7516.46 | Miss:49.66% (T1: 0.0 T2: 99.3 T3: 0.0) | Lat:19.15ms (Jit:18.28) | MEC:  0.0% | DevE:0.7545J | EEE:  0.0% | TSN:100.0% | Coll:  0.0% | Inf: 0.00ms
+  Decoupled      | Rew:-3127.28 | Miss:49.76% (T1: 0.0 T2: 99.5 T3: 0.0) | Lat:24.78ms (Jit:14.43) | MEC:100.0% | DevE:0.1977J | EEE:  0.0% | TSN:  0.0% | Coll:100.0% | Inf: 0.02ms
+  Static Slicing | Rew:-2944.26 | Miss:61.45% (T1:94.0 T2: 85.3 T3: 0.0) | Lat:13.97ms (Jit:9.51) | MEC: 94.6% | DevE:0.4728J | EEE:  0.0% | TSN: 74.5% | Coll: 76.7% | Inf: 0.02ms
+  Greedy-Slot    | Rew:-1016.95 | Miss:38.69% (T1: 0.0 T2: 77.4 T3: 0.0) | Lat:18.97ms (Jit:10.92) | MEC:100.0% | DevE:0.3007J | EEE: 28.1% | TSN: 49.7% | Coll: 70.8% | Inf: 0.08ms
+  D3QN-MPCOS     | Rew:  289.03 | Miss:26.29% (T1: 0.0 T2: 52.6 T3: 0.0) | Lat: 8.86ms (Jit:6.70) | MEC: 99.9% | DevE:0.2914J | EEE: 49.4% | TSN: 59.1% | Coll: 61.6% | Inf: 5.33ms

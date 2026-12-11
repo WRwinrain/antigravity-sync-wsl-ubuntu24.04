@@ -1,0 +1,15 @@
+Created At: 2026-12-01T13:50:18+09:00
+Completed At: 2026-12-01T13:50:20+09:00
+Command exited with code 0.
+
+Command output:
+합계 40
+drwxrwxrwx  2 winrain winrain 4096 12월  1 13:50 .
+drwxr-xr-x 15 winrain winrain 4096 12월  1 13:50 ..
+-rw-r--r--  1 winrain winrain 2967 12월  1 11:51 1.main_unidepth.py
+-rw-r--r--  1 winrain winrain 1949 11월 30 17:49 2.main_metric3d.py
+-rw-r--r--  1 winrain winrain 1866 11월 30 17:49 3.main_zoedepth.py
+-rw-r--r--  1 winrain winrain 3423 11월 30 17:49 4.main_depth_anything.py
+-rw-r--r--  1 winrain winrain 2316 11월 30 17:49 5.main_nddepth.py
+-rw-r--r--  1 winrain winrain 4533 11월 30 17:49 6.main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain 1777 11월 30 17:49 7.main_metadepth.py

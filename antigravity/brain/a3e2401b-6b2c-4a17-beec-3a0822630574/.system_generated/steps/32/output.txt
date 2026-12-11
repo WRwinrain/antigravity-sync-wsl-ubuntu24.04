@@ -1,0 +1,12 @@
+Created At: 2026-12-08T11:07:30+09:00
+Completed At: 2026-12-08T11:07:39+09:00
+Command exited with code 1.
+
+Command output:
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7ffb342e6840>: Failed to establish a new connection: [Errno -3] name resolution에서 일시적인 실패')': /simple/python-pptx/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7ffb3479c080>: Failed to establish a new connection: [Errno -3] name resolution에서 일시적인 실패')': /simple/python-pptx/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7ffb34319b50>: Failed to establish a new connection: [Errno -3] name resolution에서 일시적인 실패')': /simple/python-pptx/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7ffb34319e20>: Failed to establish a new connection: [Errno -3] name resolution에서 일시적인 실패')': /simple/python-pptx/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7ffb3431a030>: Failed to establish a new connection: [Errno -3] name resolution에서 일시적인 실패')': /simple/python-pptx/
+ERROR: Could not find a version that satisfies the requirement python-pptx (from versions: none)
+ERROR: No matching distribution found for python-pptx

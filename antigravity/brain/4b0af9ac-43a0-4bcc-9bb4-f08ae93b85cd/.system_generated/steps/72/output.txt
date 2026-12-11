@@ -1,0 +1,22 @@
+Created At: 2026-12-08T14:03:26+09:00
+Completed At: 2026-12-08T14:03:36+09:00
+The search for ""Energy-Efficient Ethernet" "IEEE 802.3az" 2020 OR 2021 OR 2022 OR 2023 OR 2024 "IEEE" DOI" returned the following summary:
+Although the core standard for **Energy-Efficient Ethernet (EEE)**—**IEEE Std 802.3az-2010**—was officially approved and published in 2010[1], it continues to be widely referenced, updated, incorporated into broader Ethernet revisions (such as IEEE Std 802.3), and analyzed in contemporary academic research publications spanning 2020 through 2024[2]. 
+
+Key identifiers and Digital Object Identifiers (DOIs) associated with the base standard and its integration into IEEE Xplore include:
+
+* **IEEE Std 802.3az-2010 (Base Standard Document DOI):**  
+  [10.1109/IEEESTD.2010.5621025](https://doi.org/10.1109/IEEESTD.2010.5621025)[3]
+* **Overarching IEEE 802.3 Ethernet Standard Revisions/Amendments (frequently updated through the 2020s):**  
+  * *IEEE Std 802.3-2018 / subsequent 2020–2024 revisions* incorporate EEE physical layers (PHYs) and Low Power Idle (LPI) specifications[4] into modern speeds (ranging from 1 Gb/s up to 400 Gb/s and automotive standards like 100BASE-T1/1000BASE-T1)[5]. 
+
+If you are looking for specific peer-reviewed research papers, performance evaluations, or extensions of IEEE 802.3az published between 2020 and 2024 regarding energy-proportional networking, packet/frame coalescing, or automotive Ethernet power savings, please specify the application context to narrow down literature references.
+
+Sources:
+[1] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUQhfQf1tj243uXpArQytjlaksgV5MDPt6Ts99WvjBFe-IncE8OC4RUtlGcMW0p_PvI8IEitfxWjfa3RXYW0HJDPKq686IRAf_zl8zbPskD080kyoS4KhGYa0yBqRH5DShIzc35RISJOn7cgM8J4nSmK-f)
+[2] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZwcKdLBc1FUSBMekT8GDsLEJGePIjH1BZGkMuO3j30Y5TfkIo9sXXrNE_lTxGOXuCk1c2cDaWrWuGGTE_zu5rOLMZl7JTzCB3D8A0fwjMofdp0Nn83BT2kxLzbyMTyzns0GlKfuLWsCAGmJiK1HifGasLhlNTnLKZ6xVF3OciCVV44injjRlDlATMsUobPw7Iw-EPAMcS_iespbsDLJQ=)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxfW5JDmxNPBO0Jy4d2AYSiJSZKxCCIlkSXq7rZmBTleHVEGDYNmSFoLtHkanNk_2Z-0pTeGJ8qT1ivGKdMbZD5G5kq0Z9RJRnuKA5H7ceBCgo5HD54fzCqWd9nxkksfaGyUo12PXjPk00Z5PNntwSzQ==)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXZD2EQjr39ciSlWio-HtyaNuk2FE338tlI1ZjPkKL8gDYU4KLVE_McO2l3uCSR6mnsx2sZ22mL-4QSrl0c_hTfKqLrLYenDkOYpyKlFPnWs1KvqeVurY2vyiJhIjBn9fRrrtxgbNuJGMAXkdo1tA=)
+[5] [flex-product.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErst3bb795Xucreq9tzXWkbgWZensHs4Bys2h0HqgERmi4bu8okV0I2bbE3DLGE3ZS7ZQJl151dkutYW9aCi_UidRxJ5P2lpp3LXAIphxsZ3BsPdiWoXsa2SCb95MIXXSL8Ox4QGk0YfmXA85nFAK2g6eMGBxsxTPGCwRQvOEkdS-N-ILpKA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

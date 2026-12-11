@@ -1,0 +1,19 @@
+The search for "What are the exact AbsRel numbers for UniDepthV2 and Metric3D v2 on NYUv2, SUN RGB-D, iBims-1, and TUM-RGBD in Table I and Table V of arXiv:2502.20110?" returned the following summary:
+In the paper **arXiv:2502.20110** (*UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler*), the exact evaluation tables present zero-shot metrics across various indoor and outdoor validation sets[1][2]. 
+
+Specifically regarding **Table I** (Results for Indoor Domains, showing zero-shot generalization on indoor benchmarks including **SUN RGB-D**, **iBims-1**, and **TUM-RGBD**) and **Table V** (which reports **Architectural Ablations** rather than dataset evaluation scores)[3][4]:
+
+* **Table I** reports multiple model variants (such as UniDepthV2-Small, UniDepthV2-Base, and UniDepthV2-Large) alongside baseline models[1][4]. However, standard formatting conventions in this paper for Table I and Table II focus primarily on accuracy metrics like $\delta_1$ and 3D metrics (such as the *FA* metric), while absolute relative error (**AbsRel**) values for datasets like NYUv2, SUN RGB-D, iBims-1, and TUM-RGBD are either omitted from these specific main comparison tables in favor of $\delta_1$[4], or evaluated differently across variants. 
+* **Table V** is exclusively dedicated to **Architectural Ablations** (testing design modifications like modifying camera encodings, removing attention layers, or swapping components relative to the original UniDepth model)[3] rather than listing dataset-specific AbsRel numbers for Metric3D v2 and UniDepthV2.
+
+For exact comparative baseline numbers (including Metric3D v2 and UniDepthV2 variants) on datasets like NYUv2 and KITTI, the paper details broader metrics in its supplementary evaluations or subsequent benchmarking references[5][6], but does not compile a complete matrix of exact AbsRel numbers for all four requested datasets across Table I and Table V.
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGmt8rTvMU_Q9ubIrFi3o0ttXuAit9cbD6t--8T-xywoNzDQCFoRM0PY2MVKkB7Pu0GArQQ-7nnFderDFEIP8NJhnxmMWMaXfMRON8_NYSTh_FPiV5)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNWgN3Ad6qnZVbumxyobbulKkkrDmzoBOU5SaEYX8tCaYi8n5DJ7kwA5baC2QNvIX4ifvoN9wj_vnHed7d5eS9kUCd5QCDz52te1kWX7u-JWXuvWCG)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOlqyg8nRj3AYnIOfcSXbxJopqKPC8hV2tuZ7wvgYWS-hYfwyZ-3DXM9WATHG4j8iSggLRnwTEVqEkdkaRcWz2Frkmlk_pTYC0DBnQZQarq2V_fMCFqzR3)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKaYE62zwCrifTYtg_l4w5SGTflbacQY5GUhIwcInlBR2yGaaTIQYh-8KwWm01nP8cQwap4RkSqL1sPnvKaL3rYEq0QkW_OUO7Vb82uQF_-jqgjwgaPLzp)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmcwtfEhr0W3YNwEvYtbwfrB2yIWGy-tnu3549QpzQo1g1fBudd3JIv-8AC29IUbNhl6zzyVI3bnYFAJsEqp4Zsgg2JRcl5h9sGLqxuwcJTGjXYzqX3VFnyaRygCYbgd5H)
+[6] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW_wEA9hf8eBtQ37UUOZoaE3W6YdVGPkWGZTUzBNzB1WtGekC8cajb-NChQ_mKaLsBuRFS6HmqD9tIJkagLtAoTcJge117Bzsxm176s44-pHsX_KbYz0FZ_5ZLavZ1_vh3FBUWJ8KcId6rJQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

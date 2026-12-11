@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+AbsRel: 0 occurrences in main Q&A body (lines 58-731)
+REL: 3 occurrences in main Q&A body (lines 58-731)
+MAPE: 3 occurrences in main Q&A body (lines 58-731)
+RMSE: 0 occurrences in main Q&A body (lines 58-731)
+FPS: 36 occurrences in main Q&A body (lines 58-731)
+Extrinsics: 0 occurrences in main Q&A body (lines 58-731)
+FOV: 0 occurrences in main Q&A body (lines 58-731)
+GT: 0 occurrences in main Q&A body (lines 58-731)
+RANSAC: 1 occurrences in main Q&A body (lines 58-731)
+Huber-IRLS: 1 occurrences in main Q&A body (lines 58-731)
+ICP: 2 occurrences in main Q&A body (lines 58-731)
+VRAM: 0 occurrences in main Q&A body (lines 58-731)
+fx: 1 occurrences in main Q&A body (lines 58-731)
+fy: 1 occurrences in main Q&A body (lines 58-731)
+cx: 1 occurrences in main Q&A body (lines 58-731)
+cy: 1 occurrences in main Q&A body (lines 58-731)
+ΔZ: 1 occurrences in main Q&A body (lines 58-731)
+d̂: 1 occurrences in main Q&A body (lines 58-731)
+L̂: 1 occurrences in main Q&A body (lines 58-731)

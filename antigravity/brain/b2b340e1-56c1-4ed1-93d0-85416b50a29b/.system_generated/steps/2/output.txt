@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+합계 4
+drwxr-xr-x 2 winrain winrain 4096 10월 26 10:51 .
+dr-xr-xr-x 3 winrain winrain   60 10월 26 10:53 ..

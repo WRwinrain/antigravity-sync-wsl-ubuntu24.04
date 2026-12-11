@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Media: ['word/media/image1.png']
+Math count: 26
+Drawing count: 1
+"당사" in answers: 0
+"당사" in Q-boxes: 6
+Term "사전 테스트": 9 occurrences
+Term "1차 테스트": 54 occurrences
+Term "ToF 보정 개발을 위한 샘플 테스트": 9 occurrences
+Term "2차 테스트": 44 occurrences
+INLINE CIRCLED NUMBERS: [질의 원문] 현재까지의 실험 결과를 바탕으로 아래 5가지 개발 방향별 기술적 실현 가능성, 예상 성능, 한계점, 추가 개발 기간 및 필요사항, 구체적 검증 계획과 연구진의 권고안
+Single/start citations found: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+Chapter 6 blocks: 13 total chars: 1829

@@ -1,0 +1,9 @@
+Created At: 2026-11-24T15:30:05+09:00
+Completed At: 2026-11-24T15:30:08+09:00
+Command exited with code 1.
+
+Command output:
+  File "/home/winrain/projects/MonoDistVision/excute_all.py", line 778
+    print(f"  • 선택 알고리즘 ({len(selected_tasks)}개) : {', '.join(f'{t[\"id\"]}.{t[\"name\"]}' for t in selected_tasks)}")
+                                                                    ^
+SyntaxError: unexpected character after line continuation character

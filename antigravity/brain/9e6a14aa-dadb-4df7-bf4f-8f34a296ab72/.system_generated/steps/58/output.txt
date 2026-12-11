@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+v12 L76: ROW 5: 4. Depth Anything (V2/V3) [4, 5] | V2: NYU-D 5.6~7.3% (ViT-L~S, [4] Table 4) | V3: DA3-metric NYUv2 7.0%, SUN 10.5%, DIODE 12.8% ([5] Table 11) | V3: 31.39% (절대 거리 모델) / V2: 36.45% (실내 소형 모델)
+v12 L565: ROW 1: Q1. HW 센서를 활용하는 최종 목적이 단순한 절대 거리 측정인가?
+
+--- Searching repo CSVs for 92.62, 58.64, 178.29, 137.79, 79.69, 334.14, 1325.49, 36.45 ---
+  FOUND 22.39 in chart3_distance_by_algorithm.csv
+  FOUND 36.45 in chart2_backbone_model_comparison.csv
+  FOUND 36.45 in chart5_angle_pitch_yaw_matrix.csv
+  FOUND 36.45 in chart5_angle_pitch_yaw_heatmap.csv

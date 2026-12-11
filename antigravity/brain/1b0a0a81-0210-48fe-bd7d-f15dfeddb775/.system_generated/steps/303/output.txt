@@ -1,0 +1,9 @@
+Created At: 2026-12-03T16:54:51+09:00
+Completed At: 2026-12-03T16:54:54+09:00
+Command exited with code 0.
+
+Command output:
+[1] py_compile PASSED (13 files)
+[2] v2.0 single-sensor, v3.0 multi-sensor & shooting_angle PASSED
+[3] All 6 calibrators PASSED: ['none', 'scale', 'affine', 'ransac_local_scale', 'ransac_local_affine', 'inv_affine']
+[4] execute_all.py CLI & 5-option save parser PASSED

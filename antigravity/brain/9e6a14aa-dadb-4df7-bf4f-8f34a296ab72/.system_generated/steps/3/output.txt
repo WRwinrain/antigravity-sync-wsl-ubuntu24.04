@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+합계 1448
+drwxr-xr-x 17 winrain winrain   4096 12월 11 14:48  .
+dr-xr-xr-x  3 winrain winrain     60 12월 11 14:53  ..
+drwxr-xr-x  8 winrain winrain   4096 12월  3 18:55  .git
+-rw-r--r--  1 winrain winrain    606 12월  1 13:43  .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37  .vscode
+drwxr-xr-x  6 winrain winrain   4096 12월  3 16:50  MDV
+-rw-r--r--  1 winrain winrain  11415 12월  3 18:03  README.md
+drwxrwxrwx  2 winrain winrain   4096 12월  3 17:55  __pycache__
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45  checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43  checkpoint
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41  dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17  depth_algo
+-rw-r--r--  1 winrain winrain  55138 12월  3 16:54  execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  3 17:55  export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34145 12월  3 18:53  module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  26605 12월  3 18:53  module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04  note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40  report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36  requires
+drwxrwxrwx  3 winrain winrain   4096 12월  2 13:21  scripts
+drwxr-xr-x  5 winrain winrain   4096 12월  4 14:29  test
+drwxr-xr-x  4 winrain winrain   4096 12월  4 15:01  test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38  test_result
+drwxr-xr-x  3 winrain winrain   4096 12월  2 11:04  venvs
+-rw-r--r--  1 winrain winrain  14661 12월  3 18:53  version.md
+-rw-r--r--  1 winrain winrain 352006 12월 10 20:30 '순천향대학교 연구 개발에 대한 문의사항 답변서_v10.docx'
+-rw-r--r--  1 winrain winrain 358322 12월 11 14:07 '순천향대학교 연구 개발에 대한 문의사항 답변서_v11.docx'
+-rw-r--r--  1 winrain winrain 204935 12월 11 14:41 '순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx'
+-rw-r--r--  1 winrain winrain 187075 12월 10 15:11 '순천향대학교 연구 개발에 대한 문의사항 답변서_v9.docx'
+-rw-r--r--  1 winrain winrain  35187 12월  4 10:42 '순천향대학교 연구 개발에 대한 문의사항 정리_1201.docx'
+-rw-r--r--  1 winrain winrain     25 12월 11 14:47  순천향대학교_주토스_질의사항_답변서_최종본.docx:Zone.Identifier

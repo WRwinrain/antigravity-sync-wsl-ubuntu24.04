@@ -1,0 +1,11 @@
+Created At: 2026-12-03T15:48:39+09:00
+Completed At: 2026-12-03T15:48:42+09:00
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<stdin>", line 21, in <module>
+  File "/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py", line 400, in project_to_image
+    dist_mm = np.asarray(measurement["distance_mm"], dtype=np.float64).reshape((n_rows, n_cols))
+                         ~~~~~~~~~~~^^^^^^^^^^^^^^^
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices

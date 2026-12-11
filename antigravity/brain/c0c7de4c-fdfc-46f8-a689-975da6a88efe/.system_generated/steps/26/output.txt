@@ -1,0 +1,45 @@
+Created At: 2026-12-07T13:01:34+09:00
+Completed At: 2026-12-07T13:01:35+09:00
+Command exited with code 0.
+
+Command output:
+=== CHECKING ALL DEFAULT RUNS ===
+--- 20261123_151142_default
+Local-Only                rew=-9533.51 miss= 62.39% T1=45.42% T2= 99.96% lat=21.97 jit= 5.34 T1jit=0.0958 comp=100.00% coll=  0.00% eee=  0.00% inf=0.004ms
+Decoupled (Best-Effort)   rew=-2827.93 miss= 44.67% T1=100.00% T2= 46.25% lat=14.33 jit= 3.72 T1jit=7.2522 comp=  0.76% coll= 98.42% eee=  0.00% inf=0.012ms
+Static Slicing            rew=-1094.78 miss= 37.26% T1= 0.00% T2= 69.85% lat=11.31 jit= 3.12 T1jit=0.0003 comp= 85.87% coll= 33.33% eee=  0.00% inf=0.011ms
+Greedy-Slot (Heuristic)   rew=  153.09 miss= 27.68% T1=45.42% T2= 34.88% lat=14.37 jit= 3.54 T1jit=0.0958 comp= 77.35% coll= 41.67% eee= 20.30% inf=0.042ms
+DQN                       rew= -286.56 miss= 32.34% T1= 0.00% T2= 60.65% lat= 9.69 jit= 2.80 T1jit=0.0567 comp= 62.57% coll= 47.74% eee= 45.33% inf=0.472ms
+DDQN                      rew= -588.36 miss= 36.03% T1= 0.00% T2= 67.56% lat=10.24 jit= 3.01 T1jit=0.0590 comp= 60.11% coll= 54.79% eee= 59.94% inf=0.472ms
+Vanilla D3QN              rew= -208.51 miss= 31.15% T1= 0.00% T2= 58.41% lat= 9.57 jit= 2.68 T1jit=0.0556 comp= 64.52% coll= 46.42% eee= 75.39% inf=0.565ms
+GCL-D3QN (Proposed)       rew=  771.45 miss= 12.93% T1= 0.00% T2= 24.24% lat= 7.87 jit= 1.09 T1jit=0.1073 comp= 96.25% coll= 18.10% eee= 87.74% inf=1.724ms
+--- 20261123_154651_default
+Local-Only                rew=-9533.51 miss= 62.39% T1=45.42% T2= 99.96% lat=21.97 jit= 5.34 T1jit=0.0958 comp=100.00% coll=  0.00% eee=  0.00% inf=0.004ms
+Decoupled (Best-Effort)   rew=-2827.93 miss= 44.67% T1=100.00% T2= 46.25% lat=14.33 jit= 3.72 T1jit=7.2522 comp=  0.76% coll= 98.42% eee=  0.00% inf=0.012ms
+Static Slicing            rew=-1094.78 miss= 37.26% T1= 0.00% T2= 69.85% lat=11.31 jit= 3.12 T1jit=0.0003 comp= 85.87% coll= 33.33% eee=  0.00% inf=0.010ms
+Greedy-Slot (Heuristic)   rew=  153.09 miss= 27.68% T1=45.42% T2= 34.88% lat=14.37 jit= 3.54 T1jit=0.0958 comp= 77.35% coll= 41.67% eee= 20.30% inf=0.043ms
+DQN                       rew=  522.78 miss= 19.11% T1= 0.00% T2= 35.83% lat= 8.25 jit= 1.69 T1jit=0.0066 comp= 70.20% coll= 39.60% eee= 42.35% inf=0.507ms
+DDQN                      rew= -237.07 miss= 32.87% T1= 0.00% T2= 61.64% lat= 9.71 jit= 2.62 T1jit=0.0573 comp= 68.61% coll= 41.77% eee= 10.39% inf=0.470ms
+Vanilla D3QN              rew=  450.06 miss= 19.24% T1= 0.00% T2= 36.08% lat= 8.31 jit= 1.49 T1jit=0.0563 comp= 75.69% coll= 35.47% eee= 62.22% inf=0.575ms
+GCL-D3QN (Proposed)       rew=  736.34 miss= 13.85% T1= 0.00% T2= 25.97% lat= 8.00 jit= 1.10 T1jit=0.1073 comp= 94.66% coll= 18.07% eee= 87.21% inf=1.688ms
+--- 20261123_163313_default
+Local-Only                rew=-9533.51 miss= 62.39% T1=45.42% T2= 99.96% lat=21.97 jit= 5.34 T1jit=0.0958 comp=100.00% coll=  0.00% eee=  0.00% inf=0.004ms
+Decoupled (Best-Effort)   rew=-2827.93 miss= 44.67% T1=100.00% T2= 46.25% lat=14.33 jit= 3.72 T1jit=7.2522 comp=  0.76% coll= 98.42% eee=  0.00% inf=0.012ms
+Static Slicing            rew=-1094.78 miss= 37.26% T1= 0.00% T2= 69.85% lat=11.31 jit= 3.12 T1jit=0.0003 comp= 85.87% coll= 33.33% eee=  0.00% inf=0.010ms
+Greedy-Slot (Heuristic)   rew=  153.09 miss= 27.68% T1=45.42% T2= 34.88% lat=14.37 jit= 3.54 T1jit=0.0958 comp= 77.35% coll= 41.67% eee= 20.30% inf=0.043ms
+DQN                       rew= -741.58 miss= 39.82% T1= 0.00% T2= 74.66% lat=10.56 jit= 3.60 T1jit=0.0413 comp= 50.83% coll= 54.73% eee= 29.05% inf=0.486ms
+DDQN                      rew= -165.13 miss= 30.85% T1= 0.00% T2= 57.84% lat= 9.49 jit= 2.86 T1jit=0.0538 comp= 62.59% coll= 45.73% eee= 36.04% inf=0.465ms
+Vanilla D3QN              rew= -194.45 miss= 31.25% T1= 0.00% T2= 58.59% lat= 9.57 jit= 2.74 T1jit=0.0564 comp= 62.53% coll= 46.96% eee= 72.51% inf=0.598ms
+GCL-D3QN (Proposed)       rew=  739.90 miss= 13.73% T1= 0.00% T2= 25.75% lat= 8.01 jit= 1.12 T1jit=0.1073 comp= 95.37% coll= 16.53% eee= 88.28% inf=1.740ms
+
+=== CHECKING TRAINING CONVERGENCE (FIRST 50 vs LAST 50 EPS) ===
+--- 20261123_151142_default ---
+  training files: ['d3qn_training_episodes.csv', 'd3qn_training_steps.csv', 'drl_variants_training_episodes.csv']
+--- 20261123_151531_heavy_vision ---
+  training files: ['d3qn_training_episodes.csv', 'd3qn_training_steps.csv', 'drl_variants_training_episodes.csv']
+--- 20261123_151932_strict_deadline ---
+  training files: ['d3qn_training_episodes.csv', 'd3qn_training_steps.csv', 'drl_variants_training_episodes.csv']
+--- 20261123_152311_congested_edge ---
+  training files: ['d3qn_training_episodes.csv', 'd3qn_training_steps.csv', 'drl_variants_training_episodes.csv']
+--- 20261123_152650_large_scale ---
+  training files: ['d3qn_training_episodes.csv', 'd3qn_training_steps.csv', 'drl_variants_training_episodes.csv']

@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/40b00048-c7fb-4a31-b06d-c412c1632933/scratch/build_v10.py", line 1196, in <module>
+    main()
+  File "/home/winrain/.gemini/antigravity/brain/40b00048-c7fb-4a31-b06d-c412c1632933/scratch/build_v10.py", line 1180, in main
+    for elem in build_body(assets):
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/.gemini/antigravity/brain/40b00048-c7fb-4a31-b06d-c412c1632933/scratch/build_v10.py", line 830, in build_body
+    ("xml", assets["math_3_2_2"][1]),
+            ~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

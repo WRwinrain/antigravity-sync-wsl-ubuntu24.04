@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+Device: cuda
+
+=== [P1-1] Feasible-First + Conservative Edge Guard (default, heavy_vision, strict_deadline) ===
+  [default] CNC-Only (P1-1) : Rew=  813.15 | Miss= 7.38% (T1= 0.0%, T2=13.84%) | Lat= 8.30ms | P99=18.68ms | Jit=1.50ms | E=0.0928J | TSN=97.22% | Coll=12.46%
+  [default] GCL-D3QN (P1-1) : Rew=  820.62 | Miss= 7.67% (T1= 0.0%, T2=14.38%) | Lat= 8.18ms | P99=18.20ms | Jit=1.44ms | E=0.0892J | TSN=97.32% | Coll=12.43%
+  [heavy_vision] CNC-Only (P1-1) : Rew=  338.50 | Miss=16.52% (T1= 0.0%, T2=23.60%) | Lat=10.13ms | P99=16.88ms | Jit=2.11ms | E=0.1714J | TSN=83.87% | Coll=44.76%
+  [heavy_vision] GCL-D3QN (P1-1) : Rew=  339.56 | Miss=16.70% (T1= 0.0%, T2=23.86%) | Lat=10.09ms | P99=16.78ms | Jit=2.09ms | E=0.1695J | TSN=83.83% | Coll=44.80%
+  [strict_deadline] CNC-Only (P1-1) : Rew=  426.29 | Miss=11.53% (T1= 0.0%, T2=28.82%) | Lat= 8.52ms | P99=26.89ms | Jit=1.83ms | E=0.0692J | TSN=97.94% | Coll= 6.44%
+  [strict_deadline] GCL-D3QN (P1-1) : Rew=  426.52 | Miss=11.60% (T1= 0.0%, T2=29.00%) | Lat= 8.51ms | P99=26.93ms | Jit=1.82ms | E=0.0682J | TSN=97.96% | Coll= 6.42%
+
+=== [P1-2] Model Mismatch / Dynamic Edge Uncertainty (default, F_edge_actual ~ 0.60x-1.00x) ===
+  [uncertain] CNC-Only (Orig) : Rew=  162.50 | Miss=29.21% (T1= 0.0%, T2=54.75%) | Lat= 9.78ms | P99=21.64ms | Jit=1.86ms | E=0.1010J | TSN=97.73% | Coll=12.03%
+  [uncertain] GCL-D3QN (Orig) : Rew=  131.50 | Miss=30.91% (T1= 0.0%, T2=57.95%) | Lat= 9.37ms | P99=18.44ms | Jit=1.60ms | E=0.0962J | TSN=97.53% | Coll=12.52%
+
+=== [P1-3] Normalized Deadline Margin Reward (default, strict_deadline) ===
+  [default] CNC-Only (P1-3) : Rew=  214.90 | Miss= 7.49% (T1= 0.0%, T2=14.05%) | Lat= 8.20ms | P99=18.30ms | Jit=1.44ms | E=0.0912J | TSN=97.60% | Coll=12.17%
+  [default] GCL-D3QN (P1-3) : Rew=  215.62 | Miss= 8.16% (T1= 0.0%, T2=15.30%) | Lat= 7.92ms | P99=16.77ms | Jit=1.25ms | E=0.0852J | TSN=97.41% | Coll=12.54%
+  [strict_deadline] CNC-Only (P1-3) : Rew=  170.07 | Miss=11.57% (T1= 0.0%, T2=28.93%) | Lat= 8.44ms | P99=26.88ms | Jit=1.82ms | E=0.0684J | TSN=98.15% | Coll= 5.99%
+  [strict_deadline] GCL-D3QN (P1-3) : Rew=  174.20 | Miss=11.59% (T1= 0.0%, T2=28.97%) | Lat= 7.79ms | P99=25.43ms | Jit=1.79ms | E=0.0687J | TSN=97.97% | Coll= 6.41%

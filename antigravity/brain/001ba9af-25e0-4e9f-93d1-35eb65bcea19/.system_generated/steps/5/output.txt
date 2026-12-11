@@ -1,0 +1,140 @@
+Created At: 2026-12-01T12:00:14+09:00
+Completed At: 2026-12-01T12:00:17+09:00
+Command exited with code 0.
+
+Command output:
+합계 432
+drwxr-xr-x 14 winrain winrain   4096 12월  1 11:21 .
+dr-xr-xr-x  3 winrain winrain     60 12월  1 12:00 ..
+-rw-r--r--  1 winrain winrain    439 12월  1 11:51 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain   2967 12월  1 11:51 1.main_unidepth.py
+-rw-r--r--  1 winrain winrain   1949 11월 30 17:49 2.main_metric3d.py
+-rw-r--r--  1 winrain winrain   1866 11월 30 17:49 3.main_zoedepth.py
+-rw-r--r--  1 winrain winrain   3423 11월 30 17:49 4.main_depth_anything.py
+-rw-r--r--  1 winrain winrain   2316 11월 30 17:49 5.main_nddepth.py
+-rw-r--r--  1 winrain winrain   4533 11월 30 17:49 6.main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain   1777 11월 30 17:49 7.main_metadepth.py
+drwxr-xr-x  3 winrain winrain   4096 11월 30 17:47 MDV
+drwxrwxrwx  2 winrain winrain   4096 11월 30 17:49 __pycache__
+-rw-r--r--  1 winrain winrain 139440 11월 18 10:43 angle_mapping.json
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17 depth_algo
+-rw-r--r--  1 winrain winrain  48514 11월 30 17:49 execute_all.py
+-rw-r--r--  1 winrain winrain 102799 11월 26 11:21 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain   5444 11월 18 10:44 generate_angle_mapping.py
+-rw-r--r--  1 winrain winrain  29514 11월 25 17:04 module_guide.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36 requires
+drwxr-xr-x 28 winrain winrain   4096 12월  1 11:38 test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 test_result
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 venvs
+-rw-r--r--  1 winrain winrain   7095 11월 30 17:50 version.md
+.
+./.gitignore
+./.vscode
+./.vscode/launch.json
+./.vscode/settings.json
+./1.main_unidepth.py
+./2.main_metric3d.py
+./3.main_zoedepth.py
+./4.main_depth_anything.py
+./5.main_nddepth.py
+./6.main_patchrefinerv2.py
+./7.main_metadepth.py
+./MDV
+./MDV/__init__.py
+./MDV/__pycache__
+./MDV/analysis.py
+./MDV/base.py
+./MDV/depth_anything.py
+./MDV/dist.py
+./MDV/env.py
+./MDV/io.py
+./MDV/metadepth.py
+./MDV/metric3d.py
+./MDV/nddepth.py
+./MDV/patchrefinerv2.py
+./MDV/unidepth.py
+./MDV/util.py
+./MDV/visualize.py
+./MDV/zoedepth.py
+./__pycache__
+./angle_mapping.json
+./checkerboard
+./checkerboard/__pycache__
+./checkerboard/app.py
+./checkerboard/requirements.txt
+./checkpoint
+./checkpoint/metadepth
+./checkpoint/nddepth
+./checkpoint/patchrefinerv2
+./dataset_manager
+./dataset_manager/__pycache__
+./dataset_manager/app.py
+./dataset_manager/requirements.txt
+./dataset_manager/routers
+./dataset_manager/schemas
+./dataset_manager/services
+./dataset_manager/static
+./depth_algo
+./depth_algo/depth_anything_3
+./depth_algo/metadepth
+./depth_algo/nddepth
+./depth_algo/patchrefinerv2
+./depth_algo/unidepth
+./depth_algo/zoedepth
+./execute_all.py
+./export_chart_datasets.py
+./generate_angle_mapping.py
+./module_guide.md
+./note.md
+./report_chart_data
+./report_chart_data/.gitkeep
+./report_chart_data/benchmark_chart_datasets.xlsx
+./report_chart_data/csv
+./requires
+./requires/0.requirements_common.txt
+./requires/1.requirements_unidepth.txt
+./requires/2.requirements_metric3dv2.txt
+./requires/3.requirements_zoedepth.txt
+./requires/4.requirements_depthanything.txt
+./requires/5.requirements_nddepth.txt
+./requires/6_requirements_patchrefinerv2.txt
+./requires/7.requirements_metadepth.txt
+./test_dataset
+./test_dataset/.gitkeep
+./test_dataset/CamA_D0.3_sg
+./test_dataset/CamA_D0.5_sg
+./test_dataset/CamA_D0.7_sg
+./test_dataset/CamA_D1.0_mt
+./test_dataset/CamA_D1.0_sg
+./test_dataset/CamA_D1.5_mt
+./test_dataset/CamA_D1.5_sg
+./test_dataset/CamA_D2.0_mt
+./test_dataset/CamA_D2.0_sg
+./test_dataset/CamA_D2.5_mt
+./test_dataset/CamA_D2.5_sg
+./test_dataset/CamA_D3.0_mt
+./test_dataset/CamA_D3.0_sg
+./test_dataset/CamB_D0.3_sg
+./test_dataset/CamB_D0.5_sg
+./test_dataset/CamB_D0.7_sg
+./test_dataset/CamB_D1.0_mt
+./test_dataset/CamB_D1.0_sg
+./test_dataset/CamB_D1.5_mt
+./test_dataset/CamB_D1.5_sg
+./test_dataset/CamB_D2.0_mt
+./test_dataset/CamB_D2.0_sg
+./test_dataset/CamB_D2.5_mt
+./test_dataset/CamB_D2.5_sg
+./test_dataset/CamB_D3.0_mt
+./test_dataset/CamB_D3.0_sg
+./test_result
+./test_result/.gitkeep
+./venvs
+./venvs/.gitkeep
+./version.md

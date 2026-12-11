@@ -1,0 +1,29 @@
+The search for ""Random Sample Consensus: A Paradigm for Model Fitting" Fischler Bolles 1981 381 395" returned the following summary:
+This refers to the landmark 1981 research paper that introduced **RANSAC (RANdom SAmple Consensus)**, a foundational algorithm in computer vision, image analysis, and automated cartography[1][2]:
+
+* **Title:** "Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography"[3]
+* **Authors:** Martin A. Fischler and Robert C. Bolles (SRI International)[3]
+* **Published in:** *Communications of the ACM*, Vol. 24, No. 6, June 1981, pp. 381–395[4][3]
+* **DOI:** [10.1145/358669.358692](https://doi.org/10.1145/358669.358692)[1]
+
+### Core Summary of the Paper
+* **The RANSAC Paradigm:** Fischler and Bolles introduced RANSAC as a robust method for fitting a mathematical model to experimental data that contains a high percentage of "gross errors" (outliers)[1][5]. Unlike traditional smoothing techniques (like least squares) which assume errors are minor and normally distributed, RANSAC is designed to handle data streams corrupted by significant noise and false measurements.
+* **How It Works (The Algorithm):** 
+  1. Randomly select the **minimal subset** of data points required to instantiate a model candidate[2][6].
+  2. Test all other data against this model, counting how many points fall within a specified error tolerance threshold (these supporting points are called *inliers*)[2].
+  3. Repeat the process iteratively for a set number of trials. 
+  4. Choose the model that accumulated the largest consensus set (most inliers)[2].
+* **Application Focus:** A major portion of the paper applies RANSAC to the **Location Determination Problem (LDP)**—determining an observer's exact point in space given an image mapping a set of landmarks with known coordinates (effectively addressing the Perspective-Three-Point / P3P problem)[1][7].
+
+It remains one of the most heavily cited and widely utilized algorithmic building blocks in computer vision, robotics, structure-from-motion (SfM), and 3D reconstruction[1][5][2].
+
+Sources:
+[1] [scispace.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWAkB5lMUqDFD47P3MNae-8LijOEm-eJ_s_XcF2yInhy40hwnhItxHYHCOL00FoPE2IPaJQDWSQIBFprysX6Onnl3aVLVnleWMH4NOGwJ5Zu-Xgx4QYN4YCSl-gPSPPga_xsnffbhhhjbuUEiafPojcAN4Wflk9K8N7xOFbOV8kF8KS8HLctdU8_9igbzn0-00OYfos8w=)
+[2] [tistory.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSSN3rT23VPyDe9KmVZi5Biz_X728oYHG-C9cEEbWEUKU-j-oxRjdCSoqzQwW9K6fQVi7mbEBEgox6sbRqUilfw2HcODsU7zZGVsylwGYJpypKS4OqXhaw8XgEw7h_Fiwmj14=)
+[3] [dokumen.pub](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3B7DA4FfNn6KVLi63xIt3kQ6uidyzl5uV0YZJu2RnPztam_BiemRpvYSqJxBmVYzakAWVFwNSfb0Y5v1icE2PkHXTkPPG2IBEd9Hj7K3hBApdEL03pzfKRrcwW-V4O_3Er7jgKoeE6kbko0xsdLNb0WS_S0edY50lIPupzb3A3VU-cu_nb5WUHf0Kkp0cgCXKHj_gAVbTgiJhf4f7IEaDiz5cXBHNJA80L71dIk-eqmWW--59fS7hYdPvicB73vINpg==)
+[4] [sri.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGNmaFka8fD1qbUCSR0PrGt6meBY3oniVJ_OvSEwGFl36IbOSKBFHPA13ie6k910wNGCOjl7u3Yyde3xAuaL1hekUTuHZXRhgxwzoZpEan8c4NrrLf6tafcWxAhVt2acL9lu9PW_CJO0hBmECarjcfpaOkyDdmNOoYPXPC5X15vKX0bVsu9PRfsHKwhNL2O-D10369BM4Xppk1aT3kdUguCjpbHN2bEZbvtcLcQAxxR5DqwJMuMJMHM1P1xR1OjYqVq1JqH9hbHlmleOz5C7yNN2aNFsPwRNpCHc1AQ_NMpXSdhm364yzEAA==)
+[5] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmK67oYwcI2UnshmiNHJxr1eMuRqo04IRzNpX791X5tnWtMnb_OaCKnNZOk-x5TzIL7NjgF9pytrxF4GCglmH7KAmVFJH_t9H097zj6k8Sw48hCSW1a7p74gpgJmkn7DQsWJLTSp8Yd7bM2xeErBWW0sjBG39hQaLkvM2rmt5G5Du6rFBKhwPi58lN_4SiSr1-dtGi574Ws-8I8ijC2SWbuv-3CwImMSokJkj05x2LHLbPBnnVhwGFqVauWBnivUAH9-TjRsroOH08)
+[6] [ed.ac.uk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH8RtowTS4WIud4zEwo40EkwBFVxIUDD0CNnUKV4Rg3tLDYU3MxOsd6pN2gEU3KDtqWS3ZJWSwLcaxOgNZsdPRlPOkagMPsXR6TA-t_-lUoApIBvvhjKW_ZGXmQSU4YWTJcOZNoRCuts37MuqH8LqZlDk0yAs6NLHS36q1qoj6F2KDVA==)
+[7] [computervisiononline.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGYg4T5wvR542yTnb2dFoN9-CncT7s_TdbKYZv2RDCZd_Yz0ofUyBgYPnsJrxVaddBIVRLTWR5MGx-5XIcYntnNNxenJxo_-tBRlUxWxNA93_srgn3CDgQkTIbDKgV_58aH39c_gnNhKWkYxJU)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

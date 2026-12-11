@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js starting at line 508 (+26/-1 lines).

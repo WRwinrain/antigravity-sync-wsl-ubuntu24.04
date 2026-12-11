@@ -1,0 +1,9 @@
+Created At: 2026-11-24T14:07:42+09:00
+Completed At: 2026-11-24T14:07:47+09:00
+Command exited with code 0.
+
+Command output:
+    66967 4856964 -rw-r--r--   1 winrain  winrain  4973526496 11월 23 17:39 /home/winrain/projects/MonoDistVision/patchrefinerv2/checkpoints/prv2E_cityscapes.pth
+   212707 1463120 -rw-r--r--   1 winrain  winrain  1498228429 10월  5 06:35 /home/winrain/projects/MonoDistVision/metadepth/checkpoints/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+   212336 1561764 -rw-r--r--   1 winrain  winrain  1599238365  9월 30 16:57 /home/winrain/projects/MonoDistVision/metadepth/checkpoints/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+   332118 4084240 -rw-r--r--   1 winrain  winrain  4182255402 11월 12 13:41 /home/winrain/projects/MonoDistVision/nddepth/model_zoo/nyu.pth

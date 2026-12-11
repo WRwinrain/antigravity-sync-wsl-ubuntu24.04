@@ -1,0 +1,23 @@
+The search for ""ZoeD-M12-NK" "0.123" OR "0.186" OR "0.331" OR "0.138" OR "0.105" OR "0.208" "SUN" "iBims" "DIODE"" returned the following summary:
+The query references performance metrics (specifically **REL** or relative absolute error values) for the **ZoeD-M12-NK** model from the **ZoeDepth** monocular depth estimation paper (*"ZoeDepth: Zero-shot Transfer by Combining Relative and Metric Depth"* by Bhat et al.)[1][2]. 
+
+Here is what these specific values represent in the context of the model's zero-shot cross-dataset evaluation:
+
+* **Model:** `ZoeD-M12-NK` (Pre-trained on 12 relative depth datasets and fine-tuned on metric depth datasets NYU Depth v2 and KITTI)[2][3]
+* **Task:** Zero-shot transfer evaluation on unseen datasets (indoor and outdoor domains)[2]
+
+### Corresponding Values (Relative Error - REL ↓):
+* **`0.123`** — SUN RGB-D[1]
+* **`0.186`** — iBims-1[1]
+* **`0.331`** — DIODE Indoor[1]
+* **`0.105`** — Virtual KITTI 2[4]
+* **`0.208`** — DIODE Outdoor[4]
+* **`0.138`** — DDAD[4]
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn5BSlSAEUywrNdQkkcbUsscCGb4KcTcSMbEAZrbKkT4Qop9mXcLshWBwtTkO92Xoyky-lQ448kwTH1X49dc4PPQ89dbNSvlAxTll_0qc4VHzBf371Ha1r55H9D7rXZVVVKw==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3ySd9hLzFccRTGM17IyKZaRtESdtfXkMtJ3rrwp1ZN7XKY_NRMv8JS5aRbxY1JxxM82IGnAgoy3SUf77XwqBPjBPqPKya3mxs21qZc4bLP3kVupKcLUgRdg==)
+[3] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkqsWCFHuhMqs7gjMewO6NGPQIs32l-2phNuh61ja3fzIP0abAnEJE9bNEdzGBJ3IOrNNq0MM5VVnPC_5JEf4vCy8BO3OTeuxQQyuuneIZivjaK20nte0Us5wSfKXiuIUGj5DsKk6c82M=)
+[4] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGynpzvmdFXW7gYGKYkicF_qaAN4favWjFlKnwjCiaobn_HW03fkt4kBHnfqYFTzYhbRVanm817OmmHyILNgk4Qkp6v9_hdUJtho2sS9X5_QTAagP2DtdJTM1UO5A8Tu_eB)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

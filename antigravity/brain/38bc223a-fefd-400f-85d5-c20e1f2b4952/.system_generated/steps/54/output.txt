@@ -1,0 +1,37 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/miniconda3/envs/nddepth/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/winrain/miniconda3/envs/nddepth/lib/python3.10/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/TensorShape.cpp:4221.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(22, 22)] ==> [12]
+norm8_log_bylayer: [(11, 11)] ==> [6]
+norm8_log_bylayer: [(11, 11)] ==> [6]
+== Load encoder backbone from: None
+[NDDepth] 로드 완료: NDDepth_KO (ckpt=kittiofficial.pth, device=cuda, input=352x1120, 모델스케일 max_depth=80.0m, 유효범위=0.30~3.00m)
+[NDDepth] 추론 해상도: 2448x2048 -> 1120x352 (종횡비 1.195 -> 3.182)
+[NDDepth] 원시 깊이 분포(m): p1=3.052 p50=3.613 p99=4.179 | 유효범위 0.30~3.00m 이탈 100.0%
+[NDDepth] 경고: 예측 깊이의 절반 이상이 기대 범위를 벗어났습니다. 모델 학습 도메인(실내 0.1~10m 일반 장면)과 촬영 조건이 많이 다를 때 나타나는 전형적인 증상입니다. valid_range 클리핑은 이상치만 막아줄 뿐 스케일 편향 자체를 보정하지는 않습니다.
+SUCCESS: (2048, 2448) float32 3.0 3.0

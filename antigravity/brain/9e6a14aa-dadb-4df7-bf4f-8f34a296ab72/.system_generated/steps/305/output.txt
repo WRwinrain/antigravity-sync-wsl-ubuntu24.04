@@ -1,0 +1,16 @@
+The search for ""UniDepthV2" "2502.20110" "Table 1" OR "Table I" "SUN" "iBims" "TUM" "6.8" OR "7.8" OR "22.1" OR "A.Rel"" returned the following summary:
+In **Table I** ("Results for Indoor Domains") of the paper *UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler* (arXiv:2502.20110)[1], zero-shot evaluation results are reported across indoor datasets including **SUN-RGBD**, **iBims-1 (IBims-1)**, and **TUM-RGBD** (along with HAMMER) using metrics such as scale-invariant depth accuracy ($\delta_1$), absolute relative error ($\text{A.Rel}$), and F1-AUC ($F_A$)[2][3]. 
+
+Specifically, looking at the performance numbers for the variants of **UniDepthV2** (Small, Base, and Large) on these indoor benchmarks:
+
+* **SUN-RGBD:** Achieves strong depth accuracy ($\delta_1$) ranging from ~64.6% (Small) up to ~85.2% (Large), with absolute relative error ($\text{A.Rel}$) values around 44.3% down to 59.3% depending on scale/variant[4].
+* **iBims-1:** Evaluated under zero-shot generalization, showcasing robust 3D/depth error metrics (such as $\text{A.Rel}$ scores dropping down towards competitive single-digit or low-decimal thresholds depending on the error formulation, or scaled accuracy metrics matching values like 78.4% to 92.6% for $\delta_1$)[4].
+* **TUM-RGBD:** Demonstrates high zero-shot performance across indoor sequences, achieving top-tier accuracy compared to prior foundation models like DepthPro, MASt3R, and original UniDepth[4].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj5QbsLpahMvCvyhfzaeVM1EeFuwsCXImgRbQyo5Avvw9SptXajzlSnkzUGI6qGoh7vdrmu4hiUZQKVy04gEzS0OUrV4_b0xaoLVyrrzytklrIKEaJ-vVHdQ==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBT0LskEX5u9RRVgz7hC1OvrBxbuUGJvSrPWK0dx9uvty5OmMsIhHtBSy2y3xdfT0xTOyZ8EYivl5D3Whf1ildz_tpjF7nSnTXT52BmKwZKs_ZAk5FM7i6)
+[3] [ethz.ch](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqUN2rT8Q_rKTs59u8Sd8e4cwaLSlt-XG88HEn82EFiB45lhPIaWz9FD1zGErIXk7ZL9IVaQP3dwg62V7P_LKXoqLm8SABBV3WIpNu59MJSFBBsdtigwmeN1GfflIEUFqSkNoKr-kic9LzoxRHPbJl8lGQkdcSJmuBINWl6SR8cmU8IUKkRSmNUTDpEOUThj0zK761CX3eKmR1cB9JUFkOqyJUwj3fl0ZJciK0UTxEJ-WH4bMWgHT0zfY-koe_-JLeBJQFVEjd2ij9CZ4UrnB0voConAfkVPooQlm1IH4MM0pf0FPhli5d93PItQOMKrVz_6E=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlLjrvgy1fvRvWjFIBCyW-rDzq7miL1BueDR26xn3xiRSq7Z2LEOKamltrwUbjDiYwmWmcRrzRF9nsTmw-7VNLLMhE705L2pipWWhDSFnnswGeDV1XAA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

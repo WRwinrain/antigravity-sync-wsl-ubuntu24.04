@@ -1,0 +1,17 @@
+Created At: 2026-12-08T14:03:07+09:00
+Completed At: 2026-12-08T14:03:11+09:00
+The search for ""Time-Sensitive Networking in automotive embedded systems" OR "Time-Sensitive Networking" "Ashjaei" 2021 DOI" returned the following summary:
+The paper matching your query is:
+
+* **Title:** *Time-Sensitive Networking in automotive embedded systems: State of the art and research opportunities*[1]
+* **Authors:** Mohammad Ashjaei, Lucia Lo Bello, Masoud Daneshtalab, Gaetano Patti, Sergio Saponara, and Saad Mubeen[2]
+* **Journal:** *Journal of Systems Architecture*[2]
+* **Publication Year:** 2021[2]
+* **Volume (Article ID):** Vol. 117 (102137)[2]
+* **DOI:** [10.1016/j.sysarc.2021.102137](https://doi.org/10.1016/j.sysarc.2021.102137)[2]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrlJYGfejrFuO9bFk9uoJ_3h0I2NFpwxt_yygXeOL4aj_waxuk08RV-lWYBXCUgz4-hS5S4J0dtpH_aiLULPWMBILERFe__TOcpI4bpfGXLySLc4bnZIC-QeUDFkq9Dbtjsdyq08LoDsmgs378C4Z-o5sZLgTJgZFDqiGxSmWLZaW4vk936M-lh2nUKyi9AY7M5-uBc-GtoVi8LTSHZuetrHhjBWuBTcFlf9cARydW6OMdVDai7BMEP9LjIGRGUghiFOdnzNsW)
+[2] [etis.ee](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpW9Nbdsss8HmCDScMJRrrWzTVIz8qyi6-Ow0llqjVzBDvAnxrzUtgDkX0x5TVzjNfXVz7-fAnW4YQuJPbz7B9T_8DDpcb6ICvi0Urn_Ypm1mKb8NaXY3umOvZoQ1ri-noRe9NNj7Wtyu8IKUtiHmJ_S7VCIcJMQt1LqiUl9ukKcprPwuPOqJc9SU=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

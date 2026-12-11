@@ -1,0 +1,36 @@
+Created At: 2026-11-24T19:40:40+09:00
+Completed At: 2026-11-24T19:40:45+09:00
+Command exited with code 0.
+
+Command output:
+Total scenarios in test_result: 26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-indoor-base: 26/26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-indoor-large: 26/26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-indoor-small: 26/26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-outdoor-base: 26/26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-outdoor-large: 26/26
+  [COMPLETE]   DepthAnythingV2_dav2-metric-outdoor-small: 26/26
+  [COMPLETE]   DepthAnythingV3_da3metric-large: 26/26
+  [COMPLETE]   DepthAnythingV3_da3nested-giant-large: 26/26
+  [COMPLETE]   DepthAnythingV3_da3nested-giant-large_K: 26/26
+  [INCOMPLETE] MetaDepth_hyden_mogev2_metric_point_K_pts: 1/26 scenarios -> ['CamA_D0.3_sg']
+  [COMPLETE]   Metric3D_V2_metric3d_convnext_large: 26/26
+  [COMPLETE]   Metric3D_V2_metric3d_vit_giant2: 26/26
+  [COMPLETE]   Metric3D_V2_metric3d_vit_large: 26/26
+  [COMPLETE]   Metric3D_V2_metric3d_vit_small: 26/26
+  [COMPLETE]   NDDepth_NDDepth_N: 26/26
+  [INCOMPLETE] PatchRefinerV2_patchrefinerv2_cityscapes: 1/26 scenarios -> ['CamA_D0.3_sg']
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitb14: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitb14_K: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitb14_K_pts: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitb14_pts: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitl14: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitl14_K: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitl14_K_pts: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vitl14_pts: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vits14: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vits14_K: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vits14_K_pts: 26/26
+  [COMPLETE]   UniDepthV2_unidepth-v2-vits14_pts: 26/26
+  [COMPLETE]   ZeoDepth_ZoeD_N: 26/26
+  [COMPLETE]   ZeoDepth_ZoeD_NK: 26/26

@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/patchrefinerv2:
+합계 52
+drwxr-xr-x  5 winrain winrain 4096 11월 12 13:33 .
+drwxr-xr-x 15 winrain winrain 4096 11월 12 14:26 ..
+-rw-r--r--  1 winrain winrain 7196 11월 12 13:33 README.md
+drwxr-xr-x  2 winrain winrain 4096 11월 12 13:33 checkpoints
+-rw-r--r--  1 winrain winrain  133 11월 12 13:33 environment.yml
+drwxr-xr-x  2 winrain winrain 4096 11월 12 13:33 logs
+-rw-r--r--  1 winrain winrain  429 11월 12 13:33 requirements.txt
+-rw-r--r--  1 winrain winrain  999 11월 12 13:33 run.ps1
+-rw-r--r--  1 winrain winrain 4228 11월 12 13:33 setup.py
+drwxr-xr-x  6 winrain winrain 4096 11월 12 13:33 upstream
+-rw-r--r--  1 winrain winrain  285 11월 12 13:33 upstream_revision.json
+
+/home/winrain/projects/MonoDistVision/patchrefinerv2/checkpoints:
+합계 8
+drwxr-xr-x 2 winrain winrain 4096 11월 12 13:33 .
+drwxr-xr-x 5 winrain winrain 4096 11월 12 13:33 ..

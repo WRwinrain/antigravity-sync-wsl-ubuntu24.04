@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Total tables: 67
+=== TABLE 2 XML (first 2 rows) ===
+<ns0:tr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:trPr><ns0:cantSplit /><ns0:tblHeader /></ns0:trPr><ns0:tc><ns0:tcPr><ns0:tcW ns0:w="2450" ns0:type="dxa" /><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="1B365D" /><ns0:tcMar><ns0:top ns0:w="75" ns0:type="dxa" /><ns0:left ns0:w="85" ns0:type="dxa" /><ns0:bottom ns0:w="75" ns0:type="dxa" /><ns0:right ns0:w="85" ns0:type="dxa" /></ns0:tcMar><ns0:vAlign ns0:val="center" /></ns0:tcPr><ns0:p><ns0:pPr><ns0:keepNext /><ns0:spacing ns0:before="0" ns0:after="0" ns0:line="245" ns0:lineRule="auto" /><ns0:jc ns0:val="center" /><ns0:rPr><ns0:lang ns0:eastAsia="ko-KR" /></ns0:rPr></ns0:pPr><ns0:r><ns0:rPr><ns0:rFonts ns0:ascii="맑은 고딕" ns0:eastAsia="맑은 고딕" ns0:hAnsi="맑은 고딕" ns0:cs="맑은 고딕" /><ns0:b /><ns0:color ns0:val="FFFFFF" /><ns0:sz ns0:val="16" /><ns0:szCs ns0:val="16" /><ns0:lang ns0:eastAsia="ko-KR" /></ns0:rPr><ns0:t>용어</ns0:t></ns0:r></ns0:p></ns0:tc><ns0:tc><ns0:tcPr><ns0:tcW ns0:w="7198" ns0:type="dxa" /><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="1B365D" /><ns0:tcMar><ns0:top ns0:w="75" ns0:type="dxa" /><ns0:left ns0:w="85" ns0:type="dxa" /><ns0:bottom ns0:w="75" ns0:type="dxa" /><ns0:ri
+<ns0:tr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:trPr><ns0:cantSplit /></ns0:trPr></ns0:tr>

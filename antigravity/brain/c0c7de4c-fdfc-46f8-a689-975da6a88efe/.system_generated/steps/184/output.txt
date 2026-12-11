@@ -1,0 +1,8 @@
+Created At: 2026-12-07T15:39:53+09:00
+Completed At: 2026-12-07T15:39:55+09:00
+Command exited with code 0.
+
+Command output:
+Main body Korean chars (with spaces): 27560
+Main body Korean words (eojeol): 5723
+References chars: 4856

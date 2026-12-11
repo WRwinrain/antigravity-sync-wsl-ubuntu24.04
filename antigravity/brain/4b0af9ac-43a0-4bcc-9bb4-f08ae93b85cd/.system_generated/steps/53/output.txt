@@ -1,0 +1,33 @@
+Created At: 2026-12-08T14:01:43+09:00
+Completed At: 2026-12-08T14:02:03+09:00
+The search for ""Time-Sensitive Networking" "Energy-Efficient Ethernet" OR "802.3az" 2021 OR 2022 OR 2023 OR 2024 IEEE" returned the following summary:
+The intersection of **Time-Sensitive Networking (TSN)** and **Energy-Efficient Ethernet (EEE / IEEE 802.3az)** represents a critical area of study in deterministic, low-power network design (particularly prominent in automotive, industrial automation, and data center applications)[1][2]. 
+
+While both technologies are integral to modern IEEE 802 networks, they have fundamentally contrasting operational goals:
+* **Time-Sensitive Networking (TSN):** Focuses on ultra-low, bounded latency, strict time synchronization, and zero congestion loss for mission-critical traffic[3][4].
+* **Energy-Efficient Ethernet (EEE / IEEE 802.3az):** Focuses on power reduction by transitioning physical layer (PHY) links into a **Low Power Idle (LPI)** state during periods of low network activity[5].
+
+### Key Technical Challenges & Intersection Guidelines
+
+1. **The Latency vs. Power Trade-off:**
+   When an Ethernet link enters the LPI state under IEEE 802.3az, waking the link up requires a predefined "wake time" (transition latency)[6]. In real-time TSN environments, waking up from a low-power sleep mode can introduce unpredictable jitter or transmission delays that violate strict time-trigger scheduling (such as IEEE 802.1Qbv)[6]. 
+
+2. **Standardization Profiles (e.g., IEEE 802.1CC / IEC/IEEE 60802):**
+   Within industrial automation TSN profiles (like the joint IEC/IEEE 60802 Time-Sensitive Networking Profile for Industrial Automation), restrictions are explicitly outlined regarding EEE[6]. For instance, bridges and switches are often instructed **not** to assert LPI on ports carrying high-priority industrial automation traffic to prevent wake-up latency penalties from disrupting deterministic guarantees[6].
+
+3. **Coexistence in Hardware:**
+   Modern multi-gigabit Ethernet controllers and PHY chips (such as those designed by Intel, Broadcom, Texas Instruments, and Analog Devices for automotive and industrial IoT) support *both* TSN capabilities and IEEE 802.3az EEE simultaneously on the silicon level[7][8][9][10]. System architects must carefully configure traffic queues so that power-saving LPI features apply strictly to "best-effort" or low-priority queues rather than time-critical TSN streams.
+
+Sources:
+[1] [flex-product.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk0s6So5_039_Kc3TG-TZT9Dl7eCzYyPmgnw5NOgdk_EbLG39BtSwzUQ9q2nGf8sfwFB7jL_lVq8gecFRSLJag90u0ZzPXe_BR256GSogBQREiCzJlUErz3euWagAYcdEV_pIjMcAylcaKOFrWnkP0UBo0Qimpgmv_fhx_yCP6ApmWizHe2w==)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpVmn_yQqQtBNGQYbbZOug3j1gJTmeY1lRtFzJrwnitKtdIghfnfu5GOrMLwlXAPDt4FQEn2wKmZhYzaFkYgnJa2sfsn1x6WnIqJ0ikVvYTmPMqYkg1G_YAwrz79ojbd0XAAzVGc_19XxHUVEGiB8xftoxkMAgCAPUi-6TCrCpElkvG0kmhKaNxxL6r1_Grlrryj9EcmuameI5IAMlAx2ptljcxQ==)
+[3] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4VF-KQ7P1Y9lgeYD4oWCmY-gj2kMmeWkj_cIkdE37hGVL-JqT7S_6T_TslzVixb198ukUcYqzdA6uoLfQ2175YiW-gfzjHliUVIi1P2sWKRnxUkGmKhZ8KcbZrwm1tcGre-xU-BwKBlrvbICOaIVYAAtQxWG0HK7J1aO1J2F6SELDHQUKg4TUIIWerrBVJGC9nTXzgowtjYY7VJjig_L2BHxmqlauy6XI5w==)
+[4] [cadence.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZvuKZ7_7_trMXvl1BNDHiH6loyMAZaTtnJnE535Dug3gzh_vz0WITealXS2hAgRGFlEFfUdtSa75RcjEvp1YcFr3zj9mTJkDuS4PNrB-O4OR94epAF3_WHTpdSADWiBVzQ468_Y_E65uG-dmbWDXp9JmFSbXsaMMdDwdSQpyT_BcM37hX2IaEgnQgzD4QjPgvelZPMhuWjMzv4Ka21jGxV2mXI7QD9Vugbs0io25ClBKR4sNWpnWaa4NKigZ7)
+[5] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERYmluetOWD8OcFESW8A3I1T4t3aeeQonbAUfZgr_jhjbTtScSGOC0i5eq8it5JXdusgEn_AZcfzY6LyNOkzRsljV_pePQ_OWICN9mYi63oOiqFI9mDEks3DfoJ9lYY9FXZs7XUISXY7EDWj87Z2E=)
+[6] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYUWEIM3Qg7GgFROdZNT08Md_5Mw51YguDP1_8yTShsgNRzcwR0CLDy9C6rSuQNof1OkIqkA5f8iugI1IAXJEkBbgu3zxQd2FzYcbj3GSpsPiMCZRGxSCu4K2SDfpUvWMiQW4uLlqVUcEfnKVUw__pR_Tc3M5d05QpBGekQAH7VPLDHAiHs4hsf0vk1UP_5D7RiPLIUIGpYI7-AqJUhbGVFBImvkPi72mjTIAvDhCuv2Y=)
+[7] [marvell.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2y6UfgQBJtwYeFRKKB3MndtoK-a9AJPrcKDi8UywBrGJ_04eXqyVUEIAdjRLSZt0-a8z7z1JNwYDqriRzCN3uF1CSQYcMzI26W49RDO6XlUPoJO0jziz-W5FopWHos1bd5Wcbh1xQl3E=)
+[8] [icstop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfqONBh2gbszmox6ipAkEKvMUTxr2IdoHbtUIbInqIchRPtDF-HgnyoITMbqSN3l-8XmhT0-9p8YXeLGKXzb-5ZgBn0ci5-jQCPqC9VFtdaHN79evZy4G3vW9WKmeAgMQEhTV4xJF97QsuaAxVRmUcOpbE0X2_FqU-Q-ncEUV1fXsu4Q==)
+[9] [broadcom.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe6llXKhqcPgcwceG_lmYQEQcwBHuKrvzr4zSQkDKQMRLDP-_MM3slxhnm5e24-K0UnJic0HQ9jZCwViOLTfPXZkcZjJ0gbQIdGeRVEHUVTgqmB_xKbakZvpR7Ocq7RafhaFvm8WagqGHTrQbf13cy7B6_feGHRxvmwKyChtX1meU_H3_rtOENUCNE)
+[10] [analog.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Q0wa87VD4QQ0uqyPkZkg2pKvOimbHiCQUORUd-FUzU4EAD3qwwaa6naU-rx153XOt7iiskBm5V4ICfQNW1g-FwzXHLZoFKl5B_vAaH7MuPPR7z-gzMj9pobWLBrftbKPdtBoY8PTbAGslQhZzbl1vYshDhv8QIw4p-zt1GMDshxpzrGtIA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

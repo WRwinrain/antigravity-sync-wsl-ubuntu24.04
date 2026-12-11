@@ -1,0 +1,17 @@
+The search for ""UniDepthV2" "Table I" "Table V" "Table IV" "NYUv2" "AbsRel" "2502.20110"" returned the following summary:
+The keywords provided correspond to the research paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110)[1][2]. 
+
+Within this paper, these terms typically map to specific experimental evaluations and performance comparisons:
+* **NYUv2:** A standard benchmark dataset for indoor monocular depth estimation and metric 3D reconstruction used to evaluate zero-shot or trained performance[3][4].
+* **AbsRel (Absolute Relative Error):** A primary error metric used in the quantitative tables to measure depth estimation accuracy (where lower values indicate better performance)[5].
+* **Table I, Table IV, and Table V:** Specific summary tables in the paper outlining state-of-the-art comparisons, ablation studies, or validation set metrics (such as performance breakdowns on NYUv2 or comparisons with models like DepthPro and the original UniDepth)[6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSaFbkRZz5kntuHscWpXU5ADo3IPRTXrpU4sXENNuHMrSZdxq_uVf7mnyqZXTwVImU1wkoh5U1HjlzOHRsGP-FxJl2EeG7kKL-oRTMOu0TKwkvOqMNoQ==)
+[2] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtmE8Kuh2QOo_O2EMTTTeXD2GwkH8jXyj-gtbxopS_WkMRmSIp2VztbSBQKlHAV0liKV9EGNdIcjtvBPd6ASuTgUq6Q6gGUi0eCdWMP4YAf6ZM5axphDB5Yz_BhRgu)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdtZ9w8F_pMFqLVsX0mzCESVophGDXU3nZCv6lJVNEbu2u5WhL2gYUWnwWnMhUQ_qlMp-j4vnR9ZTcFl98KsOgiB4JkmzcSJNe9KFlnnYiGf3DU_PllNu9Xg==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqJCEbmT8VTeTwiq0cuG1jjTDyP-5NKXH_Y3nTn6I4hKgM-Goz07oT-oJO_EeGDWQZAVtR_1KP-W8PSjYJUkG9VxEF3iY_ECRUw6zNL82-4CrDodkIvxO4Pg==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdjmh_GWhhsqNitNusIaS1xygM1-RBxYUqzyBPB-LP-4LoakhO191zLGSSlbgpnfpGuoiBEc15U30c4KLNcaQmOUUuqd73jx1mrkmom5z_COy_mluBo2SR5A==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEvebsjVsUOmny6kIuYvqcOC8-jo8LjOtAp_Se69ty44Uu8zkDKwppZjyE5ir2NMVIwhCJ1q-JGNtco9vOisjzxeHurtC_qNv6C02n9wx0A29dF4XBDtc63A==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

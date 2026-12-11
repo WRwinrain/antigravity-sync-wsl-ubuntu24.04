@@ -1,0 +1,27 @@
+Created At: 2026-11-16T14:35:03+09:00
+Completed At: 2026-11-16T14:35:04+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:58:            order = np.argsort([t.arrival_offset_ms for t in tasks])
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:71:                is_collided = channel_free_time_ms > t.arrival_offset_ms + 1e-4
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:76:                start_tx_ms = max(t.arrival_offset_ms, channel_free_time_ms)
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:77:                wait_ms = max(0.0, start_tx_ms - t.arrival_offset_ms)
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:142:                key=lambda d: (-tasks[d].pcp_queue, tasks[d].arrival_offset_ms)
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:154:                if t.arrival_offset_ms <= slot_open_ms:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:155:                    base_gate_wait = slot_open_ms - t.arrival_offset_ms
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:157:                elif t.arrival_offset_ms + pkt_tx_ms <= slot_close_ms + 1e-4:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:161:                    base_gate_wait = (self.cfg.t_cycle_ms - t.arrival_offset_ms) + slot_open_ms
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:164:                effective_tx_start = max(slot_cursor_ms, max(slot_open_ms, t.arrival_offset_ms))
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:167:                intra_slot_queue_wait = max(0.0, slot_cursor_ms - max(slot_open_ms, t.arrival_offset_ms))
+/home/winrain/projects/mynetsim/envs/traffic.py:25:    arrival_offset_ms: float # 현재 GCL 사이클 내 패킷 도착 시점 (0 ~ T_cycle ms)
+/home/winrain/projects/mynetsim/envs/traffic.py:59:                arrival_offset_ms = float(self.rng.uniform(*self.cfg.type1_arrival_range_ms))
+/home/winrain/projects/mynetsim/envs/traffic.py:67:                arrival_offset_ms = float(self.rng.uniform(*self.cfg.type2_arrival_range_ms))
+/home/winrain/projects/mynetsim/envs/traffic.py:75:                arrival_offset_ms = float(self.rng.uniform(*self.cfg.type3_arrival_range_ms))
+/home/winrain/projects/mynetsim/envs/traffic.py:86:                    arrival_offset_ms=arrival_offset_ms,
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/traffic.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/tsn_edge_env.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/tsn_switch.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:73:                rem = max(0.0, shared_start_ms - t.arrival_offset_ms)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:75:                rem = max(0.0, shared_end_ms - t.arrival_offset_ms)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:252:                    "arrival_offset_ms": round(float(task.arrival_offset_ms), 4),

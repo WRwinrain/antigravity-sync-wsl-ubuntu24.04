@@ -1,0 +1,10 @@
+Created At: 2026-12-01T14:13:25+09:00
+Completed At: 2026-12-01T14:13:27+09:00
+Command exited with code 0.
+
+Command output:
+git: 'lfs'은(는) 깃 명령이 아닙니다. 'git --help'를 참고하십시오.
+
+가장 비슷한 명령은
+	log
+542017adb1b3057898e62a45b667123c272825f7

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html.bak:1814:            await fetch('/api/scenario/create', {
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js:237:        await API.postJSON('/api/scenario/create', {

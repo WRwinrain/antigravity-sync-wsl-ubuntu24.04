@@ -1,0 +1,93 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-1gx5nvto because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[실행 결과 저장 폴더 생성] results/20261123_141353_default
+[시나리오 설정 저장] results/20261123_141353_default/scenario_config.json
+======================================================================================================
+[GCL-D3QN 학습 시작] 시나리오='default', M=15, 에피소드=500, Double=True, Dueling=True, GCL-Coord=True, 디바이스=cuda
+======================================================================================================
+[GCL-D3QN    ] Ep [  1/500] | Reward: -3457.70 | Miss:  50.3% | Lat: 16.20ms | Jitter: 7.04ms | IdleNet:  32.9% | Eps: 0.992
+[GCL-D3QN    ] Ep [ 25/500] | Reward: -2825.48 | Miss:  47.3% | Lat: 14.31ms | Jitter: 6.31ms | IdleNet:  32.8% | Eps: 0.818
+[GCL-D3QN    ] Ep [ 50/500] | Reward: -2183.44 | Miss:  45.2% | Lat: 13.90ms | Jitter: 5.86ms | IdleNet:  31.6% | Eps: 0.669
+[GCL-D3QN    ] Ep [ 75/500] | Reward: -1428.92 | Miss:  38.2% | Lat: 12.14ms | Jitter: 4.92ms | IdleNet:  29.9% | Eps: 0.547
+[GCL-D3QN    ] Ep [100/500] | Reward: -1131.23 | Miss:  35.7% | Lat: 11.67ms | Jitter: 4.85ms | IdleNet:  31.4% | Eps: 0.448
+[GCL-D3QN    ] Ep [125/500] | Reward:  -598.06 | Miss:  31.3% | Lat: 10.56ms | Jitter: 3.95ms | IdleNet:  30.0% | Eps: 0.366
+[GCL-D3QN    ] Ep [150/500] | Reward:  -637.54 | Miss:  31.5% | Lat: 10.43ms | Jitter: 3.76ms | IdleNet:  30.7% | Eps: 0.300
+[GCL-D3QN    ] Ep [175/500] | Reward:   -96.79 | Miss:  26.0% | Lat:  9.39ms | Jitter: 3.04ms | IdleNet:  31.8% | Eps: 0.245
+[GCL-D3QN    ] Ep [200/500] | Reward:  -179.15 | Miss:  26.7% | Lat:  9.85ms | Jitter: 3.56ms | IdleNet:  29.8% | Eps: 0.201
+[GCL-D3QN    ] Ep [225/500] | Reward:  -412.41 | Miss:  27.8% | Lat:  9.84ms | Jitter: 3.57ms | IdleNet:  31.3% | Eps: 0.164
+[GCL-D3QN    ] Ep [250/500] | Reward:   165.47 | Miss:  23.8% | Lat:  8.75ms | Jitter: 2.94ms | IdleNet:  32.6% | Eps: 0.134
+[GCL-D3QN    ] Ep [275/500] | Reward:    97.69 | Miss:  24.7% | Lat:  8.84ms | Jitter: 2.70ms | IdleNet:  27.9% | Eps: 0.110
+[GCL-D3QN    ] Ep [300/500] | Reward:   675.55 | Miss:  15.3% | Lat:  7.87ms | Jitter: 1.75ms | IdleNet:  30.7% | Eps: 0.090
+[GCL-D3QN    ] Ep [325/500] | Reward:   522.14 | Miss:  17.0% | Lat:  7.80ms | Jitter: 1.86ms | IdleNet:  31.4% | Eps: 0.074
+[GCL-D3QN    ] Ep [350/500] | Reward:   442.64 | Miss:  17.5% | Lat:  7.92ms | Jitter: 1.86ms | IdleNet:  33.2% | Eps: 0.060
+[GCL-D3QN    ] Ep [375/500] | Reward:   787.41 | Miss:  16.3% | Lat:  7.25ms | Jitter: 1.30ms | IdleNet:  33.5% | Eps: 0.050
+[GCL-D3QN    ] Ep [400/500] | Reward:   485.70 | Miss:  20.7% | Lat:  7.85ms | Jitter: 1.89ms | IdleNet:  31.9% | Eps: 0.050
+[GCL-D3QN    ] Ep [425/500] | Reward:   663.18 | Miss:  14.3% | Lat:  7.63ms | Jitter: 1.46ms | IdleNet:  31.6% | Eps: 0.050
+[GCL-D3QN    ] Ep [450/500] | Reward:   519.14 | Miss:  17.8% | Lat:  8.07ms | Jitter: 1.77ms | IdleNet:  29.6% | Eps: 0.050
+[GCL-D3QN    ] Ep [475/500] | Reward:   724.22 | Miss:  16.7% | Lat:  7.37ms | Jitter: 1.31ms | IdleNet:  32.2% | Eps: 0.050
+[GCL-D3QN    ] Ep [500/500] | Reward:   563.51 | Miss:  17.3% | Lat:  8.09ms | Jitter: 1.93ms | IdleNet:  29.8% | Eps: 0.050
+======================================================================================================
+[DQN 학습 시작] 시나리오='default', M=15, 에피소드=500, Double=False, Dueling=False, GCL-Coord=False, 디바이스=cuda
+======================================================================================================
+[DQN         ] Ep [  1/500] | Reward: -3166.77 | Miss:  50.5% | Lat: 15.95ms | Jitter: 6.46ms | IdleNet:  32.5% | Eps: 0.992
+[DQN         ] Ep [ 50/500] | Reward: -2268.26 | Miss:  47.7% | Lat: 13.71ms | Jitter: 6.29ms | IdleNet:  32.9% | Eps: 0.669
+[DQN         ] Ep [100/500] | Reward: -1977.03 | Miss:  45.2% | Lat: 12.98ms | Jitter: 6.20ms | IdleNet:  31.4% | Eps: 0.448
+[DQN         ] Ep [150/500] | Reward:  -857.64 | Miss:  38.2% | Lat: 11.00ms | Jitter: 4.64ms | IdleNet:  32.0% | Eps: 0.300
+[DQN         ] Ep [200/500] | Reward:  -649.51 | Miss:  34.7% | Lat: 10.28ms | Jitter: 4.44ms | IdleNet:  31.5% | Eps: 0.201
+[DQN         ] Ep [250/500] | Reward:   162.60 | Miss:  27.0% | Lat:  8.81ms | Jitter: 3.29ms | IdleNet:  33.0% | Eps: 0.134
+[DQN         ] Ep [300/500] | Reward:   389.01 | Miss:  22.2% | Lat:  8.46ms | Jitter: 2.42ms | IdleNet:  34.1% | Eps: 0.090
+[DQN         ] Ep [350/500] | Reward:   621.63 | Miss:  20.3% | Lat:  7.83ms | Jitter: 1.94ms | IdleNet:  34.7% | Eps: 0.060
+[DQN         ] Ep [400/500] | Reward:   312.48 | Miss:  25.8% | Lat:  8.57ms | Jitter: 2.55ms | IdleNet:  33.4% | Eps: 0.050
+[DQN         ] Ep [450/500] | Reward:   664.44 | Miss:  18.7% | Lat:  7.83ms | Jitter: 1.87ms | IdleNet:  34.0% | Eps: 0.050
+[DQN         ] Ep [500/500] | Reward:   693.11 | Miss:  18.7% | Lat:  7.77ms | Jitter: 1.65ms | IdleNet:  33.3% | Eps: 0.050
+======================================================================================================
+[DDQN 학습 시작] 시나리오='default', M=15, 에피소드=500, Double=True, Dueling=False, GCL-Coord=False, 디바이스=cuda
+======================================================================================================
+[DDQN        ] Ep [  1/500] | Reward: -3545.79 | Miss:  51.3% | Lat: 16.35ms | Jitter: 6.77ms | IdleNet:  34.0% | Eps: 0.992
+[DDQN        ] Ep [ 50/500] | Reward: -2149.49 | Miss:  44.8% | Lat: 13.92ms | Jitter: 6.12ms | IdleNet:  32.0% | Eps: 0.669
+[DDQN        ] Ep [100/500] | Reward: -1365.13 | Miss:  40.8% | Lat: 11.95ms | Jitter: 5.21ms | IdleNet:  32.2% | Eps: 0.448
+[DDQN        ] Ep [150/500] | Reward: -1154.57 | Miss:  39.7% | Lat: 11.34ms | Jitter: 5.59ms | IdleNet:  32.6% | Eps: 0.300
+[DDQN        ] Ep [200/500] | Reward:  -501.93 | Miss:  36.8% | Lat: 10.15ms | Jitter: 3.98ms | IdleNet:  31.7% | Eps: 0.201
+[DDQN        ] Ep [250/500] | Reward:  -152.58 | Miss:  35.2% | Lat:  9.77ms | Jitter: 3.98ms | IdleNet:  32.0% | Eps: 0.134
+[DDQN        ] Ep [300/500] | Reward:    98.82 | Miss:  26.3% | Lat:  9.13ms | Jitter: 3.00ms | IdleNet:  34.2% | Eps: 0.090
+[DDQN        ] Ep [350/500] | Reward:   182.61 | Miss:  23.8% | Lat:  8.56ms | Jitter: 2.90ms | IdleNet:  34.1% | Eps: 0.060
+[DDQN        ] Ep [400/500] | Reward:   436.11 | Miss:  25.5% | Lat:  8.27ms | Jitter: 2.58ms | IdleNet:  33.9% | Eps: 0.050
+[DDQN        ] Ep [450/500] | Reward:   187.31 | Miss:  25.3% | Lat:  8.78ms | Jitter: 2.77ms | IdleNet:  33.7% | Eps: 0.050
+[DDQN        ] Ep [500/500] | Reward:   525.76 | Miss:  19.2% | Lat:  8.02ms | Jitter: 1.99ms | IdleNet:  34.5% | Eps: 0.050
+======================================================================================================
+[Vanilla D3QN 학습 시작] 시나리오='default', M=15, 에피소드=500, Double=True, Dueling=True, GCL-Coord=False, 디바이스=cuda
+======================================================================================================
+[Vanilla D3QN] Ep [  1/500] | Reward: -3463.46 | Miss:  51.8% | Lat: 16.21ms | Jitter: 7.11ms | IdleNet:  32.2% | Eps: 0.992
+[Vanilla D3QN] Ep [ 50/500] | Reward: -2458.86 | Miss:  47.5% | Lat: 14.20ms | Jitter: 6.13ms | IdleNet:  33.5% | Eps: 0.669
+[Vanilla D3QN] Ep [100/500] | Reward: -1545.00 | Miss:  42.0% | Lat: 12.60ms | Jitter: 5.26ms | IdleNet:  30.7% | Eps: 0.448
+[Vanilla D3QN] Ep [150/500] | Reward: -1071.05 | Miss:  42.0% | Lat: 11.34ms | Jitter: 5.04ms | IdleNet:  31.3% | Eps: 0.300
+[Vanilla D3QN] Ep [200/500] | Reward:  -565.13 | Miss:  33.7% | Lat: 10.26ms | Jitter: 4.19ms | IdleNet:  32.6% | Eps: 0.201
+[Vanilla D3QN] Ep [250/500] | Reward:   168.23 | Miss:  26.3% | Lat:  8.74ms | Jitter: 2.90ms | IdleNet:  34.3% | Eps: 0.134
+[Vanilla D3QN] Ep [300/500] | Reward:   522.04 | Miss:  19.7% | Lat:  8.22ms | Jitter: 2.16ms | IdleNet:  34.2% | Eps: 0.090
+[Vanilla D3QN] Ep [350/500] | Reward:   750.60 | Miss:  18.2% | Lat:  7.50ms | Jitter: 1.59ms | IdleNet:  36.1% | Eps: 0.060
+[Vanilla D3QN] Ep [400/500] | Reward:   687.74 | Miss:  21.0% | Lat:  7.57ms | Jitter: 1.65ms | IdleNet:  33.9% | Eps: 0.050
+[Vanilla D3QN] Ep [450/500] | Reward:   679.93 | Miss:  17.0% | Lat:  7.70ms | Jitter: 1.67ms | IdleNet:  34.5% | Eps: 0.050
+[Vanilla D3QN] Ep [500/500] | Reward:   379.07 | Miss:  17.3% | Lat:  8.06ms | Jitter: 2.03ms | IdleNet:  36.3% | Eps: 0.050
+[학습 로우 데이터 저장 완료] results/20261123_141353_default/raw_data/training/d3qn_training_episodes.csv, results/20261123_141353_default/raw_data/training/d3qn_training_steps.csv
+[평가 로우 데이터 CSV 5종 저장 완료] 경로: results/20261123_141353_default/raw_data/evaluation
+
+====================================================================================================================================================
+Method                   |   Reward |  Miss(%) |  T1Miss |  Lat(ms) |  Jitter |  IdleNet |  Dev E(J) |  EEE Save |  TSN Comp |  Coll(%) | Infer(ms)
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Local-Only               | -9530.83 |   62.39% |  45.42% |    21.97 |    4.78 |   15.79% |    0.4196 |     0.00% |   100.00% |    0.00% |    0.005
+Decoupled (Best-Effort)  | -1909.70 |   43.69% | 100.00% |    16.51 |    4.32 |    2.73% |    0.1115 |     0.00% |     0.77% |   98.41% |    0.013
+Static Slicing           | -1141.73 |   37.75% |   2.47% |    11.35 |    3.34 |   30.72% |    0.2644 |     0.00% |    85.36% |   33.33% |    0.012
+Greedy-Slot (Heuristic)  |  -749.27 |   38.97% | 100.00% |    14.14 |    4.54 |   21.60% |    0.1743 |    20.30% |    81.63% |   33.33% |    0.051
+DQN                      |   753.73 |   18.26% |  45.42% |     7.53 |    1.42 |   33.68% |    0.1300 |    52.80% |    67.90% |   46.16% |    1.169
+DDQN                     |   707.93 |   19.53% |  45.42% |     7.60 |    1.63 |   34.96% |    0.1438 |    51.47% |    60.00% |   55.45% |    1.282
+Vanilla D3QN             |   795.14 |   16.49% |  45.42% |     7.28 |    1.33 |   35.67% |    0.1342 |    62.09% |    69.69% |   46.42% |    1.513
+GCL-D3QN (Proposed)      |   803.77 |   16.70% |  45.42% |     7.40 |    1.23 |   30.41% |    0.1168 |    55.60% |    91.07% |   31.91% |    2.640
+====================================================================================================================================================
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[시각화 완료] 통합 대시보드: results/20261123_141353_default/plots/dashboard/00_full_benchmark_dashboard.png
+[시각화 완료] 개별 플롯 12종 폴더: results/20261123_141353_default/plots/individual
+
+[모든 결과 저장 완료] 저장 경로: /home/winrain/projects/mynetsim/results/20261123_141353_default

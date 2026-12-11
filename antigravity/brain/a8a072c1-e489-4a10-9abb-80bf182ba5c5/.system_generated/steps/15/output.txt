@@ -1,0 +1,15 @@
+Created At: 2026-12-03T17:28:05+09:00
+Completed At: 2026-12-03T17:28:08+09:00
+Command exited with code 0.
+
+Command output:
+Scenarios in angle_mapping.json: 26
+Scenarios in test_dataset: 26
+In mapping but not in test_dataset: set()
+In test_dataset but not in mapping: set()
+Total mapped items: 520
+Matched JSON files: 520
+Missing folder: 0, Missing JSON: 0
+Null pitch&yaw in mapping: 0
+Already has non-null shooting_angle: 0
+Unmapped folders in matched scenarios: 0

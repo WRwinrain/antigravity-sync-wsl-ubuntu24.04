@@ -1,0 +1,9 @@
+Created At: 2026-12-08T13:18:25+09:00
+Completed At: 2026-12-08T13:18:26+09:00
+Command exited with code 0.
+
+Command output:
+MEDIA FILES: 18 ['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png', 'word/media/image4.png', 'word/media/image5.png', 'word/media/image6.png', 'word/media/image7.png', 'word/media/image8.png', 'word/media/image9.png', 'word/media/image10.png', 'word/media/image11.png', 'word/media/image12.png', 'word/media/image13.png', 'word/media/image14.png', 'word/media/image15.png', 'word/media/image16.png', 'word/media/image17.png', 'word/media/image18.png']
+TOTAL CHARS: 53731
+TOTAL WORDS: 10756
+TOTAL LINES: 361

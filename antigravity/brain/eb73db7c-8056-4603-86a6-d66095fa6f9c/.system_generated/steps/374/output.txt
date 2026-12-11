@@ -1,0 +1,9 @@
+Created At: 2026-11-18T11:30:25+09:00
+Completed At: 2026-11-18T11:30:29+09:00
+Command exited with code 0.
+
+Command output:
+MDV/base.py:272 (has_future=False) -> tuple[int, int]
+MDV/metadepth.py:66 (has_future=False) -> tuple[int, int]
+MDV/unidepth.py:25 (has_future=False) -> tuple[int, int]
+MDV/zeodepth.py:33 (has_future=False) -> tuple[int, int]

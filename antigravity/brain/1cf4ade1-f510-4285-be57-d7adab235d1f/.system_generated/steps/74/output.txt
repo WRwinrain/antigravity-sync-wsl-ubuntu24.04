@@ -1,0 +1,22 @@
+Created At: 2026-12-03T18:52:45+09:00
+Completed At: 2026-12-03T18:52:46+09:00
+Command exited with code 0.
+
+Command output:
++    sanitize_group_id,
++from services.sensor_service import sync_scenario_camera_k_to_images
++from services.storage_service import locked_update_json
++def _clear_scenario_calib_k(root_dir: str, sc_name: str) -> None:
++    def _clear(cfg):
++    locked_update_json(sc_json, _clear, default={})
++            locked_update_json(
++def _reject_if_linked(root_dir: str, scenario_name: str) -> None:
++    for idx_g, grp in enumerate(groups, start=1):
++      def _apply_kd(cfg):
++      locked_update_json(sc_json, _apply_kd, default={})
++    sync_report = sync_scenario_camera_k_to_images(
++              locked_update_json(
++              sync_scenario_camera_k_to_images(
++from services.storage_service import atomic_write_json
++  atomic_write_json(cfg_path, payload)
++def get_effective_calib_dir(

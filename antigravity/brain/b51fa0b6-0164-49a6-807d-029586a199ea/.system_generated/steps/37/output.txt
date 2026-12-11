@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+CamA_D1.5_mt: total_items=20, null_angles=0
+CamA_D1.5_sg: total_items=20, null_angles=0
+CamA_D2.0_mt: total_items=20, null_angles=0
+CamA_D2.0_sg: total_items=20, null_angles=0
+CamA_D2.5_mt: total_items=20, null_angles=0
+CamA_D2.5_sg: total_items=20, null_angles=0
+CamA_D3.0_mt: total_items=20, null_angles=0
+CamA_D3.0_sg: total_items=20, null_angles=0
+CamB_D1.5_mt: total_items=20, null_angles=0
+CamB_D1.5_sg: total_items=20, null_angles=0
+CamB_D2.0_mt: total_items=20, null_angles=0
+CamB_D2.0_sg: total_items=20, null_angles=0
+CamB_D2.5_mt: total_items=20, null_angles=0
+CamB_D2.5_sg: total_items=20, null_angles=0
+CamB_D3.0_mt: total_items=20, null_angles=0
+CamB_D3.0_sg: total_items=20, null_angles=0
+---
+Folders in test_dataset/CamA_D1.5_mt: ['001. Image_20261104133854631', '002. Image_20261104134215933', '003. Image_20261104134355990', '004. Image_20261104134603926', '005. Image_20261104134732718', '006. Image_20261104134909535', '007. Image_20261104135032354', '008. Image_20261104135424881', '009. Image_20261104135541840', '010. Image_20261104135838436', '011. Image_20261104135935706', '012. Image_20261104140040869', '013. Image_20261104140315404', '014. Image_20261104140506435', '015. Image_20261104132405955', '016. Image_20261104132554161', '017. Image_20261104132712864', '018. Image_20261104132819655', '019. Image_20261104133005383', '020. Image_20261104133500364', 'CamA_D1.5_mt.json', 'calibration']

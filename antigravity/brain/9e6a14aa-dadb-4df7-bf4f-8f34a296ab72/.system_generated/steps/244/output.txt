@@ -1,0 +1,34 @@
+The search for ""Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation" Marigold Ke CVPR 2024 arXiv" returned the following summary:
+This query refers to the computer vision research paper titled **"Repurposing Diffusion-Based Image Generators for Monocular Depth Estimation"** (introducing a model named **Marigold**)[1], which was accepted as a **CVPR 2024 Oral** presentation and selected as a **Best Paper Award Candidate**[2].
+
+Here is an overview of the paper and its key contributions:
+
+### **Authors & Affiliation**
+* **Authors:** Bingxin Ke, Anton Obukhov, Shengyu Huang, Nando Metzger, Rodrigo Caye Daudt, and Konrad Schindler[2]
+* **Institution:** ETH Zürich (Photogrammetry and Remote Sensing)[2]
+
+### **Core Idea**
+Traditional monocular depth estimation (predicting a 3D depth map from a single 2D image) often struggles with generalization because models are bounded by the limited diversity of training datasets[1]. 
+
+* **Marigold** addresses this by **repurposing pre-trained generative diffusion models** (specifically, **Stable Diffusion**)[1] to perform depth estimation.
+* Instead of training a depth network from scratch, it leverages the massive visual priors, world knowledge, and semantic understanding already embedded inside large-scale generative image models[1].
+
+### **Key Features & Methodology**
+1. **Affine-Invariant Depth Estimation:** The model predicts depth maps up to an unknown scale and shift, making it robust across various camera setups and uncalibrated "images in the wild"[3][4].
+2. **Efficient Adaptation:** Rather than a full rewrite, Stable Diffusion is fine-tuned using synthetic data[1] via an affordable adaptation protocol. The fine-tuning process can be completed quickly on a single GPU[1].
+3. **Zero-Shot Generalization:** Because it inherits the rich structural priors of Stable Diffusion, Marigold achieves state-of-the-art zero-shot performance when evaluated on unseen datasets, outperforming previous task-specific architectures by significant margins[1][5].
+
+### **Links & Resources**
+* **arXiv Paper:** [arXiv:2312.02145](https://arxiv.org/abs/2312.02145)[1]
+* **Project Page:** [marigoldmonodepth.github.io](https://marigoldmonodepth.github.io/)[1]
+* **GitHub Repository:** [prs-eth/Marigold](https://github.com/prs-eth/Marigold)[6]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwCB-ulXC3G6VYDT1H1xsLBdG8cExcz3-nuLNd-2xzBV4Ol4lZpF4SvYe2CeutXszQs3wApT0ZuwkA33cPNb9QEWl9E-3CvRtk0xS-6ybLtwCZu3DbEw==)
+[2] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvJvvP9fsOjrJ8qKJRG2Z0vHjOUzNW6D4lQ3GiCdGIOw3FxPGRnL8BAxemSk_vxIoTvAvqS2xkjn9nH45qHhOhBXgJecKPzQ7UouIlKxotvsNoSh8P2yPgqPw=)
+[3] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhrdddyzPv5RoOMgnHdgJBsDbIrbufRaLEOm7NuXmfNSViQh9JsUgAPYBgXGcXcJ9Ws-YaNyix4_DcVGNTUWZwq9E0QClJF-_7GVPx9InsQEkg0MN0O6tNJKcOhq26j3jDzYu8ppLBCzeQB3ljpmLNhgvGEG5sMRSuxx30QFE=)
+[4] [huggingface.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFONSlBGl25BvhsftpKeSot2lOrhtUiX4tDoSr5N_fuwTRbGwCdalxzTtB9K7jLU_KAoGXFp11FmQf5hT_oyiJkyiO-GZUC1UsS5n02Sy76VaiQazWqAU6k918iYRZBYwhtGElr6OG-pkxpcjaj12ma9wczBlmB1bieyYLnKG5i3czkIxiyGUMHsZW7KfjL4A3bkMNpfWT5qhpsyzegSRnl)
+[5] [thecvf.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI77e8NakEz7_16GlifFNqnz6b4NNv9KsUXaP60dTuhwHMGUTdZpZC1ywNUhKJTtpsO-BOiL9_i48lFgYu3wGi3yRLMWpPJ7BLoCEV_Zdrf5KnLDWuF4HsuGQaDbSm1LNtAP-hBnn1ccqMUN5u8SjFye8QExKbg-rilolixFXL9n6wpET4muMvIWbWlc7iYjn-2IjLp3oN4eaTsawJ6HjMRge1v5i_qFpF7Qbn4Mi3zWyQZ4t39jAay3WK6olgTc-5eOqFAHYaVfrX2J-xp7M=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsTQbInrgUTekno_F-idwP-QzS4nvL_vDx2jED45tAZQ0lvbGjNMUFvAIloXEFdnBbzJxtGoz-L80w6pbbZKpoYtqWSebzYyvdXX5IxBoq8_NdjlXi8F2i8A==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

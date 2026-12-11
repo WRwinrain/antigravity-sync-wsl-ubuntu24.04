@@ -1,0 +1,17 @@
+Created At: 2026-12-08T14:04:19+09:00
+Completed At: 2026-12-08T14:04:23+09:00
+The search for ""Convergence of Edge Computing and Deep Learning: A Comprehensive Survey" authors volume pages year IEEE COMST" returned the following summary:
+* **Authors:** Xiaofei Wang, Yiwen Han, Victor C. M. Leung, Dusit Niyato, Xueqiang Yan, and Xu Chen[1][2]
+* **Volume:** 22[1]
+* **Issue:** 2[3]
+* **Pages:** 869–904[1]
+* **Year:** 2020 (First published online / Early Access in 2019; official publication issue: Second Quarter 2020)[1][4]
+* **Journal:** *IEEE Communications Surveys & Tutorials* (COMST)[1]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQTp6E7dpPnNwIIPhyLT1m83Iv5yvxCJsDltdv8y0LbD7wtHHy_12pB55QB-4DqRwsDTSypEEmJFBYwaqykOop7s9o4FdFfaT2T0fzWjQjFc5YcmtSov8Nk7_XipomtOya1URy_-eL6zA7eKXWLWC3YGcZ8n2-U9FLcWI7EEBlmuy6cSPVrl3CfuFKQ0F1o1BMs-dphl1UtELQoNq5_RrExZbDFljhxalvwCTbY8qWWhUjR2AmYuMp6oNXRMXhf497aBw=)
+[2] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFiLX2ATVeas2zR7Mh5i5QzLzkN3iQoX6BJh9tfHwpmj6bMWs8DfVrUU2OYc1JTf-WJn6j7KiZ04mrnVr6gY6Pl-AvNpT9aDNtn618FeSl0wWlfAXzZdy18yS0O1YKqruc3w31INK9JpAQ2iL53d77Db_BrF-k3PrYhg==)
+[3] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbm0AqFANo3-b1gNKIq10UPvldbh1bTtbKf-0K8V9m1F7BHZpIQnCKOXey7rWxXzyvjZAb-syGNXQ4O6TKNJ6gxJ1DWI79Vc1M5GzBfJjuPQo5PcnVZOqRP0Cb-ufYRyK3W3UwmUCjFJCICrnstLE=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtfHOfVB7uvKhPdM2L-WI7UV_1o23bN6wpMCqezg6P8u3-SHCWPC6x3GwXTa4_03_a45HGMe1JK6vNcWRxZMk6CZC5OB4NNeaRBv2prM29WwFVgdwLnAlkFdXDYb-Cm5lhTk8e5BQIRafXSSWjwnHA_rqYwdoLOP6MNb5kB65yPeSg2_IcZyQgGn8JanLUaMQPGAYy-6zfM69rLa3vGgnyWdH1wcLxvbodrjqOb0la)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

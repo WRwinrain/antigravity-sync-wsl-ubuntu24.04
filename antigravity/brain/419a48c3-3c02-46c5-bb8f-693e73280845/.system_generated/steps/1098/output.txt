@@ -1,0 +1,13 @@
+Created At: 2026-12-03T10:43:02+09:00
+Completed At: 2026-12-03T10:43:05+09:00
+Command exited with code 0.
+
+Command output:
+test/test_input
+test/test_input/extrinsics.txt
+test/test_input/sample_01
+test/test_input/sample_01.bmp
+test/test_input/sample_01.json
+test/test_input/sample_01_tof.txt
+test/test_input/sample_02
+test/test_input/tof_intrinsics.txt

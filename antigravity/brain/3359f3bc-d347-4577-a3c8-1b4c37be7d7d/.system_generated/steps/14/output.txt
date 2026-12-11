@@ -1,0 +1,12 @@
+Created At: 2026-11-26T09:21:52+09:00
+Completed At: 2026-11-26T09:21:51+09:00
+Command exited with code 0.
+
+Command output:
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 11월 25 10:29 .
+drwxr-xr-x 14 winrain winrain 4096 11월 26 08:04 ..
+/usr/bin/python
+/bin/python
+/usr/bin/python3
+/bin/python3

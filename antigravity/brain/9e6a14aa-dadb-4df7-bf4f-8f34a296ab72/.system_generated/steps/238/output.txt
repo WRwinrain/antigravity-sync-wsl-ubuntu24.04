@@ -1,0 +1,36 @@
+The search for ""2511.10647" Depth Anything 3" returned the following summary:
+**Depth Anything 3 (DA3)**, published under the arXiv identifier **arXiv:2511.10647** (*"Depth Anything 3: Recovering the Visual Space from Any Views"*), is a state-of-the-art foundation model developed by researchers from ByteDance Seed[1][2][3]. 
+
+Unlike its predecessors (Depth Anything V1 and V2), which primarily focused on monocular (single-image) depth estimation[4][5], Depth Anything 3 expands into a unified framework capable of recovering consistent 3D geometry from an **arbitrary number of visual inputs** (single images, multi-view collections, or videos), with or without known camera poses[1][4][6].
+
+### Key Highlights & Innovations
+
+1. **Minimalist Architecture:**
+   * **Single Plain Transformer:** DA3 demonstrates that complex multi-task architectures are unnecessary. It relies on a vanilla vision transformer backbone (such as a DINOv2 encoder) without task-specific architectural specializations[7].
+   * **Singular Depth-Ray Representation:** Instead of juggling various complex learning objectives, the model uses a unified depth-ray prediction target, combining pixel-level depth with ray directions to seamlessly represent 3D space[7][8].
+
+2. **Unified Capabilities:**
+   * **Monocular Depth Estimation:** Generates high-fidelity depth maps from a single image (surpassing Depth Anything 2)[7][9].
+   * **Multi-View Reconstruction & Pose Estimation:** Estimates consistent geometry and camera poses across multiple frames or unconstrained video feeds[7][4].
+   * **Feed-Forward 3D Gaussian Splatting (3DGS):** Facilitates high-quality visual rendering and novel-view synthesis directly from inputs[7][2].
+
+3. **Performance:**
+   * DA3 establishes a new state-of-the-art benchmark across visual geometry tasks, demonstrating significantly lower drift in large-scale SLAM applications and superior geometric accuracy compared to prior models like VGGT[7].
+
+### Resources & Links
+* **arXiv Paper:** [2511.10647](https://arxiv.org/abs/2511.10647)[10]
+* **Project Page & Code:** Available via the official [Depth Anything 3 GitHub Repository](https://github.com/ByteDance-Seed/depth-anything-3) and project website[10].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWnTAPmtO1i4Te1MJ_2i_hCNajGlYmIKkeTgpL67gVwezrRgddcyl9_2ofj6peqFVYFeE5K-yHbrsv0pGhr8RjZjAOQd1HT2JI4lp1Arur-Tyilf3j1g==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf1Ke8Wj-RhtvvDPJsZjpOUFnbRYtpLjY-DxpnIbf4YTKBAvzz_4xr5-bx0AmIqhCAPieK_QzHxi6A11Oyf8ni7NqUAkMRPgI1Z22DEBtC_u9g15woWIFa1g==)
+[3] [emergentmind.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6coqaCM7hfU01bxHu4nlp6o_rg8yi2o4UnHj8Mjbc5K8OSY6pVuM0P_iad9Cy99yBXw1xF1pWFq1wX0bO9dW_vhSrhFHDw7gPWVRbXToQnOfY9K0UrnKvzQciXTYACMeCZREu)
+[4] [velog.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVzLQ0ajsdpXRIl3Qlo5oMk4dVs08PHJN7eiFyF_DV7cEBuPuIR8Ay2ukR0B8-MuHmcYwrvqXXGASvjC-wb9gJtDZw_UZYd_hZsjt1zF8XR71ZPIz5pzmp1iSjOkoa3SPYWu-aCndCY0vsscyCMgs8K-uMMtC8PZpiWwcfMkC9SbEUMHfA0U-FcSnA2367e_tiT5XDxYDLtGo-9X7w7Q==)
+[5] [owl3d.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN1-fDUDQgk882ckfpwpuH48MrlbAxfLdNIhyy8rtQkSbvFiJBvOkZPcxs4WCuQaK-SAJejc0KtJilr-0LLelDPTkuRz2ebLdsvdFLSuIb7z_42WYIqk6BYM0v4JFhOE91cRJ7)
+[6] [medium.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLFy674RglhgSG-6WukBJiQ-nPZXJF3tIdwawyUT0Kq52vYtN2vZmv3qGkyyU3zUDjFz8hLrSBJMZ-ecUzhSBqySHGi9xA0mtUK-AGjFKa5etvCD1ihwvoql_21wix00KY1c-TJcKBa2jSzAamcwoWt-cCn-bGrNVJS2Gvnb2KpHIyqHeqL22jVZBcegGEe7LDu53fuhQnpt2JPSJp_uiQg8TYoTmUi6u7cggM)
+[7] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6lWxz95_lknbYEUsZOROGzA_sERFJEIqab04Hs6MsOvHldRnyRq62PZxjn0qTN7Oxbm7XsA0MMwAxjwqnfK1X3dMjKLHu24NNr_v5ViBwbs96gVgZQeyqIA==)
+[8] [arxivisual.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXfWUWjOP9mikUStp522b1MRMl_qQuGoCcZNdvnwTxtQOAEIaRwPJV7AG1U_SH_rsi72WcMsGZQNEoO_xoDpkIBDkVUFdBM57keCQC4TOSnTUW5Cj4TRafIiP-MA0Y8g==)
+[9] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR9nGJ9QM4vekAdoaryboYdu0ER12t3YqWTnNEC_yAtZq6KTC43UX_okaPK42O4uhweHHFKaGXFjUiqMBVUKNDHuCwXpHWjtxiAk5CcVcybPX0xp5mf6KBKdX3yVUibRZJTORvuARc-Q==)
+[10] [bytedance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWBiHUnI1vrVyEaPv1uvZkGFJaeEu0qUuWG8HNoZeBPnJ2x6ZZCpZvgu4pMPI0TxkYjMNi5InrXvE81VSxn75OrYKWpRfphh1YgRiXJgFAj-Ie8K3Ys0SJ9lLutJ4P-A65LyRIkhHWe8yoEGC9TBSges8G4hCTJqdTjGiN8XpicrmdBMTAzSlQnHbp1vm1sfnIwXTqiyW63wZ4BRV8SU9PVT7m0wj7HZxYWSCqwFhXnkTlFdzNwpQF_MRa9_LkoSn9Ag==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

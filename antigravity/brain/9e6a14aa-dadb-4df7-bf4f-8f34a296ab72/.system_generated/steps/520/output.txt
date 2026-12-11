@@ -1,0 +1,19 @@
+Command exited with code 1.
+
+Command output:
+DOCX FILES: ['순천향대학교 연구 개발에 대한 문의사항 답변서_v14.docx']
+v13: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v13.docx
+v14: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v14.docx
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/compare_v13_v14.py", line 152, in <module>
+    main()
+  File "/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/compare_v13_v14.py", line 72, in main
+    d13 = inspect_docx(v13_path)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/.gemini/antigravity/brain/9e6a14aa-dadb-4df7-bf4f-8f34a296ab72/scratch/compare_v13_v14.py", line 18, in inspect_docx
+    with zipfile.ZipFile(path) as z:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/zipfile/__init__.py", line 1347, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v13.docx'

@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Updated build_v10.py successfully.
+Successfully built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v10.docx (188,253 bytes)

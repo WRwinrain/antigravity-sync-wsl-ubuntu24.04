@@ -1,0 +1,12 @@
+Created At: 2026-11-30T17:45:10+09:00
+Completed At: 2026-11-30T17:45:11+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/1.main_unidepth.py
+/home/winrain/projects/MonoDistVision/2.main_metric3d.py
+/home/winrain/projects/MonoDistVision/3.main_zoedepth.py
+/home/winrain/projects/MonoDistVision/4.main_depth_anything.py
+/home/winrain/projects/MonoDistVision/5.main_nddepth.py
+/home/winrain/projects/MonoDistVision/6.main_patchrefinerv2.py
+/home/winrain/projects/MonoDistVision/7.main_metadepth.py

@@ -1,0 +1,38 @@
+Created At: 2026-11-24T14:07:41+09:00
+Completed At: 2026-11-24T14:07:43+09:00
+Command exited with code 0.
+
+Command output:
+합계 408
+drwxr-xr-x 17 winrain winrain   4096 11월 23 18:46 .
+dr-xr-xr-x  3 winrain winrain     60 11월 24 14:07 ..
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+-rw-r--r--  1 winrain winrain   2405 11월 18 11:42 1_main_unidepth.py
+-rw-r--r--  1 winrain winrain   1370 11월 12 14:28 2_main_metric3d.py
+-rw-r--r--  1 winrain winrain   1299 11월 12 13:59 3_main_zeodepth.py
+-rw-r--r--  1 winrain winrain   2775 11월 19 16:42 4_main_depth_anything.py
+-rw-r--r--  1 winrain winrain   2055 11월 23 18:19 5_main_nddepth.py
+-rw-r--r--  1 winrain winrain   4000 11월 23 18:19 6_main_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain   1274 11월 23 18:19 7_main_metadepth.py
+drwxr-xr-x  3 winrain winrain   4096 11월 12 14:26 MDV
+drwxrwxrwx  2 winrain winrain   4096 11월 24 11:21 __pycache__
+-rw-r--r--  1 winrain winrain 139440 11월 18 10:43 angle_mapping.json
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+-rw-r--r--  1 winrain winrain  29607 11월 16 15:04 code_artifact.md
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxr-xr-x  9 winrain winrain   4096 11월 13 14:38 depth_anything_3
+-rw-r--r--  1 winrain winrain   9749 11월 23 17:51 excute_all.py
+-rw-r--r--  1 winrain winrain  13855 11월 23 18:53 excute_all_save.py
+-rw-r--r--  1 winrain winrain  90764 11월 19 13:03 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain   5444 11월 18 10:44 generate_angle_mapping.py
+drwxr-xr-x  7 winrain winrain   4096 11월 12 13:33 metadepth
+drwxr-xr-x  7 winrain winrain   4096 11월 12 13:33 nddepth
+-rw-r--r--  1 winrain winrain    800 11월 19 16:49 note
+drwxr-xr-x  6 winrain winrain   4096 11월 23 18:19 patchrefinerv2
+drwxr-xr-x  3 winrain winrain   4096 11월 17 15:20 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 13 15:25 requires
+drwxr-xr-x 28 winrain winrain   4096 11월 23 17:46 test_dataset
+drwxr-xr-x 28 winrain winrain   4096 11월 23 19:06 test_result
+-rw-r--r--  1 winrain winrain   9275 11월 24 11:21 test_single.py
+drwxr-xr-x  7 winrain winrain   4096 10월 21 22:37 unidepth
+drwxr-xr-x  6 winrain winrain   4096 10월 22 13:49 zoedepth

@@ -1,0 +1,47 @@
+Created At: 2026-11-24T14:08:11+09:00
+Completed At: 2026-11-24T14:08:13+09:00
+Command exited with code 0.
+
+Command output:
+460K	/home/winrain/projects/MonoDistVision/unidepth/datasets
+120K	/home/winrain/projects/MonoDistVision/unidepth/layers
+488K	/home/winrain/projects/MonoDistVision/unidepth/models
+400K	/home/winrain/projects/MonoDistVision/unidepth/ops
+384K	/home/winrain/projects/MonoDistVision/unidepth/utils
+112K	/home/winrain/projects/MonoDistVision/zoedepth/data
+360K	/home/winrain/projects/MonoDistVision/zoedepth/models
+52K	/home/winrain/projects/MonoDistVision/zoedepth/trainers
+112K	/home/winrain/projects/MonoDistVision/zoedepth/utils
+32K	/home/winrain/projects/MonoDistVision/depth_anything_3/__pycache__
+20K	/home/winrain/projects/MonoDistVision/depth_anything_3/api.py
+160K	/home/winrain/projects/MonoDistVision/depth_anything_3/app
+228K	/home/winrain/projects/MonoDistVision/depth_anything_3/bench
+8.0K	/home/winrain/projects/MonoDistVision/depth_anything_3/cfg.py
+32K	/home/winrain/projects/MonoDistVision/depth_anything_3/cli.py
+32K	/home/winrain/projects/MonoDistVision/depth_anything_3/configs
+392K	/home/winrain/projects/MonoDistVision/depth_anything_3/model
+4.0K	/home/winrain/projects/MonoDistVision/depth_anything_3/registry.py
+124K	/home/winrain/projects/MonoDistVision/depth_anything_3/services
+4.0K	/home/winrain/projects/MonoDistVision/depth_anything_3/specs.py
+464K	/home/winrain/projects/MonoDistVision/depth_anything_3/utils
+32K	/home/winrain/projects/MonoDistVision/nddepth/configs
+14M	/home/winrain/projects/MonoDistVision/nddepth/data_splits
+3.9G	/home/winrain/projects/MonoDistVision/nddepth/model_zoo
+300K	/home/winrain/projects/MonoDistVision/nddepth/nddepth
+256K	/home/winrain/projects/MonoDistVision/nddepth/nddepth_kittiofficial
+8.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/README.md
+4.7G	/home/winrain/projects/MonoDistVision/patchrefinerv2/checkpoints
+4.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/environment.yml
+12K	/home/winrain/projects/MonoDistVision/patchrefinerv2/logs
+4.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/requirements.txt
+4.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/run.ps1
+8.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/setup.py
+1.6M	/home/winrain/projects/MonoDistVision/patchrefinerv2/upstream
+4.0K	/home/winrain/projects/MonoDistVision/patchrefinerv2/upstream_revision.json
+12K	/home/winrain/projects/MonoDistVision/metadepth/LICENSE
+4.0K	/home/winrain/projects/MonoDistVision/metadepth/__init__.py
+12K	/home/winrain/projects/MonoDistVision/metadepth/__pycache__
+2.9G	/home/winrain/projects/MonoDistVision/metadepth/checkpoints
+68K	/home/winrain/projects/MonoDistVision/metadepth/cnn
+144K	/home/winrain/projects/MonoDistVision/metadepth/da2
+192K	/home/winrain/projects/MonoDistVision/metadepth/mogev2

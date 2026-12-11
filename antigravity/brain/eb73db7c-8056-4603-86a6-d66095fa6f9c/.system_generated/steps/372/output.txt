@@ -1,0 +1,16 @@
+Created At: 2026-11-18T11:29:20+09:00
+Completed At: 2026-11-18T11:29:20+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/base.py:272:    def get_effective_input_size(self, src_h: int, src_w: int) -> tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/unidepth.py:25:    def get_effective_input_size(self, src_h: int, src_w: int) -> tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/metadepth.py:66:    def get_effective_input_size(self, src_h: int, src_w: int) -> tuple[int, int]:
+/home/winrain/projects/MonoDistVision/MDV/zeodepth.py:33:  def get_effective_input_size(self, src_h: int, src_w: int) -> tuple[int, int]:
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1249:        alg_val = str(row_tuple[0])
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1256:        ws8.cell(row=excel_r, column=2, value=str(row_tuple[1]))
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1257:        ws8.cell(row=excel_r, column=3, value=str(row_tuple[2]))
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1259:        c_dist = ws8.cell(row=excel_r, column=4, value=float(row_tuple[3]) if pd.notna(row_tuple[3]) else None)
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1262:        c_gt = ws8.cell(row=excel_r, column=5, value=float(row_tuple[4]) if pd.notna(row_tuple[4]) else None)
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1265:        c_est = ws8.cell(row=excel_r, column=6, value=float(row_tuple[5]) if pd.notna(row_tuple[5]) else None)
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:1268:        c_err = ws8.cell(row=excel_r, column=7, value=float(row_tuple[6]) if pd.notna(row_tuple[6]) else None)

@@ -1,0 +1,21 @@
+Created At: 2026-12-02T15:09:27+09:00
+Completed At: 2026-12-02T15:09:28+09:00
+Command exited with code 0.
+
+Command output:
+MDV/nddepth.py:65:# NewCRFDepth 의 normal/distance 분기는 1/4 해상도에서 inv_K 를 사용합니다.
+MDV/nddepth.py:447:      inv_K: torch.Tensor,
+MDV/nddepth.py:449:    normalized_points = torch.matmul(inv_K[:, :3, :3], self.pix_coords)
+MDV/nddepth.py:636:    inv_K 를 직접 사용하므로 `predict(..., intrinsics=K)` 로 3x3 K 행렬을 반드시
+MDV/nddepth.py:646:      기하학적 일관성은 유지되며, 반환되는 `intrinsics` 는 원본 해상도 기준의
+MDV/nddepth.py:873:    """RGB 배열과 K 행렬을 모델 입력 텐서 / inv_K 텐서로 변환합니다."""
+MDV/nddepth.py:936:  def predict(
+MDV/nddepth.py:937:      self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+MDV/nddepth.py:943:        intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (★필수★).
+MDV/nddepth.py:946:        AlgorithmOutput(depth=(H, W) float32 미터 단위, intrinsics=입력 K,
+MDV/nddepth.py:950:        rgb_img, intrinsics, require_intrinsics=True
+MDV/nddepth.py:980:        intrinsics=k_original,
+MDV/patchrefinerv2.py:317:def prediction_depth(prediction, original_shape, padded_shape):
+MDV/patchrefinerv2.py:394:    def predict(self, rgb_img, intrinsics=None):
+MDV/patchrefinerv2.py:396:            rgb_img, intrinsics, require_uint8=True, min_size=2
+MDV/patchrefinerv2.py:411:                return AlgorithmOutput(depth=depth, intrinsics=camera, points=None)

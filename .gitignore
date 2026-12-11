@@ -1,0 +1,46 @@
+# 1. 인증, 토큰 및 기기/계정 식별자
+*token*
+*oauth*
+*credential*
+google_accounts.json
+google_account_id
+installation_id
+
+# 2. 실행 잠금, 마이그레이션, 런타임 임시 파일
+*.lock
+*.pid
+*.sock
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+.migrated
+
+# 3. 캐시, 로그, 오류 리포트 (대화 미활용 / 충돌 방지)
+*.log
+logs/
+cache/
+tmp/
+crash*/
+Crashpad/
+telemetry*
+
+# 4. 앱 실행 바이너리 및 파이썬 가상환경/캐시
+antigravity/bin/
+*venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 5. 앱 데몬 및 기본 내장 시스템 파일
+antigravity/daemon/
+antigravity/builtin/
+node_modules/
+
+# 6. OS 자동 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 7. 브라우저 녹화본 (용량이 부담될 때만 주석 해제)
+# antigravity/browser_recordings/

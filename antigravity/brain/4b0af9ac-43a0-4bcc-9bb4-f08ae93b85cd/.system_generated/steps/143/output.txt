@@ -1,0 +1,15 @@
+Created At: 2026-12-08T14:52:06+09:00
+Completed At: 2026-12-08T14:51:58+09:00
+The search for ""10.1109/COMST.2020.3010310" OR "Deep Reinforcement Learning Based Resource Allocation" IEEE COMST 2020 authors volume pages" returned the following summary:
+* **Authors:** Hui Ye, Geoffrey Ye Li, and Biing-Hwang Juang[1]
+* **Journal:** IEEE Communications Surveys & Tutorials (IEEE COMST)[1]
+* **Volume:** 22[1]
+* **Issue:** 4[1]
+* **Pages:** 3062–3089[1]
+* **Year:** 2020[1]
+* **Title:** Deep Reinforcement Learning Based Resource Allocation in Wireless Networks[1]
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJDME_pxLrFORvKXkkRRcjtsBJcJUX4q_HFHiebTJLDz6kgEXx4Nn3OAvQco_LF5KHT80rUHrSoi6CpgnHFogAU0eihmvFCrbXCJRH7B2fJayYs5u9e-Me9ahTc9hPNEJqGRUtPpzCTqgrhipwCw4KnlqtCybylpn93S_Zb6CQUGYpVPZwQ5XhVFWaY_bPksbkpVbtw4oQO6WVXz0E-oYdWiiIBF0mqRLABzc6FBBELd1-Ck3LGuU2kGt1sxdV)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

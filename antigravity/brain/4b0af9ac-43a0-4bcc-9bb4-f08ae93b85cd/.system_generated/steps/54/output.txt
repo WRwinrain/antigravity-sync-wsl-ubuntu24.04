@@ -1,0 +1,42 @@
+Created At: 2026-12-08T14:01:43+09:00
+Completed At: 2026-12-08T14:02:08+09:00
+The search for ""Time-Sensitive Networking" "edge computing" "offloading" "reinforcement learning" IEEE 2022 OR 2023 OR 2024 OR 2025" returned the following summary:
+The intersection of **Time-Sensitive Networking (TSN)**, **edge computing**, **computation offloading**, and **reinforcement learning (RL)** represents a cutting-edge research domain focused on delivering deterministic, ultra-low-latency communication and adaptive resource management for mission-critical applications (such as industrial automation, smart manufacturing, automotive systems, and extended reality)[1][2]. 
+
+Recent literature from IEEE conferences and journals (spanning 2022 to 2025) addresses how traditional static optimization or centralized cloud methods fail to cope with dynamic network traffic and changing operational states[1]. Researchers heavily leverage **Deep Reinforcement Learning (DRL)** and **Multi-Agent Reinforcement Learning (MARL)** to dynamically coordinate queue scheduling, traffic shaping (e.g., IEEE 802.1Qbv Time-Aware Shaper), and task offloading decisions at the network edge[3][1][4].
+
+### Key Research Themes & Methodologies (2022–2025)
+
+1. **Joint Offloading and TSN Scheduling:**
+   * **The Challenge:** Industrial and vehicular edge environments handle mixed-criticality traffic—combining periodic time-sensitive flows with aperiodic best-effort data[5]. Deciding *where* to process tasks (device vs. edge server) and *how* to schedule them across TSN queues creates complex, NP-hard inter-dependencies[6][7].
+   * **The RL Solution:** Studies focus on joint optimization frameworks where RL agents simultaneously learn optimal task offloading policies and deterministic traffic scheduling parameters to minimize deadline misses, packet jitter, and energy consumption[5][8].
+
+2. **Configuring IEEE 802.1 Standards via DRL:**
+   * Standard TSN mechanisms like the IEEE 802.1Qbv Time-Aware Shaper (TAS) rely heavily on static gate-control list configurations, which break down under dynamic traffic variations[1][4]. 
+   * Recent IEEE works (such as contributions presented at NOMS, ICC, and IEEE Transactions) utilize algorithms like Proximal Policy Optimization (PPO), Deep Deterministic Policy Gradient (DDPG), and Multi-Agent PPO (MAPPO) to adaptively manage queue-level scheduling, slot durations, and bandwidth allocation on-the-fly[9][8][4][10].
+
+3. **Decentralized and Scalable Multi-Agent Architectures:**
+   * Centralized controllers suffer from scalability issues and high signaling overhead in large-scale edge setups[1][7]. 
+   * Recent architectures model individual TSN queues, edge nodes, or connected vehicles as autonomous RL agents cooperating under MARL frameworks to achieve near-optimal distributed offloading and traffic isolation[1][8].
+
+### Representative IEEE & Related Scholarly Works
+
+* **Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning** (*IEEE Network Operations and Management Symposium - NOMS*): Explores adaptive DRL schedulers designed to dynamically adjust TAS configurations to shifting traffic patterns while respecting strict deadlines[4][10].
+* **Joint Scheduling, Computing, and Load Balancing for Time Sensitive Traffic in SDN-Enabled Space-Air-Ground Integrated Networks** (*IEEE Transactions / Journals*): Investigates federated reinforcement learning and joint resource strategies to manage time-sensitive flows across complex heterogeneous edge/cloud infrastructures[11].
+* **Industrial & Vehicular Edge Frameworks:** Extensive literature in *IEEE Transactions on Industrial Informatics*, *IEEE Internet of Things Journal*, and *IEEE Transactions on Mobile Computing* addresses mixed-criticality task offloading, queue mapping mechanisms, and determinacy-oriented scheduling against uncertainties or denial-of-service disruptions[5][12].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBlKfAASorP5gyF2Ldpo4nP1LTVl7Jmiue_PM6OhKqR8T3N_TGEuEsrXvBagsFTkvz1m64p9MPX7FY9YaoAs8YeOD1wmy2VCJDOvbf1wW1zoHqW1wlPNu0SQ==)
+[2] [ieee-ccnc.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnikYphaXXJhQZrGu9aOjZDKzLbuFeltaq3ZSprJvv8YnlAwtA-p2iGfnCma_w0HWjj5vCcTazQdGuYlu6Wz4tsNuvFwVPvW2Ka5VVB68KK66Gg9h7TIoBBB7a9GnXJMWmb_kqInYlxKlgUI0Q8l37SfrTpLb9ODtTnaSmnciSg_G7alS35GZc_sXG0ZnGZK0WCJXKtDbEmvmcED0F833enTJkw7LZZR7Z3rs3WT0=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ8g5NT9GjK1xhHQNnH2iTUZydQeYzW7kf1IABTJfYBUF9rpzKmx_MH8qfE4Q3giq-JmSZLSW4lBljjbqzgXF6wyGVd64q6IfHuDOcAYcz_kPMWshZIA==)
+[4] [sci-hub.box](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzxSmR8CDopJv6mT-YnUi9olp7ZPDabuxMA-uobw5My4WP4D-Y7Bcugw81VF2qcKNZTLWxx_TbQ9AiMPYEHqKbnFiW2Ay_li_eKHd22I3nsjA439P4HgkuW_uENsJ0asxFpZImM-gN-AC-XEpjdvzKrHd3)
+[5] [scilit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6HfVr1sDFUUL3VVJgsEHk7EJKlmnsfSK3A7uQKjNSmuwNcTaHNPVPzQQKpsMz1WJPAD2ATKiEWj_neJ_KiAnQy04vMlmj42chLojI8W6JE50nDOAA6cP2JZJz5SIS2s9_-osqprF1JUKPeyMb9zwER6Tyx8nV)
+[6] [scilit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6HfVr1sDFUUL3VVJgsEHk7EJKlmnsfSK3A7uQKjNSmuwNcTaHNPVPzQQKpsMz1WJPAD2ATKiEWj_neJ_KiAnQy04vMlmj42chLojI8W6JE50nDOAA6cP2JZJz5SIS2s9_-osqprF1JUKPeyMb9zwER6Tyx8nV)
+[7] [sciprofiles.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj1x47lmUexzIB2fU8AOLixtX06ysW_twwGTP6xQlriJ2ph6Yh2JDOBg7guLCvAkOuls9GeRlGkgWMqN_lVKlQNwOk6G1PVkf_gTz_OjM34Cbyq1U5a_sXlf_xJ8LVfFw9Z4EJu-GZSEOshCGMZqfVaVPVaQd3YlgbUrgfCesMQTiHvRT0W28GKLkHb4aZqOWaXGJIeRytnjIygZE=)
+[8] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-QCJzgqPe3YlsNl97y5jiCwd3n9-3iNGC7ZgOaMLNb2p2lMFQhhIsJIpi2eY3m8FP638EwoTsghQy9zmdOqlsP0jUOYl54bU0jNd2dkKGWa2n0SPOal5qBA==)
+[9] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5v6XXDO-edUHZOIBo-_k1M1mcpUNWzzedDKdeBo7FAAgcuDIos1XH-lDBMlCR0TH2sqJKA-YjYqsqB3RXF9I5LHltsh6jX6lG8YlUVYnsrg_zwHCKUu25vN4w9lgrGa5L8x4VRg8vZuEVtfyv_b5RR_A-d8M70EX_V_yRSE4z54pIMXu_qZ3OCeFg1ZSQolU6vU0tUrS0DGMIqFZIpysdYzPMmLa8BDEMfMmtOCIp_FFNrxg1zlF7ziqXT08TKrQk4A==)
+[10] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF0SZzMMLCwYoqbMwLoOE6B7SWl4OTZiPBPJofanBcuDFCIgpZJCIylHdryJG-eBsGvVVdng7Z_kgBOiLsUb63Z2svwK9qyi5ERfR2djQ8he1GHCVgBg==)
+[11] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIjJzqod8wYGn9zDgLw9-fm6D6c00Ga0Cdo_SXiyNo8Yr79xHisD9iJ8ooX0HDQc1eTn2Sv8t7StOp32FMewGdtLctyGyNVbiD7la1Io0rh5O8BS5ikgjiJ32dgO9nsdcbXob3RiY10IFGsz4__c5cppnlA-ikOKc08aA=)
+[12] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-g0a_fyxCq22G5l4HPAJRozLCbL8n8zA7bO4MhXpQPYDl2IAAw5WrMnCCtWL_MvUZnzbpZRkdE8KY2WuuZ3R5Ru5S9q8WzkUxtjUkYVOgisbHf0Pxdcu7Fuok_u5qLrxEQENh3IRflRScbiaAPffZ3nhzJGg_6WtKaahFerfPLrgV-Rw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

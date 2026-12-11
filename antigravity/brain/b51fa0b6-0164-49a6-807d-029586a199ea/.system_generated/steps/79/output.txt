@@ -1,0 +1,124 @@
+Command exited with code 0.
+
+Command output:
+                "(b) Single Object - All Angles (S2: sg, 20 Angles Mean ± 1 SD)",
+                has_korean,
+            ),
+        ),
+    ]
+
+    for ax_idx, (sub, panel_title) in enumerate(subsets):
+        ax = axes[ax_idx]
+        if sub.empty:
+            sub = plot_df
+
+        stats = (
+            sub.groupby(["algorithm", "distance_m"])["error_rate_pct"]
+            .agg(mean="mean", std="std", count="count")
+            .reset_index()
+        )
+        stats["std"] = stats["std"].fillna(0.0)
+
+        for i, alg in enumerate(alg_order):
+            alg_stat = stats[stats["algorithm"] == alg].sort_values("distance_m")
+            if alg_stat.empty:
+                continue
+
+            # Error bar가 너무 커서 그래프 가독성을 해치지 않도록 하한을 0 이상으로 클리핑
+            x_vals = alg_stat["distance_m"].values
+            y_vals = alg_stat["mean"].values
+            y_std = alg_stat["std"].values
+            lower_err = np.minimum(y_vals, y_std * 0.5)
+            upper_err = y_std * 0.5
+
+            is_track_c = "[Track C" in alg
+            ax.errorbar(
+                x_vals,
+                y_vals,
+                yerr=[lower_err, upper_err],
+                label=alg,
+                color=color_map[alg],
+                marker=markers[i % len(markers)],
+                markersize=7,
+                linewidth=2.4 if is_track_c else 2.0,
+                linestyle="-." if is_track_c else "-",
+                capsize=4,
+                capthick=1.2,
+                elinewidth=1.0,
+                alpha=0.92,
+            )
+
+        # Target Threshold (5.0%) 붉은색 점선 표시
+        ax.axhline(
+            5.0,
+            color="#D62728",
+            linestyle="--",
+            linewidth=2.0,
+            zorder=5,
+            label="Target Threshold (5.0%)",
+        )
+        ax.axhspan(0, 5.0, color="#2CA02C", alpha=0.08, zorder=1)
+
+        ax.set_title(panel_title, fontsize=12.5, pad=12)
+        ax.set_xlabel(
+            txt("촬영 거리 / Shooting Distance (m)", "Shooting Distance (m)", has_korean),
+            fontsize=11,
+        )
+        ax.set_ylabel(
+            txt("물체 크기 추정 오차율 / Length MAPE (%)", "Length Error Rate (MAPE, %)", has_korean),
+            fontsize=11,
+        )
+        ax.set_xticks(DISTANCE_ORDER)
+        ax.set_xticklabels([f"{d:.1f}m" for d in DISTANCE_ORDER])
+        ax.set_ylim(bottom=0)
+
+        # Y=5% 텍스트 주석
+        ax.text(
+            DISTANCE_ORDER[0] + 0.03,
+            5.8,
+            "Target Threshold (5.0%)",
+            color="#D62728",
+            fontweight="bold",
+            fontsize=9.5,
+        )
+
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(
+        handles,
+        labels,
+        loc="lower center",
+        bbox_to_anchor=(0.5, -0.02),
+        ncol=min(4, len(labels)),
+        frameon=True,
+        fontsize=9.5,
+        title=txt(
+            "알고리즘 (기본 Track A: 실측 K + Depth 역투영, 오차막대: ±0.5 SD)",
+            "Algorithm (Default Track A: Calibrated K + Depth, Error Bar: ±0.5 SD)",
+            has_korean,
+        ),
+    )
+
+    fig.suptitle(
+        txt(
+            "거리별 단안 깊이 추정 알고리즘 물체 크기 오차율 추이 (1.5m ~ 3.0m)",
+            "Object Length Estimation Error Rate Trend Across Shooting Distances (1.5m - 3.0m)",
+            has_korean,
+        ),
+        fontsize=14.5,
+        fontweight="bold",
+        y=0.98,
+    )
+    plt.tight_layout(rect=[0, 0.12, 1, 0.94])
+    fig.savefig(save_path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    return save_path
+
+
+def plot_fig2_z_depth_vs_length_error_scatter(
+    df: pd.DataFrame,
+    output_dir: str,
+    has_korean: bool = True,
+) -> str:
+    """2) fig2_z_depth_vs_length_error_scatter.png: 절대 깊이 Z 오차 vs 물체 길이 오차 상관관계 산점도
+    - X축: 추정 깊이(Z) 오차율 (|mean_z_m - distance_m| / distance_m * 100, %)
+    - Y축: 물체 길이 오차율 (error_rate_pct, %)

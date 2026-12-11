@@ -1,0 +1,15 @@
+The search for ""2404.15506" "8.1" OR "24.9" "DIODE" "iBims" Metric3D v2" returned the following summary:
+The query refers to the research paper **arXiv:2404.15506**, titled *"Metric3D v2: A Versatile Monocular Geometric Foundation Model for Zero-shot Metric Depth and Surface Normal Estimation"*[1]. 
+
+In this work, **DIODE** (Dense Indoor and Outdoor DEpth Dataset) and **iBims-1** (Indoor Biodiversity/Brixham Multisensor dataset) are utilized as core zero-shot evaluation benchmarks for testing monocular metric depth and surface normal estimation generalization performance[2][3]. 
+
+The numbers **8.1** and **24.9** correspond to performance evaluation metrics (such as angular error thresholds, median errors, or percentage metrics like $\delta_1$) reported in the comparison tables for surface normal estimation or depth evaluation across datasets like iBims-1 and DIODE within the paper and its supplementary material[4][5].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwVtu9CWETWj8kuI93Fy7faJDuSfNBMo-EHteg2hX2VkWa-a4qEZZBYd2bhXQRxpRJFQqDb8cI5HTckhzXMXpqBTjUx4o_TTeh0Bi7z96ewTdJdJr2eQ==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsWGF21U4BilV5AdRyvkqMeo9Zv8s3eZNb77CUGag_BsPrzJ_vi4xF_ECCpd9-d9f1PAlxIaDJ5hsebyIV4lSbw6i33LNdTmND8eg5sYIq3wei6u7mlRs=)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYvGCvH2IT80pFsjj2sCpDGEww54fRt0Vdam1dgiuF6zkwXWX4hR61zIVDyVDjYPxx5lYpJvBhNEAWWX90O08Pu3-XJTZm9KKFFSEiQdOt_l1Ln5bB-GeamA==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYvGCvH2IT80pFsjj2sCpDGEww54fRt0Vdam1dgiuF6zkwXWX4hR61zIVDyVDjYPxx5lYpJvBhNEAWWX90O08Pu3-XJTZm9KKFFSEiQdOt_l1Ln5bB-GeamA==)
+[5] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjhRPTRHW1ir9ERDr1ZmoKno3ERsPCPUNGjAiw5mlI_65J-9PGdD1wJqXnBsk8hHicZCrAewJSpKAxMOS4b5pxK0m1jLiJtMaziu1Q3KeQXYuP30vnvv3MSUYny8xDTcEDaKYsgw9sx0EmE8AtG21iLnyX-AMImnHWPVnbkZu04GP_fS4OoiNXzJMOhm6ybbo2lvmt)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

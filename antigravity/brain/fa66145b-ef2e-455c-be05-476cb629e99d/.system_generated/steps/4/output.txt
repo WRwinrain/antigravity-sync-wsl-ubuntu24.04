@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+-rw-r--r-- 1 winrain winrain  11415 12월  3 18:03  README.md
+-rw-r--r-- 1 winrain winrain  34145 12월  3 18:53  module_guide_algorithm.md
+-rw-r--r-- 1 winrain winrain  26605 12월  3 18:53  module_guide_sensor.md
+-rw-r--r-- 1 winrain winrain    877 11월 25 17:04  note.md
+-rw-r--r-- 1 winrain winrain  14661 12월  3 18:53  version.md
+-rw-r--r-- 1 winrain winrain 665216 12월 11 21:49 '순천향대학교 연구 개발에 대한 문의사항 답변서_v14.docx'
+-rw-rw-rw- 1 winrain winrain 667247 12월 11 22:00 '순천향대학교 연구 개발에 대한 문의사항 답변서_v15.docx'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'docx'

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+v14 tables=67, empty_rows=0
+  word/media/chart_1.png: (3120, 1860), dpi=(299.9994, 299.9994)
+  word/media/chart_2.png: (2931, 1191), dpi=(299.9994, 299.9994)

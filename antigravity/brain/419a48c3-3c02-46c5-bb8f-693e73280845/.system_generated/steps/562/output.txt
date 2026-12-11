@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 17, in <module>
+  File "/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py", line 10, in <module>
+    from services.image_service import load_raw_backup, save_raw_backup
+  File "/home/winrain/projects/MonoDistVision/dataset_manager/services/image_service.py", line 11, in <module>
+    def save_raw_backup(bgr_img: np.ndarray, backup_path: str) -> None:
+                                 ^^^^^^^^^^
+AttributeError: module 'numpy' has no attribute 'ndarray'

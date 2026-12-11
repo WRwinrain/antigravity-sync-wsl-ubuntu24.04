@@ -1,0 +1,5 @@
+Command exited with code 1.
+
+Command output:
+cp: '/mnt/c/Windows/Fonts/malgun.ttf' 상태 정보 확인 불가: 그런 파일이나 디렉터리가 없습니다
+cp: '/mnt/c/Windows/Fonts/malgunbd.ttf' 상태 정보 확인 불가: 그런 파일이나 디렉터리가 없습니다

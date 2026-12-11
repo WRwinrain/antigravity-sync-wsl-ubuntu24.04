@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftoppm
+/usr/bin/python3
+lxml ok

@@ -1,0 +1,22 @@
+Created At: 2026-12-08T14:02:44+09:00
+Completed At: 2026-12-08T14:02:55+09:00
+The search for ""Deep Reinforcement Learning" "Partial Offloading" "Mobile Edge Computing" "IEEE Transactions" 2021 2022 2023 2024 DOI" returned the following summary:
+Here are prominent research papers published in **IEEE Transactions** journals between 2021 and 2024 focusing on **Deep Reinforcement Learning (DRL)**, **Partial Offloading**, and **Mobile Edge Computing (MEC)**:
+
+### 1. On Jointly Optimizing Partial Offloading and SFC Mapping: A Cooperative Dual-Agent Deep Reinforcement Learning Approach
+* **Journal:** *IEEE Transactions on Parallel and Distributed Systems*, vol. 34, no. 8, pp. 2479–2497, August 2023[1][2].
+* **Authors:** Xinhan Wang, Huanlai Xing, Fuhong Song, Shouxi Luo, Penglin Dai, and Bowen Zhao[2].
+* **DOI:** [10.1109/TPDS.2023.3287633](https://doi.org/10.1109/TPDS.2023.3287633)[2]
+
+### 2. Online Learning for Distributed Computation Offloading in Wireless Powered Mobile Edge Computing Networks
+* **Journal:** *IEEE Transactions on Parallel and Distributed Systems*, vol. 33, no. 8, pp. 1841–1855, August 2022[3].
+* **Authors:** Xiaojie Wang, Zhaolong Ning, Lei Guo, Song Guo, Xinbo Gao, and Guoyin Wang[4].
+* **DOI:** [10.1109/TPDS.2021.3129618](https://doi.org/10.1109/TPDS.2021.3129618)[3]
+
+Sources:
+[1] [manchester.ac.uk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxUNfxRzcoqg7uJ3fJ6IxVah0u457TnSAeUeb2JmjDOi_huyuN4Jy1C9ojNCEzGviYOoNVjb8uw4s5fGRJCTroj1wDeBLS4Z5bUyJd7uOm2hvmaV_1Sjw2sPpF36fu5cGGut5jpNaC60kE-yhaKKeOTNHPZFcTYJXj58ew)
+[2] [orcid.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHclxLHbLAOI145AG2uO33HlnhrPVK3vaI2jKblxEBSWzzNZLu4UEVPOnu2s7MPS85xmPemS1ppBleVY7Vhl4W4hNQtFQYyFJdGnysKrxAM17MDChuUmbaKHQg=)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEflcAVNQbykVQAb26BEewend8cjWoEL7BtVpRYHzlhheHjclWAQk0gl8vEyq2XL7x1Y90nj6PPx796-Ei-u4NG0wARixMLTe23jnLsSlMIwfhERhMLXXHgOV8rrzJ1HCO0I1S25GSgRySAfTPD1lsw2gy0bjWpgLmfKRGKGkykAK3jmelNNt6uzXZP-5jx1io0eoXHwe5WyuiGhk3h-ywCSDQHQQWQWBzuh9u_L3Tyt-Ul3VTM1WoF8E8KKCvCl6jP5yc8dtwO_e9vAq4Q2yobMjA=)
+[4] [orcid.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLRO5uAjtSpTMeX451Kxa-pII660dbARDbg8DnNArRHc__1NTBwcvKm8zxSWp_RdtTGajtHnt1r1NTtAr35RrySY0glqsZlnujvCzGZzLGPKX0AciS7i_c4g4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

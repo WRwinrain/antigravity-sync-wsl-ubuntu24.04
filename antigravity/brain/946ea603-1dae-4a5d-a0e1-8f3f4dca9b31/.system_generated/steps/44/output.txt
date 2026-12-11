@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Type 1 u distribution: {0.0: 3600}
+Type 2 u distribution: {0.5: 46, 1.0: 2728, 0.75: 6826}
+Type 3 u distribution: {0.0: 4800}

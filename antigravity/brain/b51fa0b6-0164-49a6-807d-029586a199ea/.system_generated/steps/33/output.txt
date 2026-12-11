@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 16
+    print(f"{sc}: sc_json={has_sc_json}, imgs={len(jsons)}, m_cnt_sample={m_cnt}, fx={k.get(\"fx\")}, eff_fx={eff_k.get(\"fx\")}")
+                                                                                             ^
+SyntaxError: unexpected character after line continuation character

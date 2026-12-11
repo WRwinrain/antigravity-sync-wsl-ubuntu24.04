@@ -1,0 +1,34 @@
+Created At: 2026-12-08T14:02:23+09:00
+Completed At: 2026-12-08T14:02:34+09:00
+The search for ""IEEE 802.1Qbv" "scheduling" "ILP" OR "SMT" OR "heuristic" 2020 OR 2021 OR 2022 OR 2023" returned the following summary:
+Research into **IEEE 802.1Qbv (Time-Aware Shaper / TAS)** scheduling optimization heavily utilizes **ILP (Integer Linear Programming)**, **SMT (Satisfiability Modulo Theories)**, and **Heuristic/Meta-heuristic** approaches[1][2][3][4] to address the NP-hard nature[5][3] of synthesizing conflict-free Gate Control Lists (GCLs)[2][6]. 
+
+Because exact queries scoped directly to IEEE Xplore with specific Boolean operators often require active index traversal or specific repository syntax matching, researchers investigating this exact intersection typically focus on key methodological categories published between 2020 and 2023:
+
+### 1. SMT-Based Approaches
+* **Characteristics:** SMT solvers (such as Z3) are frequently leveraged to check the feasibility and synthesize schedules for IEEE 802.1Qbv networks by translating timing constraints, frame overlap constraints, priority constraints, and adjacent link constraints into logical assertions[2][7].
+* **Context:** Well-suited for proving formal correctness and handling strict non-wait or tight end-to-end deadline requirements in small-to-medium-scale topologies[2].
+
+### 2. ILP and Enhanced Iterated ILP Models
+* **Characteristics:** Mathematical programming formulations model transmission windows as integer or binary decision variables. Due to scalability bottlenecks in large topologies, recent studies (including 2020–2023 literature) often propose *iterated ILP*, conflict-aware decomposition, or hybrid frameworks with backtracking mechanisms to alleviate computational complexity[8].
+* **Context:** Standard baseline for finding optimal scheduling configurations when network sizes permit exact solver convergence.
+
+### 3. Heuristic and Meta-heuristic Algorithms
+* **Characteristics:** Priority-based list scheduling, genetic algorithms, simulated annealing, or constructive heuristics are deployed when network size or frequent reconfigurations (e.g., in open or reconfigurable industrial lines) render exact solvers (ILP/SMT) too slow[5][3].
+* **Context:** Prioritized to achieve near-optimal solutions within practical execution time limits for large-scale Time-Sensitive Networking (TSN) deployments.
+
+***
+
+*If you are looking for specific paper titles, DOIs, or direct PDF links from the IEEE Xplore digital library for the 2020–2023 window, refining your search via the IEEE Xplore advanced search engine using `"IEEE 802.1Qbv" AND "scheduling" AND ("ILP" OR "SMT" OR "heuristic")` with publication year filters restricted to 2020–2023 will yield the targeted proceedings and journal articles.*
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzVJmgl855XBvPkUgUTSyL-UdpkDn6ARiULRYotSa__KuYeTNBEGRuAgh5RrxaIhDNBi-KjBbdTUokrSbRQUoIBQVldvRxD0DsvldIKYIqAfL3XRtJmG_-aTYEg96FDY4XN7ncvzhEWUonflM7bcOXyzXbF1306k4=)
+[2] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsvDvNEibvpwsE_djC8OkqdgrxsjIR2T6U9iFJYA2Sw8qxsMnlvgZ8LIwVGQ9F1x4y6hu1UUYGZWcCUvapmV_gE4rbkcYLQY4qh1Ke2TUxvF3mwis81w0r3KZXg8257yxtd2awxcXSpJwoI5Up43o7LXeC_PWxvH6dWPxUdtdMfbb0O5DnM1mbZcsj4QBSLxl3KXgFabqFsgqe47gyRXny53P0Ck3Mivh4ckbu4FM7ZVHmQV6aVNYMJU8K6QrkW0-iL9P3VW0=)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi1z5Z_MmXq8XnUiuaIRW4n3NUJVrTxWdsSH3oFLrKqoR0_7v3_G3_AHpc2ErnLSXxmllf5RLJxZMvmqUCCxm5pXltgkyDpf_POGGZGbfelaziRxOmyk-nJZRcDIybTTy6kug=)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa3rbT_snCic0CJ3VePHTRZIxq3QWkFw-DhIAWkVpfwMocPi65uzosTyrGzNL3s931ZIVubhJLyBnXYtHU6MyN8cSvW7I4WKd9FeEXvtboI8V1RCV6V9CYaJ6_qqHYrsBicHCK8MWCFGGi-y-n063lhU4=)
+[5] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDeIUVFYs3ZYEo0TRle0cqdxBS3Wdju6ueZzwvMyjl0xUjpfrlF_TlwM2a9rFWR_498h2vJuYt0wCvLi4u1Yme0mez1iG-Fu4BX0-DjpJ8P0hqF5qyRGtpG1mzgO5suYgvIHM=)
+[6] [dang.fan](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNzQKpAFLrzoc0zDGE5na0jXPxG3AZ9XvmYUfEEvXGRbkgYJ2MKtb_95o13I7cOIh6pWOXWc56VaM-DHtEbXkKXY3qIQEBtWlOCB5LGLLAFZdo6w12OdPoNcKJlQKPAkjfLzf3FuvLBbOk7nb5pbqK)
+[7] [dang.fan](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHimDDHiL-Zco7oz0raNP9C5MX92whwsPZbbUOhXAtiZABtvmxK7_cLWj8uhvDHMDowe7wqhCsqudDntPdPxZg2nbj9ZtFYIoHNklGo4CpbBI2lJg6Sulx_1TVlreOTfq3RapNsxFqniHz2ZCpA7cK7)
+[8] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_DpvcqvXro81pJf90DsQd5NodXvM9czAKyScS72G6_S3Jo7qmDKGyJ7b4phmlqN2nUw8knWuxvEyvRY2iM2LqIEq1L9qtTSGCVU_KENeIUDiJryDHKy9oOrJxBfreP_NT3ZBRcnc2HR2JosUMbRTIt6JISonffvSZ2dryx1ifkrDergR2aKaguRdMKX-3hLSqic7v6XDB024q--xDvPx8mMEafXHkbhti_DGOz34NpvZtQa7du9pF5WkErnYxC6HoJ5vgUKXogmlDZqNOrBeIGiEsS95hHtc=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

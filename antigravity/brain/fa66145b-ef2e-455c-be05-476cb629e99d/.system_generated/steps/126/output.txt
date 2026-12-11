@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+﻿distance_m,거리 구간 (Range),"UniDepthV2_Single(sg, %)","UniDepthV2_Multi(mt, %)","Metric3D_V2_Single(sg, %)","Metric3D_V2_Multi(mt, %)","ZeoDepth_Single(sg, %)","ZeoDepth_Multi(mt, %)","DepthAnything_Single(sg, %)","DepthAnything_Multi(mt, %)","NDDepth_Single(sg, %)","NDDepth_Multi(mt, %)","PatchRefinerV2_Single(sg, %)","PatchRefinerV2_Multi(mt, %)","MetaDepth_Single(sg, %)","MetaDepth_Multi(mt, %)"
+1.0m,Very Short Range (0.3~1.0m),75.5,74.09,33.57,50.4,148.36,199.67,49.34,56.19,107.65,175.54,894.33,1025.94,121.25,110.79
+1.5m,Short Range (1.5~3.0m),27.09,45.64,21.75,19.75,34.5,50.06,37.98,44.04,28.57,46.34,513.76,584.58,82.91,78.93
+2.0m,Short Range (1.5~3.0m),26.5,34.98,42.03,36.28,13.8,16.85,35.95,30.81,15.72,17.61,325.9,349.88,52.81,55.45
+2.5m,Short Range (1.5~3.0m),20.84,21.37,48.16,50.93,17.96,23.52,32.57,24.64,20.38,24.28,285.38,232.77,32.85,25.69
+3.0m,Short Range (1.5~3.0m),23.95,22.82,59.3,58.33,22.94,23.22,28.72,23.94,26.68,26.58,195.8,197.99,20.99,22.85
+=== chart6 ===
+﻿algorithm,backbone_model,거리 구간 (Range),"Track A (실측K+Depth, %)","Track B (추정K+Depth, %)","Track C (실측K+3D Pts, %)","Track D (추정K+3D Pts, %)","3D Pts 개선효과 (Track A - Track C, %p)"
+DepthAnythingV3,da3nested-giant-large,Overall (0.3~3.0m),41.32,63.88,,,
+DepthAnythingV3,da3nested-giant-large,Short Range (1.5~3.0m),31.39,37.94,,,
+DepthAnythingV3,da3nested-giant-large,Very Short Range (0.3~1.0m),64.32,123.94,,,
+UniDepthV2,unidepth-v2-vitb14,Overall (0.3~3.0m),141.06,116.06,83.83,117.5,57.22
+UniDepthV2,unidepth-v2-vitb14,Short Range (1.5~3.0m),73.61,52.58,34.32,53.65,39.3
+UniDepthV2,unidepth-v2-vitb14,Very Short Range (0.3~1.0m),297.26,263.08,198.51,265.37,98.75
+UniDepthV2,unidepth-v2-vitl14,Overall (0.3~3.0m),130.68,104.78,67.23,106.18,63.45
+UniDepthV2,unidepth-v2-vitl14,Short Range (1.5~3.0m),80.44,55.61,29.45,56.78,51.0
+UniDepthV2,unidepth-v2-vitl14,Very Short Range (0.3~1.0m),247.03,218.65,154.74,220.62,92.28
+UniDepthV2,unidepth-v2-vits14,Overall (0.3~3.0m),174.93,153.84,113.91,155.48,61.02
+UniDepthV2,unidepth-v2-vits14,Short Range (1.5~3.0m),99.52,79.89,55.75,81.05,43.77
+UniDepthV2,unidepth-v2-vits14,Very Short Range (0.3~1.0m),349.58,325.13,248.61,327.89,100.97
+=== sensor spec ===
+118:│   ├── tof_1d.py               # 1D 단일 빔 ToF 핸들러 (VL53L1X)
+119:│   └── tof_zone.py             # 다중 존 ToF 핸들러 (VL53L5CX 8×8 등 일반 NxM 그리드)
+336:| `none` | `NoOpCalibrator` | `metric` | 0 | 미보정 베이스라인 (센서 적합 오차만 참고 계산) |
+346:- `compute_fit_metrics(pred_m, sensor_m) -> (rmse, mae, abs_rel)`: 보정 후 센서 관측점에서의 적합 오차 산출.

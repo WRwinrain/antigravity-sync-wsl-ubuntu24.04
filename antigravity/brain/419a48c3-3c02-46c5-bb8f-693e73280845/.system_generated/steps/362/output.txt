@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+T1_sample 001. sample intrinsics: {'fx': 3094, 'fy': 3094, 'cx': 2142, 'cy': 2856, 'K_matrix': [[3094, 0, 2142], [0, 3094, 2856], [0, 0, 1]]}
+T2_sample 001. Image_20261028152238773 intrinsics: {'fx': 3583.57, 'fy': 3584.98, 'cx': 1205.8, 'cy': 1038.13, 'K_matrix': [[3583.57, 0, 1205.8], [0, 3584.98, 1038.13], [0, 0, 1]]}

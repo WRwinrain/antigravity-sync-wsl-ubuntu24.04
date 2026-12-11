@@ -1,0 +1,20 @@
+The search for "site:arxiv.org/html/2502.20110 "UniDepthV2-Large"" returned the following summary:
+The paper **"UniDepthV2: Universal Monocular Metric Depth Estimation Made Simpler"** (arXiv:2502.20110) introduces **UniDepthV2-Large** as one of its core model variants[1][2]. 
+
+### Key Details About UniDepthV2-Large:
+* **Backbone:** It utilizes a Large Vision Transformer (ViT-L, specifically `unidepth-v2-vitl14`) as its backbone encoder[3][2].
+* **Role in the Paper:** UniDepthV2-Large serves as the highest-capacity variant among the proposed models (alongside Small and Base variants) designed for universal monocular metric depth estimation and 3D scene reconstruction[1][2].
+* **Performance Upgrades over V1:** Compared to the original UniDepth model, UniDepthV2-Large yields significant zero-shot improvements. For instance, on the SUNRGBD dataset, UniDepthV2-Large achieves a $\delta_1$ score of **96.4** (compared to 94.3 for the original UniDepth)[4].
+* **Architectural Enhancements in V2:** 
+  * A revised multi-resolution decoder featuring convolutional layers[4].
+  * A sine camera encoding replacing the spherical-harmonic encoding from the predecessor[4].
+  * Support for variable image shapes and resolutions during training[4].
+  * Addition of an edge-guided loss and an uncertainty-level output[1].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGGnUUTi_Hth_nrhePpIecq7_RSwPnDRgBbAxw4vvpgWWJJk71ErCe_y4wpcthJExraaNeR3BGpcrH95SLXP5NtXmicXFNXvM93ltFoz2_GaXHXdyC)
+[2] [openbayes.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJRoYBGUow0F0x2R2YrNG39Z6AL_6L-Eh0OhIASkPl9tzGFh44mawcljxOVWGcFZPYG3bFDsAxxNRifwEct_u_VlPppQrWi3syo4HVVbBaxpHfXLXdjgyT1qgJ8sbKNofhuQ==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo5s1CtT4kvmkTeXpo8Ic4mKXY4onU8YLm8c4296-vcpWLjGdVa-jvDjjibfbRF-vi0SPDz_5KoYLl8MRlF_jsHka-wiqeZasBs7KknpJt2lYVW3HHDVrA-y78EtSeTJ0=)
+[4] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCSYaNYUFaR4Q8YHzdfI5j0vO3FVpHHTsvO3uVZYhQi_Bx4PtM5aeXirH1QyD2qsps8IcRNmeaUrTVKmr-ya3OBZPk4dWUcwz_QxNTymK6q3nSzhA-wrdSFPDkwQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

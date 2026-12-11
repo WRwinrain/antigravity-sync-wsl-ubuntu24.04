@@ -1,0 +1,16 @@
+Created At: 2026-11-26T08:04:05+09:00
+Completed At: 2026-11-26T08:04:05+09:00
+Command exited with code 0.
+
+Command output:
+125:        t_s = it.get("inference_time_s")
+182:        "mean_inference_time_s": mean_inf_s,
+183:        "mean_inference_time_ms": mean_inf_s * 1000.0 if mean_inf_s is not None else None,
+184:        "min_inference_time_s": float(np.min(inf_times)) if inf_times else None,
+185:        "max_inference_time_s": float(np.max(inf_times)) if inf_times else None,
+186:        "total_inference_time_s": float(np.sum(inf_times)) if inf_times else None,
+352:        inf_time_s = getattr(output, "inference_time_s", None)
+366:            "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+367:            "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+427:        mean_inf_s = run.get("mean_inference_time_s")
+727:                    "mean_inference_time_s": tot_stats.get("mean_inference_time_s") if tot_stats else None,

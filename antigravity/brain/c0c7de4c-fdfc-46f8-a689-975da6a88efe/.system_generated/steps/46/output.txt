@@ -1,0 +1,36 @@
+Created At: 2026-12-07T13:22:27+09:00
+Completed At: 2026-12-07T13:22:28+09:00
+Command exited with code 0.
+
+Command output:
+합계 128
+drwxr-xr-x 12 winrain winrain  4096 12월  1 14:07 .
+dr-xr-xr-x  3 winrain winrain    60 12월  7 13:22 ..
+drwxr-xr-x  8 winrain winrain  4096 12월  1 14:18 .git
+-rw-r--r--  1 winrain winrain   319 12월  1 14:15 .gitignore
+drwxr-xr-x  6 winrain winrain  4096 11월  2 14:17 .venv
+drwxr-xr-x  2 winrain winrain  4096 12월  1 11:24 .vscode
+-rw-r--r--  1 winrain winrain 12414 12월  1 14:07 README.md
+drwxrwxrwx  2 winrain winrain  4096 11월 23 16:33 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 agents
+drwxrwxrwx  8 winrain winrain  4096 11월 23 14:47 backup
+-rw-r--r--  1 winrain winrain 34505 11월 23 14:12 compare_scenarios.py
+-rw-r--r--  1 winrain winrain  8941 11월 23 16:33 config.py
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 envs
+-rw-r--r--  1 winrain winrain  6054 11월 23 14:32 main.py
+-rw-r--r--  1 winrain winrain    33 11월  2 14:02 requirements.txt
+drwxrwxrwx  3 winrain winrain  4096 11월 23 15:31 result_scenarios
+drwxr-xr-x  9 winrain winrain  4096 11월 23 16:33 results
+-rwxr-xr-x  1 winrain winrain   213 11월 23 15:03 run.sh
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 utils
+/usr/bin/python
+/usr/bin/python3
+/home/winrain/.antigravity-server
+/home/winrain/.cache
+/home/winrain/.config
+/home/winrain/.dotnet
+/home/winrain/.gemini
+/home/winrain/.gitconfig
+/home/winrain/.local
+/home/winrain/.ssh
+/home/winrain/projects

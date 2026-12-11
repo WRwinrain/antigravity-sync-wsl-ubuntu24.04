@@ -1,0 +1,6 @@
+Created At: 2026-12-03T18:53:38+09:00
+Completed At: 2026-12-03T18:53:39+09:00
+Command exited with code 0.
+
+Command output:
+module_guide_algorithm.md:102:│       ├── {시나리오명}.json    # 시나리오 메타데이터 (calibration_info, undistort_info, sensor_config)

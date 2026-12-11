@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+275: <span id="z_est_badge_${idx}" class="${zEstStr ? '' : 'hidden '}text-[10px] font-mono bg-emerald-950/80 text-emerald-300 border border-emerald-800 px-1.5 py-0.2 rounded" title="핀홀 모델 역산 추정 촬영 거리 (Z ≈ f·L / Δpx)">${zEstStr ? `📏 ${zEstStr}` : ''}</span>

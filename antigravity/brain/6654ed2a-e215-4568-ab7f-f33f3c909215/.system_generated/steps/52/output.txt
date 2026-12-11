@@ -1,0 +1,53 @@
+Created At: 2026-11-25T10:43:06+09:00
+Completed At: 2026-11-25T10:43:07+09:00
+Command exited with code 0.
+
+Command output:
+7:from .base import AlgorithmOutput, BaseEstimator, clear_vram_cache, select_device
+120:    img_model_vram_map: Dict[str, float] = {}
+121:    img_alloc_vram_map: Dict[str, float] = {}
+122:    img_res_vram_map: Dict[str, float] = {}
+135:        m_vram = it.get("model_vram_mb")
+137:            m_vram is not None
+138:            and isinstance(m_vram, (int, float))
+139:            and np.isfinite(m_vram)
+140:            and img_name not in img_model_vram_map
+142:            img_model_vram_map[img_name] = float(m_vram)
+144:        a_vram = it.get("peak_vram_allocated_mb")
+146:            a_vram is not None
+147:            and isinstance(a_vram, (int, float))
+148:            and np.isfinite(a_vram)
+149:            and img_name not in img_alloc_vram_map
+151:            img_alloc_vram_map[img_name] = float(a_vram)
+153:        r_vram = it.get("peak_vram_reserved_mb")
+155:            r_vram is not None
+156:            and isinstance(r_vram, (int, float))
+157:            and np.isfinite(r_vram)
+158:            and img_name not in img_res_vram_map
+160:            img_res_vram_map[img_name] = float(r_vram)
+164:    model_vrams = list(img_model_vram_map.values())
+165:    alloc_vrams = list(img_alloc_vram_map.values())
+166:    res_vrams = list(img_res_vram_map.values())
+188:        "mean_model_vram_mb": float(np.mean(model_vrams)) if model_vrams else None,
+189:        "mean_peak_vram_allocated_mb": float(np.mean(alloc_vrams)) if alloc_vrams else None,
+190:        "max_peak_vram_allocated_mb": float(np.max(alloc_vrams)) if alloc_vrams else None,
+191:        "mean_peak_vram_reserved_mb": float(np.mean(res_vrams)) if res_vrams else None,
+192:        "max_peak_vram_reserved_mb": float(np.max(res_vrams)) if res_vrams else None,
+353:        model_vram_mb = getattr(output, "model_vram_mb", None)
+354:        peak_alloc_mb = getattr(output, "peak_vram_allocated_mb", None)
+355:        peak_res_mb = getattr(output, "peak_vram_reserved_mb", None)
+368:            "model_vram_mb": round(float(model_vram_mb), 2) if model_vram_mb is not None else None,
+369:            "peak_vram_allocated_mb": round(float(peak_alloc_mb), 2) if peak_alloc_mb is not None else None,
+370:            "peak_vram_reserved_mb": round(float(peak_res_mb), 2) if peak_res_mb is not None else None,
+429:        max_alloc_mb = run.get("max_peak_vram_allocated_mb")
+430:        max_res_mb = run.get("max_peak_vram_reserved_mb")
+443:        vram_str = (
+454:            f" (이미지 스킵={ len(skipped_imgs) }건) | {err_str}{time_str}{vram_str}"
+558:                clear_vram_cache()
+569:                    clear_vram_cache()
+578:                    clear_vram_cache()
+655:                        clear_vram_cache()
+689:                        clear_vram_cache()
+729:                    "max_peak_vram_allocated_mb": tot_stats.get("max_peak_vram_allocated_mb") if tot_stats else None,
+730:                    "max_peak_vram_reserved_mb": tot_stats.get("max_peak_vram_reserved_mb") if tot_stats else None,
+750:        clear_vram_cache()

@@ -1,0 +1,13 @@
+The search for ""UniDepthV2" "0.0468" OR "4.68" OR "0.047" OR "4.70" OR "6.8" OR "7.8" OR "22.1" "TUM" "iBims"" returned the following summary:
+The numbers provided in your query correspond to standard evaluation metrics (such as Absolute Relative Error, or **AbsRel**) reported in zero-shot evaluations for the **UniDepthV2** model on benchmark datasets like **iBims-1** and **TUM-RGBD**[1][2]. 
+
+UniDepthV2 (*"Universal Monocular Metric Depth Estimation Made Simpler"*)[1] is a computer vision framework designed to predict metric depth and dense camera representations from a single uncalibrated image without requiring test-time domain fine-tuning[3][4]. In its zero-shot benchmark evaluations across diverse indoor, outdoor, and challenging datasets (including iBims-1 and TUM-RGBD)[2], specific variants (such as different backbone sizes like ViT-Small, ViT-Base, or ViT-Large) achieve high accuracy metrics, reflected by low error values (like AbsRel values around 0.04–0.07 depending on the dataset and configuration) and high threshold accuracies ($\delta_1$)[2][5].
+
+Sources:
+[1] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4DGHsYuwa-x5lMsHs8QKJn_wcWzUEUckCSjUd7TDqyCkMAXQJ-lJ5efKfka-B-7pJQT1l9Jj3VODBFqjg90aId0nUAVMs5sLxT20dG9ceQ-3x-BoCGQw_eMFZg-k=)
+[2] [hyper.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjI2GE8BGkbgIa8S_BJPT8G9trkMc3G47gqtmQcrd7FPRDhi26wFeMWCKhQmfovfnZoHmV4bx79xlnq8LUdhwrRcBo4EIsf2jIvezM15IQJymi59jkelIaHA4F)
+[3] [nih.gov](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY9JaiB5eSDFAVbIXbjFk3SCknzA6QdZEkOgTkV0ruopQ5xlQkrWmdwgxdUdr68exJXp-Agmj67cNOPxiTjETzvPok_1uUCnI4uLpJ2rszD6lAGM5MQTFDo6C1q8vsVw==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7WZAo9YBYNYdKEr1bzG5yEgM3onrXXH2c8FbK7kB2-g59YQbEBTfdAcrnCwOTE6fUlz5Kxgj-keSnjMORXIITZThdiIW-jOoa5C9RZ9H0k9q4mpYHKVJ4Gw==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoZQBxMCnkhOhbiJ9HB1LdqJUSBwsnMTkS5UYQaMePPK09CL8tnEVRTH7ZhuqGlobYJr6NDpxv_sPZTxANzZ5USVm8y53fLpHm2VuR1Iyb9kgE7znSyhFMlTP_NSjllI5H)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

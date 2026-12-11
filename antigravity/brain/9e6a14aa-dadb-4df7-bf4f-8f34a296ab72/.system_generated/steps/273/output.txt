@@ -1,0 +1,20 @@
+The search for "site:arxiv.org/html/2406.09414 "NYU-D" "ETH3D" "DIODE" "0.056" OR "0.073" OR "0.131" OR "0.066"" returned the following summary:
+In the paper **"Depth Anything V2"** (arXiv:2406.09414)[1], Table 2 presents the zero-shot relative depth estimation results across various benchmarks (including KITTI, NYU-D, Sintel, ETH3D, and DIODE) using different model variants (`ViT-S`, `ViT-B`, `ViT-L`, and `ViT-G`)[2]. 
+
+The specific numbers you referenced—**0.131** and **0.066**—correspond to the evaluation metrics (specifically **AbsRel**, lower is better) on the **ETH3D** and **DIODE** datasets for the **ViT-L** model variant[2]:
+
+* **ETH3D (AbsRel):** `0.131`[2]
+* **DIODE (AbsRel):** `0.066`[2]
+
+For context, the complete row for **Depth Anything V2 (ViT-L)** in Table 2 is as follows:
+* **KITTI:** AbsRel: `0.074`, $\delta_1$: `0.946`[2]
+* **NYU-D:** AbsRel: `0.045`, $\delta_1$: `0.979`[2]
+* **Sintel:** AbsRel: `0.487`, $\delta_1$: `0.752`[2]
+* **ETH3D:** AbsRel: `0.131`, $\delta_1$: `0.865`[2]
+* **DIODE:** AbsRel: `0.066`, $\delta_1$: `0.952`[2]
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED3UEXEwKq0kLIuIz3L3Yf08qHg2tLJOgYKigHDsV1qljUWGeUDy86AcRJwdMrjgO9A_vZiLv1xQBba_ixdX05_nCWz_YXzLdLhRAaIap-BBJVCTua)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjXjSgWwaQVS_hiHjNCQOiPBxRnzBRTHVtoxHkt_vud8g_sOSfLXVHUmMy-XE4M2oqSkWBaVk6jhvKH6RXuYEITbJhnWrGZSguLE8oTQDLTije6LpO9y4WPA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

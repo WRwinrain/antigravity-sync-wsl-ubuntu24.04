@@ -1,0 +1,14 @@
+Created At: 2026-11-23T17:50:52+09:00
+Completed At: 2026-11-23T17:50:53+09:00
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/note
+
+/home/winrain/projects/MonoDistVision/requires:
+1_requirements_unidepth.txt
+2_requirements_metric3dv2.txt
+3_environment_zeodepth.yml
+3_requirements_zeodepth.txt
+4_requirements_depthanything.txt
+5_requirements_nddepth.txt

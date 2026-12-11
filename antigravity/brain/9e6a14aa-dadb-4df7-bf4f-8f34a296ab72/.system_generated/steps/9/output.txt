@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+'순천향대학교 연구 개발에 대한 문의사항 답변서_v12.docx' size: 204935 media: ['word/media/image1.png'] comments: False ins: False del: False
+'순천향대학교 연구 개발에 대한 문의사항 정리_1201.docx' size: 35187 media: [] comments: False ins: False del: False
