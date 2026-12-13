@@ -1,0 +1,57 @@
+The search for ""16x16" ToF sensor VL53L5CX VL53L8CX TMF8828 multizone dToF datasheet FoV range" returned the following summary:
+Here is a technical comparison of the multizone direct Time-of-Flight (dToF) sensors you referenced (**VL53L5CX**, **VL53L8CX**, and **ams OSRAM TMF8828**). 
+
+*(Note regarding "16x16": None of these specific standard commercial miniature modules natively output a raw hardware **16x16** zone grid out-of-the-box; they are natively **8x8** multizone sensors. However, sub-zoning, interpolation, or software processing can sometimes be used to enhance density depending on the host application).*
+
+---
+
+### 1. STMicroelectronics VL53L5CX
+* **Technology:** Direct Time-of-Flight (dToF) with SPAD array and diffractive optical elements (DOE)[1].
+* **Native Zones:** Up to **8x8 (64 zones)** or 4x4[2].
+* **Field of View (FoV):** **63° diagonal** square FoV (approx. 45° x 45°)[3]. The FoV can be reduced via software[4].
+* **Range:** Up to **400 cm (4 meters)**[2]. (Typically optimized up to ~170–200 cm under bright ambient/daylight conditions).
+* **Frame Rate:** Up to **60 Hz**[2].
+* **Key Highlights:** Industry-pioneered miniature multi-zone sensor featuring multi-target detection per zone, built-in motion indicators, and robust histogram-based cover glass crosstalk compensation[2].
+
+### 2. STMicroelectronics VL53L8CX
+* **Technology:** Next-generation dToF sensor with high-power VCSEL and improved ambient light performance[5][6].
+* **Native Zones:** Up to **8x8 (64 zones)** or 4x4[5].
+* **Field of View (FoV):** **65° diagonal** square FoV using dual meta-surface/DOE optics[5][7].
+* **Range:** Up to **400 cm** in dark environments; significantly enhanced performance under ambient light/daylight (up to ~285 cm in typical office/daylight conditions)[6][7].
+* **Frame Rate:** Up to **60 Hz**[5].
+* **Key Highlights:** An upgraded successor to the VL53L5CX offering lower power consumption, higher immunity to sunlight, added **SPI interface support** (alongside I²C) for faster data throughput, and ideal specs for robotics SLAM and gesture tracking[8][7].
+
+### 3. ams OSRAM TMF8828
+* **Technology:** dToF sensor using SPAD array, Time-to-Digital Converter (TDC), and on-chip histogram processing[9].
+* **Native Zones:** Highly configurable multi-zone support including **3x3, 4x4, 3x6, and 8x8** formats[9].
+* **Field of View (FoV):** **Dynamically adjustable** wide FoV (up to **63° diagonal**)[9]. 
+* **Range:** Up to **5000 mm (5 meters)**[9].
+* **Frame Rate:** Up to **30 Hz** (at max range/zones)[9].
+* **Key Highlights:** Features multi-object detection (reporting up to 2 objects per zone), dynamic cover glass calibration, high sunlight rejection filters, and communicates over an I²C interface[9][10].
+
+---
+
+### Summary Datasheet Quick-Reference Table
+
+| Specification | ST VL53L5CX | ST VL53L8CX | ams OSRAM TMF8828 |
+| :--- | :--- | :--- | :--- |
+| **Native Zones** | 8x8 (64 max)[2] | 8x8 (64 max)[5] | 8x8, 3x6, 4x4, 3x3[9] |
+| **Max Range** | Up to 400 cm[2] | Up to 400 cm[5] | Up to 500 cm[9] |
+| **Diagonal FoV** | 63° (Square)[2] | 65° (Square)[5] | Up to 63° (Adjustable)[9] |
+| **Max Frame Rate** | 60 Hz[2] | 60 Hz[5] | 30 Hz[9] |
+| **Interface** | I²C[11] | I²C and SPI[5] | I²C[9] |
+
+Sources:
+[1] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRS5CbenWhv6Fx4FXWGJ8xLZPjNcP4tJ1wIaoeC_uRZZv2rjHAOtsSIAAWXhqaAOEqgRTegZxPMK_stEsJAiqGdf8X-PEfF6_rzkDlwcSaVY90ThAW4qHzw6N_qXPal5jcEWel5-unV24q)
+[2] [tistory.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmqYGIst92O1hQ1njDmxKLILCkTtM97C2i9YxupxCKfV79CmUBnQQzqYTmFaQIOuIqkHqWD9CROR0vDSmBjIkpdHHqmyjBMrVKDPOrJUtXp1hiLgY=)
+[3] [avnet.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9IXx7W2HlAAusD56RGJSYjjL94o9DcrPTPB-ickoFS_Zcqi-SCY4DUy4dWmEBktFN-05GAoX1S8lM-OyOcA67aWK6fIDMvLwIJaHK-0K4OJHDztf_I7bFmt5RghFmgL3IEChXrqUYz4HwaUX6LlcIvO97Zd9HmsyArKHdmXbzXUzIXFF_S13ZN13yI_WUZSchE4qkoeq2GNYbqyZ8S9kGxH3JEpCKQdbOVSskJtzavfVbwcFPb-ne4XafY8J3BBYtuADefUkckmZMyUoL9J4d-bkBI_JadPppf3INhNH6N7-wMl64mpyaOI6lIy8ab3KgMIXWKmeP-9s=)
+[4] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUDzE1P_FY-NOMER5XbBdcOem1R8eekwSOQBcQHirqrfSGIcAojzJuKC9m8EejPUTTSeb1GFPIr8oXNpTu5J90ajXLFP51e-Gl1r6ltZJn_NitbL5oCEppDgeBWFH4LmwK7xG4J5HOQ0HKSZrNavNgVDEj-lfUdKDFI-uRcdql2WlX-wks5thzqVcbngN_l8FkEK3ZjmUMMMLsm9joM-1P9Z9qQ3osm0L9uva4uuuibErCk7vfJN9KJk6IxI_R3uqinB00pY7hZq0LJcTDyD06-kslJsM84thHGD7HYCZ2P6n6ABucVaPopdU3gS9JxFL2BQ==)
+[5] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9jdMtgtAHM74AHo6-wle4FuAo_IWXlBAyk7yy42TO2e1nJLSMgyXAOAbBXE7wnm2-4TD4luK9_tICISZuZAG1Ig_hKZ2iZMRDb2SOntUQaqWmNy3QFOzoyoe4elqx7RgKQML6fTLI6fc6)
+[6] [electronics-lab.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLXGvTesOMfrgHw6LcTugDztKjXbL2qvWTyloZLVPWlfD_bbCJStcKNwkTn-GMoaP1vENgM9zo99SPBee7VpejHasgBKkod0p3CKgKrlLndCkDRLElXjZ62dIGFmc07OeqBPEZkjxjt2g10rHGMWtQ-wgWb0TIoS5b_x127p1brmQ6EBZYBwHiUXDFjdk=)
+[7] [digikey.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5NZLKqZqJA7hBYt3KPs5hCSIFDClQ0PbVInHOK147jPdlPeeeU_tBVfvtDEuCCOM5tKptwTMMPEauabhgjjiMaIjjAvSiNnLD_uMYeWrjpBV6s3ujR_D4hKIS_8gpbcr6m2yYbNBv79Us1W0BVlwInK4R0afBWkV0mgE-ekYyEnLlQ07_3y2H_4cAnBUkGUwz6Kq3)
+[8] [mouser.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1hSmzd7reBJ0bsFShW6Yzu5-3e4GeEjIuONf6UHCWj0tzm3BOM9TWneyHrQAhmxYjc1EofzqMtQC1Wh3g5d1nGGFVgaVRfsLyCjq-ITjk-dEf28SQeqCHb6R6qzGnKcM=)
+[9] [ams-osram.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp9hRFJIfGMcUmx7f284w_lCv2SAVKl1IltDUpBSzfAsagH0GUBeIQw4xPkeBDoX-KhHtzUW8yQjyiUiJxS-68BVM0NjadVs1wwd1G8HWBdHn7dxnOu4vTlTRh9H235tzbKLmC99Pua-kduLc96OdmeigHPSgUxc4f3VhpWDFxW0WtBh4qNBE08tVpoSefQ4RwbCRi_SgQgpTj34-SaL16lujfXFRIloX0DdvSL-WMeIKZ3EPk1di8_c1flSY8fx7jwEBJ04I=)
+[10] [element14.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoeOKFsWb7ErtdrzsfwdAXu6tNmrroxO9qzMgzlqPAiDam-eUlxHCMd83FZJc2Qrw-cyHWeX5EA37rfcprOEIwfOHOTivmiNOWlq4zbjOdFeShPGUcvGv5E-Iis7vUJw7tIQSi1YbVIsBWHeD-bZA4bLyUBKKgcwA_dxc7L29dEWTaL9Pq4Suv6oqrp4MtkDsNfPekxWOEq6xRVI-05pdg8uOMIUOdSnlSCcfzo_zCaVfNovn0b0gFka8kSPlpCUirVXKdvHSwcrwAgz0=)
+[11] [amazonaws.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeQqTxwYs2UTJ9wFMTYCwJValjAdDqlSsHauYKlwpgy1hqndHmz7O_fiG4oWzjFhQXEiK4iydZNUfAb58Ekx_cGByyboBw0ig5wbi2fosE8MOWzyZEsk0xOMbygfWrRLqM9inWy0o3VJPy_WwBpMlKAk7QKd0w-JT9Mvp7pZjOb8nkHjJpXgiIBxzu8tw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

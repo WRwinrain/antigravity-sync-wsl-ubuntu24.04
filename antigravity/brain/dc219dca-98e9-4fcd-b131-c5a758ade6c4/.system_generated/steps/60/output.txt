@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+001 | GT= 16.5cm | px=437.0 | Z_true~=1.339m | Z_est(opt12)=1.385m (err=+3.4%) | Z_tof_obj=1.38m (diff=+3.0%)
+002 | GT= 12.4cm | px=322.0 | Z_true~=1.366m | Z_est(opt12)=1.444m (err=+5.7%) | Z_tof_obj=1.44m (diff=+5.4%)
+003 | GT= 19.0cm | px=501.1 | Z_true~=1.345m | Z_est(opt12)=1.385m (err=+3.0%) | Z_tof_obj=1.34m (diff=-0.4%)
+004 | GT= 16.5cm | px=441.0 | Z_true~=1.327m | Z_est(opt12)=1.405m (err=+5.9%) | Z_tof_obj=1.32m (diff=-0.5%)

@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 22
+    print(f"{jp.split(\"/\")[-2]} | GT={gt_m*100:.1f}cm | px={px_len:.1f} | implied Z_true(fronto)={z_implied:.3f}m")
+                       ^
+SyntaxError: unexpected character after line continuation character

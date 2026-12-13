@@ -1,0 +1,102 @@
+Command exited with code 0.
+
+Command output:
+test_dataset sample: {
+  "image_name": "001. Image_20261104160030072.bmp",
+  "raw_backup_file": "001. Image_20261104160030072.raw_backup",
+  "has_exif_k": false,
+  "is_undistorted": true,
+  "camera_intrinsics": {
+    "fx": 3564.52,
+    "fy": 3568.08,
+    "cx": 1285.38,
+    "cy": 1070.77,
+    "K_matrix": [
+      [
+        3564.52,
+        0,
+        1285.38
+      ],
+      [
+        0,
+        3568.08,
+        1070.77
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "distortion_applied": [
+    -0.027069,
+    0.149367,
+    0.002646,
+    0.004427,
+    0.370331
+  ],
+  "measurements": [
+    {
+      "measurement_id": "target_1",
+      "point1": [
+        1413,
+        925
+      ],
+      "point2": [
+        1729.7,
+        984.6
+      ],
+      "ground_truth_m": 0.09,
+      "ground_truth_cm": 9,
+      "description": ""
+    }
+  ],
+  "raw_camera_intrinsics": {
+    "fx": 3564.52,
+    "fy": 3568.08,
+    "cx": 1285.38,
+    "cy": 1070.77,
+    "K_matrix": [
+      [
+        3564.52,
+        0,
+        1285.38
+      ],
+      [
+        0,
+        3568.08,
+        1070.77
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "effective_camera_intrinsics": {
+    "fx": 3578.5,
+    "fy": 3586.7,
+    "cx": 1290.93,
+    "cy": 1073.5,
+    "K_matrix": [
+      [
+        3578.5,
+        0,
+        1290.93
+      ],
+      [
+        0,
+        3586.7,
+        1073.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  }
+}
+8x8 sample measurements: [{'measurement_id': 'target_1', 'point1': [1095, 691], 'point2': [1532, 688], 'ground_truth_m': 0.165, 'ground_truth_cm': 16.5, 'description': ''}]

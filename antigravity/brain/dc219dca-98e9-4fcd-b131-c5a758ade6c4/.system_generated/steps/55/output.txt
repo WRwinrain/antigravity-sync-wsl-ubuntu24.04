@@ -1,0 +1,46 @@
+The search for ""TMF8829" datasheet FoV range zones price availability" returned the following summary:
+The **ams OSRAM TMF8829** is a high-resolution, multi-zone direct Time-of-Flight (dToF) optical sensor[1]. Below is a summary of its datasheet specifications, Field of View (FoV), range, configurable zones, pricing, and market availability.
+
+---
+
+### **1. Core Datasheet Specifications & Features**
+* **Technology:** Direct Time-of-Flight (dToF) using Single-Photon Avalanche Diode (SPAD), Time-to-Digital Converter (TDC), and on-chip histogram processing[2].
+* **Module Dimensions:** Extremely compact optical package measuring **5.7 mm x 2.9 mm x 1.5 mm**[2].
+* **Key Highlights:** Built-in multi-lens array (MLA) for illumination, high tolerance to cover-glass smudges, multi-object tracking (up to 4 objects per depth point simultaneously), and raw histogram data streaming for AI applications[2][3].
+* **Interfaces:** High-speed **I3C** (I²C compatible) and fully featured **SPI** interfaces[2].
+
+### **2. Field of View (FoV)**
+* **Diagonal FoV:** **80°** (4:3 aspect ratio)[3]. 
+* Features a wide field of illumination (FOI) driven by an integrated multi-lens array above its VCSELs[4] and a lens over the SPAD array[2].
+
+### **3. Detection Range & Resolution**
+* **Range:** **10 mm to 11,000 mm** (1 cm up to 11 meters)[3].
+* **Distance Resolution:** **0.25 mm**[3].
+
+### **4. Configurable Zones (Resolution Modes)**
+The sensor supports multiple dynamic software-selectable depth-pixel configurations[2]:
+* **8 x 8 zones** (Long-range mode, higher update rates up to ~30 Hz)[3][5]
+* **16 x 16 zones**[2]
+* **32 x 32 zones**[2]
+* **48 x 32 zones** (High-resolution 3D depth mapping/frame output up to ~15 Hz)[3][5]
+
+---
+
+### **5. Price & Availability**
+* **Component Pricing (Volume-dependent):** 
+  * For single-unit or cut-tape quantities via major electronic distributors (e.g., DigiKey, Mouser, element14/RS), the sensor component typically retails around **$11.50 to $14.60 USD** per unit[1].
+  * Bulk or full Reel (3,500 units) pricing drops closer to **$9.98 USD** per unit[1].
+* **Evaluation Kits / Ready-to-Use Modules:** 
+  * Manufacturer evaluation boards (`TMF8829-EVM`)[1] and plug-and-play USB versions (such as the DEPZ TMF8829 USB enclosed module for PCs, Raspberry Pi, or Jetson) are widely available, with third-party USB modules priced around **$90 USD**[5].
+* **Stock Availability:** The TMF8829 is **actively in mass production**[1] and globally stocked by major authorized semiconductor distributors[1][6][7].
+
+Sources:
+[1] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdW8rSp8Evzki-ZhR_SO42TV09lZ8_wvKqLKuNqYJKM6PBIYTc6B7lY7cGZZlug-YKQyX2MQa1vZ5vx1d303Br0ryJKYeMTVv4xERbSQdy96q5stwjgvFM_WB1ZYtLDkDrRNn4DoTw5tqme8_GZkgOmqw3hXEHGGolaJq3rJrjvu9akzMVQk3VigwoPR9nqmKL)
+[2] [mouser.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjwSFKJ4IV8W9d8urC6UiutTmey4bFvOIMKkPkqg4w-3wTBx81UYVQG7DsfbVDqCOtB3Nn_USx3oTRX09cj-_mz8rK1f34sOqu5NpU_sGQurmjkwJ0NvcCVwPyaux_WLZ9DvaFgC_qvpk4Ouu3R9xggy9f9_R06UZ6rclzmJm2kUt38Z6bf3iN24m0U5xtxrs=)
+[3] [avnet.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNNXiugYnof2iYfcBT_8f7a1k7XtX9Z4OdJ2f_KtXfQ8-HONR-sFQwPuaoJCeMKCvja9PSJkopPGauRmLuPyZjLYTjwbxpR5zBCF4pmajsgLFtwrxZHJzXjzp55xHMIh0zf8Hvmeyts_66z9F9VU2rYxJZrqXAIGsYjqOncj7QRrC5Qyc434QWzKbx1Js=)
+[4] [ams-osram.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdk0rTzPrIiPfzzC2bT_hJG07DjhlmgXvoIVLr9eQJgiPEjY2-C248ezbvca3GULQhyh0gDB7-axhHqAFRQ2ER74lT6X2uE66vCrUkYfgpDMBY1S7PIp81Vha7tQjAtlOOQIeSv1iwQ0oFQaMeMQk2PT6GfMrma_hAQwrWOsW27lhPW-tAcsVCNjYj_UKWXFb04m60ZxBYtVD0r506)
+[5] [depz.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1EqNzH5cIAJM1JnFm_yyxo-GGCuHHe-Hax8KR_hFWpahMxwB5323zQltHQ5b6q1oVXfDLEtca3fHQn5gxhMkCWiuMGR-sS16Ctnp-5U4QYSGPN_LJk_sVYDA0PBM_ZHNlkAvV)
+[6] [mouser.sg](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3HfvYM0jpv5wf-IErYCbZR6W70-nK2cqgNvs7LIuVcLPTf0BpClz79IZlKMVZcw-6V9D-Jxjy3xdIw4UQmrGHZInbkhlZdsjcTx0o4jLYq0dZFZuFR8lhDGylUlce9_jKfju23T-4dAa8L6JX6I7qVidTOtq8sOc=)
+[7] [rs-online.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHURs6iAYaYUxQ-4Z0s3g8ybGJ8hCqN-lt4DLc93RSzxq2zSBq66iya7RMdKhBMguxJXLeY5nYAPZGcg67uchCz0u1yJhZGSIVXNSx6YTxW48v_OUR-nC-l_i9Y2K7bspiXWB342HS3zEQ7fKxPcMc5AX1R113Qmg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

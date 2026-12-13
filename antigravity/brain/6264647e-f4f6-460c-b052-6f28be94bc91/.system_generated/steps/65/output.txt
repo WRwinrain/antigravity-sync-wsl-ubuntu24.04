@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf
+/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf
+/usr/share/fonts/truetype/noto/NotoSansMono-Bold.ttf
+/usr/share/fonts/truetype/noto/NotoMono-Regular.ttf
+/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuSansMono-Italic[wght].ttf
+/usr/share/fonts/truetype/ubuntu/Ubuntu[wdth,wght].ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuMono[wght].ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuSansMono[wght].ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuMono-Italic[wght].ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuSans-Italic[wdth,wght].ttf
+/usr/share/fonts/truetype/ubuntu/UbuntuSans[wdth,wght].ttf
+/usr/share/fonts/truetype/ubuntu/Ubuntu-Italic[wdth,wght].ttf

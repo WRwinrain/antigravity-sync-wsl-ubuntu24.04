@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftoppm
+/usr/bin/gs
+/usr/bin/python3
+OK: PIL
+NO: lxml
+NO: docx
+NO: matplotlib
+NO: cairo

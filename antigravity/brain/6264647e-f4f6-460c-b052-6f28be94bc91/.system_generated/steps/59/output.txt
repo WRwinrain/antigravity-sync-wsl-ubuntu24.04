@@ -1,0 +1,73 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/truetype/lato/Lato-Medium.ttf: Lato,Lato Medium:style=Medium,Regular
+/usr/share/fonts/truetype/lato/Lato-SemiboldItalic.ttf: Lato,Lato Semibold:style=Semibold Italic,Italic
+/usr/share/texmf/fonts/opentype/public/lm/lmmonolt10-oblique.otf: Latin Modern Mono Light,LM Mono Light 10:style=10 Oblique,Italic
+/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf: DejaVu Serif:style=Bold
+/usr/share/fonts/opentype/urw-base35/URWBookman-LightItalic.otf: URW Bookman:style=Light Italic
+/usr/share/texmf/fonts/opentype/public/lm/lmmono10-italic.otf: Latin Modern Mono,LM Mono 10:style=10 Italic,Italic
+/usr/share/fonts/opentype/urw-base35/URWBookman-Light.otf: URW Bookman:style=Light
+/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf: DejaVu Sans Mono:style=Book
+/usr/share/fonts/truetype/ubuntu/Ubuntu-Italic[wdth,wght].ttf: Ubuntu:style=Italic
+/usr/share/fonts/type1/texlive-fonts-recommended/putb8a.pfb: Utopia:style=Bold
+/usr/share/fonts/truetype/ubuntu/UbuntuSans-Italic[wdth,wght].ttf: Ubuntu Sans:style=SemiBold Italic
+/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf: DejaVu Sans,DejaVu Sans Condensed:style=Condensed Oblique,Oblique
+/usr/share/texmf/fonts/opentype/public/tex-gyre/texgyrebonum-bold.otf: TeX Gyre Bonum:style=Bold
+/usr/share/fonts/truetype/ubuntu/UbuntuSans[wdth,wght].ttf: Ubuntu Sans:style=Thin
+/usr/share/texmf/fonts/opentype/public/lm/lmroman10-bold.otf: Latin Modern Roman,LM Roman 10:style=10 Bold,Bold
+/usr/share/texmf/fonts/opentype/public/lm/lmroman7-italic.otf: Latin Modern Roman,LM Roman 7:style=7 Italic,Italic
+/usr/share/fonts/truetype/lato/Lato-LightItalic.ttf: Lato,Lato Light:style=Light Italic,Italic
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Italic.otf: Nimbus Mono PS:style=Italic
+/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf: Noto Sans Mono:style=Regular
+/usr/share/texmf/fonts/opentype/public/tex-gyre/texgyrecursor-italic.otf: TeX Gyre Cursor:style=Italic
+/usr/share/fonts/opentype/urw-base35/P052-Italic.otf: P052:style=Italic
+/usr/share/fonts/type1/urw-base35/URWGothic-BookOblique.t1: URW Gothic:style=Book Oblique
+/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Italic.ttf: Liberation Sans Narrow:style=Italic
+/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-BoldItalic.ttf: DejaVu Serif,DejaVu Serif Condensed:style=Condensed Bold Italic,Bold Italic
+/usr/share/fonts/truetype/dejavu/DejaVuSans-ExtraLight.ttf: DejaVu Sans,DejaVu Sans Light:style=ExtraLight
+/usr/share/texmf/fonts/opentype/public/tex-gyre/texgyretermes-italic.otf: TeX Gyre Termes:style=Italic
+/usr/share/fonts/opentype/mathjax/MathJax_Vector-Regular.otf: MathJax_Vector:style=Regular
+/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf: DejaVu Sans:style=Book
+/usr/share/fonts/opentype/urw-base35/NimbusSans-Regular.otf: Nimbus Sans:style=Regular
+/usr/share/texmf/fonts/opentype/public/lm/lmroman12-bold.otf: Latin Modern Roman,LM Roman 12:style=12 Bold,Bold
+/usr/share/fonts/opentype/urw-base35/StandardSymbolsPS.otf
+/usr/share/fonts/opentype/urw-base35/URWBookman-DemiItalic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSans-BoldItalic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-BoldOblique.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Oblique.otf
+/usr/share/fonts/opentype/urw-base35/C059-BdIta.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSans-Italic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-BoldItalic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusRoman-BoldItalic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusRoman-Bold.otf
+/usr/share/fonts/opentype/urw-base35/P052-Bold.otf
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Bold.otf
+/usr/share/fonts/opentype/urw-base35/Z003-MediumItalic.otf
+/usr/share/fonts/opentype/urw-base35/C059-Roman.otf
+/usr/share/fonts/opentype/urw-base35/C059-Bold.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Bold.otf
+/usr/share/fonts/opentype/urw-base35/D050000L.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Italic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Regular.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSans-Regular.otf
+/usr/share/fonts/opentype/urw-base35/NimbusRoman-Regular.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf
+/usr/share/fonts/opentype/urw-base35/URWBookman-LightItalic.otf
+/usr/share/fonts/opentype/urw-base35/P052-Roman.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSans-Bold.otf
+/usr/share/fonts/opentype/urw-base35/URWBookman-Light.otf
+/usr/share/fonts/opentype/urw-base35/P052-BoldItalic.otf
+/usr/share/fonts/opentype/urw-base35/NimbusRoman-Italic.otf
+/usr/share/fonts/opentype/urw-base35/C059-Italic.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf
+/usr/share/fonts/opentype/urw-base35/P052-Italic.otf
+/usr/share/fonts/opentype/urw-base35/URWBookman-Demi.otf
+/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Regular.otf
+/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf
+/usr/share/fonts/truetype/noto/NotoSansMono-Bold.ttf
+/usr/share/fonts/truetype/noto/NotoMono-Regular.ttf
+/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf
+/usr/share/fonts/truetype/lato/Lato-BoldItalic.ttf

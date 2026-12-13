@@ -1,0 +1,429 @@
+Command exited with code 0.
+
+Command output:
+image2 size: 2931x1191
+=== Horizontal bands at y=80 ===
+  x=   0..  49 (w=  50): #ffffff
+  x=  50..  52 (w=   3): #d1dae4
+  x=  54.. 114 (w=  61): #152b4a
+  x= 116.. 120 (w=   5): #ffffff
+  x= 122.. 133 (w=  12): #152b4a
+  x= 135.. 139 (w=   5): #ffffff
+  x= 141.. 151 (w=  11): #152b4a
+  x= 153.. 156 (w=   4): #ffffff
+  x= 158.. 167 (w=  10): #152b4a
+  x= 169.. 186 (w=  18): #ffffff
+  x= 188.. 220 (w=  33): #152b4a
+  x= 224.. 225 (w=   2): #828d9e
+  x= 229.. 239 (w=  11): #1b304e
+  x= 241.. 244 (w=   4): #ffffff
+  x= 246.. 261 (w=  16): #152b4a
+  x= 263.. 267 (w=   5): #ffffff
+  x= 269.. 283 (w=  15): #152b4a
+  x= 285.. 289 (w=   5): #ffffff
+  x= 291.. 326 (w=  36): #152b4a
+  x= 328.. 332 (w=   5): #ffffff
+  x= 334.. 363 (w=  30): #152b4a
+  x= 366.. 371 (w=   6): #ffffff
+  x= 374.. 378 (w=   5): #ffffff
+  x= 381.. 405 (w=  25): #152b4a
+  x= 408.. 409 (w=   2): #5e6d82
+  x= 412.. 420 (w=   9): #152b4a
+  x= 422.. 425 (w=   4): #ffffff
+  x= 427.. 428 (w=   2): #152b4a
+  x= 430.. 433 (w=   4): #ffffff
+  x= 435.. 464 (w=  30): #152b4a
+  x= 465.. 469 (w=   5): #ffffff
+  x= 471.. 485 (w=  15): #152b4a
+  x= 487.. 491 (w=   5): #ffffff
+  x= 493.. 513 (w=  21): #152b4a
+  x= 515.. 518 (w=   4): #ffffff
+  x= 520.. 525 (w=   6): #152b4a
+  x= 527.. 534 (w=   8): #d3d7dd
+  x= 535.. 539 (w=   5): #ffffff
+  x= 541..1290 (w= 750): #152b4a
+  x=1291..1333 (w=  43): #1b365d
+  x=1336..1337 (w=   2): #ffffff
+  x=1339..1349 (w=  11): #1b365d
+  x=1360..1385 (w=  26): #1f3960
+  x=1388..1390 (w=   3): #ffffff
+  x=1392..1404 (w=  13): #1b365d
+  x=1414..1448 (w=  35): #1b365d
+  x=1451..1452 (w=   2): #ffffff
+  x=1454..1469 (w=  16): #1b365d
+  x=1474..1475 (w=   2): #fbfbfc
+  x=1480..1559 (w=  80): #1b365d
+  x=1562..1563 (w=   2): #ffffff
+  x=1565..1575 (w=  11): #1b365d
+  x=1586..1611 (w=  26): #1f3960
+  x=1614..1616 (w=   3): #ffffff
+  x=1618..1624 (w=   7): #1b365d
+  x=1626..1643 (w=  18): #ffffff
+  x=1645..1670 (w=  26): #1b365d
+  x=1681..1690 (w=  10): #1b365d
+  x=1696..1697 (w=   2): #f8f9fa
+  x=1702..1785 (w=  84): #1b365d
+  x=1788..1789 (w=   2): #ffffff
+  x=1791..1801 (w=  11): #1b365d
+  x=1812..1833 (w=  22): #1f3960
+  x=1838..1839 (w=   2): #f7f7f9
+  x=1844..1861 (w=  18): #1b365d
+  x=1863..1866 (w=   4): #ffffff
+  x=1868..1895 (w=  28): #1b365d
+  x=1900..1901 (w=   2): #f6f7f8
+  x=1906..1918 (w=  13): #1c375e
+  x=1923..1924 (w=   2): #f4f5f7
+  x=1928..1984 (w=  57): #1c375e
+  x=1987..1988 (w=   2): #ffffff
+  x=1990..2000 (w=  11): #1b365d
+  x=2011..2031 (w=  21): #1f3960
+  x=2043..2058 (w=  16): #1b365d
+  x=2061..2062 (w=   2): #ffffff
+  x=2064..2096 (w=  33): #1b365d
+  x=2106..2121 (w=  16): #1b365d
+  x=2124..2125 (w=   2): #ffffff
+  x=2127..2149 (w=  23): #1b365d
+  x=2159..2173 (w=  15): #1b365d
+  x=2178..2179 (w=   2): #fafbfb
+  x=2184..2234 (w=  51): #1b365d
+  x=2244..2258 (w=  15): #1b365d
+  x=2261..2262 (w=   2): #ffffff
+  x=2264..2286 (w=  23): #1b365d
+  x=2296..2302 (w=   7): #1b365d
+  x=2304..2321 (w=  18): #ffffff
+  x=2323..2352 (w=  30): #1b365d
+  x=2355..2356 (w=   2): #ffffff
+  x=2358..2368 (w=  11): #1b365d
+  x=2374..2375 (w=   2): #f8f9fa
+  x=2380..2460 (w=  81): #1b365d
+  x=2470..2484 (w=  15): #1b365d
+  x=2487..2488 (w=   2): #ffffff
+  x=2490..2515 (w=  26): #1b365d
+  x=2518..2520 (w=   3): #ffffff
+  x=2522..2539 (w=  18): #1b365d
+  x=2541..2544 (w=   4): #ffffff
+  x=2546..2574 (w=  29): #1b365d
+  x=2585..2596 (w=  12): #1b365d
+  x=2601..2602 (w=   2): #f4f5f7
+  x=2606..2686 (w=  81): #1c375e
+  x=2696..2710 (w=  15): #1b365d
+  x=2713..2714 (w=   2): #ffffff
+  x=2716..2737 (w=  22): #1b365d
+  x=2742..2743 (w=   2): #f7f7f9
+  x=2748..2763 (w=  16): #1b365d
+  x=2766..2767 (w=   2): #ffffff
+  x=2769..2800 (w=  32): #1b365d
+  x=2811..2827 (w=  17): #1b365d
+  x=2830..2833 (w=   4): #ffffff
+  x=2835..2869 (w=  35): #1b365d
+  x=2871..2873 (w=   3): #cbd5e1
+  x=2874..2930 (w=  57): #ffffff
+=== Horizontal bands at y=250 ===
+  x=   0..  49 (w=  50): #ffffff
+  x=  51..  52 (w=   2): #cbd5e1
+  x=  54..  72 (w=  19): #2c5282
+  x=  73..  79 (w=   7): #eff6ff
+  x=  81.. 240 (w= 160): #1b365d
+  x= 242.. 276 (w=  35): #eff6ff
+  x= 278.. 279 (w=   2): #64748b
+  x= 281.. 283 (w=   3): #eff6ff
+  x= 285.. 286 (w=   2): #64748b
+  x= 288.. 295 (w=   8): #eff6ff
+  x= 297.. 298 (w=   2): #64748b
+  x= 300.. 311 (w=  12): #eff6ff
+  x= 316.. 319 (w=   4): #eff6ff
+  x= 325.. 330 (w=   6): #64748b
+  x= 333.. 350 (w=  18): #eff6ff
+  x= 351.. 352 (w=   2): #64748b
+  x= 354.. 370 (w=  17): #eff6ff
+  x= 375.. 391 (w=  17): #eff6ff
+  x= 393.. 394 (w=   2): #64748b
+  x= 396.. 401 (w=   6): #eff6ff
+  x= 403.. 404 (w=   2): #64748b
+  x= 406.. 413 (w=   8): #eff6ff
+  x= 415.. 416 (w=   2): #64748b
+  x= 418.. 467 (w=  50): #eff6ff
+  x= 472.. 475 (w=   4): #eff6ff
+  x= 479.. 487 (w=   9): #eff6ff
+  x= 491.. 502 (w=  12): #eff6ff
+  x= 504.. 505 (w=   2): #64748b
+  x= 507.. 517 (w=  11): #eff6ff
+  x= 519.. 520 (w=   2): #64748b
+  x= 522.. 534 (w=  13): #eff6ff
+  x= 538.. 546 (w=   9): #eff6ff
+  x= 550.. 558 (w=   9): #eff6ff
+  x= 560.. 561 (w=   2): #64748b
+  x= 563.. 575 (w=  13): #eff6ff
+  x= 577.. 578 (w=   2): #64748b
+  x= 580.. 587 (w=   8): #eff6ff
+  x= 589.. 590 (w=   2): #64748b
+  x= 592.. 593 (w=   2): #eff6ff
+  x= 599.. 605 (w=   7): #64748b
+  x= 607.. 633 (w=  27): #eff6ff
+  x= 635.. 636 (w=   2): #64748b
+  x= 638.. 663 (w=  26): #eff6ff
+  x= 667.. 676 (w=  10): #eff6ff
+  x= 680.. 688 (w=   9): #eff6ff
+  x= 691.. 713 (w=  23): #eff6ff
+  x= 716.. 729 (w=  14): #eff6ff
+  x= 733.. 738 (w=   6): #eff6ff
+  x= 741.. 763 (w=  23): #eff6ff
+  x= 766.. 778 (w=  13): #eff6ff
+  x= 782.. 787 (w=   6): #eff6ff
+  x= 791.. 808 (w=  18): #eff6ff
+  x= 812.. 819 (w=   8): #ecf3fd
+  x= 823.. 827 (w=   5): #eff6ff
+  x= 831.. 838 (w=   8): #eff6ff
+  x= 843.. 847 (w=   5): #eff6ff
+  x= 852.. 853 (w=   2): #eff6ff
+  x= 855.. 856 (w=   2): #64748b
+  x= 858.. 859 (w=   2): #eff6ff
+  x= 861.. 862 (w=   2): #64748b
+  x= 863.. 912 (w=  50): #eff6ff
+  x= 914.. 915 (w=   2): #65758c
+  x= 917.. 922 (w=   6): #eff6ff
+  x= 924.. 925 (w=   2): #64748b
+  x= 927.. 928 (w=   2): #eff6ff
+  x= 932.. 934 (w=   3): #eff6ff
+  x= 938..1289 (w= 352): #eff6ff
+  x=1290..1292 (w=   3): #ccd6e2
+  x=1293..1308 (w=  16): #eff6ff
+  x=1310..2184 (w= 875): #1b365d
+  x=2186..2191 (w=   6): #eff6ff
+  x=2193..2196 (w=   4): #b91c1c
+  x=2198..2418 (w= 221): #eff6ff
+  x=2419..2421 (w=   3): #ccd6e2
+  x=2422..2644 (w= 223): #eff6ff
+  x=2645..2647 (w=   3): #ccd6e2
+  x=2648..2869 (w= 222): #eff6ff
+  x=2871..2873 (w=   3): #cbd5e1
+  x=2874..2930 (w=  57): #ffffff
+=== Vertical bands at x=60 ===
+  y=   0..  34 (h= 35): #ffffff
+  y=  36..  37 (h=  2): #cbd5e1
+  y=  39.. 155 (h=117): #152b4a
+  y= 156.. 707 (h=552): #2c5282
+  y= 708.. 709 (h=  2): #e2e8f0
+  y= 710.. 844 (h=135): #fef2f2
+  y= 845.. 847 (h=  3): #e3e8f0
+  y= 848.. 982 (h=135): #ecfdf5
+  y= 983.. 985 (h=  3): #e2e8f0
+  y= 986..1119 (h=134): #fffbeb
+  y=1121..1123 (h=  3): #cbd5e1
+  y=1124..1190 (h= 67): #ffffff
+=== Vertical bands at x=1200 ===
+  y=   0..  34 (h= 35): #ffffff
+  y=  36..  37 (h=  2): #cbd5e1
+  y=  39.. 155 (h=117): #152b4a
+  y= 156.. 292 (h=137): #eff6ff
+  y= 293.. 295 (h=  3): #e2e8f0
+  y= 296.. 430 (h=135): #ffffff
+  y= 431.. 433 (h=  3): #e3e8f0
+  y= 434.. 568 (h=135): #f8fafc
+  y= 569.. 571 (h=  3): #e2e8f0
+  y= 572.. 706 (h=135): #ffffff
+  y= 707.. 709 (h=  3): #e3e8f0
+  y= 710.. 844 (h=135): #fef2f2
+  y= 845.. 847 (h=  3): #e3e8f0
+  y= 848.. 982 (h=135): #ecfdf5
+  y= 983.. 985 (h=  3): #e2e8f0
+  y= 986..1119 (h=134): #fffbeb
+  y=1121..1123 (h=  3): #cbd5e1
+  y=1124..1190 (h= 67): #ffffff
+=== Vertical bands at x=1800 ===
+  y=   0..  34 (h= 35): #ffffff
+  y=  35..  37 (h=  3): #d1dae4
+  y=  39..  80 (h= 42): #1b365d
+  y=  83..  85 (h=  3): #f0f2f4
+  y=  87..  98 (h= 12): #1b365d
+  y= 101.. 106 (h=  6): #ffffff
+  y= 107.. 155 (h= 49): #1b365d
+  y= 156.. 190 (h= 35): #eff6ff
+  y= 192.. 212 (h= 21): #1b365d
+  y= 214.. 219 (h=  6): #1b365d
+  y= 221.. 223 (h=  3): #ffffff
+  y= 224.. 257 (h= 34): #1b365d
+  y= 259.. 292 (h= 34): #eff6ff
+  y= 293.. 295 (h=  3): #e2e8f0
+  y= 296.. 328 (h= 33): #ffffff
+  y= 330.. 395 (h= 66): #3b7bb5
+  y= 397.. 430 (h= 34): #ffffff
+  y= 431.. 433 (h=  3): #e3e8f0
+  y= 434.. 466 (h= 33): #f8fafc
+  y= 468.. 533 (h= 66): #5b95c9
+  y= 535.. 568 (h= 34): #f8fafc
+  y= 569.. 571 (h=  3): #e2e8f0
+  y= 572.. 604 (h= 33): #ffffff
+  y= 606.. 671 (h= 66): #74a5d1
+  y= 673.. 706 (h= 34): #ffffff
+  y= 707.. 709 (h=  3): #e3e8f0
+  y= 710.. 844 (h=135): #fef2f2
+  y= 845.. 847 (h=  3): #e3e8f0
+  y= 848.. 982 (h=135): #ecfdf5
+  y= 983.. 985 (h=  3): #e2e8f0
+  y= 986..1119 (h=134): #fffbeb
+  y=1120..1123 (h=  4): #d1d9e2
+  y=1124..1190 (h= 67): #ffffff
+=== Vertical bands at x=2500 ===
+  y=   0..  34 (h= 35): #ffffff
+  y=  35..  37 (h=  3): #d1dae4
+  y=  39.. 100 (h= 62): #1b365d
+  y= 102.. 105 (h=  4): #ffffff
+  y= 107.. 155 (h= 49): #1b365d
+  y= 156.. 292 (h=137): #eff6ff
+  y= 293.. 295 (h=  3): #e2e8f0
+  y= 296.. 430 (h=135): #ffffff
+  y= 431.. 433 (h=  3): #e3e8f0
+  y= 434.. 568 (h=135): #f8fafc
+  y= 569.. 571 (h=  3): #e2e8f0
+  y= 572.. 706 (h=135): #ffffff
+  y= 707.. 709 (h=  3): #e3e8f0
+  y= 710.. 844 (h=135): #fef2f2
+  y= 845.. 847 (h=  3): #e3e8f0
+  y= 848.. 880 (h= 33): #ecfdf5
+  y= 882.. 898 (h= 17): #1e7e5c
+  y= 899.. 901 (h=  3): #ffffff
+  y= 903.. 909 (h=  7): #1e7e5c
+  y= 912.. 924 (h= 13): #ffffff
+  y= 925.. 947 (h= 23): #1e7e5c
+  y= 949.. 982 (h= 34): #ecfdf5
+  y= 983.. 985 (h=  3): #e2e8f0
+  y= 986..1018 (h= 33): #fffbeb
+  y=1020..1036 (h= 17): #c47f35
+  y=1037..1039 (h=  3): #ffffff
+  y=1041..1047 (h=  7): #c47f35
+  y=1050..1062 (h= 13): #ffffff
+  y=1063..1085 (h= 23): #c47f35
+  y=1087..1119 (h= 33): #fffbeb
+  y=1120..1123 (h=  4): #d1d9e2
+  y=1124..1190 (h= 67): #ffffff
+=== Badges at x=160 ===
+=== Vertical bands at x=160 ===
+  y=   0..  34 (h= 35): #ffffff
+  y=  35..  37 (h=  3): #d1dae4
+  y=  39..  69 (h= 31): #152b4a
+  y=  72..  74 (h=  3): #ffffff
+  y=  76..  85 (h= 10): #1b304e
+  y=  87..  90 (h=  4): #fcfcfc
+  y=  92..  94 (h=  3): #152b4a
+  y=  96.. 111 (h= 16): #ffffff
+  y= 112.. 155 (h= 44): #152b4a
+  y= 156.. 183 (h= 28): #eff6ff
+  y= 185.. 264 (h= 80): #1b365d
+  y= 266.. 292 (h= 27): #eff6ff
+  y= 293.. 295 (h=  3): #e2e8f0
+  y= 296.. 343 (h= 48): #ffffff
+  y= 347.. 351 (h=  5): #ffffff
+  y= 353.. 371 (h= 19): #2c5282
+  y= 373.. 378 (h=  6): #ffffff
+  y= 380.. 381 (h=  2): #2c5282
+  y= 382.. 430 (h= 49): #ffffff
+  y= 431.. 433 (h=  3): #e3e8f0
+  y= 434.. 481 (h= 48): #f8fafc
+  y= 485.. 488 (h=  4): #f8fafc
+  y= 490.. 492 (h=  3): #2c5282
+  y= 494.. 499 (h=  6): #f8fafc
+  y= 501.. 504 (h=  4): #2c5282
+  y= 507.. 510 (h=  4): #2c5282
+  y= 511.. 516 (h=  6): #f8fafc
+  y= 518.. 519 (h=  2): #2c5282
+  y= 520.. 568 (h= 49): #f8fafc
+  y= 569.. 571 (h=  3): #e2e8f0
+  y= 572.. 619 (h= 48): #ffffff
+  y= 623.. 626 (h=  4): #ffffff
+  y= 628.. 630 (h=  3): #2c5282
+  y= 632.. 634 (h=  3): #ffffff
+  y= 636.. 639 (h=  4): #2c5282
+  y= 640.. 644 (h=  5): #fafafc
+  y= 646.. 647 (h=  2): #2c5282
+  y= 649.. 654 (h=  6): #ffffff
+  y= 656.. 657 (h=  2): #2c5282
+  y= 658.. 706 (h= 49): #ffffff
+  y= 707.. 709 (h=  3): #e3e8f0
+  y= 710.. 844 (h=135): #fef2f2
+  y= 845.. 847 (h=  3): #e3e8f0
+  y= 848.. 873 (h= 26): #ecfdf5
+  y= 875.. 899 (h= 25): #1e7e5c
+  y= 901.. 903 (h=  3): #ffffff
+  y= 905.. 954 (h= 50): #1e7e5c
+  y= 956.. 982 (h= 27): #ecfdf5
+  y= 983.. 985 (h=  3): #e2e8f0
+  y= 986..1011 (h= 26): #fffbeb
+  y=1013..1092 (h= 80): #c47f35
+  y=1094..1119 (h= 26): #fffbeb
+  y=1120..1123 (h=  4): #d1d9e2
+  y=1124..1190 (h= 67): #ffffff
+=== Horizontal bands at y=980 ===
+  x=   0..  49 (w=  50): #ffffff
+  x=  51..  52 (w=   2): #cbd5e1
+  x=  54..1289 (w=1236): #ecfdf5
+  x=1290..1292 (w=   3): #ccd6e1
+  x=1293..1515 (w= 223): #ecfdf5
+  x=1516..1518 (w=   3): #ccd6e1
+  x=1519..1741 (w= 223): #ecfdf5
+  x=1742..1744 (w=   3): #ccd6e1
+  x=1745..1967 (w= 223): #ecfdf5
+  x=1968..1970 (w=   3): #ccd6e1
+  x=1971..2191 (w= 221): #ecfdf5
+  x=2193..2196 (w=   4): #b91c1c
+  x=2198..2418 (w= 221): #ecfdf5
+  x=2419..2421 (w=   3): #ccd6e1
+  x=2422..2644 (w= 223): #ecfdf5
+  x=2645..2647 (w=   3): #ccd6e1
+  x=2648..2869 (w= 222): #ecfdf5
+  x=2871..2873 (w=   3): #cbd5e1
+  x=2874..2930 (w=  57): #ffffff
+=== Horizontal bands at y=1000 ===
+  x=   0..  49 (w=  50): #ffffff
+  x=  51..  52 (w=   2): #cbd5e1
+  x=  54..1289 (w=1236): #fffbeb
+  x=1290..1292 (w=   3): #cdd6e1
+  x=1293..1515 (w= 223): #fffbeb
+  x=1516..1518 (w=   3): #cdd6e1
+  x=1519..1741 (w= 223): #fffbeb
+  x=1742..1744 (w=   3): #cdd6e1
+  x=1745..1967 (w= 223): #fffbeb
+  x=1968..1970 (w=   3): #cdd6e1
+  x=1971..2418 (w= 448): #fffbeb
+  x=2419..2421 (w=   3): #cdd6e1
+  x=2422..2644 (w= 223): #fffbeb
+  x=2645..2647 (w=   3): #cdd6e1
+  x=2648..2869 (w= 222): #fffbeb
+  x=2871..2873 (w=   3): #cbd5e1
+  x=2874..2930 (w=  57): #ffffff
+=== Horizontal bands at y=1120 ===
+  x=   0..  49 (w=  50): #ffffff
+  x=  51..  53 (w=   3): #cbd5e1
+  x=  54..1289 (w=1236): #d1d9e2
+  x=1290..1292 (w=   3): #cbd5e1
+  x=1293..1515 (w= 223): #d1d9e2
+  x=1516..1518 (w=   3): #cbd5e1
+  x=1519..1741 (w= 223): #d1d9e2
+  x=1742..1744 (w=   3): #cbd5e1
+  x=1745..1967 (w= 223): #d1d9e2
+  x=1968..1970 (w=   3): #cbd5e1
+  x=1971..2191 (w= 221): #d1d9e2
+  x=2193..2196 (w=   4): #c8bdc8
+  x=2198..2418 (w= 221): #d1d9e2
+  x=2419..2421 (w=   3): #cbd5e1
+  x=2422..2644 (w= 223): #d1d9e2
+  x=2645..2647 (w=   3): #cbd5e1
+  x=2648..2869 (w= 222): #d1d9e2
+  x=2870..2873 (w=   4): #cbd5e1
+  x=2874..2930 (w=  57): #ffffff
+
+=== word/comments.xml ===
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:comments xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14"><w:comment w:id="0" w:author="Sean Kim" w:date="2026-12-12T19:11:00Z" w:initials="SK"><w:p w14:paraId="04DBAE5B" w14:textId="7CF573EC" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="7606099C"><w:t>초근접</w:t></w:r><w:r w:rsidRPr="7606099C"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="7606099C"><w:t>구간의</w:t></w:r><w:r w:rsidRPr="7606099C"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="7606099C"><w:t>범위를</w:t></w:r><w:r w:rsidRPr="7606099C"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="7606099C"><w:t>명시</w:t></w:r></w:p></w:comment><w:comment w:id="1" w:author="Sean Kim" w:date="2026-12-12T19:16:00Z" w:initials="SK"><w:p w14:paraId="7C6E2860" w14:textId="60172CBF" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>이</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>부분은</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>단순</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>도출만</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>해서는</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>안되고</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve">, </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>어떻게든</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> 5% </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>달성을</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>해야</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>하니</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve">, </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>차라리</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>현재</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>테스트</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>하고</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>있는</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>쪽에</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>추가</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>센서</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> (16X16 or 32X32 </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>등</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve">) </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>보정을</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>같이</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>하는</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>걸</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>넣는게</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>좋을</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>듯</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>해</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve">. </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>그리고</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>이</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>부분은</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>이슈</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve">(?) </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>사항으로</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>정리해서</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>추가</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>센서</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>구입이</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>어느정도</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>비용</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>선에서</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>하는</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>것이</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>좋을지에</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>대한</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>논의가</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>필요하다는</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>형태로</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>적어</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>주는게</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>좋을</w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="6E4FACAD"><w:t>듯</w:t></w:r></w:p></w:comment><w:comment w:id="2" w:author="Sean Kim" w:date="2026-12-12T19:18:00Z" w:initials="SK"><w:p w14:paraId="17DF3FFA" w14:textId="62AB72E2" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="3034EAD7"><w:t>이</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>부분은</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>위에</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>메모</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>부분을</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>참조해서</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>맞게</w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3034EAD7"><w:t>수정</w:t></w:r></w:p></w:comment><w:comment w:id="3" w:author="Sean Kim" w:date="2026-12-12T19:20:00Z" w:initials="SK"><w:p w14:paraId="2A835696" w14:textId="6BABE169" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>이</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>부분은</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>향후</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>협의가</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>필요하다는</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>뜻인가</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve">? </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>아니면</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>협의를</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>했다는</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>뜻인가</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve">? </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>협의가</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>필요하다는</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>내용이</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>면</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> "~~~</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>방안에</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>대한</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>협의가</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>필요함</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>."</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>으로</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>수정</w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="3A5DD7EF"><w:t>필요</w:t></w:r></w:p></w:comment><w:comment w:id="4" w:author="Sean Kim" w:date="2026-12-13T10:28:00Z" w:initials="SK"><w:p w14:paraId="41BF8157" w14:textId="1D85D444" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="26984914"><w:t>이</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>부분은</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>우리</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>앞으로</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>동영상</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>촬영하는</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>것도</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>있으니</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve">, </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>추후에</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>관련된</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>부분에</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>대한</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>동영상</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>내용을</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>제공</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>예정이라는</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>내용도</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>추가하는</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>것이</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>좋을</w:t></w:r><w:r w:rsidRPr="26984914"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="26984914"><w:t>듯</w:t></w:r></w:p></w:comment><w:comment w:id="5" w:author="Sean Kim" w:date="2026-12-13T10:47:00Z" w:initials="SK"><w:p w14:paraId="31C10937" w14:textId="7D785363" w:rsidR="00000000" w:rsidRDefault="00000000"><w:r><w:annotationRef/></w:r><w:r w:rsidRPr="140F8758"><w:t>여기</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>대안</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>부분에</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> 16x16 or 32x32</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>를</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>넣을</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>필요는</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>없는지</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>확인</w:t></w:r><w:r w:rsidRPr="140F8758"><w:t xml:space="preserve"> </w:t></w:r><w:r w:rsidRPr="140F8758"><w:t>필요</w:t></w:r></w:p></w:comment></w:comments>
+
+=== word/commentsExtended.xml ===
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w15:commentsEx xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14"><w15:commentEx w15:paraId="04DBAE5B" w15:done="0"/><w15:commentEx w15:paraId="7C6E2860" w15:done="0"/><w15:commentEx w15:paraId="17DF3FFA" w15:done="0"/><w15:commentEx w15:paraId="2A835696" w15:done="0"/><w15:commentEx w15:paraId="41BF8157" w15:done="0"/><w15:commentEx w15:paraId="31C10937" w15:done="0"/></w15:commentsEx>
+
+=== word/commentsIds.xml ===
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w16cid:commentsIds xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14"><w16cid:commentId w16cid:paraId="04DBAE5B" w16cid:durableId="6BF896E3"/><w16cid:commentId w16cid:paraId="7C6E2860" w16cid:durableId="01F39E3E"/><w16cid:commentId w16cid:paraId="17DF3FFA" w16cid:durableId="54D59D54"/><w16cid:commentId w16cid:paraId="2A835696" w16cid:durableId="14C5D838"/><w16cid:commentId w16cid:paraId="41BF8157" w16cid:durableId="07BA976E"/><w16cid:commentId w16cid:paraId="31C10937" w16cid:durableId="58BDB124"/></w16cid:commentsIds>
+
+=== word/commentsExtensible.xml ===
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w16cex:commentsExtensible xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:cr="http://schemas.microsoft.com/office/comments/2020/reactions" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:rd="http://schemas.microsoft.com/office/reactions/2026/reactionDetails" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cei="http://schemas.microsoft.com/office/word/2026/wordml/cei" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl cr w16cei rd w16du wp14"><w16cex:commentExtensible w16cex:durableId="6BF896E3" w16cex:dateUtc="2026-12-12T10:11:00Z"/><w16cex:commentExtensible w16cex:durableId="01F39E3E" w16cex:dateUtc="2026-12-12T10:16:00Z"/><w16cex:commentExtensible w16cex:durableId="54D59D54" w16cex:dateUtc="2026-12-12T10:18:00Z"/><w16cex:commentExtensible w16cex:durableId="14C5D838" w16cex:dateUtc="2026-12-12T10:20:00Z"/><w16cex:commentExtensible w16cex:durableId="07BA976E" w16cex:dateUtc="2026-12-13T01:28:00Z"/><w16cex:commentExtensible w16cex:durableId="58BDB124" w16cex:dateUtc="2026-12-13T01:47:00Z"/></w16cex:commentsExtensible>

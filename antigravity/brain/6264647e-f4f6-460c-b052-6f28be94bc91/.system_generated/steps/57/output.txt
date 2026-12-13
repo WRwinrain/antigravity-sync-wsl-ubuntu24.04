@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+image1.png (3120, 1860) RGBA (299.9994, 299.9994)
+image2.png (2931, 1191) RGBA (299.9994, 299.9994)

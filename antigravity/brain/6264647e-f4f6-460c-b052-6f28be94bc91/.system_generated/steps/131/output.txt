@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+
+================ VALIDATING v18(교수님메모유지) ================
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/6264647e-f4f6-460c-b052-6f28be94bc91/scratch/validate_v18.py", line 105, in <module>
+    t_v1 = validate_docx(V1, "v18(교수님메모유지)")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/.gemini/antigravity/brain/6264647e-f4f6-460c-b052-6f28be94bc91/scratch/validate_v18.py", line 24, in validate_docx
+    ET.fromstring(data)
+  File "/usr/lib/python3.12/xml/etree/ElementTree.py", line 1335, in XML
+    parser.feed(text)
+xml.etree.ElementTree.ParseError: unbound prefix: line 2, column 219114

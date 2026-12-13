@@ -1,0 +1,61 @@
+The search for "ToF array sensor 16x16 32x32 64x64 80x60 100x100 module price Jetson" returned the following summary:
+When looking for **Time-of-Flight (ToF) array sensors and modules** compatible with **NVIDIA Jetson** platforms (such as Jetson Nano, Orin Nano, or Xavier NX), the market offers options ranging from low-resolution multi-zone ranging sensors to higher-resolution 3D depth cameras. 
+
+A breakdown of typical resolutions, representative module examples, approximate pricing, and Jetson compatibility is detailed below:
+
+---
+
+### 1. Ultra-Low & Low-Resolution Arrays (16x16 to 64x64)
+These are typically direct ToF (dToF) SPAD (Single-Photon Avalanche Diode) array sensors used for gesture recognition, precise multi-zone obstacle detection, or short-range robotics.
+* **16x16 Arrays (e.g., STMicroelectronics VL53L8 / Custom SPAD modules like Playing With Fusion FDQ-36102):**
+  * *Features:* Multi-zone distance tracking, often communicating via I²C or CAN[1][2]. 
+  * *Price Range:* 
+    * Bare breakout/evaluation boards: **$50 – $150 USD**
+    * Rugged industrial modules (e.g., CAN-based 16x16 enclosures): **$300 – $360 USD**[2]
+  * *Jetson Integration:* Usually connected via I²C or USB-to-I²C/CAN adapters; requires custom driver implementation or user-space scripts (Python/C++).
+* **32x32 / 48x32 / 64x64 Arrays (e.g., ams OSRAM TMF8829 or specialized industrial sensors):**
+  * *Features:* Configurable multi-zone depth matrices (up to an 80° FOV)[3].
+  * *Price Range:* Evaluation kits or specialized engineering modules generally cost **$200 – $600+ USD**.
+  * *Jetson Integration:* Handled via host microcontroller or direct SPI/I²C interface with vendor-provided API libraries.
+
+---
+
+### 2. Medium-Resolution Arrays (80x60)
+An 80x60 resolution is very common for compact 3D ToF smart cameras used in people counting, gesture tracking, and basic robotic mapping[4].
+* **Examples:** Gigabyte 3D ToF Sensing Camera (Ethernet/USB variants) or industrial 80x60 modules.
+* *Price Range:* **$250 – $450 USD** for packaged standalone smart camera units.
+* *Jetson Integration:* Frequently interface via **Gigabit Ethernet (RJ45)** or USB, making them fully platform-agnostic. They stream point clouds directly into Jetson via vendor SDKs or OpenCV/ROS[4].
+
+---
+
+### 3. Standard High-Resolution ToF Modules (Popular on Jetson: 240x180)
+While your query mentions up to 100x100, the most popular, cost-effective drop-in **MIPI-CSI2** ToF modules built specifically for NVIDIA Jetson and Raspberry Pi step up directly to a **240x180 resolution** (such as the widely used Arducam ToF series)[5].
+* **Example:** *Arducam 240x180 ToF Depth Camera Module (e.g., Arducam B0410)*[6]
+  * *Features:* Real-time point clouds and depth maps at 30 fps, 4-meter range, onboard 940nm VCSEL illuminator, V4L2-based Linux kernel driver[6][7].
+  * *Price Range:* **$50 – $70 USD** (MSRP)[5][8].
+* **Jetson Integration:** Excellent out-of-the-box compatibility. They connect directly to the Jetson MIPI-CSI camera connector and include pre-compiled V4L2 drivers, C++/Python SDKs, and ROS support[6][7].
+
+---
+
+### Summary Table of Approximate Pricing
+
+| Resolution | Typical Application | Interface to Jetson | Approx. Price Range |
+| :--- | :--- | :--- | :--- |
+| **16x16** | Zone touch, close proximity | I²C / SPI / CAN | **$50 – $350 USD**[1][2] |
+| **32x32 to 64x64** | Low-res spatial tracking | SPI / I²C / USB | **$200 – $600+ USD** |
+| **80x60** | People counting, simple avoidance | Ethernet / USB | **$250 – $450 USD**[4] |
+| **240x180** *(Standard)* | Robotics 3D mapping, point clouds | MIPI-CSI2 / USB | **$50 – $100 USD**[6][8] |
+
+*Note: If you specifically require a discrete **sensor chip** (die/package) rather than a ready-to-use module, component pricing drops significantly for volume orders, but they require custom PCB design and optical tuning.*
+
+Sources:
+[1] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtIDOTcfO08vX-zdgAtTsrzn35EZ9p461cTazZA0RY29YQF1UeXbVqRKunKDa87LsvI2AP-5bAwlOrWeKZZPFwxYgr1AuZ5VFBpBCtkVPFZipMZr0besCdjglrOtm92vg_ajeX82gZ6tGj5d9cuE9dTeNCFTll3QZLjVc6m6U0P18AsYjlbqMXvxbpFllbut94XN3FQR4IRd7_R8aRDW5h9XyfRESdFyZ0Ddfi9gT1tN9wYTLDfAzMSXsoR7Y8H9DnoZhg-7xh4dUnX1chAth4hDB6zz9C)
+[2] [playingwithfusion.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFptIqMbgWFnjV4W8NGQWJlPcF89wiwsonvzh6GbXeSTZosWY7x1-oibR4cdXB4O3j_WgiavM2ZYQfwK4dku4abtI--Hf_0I5za0lv65kxTNvqp9Cf_05HDMSvkYTfagQoR0mA=)
+[3] [ams-osram.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5uN92FEKn_myKi-MCrXJZ6kbMot8Klg40v3l2Qu64y0VBFYMkSYB3nMDoRSXYhbesA3msjVuDjZBt5C8hgn0OiI6d7wcWVbmSjac7xo2FFyfuhBKIvQcaqzF48fVJ9qKjfiLSFko3TT-EjpgubhfGYRideFuwEtCI-RVsCgRoY9hXDNzAez0=)
+[4] [mvasiaonline.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcnOxZ4kVJIDp5Xe6Di4WZTrdGVuZm9xm5eXxbsIGltiwql5eRJFKuEPorBoGdvISxINqFawJvHgH2zP-_2aX_cZNAM3Dn1wmmJ7rrf_rFgNlTCRCDTVCknSmC4DrO4SRcv1-nE4mdQqv2irnf9_DMAbGSH3K2so6aHnY_Uo0WVVN4ogE_2eDs6Yi8DuXeAOMJY2xUKrhVPFxAe1_mq6DWRvhfbojerqqrLTY=)
+[5] [arducam.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvD0OZGeL-iGn2IDRF9QgiiaOLGmEibSu-W6AO8ruhLIvOBobatqBhH4WMHSNu11xTcGOLbqprAPDaCtMjvFepELOTaXZ_k17TzTGXnRTC4N6VoCFF1gwP1Q5fiTCbzUjxuQR8LNcWvlCz9kSKeXQ6EyMR3oBVK8MEEwDYK1A6Q52ZV31ApEwi_w==)
+[6] [robotshop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGWBl9-Jn3bz3ICfyQYNlXLFftw2P7zfT389lAK4T7GwV1p7fXJuJrbj5zH0SV4JrzIyrf3WTkqBFhpDVLiTS9tUZZIOIYelaJAbQMzAj6xDroyUH-A8wBfr26Qrnx_06JAA86a_K-okrf8raji8cDk89dvS4VMYtAIp8D5k5eTfMSFHGDOmmtuHSRLU3a8N2p7FE7TTtf7eXBO12JLAFTEA==)
+[7] [vctec.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGxH8f14UBatUa98Sduy_XjXioHOn52UvPPWFsxlVUA67bW5yo0bcXG5g2K91nuMEsA6MTgh4vl9Y69NsZuiFvMylF8gJc_N7zqqPTPRd_OX-64wGEznm_sseosOU2FXMEH5gxRfPgr8mkCSQI0wdIzWS4fIpxLx25xHj6BwLXvXeHoOoIZzRwn7juEeefVqMa2krFZppvzbSlT_BoxbU3LQuYs9EH7PvENrGAl6Rd7z0L7raWPSD6uUbQ3CT6xRbwOGF0I1MYtdfXl52D_vvHTAPpROfpOF2i_Fo7DVxkNoKb3WGh39FI9v598tcO1w==)
+[8] [mybotshop.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCk7-YWlAli-shZEcTVgVOhcKNmhVi1aLF2XOuBxRsGrd1IOgA6SbS8BRzbn7FJ-WI4PIFqH3N1zVUqQM3SmK98O5VH5rEo4Q3A5RI_VchHmX4XKlz77qjwKTeWqp903x558uDUUATSP1N0-_xnQO0tQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

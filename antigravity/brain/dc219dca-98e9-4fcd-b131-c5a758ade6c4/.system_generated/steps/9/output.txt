@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+report_chart_data:
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월  2 01:05 .
+drwxr-xr-x 16 winrain winrain 4096 12월 12 01:14 ..
+-rw-r--r--  1 winrain winrain    0 12월  2 01:05 .gitkeep
+
+test/test_output/da3_sensor_distance:
+합계 24
+drwxr-xr-x 5 winrain winrain 4096 12월  9 08:53 .
+drwxr-xr-x 3 winrain winrain 4096 12월  9 08:53 ..
+drwxr-xr-x 4 winrain winrain 4096 12월  9 08:53 01_raw_absolute
+drwxr-xr-x 4 winrain winrain 4096 12월  9 08:53 02_calibrated_from_absolute
+drwxr-xr-x 4 winrain winrain 4096 12월  9 08:53 03_calibrated_from_relative
+-rw-r--r-- 1 winrain winrain 3592 12월  9 08:53 summary_report.txt
+
+test_result:
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월  2 01:05 .
+drwxr-xr-x 16 winrain winrain 4096 12월 12 01:14 ..
+-rw-r--r--  1 winrain winrain    0 12월  2 01:05 .gitkeep

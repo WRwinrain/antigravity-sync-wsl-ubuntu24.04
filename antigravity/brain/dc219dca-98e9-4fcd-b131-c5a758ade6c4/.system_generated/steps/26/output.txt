@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+CamA_D0.3_sg w,h: None None K: [[3616.77, 0.0, 1227.84], [0.0, 3619.06, 1061.22], [0.0, 0.0, 1.0]] keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion']
+CamA_D3.0_mt w,h: None None K: [[3602.75, 0.0, 1263.17], [0.0, 3602.41, 1079.77], [0.0, 0.0, 1.0]] keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion']
+CamB_D0.3_sg w,h: None None K: [[3616.77, 0.0, 1227.84], [0.0, 3619.06, 1061.22], [0.0, 0.0, 1.0]] keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion']
+CamB_D3.0_mt w,h: None None K: [[3595.1, 0.0, 1248.86], [0.0, 3593.88, 1058.88], [0.0, 0.0, 1.0]] keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion']

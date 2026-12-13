@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf: Noto Sans Mono:style=Regular
+/usr/share/fonts/type1/urw-base35/URWGothic-BookOblique.t1: URW Gothic:style=Book Oblique
+/usr/share/fonts/X11/Type1/URWGothic-Demi.pfb: URW Gothic:style=Demi
+/usr/share/fonts/type1/urw-base35/URWGothic-DemiOblique.t1: URW Gothic:style=Demi Oblique
+/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf: URW Gothic:style=Book
+/usr/share/fonts/X11/Type1/URWGothic-BookOblique.pfb: URW Gothic:style=Book Oblique
+/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf: Droid Sans Fallback:style=Regular
+/usr/share/fonts/type1/urw-base35/URWGothic-Book.t1: URW Gothic:style=Book
+/usr/share/fonts/X11/Type1/URWGothic-DemiOblique.pfb: URW Gothic:style=Demi Oblique
+/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf: URW Gothic:style=Demi
+/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf: URW Gothic:style=Book Oblique
+/usr/share/fonts/truetype/noto/NotoSansMono-Bold.ttf: Noto Sans Mono:style=Bold
+/usr/share/fonts/truetype/noto/NotoMono-Regular.ttf: Noto Mono:style=Regular
+/usr/share/fonts/type1/urw-base35/URWGothic-Demi.t1: URW Gothic:style=Demi
+/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf: URW Gothic:style=Demi Oblique
+/usr/share/fonts/X11/Type1/URWGothic-Book.pfb: URW Gothic:style=Book

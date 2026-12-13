@@ -1,0 +1,56 @@
+Command exited with code 0.
+
+Command output:
+test/test_input/01_1DToF_sample:
+합계 32
+drwxr-xr-x 7 winrain winrain 4096 12월  9 08:53  .
+drwxr-xr-x 4 winrain winrain 4096 12월  9 08:53  ..
+drwxr-xr-x 2 winrain winrain 4096 12월  9 08:53 '001. Image_20260828160535698'
+drwxr-xr-x 2 winrain winrain 4096 12월  9 08:53 '002. Image_20260828160644358'
+drwxr-xr-x 2 winrain winrain 4096 12월  9 08:53 '003. Image_20260828160813612'
+drwxr-xr-x 2 winrain winrain 4096 12월  9 08:53 '004. Image_20260828160925872'
+-rw-r--r-- 1 winrain winrain 2657 12월  9 08:53  01_1DToF_sample.json
+drwxr-xr-x 2 winrain winrain 4096 12월  9 08:53  calibration
+
+test/test_input/02_8x8ToF_sample:
+합계 48
+drwxr-xr-x 7 winrain winrain  4096 12월  9 08:53  .
+drwxr-xr-x 4 winrain winrain  4096 12월  9 08:53  ..
+drwxr-xr-x 2 winrain winrain  4096 12월  9 08:53 '001. Image_20261202192350860'
+drwxr-xr-x 2 winrain winrain  4096 12월  9 08:53 '002. Image_20261202192414753'
+drwxr-xr-x 2 winrain winrain  4096 12월  9 08:53 '003. Image_20261202192438496'
+drwxr-xr-x 2 winrain winrain  4096 12월  9 08:53 '004. Image_20261202192522257'
+-rw-r--r-- 1 winrain winrain 17015 12월  9 08:53  02_8x8ToF_sample.json
+drwxr-xr-x 2 winrain winrain  4096 12월  9 08:53  calibration
+
+test_dataset:
+합계 112
+drwxr-xr-x 28 winrain winrain 4096 12월  2 01:07 .
+drwxr-xr-x 16 winrain winrain 4096 12월 12 01:14 ..
+-rw-r--r--  1 winrain winrain    0 12월  2 01:05 .gitkeep
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D0.3_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D0.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D0.7_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D1.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D1.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D1.5_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D1.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D2.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D2.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D2.5_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D2.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D3.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamA_D3.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamB_D0.3_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamB_D0.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:06 CamB_D0.7_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D1.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D1.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D1.5_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D1.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D2.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D2.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D2.5_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D2.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D3.0_mt
+drwxr-xr-x 23 winrain winrain 4096 12월  2 01:07 CamB_D3.0_sg

@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+="3562615" /><wp:effectExtent l="0" t="0" r="0" b="0" /><wp:docPr id="101" name="Chart 1" /><wp:cNvGraphicFramePr><ns6:graphicFrameLocks noChangeAspect="1" /></wp:cNvGraphicFramePr><ns6:graphic><ns6:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><ns7:pic><ns7:nvPicPr><ns7

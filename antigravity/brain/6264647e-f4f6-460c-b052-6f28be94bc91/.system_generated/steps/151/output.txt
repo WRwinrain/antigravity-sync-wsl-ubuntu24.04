@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx -> file:///home/winrain/projects/MonoDistVision/%EC%88%9C%EC%B2%9C%ED%96%A5%EB%8C%80%ED%95%99%EA%B5%90%20%EC%97%B0%EA%B5%AC%20%EA%B0%9C%EB%B0%9C%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%AC%B8%EC%9D%98%EC%82%AC%ED%95%AD%20%EB%8B%B5%EB%B3%80%EC%84%9C_v18%28%EA%B5%90%EC%88%98%EB%8B%98%EB%A9%94%EB%AA%A8%EC%9C%A0%EC%A7%80%29.docx
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx -> file:///home/winrain/projects/MonoDistVision/%EC%88%9C%EC%B2%9C%ED%96%A5%EB%8C%80%ED%95%99%EA%B5%90%20%EC%97%B0%EA%B5%AC%20%EA%B0%9C%EB%B0%9C%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%AC%B8%EC%9D%98%EC%82%AC%ED%95%AD%20%EB%8B%B5%EB%B3%80%EC%84%9C_v18%28%EC%88%98%EC%A0%95%ED%91%9C%EC%8B%9C_%EB%A9%94%EB%AA%A8%ED%8F%AC%ED%95%A8%29.docx
+generate_fig2_schedule.py -> file:///home/winrain/projects/MonoDistVision/scripts/generate_fig2_schedule.py

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+fig2_v18.png: f0d0693f9154c250
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx image2: f0d0693f9154c250 match= True
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx image2: f0d0693f9154c250 match= True

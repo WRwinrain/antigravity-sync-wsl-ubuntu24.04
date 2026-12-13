@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+Built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx (926,267 bytes)
+Built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx (930,356 bytes)
+  Total comments: 37 (0..5 Sean Kim, 6..11 연구진 답글, 12..36 연구진 수정 메모)
+================ VALIDATING v18(교수님메모유지) ================
+  [PASS] All XML/.rels files parse cleanly, zero ns0/ns1, all mc:Ignorable declared.
+  [PASS] Comments 1:1 verified: 6 comments (starts=ends=refs=comments=extended=ids=extensible).
+  [PASS] All 987 w14:paraId attributes in document.xml are unique.
+  [PASS] oMath=29 (expected 29), drawings=2 (expected 2).
+  [INFO] Blue (#0066CC) highlighted runs: 0
+================ VALIDATING v18(수정표시_메모포함) ================
+  [PASS] All XML/.rels files parse cleanly, zero ns0/ns1, all mc:Ignorable declared.
+  [PASS] Comments 1:1 verified: 37 comments (starts=ends=refs=comments=extended=ids=extensible).
+  [PASS] All 987 w14:paraId attributes in document.xml are unique.
+  [PASS] oMath=29 (expected 29), drawings=2 (expected 2).
+  [INFO] Blue (#0066CC) highlighted runs: 71
+[PASS] V1 and V2 have 100% IDENTICAL body text!
+  [PASS] Zero leftover '((0.3' in v18.
+  [PASS] Zero leftover '0.3~0.7m' in v18.
+  [PASS] Zero leftover '방안 도출' in v18.
+  [PASS] Zero leftover '대안 도출' in v18.
+  [PASS] Zero leftover '방안을 협의함' in v18.
+  [PASS] Zero leftover '추가 협의함' in v18.
+  [PASS] Zero leftover '추진 여부를 결정함' in v18.
+  [PASS] Zero leftover '과제 협의 전' in v18.
+-rw-r--r-- 1 winrain winrain  14K 12월 13 12:15  scripts/generate_fig2_schedule.py
+-rw-r--r-- 1 winrain winrain 733K 12월 13 11:14 '순천향대학교 연구 개발에 대한 문의사항 답변서_v17-교수님피드백(메모).docx'
+-rw-r--r-- 1 winrain winrain 813K 12월 12 09:16 '순천향대학교 연구 개발에 대한 문의사항 답변서_v17.docx'
+-rw-rw-rw- 1 winrain winrain 905K 12월 13 12:22 '순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx'
+-rw-rw-rw- 1 winrain winrain 909K 12월 13 12:22 '순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx'

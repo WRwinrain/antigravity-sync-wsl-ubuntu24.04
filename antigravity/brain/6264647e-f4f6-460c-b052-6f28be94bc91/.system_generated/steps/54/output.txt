@@ -1,0 +1,32 @@
+The search for ""TMF8829" evaluation kit OR breakout board price Mouser DigiKey" returned the following summary:
+Pricing and availability for the **ams OSRAM TMF8829** (Multi-Zone Direct Time-of-Flight / dToF Sensor) evaluation and platform boards typically reference the following official manufacturer part numbers available via major distributors like DigiKey[1][2][3]:
+
+### 1. Official ams OSRAM Evaluation Boards
+
+* **TMF8829 Evaluation Kit / Demo Board** (`TMF8829_EVM_DB_DEMO`)
+  * **Description:** Full evaluation kit containing the evaluation module, enclosure, sample glass, and necessary USB cables[4].
+  * **Approx. Price (USD):** ~$248.49[5]
+
+* **TMF8829 Sensor Platform Evaluation Expansion Board / Shield** (`TMF8829_EVM_EB_SHIELD`)
+  * **Description:** Platform evaluation expansion / daughter card shield (used for interfacing with host controllers like Arduino or Raspberry Pi)[2][6].
+  * **Approx. Price (USD):** ~$98.36[7]
+
+---
+
+### 2. Alternative Breakout Boards (Third-Party)
+If you are looking for a compact, third-party **breakout board** rather than the official manufacturer bulky kit:
+* **ProtoCentral TMF8829 48×32 dToF Depth Imager Breakout** 
+  * Features QWIIC connectors, onboard level translation (3.3V/5V), and SPI/I²C support[8]. 
+  * Available through specialty open-source hardware storefronts (such as Tindie)[8].
+
+Sources:
+[1] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa1ud-a2z7ju14WMIwV3CImICmMAV5PRtWIGlhPxJH09dqn9Q3omdtHo4TTIHxKSsgkQeUCuHc3iP3mOL3hC9lKOfxu-V4hcz1ugM7cDVfU4FtIV5-Mk4CkcmtjmWTGSfbmVB9Pt6IlteN2C656OqiGfjJdfybZUFRGxEUtbzbPqeXHRXdf1WIcA==)
+[2] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRuwXHmV4byb4nMWfdQfXjeZo9epznfhYJx2-g371YoGouJ93nzs5eFkkipLYFLFYEPTQktf9O3KpvZZhENQZz2imMmvvOdL-Z6cyUftqj82eFVk4GDFsLytIt7CHJBBNi0F40YlCA5RapjFD4B5MCon04LxByg6-mz_fFUeYQkky9wpWooZ-BnD_F)
+[3] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK7bAmQgx8-T6xTo2W6bwmUceHscp6LczkYkFjRQ-ttT3dk_U27b6qVUNP09hyooQDynsU7WGwNZd1bitQhT6Dxyr6p3ukiCcrpxHRhYKJo-6gYnoEUrlo9aKTK-0lP-ABr2Tyk7Cj-1Yc5HsB8IXH0-3ZDq4sIrSDMqlSwm3D7RSS_amV5LQ2titV7yH1EQ==)
+[4] [element14.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMne5WPUjKPjkhY5NiR-EbtG46ySiwb5pWn0MzAp0SqTOLZBzVi_nBhR70-Eia8et31Qi9JDhY8pAIConnyeu5Y976qJ_To4OOQEUv8ClyND5aLsr3DpNyGiAdK6_MRRX4dbf3B6tT5Q74igEokaevETwI3sTfWODzzLmz5ZfFBQI-Cna2kMWW0Ix3dAkTCN_7yR5jkkXUnHQh)
+[5] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZkoa8hyfTQhBlVFShD2SpyP3KNBgfpZhRcESb8F1JZxokFbEDDh4UGc9FRY5P1JQynAm14Rwe24rHdz1iHdnLOTXAvVcMr0k1gJrcuKJymNYvTGySJsbKrLs7d5h0XzEhTxtdCtcMP38T7C_BRyS6vK8c7lmxuqpcwEZsVCmvFp9GCf6XQYbLrH4i_YBV6eA=)
+[6] [mouser.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx68WqXVBJ3YAtURbrHWd3xf3jyrmj8Qjb3QHafY1B2rZXkmGJUoTZTVKXXy20wMnPiqhQ9wDGAWC9WJEyrXbYo-VDf2XU0IPMTA72ovV2Ww5jqN89y9Y3AbOhhJ3rorU_jn8byqh3A0XA8z4dZ5bihoFhKjuERBNRxQ==)
+[7] [digikey.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6z4c11s7mJR-51UpKY1O_tD0qmPhlp3HUcYtqdzGd-QZR4EqPc5lWlI0GcBIA81i8WCFAvWnI9JPhyLHTC1JDQ-D93YPlR5N4uPQbWpLwf1hXdTiwSU4IASLmBrZadWFtSubD70fh-kgee8dvkBC5FBUTd2SY1MhW3mNpLFLrA-Mc077vb6zXbN6ECJe78Bl0)
+[8] [tindie.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW2CG1pkNCYAWzoBnELHTYkFIrmcU7F76C5aPT1sDwePTiSfo_dSqEjXrWUd-8RRX7jmOt9M1fJQu7q0ZpCsEPT8vgKyXR1YQELy5KvzdKS280hXE-OyqyJmH9bT5arNbr4qJ47Imh81ZM3nRRfveasOo_2SA3BlXUsO4m-t9BbMr6y54dSwzARXVITDAh)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

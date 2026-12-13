@@ -1,0 +1,14 @@
+The search for ""Sipeed MaixSense A010" OR "Arducam ToF" B0410 price USD" returned the following summary:
+The general USD price ranges for both modules are as follows:
+
+* **Sipeed MaixSense A010:** Typically priced around **$28 to $34 USD** (often found for roughly $33.99 on distributor sites like Seeed Studio)[1][2]. 
+* **Arducam ToF (Model B0410):** Generally retails around **$50 to $65 USD** (originally launched via crowdfunding around $29.99, with standard retail/distributor pricing sitting closer to $50–$65 USD)[3][4][5].
+
+Sources:
+[1] [seeedstudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-PUSntyN4VFmL5GOvP2iX1BQCHEGjXy1sprBZ6e_Knc33cJgVXG3h7rLsJHwPxQQn9ABeKUe6zbR1mzNWodwva6Fst9b-LGZLZoP4jIEIQwTKaO1B6ngwlxe4IRTBKt3NwTsAnUXKjm5Dkphq77kJ8Qg9)
+[2] [medium.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ZnxqMtwCFYiI6TnTc1SbzJslu-RInV_UOSrDgSwK-50AwS5DMyF7ZmuGmqj3z3_OWltkedZNUJ9hJeINVtmifyd8uW_h_W0xanWfqreu5OLJMDWO5rMnMU_2Kp8lInMWvaxDKtk1TLd-Vb5tuKk5q_A9Cwq5mBzjSYtOeiybIbkRWNnfAlfm5RWyCUa3BrE4BqdDWPuefGS08zaoo1yEOeVsOuOICpniYwA=)
+[3] [arducam.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO7rJ-RyPeDcv6E7Q08p-xUwJUbpjieHYhXop6U4c6TLsEzTGDUQ2JfdqPAcGG7VGBgDAy44nknTnE9tQZVBx4nK-VdnDIzb6_UznEXvRrzUbxvNiOfCgpMzzlTV1EQ0kfjpLUn8VMhYxeF3f0NEAmZ5WYmPGcsF43)
+[4] [robotshop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57Xf6s1EmQ91QTwS0It7F-OCLUGGxhN2f5_AhXoSwyUppZcNxI41A8hXp2pM8MSSLUPuOwJQ8DXmkkE9BsKk7TPeusdDMOyX-b1QIf9vZJGp8QOxXq08in4-WwhHpiRmxbCSVHirdkNoWn0zWMVTUobzgWXZMJkHX8X9uLeR1fUaCsZ4BRUB3iIeQ7dKnx7LmwkidKQz58YXV18AgYkt1IjE=)
+[5] [electronics-lab.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4gJTb6hUqj565CfvyTV7j0_RlvN9j8VAYEWzKVju05PboINOubt3-KHwrCCT__dgr0UDnvZ0uYvUtzToYNylGFDe7_Xhl3zVr1bo0fUxcSAQjsmXEJDiojx0XQ14k7z7tvIcMDTYUQRFel08QMWYIJR_ehKhKR3EJyzviTaJtVzt1ci_CD74JYobuB3j8CZ8qXAduJw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

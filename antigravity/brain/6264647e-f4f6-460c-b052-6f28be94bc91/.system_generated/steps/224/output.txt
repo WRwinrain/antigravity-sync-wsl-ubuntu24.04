@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+================ VALIDATING v18(교수님메모유지) ================
+  [PASS] All XML/.rels files parse cleanly, zero ns0/ns1, all mc:Ignorable declared.
+  [PASS] Comments 1:1 verified: 6 comments (starts=ends=refs=comments=extended=ids=extensible).
+  [PASS] All 992 w14:paraId attributes in document.xml are unique.
+  [PASS] oMath=29 (expected 29), drawings=2 (expected 2).
+  [INFO] Blue (#0066CC) highlighted runs: 0
+================ VALIDATING v18(수정표시_메모포함) ================
+  [PASS] All XML/.rels files parse cleanly, zero ns0/ns1, all mc:Ignorable declared.
+  [PASS] Comments 1:1 verified: 37 comments (starts=ends=refs=comments=extended=ids=extensible).
+  [PASS] All 992 w14:paraId attributes in document.xml are unique.
+  [PASS] oMath=29 (expected 29), drawings=2 (expected 2).
+  [INFO] Blue (#0066CC) highlighted runs: 78
+[PASS] V1 and V2 have 100% IDENTICAL body text!
+  [PASS] Zero leftover '((0.3' in v18.
+  [PASS] Zero leftover '0.3~0.7m' in v18.
+  [PASS] Zero leftover '방안 도출' in v18.
+  [PASS] Zero leftover '대안 도출' in v18.
+  [PASS] Zero leftover '방안을 협의함' in v18.
+  [PASS] Zero leftover '추가 협의함' in v18.
+  [PASS] Zero leftover '추진 여부를 결정함' in v18.
+  [PASS] Zero leftover '과제 협의 전' in v18.
+=== 1. PACKAGE-LEVEL PRESERVATION ===
+Media v18_1: {'word/media/image1.png': 'ff93e27b0f272d99', 'word/media/image2.png': 'f97ab4fa8d9ba878'} (image1 identical=True)
+Headers/Footers/Notes identical: v17==v18_1 (True), v17==v18_2 (True)
+styles.xml hash identical: v17==v18_1 (True), v18_1==v18_2 (True)
+numbering.xml hash identical: v17==v18_1 (True), v18_1==v18_2 (True)
+=== 2. EQUATIONS (oMath) ===
+100% identical text: v17==v18_1 (True), v17==v18_2 (True)
+=== 3. BLOCK-BY-BLOCK AUDIT OF ALL 393 ORIGINAL v17 BLOCKS ===
+  - 100% UNCHANGED blocks : 369
+  - MODIFIED blocks       : 24
+  - 100% UNCHANGED cells  : 440
+  - MODIFIED cells        : 12
+--- LIST OF ALL MODIFIED ORIGINAL PARAGRAPHS ---
+--- LIST OF ALL MODIFIED ORIGINAL TABLE CELLS ---
+=== 4. REFERENCES [1]~[15] CHECK ===
+References header + [1]~[15] (16 blocks) 100% identical: True
+=== 5. ALL Q-HEADINGS & SECTION TITLES PRESERVATION ===
+=== 6. RAW XML BYTE-LEVEL PRESERVATION OF UNTOUCHED BLOCKS (v17_fb -> v18_1) ===
+  - 100% RAW XML IDENTICAL: 369
+  - Raw XML differs       : 0 -> []
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx | 발주: body=0, comments=0
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx | 납기: body=0, comments=0
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx | 수급: body=0, comments=0
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx | 발주: body=0, comments=0
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx | 납기: body=0, comments=0
+순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx | 수급: body=0, comments=0
+generate_fig2_schedule.py | 발주: 0
+generate_fig2_schedule.py | 납기: 0
+generate_fig2_schedule.py | 수급: 0

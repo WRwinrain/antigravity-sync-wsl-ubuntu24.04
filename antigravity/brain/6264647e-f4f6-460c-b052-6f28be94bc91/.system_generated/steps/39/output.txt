@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월  2 01:05 .
+drwxr-xr-x 16 winrain winrain 4096 12월 13 11:17 ..
+-rw-r--r--  1 winrain winrain    0 12월  2 01:05 .gitkeep

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v18(교수님메모유지).docx (926,232 bytes)
+Built: /home/winrain/projects/MonoDistVision/순천향대학교 연구 개발에 대한 문의사항 답변서_v18(수정표시_메모포함).docx (930,322 bytes)
+  Total comments: 37 (0..5 Sean Kim, 6..11 연구진 답글, 12..36 연구진 수정 메모)

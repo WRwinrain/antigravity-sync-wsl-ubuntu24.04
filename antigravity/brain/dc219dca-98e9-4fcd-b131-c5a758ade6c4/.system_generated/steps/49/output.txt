@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+CamA_D0.3_sg     | n= 80 | GT(cm):  4.2 ~ med  5.5 ~   5.5 | px:  402 ~  771
+CamA_D0.5_sg     | n= 80 | GT(cm):  4.2 ~ med  5.5 ~   5.5 | px:  213 ~  452
+CamA_D0.7_sg     | n= 65 | GT(cm):  9.0 ~ med 22.0 ~  22.0 | px:  448 ~ 1575
+CamA_D1.0_mt     | n=169 | GT(cm):  9.0 ~ med  9.0 ~  19.0 | px:  240 ~ 1075
+CamA_D1.0_sg     | n= 59 | GT(cm):  9.0 ~ med  9.0 ~  19.0 | px:  274 ~  942
+CamA_D1.5_mt     | n=167 | GT(cm): 15.0 ~ med 22.0 ~ 2200.0 | px:  371 ~  676
+CamA_D1.5_sg     | n= 61 | GT(cm): 17.9 ~ med 22.0 ~  22.0 | px:  400 ~  612
+CamA_D2.0_mt     | n=236 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  227 ~  480
+CamA_D2.0_sg     | n= 80 | GT(cm): 18.0 ~ med 18.0 ~  22.0 | px:  271 ~  438
+CamA_D2.5_mt     | n=195 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  225 ~  355
+CamA_D2.5_sg     | n= 65 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  236 ~  329
+CamA_D3.0_mt     | n=195 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  187 ~  292
+CamA_D3.0_sg     | n= 65 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  194 ~  280
+CamB_D0.3_sg     | n= 80 | GT(cm):  4.2 ~ med  5.5 ~   5.5 | px:  403 ~  757
+CamB_D0.5_sg     | n= 80 | GT(cm):  4.2 ~ med  5.5 ~   5.5 | px:  216 ~  451
+CamB_D0.7_sg     | n= 65 | GT(cm):  9.0 ~ med 22.0 ~  22.0 | px:  451 ~ 1569
+CamB_D1.0_mt     | n=187 | GT(cm):  9.0 ~ med  9.0 ~  19.0 | px:  240 ~ 1072
+CamB_D1.0_sg     | n= 65 | GT(cm):  9.0 ~ med  9.0 ~  19.0 | px:  283 ~  945
+CamB_D1.5_mt     | n=185 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  371 ~  664
+CamB_D1.5_sg     | n= 65 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  403 ~  610
+CamB_D2.0_mt     | n=240 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  234 ~  472
+CamB_D2.0_sg     | n= 80 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  255 ~  433
+CamB_D2.5_mt     | n=195 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  224 ~  353
+CamB_D2.5_sg     | n= 65 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  292 ~  426
+CamB_D3.0_mt     | n=195 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  188 ~  290
+CamB_D3.0_sg     | n= 65 | GT(cm): 18.0 ~ med 22.0 ~  22.0 | px:  194 ~  279

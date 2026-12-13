@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+=== ZIP CONTENTS COMPARISON ===
+  DIFF [Content_Types].xml: v17={'size': 2019, 'sha256': '566b356f66be'} | fb={'size': 2712, 'sha256': '923db2566322'}
+  DIFF docProps/app.xml: v17={'size': 1248, 'sha256': 'c34849776fcd'} | fb={'size': 775, 'sha256': '7b612f354a38'}
+  DIFF docProps/core.xml: v17={'size': 933, 'sha256': 'b3756f3a7247'} | fb={'size': 933, 'sha256': '9062a946d259'}
+  DIFF word/_rels/document.xml.rels: v17={'size': 1751, 'sha256': 'a1cba6e854cd'} | fb={'size': 2403, 'sha256': 'd72188138674'}
+  DIFF word/comments.xml: v17=None | fb={'size': 16699, 'sha256': '51ac97cf4a9c'}
+  DIFF word/commentsExtended.xml: v17=None | fb={'size': 2949, 'sha256': '274975a11cf4'}
+  DIFF word/commentsExtensible.xml: v17=None | fb={'size': 3457, 'sha256': '7ed5fe0f3dac'}
+  DIFF word/commentsIds.xml: v17=None | fb={'size': 3083, 'sha256': 'c1edbb7d634d'}
+  DIFF word/document.xml: v17={'size': 5546577, 'sha256': '948f3956d0a2'} | fb={'size': 787893, 'sha256': '9fd2e2b374df'}
+  DIFF word/endnotes.xml: v17={'size': 3152, 'sha256': '5424c0e36825'} | fb={'size': 3152, 'sha256': '8a9b67aae9b7'}
+  DIFF word/footnotes.xml: v17={'size': 3158, 'sha256': '2d24e6287cd6'} | fb={'size': 3158, 'sha256': '4b55df373bdf'}
+  DIFF word/people.xml: v17=None | fb={'size': 2761, 'sha256': '337f6580379d'}
+  DIFF word/settings.xml: v17={'size': 7476, 'sha256': 'd4239147951d'} | fb={'size': 7814, 'sha256': '998aa8643e50'}
+
+=== TRACKED CHANGES CHECK ===
+v17: {}
+fb : {}
+
+=== COMMENTS CHECK ===
+v17 comments count: 0
+fb  comments count: 6
+
+Total blocks: v17=393, fb=393
+Total flat lines: v17=487, fb=487
+Unified diff lines: 31
+
+=== HEADERS / FOOTERS / FOOTNOTES CHECK ===
+SAME word/endnotes.xml: ''
+SAME word/footer1.xml: '-  PAGE 1 -'
+SAME word/footnotes.xml: ''

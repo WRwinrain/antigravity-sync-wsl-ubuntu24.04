@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+합계 1876
+drwxr-xr-x 16 winrain winrain   4096 12월 13 11:17  .
+dr-xr-xr-x  3 winrain winrain     60 12월 13 11:19  ..
+drwxr-xr-x  8 winrain winrain   4096 12월  9 08:53  .git
+-rw-r--r--  1 winrain winrain    606 12월  2 01:05  .gitignore
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  .vscode
+drwxr-xr-x  5 winrain winrain   4096 12월  9 08:53  MDV
+-rw-r--r--  1 winrain winrain  11415 12월  9 08:53  README.md
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  checkerboard
+drwxr-xr-x  5 winrain winrain   4096 12월  2 01:05  checkpoint
+drwxr-xr-x  6 winrain winrain   4096 12월  9 08:53  dataset_manager
+drwxr-xr-x  8 winrain winrain   4096 12월  2 01:05  depth_algo
+-rw-r--r--  1 winrain winrain  55138 12월  9 08:53  execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  9 08:53  export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34145 12월  9 08:53  module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  26605 12월  9 08:53  module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 12월  2 01:05  note.md
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  requires
+drwxr-xr-x  2 winrain winrain   4096 12월  9 08:53  scripts
+drwxr-xr-x  4 winrain winrain   4096 12월  9 08:53  test
+drwxr-xr-x 28 winrain winrain   4096 12월  2 01:07  test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  test_result
+-rw-r--r--  1 winrain winrain     25 12월 12 00:45  v17_final_review.md:Zone.Identifier
+drwxr-xr-x  2 winrain winrain   4096 12월  2 01:05  venvs
+-rw-r--r--  1 winrain winrain  14661 12월  9 08:53  version.md
+-rw-r--r--  1 winrain winrain 749881 12월 13 11:14 '순천향대학교 연구 개발에 대한 문의사항 답변서_v17-교수님피드백(메모).docx'
+-rw-r--r--  1 winrain winrain 832363 12월 12 09:16 '순천향대학교 연구 개발에 대한 문의사항 답변서_v17.docx'
+./v17_final_review.md:Zone.Identifier
+./순천향대학교 연구 개발에 대한 문의사항 답변서_v17-교수님피드백(메모).docx
+./test/ToF_Sensor_Depth_Calibration_Report_KO.docx
+./test/ToF_Sensor_Depth_Calibration_Report_EN.docx
+./순천향대학교 연구 개발에 대한 문의사항 답변서_v17.docx

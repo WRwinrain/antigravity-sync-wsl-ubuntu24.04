@@ -1,0 +1,26 @@
+The search for ""Livox Mid-360" OR "Orbbec Femto Bolt" OR "Basler blaze" ToF camera price USD" returned the following summary:
+Here is the general price comparison in USD for the requested sensors and cameras:
+
+1. **Livox Mid-360 / Mid-360S** (Note: Technically a hybrid solid-state 3D LiDAR utilizing laser time-of-flight principles rather than a standard camera-format ToF sensor)[1][2]
+   * **Approximate Price:** **$750 – $900 USD** (Standard retail/regular distributor pricing sits around $899 USD, with variants or newer revisions like the Mid-360S spanning roughly $750 to $900)[3][4][5].
+
+2. **Orbbec Femto Bolt** (Indirect Time-of-Flight (iToF) 3D camera / Azure Kinect alternative)[6]
+   * **Approximate Price:** **$418 – $525 USD** (Widely retailed around $418 USD via official channels, though third-party industrial machine vision distributors may list it up to ~$525 USD)[7][8].
+
+3. **Basler blaze** (Industrial Time-of-Flight camera series, e.g., blaze-101 / blaze-102 using Sony DepthSense™)[9][10][11]
+   * **Approximate Price:** **~$1,700 – $1,800+ USD** (Basler lists the net list price around €1,579 EUR, which roughly translates to **$1,700 – $1,800 USD** depending on current exchange rates and regional industrial distributor markups)[9].
+
+Sources:
+[1] [sonnyrobotics.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNMs77mUm8Bn8GO6LrKVM6bDY6b4WsDSGOMI-3AE2Rdv76aAyWk84DxZxXoYuCuNEArZtmLfS88MzMBTc0c8YRPyNRh266TsAu0CfXM9r2zUFyP9ncRszJqR2NEBznofpsthvKTGY=)
+[2] [ebay.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFg9oF5oSIq_HbIprUdhkhRU6_NcrxfMZ5qSWV_K4yHKfXO4vhiFIkWQ655fEObYuGIfv-InECONrdTkFK87Xugcph9NaNF4X_SIy9esTt25Ayygfnq06zNu7c)
+[3] [aifitlab.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwgRVkoIG29lM6sLt5xfJMQ9VhA1OPC8cXnP5yI20eRjJlZp5k2eyOQMnC3JxaRVwzZ9YlE8gDWWpxc99MUu6NLxW4H81cWt7NAf_sL21TesTw-Cu4R1GFn7iYCmYL_fN1CSbiStbR)
+[4] [robotopian.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElRexLr8Oxcoy4GHxj2fEvJjEK9W4TPXcZfcDkomTJsXIf7Yp_sdbM6ThwCIsSjEHmDKFwzlyE1MbChV6TYTQ9jmM0GJeL_s1eUTeEvZ-kCFr6_daQcVlY2rC-s8TkspW7sKAmhKpEtNY=)
+[5] [mylidarstore.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYvjB_-583uTX3KEr5y55eAKJV_6Fdfu72TGM8LvjWPCkakNbvnrY7gpAvpS3Q3N8iMaloGU7iMZEkIFmn4c4YRh7Uv4-x4XP2VUjfyEpiOoBpGBkWPmhdJOjzfEzhoPE=)
+[6] [orbbec.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKbiZ0EnS2a30hJfXnaWPb1TgsijXAgiGaoSSuaea2BRpXBKVR37W564Yvl6PdY9QMxO1FcX6WjeHO4IpAGKcedZ48hVF1gGWxngxTGp-GCYOCDvTpDyqy6b43oxQ3mBAeSA==)
+[7] [sodavision.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk0PMvjExcjmRf0DUAHmXka_NDIS6Il_IAu67ncerXnW8_kPVIZ4Sdxqmo9Md9EPqda6SGFg9BoBFoRbU6s0tzbwD_kyczICY7OZ2-cR98Tzg-H01V6BMzO9xUtM05yiMd4xiSvsH7W0pQ_tnUJI_c)
+[8] [knoxlabs.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvSIYQqPb7dWI7Ieuhkc4H6DmstkBqfxipKPe3SxFk2d0V6Z6tDbo7T-CFz7jfbcYgYB-ca1BkCx1_u9TbQnCXTOLi9rGNmwfv5hHac3RwCyUt6-3XBjf5Rlpz7xTyS9E7X2s__qR4neI=)
+[9] [baslerweb.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKyS3qCwI063pFrxm80IFWw5T908R57eYruQdgoFI-Te7g5IHo9wEO9hR-rWpfrKg-nGCNYX7-E44yqvR1yb5p-kbtFmQLQgiamajGEYWDwDYgrxIlmdQ7GrqBAKvBmKdHjw==)
+[10] [baslerweb.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8d9bMSF4IxYygCfPen9w0u1-ZxJf2XAGRJ3jcWg_kWFrGWxVnMlWMt0gydvaAymwxCLdDExMZnqMuLDSgUsOVJM-aVHRa-yBk66YGHyDbtA-r59f-EiGJpyO8iVPBZ_ghRw==)
+[11] [pyramidimaging.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEo20C_Kx1I7BJiZuEF6cYY6Azydxc4UJlmMhImTLqE7O4Zd2E_XtkBHLjOy-MmBpGc7PbqrcN5oRoBhfhiLHUFCbidWX76HXYoYHGvFR8IiRzgIh_Fs1IHRdqMjWDno2NOpcWbUZhRW_-5nzbcUxk)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.
