@@ -1,0 +1,109 @@
+The search for ""VL53L1X" python raspberry pi i2c_bus pimoroni smbus2" returned the following summary:
+To use the **Pimoroni VL53L1X** Time-of-Flight sensor Python library on a Raspberry Pi, the package relies heavily on **`smbus2`** under the hood to handle I2C communication across specified bus numbers (such as `i2c_bus=1`)[1][2].
+
+Here is a complete guide on how to enable I2C, install the required packages, and run a basic Python script.
+
+---
+
+### Step 1: Enable I2C on your Raspberry Pi
+Before interacting with any I2C device, the interface must be active[1]:
+1. Run configuration tool:
+   ```bash
+   sudo raspi-config
+   ```
+2. Navigate to **Interface Options** -> **I2C** and choose **Yes** to enable it[1].
+3. Reboot your Pi:
+   ```bash
+   sudo reboot
+   ```
+
+To verify your sensor is wired properly and physically detected, check your I2C devices[3]:
+```bash
+sudo apt install i2c-tools
+i2cdetect -y 1
+```
+*(You should see `29` show up on the grid, which is the default I2C address for the VL53L1X).*
+
+---
+
+### Step 2: Install the Python Library and Dependencies
+
+Depending on your version of Raspberry Pi OS (such as *Bookworm* or newer, which enforces externally managed environments), choose one of the installation methods below:
+
+#### Option A: Using a Virtual Environment (Recommended for newer OS versions)[1]
+```bash
+python3 -m venv --system-site-packages ~/.virtualenvs/vl53l1x
+source ~/.virtualenvs/vl53l1x/bin/activate
+pip install vl53l1x
+```
+
+#### Option B: Global Installation (Traditional)[1][4]
+If you are using an older OS or don't mind global installation:
+```bash
+sudo pip install smbus2 vl53l1x
+```
+*(Note: If you encounter an "externally managed environment" error on newer Raspberry Pi OS versions without a venv, you can bypass it using `sudo pip install --break-system-packages vl53l1x`[1]).*
+
+---
+
+### Step 3: Python Code Example
+
+Create a python script (e.g., `distance.py`) and use the following template. It explicitly defines the `i2c_bus` and handles initializing the sensor via `smbus2`[1][2]:
+
+```python
+import time
+import VL53L1X
+
+# Initialize the VL53L1X sensor
+# i2c_bus=1 is the default hardware I2C bus on most Raspberry Pis (SDA1/SCL1)
+# i2c_address=0x29 is the default factory I2C address
+tof = VL53L1X.VL53L1X(i2c_bus=1, i2c_address=0x29)
+
+# Open the communication channel to the sensor
+tof.open()
+
+# Start ranging
+# Distance modes:
+# 0 = Unchanged
+# 1 = Short Range (up to ~1.3m)
+# 2 = Medium Range (up to ~3m)
+# 3 = Long Range (up to ~4m)
+tof.start_ranging(1) 
+
+try:
+    print("Starting distance measurements. Press Ctrl+C to exit.")
+    while True:
+        # Grab the range in millimeters (blocking call until a reading is ready)
+        distance_in_mm = tof.get_distance()
+        
+        if distance_in_mm != -1:
+            print(f"Distance: {distance_in_mm} mm")
+        else:
+            # If a measurement fails, check why using status strings
+            status_str = tof.get_range_status_string()
+            print(f"Measurement rejected/invalid: {status_str}")
+            
+        time.sleep(0.05)
+
+except KeyboardInterrupt:
+    print("\nStopping sensor...")
+    tof.stop_ranging()
+```
+
+---
+
+### Troubleshooting Common Issues
+
+1. **`FileNotFoundError: [Errno 2] No such file or directory: '/dev/i2c-1'`**
+   * **Cause:** I2C is disabled in your Pi settings[2]. 
+   * **Fix:** Re-run `sudo raspi-config` to enable I2C and restart your Raspberry Pi[1][2].
+2. **Multiple Sensors / Custom Buses**
+   * If you are using software-emulated I2C buses (like with certain displays/HATs) or utilizing an I2C multiplexer, run `ls /dev/i2c-*` to find your target bus number and pass it directly into the initialization line (e.g., `i2c_bus=3`)[1].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLhn9ESyXRsA4f9I-j4tE0gUCgVn6ZR309RXPUJP3URygl-RSUHmM8fYPvnu1cHm6t4xVCk-lRYEB4z_tVy1hfi1z5P6hnGY9c6voKvTGozcuC0xk9aOTaQbsx6uV3WII=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESqHtIDUCibgppFGEbmVOdL3pvHGStMdg6OMPYT-2BQcL4ZJSiDfNpWcC4Otr41Qq1EzW2RlT8NgCMb_o9bEmDz0qvEt56Qk91zDFJUgtZlXuSNMQiripopfHqwtHr2TEgQd70vjuQG2Bn)
+[3] [pimoroni.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5uCwlYCi3EHRBPT_4eX3vkkrCDgM2jVr8gAehV4sFnTFirf1WdAHxkmt13k_4qh_w2RpGnryKiXT25ViOi-j0t5eTegIrpS2GkiYum5kIkcjjEmWzU7KKv9XoS_cRmzMqf-_61rPxa5N4qk7cyo2Jd89CMjorJg7s_geRU7c-hDEZ3cIuPMAfinWJuAocV6cB)
+[4] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYusHoIDadIwcWEhQ2B2C70OO9KDtXmIvD8ga8CJnWdROfamTE3usz78DM5U2K0d2VA4EXB2yKcPAd0eFmXfz7qu9CdqKWQT3M_dCFadlFEM0Ba0F1LXZFCFH3MMU=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

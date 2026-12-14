@@ -1,0 +1,152 @@
+Command exited with code 0.
+
+Command output:
+합계 324
+drwxr-xr-x 17 winrain winrain   4096 12월 14 16:24 .
+dr-xr-xr-x  3 winrain winrain     60 12월 14 17:18 ..
+drwxr-xr-x  8 winrain winrain   4096 12월  3 18:55 .git
+-rw-r--r--  1 winrain winrain    606 12월  1 13:43 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+drwxr-xr-x  6 winrain winrain   4096 12월  3 16:50 MDV
+-rw-r--r--  1 winrain winrain  11415 12월  3 18:03 README.md
+drwxrwxrwx  2 winrain winrain   4096 12월  3 17:55 __pycache__
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17 depth_algo
+-rw-r--r--  1 winrain winrain  55138 12월  3 16:54 execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  3 17:55 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34145 12월  3 18:53 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  26605 12월  3 18:53 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36 requires
+drwxrwxrwx  3 winrain winrain   4096 12월  2 13:21 scripts
+drwxr-xr-x  5 winrain winrain   4096 12월  4 14:29 test
+drwxr-xr-x  4 winrain winrain   4096 12월  4 15:01 test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 test_result
+drwxr-xr-x  3 winrain winrain   4096 12월  2 11:04 venvs
+-rw-r--r--  1 winrain winrain  14661 12월  3 18:53 version.md
+--- MD files ---
+/home/winrain/projects/MonoDistVision/note.md
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md
+/home/winrain/projects/MonoDistVision/README.md
+/home/winrain/projects/MonoDistVision/checkpoint/patchrefinerv2/README.md
+/home/winrain/projects/MonoDistVision/checkpoint/metadepth/README.md
+/home/winrain/projects/MonoDistVision/checkpoint/nddepth/README.md
+/home/winrain/projects/MonoDistVision/version.md
+/home/winrain/projects/MonoDistVision/module_guide_algorithm.md
+--- test/test_input ---
+/home/winrain/projects/MonoDistVision/test/test_input
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/001. Image_20260828160535698
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/002. Image_20260828160644358
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/003. Image_20260828160813612
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/004. Image_20260828160925872
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/01_1DToF_sample.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/001. Image_20261104121508400.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/002. Image_20261104121645839.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/003. Image_20261104120947519.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/004. Image_20261104121029012.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/005. Image_20261104121104879.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/006. Image_20261104121233789.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/007. Image_20261104121400640.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/calib_config.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/calib_corners_cache.json
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/calibration/calib_result.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/001. Image_20261202192350860
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/002. Image_20261202192414753
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/003. Image_20261202192438496
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/004. Image_20261202192522257
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.raw_backup
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/001. Image_20261104121508400.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/002. Image_20261104121645839.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/003. Image_20261104120947519.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/004. Image_20261104121029012.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/005. Image_20261104121104879.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/006. Image_20261104121233789.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/007. Image_20261104121400640.bmp
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/calib_config.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/calib_corners_cache.json
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/calibration/calib_result.json
+--- MDV/sensors ---
+/home/winrain/projects/MonoDistVision/MDV/sensors
+/home/winrain/projects/MonoDistVision/MDV/sensors/__init__.py
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/__init__.cpython-310.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/__init__.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/base.cpython-310.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/base.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/registry.cpython-310.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/registry.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_1d.cpython-310.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_1d.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_zone.cpython-310.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/__pycache__/tof_zone.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json
+/home/winrain/projects/MonoDistVision/MDV/sensors/registry.py
+/home/winrain/projects/MonoDistVision/MDV/sensors/samples
+/home/winrain/projects/MonoDistVision/MDV/sensors/samples/.gitkeep
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py
+--- dataset_manager ---
+/home/winrain/projects/MonoDistVision/dataset_manager
+/home/winrain/projects/MonoDistVision/dataset_manager/app.py
+/home/winrain/projects/MonoDistVision/dataset_manager/requirements.txt
+/home/winrain/projects/MonoDistVision/dataset_manager/routers
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/__init__.py
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/calibration.py
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/images.py
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/scenarios.py
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py
+/home/winrain/projects/MonoDistVision/dataset_manager/schemas
+/home/winrain/projects/MonoDistVision/dataset_manager/schemas/__init__.py
+/home/winrain/projects/MonoDistVision/dataset_manager/schemas/models.py
+/home/winrain/projects/MonoDistVision/dataset_manager/services
+/home/winrain/projects/MonoDistVision/dataset_manager/services/__init__.py
+/home/winrain/projects/MonoDistVision/dataset_manager/services/calibration_service.py
+/home/winrain/projects/MonoDistVision/dataset_manager/services/image_service.py
+/home/winrain/projects/MonoDistVision/dataset_manager/services/sensor_service.py
+/home/winrain/projects/MonoDistVision/dataset_manager/services/storage_service.py
+/home/winrain/projects/MonoDistVision/dataset_manager/static
+/home/winrain/projects/MonoDistVision/dataset_manager/static/css
+/home/winrain/projects/MonoDistVision/dataset_manager/static/css/style.css
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/api.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/canvas.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/main.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/measurements.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/state.js

@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+=== TABLE 0 ===
+연구 범주 / 접근법 | TSN 802.1Qbv GCL | 부분 오프로딩 | 안전 조율·지터 억제 | DVFS & EEE | 실시간 적응성
+정적 TSN 스케줄링 (ILP/SMT) [9, 10] | ○ (정밀) | × | ○ (오프라인) | × | × (NP-hard)
+Best-Effort MEC 오프로딩 [15, 29, 33] | × | ○ | × | △ (DVFS만) | ○
+산업용 DRL 오프로딩 / TAS [20, 25–27] | △ (부분/단독) | ○ | × (독립 선택) | △ (일부) | ○
+안전망·임계시간 결합 DRL [28, 30] | × (무선/FL) | × | ○ (안전망/임계) | △ (무선전력) | ○
+규칙 기반 CNC-Only (본 연구 비교군) | ○ (동적 GCL) | ○ (5단계 병렬) | △ (근시안적) | △ (규칙 기반) | ○ (1.1~2.3 ms)
+GCL-D3QN (제안 기법) | ○ (동적 GCL) | ○ (5단계 병렬) | ○ (CNC+Q-가이던스) | ○ (DVFS+EEE) | ○ (1.8~3.2 ms)
+=== TABLE 1 ===
+트래픽 클래스 | 센서 노드 유형 및 응용 (PCP 큐) | 기본 비율 | 페이로드 T_m (KB) | C_m (Mcyc/KB) | 마감 w_m (ms) | 가중치 v_m | 도착 a_m (ms)
+Type 1 (Hard RT) | 폐루프 모션·로봇 제어 센서 (PCP 7) | 20% | 16 ~ 44 | 0.12 | 2.0 (고정) | 300 | 0.0 ~ 1.0
+Type 2 (Bounded) | 고속 비전·광학 센서 AI 검사 (PCP 3~5) | 50% | 200 ~ 600 | 0.18 | 10.0 ~ 20.0 | 200 | 0.0 ~ 6.0
+Type 3 (Soft RT) | 설비 상태감시 멀티모달 센서 (PCP 0~1) | 30% | 50 ~ 200 | 0.05 | 50.0 ~ 100.0 | 100 | 0.0 ~ 8.0
+=== TABLE 2 ===
+Algorithm 1. GCL-D3QN 선행 추론 및 CNC 벡터화 다목적 안전 조율 절차 (Cycle t Look-Ahead Synthesis)
+Input : 다음 사이클 예약 상태 S_t ∈ R^{M×6}, 학습된 D3QN(θ), 가중치 λ_Q=1.5, 제어 임계비율 θ_ctrl=0.85 // Output: 전 센서 노드 공동 행동 A_t = {(u_m*, s_m*, e_m*)}_{m=1}^M // 1:  CPU 미러 D3QN(θ) 순전파로 원시 Q-행렬 Q ∈ R^{M×5×7×2} 산출 // 2:  식 (16)에 따라 센서 노드별 Z-score 정규화 Q-가이던스 Q̃_m(a) 계산 // 3:  (M×4×7) 텐서 벡터화 연산으로 전송지연 τ_tx, 로컬지연 τ_local, 게이트 기본대기 D_base 일괄 사전 계산 // 4:  센서 노드 배정 순서 order ← lexsort(arrival a_m, deadline w_m, -priority v_m) 정렬; slot_cursor_ms ← slot_open // 5:  for each sensor node m in order do // 6:      if m ∈ Type 1 (Control Sensor) then // 7:          if τ_full_local,m > θ_ctrl · w_m  or  Q_m > 1.0 KB then u_m* ← 0.50 (Protected Window) else u_m* ← 0.00 // 8:          s_m* ← argmax_s Q̃_m(u_m*, s, e=1);  e_m* ← 1;  엣지 누적 가중치 갱신 // 9:      else  // Type 2 (Vision Sensor) or Type 3 (Monitoring Sensor) // 10:         현재 slot_cursor_ms 및 잔여 엣지 용량 기반 τ_tot(u, s), overflow_ms, infeasible 마스크 계산 // 11:         다목적 안전 점수 S_m(u, s, e) ← Q̃_m(u, s, e) - Penalty_CNC(τ_tot, overflow, slot_count) + Bonus_EEE(e) // 12:         (u_m*, s_m*, e_m*) ← argmax_{(u,s,e)} S_m(u, s, e) // 13:         if u_m* > 0 then slot_cursor_ms[s_m*] ← eff_start + τ_tx,m;  slot_counts[s_m*] += 1 // 14: end for // 15: return A_t  (복잡도 O(M log M), 실측 1.78~3.21 ms ≤ T_cycle = 10 ms)
+=== TABLE 10 ===
+약어 (Abbreviation) | 전체 용어 (Full Term) | 약어 (Abbreviation) | 전체 용어 (Full Term)
+CNC | Centralized Network Controller | ISN | Industrial Sensor Network
+D3QN | Dueling Double Deep Q-Network | LPI | Low-Power Idle
+DRL | Deep Reinforcement Learning | MAC | Medium Access Control
+DVFS | Dynamic Voltage and Frequency Scaling | MDP | Markov Decision Process
+EEE | Energy-Efficient Ethernet (IEEE 802.3az) | MEC | Mobile Edge Computing
+FIFO | First-In First-Out | PoE | Power-over-Ethernet
+GCL | Gate Control List | TAS | Time-Aware Shaper (IEEE 802.1Qbv)
+iED | Industrial Sensor End Device | TSN | Time-Sensitive Networking
+IIoT | Industrial Internet of Things | WSN | Wireless Sensor Network

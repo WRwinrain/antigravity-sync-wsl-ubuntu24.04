@@ -1,0 +1,12 @@
+Task: 0fe92473-348f-4f88-856b-e3eba7fec8a6/task-319
+Status: DONE
+Log: file:///home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/.system_generated/tasks/task-319.log
+Log output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-rd2rhqfk because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+=== [large_scale] SCENARIO: large_scale | seeds=[42] | ep=250 | lQ=1.35 ===
+  [large_scale | Seed   42 | 360.0s] GCL-D3QN R=-12.50 T2Miss=23.93% T2P99=35.66 T2IPDV=3.67 E=0.1845 Inf=8.29ms | CNC R=-14.98 T2Miss=31.89% T2P99=36.90 | PPO R=-12.58 T2Miss=24.36%
+[large_scale 완료 | 360.0s] 저장: result_scenarios/20261214_fast_check/report_large_scale.json
+
+Last progress: 1s ago

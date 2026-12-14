@@ -1,0 +1,70 @@
+Command exited with code 0.
+
+Command output:
+Paragraphs: 153 Tables: 11 InlineShapes: 5
+
+--- HEADINGS & FIGURE/TABLE CAPTIONS ---
+P  4 [Heading 1       ]: Highlights (MDPI Sensors 선택 권장 항목)
+P 11 [Heading 1       ]: Abstract (MDPI Sensors Guideline: ≤ 200 words)
+P 14 [Normal          ]: Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision sensors; cross-layer
+P 15 [Heading 1       ]: 1. 서론 (Introduction)
+P 22 [Heading 1       ]: 2. 관련 연구 (Related Work)
+P 23 [Heading 2       ]: 2.1. 결정론적 IIoT 네트워크를 위한 IEEE 802.1Qbv TSN MAC 스케줄링
+P 25 [Heading 2       ]: 2.2. IIoT 네트워크의 MEC 부분 오프로딩 및 DVFS·EEE 에너지 최적화
+P 27 [Heading 2       ]: 2.3. IIoT 네트워크에서의 DRL 및 안전 제약 조율
+P 29 [Normal          ]: 표 1. 기존 관련 연구와 제안 기법(GCL-D3QN)의 핵심 기능 비교
+P 30 [Heading 1       ]: 3. 시스템 모델 및 다목적 최적화 문제 정의 (System Model & Problem Formulation)
+P 31 [Heading 2       ]: 3.1. 유선 결정론적 IIoT 네트워크 토폴로지, GCL 구조 및 선행 추론(Look-Ahead) 타임라인
+P 34 [Heading 2       ]: 3.2. 이종 IIoT 센서 트래픽 모델
+P 36 [Normal          ]: 표 2. IIoT 네트워크의 이종 센서 트래픽 클래스 명세
+P 37 [Heading 2       ]: 3.3. TSN GCL 지연, 병렬 연산 지연 및 시간축 지터 모델
+P 49 [Heading 2       ]: 3.4. 센서 노드 DVFS 및 IEEE 802.3az EEE 에너지 모델
+P 55 [Heading 2       ]: 3.5. 다목적 최적화 문제 정식화 (Problem Formulation)
+P 59 [Heading 1       ]: 4. 제안 기법: CNC 안전 조율기 결합 다목적 GCL-D3QN (Proposed Method)
+P 60 [Heading 2       ]: 4.1. 교차 계층 MDP 정식화
+P 63 [Heading 2       ]: 4.2. 전역 문맥 결합 Dueling Double DQN 아키텍처
+P 66 [Heading 2       ]: 4.3. Z-Score 정규화 Q-가이던스 및 CNC 벡터화 안전 조율기
+P 70 [Heading 1       ]: 5. 실험 환경 및 다목적 성능 평가 (Experimental Evaluation)
+P 71 [Heading 2       ]: 5.1. 시뮬레이션 설정, 하이퍼파라미터 및 6종 비교 기법
+P 73 [Normal          ]: 표 3. 5종 IIoT 네트워크 시나리오 프리셋 명세
+P 74 [Normal          ]: 표 4. 주요 시스템 및 GCL-D3QN 학습 하이퍼파라미터
+P 76 [Heading 2       ]: 5.2. 기본 시나리오(default) 다목적 성능 비교 (지터·꼬리 지연·에너지 중심)
+P 77 [Normal          ]: 표 5와 그림 1~2는 기본 시나리오(default, M=15, F_edge=50.0 GHz)에서의 6종 비교 기법 종합 성능을 보여준다. GCL-D3QN은 Type 1 경성 실시간 제어 센서 드랍률 0.00%를 완벽히 보장하면서, 다목적 누적 보상 
+P 79 [Normal          ]: 표 5. 기본 시나리오(default) 6종 비교 기법 다목적 종합 성능 (30개 평가 에피소드 평균±표준편차)
+P 82 [Normal          ]: 그림 1. 기본 시나리오(default, M=15, F_edge=50.0 GHz)에서의 기법별 TSN GCL 게이트 대기 지연 및 시간축 지터(Jitter) 비교. GCL-D3QN은 CNC-Only(No RL) 대비 지터를 21.6%(1.44 ms →
+P 84 [Normal          ]: 그림 2. 기본 시나리오(default)에서의 센서 노드 에너지 소비 구성(로컬 연산, 전송, 유휴/대기) 및 총 에너지 비교. GCL-D3QN은 DVFS와 IEEE 802.3az EEE LPI 슬립의 공동 최적화를 통해 CNC-Only 대비 4.6%
+P 85 [Heading 2       ]: 5.3. 5종 IIoT 네트워크 시나리오 교차 비교 (확장성 및 강건성)
+P 86 [Normal          ]: 표 6과 그림 3~4는 5종 IIoT 네트워크 시나리오 전체에서 CNC-Only(No RL)를 포함한 6종 기법의 교차 비교 결과를 제시한다. GCL-D3QN은 모든 시나리오에서 경성 실시간 제어 센서(Type 1) 드랍률 0.00%를 유지하면서, 5
+P 88 [Normal          ]: 표 6. 5종 IIoT 네트워크 시나리오별 6종 비교 기법 다목적 교차 비교 결과 (평균값, n=30)
+P 90 [Normal          ]: 그림 3. 5종 IIoT 네트워크 시나리오(default, heavy_vision, strict_deadline, congested_edge, large_scale) 교차 비교에서의 평균 지연, P99 꼬리 지연 및 시간축 지터 안정성. 특히 stri
+P 92 [Normal          ]: 그림 4. 5종 IIoT 네트워크 시나리오에서의 기법별 센서 노드 총 에너지 소비량 및 IEEE 802.3az EEE 유휴 절전율 비교. GCL-D3QN은 전 시나리오에서 69.5~84.5%의 높은 EEE 절전율을 유지하며 4개 시나리오에서 CNC-O
+P 93 [Heading 2       ]: 5.4. Ablation Study, 다중 시드 재현성 및 다목적 민감도 분석
+P 95 [Normal          ]: 표 7. 구성 요소별 Ablation Study (default, n=30 평가 에피소드)
+P 97 [Normal          ]: 그림 5. 5종 시나리오에서의 GCL-D3QN 에피소드별 다목적 누적 보상 학습 수렴 곡선(500 에피소드). CNC 안전 조율기와 정규화 Q-가이던스의 결합으로 초기 탐색 단계부터 안정적 양(+)의 보상 영역으로 빠르게 수렴한다.
+P 98 [Normal          ]: 표 8은 Type 1 제어 센서 임계 시간 비율 θ_ctrl의 민감도를 보여준다. θ_ctrl ≤ 0.95 구간에서는 전 시나리오 제어 드랍률 0.00%가 유지되나 1.05 이상에서는 경성 실시간 안전 경계가 붕괴하며, θ_ctrl = 0.85는 15
+P 99 [Normal          ]: 표 8. Type 1 제어 임계 시간 비율(θ_ctrl) 민감도 분석 (GCL-D3QN)
+P100 [Normal          ]: 표 9. 정규화 Q-가이던스 가중치(λ_Q)에 따른 다목적 파레토 민감도 분석 (default, seed=42)
+P101 [Heading 1       ]: 6. 토의 (Discussion)
+P105 [Heading 1       ]: 7. 결론 (Conclusions)
+P107 [Heading 1       ]: MDPI Sensors 필수 후면 항목 (Back Matter)
+P114 [Heading 1       ]: Abbreviations
+P115 [Heading 1       ]: References (MDPI Format, 2020–2026 Verified)
+P116 [Normal          ]: 1. Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge computing for secure and scalable IIoT critical infrastructures in Indust
+P117 [Normal          ]: 2. Serror, M.; Hack, S.; Henze, M.; Wehrle, K. Challenges and opportunities in securing the industrial Internet of Things. IEEE Trans. Ind. 
+P118 [Normal          ]: 3. Wang, X.; Han, Y.; Leung, V.C.M.; Niyato, D.; Yan, X.; Chen, X. Convergence of edge computing and deep learning: A comprehensive survey. 
+P119 [Normal          ]: 4. Shakarami, A.; Ghobaei-Arani, M.; Shahidinejad, A. A survey on the computation offloading approaches in mobile edge computing: A machine 
+P120 [Normal          ]: 5. Pham, Q.-V.; Fang, F.; Ha, V.N.; Piran, M.J.; Le, M.; Le, L.B.; Hwang, W.-J.; Ding, Z. A survey of multi-access edge computing in 5G and 
+P121 [Normal          ]: 6. IEEE Std 802.1Q-2022; IEEE Standard for Local and Metropolitan Area Networks—Bridges and Bridged Networks (Incorporating IEEE 802.1Qbv). 
+
+--- TABLES OVERVIEW ---
+T 0 (7x6): ['연구 범주 / 접근법', 'TSN 802.1Qbv GCL', '부분 오프로딩', '안전 조율·지터 억제', 'DVFS & EEE', '실시간 적응성']
+T 1 (4x8): ['트래픽 클래스', '센서 노드 유형 및 응용 (PCP 큐)', '기본 비율', '페이로드 T_m (KB)', 'C_m (Mcyc/KB)', '마감 w_m (ms)', '가중치 v_m', '도착 a_m (ms)']
+T 2 (2x1): ['Algorithm 1. GCL-D3QN 선행 추론 및 ']
+T 3 (6x6): ['시나리오명', '센서 노드 수 (M)', '엣지 용량 F_edge', '트래픽 비율 (T1/T2/T3)', 'Type 2 마감', '검증 목적']
+T 4 (6x4): ['파라미터', '설정값', '파라미터', '설정값']
+T 5 (7x10): ['비교 기법', '누적 보상', '지터 (ms)', 'P99 (ms)', '평균 지연 (ms)', '노드 E (J)', 'EEE (%)', '전체 미스 (%)', 'T1 / T2 (%)', 'TSN 준수 (%)']
+T 6 (31x10): ['시나리오', '비교 기법', '누적 보상', '지터 (ms)', 'P99 (ms)', '평균 지연', '노드 E (J)', 'EEE (%)', '전체 미스', 'T1 / T2 (%)']
+T 7 (6x10): ['Ablation 변형', 'Double', 'Dueling', 'CNC 쉴드', 'Q-가이던스', '누적 보상', '지터 (ms)', 'P99 (ms)', '노드 E (J)', '전체 미스']
+T 8 (7x6): ['θ_ctrl', 'default 미스', 'default T1 / T2', 'strict 미스', 'strict T1 / T2', '안전성 및 자원 배분 특성']
+T 9 (5x8): ['λ_Q', '누적 보상', '지터 (ms)', 'P99 지연 (ms)', '평균 지연 (ms)', '노드 E (J)', '전체 미스 (%)', 'T1 / T2 미스 (%)']
+T10 (10x4): ['약어 (Abbreviation)', '전체 용어 (Full Term)', '약어 (Abbreviation)', '전체 용어 (Full Term)']

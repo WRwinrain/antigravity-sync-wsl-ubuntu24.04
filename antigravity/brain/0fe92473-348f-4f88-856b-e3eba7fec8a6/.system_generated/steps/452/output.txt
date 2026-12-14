@@ -1,0 +1,6 @@
+Duration: 2m6s
+Command exited with code 0.
+
+Command output:
+[default        PPO tuned] R= -12.43 | T1M= 0.00% | T2M=18.27% | T2P99=18.91 | T2IPDV=2.13 | T3Lat=25.85 | EdgeQ=0.41 | EEE= 83.7%
+[congested_edge PPO tuned] R= -48.61 | T1M= 0.00% | T2M=76.20% | T2P99=32.03 | T2IPDV=2.83 | T3Lat=35.95 | EdgeQ=6.44 | EEE= 85.0%

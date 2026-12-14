@@ -1,0 +1,54 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py:11:    """1D 단일 빔 ToF 센서(예: VL53L1X) 핸들러.
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py:97:            "# 1D ToF Sensor Measurement Sample (VL53L1X)",
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py:130:            "sample_filename": "sample_vl53l1x_1d.txt",
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:91:    """NxM Zone ToF 센서(예: VL53L5CX, VL53L8CX) 공용 핸들러."""
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:699:            f"# {n_rows}x{n_cols} Zone ToF Sensor Measurement Sample (VL53L5CX)",
+/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py:732:            "sample_filename": f"sample_vl53l5cx_{n_rows}x{n_cols}.txt",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:5:      "sensor_id": "vl53l1x_1d",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:8:      "model_name": "VL53L1X",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:9:      "display_name": "1D ToF (VL53L1X)",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:29:      "sensor_id": "vl53l5cx_8x8",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:32:      "model_name": "VL53L5CX",
+/home/winrain/projects/MonoDistVision/MDV/sensors/presets.json:33:      "display_name": "8x8 Zone ToF (VL53L5CX)",
+/home/winrain/projects/MonoDistVision/MDV/sensors/registry.py:45:    """sensor_type(예: 'tof_zone') 또는 sensor_id(예: 'vl53l5cx_8x8')로 핸들러를 반환합니다."""
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py:159:def get_sensor_format_guide(sensor_id: str = "vl53l5cx_8x8"):
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py:169:def download_sensor_sample(sensor_id: str = "vl53l5cx_8x8"):
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py:790:      or "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py:857:        or "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/schemas/models.py:121:  sensor_id: str = "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/schemas/models.py:144:  sensor_id: str = "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/services/sensor_service.py:37:  sensor_id = raw.get("sensor_id") or "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/services/sensor_service.py:134:          or "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/services/sensor_service.py:189:        or "vl53l5cx_8x8"
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:291:    const sensorId = document.getElementById('newSensorSlotPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:513:    const sensorId = document.getElementById('sensorPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:566:    const sensorId = document.getElementById('sensorPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:588:    const sensorId = document.getElementById('sensorPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1273:            sensor_id: (imSlot && imSlot.sensor_id) || (scSlot && scSlot.sensor_id) || 'vl53l5cx_8x8',
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1332:            sensor_id: 'vl53l5cx_8x8',
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1647:        || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1704:    const sensorId = document.getElementById('imgSenModalPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1934:            || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1968:    const sensorId = document.getElementById('sensorGuidePresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:2000:        || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:2204:    const sensorId = document.getElementById('imgSenManualPresetSelect')?.value || 'vl53l5cx_8x8';
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:945:                                    <option value="z_depth">z_depth (광축 수직거리 Z — VL53L5CX/L1X 기본)</option>
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/01_1DToF_sample.json:42:        "sensor_id": "vl53l1x_1d",
+/home/winrain/projects/MonoDistVision/test/test_input/01_1DToF_sample/01_1DToF_sample.json:44:        "sensor_name": "1D ToF (VL53L1X)",
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json:42:        "sensor_id": "vl53l5cx_8x8",
+/home/winrain/projects/MonoDistVision/test/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json:44:        "sensor_name": "8x8 Zone ToF (VL53L5CX)",
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md:116:│   ├── presets.json            # 센서 데이터시트 프리셋 정의 (vl53l1x_1d, vl53l5cx_8x8)
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md:118:│   ├── tof_1d.py               # 1D 단일 빔 ToF 핸들러 (VL53L1X)
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md:119:│   └── tof_zone.py             # 다중 존 ToF 핸들러 (VL53L5CX 8×8 등 일반 NxM 그리드)
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md:145:    sensor_id: str                        # 센서 슬롯 또는 프리셋 ID (예: "vl53l5cx_8x8")
+/home/winrain/projects/MonoDistVision/README.md:9:  - 공용 거리 센서 정합 코어(`MDV/sensors/`: `VL53L1X` 1D ToF, `VL53L5CX` 8×8 Zone ToF) 및 센서 기반 단안 깊이 보정 전략(`MDV/calibrators/`: `scale`, `affine`, `ransac_local_scale/affine`, `inv_affine`)
+/home/winrain/projects/MonoDistVision/README.md:53:│   │   ├── presets.json        # 센서 데이터시트 프리셋 (VL53L1X, VL53L5CX)
+/home/winrain/projects/MonoDistVision/version.md:11:  - 플러그인 레지스트리 패턴(`base.py`, `registry.py`), 표준 관측치 컨테이너(`SensorObservation`), 데이터시트 프리셋(`presets.json`: 1D ToF `VL53L1X`, 8×8 Zone ToF `VL53L5CX`) 구축
+/home/winrain/projects/MonoDistVision/test_dataset/01_1DToF_sample/01_1DToF_sample.json:42:        "sensor_id": "vl53l1x_1d",
+/home/winrain/projects/MonoDistVision/test_dataset/01_1DToF_sample/01_1DToF_sample.json:44:        "sensor_name": "1D ToF (VL53L1X)",
+/home/winrain/projects/MonoDistVision/test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json:42:        "sensor_id": "vl53l5cx_8x8",
+/home/winrain/projects/MonoDistVision/test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json:44:        "sensor_name": "8x8 Zone ToF (VL53L5CX)",
+/home/winrain/projects/MonoDistVision/module_guide_algorithm.md:81:│   ├── sensors/                # 공용 센서 보정·파싱·정합 코어 패키지 (VL53L1X, VL53L5CX 등)

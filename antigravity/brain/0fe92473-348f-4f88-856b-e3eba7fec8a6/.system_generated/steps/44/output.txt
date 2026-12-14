@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+scenario	method	reward	latency_jitter_ms	p99_latency_ms	mean_latency_ms	total_energy_j	eee_power_saving_pct	deadline_miss_rate	miss_rate_type1	miss_rate_type2	tsn_compliance_rate	mean_inference_time_ms
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<string>", line 8, in <genexpr>
+KeyError: 'mean_latency_ms'

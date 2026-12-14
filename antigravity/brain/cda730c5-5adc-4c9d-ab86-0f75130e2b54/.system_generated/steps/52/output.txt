@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+shape: (2048, 2448, 3) dtype: uint8 R==G: False G==B: False

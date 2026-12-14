@@ -1,0 +1,8 @@
+Duration: 4m45s
+Command exited with code 0.
+
+Command output:
+
+=== [strict_deadline] SCENARIO: strict_deadline | seeds=[42] | ep=250 | lQ=1.0 ===
+  [strict_deadline | Seed   42 | 278.5s] GCL-D3QN R= -2.28 T2Miss=22.32% T2P99=15.73 T2IPDV=1.98 T3Lat=3.13 Inf=1.89ms | CNC R= -3.07 T2Miss=28.68% T2P99=15.92 | PPO R=-10.25 T2Miss=23.32% | Van R=-13.04
+[strict_deadline 완료 | 278.5s] 저장: result_scenarios/20261214_factored_fast_check/report_strict_deadline.json

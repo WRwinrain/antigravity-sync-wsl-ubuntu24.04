@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[English Abstract (192 words)] Modern Industrial Internet of Things (IIoT) systems concurrently execute hard real-time robotic control, AI vision inspection, and sensor monitoring over shared industrial networks. Local e
+Word count: 192

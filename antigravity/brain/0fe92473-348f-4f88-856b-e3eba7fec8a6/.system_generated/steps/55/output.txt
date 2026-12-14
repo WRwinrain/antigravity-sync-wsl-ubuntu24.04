@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+0 ['약어 (Abbreviation)', '전체 용어 (Full Term)', '약어 (Abbreviation)', '전체 용어 (Full Term)']
+1 ['CNC', 'Centralized Network Controller', 'GCL', 'Gate Control List']
+2 ['D3QN', 'Dueling Double Deep Q-Network', 'iED', 'Industrial End Device']
+3 ['DRL', 'Deep Reinforcement Learning', 'LPI', 'Low-Power Idle']
+4 ['DVFS', 'Dynamic Voltage and Frequency Scaling', 'MEC', 'Mobile Edge Computing']
+5 ['EEE', 'Energy-Efficient Ethernet (IEEE 802.3az)', 'TAS', 'Time-Aware Shaper (IEEE 802.1Qbv)']
+6 ['FIFO', 'First-In First-Out', 'TSN', 'Time-Sensitive Networking']

@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+Extracted: /home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/scratch/docx_media/fig1_latency_jitter_default.png
+Extracted: /home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/scratch/docx_media/fig2_energy_eee_default.png
+Extracted: /home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/scratch/docx_media/fig3_cross_latency_jitter.png
+Extracted: /home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/scratch/docx_media/fig4_cross_energy_eee.png
+Extracted: /home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/scratch/docx_media/fig5_convergence.png
+[para 1] matches=['스마트 팩토리'] | 스마트 팩토리 이종 트래픽 환경에서 무손실 경성 실시간 제어 하의 지터·꼬리 지연·에너지 다목적 최적화를 위한 TSN GCL 인지형 심층 강화학습 오프로딩 기법 (GCL-D3QN)
+[para 2] matches=['Smart Factory'] | TSN GCL-Aware Deep Reinforcement Learning for Multi-Objective Jitter, Tail-Latency, and Energy Optimization in Smart Factory AI Vision Offloading under Zero Har
+[para 6] matches=['스마트 팩토리'] | •  CNC 안전 조율기와 Z-score 정규화 D3QN Q-가이던스를 결합한 GCL-D3QN은 5종 스마트 팩토리 시나리오 전체에서 경성 실시간 제어 드랍률 0.00%를 완벽히 유지하면서, 규칙 기반 CNC-Only(No RL) 대비 시간축 지터를 최대 59.6%(strict_dead
+[para 12] matches=['스마트 팩토리', '스마트 팩토리'] | [국문 요약] 현대 스마트 팩토리에서는 경성 실시간 로봇·모션 제어(Type 1), 대용량 AI 비전 결함 검사(Type 2), 설비 센서 모니터링(Type 3)이 단일 산업용 유선 네트워크 위에서 공존한다. 단말 단독 처리는 AI 비전 지연을 폭증시키고, 일반 Best-Effort M
+[para 13] matches=['smart factories', 'smart factory'] | [English Abstract (193 words)] Modern smart factories concurrently execute hard real-time robotic control, AI vision inspection, and sensor monitoring over shar
+[para 14] matches=['smart factory'] | Keywords: smart factory; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; multi-objective optimization; jitter minimization; Energy-Efficient Ethernet (EEE); mob
+[para 16] matches=['스마트 팩토리', '제조', '스마트 팩토리'] | 인더스트리 4.0 및 5.0 스마트 팩토리에서는 고속 산업용 카메라 기반 AI 비전 결함 검사, 고정밀 로봇·모션 제어, 다중 설비 상태 모니터링이 단일 유선 산업 네트워크 인프라 위에서 동시에 동작한다[1–3, 33, 35]. 이들 이종 트래픽은 서로 상충하는 서비스 품질(QoS) 요
+[para 21] matches=['스마트 팩토리'] | •  CNC-Only(No RL)를 포함한 공정한 6종 비교 및 파레토 트레이드오프 실증: 5종 스마트 팩토리 시나리오(최대 M=30)에서 CNC-Only(No RL)와 Vanilla D3QN을 포함한 5종 비교군 대비 GCL-D3QN의 지터(-21.6~-59.6%), P99 꼬리 지연
+[para 74] matches=['스마트 팩토리'] | 본 연구의 스마트 팩토리 시스템은 M대의 이종 산업용 종단 단말(iED, 로컬 연산 용량 f_local = 2.0 GHz), 링크 대역폭 B = 5.0 Gbps(전송률 R_link = 625 KB/ms, 전파 지연 D_prop = 0.05 ms)를 지원하는 IEEE 802.1Qbv TS
+[para 75] matches=['스마트 팩토리'] | 실시간 배포 관점에서 중요한 점은 스케줄링 추론 시점과 마감 기한 간의 인과성이다. Type 1 제어 트래픽의 마감이 2.0 ms이므로, 태스크 도착 이후에 1.78~3.21 ms의 온라인 추론을 수행하면 마감을 보장할 수 없다. 본 시스템은 스마트 팩토리의 주기적·예약형(Time-Tr
+[para 77] matches=['스마트 팩토리', '스마트 팩토리'] | 본 연구는 산업 자동화 TSN 프로파일 표준(IEC/IEEE 60802)[36], 스마트 팩토리 사이버-물리 제어 서비스 요구사항 표준(3GPP TS 22.104)[37], 그리고 기존 다중 우선순위 TSN·산업 오프로딩 연구[6, 11, 26, 31, 33]를 참조하여 스마트 팩토리 
+[para 78] matches=['스마트 팩토리'] | 표 2. 스마트 팩토리 이종 산업 트래픽 클래스 명세
+[para 164] matches=['스마트 팩토리'] | 실험은 Python 3.12, PyTorch(CUDA 13.2, NVIDIA RTX 3060) 및 Gymnasium 커스텀 환경에서 수행하였다. 표 3의 5종 스마트 팩토리 시나리오에서 각 DRL 모델은 500 에피소드(에피소드당 40 TSN 사이클, seed=42) 학습 후 30개 독
+[para 165] matches=['스마트 팩토리'] | 표 3. 5종 스마트 팩토리 시나리오 프리셋 명세
+[para 177] matches=['스마트 팩토리'] | 표준 스마트 팩토리 복합 공정
+[para 307] matches=['스마트 팩토리'] | 5.3. 5종 스마트 팩토리 시나리오 교차 비교 (확장성 및 강건성)
+[para 308] matches=['스마트 팩토리'] | 표 6과 그림 3~4는 5종 스마트 팩토리 시나리오 전체에서 CNC-Only(No RL)를 포함한 6종 기법의 교차 비교 결과를 제시한다. GCL-D3QN은 모든 시나리오에서 경성 실시간 제어(Type 1) 드랍률 0.00%를 유지하면서, 5개 시나리오 전부에서 CNC-Only 대비 평
+[para 310] matches=['스마트 팩토리'] | 표 6. 5종 스마트 팩토리 시나리오별 6종 비교 기법 다목적 교차 비교 결과 (평균값, n=30)
+[para 622] matches=['스마트 팩토리'] | 그림 3. 5종 스마트 팩토리 시나리오(default, heavy_vision, strict_deadline, congested_edge, large_scale) 교차 비교에서의 평균 지연, P99 꼬리 지연 및 시간축 지터 안정성. 특히 strict_deadline 및 congeste
+[para 624] matches=['스마트 팩토리'] | 그림 4. 5종 스마트 팩토리 시나리오에서의 기법별 단말 총 에너지 소비량 및 IEEE 802.3az EEE 유휴 절전율 비교. GCL-D3QN은 전 시나리오에서 69.5~84.5%의 높은 EEE 절전율을 유지하며 4개 시나리오에서 CNC-Only보다 낮은 단말 에너지를 달성한다.
+[para 776] matches=['스마트 팩토리'] | 본 연구의 가장 중요한 학술적 통찰은 규칙 기반 안전 조율기(CNC-Only)와 심층 강화학습(D3QN) 간의 상호 보완적 역할 분담이다. 표 5~6과 표 9에서 확인되듯, 단기 마감 초과율만을 단일 지표로 볼 경우 CNC-Only가 일부 시나리오에서 0.4~0.5%p 낮은 미스율을 보
+[para 780] matches=['스마트 팩토리', '스마트 팩토리'] | 본 논문은 스마트 팩토리 이종 트래픽 환경에서 경성 실시간 제어 드랍률 0.00% 제약 하에 시간축 지터, P99 꼬리 지연 및 단말 에너지를 다목적 공동 최적화하는 GCL-D3QN 프레임워크를 제안하였다. IEEE 802.1Qbv TSN GCL 스케줄링, 5단계 MEC 부분 오프로딩,
+Total matched occurrences: 28

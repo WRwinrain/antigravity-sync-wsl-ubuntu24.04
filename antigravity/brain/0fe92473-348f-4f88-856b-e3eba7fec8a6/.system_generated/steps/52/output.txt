@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+=== default (n=30) ===
+  episode_reward      : GCL=841.1037, CNC=820.2437, diff=+20.8600, t=  +15.56
+  latency_jitter_ms   : GCL=  1.1270, CNC=  1.4367, diff= -0.3097, t=  -13.36
+  p99_latency_ms      : GCL= 15.3217, CNC= 18.3046, diff= -2.9829, t=  -16.73
+  mean_latency_ms     : GCL=  7.7070, CNC=  8.1996, diff= -0.4926, t=  -16.24
+  total_energy_j      : GCL=  0.0870, CNC=  0.0912, diff= -0.0042, t=  -19.39
+  deadline_miss_rate  : GCL=  8.0111, CNC=  7.4944, diff= +0.5167, t=   +7.55
+=== heavy_vision (n=30) ===
+  episode_reward      : GCL=344.2167, CNC=346.1319, diff= -1.9152, t=   -3.82
+  latency_jitter_ms   : GCL=  2.0958, CNC=  2.1267, diff= -0.0309, t=   -7.23
+  p99_latency_ms      : GCL= 16.8586, CNC= 17.0343, diff= -0.1757, t=   -6.51
+  mean_latency_ms     : GCL= 10.0946, CNC= 10.1339, diff= -0.0393, t=   -9.43
+  total_energy_j      : GCL=  0.1683, CNC=  0.1725, diff= -0.0042, t=  -17.61
+  deadline_miss_rate  : GCL= 17.0333, CNC= 16.6167, diff= +0.4167, t=   +6.02
+=== strict_deadline (n=30) ===
+  episode_reward      : GCL=547.3721, CNC=431.2631, diff=+116.1090, t=  +65.47
+  latency_jitter_ms   : GCL=  0.7342, CNC=  1.8167, diff= -1.0825, t=  -54.48
+  p99_latency_ms      : GCL= 13.0071, CNC= 26.8762, diff=-13.8691, t= -126.70
+  mean_latency_ms     : GCL=  5.6729, CNC=  8.4404, diff= -2.7675, t=  -68.19
+  total_energy_j      : GCL=  0.0716, CNC=  0.0684, diff= +0.0032, t=  +24.19
+  deadline_miss_rate  : GCL= 11.5500, CNC= 11.5722, diff= -0.0222, t=   -0.47
+=== congested_edge (n=30) ===
+  episode_reward      : GCL=471.7321, CNC=404.6891, diff=+67.0430, t=  +26.70
+  latency_jitter_ms   : GCL=  1.3083, CNC=  2.2797, diff= -0.9713, t=  -31.06
+  p99_latency_ms      : GCL= 16.8543, CNC= 27.3852, diff=-10.5309, t=  -42.32
+  mean_latency_ms     : GCL=  8.7753, CNC= 10.5407, diff= -1.7655, t=  -31.72
+  total_energy_j      : GCL=  0.1151, CNC=  0.1169, diff= -0.0019, t=   -9.75
+  deadline_miss_rate  : GCL= 21.3556, CNC= 20.8944, diff= +0.4611, t=   +7.35
+=== large_scale (n=30) ===
+  episode_reward      : GCL=847.3536, CNC=848.2462, diff= -0.8926, t=   -2.00
+  latency_jitter_ms   : GCL=  1.5215, CNC=  1.5491, diff= -0.0277, t=   -9.01
+  p99_latency_ms      : GCL= 16.6788, CNC= 16.8401, diff= -0.1613, t=   -9.40
+  mean_latency_ms     : GCL=  7.8091, CNC=  7.8462, diff= -0.0370, t=  -12.14
+  total_energy_j      : GCL=  0.1994, CNC=  0.2051, diff= -0.0057, t=  -25.65
+  deadline_miss_rate  : GCL= 10.7778, CNC= 10.3750, diff= +0.4028, t=   +9.16

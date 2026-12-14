@@ -1,0 +1,33 @@
+Duration: 6m58s
+Command exited with code 0.
+
+Command output:
+=== DEFAULT ===
+  GCL-PPO (SOTA PG)      | R= -16.31 | T1M= 0.00% | T2M=17.15% | T2P99=18.67 | T2IPDV=2.14 | T3Lat=25.50 | EdgeQ=0.34 | EEE= 17.6%
+  CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | T3Lat= 3.14 | EdgeQ=0.42 | EEE= 89.1%
+  GCL-D3QN (Proposed)    | R=  -4.27 | T1M= 0.00% | T2M=13.94% | T2P99=18.02 | T2IPDV=2.14 | T3Lat= 3.14 | EdgeQ=0.13 | EEE= 89.0%
+--- CRN payload_noise ---
+  val=   0 | CNC-Only (No RL)     | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | TSN= 98.8%
+  val=   0 | GCL-D3QN (Proposed)  | R=  -4.27 | T1M= 0.00% | T2M=13.94% | T2P99=18.02 | TSN= 98.5%
+  val=   5 | CNC-Only (No RL)     | R=  -6.75 | T1M= 0.00% | T2M=22.51% | T2P99=19.02 | TSN= 98.1%
+  val=   5 | GCL-D3QN (Proposed)  | R=  -4.41 | T1M= 0.00% | T2M=13.96% | T2P99=18.15 | TSN= 97.9%
+  val=  10 | CNC-Only (No RL)     | R=  -7.13 | T1M= 0.00% | T2M=23.04% | T2P99=19.32 | TSN= 97.4%
+  val=  10 | GCL-D3QN (Proposed)  | R=  -4.51 | T1M= 0.00% | T2M=13.93% | T2P99=18.25 | TSN= 97.4%
+  val=  15 | CNC-Only (No RL)     | R=  -7.45 | T1M= 0.00% | T2M=23.39% | T2P99=19.36 | TSN= 96.9%
+  val=  15 | GCL-D3QN (Proposed)  | R=  -4.63 | T1M= 0.00% | T2M=13.97% | T2P99=18.39 | TSN= 97.1%
+  val=  20 | CNC-Only (No RL)     | R=  -7.85 | T1M= 0.36% | T2M=23.59% | T2P99=19.89 | TSN= 96.6%
+  val=  20 | GCL-D3QN (Proposed)  | R=  -4.79 | T1M= 0.36% | T2M=13.96% | T2P99=18.52 | TSN= 96.6%
+--- CRN clock_sync ---
+  val=   0 | CNC-Only (No RL)     | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | TSN= 98.8%
+  val=   0 | GCL-D3QN (Proposed)  | R=  -4.27 | T1M= 0.00% | T2M=13.94% | T2P99=18.02 | TSN= 98.5%
+  val=   5 | CNC-Only (No RL)     | R=  -6.23 | T1M= 0.00% | T2M=21.39% | T2P99=18.74 | TSN= 98.7%
+  val=   5 | GCL-D3QN (Proposed)  | R=  -4.31 | T1M= 0.00% | T2M=13.98% | T2P99=18.05 | TSN= 98.4%
+  val=  20 | CNC-Only (No RL)     | R=  -6.39 | T1M= 0.00% | T2M=21.65% | T2P99=19.02 | TSN= 98.5%
+  val=  20 | GCL-D3QN (Proposed)  | R=  -4.41 | T1M= 0.00% | T2M=14.07% | T2P99=18.19 | TSN= 98.3%
+  val=  50 | CNC-Only (No RL)     | R=  -6.70 | T1M= 0.00% | T2M=21.97% | T2P99=19.57 | TSN= 98.1%
+  val=  50 | GCL-D3QN (Proposed)  | R=  -4.72 | T1M= 0.00% | T2M=14.42% | T2P99=18.53 | TSN= 97.9%
+  val= 100 | CNC-Only (No RL)     | R=  -7.32 | T1M= 0.00% | T2M=22.59% | T2P99=20.15 | TSN= 97.4%
+  val= 100 | GCL-D3QN (Proposed)  | R=  -5.29 | T1M= 0.00% | T2M=15.12% | T2P99=19.03 | TSN= 97.2%
+=== CONGESTED_EDGE ===
+  GCL-PPO (SOTA PG)      | R= -37.40 | T1M= 0.00% | T2M=56.94% | T2P99=26.55 | T2IPDV=4.94 | T3Lat=23.77 | EdgeQ=0.01 | EEE= 85.8%
+  CNC-Only (No RL)       | R= -23.16 | T1M= 0.00% | T2M=61.04% | T2P99=23.42 | T2IPDV=1.88 | T3Lat= 3.14 | EdgeQ=3.07 | EEE= 88.9%

@@ -1,0 +1,17 @@
+Command exited with code 1.
+
+Command output:
+Saved merged_full_report.json and merged_per_seed.csv (175 rows)
+
+==================== DEFAULT (5-seed mean ± std) ====================
+Local-Only               | R=-120.07±0.76 | T1M=44.61 | T2M=99.77±0.03 | T2Lat=34.97±0.17 | T2P99=55.85±0.12 | T2IPDV=9.98±0.05 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.3880 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-318.78±4.74 | T1M=100.00 | T2M=86.20±1.50 | T2Lat=22.94±0.29 | T2P99=30.66±0.17 | T2IPDV=1.62±0.04 | T3Lat= 3.12 | EdgeQ=11.47 | E=0.1821 | EEE= 0.0% | TSN= 26.7% | Inf=0.01ms
+Greedy-Slot (Heuristic)  | R= -24.07±0.43 | T1M=44.61 | T2M=26.27±0.58 | T2Lat=12.32±0.04 | T2P99=19.32±0.08 | T2IPDV=3.02±0.03 | T3Lat= 3.12 | EdgeQ=0.11 | E=0.1327 | EEE=24.0% | TSN= 81.3% | Inf=0.04ms
+Vanilla D3QN             | R=  -8.47±1.76 | T1M= 0.00 | T2M=20.17±4.98 | T2Lat=12.24±0.51 | T2P99=17.41±0.72 | T2IPDV=1.82±0.15 | T3Lat= 3.12 | EdgeQ=0.08 | E=0.0926 | EEE=77.5% | TSN= 84.7% | Inf=0.91ms
+GCL-PPO (SOTA PG)        | R= -11.59±1.55 | T1M= 0.00 | T2M=15.19±2.24 | T2Lat=11.55±0.20 | T2P99=18.35±0.46 | T2IPDV=2.14±0.03 | T3Lat=25.24 | EdgeQ=0.25 | E=0.0718 | EEE=76.6% | TSN= 98.8% | Inf=2.36ms
+CNC-Only (No RL)         | R=  -5.89±0.32 | T1M= 0.00 | T2M=20.57±0.79 | T2Lat=12.51±0.09 | T2P99=18.60±0.18 | T2IPDV=1.83±0.04 | T3Lat= 3.12 | EdgeQ=0.38 | E=0.0722 | EEE=89.0% | TSN= 98.8% | Inf=3.04ms
+GCL-D3QN (Proposed)      | R=  -3.94±0.28 | T1M= 0.00 | T2M=12.10±1.12 | T2Lat=11.22±0.10 | T2P99=17.75±0.19 | T2IPDV=2.12±0.05 | T3Lat= 3.12 | EdgeQ=0.10 | E=0.0818 | EEE=84.5% | TSN= 98.7% | Inf=1.96ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni corrected) ---
+Traceback (most recent call last):
+  File "<string>", line 80, in <module>
+KeyError: 'mean_diff'

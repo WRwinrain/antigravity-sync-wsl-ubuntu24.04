@@ -1,0 +1,206 @@
+Command exited with code 0.
+
+Command output:
+합계 6420
+drwxr-xr-x 13 winrain winrain    4096 12월  8 16:54  .
+dr-xr-xr-x  3 winrain winrain      60 12월 14 11:11  ..
+drwxr-xr-x  8 winrain winrain    4096 12월  8 18:15  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-rw-rw-  1 winrain winrain 1242925 12월  8 11:09  GCL_D3QN_Paper_Introduction.pptx
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 3832335 12월  8 14:55  TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+-rw-rw-rw-  1 winrain winrain 1193769 12월  8 17:07  TSN_GCL_D3QN_Sensors_Draft_v2.docx
+drwxrwxrwx  2 winrain winrain    4096 12월  8 14:01  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  agents
+drwxrwxrwx  8 winrain winrain    4096 11월 23 14:47  backup
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain    8958 12월  8 13:58  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx  5 winrain winrain    4096 12월  7 15:18  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   81272 12월  8 16:28  sensors-template.docx
+-rw-r--r--  1 winrain winrain   81691 12월  8 16:23  sensors-template.dot
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  utils
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'
+.
+./sensors-template.dot
+./result_scenarios
+./result_scenarios/20261207_151833_scenario_comparison
+./result_scenarios/20261207_151833_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261207_151833_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261207_151833_scenario_comparison/plots
+./result_scenarios/20261123_153120_scenario_comparison
+./result_scenarios/20261123_153120_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261123_153120_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261123_153120_scenario_comparison/plots
+./result_scenarios/20261207_140046_scenario_comparison
+./result_scenarios/20261207_140046_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261207_140046_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261207_140046_scenario_comparison/plots
+./results
+./results/20261207_133111_heavy_vision
+./results/20261207_133111_heavy_vision/scenario_config.json
+./results/20261207_133111_heavy_vision/plots
+./results/20261207_133111_heavy_vision/raw_data
+./results/20261207_134517_congested_edge
+./results/20261207_134517_congested_edge/scenario_config.json
+./results/20261207_134517_congested_edge/plots
+./results/20261207_134517_congested_edge/raw_data
+./results/20261207_132355_default
+./results/20261207_132355_default/scenario_config.json
+./results/20261207_132355_default/plots
+./results/20261207_132355_default/raw_data
+./results/20261207_145109_heavy_vision
+./results/20261207_145109_heavy_vision/scenario_config.json
+./results/20261207_145109_heavy_vision/plots
+./results/20261207_145109_heavy_vision/raw_data
+./results/20261123_152311_congested_edge
+./results/20261123_152311_congested_edge/scenario_config.json
+./results/20261123_152311_congested_edge/plots
+./results/20261123_152311_congested_edge/raw_data
+./results/20261207_145806_strict_deadline
+./results/20261207_145806_strict_deadline/scenario_config.json
+./results/20261207_145806_strict_deadline/plots
+./results/20261207_145806_strict_deadline/raw_data
+./results/20261123_152650_large_scale
+./results/20261123_152650_large_scale/scenario_config.json
+./results/20261123_152650_large_scale/plots
+./results/20261123_152650_large_scale/raw_data
+./results/20261123_154651_default
+./results/20261123_154651_default/scenario_config.json
+./results/20261123_154651_default/plots
+./results/20261123_154651_default/raw_data
+./results/20261207_133826_strict_deadline
+./results/20261207_133826_strict_deadline/scenario_config.json
+./results/20261207_133826_strict_deadline/plots
+./results/20261207_133826_strict_deadline/raw_data
+./results/20261207_150432_congested_edge
+./results/20261207_150432_congested_edge/scenario_config.json
+./results/20261207_150432_congested_edge/plots
+./results/20261207_150432_congested_edge/raw_data
+./results/20261123_163313_default
+./results/20261123_163313_default/scenario_config.json
+./results/20261123_163313_default/plots
+./results/20261123_163313_default/raw_data
+./results/20261207_135208_large_scale
+./results/20261207_135208_large_scale/scenario_config.json
+./results/20261207_135208_large_scale/plots
+./results/20261207_135208_large_scale/raw_data
+./results/20261123_151142_default
+./results/20261123_151142_default/scenario_config.json
+./results/20261123_151142_default/plots
+./results/20261123_151142_default/raw_data
+./results/20261207_144410_default
+./results/20261207_144410_default/scenario_config.json
+./results/20261207_144410_default/plots
+./results/20261207_144410_default/raw_data
+./results/20261207_151046_large_scale
+./results/20261207_151046_large_scale/scenario_config.json
+./results/20261207_151046_large_scale/plots
+./results/20261207_151046_large_scale/raw_data
+./results/20261123_151932_strict_deadline
+./results/20261123_151932_strict_deadline/scenario_config.json
+./results/20261123_151932_strict_deadline/plots
+./results/20261123_151932_strict_deadline/raw_data
+./results/20261123_151531_heavy_vision
+./results/20261123_151531_heavy_vision/scenario_config.json
+./results/20261123_151531_heavy_vision/plots
+./results/20261123_151531_heavy_vision/raw_data
+./envs
+./envs/tsn_switch.py
+./envs/traffic.py
+./envs/__pycache__
+./envs/__pycache__/traffic.cpython-312.pyc
+./envs/__pycache__/__init__.cpython-312.pyc
+./envs/__pycache__/tsn_edge_env.cpython-312.pyc
+./envs/__pycache__/tsn_switch.cpython-312.pyc
+./envs/__init__.py
+./envs/tsn_edge_env.py
+./backup
+./backup/result_scenarios
+./backup/result_scenarios/20261123_122034_scenario_comparison
+./backup/result_scenarios/20261123_151056_scenario_comparison
+./backup/results
+./backup/results/20261123_150117_congested_edge
+./backup/results/20261123_145740_strict_deadline
+./backup/results/20261123_145220_heavy_vision
+./backup/results/20261123_144744_default
+./backup/results/20261123_150521_large_scale
+./backup/envs
+./backup/envs/tsn_switch.py
+./backup/envs/traffic.py
+./backup/envs/__pycache__
+./backup/envs/__init__.py
+./backup/envs/tsn_edge_env.py
+./backup/requirements.txt
+./backup/__pycache__
+./backup/__pycache__/config.cpython-312.pyc
+./backup/agents
+./backup/agents/networks.py
+./backup/agents/baselines.py
+./backup/agents/__pycache__
+./backup/agents/replay_buffer.py
+./backup/agents/d3qn_agent.py
+./backup/agents/__init__.py
+./backup/utils
+./backup/utils/__pycache__
+./backup/utils/visualizer.py
+./backup/utils/__init__.py
+./backup/utils/runner.py
+./backup/utils/storage.py
+./backup/config.py
+./backup/compare_scenarios.py
+./backup/main.py
+./backup/run.sh
+./requirements.txt
+./__pycache__
+./__pycache__/config.cpython-312.pyc
+./__pycache__/main.cpython-312.pyc
+./__pycache__/tsn_edge_d3qn_sim.cpython-312.pyc
+./참고 문헌
+./참고 문헌/(필수 추가)electronics-15-04083.pdf
+./참고 문헌/(필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf
+./참고 문헌/Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf
+./참고 문헌/Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+./참고 문헌/AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf
+./참고 문헌/(필수 추가)symmetry-17-01700.pdf
+./참고 문헌/(필수 추가)sensors-26-04969-v2.pdf
+./참고 문헌/Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf
+./참고 문헌/(우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf
+./참고 문헌/A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf
+./agents
+./agents/networks.py
+./agents/baselines.py
+./agents/__pycache__
+./agents/__pycache__/d3qn_agent.cpython-312.pyc
+./agents/__pycache__/__init__.cpython-312.pyc
+./agents/__pycache__/baselines.cpython-312.pyc
+./agents/__pycache__/replay_buffer.cpython-312.pyc
+./agents/__pycache__/networks.cpython-312.pyc
+./agents/replay_buffer.py
+./agents/d3qn_agent.py
+./agents/__init__.py
+./utils
+./utils/__pycache__
+./utils/__pycache__/__init__.cpython-312.pyc
+./utils/__pycache__/runner.cpython-312.pyc
+./utils/__pycache__/storage.cpython-312.pyc
+./utils/__pycache__/visualizer.cpython-312.pyc
+./utils/visualizer.py
+./utils/__init__.py
+./utils/runner.py
+./utils/storage.py
+./TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+./TSN_GCL_D3QN_Sensors_Draft_v2.docx
+./config.py
+./compare_scenarios.py
+./README.md
+./main.py
+./GCL_D3QN_Paper_Introduction.pptx
+./sensors-template.docx
+./run.sh

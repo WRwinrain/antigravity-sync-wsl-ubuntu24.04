@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+[P0] Article  |  MDPI Sensors (Section: Sensor Networks) 투고용 한국어 내용 확정 초안 (v3: IIoT 센서 네트워킹 적합성 강화 + 다목적 최적화 중심)
+[P1] 결정론적 IIoT 센서 네트워크에서 무손실 경성 실시간 제어 하의 지터·꼬리 지연·에너지 다목적 최적화를 위한 TSN GCL 인지형 심층 강화학습 오프로딩 기법 (GCL-D3QN)
+[P2] TSN GCL-Aware Deep Reinforcement Learning for Multi-Objective Jitter, Tail-Latency, and Energy Optimization in Deterministic IIoT Sensor Networks under Zero Hard-Real-Time Control Drops
+[P12] [국문 요약] 현대 산업용 사물인터넷(IIoT) 센서 네트워크에서는 폐루프 경성 실시간 제어 센서-액추에이터(Type 1), 고속 산업용 비전·광학 센서 기반 AI 검사 스트림(Type 2), 설비 상태감시 멀티모달 센서 모니터링(Type 3)이 단일 유선 결정론적 네트워크 위에서 공존한다. 자원 제약 센서 노드의 단독 처리는 비전 센서 추론 지연을 폭증시키고, 일반 Best-Effort MEC 오프로딩은 큐 경합으로 제어 센서 루프의 안정성을 붕괴시킨다. 반면 근시안적 규칙 기반 중앙 네트워크 컨트롤러(CNC-Only)는 제어 무손실은 달성하나 엄격 마감 및 엣지 병목 환경에서 꼬리 지연(P99), 시간축 지터(Jitter) 및 센서 노드 에너지 효율을 전역적으로 최적화하지 못한다. 본 논문은 경성 실시간 제어 드랍률 0.00% 제약 하에서 지터, 꼬리 지연 및 센서 노드 에너지를 다목적 공동 최적화하는 TSN GCL 인지형 심층 강화학습 프레임워크(GCL-D3QN)를 제안한다. GCL-D3QN은 IEEE 802.1Qbv TAS/GCL MAC 슬롯 스케줄링, MEC 부분 오프로딩, DVFS 및 IEEE 802.3az EEE NIC 슬립을 단일 교차 계층 MDP로 정식화하고, 전역 문맥 결합 D3QN의 Z-score 정규화 Q-가이던스와 임계 시간 기반 CNC 벡터화 안전 조율기를 결합한다. 5종 IIoT 센서 네트워크 시나리오(최대 M=30 센서 노드)에서 CNC-Only(No RL) 및 Vanilla D3QN을 포함한 5종 비교군과 평가한 결과, GCL-D3QN은 전 시나리오에서 제어 드랍률 0.00%를 보장하며 기본 시나리오에서 지터 1.13 ms(CNC-Only 대비 -21.6%, Vanilla D3QN 대비 -36.2%), P99 지연 15.32 ms(-16.3%), 센서 노드 에너지 0.0870 J(-4.6%), EEE 절전율 84.49%를 달성하였다(p < 0.001). 특히 엄격 마감 및 엣지 병목 시나리오에서는 CNC-Only 대비 지터를 각각 59.6%, 42.6%, P99 지연을 51.6%, 38.5% 추가 절감하며 1.78~3.21 ms 내 선행 추론이 가능함을 입증하였다.
+[P13] [English Abstract (192 words)] Modern Industrial Internet of Things (IIoT) sensor networks concurrently support closed-loop hard real-time control sensors, high-bandwidth vision sensors for AI inspection, and condition-monitoring telemetry sensors over shared wired deterministic links. Local processing on resource-constrained sensor nodes causes severe vision latency, whereas best-effort mobile edge computing (MEC) offloading disrupts control stability. While a myopic rule-based centralized network controller (CNC-Only) enforces cycle-level feasibility, it suffers from elevated P99 tail latency, temporal jitter, and suboptimal energy efficiency under strict deadlines or edge congestion. We propose GCL-D3QN, a Time-Sensitive Networking (TSN) Gate Control List (GCL)-aware Dueling Double Deep Q-Network for cross-layer multi-objective optimization of jitter, tail latency, and sensor-node energy under zero control drops. GCL-D3QN jointly optimizes IEEE 802.1Qbv Time-Aware Shaper (TAS) MAC scheduling, partial offloading, DVFS, and IEEE 802.3az Energy-Efficient Ethernet (EEE) sleep control via Z-score normalized Q-guidance and a vectorized CNC safety coordinator. Across five IIoT sensor network scenarios (up to M=30 nodes) against five baselines, GCL-D3QN guarantees 0.00% control drops while reducing jitter by 21.6–59.6%, P99 latency by 16.3–51.6% in key regimes, and node energy by up to 4.6% over CNC-Only (p < 0.001), achieving 69.5–84.5% EEE savings within 1.78–3.21 ms look-ahead inference.
+[P14] Keywords: Industrial Internet of Things (IIoT); industrial sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision sensors; cross-layer optimization; Energy-Efficient Ethernet (EEE); mobile edge computing (MEC); Dueling Double DQN (D3QN)
+--- Table 2 (Traffic) ---
+['트래픽 클래스', '센서 노드 유형 및 응용 (PCP 큐)', '기본 비율']
+['Type 1 (Hard RT)', '폐루프 모션·로봇 제어 센서 (PCP 7)', '20%']
+['Type 2 (Bounded)', '고속 비전·광학 센서 AI 검사 (PCP 3~5)', '50%']
+['Type 3 (Soft RT)', '설비 상태감시 멀티모달 센서 (PCP 0~1)', '30%']
+--- Table 3 (Scenarios) ---
+['시나리오명', '센서 노드 수 (M)', '엣지 용량 F_edge', '트래픽 비율 (T1/T2/T3)', 'Type 2 마감', '검증 목적']
+['default', '15', '50.0 GHz', '20% / 50% / 30%', '10.0 ~ 20.0 ms', '표준 이종 IIoT 센서 네트워크']
+['heavy_vision', '20', '75.0 GHz', '15% / 70% / 15%', '10.0 ~ 20.0 ms', '고밀도 비전 센서 스트림 집중 환경']
+['strict_deadline', '15', '50.0 GHz', '40% / 40% / 20%', '9.0 ~ 16.0 ms', '제어 센서 비중 2배 및 엄격 마감']
+['congested_edge', '15', '38.0 GHz', '20% / 50% / 30%', '10.0 ~ 20.0 ms', '엣지 연산 용량 24% 병목 환경']
+['large_scale', '30', '90.0 GHz', '20% / 50% / 30%', '10.0 ~ 20.0 ms', '대규모 센서 노드 확장성 검증']
+--- Table 10 (Abbreviations) ---
+['약어 (Abbreviation)', '전체 용어 (Full Term)', '약어 (Abbreviation)', '전체 용어 (Full Term)']
+['CNC', 'Centralized Network Controller', 'ISN', 'Industrial Sensor Network']
+['D3QN', 'Dueling Double Deep Q-Network', 'LPI', 'Low-Power Idle']
+['DRL', 'Deep Reinforcement Learning', 'MAC', 'Medium Access Control']
+['DVFS', 'Dynamic Voltage and Frequency Scaling', 'MDP', 'Markov Decision Process']
+['EEE', 'Energy-Efficient Ethernet (IEEE 802.3az)', 'MEC', 'Mobile Edge Computing']
+['FIFO', 'First-In First-Out', 'PoE', 'Power-over-Ethernet']
+['GCL', 'Gate Control List', 'TAS', 'Time-Aware Shaper (IEEE 802.1Qbv)']
+['iED', 'Industrial Sensor End Device', 'TSN', 'Time-Sensitive Networking']
+['IIoT', 'Industrial Internet of Things', 'WSN', 'Wireless Sensor Network']

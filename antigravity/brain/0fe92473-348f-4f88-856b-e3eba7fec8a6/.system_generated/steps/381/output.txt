@@ -1,0 +1,8 @@
+Duration: 4m50s
+Command exited with code 0.
+
+Command output:
+
+=== [congested_edge] SCENARIO: congested_edge | seeds=[42] | ep=250 | lQ=1.0 ===
+  [congested_edge | Seed   42 | 283.2s] GCL-D3QN R=-17.89 T2Miss=46.16% T2P99=23.08 T2IPDV=2.32 T3Lat=3.14 Inf=1.80ms | CNC R=-23.16 T2Miss=61.04% T2P99=23.42 | PPO R=-75.04 T2Miss=94.45% | Van R=-27.32
+[congested_edge 완료 | 283.2s] 저장: result_scenarios/20261214_factored_fast_check/report_congested_edge.json

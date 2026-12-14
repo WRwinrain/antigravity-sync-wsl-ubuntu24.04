@@ -1,0 +1,14 @@
+Duration: 25m12s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-h1fl3oxq because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+=== [heavy_vision] SCENARIO: heavy_vision | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=0.6 ===
+  [heavy_vision | Seed   42 | 344.5s] GCL-D3QN R=-19.00 T2Miss=24.15% T2P99=38.79 T2IPDV=3.55 E=0.1558 Inf=7.39ms | CNC R=-23.92 T2Miss=34.06% T2P99=39.15 | PPO R=-26.04 T2Miss=29.49%
+  [heavy_vision | Seed  100 | 323.8s] GCL-D3QN R=-18.21 T2Miss=23.10% T2P99=38.64 T2IPDV=3.46 E=0.1606 Inf=6.23ms | CNC R=-23.45 T2Miss=33.44% T2P99=39.13 | PPO R=-27.04 T2Miss=32.02%
+  [heavy_vision | Seed 2024 | 295.6s] GCL-D3QN R=-20.67 T2Miss=24.38% T2P99=40.00 T2IPDV=3.92 E=0.1619 Inf=6.31ms | CNC R=-24.15 T2Miss=33.39% T2P99=39.31 | PPO R=-17.91 T2Miss=20.46%
+  [heavy_vision | Seed    7 | 277.1s] GCL-D3QN R=-18.72 T2Miss=24.02% T2P99=38.84 T2IPDV=3.49 E=0.1531 Inf=6.16ms | CNC R=-23.73 T2Miss=34.15% T2P99=39.36 | PPO R=-21.54 T2Miss=25.35%
+  [heavy_vision | Seed  123 | 264.0s] GCL-D3QN R=-18.54 T2Miss=23.71% T2P99=38.70 T2IPDV=3.47 E=0.1538 Inf=5.86ms | CNC R=-23.48 T2Miss=33.68% T2P99=39.14 | PPO R=-24.59 T2Miss=30.53%
+[heavy_vision 완료 | 1505.1s] 저장: result_scenarios/20261214_s1_s6_multiseed/report_heavy_vision.json

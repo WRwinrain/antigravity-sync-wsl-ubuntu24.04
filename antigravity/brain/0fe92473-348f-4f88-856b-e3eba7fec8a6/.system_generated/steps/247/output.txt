@@ -1,0 +1,57 @@
+Duration: 1m16s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-9mesasjv because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+MILP smoke test (71.0s):
+{
+  "num_devices": 10,
+  "f_edge_ghz": 34.0,
+  "eval_snapshots": 30,
+  "Exact MINLP Oracle": {
+    "mean_step_reward": 0.17541,
+    "mean_solve_ms": 334.881,
+    "cost_gap_pct": 0.0
+  },
+  "Greedy-Slot": {
+    "mean_step_reward": -0.31761,
+    "reward_gap_abs": 0.49302,
+    "cost_gap_pct": 59.789,
+    "mean_solve_ms": 0.029,
+    "t1_miss_pct": 43.333,
+    "t2_miss_pct": 18.667
+  },
+  "Vanilla D3QN": {
+    "mean_step_reward": -0.18183,
+    "reward_gap_abs": 0.35724,
+    "cost_gap_pct": 43.323,
+    "mean_solve_ms": 0.975,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 32.0
+  },
+  "GCL-PPO": {
+    "mean_step_reward": 0.14296,
+    "reward_gap_abs": 0.03245,
+    "cost_gap_pct": 3.936,
+    "mean_solve_ms": 2.829,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 2.0
+  },
+  "CNC-Only": {
+    "mean_step_reward": 0.16884,
+    "reward_gap_abs": 0.00657,
+    "cost_gap_pct": 0.797,
+    "mean_solve_ms": 1.895,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 2.667
+  },
+  "GCL-D3QN": {
+    "mean_step_reward": 0.10917,
+    "reward_gap_abs": 0.06624,
+    "cost_gap_pct": 8.033,
+    "mean_solve_ms": 3.088,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 10.0
+  }
+}

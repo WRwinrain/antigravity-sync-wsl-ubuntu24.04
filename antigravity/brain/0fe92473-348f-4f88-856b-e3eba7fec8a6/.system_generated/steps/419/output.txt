@@ -1,0 +1,10 @@
+Task: 0fe92473-348f-4f88-856b-e3eba7fec8a6/task-415
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/.system_generated/tasks/task-415.log
+Log output:
+=== DEFAULT ===
+  GCL-PPO (SOTA PG)      | R= -16.31 | T1M= 0.00% | T2M=17.15% | T2P99=18.67 | T2IPDV=2.14 | T3Lat=25.50 | EdgeQ=0.34 | EEE= 17.6%
+  CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | T3Lat= 3.14 | EdgeQ=0.42 | EEE= 89.1%
+  GCL-D3QN (Proposed)    | R=  -4.27 | T1M= 0.00% | T2M=13.94% | T2P99=18.02 | T2IPDV=2.14 | T3Lat= 3.14 | EdgeQ=0.13 | EEE= 89.0%
+
+Last progress: 1m20s ago

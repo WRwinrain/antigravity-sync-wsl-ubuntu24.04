@@ -1,0 +1,12 @@
+Duration: 28m20s
+Command exited with code 0.
+
+Command output:
+
+=== [large_scale] SCENARIO: large_scale | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=1.0 ===
+  [large_scale | Seed   42 | 389.1s] GCL-D3QN R= -8.95 T2Miss=22.14% T2P99=18.49 T2IPDV=2.33 T3Lat=3.11 Inf=2.96ms | CNC R=-10.22 T2Miss=27.96% T2P99=19.01 | PPO R=-18.50 T2Miss=25.98% | Van R=-15.90
+  [large_scale | Seed  100 | 345.8s] GCL-D3QN R= -7.84 T2Miss=19.09% T2P99=18.40 T2IPDV=2.29 T3Lat=3.15 Inf=2.53ms | CNC R=-11.03 T2Miss=29.76% T2P99=19.04 | PPO R=-23.09 T2Miss=33.63% | Van R=-18.34
+  [large_scale | Seed 2024 | 343.2s] GCL-D3QN R= -9.46 T2Miss=23.26% T2P99=18.71 T2IPDV=2.37 T3Lat=3.12 Inf=2.54ms | CNC R=-11.60 T2Miss=31.43% T2P99=19.34 | PPO R=-24.96 T2Miss=37.86% | Van R=-13.94
+  [large_scale | Seed    7 | 328.5s] GCL-D3QN R= -7.57 T2Miss=18.26% T2P99=18.26 T2IPDV=2.32 T3Lat=3.13 Inf=2.46ms | CNC R=-10.18 T2Miss=27.54% T2P99=19.00 | PPO R=-21.34 T2Miss=29.94% | Van R=-12.11
+  [large_scale | Seed  123 | 289.4s] GCL-D3QN R= -9.06 T2Miss=22.26% T2P99=18.58 T2IPDV=2.36 T3Lat=3.14 Inf=2.49ms | CNC R=-10.31 T2Miss=27.80% T2P99=19.04 | PPO R=-38.06 T2Miss=65.44% | Van R=-19.90
+[large_scale 완료 | 1696.1s] 저장: result_scenarios/20261214_final_5seed_factored/report_large_scale.json

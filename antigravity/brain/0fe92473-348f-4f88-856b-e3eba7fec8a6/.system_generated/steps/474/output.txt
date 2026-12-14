@@ -1,0 +1,12 @@
+Duration: 28m57s
+Command exited with code 0.
+
+Command output:
+
+=== [heavy_vision] SCENARIO: heavy_vision | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=1.0 ===
+  [heavy_vision | Seed   42 | 393.5s] GCL-D3QN R=-14.34 T2Miss=22.93% T2P99=19.12 T2IPDV=2.28 T3Lat=3.14 Inf=2.42ms | CNC R=-22.12 T2Miss=39.59% T2P99=20.61 | PPO R=-58.80 T2Miss=64.92% | Van R=-23.88
+  [heavy_vision | Seed  100 | 351.6s] GCL-D3QN R=-14.42 T2Miss=22.71% T2P99=19.21 T2IPDV=2.28 T3Lat=3.13 Inf=2.36ms | CNC R=-21.22 T2Miss=38.31% T2P99=20.60 | PPO R=-27.33 T2Miss=38.51% | Van R=-22.73
+  [heavy_vision | Seed 2024 | 353.7s] GCL-D3QN R=-15.57 T2Miss=24.35% T2P99=20.56 T2IPDV=2.31 T3Lat=3.14 Inf=2.63ms | CNC R=-21.95 T2Miss=38.73% T2P99=21.26 | PPO R=-37.19 T2Miss=48.92% | Van R=-22.02
+  [heavy_vision | Seed    7 | 338.0s] GCL-D3QN R=-15.33 T2Miss=24.62% T2P99=19.36 T2IPDV=2.32 T3Lat=3.09 Inf=2.36ms | CNC R=-21.24 T2Miss=38.30% T2P99=20.58 | PPO R=-31.19 T2Miss=43.02% | Van R=-20.68
+  [heavy_vision | Seed  123 | 296.2s] GCL-D3QN R=-14.59 T2Miss=22.72% T2P99=19.17 T2IPDV=2.33 T3Lat=3.12 Inf=2.22ms | CNC R=-20.84 T2Miss=37.46% T2P99=20.42 | PPO R=-36.93 T2Miss=52.52% | Van R=-24.53
+[heavy_vision 완료 | 1733.1s] 저장: result_scenarios/20261214_final_5seed_factored/report_heavy_vision.json

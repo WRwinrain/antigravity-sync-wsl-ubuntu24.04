@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== default ===
+  CNC-Only (No RL)     Type 1: mean_lat= 1.20, p99= 1.68, jit=0.11, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 1578, 0.5: 2022}
+  CNC-Only (No RL)     Type 2: mean_lat=12.60, p99=18.04, jit=2.16, miss=14.05%, eee= 89.3%, comp= 96.9%, u_dist={0.0: 5, 0.25: 448, 0.5: 2226, 0.75: 6373, 1.0: 548}
+  CNC-Only (No RL)     Type 3: mean_lat= 4.65, p99=34.17, jit=0.98, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 4532, 0.25: 268}
+  GCL-D3QN (Proposed)  Type 1: mean_lat= 1.20, p99= 1.68, jit=0.11, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 1578, 0.5: 2022}
+  GCL-D3QN (Proposed)  Type 2: mean_lat=12.44, p99=17.66, jit=2.07, miss=15.02%, eee= 89.2%, comp= 96.9%, u_dist={0.25: 90, 0.5: 2318, 0.75: 6641, 1.0: 551}
+  GCL-D3QN (Proposed)  Type 3: mean_lat= 3.12, p99= 4.95, jit=0.00, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 4800}
+  Vanilla D3QN         Type 1: mean_lat= 0.71, p99= 0.86, jit=0.06, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.75: 2941, 1.0: 659}
+  Vanilla D3QN         Type 2: mean_lat=14.58, p99=22.23, jit=3.30, miss=45.97%, eee= 56.7%, comp= 61.0%, u_dist={0.5: 1693, 0.75: 7907}
+  Vanilla D3QN         Type 3: mean_lat= 3.12, p99= 4.95, jit=0.00, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 4800}
+=== strict_deadline ===
+  CNC-Only (No RL)     Type 1: mean_lat= 1.20, p99= 1.68, jit=0.11, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 3174, 0.5: 4026}
+  CNC-Only (No RL)     Type 2: mean_lat=11.45, p99=15.15, jit=1.75, miss=28.93%, eee= 76.9%, comp= 96.3%, u_dist={0.25: 32, 0.5: 1027, 0.75: 5287, 1.0: 854}
+  CNC-Only (No RL)     Type 3: mean_lat=16.90, p99=35.51, jit=5.37, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 1568, 0.25: 2032}
+  GCL-D3QN (Proposed)  Type 1: mean_lat= 1.20, p99= 1.68, jit=0.11, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 3174, 0.5: 4026}
+  GCL-D3QN (Proposed)  Type 2: mean_lat=11.41, p99=15.06, jit=1.73, miss=28.88%, eee= 76.9%, comp= 96.3%, u_dist={0.25: 4, 0.5: 934, 0.75: 5404, 1.0: 858}
+  GCL-D3QN (Proposed)  Type 3: mean_lat= 3.14, p99= 4.95, jit=0.00, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 3600}
+  Vanilla D3QN         Type 1: mean_lat= 0.84, p99= 1.03, jit=0.07, miss= 0.00%, eee= 93.3%, comp=100.0%, u_dist={0.75: 7200}
+  Vanilla D3QN         Type 2: mean_lat=19.55, p99=28.97, jit=7.04, miss=96.22%, eee= 18.2%, comp= 61.6%, u_dist={0.25: 11, 0.5: 1105, 0.75: 2005, 1.0: 4079}
+  Vanilla D3QN         Type 3: mean_lat= 3.14, p99= 4.95, jit=0.00, miss= 0.00%, eee=100.0%, comp=100.0%, u_dist={0.0: 3600}

@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[OK] fig1 -> paper_figures/out/fig1_system_architecture_gcl.png (+ .pdf)
+[OK] fig3 -> paper_figures/out/fig3_cross_scenario_performance.png (+ .pdf)

@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== Table 2 ===
+  R0: ['Algorithm 1. GCL-D3QN 선행 추론 및 CNC 벡터화 다목적 안전 조율 절차 (Cycle t Look-Ahead Synthesis)']
+  R1: ['Input : 다음 사이클 예약 상태 S_t ∈ R^{M×6}, 학습된 D3QN(θ), 가중치 λ_Q=1.5, 제어 임계비율 θ_ctrl=0.85 / Output: 전 단말 공동 행동 A_t = {(u_m*, s_m*, e_m*)}_{m=1}^M / 1:  CPU 미러 D3QN(θ) 순전파로 원시 Q-행렬 Q ∈ R^{M×5×7×2} 산출 / 2:  식 (16)에 따라 단말별 Z-score 정규화 Q-가이던스 Q̃_m(a) 계산 / 3:  (M×4×7) 텐서 벡터화 연산으로 전송지연 τ_tx, 로컬지연 τ_local, 게이트 기본대기 D_base 일괄 사전 계산 / 4:  단말 배정 순서 order ← lexsort(arrival a_m, deadline w_m, -priority v_m) 정렬; slot_cursor_ms ← slot_open / 5:  for each device m in order do / 6:      if m ∈ Type 1 (Hard RT Control) then / 7:          if τ_full_local,m > θ_ctrl · w_m  or  Q_m > 1.0 KB then u_m* ← 0.50 (Protected Window) else u_m* ← 0.00 / 8:          s_m* ← argmax_s Q̃_m(u_m*, s, e=1);  e_m* ← 1;  엣지 누적 가중치 갱신 / 9:      else  // Type 2 (AI Vision) or Type 3 (Sensing) / 10:         현재 slot_cursor_ms 및 잔여 엣지 용량 기반 τ_tot(u, s), overflow_ms, infeasible 마스크 계산 / 11:         다목적 안전 점수 S_m(u, s, e) ← Q̃_m(u, s, e) - Penalty_CNC(τ_tot, overflow, slot_count) + Bonus_EEE(e) / 12:         (u_m*, s_m*, e_m*) ← argmax_{(u,s,e)} S_m(u, s, e) / 13:         if u_m* > 0 then slot_cursor_ms[s_m*] ← eff_start + τ_tx,m;  slot_counts[s_m*] += 1 / 14: end for / 15: return A_t  (복잡도 O(M log M), 실측 1.78~3.21 ms ≤ T_cycle = 10 ms)']
+=== Table 4 ===
+  R0: ['파라미터', '설정값', '파라미터', '설정값']
+  R1: ['GCL 사이클 / 슬롯 길이', '10.0 ms / 1.0 ms (10슬롯)', '할인율 (γ) / 학습률 (lr)', '0.98 / 5×10^-4 (Adam)']
+  R2: ['링크 대역폭 / 전파 지연', '5.0 Gbps / 0.05 ms', '배치 크기 / 리플레이 버퍼', '64 / 15,000 transitions']
+  R3: ['단말 로컬 연산 용량 (f_local)', '2.0 GHz (DVFS 45~100%)', '탐색률 ε (시작→종료, 감쇠)', '1.0 → 0.05 (decay 0.990)']
+  R4: ['전송 / 유휴 / EEE 슬립 전력', '1.5 W / 0.60 W / 0.05 W', '타깃 네트워크 갱신 주기', '10 episodes']
+  R5: ['보상 가중치 (α, w_jit, β)', '180.0 / 12.0 / 25.0', '제어 임계비율 θ_ctrl / λ_Q', '0.85 / 1.5']
+=== Table 5 ===
+  R0: ['비교 기법', '누적 보상', '지터 (ms)', 'P99 (ms)', '평균 지연 (ms)', '단말 E (J)', 'EEE (%)', '전체 미스 (%)', 'T1 / T2 (%)', 'TSN 준수 (%)']
+=== Table 6 ===
+  R0: ['시나리오', '비교 기법', '누적 보상', '지터 (ms)', 'P99 (ms)', '평균 지연', '단말 E (J)', 'EEE (%)', '전체 미스', 'T1 / T2 (%)']
+=== Table 7 ===
+  R0: ['Ablation 변형', 'Double', 'Dueling', 'CNC 쉴드', 'Q-가이던스', '누적 보상', '지터 (ms)', 'P99 (ms)', '단말 E (J)', '전체 미스']
+=== Table 9 ===
+  R0: ['λ_Q', '누적 보상', '지터 (ms)', 'P99 지연 (ms)', '평균 지연 (ms)', '단말 E (J)', '전체 미스 (%)', 'T1 / T2 미스 (%)']

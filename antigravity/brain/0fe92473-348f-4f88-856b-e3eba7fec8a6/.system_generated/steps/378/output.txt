@@ -1,0 +1,9 @@
+Duration: 10m28s
+Command exited with code 0.
+
+Command output:
+
+=== [default] SCENARIO: default | seeds=[42] | ep=250 | lQ=1.0 ===
+  [default | Seed   42 | 390.4s] GCL-D3QN R= -4.25 T2Miss=13.85% T2P99=18.00 T2IPDV=2.14 T3Lat=3.14 Inf=1.54ms | CNC R= -6.23 T2Miss=21.43% T2P99=18.73 | PPO R=-11.83 T2Miss=17.27% | Van R=-10.01
+[민감도 & S6 강건성 분석 실행 중...]
+[default 완료 | 622.1s] 저장: result_scenarios/20261214_factored_fast_check/report_default.json

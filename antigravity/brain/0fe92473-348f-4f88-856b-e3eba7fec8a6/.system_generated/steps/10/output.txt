@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Media: ['word/media/fig1_latency_jitter_default.png', 'word/media/fig2_energy_eee_default.png', 'word/media/fig3_cross_latency_jitter.png', 'word/media/fig4_cross_energy_eee.png', 'word/media/fig5_convergence.png']
+txbxContent count: 0
+omml math count: 0

@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+-rw-rw-rw- 1 winrain winrain 1.2M 12월 14 17:36 backup/TSN_GCL_D3QN_Sensors_Draft_v2_pre_final_sim.docx

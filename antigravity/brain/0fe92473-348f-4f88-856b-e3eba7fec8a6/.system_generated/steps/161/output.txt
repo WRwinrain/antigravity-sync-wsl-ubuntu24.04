@@ -1,0 +1,17 @@
+Task: 0fe92473-348f-4f88-856b-e3eba7fec8a6/task-148
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/.system_generated/tasks/task-148.log
+Log output:
+<truncated 11 lines>
+, M=15, ep=300, seed=42, device=cuda
+==================================================================================================
+[Vanilla D3QN] Ep [  1/300] | R:  -76.38 | Miss:  38.5% | T2Miss:  70.3% | T2IPDV: 14.52ms | EdgeQ: 0.32ms | Eps: 0.988
+[Vanilla D3QN] Ep [100/300] | R:  -64.74 | Miss:  47.7% | T2Miss:  89.4% | T2IPDV: 7.02ms | EdgeQ: 6.34ms | Eps: 0.299
+[Vanilla D3QN] Ep [200/300] | R:  -56.53 | Miss:  47.7% | T2Miss:  89.1% | T2IPDV: 4.80ms | EdgeQ: 7.39ms | Eps: 0.089
+[Vanilla D3QN] Ep [300/300] | R:  -32.10 | Miss:  33.0% | T2Miss:  61.9% | T2IPDV: 3.47ms | EdgeQ: 2.51ms | Eps: 0.027
+==================================================================================================
+[GCL-PPO 학습] scenario='default', M=15, ep=300, seed=42, device=cuda
+==================================================================================================
+[GCL-PPO     ] Ep [  1/300] | R:  -71.54 | Miss:  34.5% | T2Miss:  64.7% | T2IPDV: 17.05ms | EdgeQ: 0.10ms
+
+Last progress: 18s ago

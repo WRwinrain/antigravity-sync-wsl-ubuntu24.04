@@ -1,0 +1,12 @@
+Duration: 23m50s
+Command exited with code 0.
+
+Command output:
+
+=== [strict_deadline] SCENARIO: strict_deadline | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=1.0 ===
+  [strict_deadline | Seed   42 | 332.0s] GCL-D3QN R= -2.28 T2Miss=22.32% T2P99=15.73 T2IPDV=1.98 T3Lat=3.13 Inf=1.69ms | CNC R= -3.07 T2Miss=28.68% T2P99=15.92 | PPO R= -7.00 T2Miss=23.58% | Van R=-13.04
+  [strict_deadline | Seed  100 | 283.9s] GCL-D3QN R= -2.42 T2Miss=23.54% T2P99=15.91 T2IPDV=2.00 T3Lat=3.12 Inf=1.81ms | CNC R= -3.25 T2Miss=29.40% T2P99=16.23 | PPO R= -7.05 T2Miss=24.44% | Van R=-14.62
+  [strict_deadline | Seed 2024 | 272.8s] GCL-D3QN R= -2.86 T2Miss=23.92% T2P99=16.53 T2IPDV=2.14 T3Lat=3.11 Inf=1.65ms | CNC R= -3.20 T2Miss=29.21% T2P99=16.14 | PPO R=-18.03 T2Miss=58.04% | Van R= -9.21
+  [strict_deadline | Seed    7 | 276.9s] GCL-D3QN R= -1.87 T2Miss=21.51% T2P99=15.58 T2IPDV=1.97 T3Lat=3.13 Inf=1.67ms | CNC R= -2.67 T2Miss=27.25% T2P99=15.91 | PPO R= -6.82 T2Miss=23.03% | Van R=-17.75
+  [strict_deadline | Seed  123 | 260.5s] GCL-D3QN R= -2.29 T2Miss=23.13% T2P99=15.58 T2IPDV=1.98 T3Lat=3.09 Inf=1.69ms | CNC R= -3.34 T2Miss=30.04% T2P99=16.00 | PPO R= -6.85 T2Miss=23.85% | Van R=-13.53
+[strict_deadline 완료 | 1426.0s] 저장: result_scenarios/20261214_final_5seed_factored/report_strict_deadline.json

@@ -1,0 +1,92 @@
+The search for "VL53L1X VL53L5CX I2C device ID register 0x010F 0x7FFF 0x0000 distinguish python smbus2" returned the following summary:
+To distinguish between the **VL53L1X** and **VL53L5CX** sensors using Python and `smbus2`, you need to understand how each sensor handles the I2C bus and device identification registers.
+
+---
+
+### 1. Crucial Architectural Difference
+* **VL53L1X:** Operates like a traditional register-based sensor. It has fixed hardware registers, meaning you can immediately read its Model ID from address `0x010F` right after powering up[1][2].
+* **VL53L5CX:** Functions more like a **microcontroller (MCU)**[3]. Out of the box, it **does not have a conventional register map** active until an ~80KB firmware blob is uploaded to it via I2C[3][4]. If you try to blindly read register `0x010F` on a fresh, uninitialized VL53L5CX, it will either return `0x00`, `0xFF`, or throw an I2C error.
+
+---
+
+### 2. The Role of Registers `0x7FFF` and `0x0000`
+Registers like `0x7FFF` and `0x0000` are part of ST's internal paging/comms protocol used during initialization sequences for sensors like the VL53L5CX or when interacting with specific command spaces. 
+* **`0x7FFF`** is often used as a page/bank selection or control register to switch memory blocks before executing commands or reading specific internal structures via the Ultra Lite Driver (ULD) guidelines.
+* However, because the VL53L5CX requires a massive firmware upload to function, simple register probing via `smbus2` will not cleanly identify it unless you perform the full initialization sequence or use its specialized API logic.
+
+---
+
+### 3. Practical Approach to Distinguish Them in Python (`smbus2`)
+
+The most reliable, foolproof way to distinguish between them using `smbus2` (assuming default I2C address `0x29`[5][6]) is to test for the **VL53L1X** first:
+
+1. **Check for VL53L1X:** Try to read the Model ID register `0x010F`[1]. 
+   * The VL53L1X will return **`0xEA`**[1].
+   * It also provides the Module Type at `0x0110` (**`0xCC`**) and Mask Revision at `0x0111` (**`0x10`**)[1].
+2. **Fallback to VL53L5CX:** If the read fails, times out, or returns `0x00`/`0xFF`, the device is either not connected or is a VL53L5CX (which requires firmware upload to respond normally). You can then verify it by attempting the VL53L5CX initialization/boot sequence, or identifying it by elimination if you control the hardware layout.
+
+---
+
+### Example Python Code (`smbus2`)
+
+```python
+from smbus2 import SMBus, i2c_msg
+
+I2C_BUS = 1
+SENSOR_ADDR = 0x29  # Default I2C address for both sensors
+
+
+def read_vl53l1x_model_id(bus):
+  """Attempts to read the Model ID register (0x010F) used by VL53L1X."""
+  try:
+    # VL53L1X uses 16-bit register addressing (MSB first)
+    # Writing the 16-bit address 0x010F
+    write_msg = i2c_msg.write(SENSOR_ADDR, [0x01, 0x0F])
+    read_msg = i2c_msg.read(SENSOR_ADDR, 1)
+
+    bus.i2c_rdwr(write_msg, read_msg)
+    model_id = list(read_msg)[0]
+    return model_id
+  except Exception:
+    return None
+
+
+def identify_sensor():
+  with SMBus(I2C_BUS) as bus:
+    print(f'Probing sensor at I2C address 0x{SENSOR_ADDR:02X}...')
+
+    # 1. Test for VL53L1X Model ID (Expected: 0xEA)
+    model_id = read_vl53l1x_model_id(bus)
+
+    if model_id == 0xEA:
+      print('[+] Detected sensor: VL53L1X')
+      return 'VL53L1X'
+
+    # 2. If it's not 0xEA, check if a device responds at all,
+    # which points towards VL53L5CX (requires firmware to expose data)
+    try:
+      # Simple quick write to check if device ACKs its address
+      bus.write_byte(SENSOR_ADDR, 0x00)
+      print(
+          '[+] Device acknowledged. It is likely a VL53L5CX (requires ULD'
+          ' firmware init to operate).'
+      )
+      return 'VL53L5CX'
+    except Exception:
+      print('[-] No ToF sensor detected on this address.')
+      return None
+
+
+if __name__ == '__main__':
+  identify_sensor()
+```
+
+Sources:
+[1] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF86v2s_IFqCTMtktl4RmHXIK54y7cCLRJZLtFDgX8QrxRNd7u-X1QHExojdJD1GU_Zt3veq3vZcg6NJzZ91s1BHAS4mMmy2Lfr8PR1yvD_3Dwy3jHWinA59uZv51rb_GFW8RXp6F3izOzm)
+[2] [csdn.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUgXJie5VfhPgt9iUoA5X4CxurxWLrlqiL5W0bXLFs4_EvFF2ivJnBEmQ2X9MHbpOGBeGeZRg-ohg1KKHBuOyf8c8Lx0mdxDUUtddyFg8bmaOnnUBgGyx8mRciFoWN8KEi233ejS-WIXenDpf6saQul2FioQ==)
+[3] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNgHD4Mk_RkT7Q-OIxA5ahpy1smOeF8B2B1xs4lhpoqX-cB4ofLH38dnQCtdqxDItxECQubemwhZSjTvrps1R3kxcmLGyEKTJCkPMrkLiE-6g1Now9qYPsOPAS2K6BMkN2IK_EcmUF3s-4ZXlMkXOietBAAhcyJYtCM5HBYjRu02VP3qFE)
+[4] [espressif.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIWrM4eVjqEk3XR6KmRZVl8egAIGfi_EPKI2FKfeIs1s3akBB5v-X5KUrnIGuRbm_PQPjy_S-zW9OTrXj2kun9It-kLurXaPAdnPNAyg4YTt5Y9sW2as56zNuUBJGbxDChibE_NV1dwEb7RUZzweRXintfpwoq1z_LaDWgXfJXoBOSTo5LWyZPIkPc)
+[5] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmFmP59Z0C1Hs4yz-f0PSychRvz4jJ1RDjbw4BigNNEbE0bwrN-ciV3YauSRmKqhF2YU4Avoq5MSY0cEiaxEaxF00WuERlT70OBSdPf7ChEdmud2NapZiV4Izb9E9Rv7nFJW0_Gzhs3RJJXBPodm3iurCvreTz5R4OxtNUe_eAZ1KQ9saBI6DZXzRcsxNNSaEjaw==)
+[6] [mokxi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw6BE9SJ_MBTgZKHgs5605CIi0Cp48LtXrvmJr3InumyP5yqiylj1hRgHFFe3eIGPHHxtbnAytZAO_VLQ4bfiYanIjam7bXKgv1Go=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

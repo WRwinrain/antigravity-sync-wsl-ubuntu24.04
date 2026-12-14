@@ -1,0 +1,52 @@
+Command exited with code 0.
+
+Command output:
+[OK] All 16 XML/rels entries well-formed; 7 embedded media images: ['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png', 'word/media/image4.png', 'word/media/image5.png', 'word/media/image6.png', 'word/media/image7.png']
+[OK] Strictly cited refs: 41/41 | Uncited: [] | Bad: []
+  Table  0 ( 8x 6) | Hdr=['연구 범주 / 접근법', '802.1Qbv GCL', '부분 오프로딩·MEC 큐', '안전 쉴드·슬롯 매퍼', 'DVFS & EEE']... | Last=['GCL-D3QN (제안 기법, 계층적 10-행동)', '○ (동적 GCL)', '○ (장기 협력 학습)', '○ (Shielded Bellman)']...
+  Table  1 ( 4x 8) | Hdr=['트래픽 클래스', '센서 노드 유형 및 응용 (PCP 큐)', '기본 비율', '페이로드 T_m (KB)', 'C_m (Mcyc/KB)']... | Last=['Type 3 (Soft RT)', '설비 상태감시 멀티모달 센서 (PCP 0–1)', '30%', '50 ~ 200']...
+  Table  2 ( 2x 1) | Hdr=['Algorithm 1. 계층적 10-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차 (Cycle t Look-Ahead)']... | Last=['Input : 다음 사이클 9차원 예약 상태 S_t ∈ R^{M×9}, CPU 미러 D3QN(θ), 제어 임계비율 θ_ctrl = 0.85, λ_Q = 1.0 Output: 전 센서 노드 공동 행동 A_t = {(u_m*, s_m*, e_m*)}_{m=1}^M (복잡도 O(M log M), 실측 1.70–2.60 ms ≪ 10 ms)  1:  CPU 미러 D3QN(θ) 단일 순전파로 노드별 10-행동 협력 가치 행렬 Q ∈ R^{M×10} 산출  2:  벡터화 사전 계산으로 전 노드의 τ_tx, τ_full_local, 게이트 기본 대기 D_base 일괄 산출  3:  배정 순서 order ← lexsort(arrival a_m, deadline w_m, -priority v_m); slot_cursor ← slot_open; slot_counts ← 0  4:  for each sensor node m in order do  5:      if m ∈ Type 1 (Control Sensor) then   // Hard Safety Shield (0.00% Drop Guarantee)  6:          u_m* ← 0.50 if (τ_full_local,m > θ_ctrl·w_m  or  Q_m > 1.0 KB) else 0.00;  s_m* ← Protected Window;  e_m* ← 1  7:      else   // Type 2 (Vision Sensor) or Type 3 (Monitoring Sensor)  8:          if λ_Q = 1.0 then c_m* ← argmax_{c ∈ {0..9}} Q[m, c]   // 순수 학습 Q (1-스텝 물리 전수 평가 생략 -> 고속!)  9:          else c_m* ← argmax_{c} [ (1 − λ_Q)·z(r_myopic[m, c]) + λ_Q·z(Q[m, c]) ]   // λ_Q = 0: CNC-Only 10:          u_m* ← 0.25·⌊c_m*/2⌋;  e_m* ← c_m* mod 2 11:          if u_m* > 0 then s_m* ← argmin_{s ∈ {2..8}} SlotCost(s; slot_cursor, slot_counts)   // 소프트 패킹 매핑 12:                           slot_cursor[s_m*] ← eff_start + τ_tx,m;  slot_counts[s_m*] += 1 13:          else s_m* ← 0   // 로컬 실행 + EEE LPI 슬립 14:  end for 15:  return A_t  (TSN 스위치 GCL 테이블 및 센서 노드 DVFS/EEE 제어 파라미터 배포)']...
+  Table  3 ( 6x 6) | Hdr=['시나리오명', '센서 수 (M)', '엣지 용량 F_edge', '트래픽 비율 (T1/T2/T3)', 'Type 2 마감']... | Last=['large_scale', '30', '90.0 GHz', '20% / 50% / 30%']...
+  Table  4 ( 7x 4) | Hdr=['시스템 / 물리 파라미터', '설정값', 'DRL 학습 파라미터', '설정값']... | Last=['보상 가중치 (α, w_jit, β, w_eee)', '140, 10, 8, 18 (스케일 0.01)', '신경망 구조 / 행동 공간', '19→256→256 (LN+ReLU) / 10-행동 (평면 70)']...
+  Table  5 ( 8x13) | Hdr=['기법', '보상 ↑', 'T1M% ↓', 'T2 Miss% ↓', 'T2 Mean']... | Last=['GCL-D3QN (Proposed)', '-3.94±0.28', '0.00', '12.10±1.12']...
+  Table  6 (36x12) | Hdr=['시나리오', '기법', '보상 ↑', 'T1M%', 'T2M% ↓']... | Last=['', 'GCL-D3QN (Proposed)', '-8.58', '0.0']...
+  Table  7 (16x 8) | Hdr=['시나리오', '비교 대조', 'Reward Δ (Cohen d)', 'Reward p_t,Holm / p_w,Holm', 'T2 Miss Δ (Cohen d)']... | Last=['', 'vs. Vanilla D3QN', '+7.46 (d=+2.57)', '7.6×10^-67 / 1.9×10^-25']...
+  Table  8 ( 7x11) | Hdr=['변형 모델', 'Double', 'Dueling', 'CNC 매퍼', '|A_m|']... | Last=['GCL-D3QN (Proposed)', '○', '○', '○']...
+  Table  9 ( 7x 8) | Hdr=['λ_Q', '보상 ↑', 'T1 Miss', 'T2 Miss ↓', 'T2 P99 (ms)']... | Last=['1.00 (제안값)', '-4.25', '0.00%', '13.85%']...
+  Table 10 ( 7x 7) | Hdr=['θ_ctrl', 'T1 Miss ↓', 'T2 Miss ↓', '전체 Miss', 'T2 P99 (ms)']... | Last=['1.15', '14.17%', '10.77%', '8.58%']...
+  Table 11 ( 7x 8) | Hdr=['기법', '1-Step 보상', '40-Step 보상 ↑', 'T1 Miss', 'T2 Miss ↓']... | Last=['Greedy-Slot', '-0.3422', '-22.56', '44.0%']...
+  Table 12 (11x 7) | Hdr=['비이상성 요인', '강도', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)']... | Last=['', '100', '-17.94 / 35.41%', '-16.35 / 35.51%']...
+  Table 13 (12x 4) | Hdr=['약어 (Abbreviation)', '전체 용어 (Full Term)', '약어 (Abbreviation)', '전체 용어 (Full Term)']... | Last=['IPDV', 'Inter-Packet Delay Variation (RFC 3393)', 'TSN', 'Time-Sensitive Networking']...
+-rw-rw-rw- 1 winrain winrain 3.4M 12월 14 17:40 TSN_GCL_D3QN_Sensors_Draft_v2.docx
+
+paper_figures/:
+합계 76K
+-rw-r--r-- 1 winrain winrain 2.3K 12월 14 17:31 README.md
+-rw-r--r-- 1 winrain winrain   85 12월 14 17:31 __init__.py
+drwxrwxrwx 2 winrain winrain 4.0K 12월 14 17:35 __pycache__
+-rw-r--r-- 1 winrain winrain  15K 12월 14 17:35 fig_architecture.py
+-rw-r--r-- 1 winrain winrain  31K 12월 14 17:34 fig_results.py
+-rw-r--r-- 1 winrain winrain 4.4K 12월 14 17:35 fig_style.py
+-rw-r--r-- 1 winrain winrain 2.6K 12월 14 17:31 generate_all_figures.py
+drwxrwxrwx 2 winrain winrain 4.0K 12월 14 17:32 out
+
+paper_figures/out/:
+합계 4.1M
+-rw-rw-rw- 1 winrain winrain  83K 12월 14 17:35 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 745K 12월 14 17:35 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain  51K 12월 14 17:34 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 565K 12월 14 17:34 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  52K 12월 14 17:35 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 477K 12월 14 17:35 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 108K 12월 14 17:32 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 720K 12월 14 17:32 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  47K 12월 14 17:35 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 429K 12월 14 17:35 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  49K 12월 14 17:35 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 378K 12월 14 17:35 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  43K 12월 14 17:32 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 342K 12월 14 17:32 fig7_s6_robustness.png
+
+paper_scripts/:
+합계 100K
+-rw-r--r-- 1 winrain winrain 97K 12월 14 17:40 build_manuscript_docx.py

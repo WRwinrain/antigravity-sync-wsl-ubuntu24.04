@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+English Abstract whitespace words: 192, alnum tokens: 233
+Leftover in P19: ['라인'] | •  IIoT 센서 네트워크를 위한 TSN-MEC-EEE 교차 계층 다목적 정식화: IEEE 802.1Qbv TAS/GCL MAC 게이트 스케줄링, 5단계 MEC 부분 오프로딩, 센서 노드 DVFS 및 IEEE 80
+Leftover in P21: ['공정'] | •  CNC-Only(No RL)를 포함한 공정한 6종 비교 및 파레토 트레이드오프 실증: 5종 IIoT 센서 네트워크 시나리오(최대 M=30 센서 노드)에서 CNC-Only(No RL)와 Vanilla D3QN을 
+Leftover in P24: ['라인', '라인'] | IEEE 802.1Q-2022(802.1Qbv TAS 통합)[6] 기반 TSN은 MAC 계층의 게이트 제어 목록(GCL)을 통해 시간 민감 센서·제어 트래픽에 결정론적 전송 창을 보장한다[7, 8, 11]. 기존 연
+Leftover in P31: ['라인'] | 3.1. 유선 결정론적 IIoT 센서 네트워크 토폴로지, GCL 구조 및 선행 추론(Look-Ahead) 타임라인
+Leftover in P33: ['라인', '라인'] | 실시간 센서 네트워크 배포 관점에서 중요한 점은 스케줄링 추론 시점과 마감 기한 간의 인과성이다. Type 1 폐루프 제어 센서의 마감이 2.0 ms이므로, 센서 데이터 도착 이후에 1.78~3.21 ms의 온라인 
+Leftover in P47: ['라인'] | 여기서 0.02 ms는 IEEE 802.3az EEE LPI 웨이크업 오버헤드이다. 폐루프 제어 센서 및 고속 비전 센서 데이터 파이프라인에서는 평균 지연뿐 아니라 사이클 간 지연 변동성과 슬롯 경합에 의한 꼬리 변
+Leftover in P75: ['공정'] | 공정한 계층별 기여도 검증을 위해 본 논문은 규칙 기반 CNC 조율기 단독 모델인 CNC-Only(No RL)를 포함한 6종의 핵심 비교 기법을 평가한다: (1) Local-Only (u_m=0), (2) Decou
+Leftover in P87: ['라인'] | 특히 자원 제약과 마감 압박이 극심한 시나리오에서 DRL Q-가이던스의 장기 가치 학습 효과가 극명하게 드러난다. 제어 센서 비중이 2배이고 비전 센서 마감이 9~16 ms로 축소된 strict_deadline 환경
+Leftover in P104: ['라인'] | 실시간 적용성 측면에서 GCL-D3QN의 추론 시간은 M=15에서 1.78~2.05 ms, M=30에서 3.21 ms로, 이전 사이클 말미에 다음 사이클 스케줄을 선행 합성(Look-ahead synthesis)하는
+Leftover in T0R1C3: ['라인'] | ○ (오프라인)

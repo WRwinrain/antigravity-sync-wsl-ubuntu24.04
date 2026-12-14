@@ -1,0 +1,14 @@
+Duration: 18m23s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-c2ie9450 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+=== [strict_deadline] SCENARIO: strict_deadline | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=0.6 ===
+  [strict_deadline | Seed   42 | 233.3s] GCL-D3QN R= -4.89 T2Miss=38.64% T2P99=15.93 T2IPDV=1.31 E=0.0506 Inf=3.74ms | CNC R= -4.67 T2Miss=40.00% T2P99=15.74 | PPO R= -2.57 T2Miss=24.25%
+  [strict_deadline | Seed  100 | 213.2s] GCL-D3QN R= -5.86 T2Miss=42.72% T2P99=16.36 T2IPDV=1.31 E=0.0482 Inf=3.97ms | CNC R= -5.03 T2Miss=41.53% T2P99=15.84 | PPO R= -4.79 T2Miss=32.26%
+  [strict_deadline | Seed 2024 | 220.4s] GCL-D3QN R= -5.62 T2Miss=41.15% T2P99=16.34 T2IPDV=1.38 E=0.0510 Inf=4.15ms | CNC R= -4.83 T2Miss=40.72% T2P99=15.59 | PPO R= -3.61 T2Miss=27.08%
+  [strict_deadline | Seed    7 | 214.8s] GCL-D3QN R= -3.19 T2Miss=31.76% T2P99=15.74 T2IPDV=1.30 E=0.0570 Inf=3.78ms | CNC R= -4.37 T2Miss=39.31% T2P99=15.32 | PPO R= -3.18 T2Miss=24.57%
+  [strict_deadline | Seed  123 | 215.0s] GCL-D3QN R= -4.50 T2Miss=37.78% T2P99=15.60 T2IPDV=1.23 E=0.0519 Inf=3.89ms | CNC R= -4.94 T2Miss=41.40% T2P99=15.71 | PPO R= -2.17 T2Miss=21.74%
+[strict_deadline 완료 | 1096.8s] 저장: result_scenarios/20261214_s1_s6_multiseed/report_strict_deadline.json

@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved TSN_GCL_D3QN_Sensors_Draft_v2.docx | Paragraphs=188 | Tables=14 | InlineShapes=7 | EN Abstract=191 words
+Paragraphs: 188 Tables: 14 InlineShapes: 7
+  Check forbidden/stale "스마트 팩토리": 0
+  Check forbidden/stale "스마트팩토리": 0
+  Check forbidden/stale "Smart Factory": 0
+  Check forbidden/stale "smart factory": 0
+  Check forbidden/stale "841.10": 0
+  Check forbidden/stale "59.6%": 0
+  Check forbidden/stale "51.6%": 0
+  Check forbidden/stale "1.78~3.21": 0
+Captions found: 24
+  표 1. 기존 관련 연구 및 본 연구 비교군과 제안 기법(GCL-D3QN)의 핵심 기능 비교
+  그림 1. (a) 유선 결정론적 IIoT 센서 네트워크 토폴로지 및 계층적 10-행동 분해 기반 GCL-D3QN 아키텍처(상위 협력 D3QN + 하위 CNC 안전
+  표 2. IIoT 네트워크의 3종 이종 센서 트래픽 클래스 및 마르코프 버스트 명세
+  표 3. 5종 IIoT 네트워크 평가 시나리오 프리셋 명세 (각 시나리오 5개 독립 시드 × 30 평가 에피소드)
+  표 4. 주요 시스템 물리 파라미터 및 DRL(GCL-D3QN / GCL-PPO) 학습 하이퍼파라미터
+  표 5와 그림 2는 기본 시나리오(default, M=15, F_edge=50 GHz)의 5-시드 통합 결과를 보여준다. GCL-D3QN은 경성 실시간 제어 센서
+  표 5. 기본 시나리오(default, M=15, 50 GHz) 7종 비교 기법 5-시드 통합 성능 (Mean ± Std, n = 5 seeds × 30 ep)
+  그림 2. 기본 시나리오(default, 5-시드 평균 ± 표준편차) 다목적 성능 비교: (a) Type 2 비전 센서 마감 미스율(-41.2% vs. CNC-O
+  표 6, 표 7 및 그림 3은 5종 IIoT 네트워크 시나리오 전체에 걸친 7종 비교 기법의 5-시드 평균 성능과 n=150 쌍체 에피소드 통계 검정 결과를 제시
+  표 6. 5종 IIoT 네트워크 시나리오별 7종 비교 기법 다목적 교차 비교 (5-Seed Mean)
+  표 7. GCL-D3QN 대 주요 3종 비교군 쌍체 통계 유의성 검정 (n = 150 쌍체 에피소드, Holm-Bonferroni 보정)
+  그림 3. 5종 IIoT 네트워크 시나리오 교차 비교(5-시드 평균 ± 표준편차): (a) 다목적 누적 보상(전 시나리오 1위), (b) Type 2 비전 센서 
+  그림 4는 4개 대표 시나리오에서의 5-시드 학습 수렴 곡선(이동평균 Mean ± 95% 신뢰구간 음영)을 보여준다. 계층적 10-행동 분해와 Safe Shiel
+  그림 4. 4개 대표 IIoT 시나리오(default, heavy_vision, congested_edge, large_scale)에서의 5-시드 학습 수렴 곡선
+  표 8과 그림 5(a)의 구성 요소별 Ablation Study(default, seed=42)는 각 설계 모듈의 단조적 기여도를 명확히 입증한다. 평면 DQN(
+  표 8. 구성 요소별 Ablation Study (default, seed=42, n=30 평가 에피소드)
+  표 9–10과 그림 5(b)–(c)는 파레토 보간 가중치 λ_Q ∈ [0, 1]과 Type 1 안전 임계 비율 θ_ctrl ∈ [0.65, 1.15]의 민감도를 
+  표 9. 파레토 보간 가중치 λ_Q 민감도 분석 (default, seed=42; λ_Q=0: CNC-Only, λ_Q=1: Pure GCL-D3QN)
+  표 10. Type 1 제어 센서 안전 임계 비율 θ_ctrl 민감도 분석 (default, GCL-D3QN)
+  그림 5. (a) 구성 요소별 Ablation 계단(DQN→DDQN→Vanilla D3QN→CNC-Only→GCL-D3QN), (b) 파레토 가중치 λ_Q에 따른
+  표 11. 소규모 정확 비선형 MINLP Oracle 대조 (M=10, 32 GHz; 80 단일 스냅샷 & 40-Step 폐루프 다중 사이클)
+  그림 6. S4 소규모 정확 비선형 MINLP Oracle 비교(M=10, 32 GHz): (a) 40-스텝 폐루프 다중 사이클에서의 Type 2 미스율(-41.
+  표 12. S6 실제 IIoT 배포 비이상성 강건성 민감도 분석 (default, CRN Zero-Shot 평가)
+  그림 7. S6 현실성 강건성 민감도 분석(CRN Zero-Shot): (a) Look-Ahead 페이로드 예측 오차 ±0–20%(GCL-D3QN T2 미스율 1
+Cited refs count: 46 Range: 0 .. 600 Uncited in 1..41: []

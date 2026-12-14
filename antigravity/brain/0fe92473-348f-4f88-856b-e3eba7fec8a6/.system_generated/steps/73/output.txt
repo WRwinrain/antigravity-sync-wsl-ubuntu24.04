@@ -1,0 +1,21 @@
+The search for "MDPI "transfer" "APC waiver" OR "free APC" OR "100% discount" another journal section" returned the following summary:
+If you are looking into transferring an MDPI manuscript to another journal section or portfolio title and wondering how it impacts your **Article Processing Charge (APC)**, **waivers**, or **discounts**, here are the key guidelines based on MDPI's policies:
+
+### 1. Manuscript Transfer and APCs
+* **No Transfer Fee:** MDPI does not charge a direct fee for transferring your manuscript file and reviewer comments to another journal within their portfolio[1].
+* **New Journal’s APC Applies:** When a manuscript is transferred to a different journal (or a different section/specialty journal) and subsequently accepted, **the APC of the *destination* journal applies**[1]. Because APCs vary significantly across different MDPI journals and sections, you should check the specific target journal's homepage for its exact fee[1].
+
+### 2. Do Pre-arranged Discounts or Vouchers Carry Over?
+* **Reviewer Vouchers:** Reviewer discount vouchers are tied to your user profile and can generally be applied to future submissions before acceptance[2][3]. However, they must be managed carefully and linked properly before the final invoice is issued[2]. 
+* **Institutional Discounts (IOAP):** If your institution participates in MDPI’s Institutional Open Access Program (IOAP) or has a membership/partnership agreement, the discount eligibility usually applies across MDPI journals broadly, but you should verify if the new target journal is covered under the specific institutional terms[2][3].
+* **Waivers (Country-based or Special Promos):** Standard country-based waivers (e.g., Research4Life tiers) or promotional/special issue waivers secured for the *original* journal do **not** automatically guarantee a 100% discount or waiver at the new destination journal. Waiver policies are evaluated per journal guidelines and budget availability. If you require a waiver for the new section/journal, it typically needs to be requested or re-evaluated through the editorial office of the new journal.
+
+### Recommendation
+Before confirming a manuscript transfer, check the **APC rate of the target journal section**[1] and contact the MDPI editorial office handling your transfer to explicitly ask whether any previously discussed waivers, discounts, or reviewer vouchers will remain applicable to the new destination journal.
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhJQ0FhPfEs9r0FZIPAY5MdUIumEb7dv3ZqpkMfOGC5QIOsSKEq16bAh3n8sEEoJ-UiRguDKABTnEEzji0TsuSh0zGFAZ6Kz-jRYGe50GU5ykDzysIVb7s1lYVDY8CbLLxfAY=)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8wAgtmqoQW7t3GAXCr4_B9f8Sq2Xj-3jTWOefKCv0F70t-dSjSr0CD98AtxLdVc5BBndF1923t19BvDSyRIRp2kNQ8SD0W5Xc8Bc7TILXRxDEQnqVQip_)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb9U5Q98Cy5SbOsmFu3sJnmWSabsO8-tUPOToakq8oeRH1hK_rtF8rox-fE7kOAAJLZZLaiMHTfUntLGkK5LoeXkuExmKxYseLJoTisWM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

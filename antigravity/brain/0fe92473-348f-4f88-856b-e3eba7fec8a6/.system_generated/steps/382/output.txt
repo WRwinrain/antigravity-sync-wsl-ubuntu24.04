@@ -1,0 +1,8 @@
+Duration: 5m34s
+Command exited with code 0.
+
+Command output:
+
+=== [large_scale] SCENARIO: large_scale | seeds=[42] | ep=250 | lQ=1.0 ===
+  [large_scale | Seed   42 | 329.7s] GCL-D3QN R= -8.95 T2Miss=22.14% T2P99=18.49 T2IPDV=2.33 T3Lat=3.11 Inf=2.35ms | CNC R=-10.22 T2Miss=27.96% T2P99=19.01 | PPO R=-21.36 T2Miss=30.65% | Van R=-15.90
+[large_scale 완료 | 329.7s] 저장: result_scenarios/20261214_factored_fast_check/report_large_scale.json

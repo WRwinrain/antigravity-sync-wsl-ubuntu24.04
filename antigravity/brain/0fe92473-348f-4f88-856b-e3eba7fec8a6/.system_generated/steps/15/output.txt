@@ -1,0 +1,280 @@
+Command exited with code 0.
+
+Command output:
+commit 0f5bd2007d3ebcbd31952ca5f060b6d5db1853d9 (HEAD -> main, origin/main)
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Tue Dec 8 18:15:36 2026 +0900
+
+    update
+
+ GCL_D3QN_Paper_Introduction.pptx                   | Bin 0 -> 1242925 bytes
+ TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx | Bin 3831997 -> 3832335 bytes
+ TSN_GCL_D3QN_Sensors_Draft_v2.docx                 | Bin 0 -> 1193769 bytes
+ config.py                                          |   4 ++--
+ envs/tsn_switch.py                                 |   2 +-
+ main.py                                            |   2 +-
+ sensors-template.docx                              | Bin 0 -> 81272 bytes
+ sensors-template.dot                               | Bin 0 -> 81691 bytes
+ 8 files changed, 4 insertions(+), 4 deletions(-)
+commit b8d3b05eb27613a12c91c53bb0465c7b42e7526a
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Mon Dec 7 17:34:53 2026 +0900
+
+    시뮬레이션 업데이트 및 논문 초안 작성
+
+ TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx |    Bin 0 -> 3831997 bytes
+ agents/baselines.py                                |     20 +
+ agents/d3qn_agent.py                               |     11 +-
+ compare_scenarios.py                               |      9 +-
+ config.py                                          |     18 +-
+ .../cross_scenario_summary_metrics.csv             |     41 +
+ .../00_scenario_adaptability_dashboard.png         |    Bin 0 -> 1509259 bytes
+ .../individual/01_overall_deadline_miss_rate.png   |    Bin 0 -> 216497 bytes
+ .../individual/02_vision_offloading_miss_rate.png  |    Bin 0 -> 208681 bytes
+ .../individual/03_latency_and_jitter_stability.png |    Bin 0 -> 181756 bytes
+ .../04_tsn_slot_collision_adaptability.png         |    Bin 0 -> 195663 bytes
+ .../individual/05_device_energy_and_eee_saving.png |    Bin 0 -> 240769 bytes
+ .../06_d3qn_multi_scenario_convergence.png         |    Bin 0 -> 537981 bytes
+ .../individual/07_cumulative_reward_comparison.png |    Bin 0 -> 183347 bytes
+ .../selected_scenarios_manifest.json               |     66 +
+ .../cross_scenario_summary_metrics.csv             |     46 +
+ .../00_scenario_adaptability_dashboard.png         |    Bin 0 -> 1520599 bytes
+ .../individual/01_overall_deadline_miss_rate.png   |    Bin 0 -> 225957 bytes
+ .../individual/02_vision_offloading_miss_rate.png  |    Bin 0 -> 221311 bytes
+ .../individual/03_latency_and_jitter_stability.png |    Bin 0 -> 187940 bytes
+ .../04_tsn_slot_collision_adaptability.png         |    Bin 0 -> 206271 bytes
+ .../individual/05_device_energy_and_eee_saving.png |    Bin 0 -> 249342 bytes
+ .../06_d3qn_multi_scenario_convergence.png         |    Bin 0 -> 524437 bytes
+ .../individual/07_cumulative_reward_comparison.png |    Bin 0 -> 188768 bytes
+ .../selected_scenarios_manifest.json               |     66 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1672472 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 543507 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 103534 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 104075 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 113004 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 104460 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 118571 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 119137 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 133348 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 102151 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 117616 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 110293 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 171968 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 144001 ++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    241 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |   9601 +
+ .../evaluation/benchmark_summary_metrics.csv       |      9 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |   9601 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../20261207_132355_default/scenario_config.json   |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1657242 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 496646 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 113348 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 104685 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 96339 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 103919 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 119186 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 116485 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 146324 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 101467 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 117609 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 116193 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 175538 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 192001 +++++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    241 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |   9601 +
+ .../evaluation/benchmark_summary_metrics.csv       |      9 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |   9601 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1664785 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 534037 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 104521 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 105744 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 107362 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 103154 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 118955 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 117761 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 147384 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 100900 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 118951 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 110061 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 172093 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 144001 ++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    241 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |   9601 +
+ .../evaluation/benchmark_summary_metrics.csv       |      9 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |   9601 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1624247 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 489121 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 107397 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 105001 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 94443 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 103222 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 119351 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 118824 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 135292 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 100894 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 118877 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 104422 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 171420 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 144001 ++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    241 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |   9601 +
+ .../evaluation/benchmark_summary_metrics.csv       |      9 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |   9601 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1660422 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 503843 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 105550 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 104813 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 114694 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 104893 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 119524 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 117950 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 135657 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 99638 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 116956 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 114738 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 171635 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 288001 ++++++++++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    241 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |   9601 +
+ .../evaluation/benchmark_summary_metrics.csv       |      9 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |   9601 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1727343 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 539886 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 107638 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 105762 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 117524 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 110803 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 126416 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 119953 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 138807 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 107970 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 121720 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 115975 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 186294 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 162001 +++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    271 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |  10801 +
+ .../evaluation/benchmark_summary_metrics.csv       |     10 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |  10801 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../20261207_144410_default/scenario_config.json   |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1715540 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 496724 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 117250 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 106790 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 102664 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 109593 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 126952 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 117032 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 153621 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 106607 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 122158 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 123222 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 190082 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 216001 ++++++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    271 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |  10801 +
+ .../evaluation/benchmark_summary_metrics.csv       |     10 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |  10801 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1715946 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 534143 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 108602 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 107102 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 114221 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 108811 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 126451 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 118442 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 155395 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 107148 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 123515 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 115975 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 185167 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 162001 +++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    271 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |  10801 +
+ .../evaluation/benchmark_summary_metrics.csv       |     10 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |  10801 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1678708 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 485187 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 112039 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 107195 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 100288 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 109840 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 127459 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 119639 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 141480 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 104933 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 123435 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 109517 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 184808 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 162001 +++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    271 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |  10801 +
+ .../evaluation/benchmark_summary_metrics.csv       |     10 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |  10801 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ .../dashboard/00_full_benchmark_dashboard.png      |    Bin 0 -> 1714601 bytes
+ .../plots/individual/01_reward_convergence.png     |    Bin 0 -> 503223 bytes
+ .../individual/02_overall_deadline_miss_rate.png   |    Bin 0 -> 110634 bytes
+ .../03_traffic_class_deadline_miss_rate.png        |    Bin 0 -> 106819 bytes
+ .../04_latency_and_component_breakdown.png         |    Bin 0 -> 119509 bytes
+ .../plots/individual/05_mec_cpu_utilization.png    |    Bin 0 -> 110393 bytes
+ .../individual/06_mec_energy_and_usage_ratio.png   |    Bin 0 -> 126277 bytes
+ .../individual/07_mec_fairness_and_efficiency.png  |    Bin 0 -> 118731 bytes
+ .../08_device_energy_breakdown_and_usage.png       |    Bin 0 -> 141542 bytes
+ .../individual/09_eee_idle_power_saving_rate.png   |    Bin 0 -> 104796 bytes
+ .../10_tsn_gcl_compliance_and_collision.png        |    Bin 0 -> 121461 bytes
+ .../11_tsn_gcl_wait_delay_and_jitter.png           |    Bin 0 -> 121262 bytes
+ .../12_tsn_shared_slots_load_heatmap.png           |    Bin 0 -> 186463 bytes
+ .../evaluation/benchmark_device_task_logs.csv      | 324001 ++++++++++++++++++
+ .../evaluation/benchmark_episode_metrics.csv       |    271 +
+ .../raw_data/evaluation/benchmark_step_metrics.csv |  10801 +
+ .../evaluation/benchmark_summary_metrics.csv       |     10 +
+ .../evaluation/benchmark_tsn_slot_utilization.csv  |  10801 +
+ .../raw_data/training/d3qn_training_episodes.csv   |    501 +
+ .../raw_data/training/d3qn_training_steps.csv      |  20001 ++
+ .../training/drl_variants_training_episodes.csv    |   2001 +
+ .../scenario_config.json                           |     95 +
+ ...rence-Limited_Industrial_Wireless_Networks.pdf" |    Bin 0 -> 4699036 bytes
+ ...0\200)eca76d32-df82-487c-a90c-ead7d0114de9.pdf" |  31350 ++
+ ...4\266\224\352\260\200)electronics-15-04083.pdf" |    Bin 0 -> 5561828 bytes
+ ...54\266\224\352\260\200)sensors-26-04969-v2.pdf" |    Bin 0 -> 17421836 bytes
+ ...\354\266\224\352\260\200)symmetry-17-01700.pdf" |    Bin 0 -> 3954084 bytes
+ ...esearch_Challenges_and_Future_Perspectives.pdf" |  80780 +++++
+ ..._Technologies_Applications_and_Open_Issues.pdf" |    Bin 0 -> 2420917 bytes
+ ...g_in_Edge_Computing-Supported_IoT_Networks.pdf" |    Bin 0 -> 2326443 bytes
+ ...telligence_and_Model_Optimization_A_Survey.pdf" |    Bin 0 -> 5637620 bytes
+ ...y-Critical_Task_Offloading_in_Industry_5.0.pdf" |    Bin 0 -> 1303237 bytes
+ 255 files changed, 2483058 insertions(+), 14 deletions(-)

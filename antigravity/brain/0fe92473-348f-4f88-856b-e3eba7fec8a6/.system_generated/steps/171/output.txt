@@ -1,0 +1,51 @@
+Command was terminated by signal or canceled.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-2gv0vcq9 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+==================================================================================================
+[GCL-D3QN 학습] scenario='default', M=15, ep=250, seed=42, device=cuda
+==================================================================================================
+[GCL-D3QN    ] Ep [  1/250] | R:  -71.21 | Miss:  38.2% | T2Miss:  71.6% | T2IPDV: 14.61ms | EdgeQ: 0.03ms | Eps: 0.982
+[GCL-D3QN    ] Ep [100/250] | R:  -25.39 | Miss:  24.8% | T2Miss:  46.6% | T2IPDV: 5.23ms | EdgeQ: 0.67ms | Eps: 0.163
+[GCL-D3QN    ] Ep [200/250] | R:  -19.08 | Miss:  27.5% | T2Miss:  51.6% | T2IPDV: 3.44ms | EdgeQ: 1.01ms | Eps: 0.026
+[GCL-D3QN    ] Ep [250/250] | R:  -16.03 | Miss:  25.0% | T2Miss:  46.9% | T2IPDV: 2.41ms | EdgeQ: 0.92ms | Eps: 0.020
+==================================================================================================
+[Vanilla D3QN 학습] scenario='default', M=15, ep=250, seed=42, device=cuda
+==================================================================================================
+[Vanilla D3QN] Ep [  1/250] | R:  -73.76 | Miss:  37.7% | T2Miss:  68.8% | T2IPDV: 14.21ms | EdgeQ: 0.00ms | Eps: 0.982
+[Vanilla D3QN] Ep [100/250] | R:  -35.36 | Miss:  29.8% | T2Miss:  55.9% | T2IPDV: 5.32ms | EdgeQ: 0.62ms | Eps: 0.163
+[Vanilla D3QN] Ep [200/250] | R:  -22.20 | Miss:  23.3% | T2Miss:  43.8% | T2IPDV: 2.94ms | EdgeQ: 0.61ms | Eps: 0.026
+[Vanilla D3QN] Ep [250/250] | R:  -22.34 | Miss:  24.3% | T2Miss:  45.6% | T2IPDV: 2.78ms | EdgeQ: 0.54ms | Eps: 0.020
+==================================================================================================
+[GCL-PPO 학습] scenario='default', M=15, ep=250, seed=42, device=cuda
+==================================================================================================
+[GCL-PPO     ] Ep [  1/250] | R:  -68.60 | Miss:  33.3% | T2Miss:  62.5% | T2IPDV: 16.34ms | EdgeQ: 0.02ms
+[GCL-PPO     ] Ep [100/250] | R:  -38.31 | Miss:  27.8% | T2Miss:  52.2% | T2IPDV: 7.89ms | EdgeQ: 0.14ms
+[GCL-PPO     ] Ep [200/250] | R:  -33.36 | Miss:  28.3% | T2Miss:  53.1% | T2IPDV: 5.76ms | EdgeQ: 0.57ms
+[GCL-PPO     ] Ep [250/250] | R:  -36.23 | Miss:  34.3% | T2Miss:  64.4% | T2IPDV: 4.91ms | EdgeQ: 1.22ms
+
+=== default (elapsed 176.6s) ===
+Method                 |  Reward | T1Miss | T2Miss | T3Lat | T2Lat | T2P99 | T2IPDV | EdgeQ |  NodeE |  EEE% | Comp%
+--------------------------------------------------------------------------------------------------------------------------
+Local-Only             | -133.76 | 46.50% | 100.00% |  3.14 | 42.43 | 69.84 |  13.24 |  0.00 | 0.4478 |   0.0 | 100.0
+Decoupled (Best-Effort) | -381.25 | 100.00% | 95.73% |  3.14 | 27.33 | 35.22 |   2.31 | 13.28 | 0.1826 |   0.0 |  21.5
+Greedy-Slot (Heuristic) |  -34.05 | 46.50% | 54.26% |  3.14 | 15.86 | 28.46 |   3.13 |  1.78 | 0.1469 |  24.1 |  78.5
+Vanilla D3QN           |  -20.22 |  0.00% | 44.56% |  3.14 | 14.57 | 23.90 |   2.32 |  0.60 | 0.1278 |  57.2 |  75.2
+GCL-PPO (SOTA PG)      |  -36.33 |  0.00% | 65.07% | 31.64 | 17.51 | 45.24 |   4.17 |  2.09 | 0.1289 |  41.1 |  99.3
+CNC-Only (No RL)       |  -17.60 |  0.00% | 51.99% |  3.14 | 15.01 | 26.16 |   2.30 |  0.93 | 0.0909 |  88.8 |  99.6
+GCL-D3QN (Proposed)    |  -16.64 |  0.00% | 47.70% |  3.14 | 14.75 | 25.97 |   2.48 |  0.96 | 0.0888 |  86.3 |  99.7
+  -- lambda_q sweep (default) --
+  lq=0.00 | R= -17.60 | T2Miss=51.99% | T2Lat=15.01 | T2P99=26.16 | T2IPDV= 2.30 | EdgeQ= 0.93 | E=0.0909 | T3Lat= 3.14
+  lq=0.15 | R= -16.61 | T2Miss=48.67% | T2Lat=14.71 | T2P99=26.40 | T2IPDV= 2.46 | EdgeQ= 0.82 | E=0.0896 | T3Lat= 3.14
+  lq=0.35 | R= -16.64 | T2Miss=47.70% | T2Lat=14.75 | T2P99=25.97 | T2IPDV= 2.48 | EdgeQ= 0.96 | E=0.0888 | T3Lat= 3.14
+  lq=0.60 | R= -16.47 | T2Miss=46.06% | T2Lat=14.76 | T2P99=25.84 | T2IPDV= 2.54 | EdgeQ= 1.03 | E=0.0884 | T3Lat= 3.14
+  lq=1.00 | R= -16.95 | T2Miss=46.47% | T2Lat=14.83 | T2P99=25.82 | T2IPDV= 2.60 | EdgeQ= 1.17 | E=0.0884 | T3Lat= 3.14
+  lq=2.00 | R= -18.23 | T2Miss=48.20% | T2Lat=15.07 | T2P99=25.97 | T2IPDV= 2.66 | EdgeQ= 1.45 | E=0.0888 | T3Lat= 3.14
+==================================================================================================
+[GCL-D3QN 학습] scenario='congested_edge', M=15, ep=250, seed=42, device=cuda
+==================================================================================================
+[GCL-D3QN    ] Ep [  1/250] | R:  -74.43 | Miss:  40.8% | T2Miss:  76.6% | T2IPDV: 14.03ms | EdgeQ: 0.24ms | Eps: 0.982
+[GCL-D3QN    ] Ep [100/250] | R:  -50.53 | Miss:  47.0% | T2Miss:  88.1% | T2IPDV: 4.30ms | EdgeQ: 6.10ms | Eps: 0.163

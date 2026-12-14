@@ -1,0 +1,16 @@
+Task: 0fe92473-348f-4f88-856b-e3eba7fec8a6/task-219
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/.system_generated/tasks/task-219.log
+Log output:
+<truncated 11 lines>
+CNC-Only (No RL)       |   -8.42 |  0.00% | 32.58% |  3.14 | 13.10 | 19.42 |   1.37 |  0.35 | 0.0703 |  87.9 |  99.5 |  2.53
+GCL-D3QN (Proposed)    |   -6.46 |  0.00% | 26.92% |  3.14 | 12.64 | 18.64 |   1.33 |  0.26 | 0.0715 |  87.6 |  99.5 |  4.08
+  -- lambda_Q sweep (default) --
+  lQ=0.00 | R=  -8.42 | T2Miss=32.58% | T2Lat=13.10 | T2P99=19.42 | T2IPDV= 1.37 | EdgeQ= 0.35 | E=0.0703 | EEE=87.9%
+  lQ=0.10 | R=  -7.23 | T2Miss=29.09% | T2Lat=12.82 | T2P99=18.99 | T2IPDV= 1.35 | EdgeQ= 0.31 | E=0.0706 | EEE=87.7%
+  lQ=0.25 | R=  -6.46 | T2Miss=26.92% | T2Lat=12.64 | T2P99=18.64 | T2IPDV= 1.33 | EdgeQ= 0.26 | E=0.0715 | EEE=87.6%
+  lQ=0.45 | R=  -5.76 | T2Miss=24.72% | T2Lat=12.49 | T2P99=18.49 | T2IPDV= 1.33 | EdgeQ= 0.23 | E=0.0728 | EEE=87.7%
+  lQ=0.80 | R=  -5.10 | T2Miss=22.36% | T2Lat=12.31 | T2P99=18.27 | T2IPDV= 1.34 | EdgeQ= 0.22 | E=0.0744 | EEE=87.8%
+  lQ=1.50 | R=  -4.62 | T2Miss=20.03% | T2Lat=12.15 | T2P99=18.09 | T2IPDV= 1.41 | EdgeQ= 0.20 | E=0.0754 | EEE=87.8%
+
+Last progress: 2m51s ago

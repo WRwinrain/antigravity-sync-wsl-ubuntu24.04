@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+CNC-Only Type 2 u_counts: {0.0: 0, 0.25: 10, 0.5: 120, 0.75: 601, 1.0: 469}
+CNC-Only Type 2 miss_by_u: {0.0: 0, 0.25: 1, 0.5: 19, 0.75: 268, 1.0: 192}
+  MISSED: u=0.75 loc=13.09 net=5.48 edge=9.51 tot=15.01 > dead=13.64
+  MISSED: u=1.00 loc=0.00 net=1.56 edge=9.51 tot=11.09 > dead=9.56
+  MISSED: u=0.75 loc=13.19 net=3.87 edge=9.51 tot=13.40 > dead=12.94
+  MISSED: u=1.00 loc=0.00 net=1.06 edge=9.20 tot=10.27 > dead=9.99
+  MISSED: u=1.00 loc=0.00 net=1.80 edge=9.20 tot=11.02 > dead=10.90
+  MISSED: u=0.75 loc=9.42 net=1.50 edge=9.20 tot=10.72 > dead=9.81
+  MISSED: u=0.75 loc=11.42 net=3.58 edge=9.34 tot=12.94 > dead=11.89
+  MISSED: u=1.00 loc=0.00 net=3.83 edge=9.34 tot=13.19 > dead=12.46
+  MISSED: u=0.75 loc=10.05 net=2.84 edge=8.39 tot=11.26 > dead=10.47
+  MISSED: u=1.00 loc=0.00 net=1.99 edge=8.39 tot=10.40 > dead=9.94

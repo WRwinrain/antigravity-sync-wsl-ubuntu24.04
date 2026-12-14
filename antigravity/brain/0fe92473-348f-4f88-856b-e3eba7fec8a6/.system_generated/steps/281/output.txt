@@ -1,0 +1,13 @@
+Task: 0fe92473-348f-4f88-856b-e3eba7fec8a6/task-260
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/0fe92473-348f-4f88-856b-e3eba7fec8a6/.system_generated/tasks/task-260.log
+Log output:
+<truncated 1 lines>
+Matplotlib created a temporary cache directory at /tmp/matplotlib-h1fl3oxq because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+=== [heavy_vision] SCENARIO: heavy_vision | seeds=[42, 100, 2024, 7, 123] | ep=250 | lQ=0.6 ===
+  [heavy_vision | Seed   42 | 344.5s] GCL-D3QN R=-19.00 T2Miss=24.15% T2P99=38.79 T2IPDV=3.55 E=0.1558 Inf=7.39ms | CNC R=-23.92 T2Miss=34.06% T2P99=39.15 | PPO R=-26.04 T2Miss=29.49%
+  [heavy_vision | Seed  100 | 323.8s] GCL-D3QN R=-18.21 T2Miss=23.10% T2P99=38.64 T2IPDV=3.46 E=0.1606 Inf=6.23ms | CNC R=-23.45 T2Miss=33.44% T2P99=39.13 | PPO R=-27.04 T2Miss=32.02%
+  [heavy_vision | Seed 2024 | 295.6s] GCL-D3QN R=-20.67 T2Miss=24.38% T2P99=40.00 T2IPDV=3.92 E=0.1619 Inf=6.31ms | CNC R=-24.15 T2Miss=33.39% T2P99=39.31 | PPO R=-17.91 T2Miss=20.46%
+
+Last progress: 4m0s ago

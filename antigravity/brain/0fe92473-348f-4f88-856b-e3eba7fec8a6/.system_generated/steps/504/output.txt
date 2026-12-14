@@ -1,0 +1,244 @@
+Command exited with code 0.
+
+Command output:
+
+==================== DEFAULT (5-seed mean ± std) ====================
+Local-Only               | R=-120.07±0.76 | T1M=44.61 | T2M=99.77±0.03 | T2Lat=34.97±0.17 | T2P99=55.85±0.12 | T2IPDV=9.98±0.05 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.3880 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-318.78±4.74 | T1M=100.00 | T2M=86.20±1.50 | T2Lat=22.94±0.29 | T2P99=30.66±0.17 | T2IPDV=1.62±0.04 | T3Lat= 3.12 | EdgeQ=11.47 | E=0.1821 | EEE= 0.0% | TSN= 26.7% | Inf=0.01ms
+Greedy-Slot (Heuristic)  | R= -24.07±0.43 | T1M=44.61 | T2M=26.27±0.58 | T2Lat=12.32±0.04 | T2P99=19.32±0.08 | T2IPDV=3.02±0.03 | T3Lat= 3.12 | EdgeQ=0.11 | E=0.1327 | EEE=24.0% | TSN= 81.3% | Inf=0.04ms
+Vanilla D3QN             | R=  -8.47±1.76 | T1M= 0.00 | T2M=20.17±4.98 | T2Lat=12.24±0.51 | T2P99=17.41±0.72 | T2IPDV=1.82±0.15 | T3Lat= 3.12 | EdgeQ=0.08 | E=0.0926 | EEE=77.5% | TSN= 84.7% | Inf=0.91ms
+GCL-PPO (SOTA PG)        | R= -11.59±1.55 | T1M= 0.00 | T2M=15.19±2.24 | T2Lat=11.55±0.20 | T2P99=18.35±0.46 | T2IPDV=2.14±0.03 | T3Lat=25.24 | EdgeQ=0.25 | E=0.0718 | EEE=76.6% | TSN= 98.8% | Inf=2.36ms
+CNC-Only (No RL)         | R=  -5.89±0.32 | T1M= 0.00 | T2M=20.57±0.79 | T2Lat=12.51±0.09 | T2P99=18.60±0.18 | T2IPDV=1.83±0.04 | T3Lat= 3.12 | EdgeQ=0.38 | E=0.0722 | EEE=89.0% | TSN= 98.8% | Inf=3.04ms
+GCL-D3QN (Proposed)      | R=  -3.94±0.28 | T1M= 0.00 | T2M=12.10±1.12 | T2Lat=11.22±0.10 | T2P99=17.75±0.19 | T2IPDV=2.12±0.05 | T3Lat= 3.12 | EdgeQ=0.10 | E=0.0818 | EEE=84.5% | TSN= 98.7% | Inf=1.96ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni) ---
+  [GCL-D3QN vs CNC-Only (No RL)]
+    reward  : diff= +1.9526 | d= +2.10 | p_tH=4.83e-56 | p_wH=1.80e-25
+    t2_miss : diff= -8.4708 | d= -3.06 | p_tH=6.32e-77 | p_wH=1.80e-25
+    t2_lat  : diff= -1.2969 | d= -8.06 | p_tH=9.53e-137 | p_wH=1.80e-25
+    t2_p99  : diff= -0.8838 | d= -1.40 | p_tH=1.10e-36 | p_wH=7.88e-24
+    t2_ipdv : diff= +0.2940 | d= +2.75 | p_tH=7.61e-71 | p_wH=1.80e-25
+    edge_q  : diff= -0.2825 | d= -1.70 | p_tH=2.03e-45 | p_wH=1.80e-25
+    energy  : diff= +0.0096 | d= +1.07 | p_tH=1.38e-26 | p_wH=2.50e-22
+  [GCL-D3QN vs GCL-PPO (SOTA PG)]
+    reward  : diff= +7.6592 | d= +5.01 | p_tH=9.62e-107 | p_wH=1.71e-25
+    t2_miss : diff= -3.0875 | d= -1.40 | p_tH=2.27e-36 | p_wH=1.71e-25
+    t2_lat  : diff= -0.3304 | d= -1.65 | p_tH=8.02e-44 | p_wH=1.71e-25
+    t2_p99  : diff= -0.4660 | d= -0.77 | p_tH=1.17e-16 | p_wH=3.00e-25
+    t2_ipdv : diff= -0.0173 | d= -0.31 | p_tH=2.33e-04 | p_wH=1.93e-03
+    edge_q  : diff= -0.1523 | d= -0.83 | p_tH=2.99e-18 | p_wH=1.71e-25
+    energy  : diff= +0.0100 | d= +0.92 | p_tH=3.24e-21 | p_wH=9.99e-17
+  [GCL-D3QN vs Vanilla D3QN]
+    reward  : diff= +4.5391 | d= +2.62 | p_tH=8.33e-68 | p_wH=1.86e-25
+    t2_miss : diff= -8.0708 | d= -1.71 | p_tH=2.17e-45 | p_wH=2.39e-25
+    t2_lat  : diff= -1.0185 | d= -2.12 | p_tH=3.04e-56 | p_wH=1.86e-25
+    t2_p99  : diff= +0.2831 | d= +0.25 | p_tH=3.14e-03 | p_wH=2.83e-03
+    t2_ipdv : diff= +0.3052 | d= +1.47 | p_tH=1.56e-38 | p_wH=6.92e-24
+    edge_q  : diff= +0.0252 | d= +0.60 | p_tH=2.68e-11 | p_wH=2.24e-19
+    energy  : diff= -0.0107 | d= -1.48 | p_tH=8.69e-39 | p_wH=6.28e-23
+
+==================== HEAVY_VISION (5-seed mean ± std) ====================
+Local-Only               | R=-152.42±0.46 | T1M=43.46 | T2M=99.76±0.05 | T2Lat=34.99±0.15 | T2P99=55.92±0.07 | T2IPDV=9.97±0.04 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.6249 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-335.61±1.19 | T1M=100.00 | T2M=96.54±0.58 | T2Lat=27.89±0.10 | T2P99=35.29±0.12 | T2IPDV=2.32±0.02 | T3Lat= 3.12 | EdgeQ=13.65 | E=0.2354 | EEE= 0.0% | TSN= 11.6% | Inf=0.02ms
+Greedy-Slot (Heuristic)  | R= -53.06±3.02 | T1M=43.46 | T2M=59.15±3.08 | T2Lat=16.88±0.63 | T2P99=30.75±1.04 | T2IPDV=3.16±0.02 | T3Lat= 3.12 | EdgeQ=3.28 | E=0.2079 | EEE=11.5% | TSN= 71.0% | Inf=0.06ms
+Vanilla D3QN             | R= -22.77±1.52 | T1M= 0.00 | T2M=34.26±3.76 | T2Lat=13.60±0.34 | T2P99=20.65±0.60 | T2IPDV=2.03±0.13 | T3Lat= 3.12 | EdgeQ=0.48 | E=0.1581 | EEE=68.5% | TSN= 70.0% | Inf=0.86ms
+GCL-PPO (SOTA PG)        | R= -38.29±12.19 | T1M= 0.00 | T2M=49.58±10.12 | T2Lat=15.72±2.04 | T2P99=26.43±5.28 | T2IPDV=2.49±0.17 | T3Lat=30.34 | EdgeQ=3.02 | E=0.1413 | EEE=50.1% | TSN= 87.6% | Inf=2.72ms
+CNC-Only (No RL)         | R= -21.47±0.54 | T1M= 0.00 | T2M=38.48±0.77 | T2Lat=14.16±0.11 | T2P99=20.69±0.33 | T2IPDV=1.99±0.02 | T3Lat= 3.12 | EdgeQ=1.41 | E=0.1326 | EEE=81.5% | TSN= 89.9% | Inf=4.30ms
+GCL-D3QN (Proposed)      | R= -14.85±0.56 | T1M= 0.00 | T2M=23.47±0.94 | T2Lat=12.65±0.10 | T2P99=19.48±0.61 | T2IPDV=2.30±0.02 | T3Lat= 3.12 | EdgeQ=0.55 | E=0.1456 | EEE=79.3% | TSN= 91.9% | Inf=2.40ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni) ---
+  [GCL-D3QN vs CNC-Only (No RL)]
+    reward  : diff= +6.6220 | d= +3.19 | p_tH=1.69e-79 | p_wH=1.86e-25
+    t2_miss : diff=-15.0119 | d= -4.22 | p_tH=3.92e-96 | p_wH=1.86e-25
+    t2_lat  : diff= -1.5093 | d= -5.47 | p_tH=3.42e-112 | p_wH=1.86e-25
+    t2_p99  : diff= -1.1021 | d= -1.44 | p_tH=2.45e-38 | p_wH=5.78e-23
+    t2_ipdv : diff= +0.3078 | d= +3.26 | p_tH=1.02e-80 | p_wH=1.86e-25
+    edge_q  : diff= -0.8589 | d= -2.21 | p_tH=5.85e-59 | p_wH=1.86e-25
+    energy  : diff= +0.0129 | d= +1.78 | p_tH=7.85e-48 | p_wH=2.91e-25
+  [GCL-D3QN vs GCL-PPO (SOTA PG)]
+    reward  : diff=+23.4371 | d= +1.53 | p_tH=2.36e-40 | p_wH=1.86e-25
+    t2_miss : diff=-26.1107 | d= -1.82 | p_tH=1.43e-48 | p_wH=1.86e-25
+    t2_lat  : diff= -3.0647 | d= -1.18 | p_tH=1.76e-29 | p_wH=1.86e-25
+    t2_p99  : diff= -5.3587 | d= -1.14 | p_tH=2.85e-28 | p_wH=1.86e-25
+    t2_ipdv : diff= -0.1869 | d= -0.84 | p_tH=8.23e-19 | p_wH=7.80e-23
+    edge_q  : diff= -2.4676 | d= -1.09 | p_tH=7.66e-27 | p_wH=1.86e-25
+    energy  : diff= +0.0043 | d= +0.18 | p_tH=2.50e-02 | p_wH=4.22e-02
+  [GCL-D3QN vs Vanilla D3QN]
+    reward  : diff= +7.9184 | d= +3.49 | p_tH=1.28e-84 | p_wH=1.86e-25
+    t2_miss : diff=-10.7917 | d= -2.24 | p_tH=2.66e-59 | p_wH=1.86e-25
+    t2_lat  : diff= -0.9457 | d= -2.40 | p_tH=4.16e-63 | p_wH=1.86e-25
+    t2_p99  : diff= -1.1362 | d= -0.84 | p_tH=7.40e-19 | p_wH=5.75e-18
+    t2_ipdv : diff= +0.2689 | d= +1.42 | p_tH=5.47e-37 | p_wH=1.42e-22
+    edge_q  : diff= +0.0667 | d= +0.41 | p_tH=1.24e-06 | p_wH=5.44e-05
+    energy  : diff= -0.0125 | d= -1.09 | p_tH=1.28e-26 | p_wH=7.32e-18
+
+==================== STRICT_DEADLINE (5-seed mean ± std) ====================
+Local-Only               | R=-114.26±0.98 | T1M=43.65 | T2M=100.00±0.00 | T2Lat=35.11±0.21 | T2P99=56.02±0.11 | T2IPDV=10.03±0.14 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.3214 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-192.38±1.36 | T1M=100.00 | T2M= 8.80±0.65 | T2Lat= 8.99±0.05 | T2P99=13.06±0.24 | T2IPDV=1.32±0.03 | T3Lat= 3.12 | EdgeQ=0.15 | E=0.1812 | EEE= 0.0% | TSN= 39.9% | Inf=0.01ms
+Greedy-Slot (Heuristic)  | R= -27.21±0.51 | T1M=43.65 | T2M=28.84±0.66 | T2Lat=10.56±0.07 | T2P99=16.89±0.11 | T2IPDV=2.92±0.04 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.1341 | EEE=18.7% | TSN= 78.4% | Inf=0.04ms
+Vanilla D3QN             | R= -13.63±3.08 | T1M= 0.00 | T2M=54.14±9.21 | T2Lat=12.93±0.72 | T2P99=18.77±1.13 | T2IPDV=2.08±0.12 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.0730 | EEE=77.9% | TSN= 90.3% | Inf=0.81ms
+GCL-PPO (SOTA PG)        | R=  -9.15±4.96 | T1M= 0.00 | T2M=30.59±15.36 | T2Lat=11.08±1.09 | T2P99=16.55±1.73 | T2IPDV=2.06±0.17 | T3Lat=24.36 | EdgeQ=0.05 | E=0.0508 | EEE=88.5% | TSN= 99.6% | Inf=2.05ms
+CNC-Only (No RL)         | R=  -3.11±0.26 | T1M= 0.00 | T2M=28.92±1.05 | T2Lat=11.21±0.05 | T2P99=16.04±0.14 | T2IPDV=1.63±0.02 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.0569 | EEE=90.6% | TSN= 99.6% | Inf=2.36ms
+GCL-D3QN (Proposed)      | R=  -2.34±0.35 | T1M= 0.00 | T2M=22.88±0.97 | T2Lat=10.53±0.08 | T2P99=15.86±0.39 | T2IPDV=2.01±0.07 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.0641 | EEE=89.0% | TSN= 99.4% | Inf=1.70ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni) ---
+  [GCL-D3QN vs CNC-Only (No RL)]
+    reward  : diff= +0.7627 | d= +1.17 | p_tH=2.95e-29 | p_wH=2.25e-22
+    t2_miss : diff= -6.0333 | d= -2.35 | p_tH=5.28e-62 | p_wH=1.86e-25
+    t2_lat  : diff= -0.6850 | d= -6.60 | p_tH=4.64e-124 | p_wH=1.86e-25
+    t2_p99  : diff= -0.2224 | d= -0.43 | p_tH=8.74e-07 | p_wH=2.16e-07
+    t2_ipdv : diff= +0.3812 | d= +3.10 | p_tH=1.06e-77 | p_wH=1.86e-25
+    edge_q  : diff= -0.0009 | d= -0.13 | p_tH=1.14e-01 | p_wH=1.43e-02
+    energy  : diff= +0.0072 | d= +1.87 | p_tH=5.25e-50 | p_wH=1.86e-25
+  [GCL-D3QN vs GCL-PPO (SOTA PG)]
+    reward  : diff= +6.8074 | d= +1.60 | p_tH=3.02e-42 | p_wH=1.86e-25
+    t2_miss : diff= -7.7056 | d= -0.57 | p_tH=2.76e-10 | p_wH=9.67e-23
+    t2_lat  : diff= -0.5478 | d= -0.59 | p_tH=9.31e-11 | p_wH=1.86e-25
+    t2_p99  : diff= -0.6797 | d= -0.53 | p_tH=3.27e-09 | p_wH=5.50e-13
+    t2_ipdv : diff= -0.0499 | d= -0.43 | p_tH=1.07e-06 | p_wH=1.36e-06
+    edge_q  : diff= -0.0480 | d= -0.40 | p_tH=2.01e-06 | p_wH=1.36e-06
+    energy  : diff= +0.0134 | d= +1.13 | p_tH=1.01e-27 | p_wH=1.86e-25
+  [GCL-D3QN vs Vanilla D3QN]
+    reward  : diff=+11.2866 | d= +3.44 | p_tH=1.08e-83 | p_wH=1.86e-25
+    t2_miss : diff=-31.2556 | d= -3.22 | p_tH=4.87e-80 | p_wH=1.86e-25
+    t2_lat  : diff= -2.3984 | d= -3.25 | p_tH=2.03e-80 | p_wH=1.86e-25
+    t2_p99  : diff= -2.8278 | d= -1.69 | p_tH=4.46e-45 | p_wH=2.69e-25
+    t2_ipdv : diff= -0.0678 | d= -0.27 | p_tH=2.80e-03 | p_wH=2.81e-03
+    edge_q  : diff= +0.0006 | d= +0.13 | p_tH=1.16e-01 | p_wH=1.91e-01
+    energy  : diff= -0.0088 | d= -1.85 | p_tH=1.60e-49 | p_wH=2.69e-25
+
+==================== CONGESTED_EDGE (5-seed mean ± std) ====================
+Local-Only               | R=-120.07±0.76 | T1M=44.61 | T2M=99.77±0.03 | T2Lat=34.97±0.17 | T2P99=55.85±0.12 | T2IPDV=9.98±0.05 | T3Lat= 3.12 | EdgeQ=0.00 | E=0.3880 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-412.09±1.39 | T1M=100.00 | T2M=97.75±0.26 | T2Lat=28.84±0.08 | T2P99=35.39±0.20 | T2IPDV=2.35±0.05 | T3Lat= 3.12 | EdgeQ=14.07 | E=0.1821 | EEE= 0.0% | TSN= 26.5% | Inf=0.01ms
+Greedy-Slot (Heuristic)  | R= -72.89±1.02 | T1M=44.61 | T2M=91.15±0.97 | T2Lat=25.59±0.33 | T2P99=36.54±0.11 | T2IPDV=3.26±0.04 | T3Lat= 3.12 | EdgeQ=11.02 | E=0.1223 | EEE=24.0% | TSN= 80.9% | Inf=0.04ms
+Vanilla D3QN             | R= -25.14±3.08 | T1M= 0.00 | T2M=57.22±7.00 | T2Lat=15.92±0.71 | T2P99=23.70±0.47 | T2IPDV=2.28±0.11 | T3Lat= 3.12 | EdgeQ=1.12 | E=0.1144 | EEE=73.6% | TSN= 86.4% | Inf=0.88ms
+GCL-PPO (SOTA PG)        | R= -57.24±21.67 | T1M= 0.00 | T2M=78.56±21.51 | T2Lat=21.34±5.76 | T2P99=31.03±4.91 | T2IPDV=3.49±0.89 | T3Lat=36.29 | EdgeQ=6.95 | E=0.1090 | EEE=71.8% | TSN= 98.6% | Inf=2.34ms
+CNC-Only (No RL)         | R= -23.09±0.54 | T1M= 0.00 | T2M=61.10±1.09 | T2Lat=16.16±0.13 | T2P99=23.24±0.28 | T2IPDV=1.90±0.03 | T3Lat= 3.12 | EdgeQ=3.12 | E=0.0954 | EEE=88.9% | TSN= 98.9% | Inf=3.15ms
+GCL-D3QN (Proposed)      | R= -18.93±2.40 | T1M= 0.00 | T2M=47.98±4.63 | T2Lat=14.88±0.54 | T2P99=23.48±1.52 | T2IPDV=2.35±0.07 | T3Lat= 3.12 | EdgeQ=2.03 | E=0.1028 | EEE=79.4% | TSN= 98.8% | Inf=1.82ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni) ---
+  [GCL-D3QN vs CNC-Only (No RL)]
+    reward  : diff= +4.1552 | d= +1.57 | p_tH=7.67e-42 | p_wH=2.09e-23
+    t2_miss : diff=-13.1167 | d= -2.40 | p_tH=5.27e-63 | p_wH=1.86e-25
+    t2_lat  : diff= -1.2768 | d= -2.27 | p_tH=4.84e-60 | p_wH=8.03e-25
+    t2_p99  : diff= -0.1604 | d= -0.13 | p_tH=1.18e-01 | p_wH=3.98e-03
+    t2_ipdv : diff= +0.4566 | d= +3.77 | p_tH=2.95e-89 | p_wH=1.86e-25
+    edge_q  : diff= -1.0839 | d= -1.96 | p_tH=1.41e-52 | p_wH=1.09e-24
+    energy  : diff= +0.0074 | d= +1.36 | p_tH=1.86e-35 | p_wH=2.09e-23
+  [GCL-D3QN vs GCL-PPO (SOTA PG)]
+    reward  : diff=+38.3049 | d= +1.89 | p_tH=1.87e-50 | p_wH=1.86e-25
+    t2_miss : diff=-30.5833 | d= -1.40 | p_tH=2.44e-36 | p_wH=4.60e-24
+    t2_lat  : diff= -6.4584 | d= -1.20 | p_tH=1.86e-30 | p_wH=5.49e-25
+    t2_p99  : diff= -8.0448 | d= -1.57 | p_tH=2.41e-41 | p_wH=4.70e-25
+    t2_ipdv : diff= -1.1360 | d= -1.43 | p_tH=3.03e-37 | p_wH=2.49e-25
+    edge_q  : diff= -4.9162 | d= -0.89 | p_tH=1.78e-20 | p_wH=6.94e-15
+    energy  : diff= -0.0061 | d= -0.15 | p_tH=6.84e-02 | p_wH=1.38e-02
+  [GCL-D3QN vs Vanilla D3QN]
+    reward  : diff= +6.2023 | d= +1.92 | p_tH=4.89e-51 | p_wH=1.22e-24
+    t2_miss : diff= -9.2396 | d= -1.37 | p_tH=1.45e-35 | p_wH=1.78e-22
+    t2_lat  : diff= -1.0337 | d= -1.42 | p_tH=5.98e-37 | p_wH=1.78e-22
+    t2_p99  : diff= -0.6465 | d= -0.38 | p_tH=1.47e-05 | p_wH=1.89e-06
+    t2_ipdv : diff= +0.0774 | d= +0.35 | p_tH=3.83e-05 | p_wH=3.08e-05
+    edge_q  : diff= +0.9155 | d= +1.54 | p_tH=1.22e-40 | p_wH=1.86e-25
+    energy  : diff= -0.0116 | d= -1.77 | p_tH=3.81e-47 | p_wH=4.89e-25
+
+==================== LARGE_SCALE (5-seed mean ± std) ====================
+Local-Only               | R=-114.10±1.11 | T1M=43.96 | T2M=99.81±0.03 | T2Lat=35.23±0.26 | T2P99=56.05±0.07 | T2IPDV=10.10±0.06 | T3Lat= 3.13 | EdgeQ=0.00 | E=0.7480 | EEE= 0.0% | TSN=100.0% | Inf=0.00ms
+Decoupled (Best-Effort)  | R=-353.18±1.79 | T1M=100.00 | T2M=93.50±0.36 | T2Lat=26.07±0.14 | T2P99=34.22±0.21 | T2IPDV=2.22±0.05 | T3Lat= 3.13 | EdgeQ=12.71 | E=0.3672 | EEE= 0.0% | TSN= 12.8% | Inf=0.02ms
+Greedy-Slot (Heuristic)  | R= -27.21±0.71 | T1M=43.96 | T2M=31.78±1.53 | T2Lat=13.02±0.14 | T2P99=20.10±0.39 | T2IPDV=3.09±0.03 | T3Lat= 3.13 | EdgeQ=0.24 | E=0.2775 | EEE=24.0% | TSN= 68.2% | Inf=0.07ms
+Vanilla D3QN             | R= -16.04±3.16 | T1M= 0.00 | T2M=38.64±7.55 | T2Lat=14.03±0.72 | T2P99=20.32±1.13 | T2IPDV=2.03±0.19 | T3Lat= 3.13 | EdgeQ=0.09 | E=0.1901 | EEE=75.0% | TSN= 73.6% | Inf=0.85ms
+GCL-PPO (SOTA PG)        | R= -25.19±7.58 | T1M= 0.00 | T2M=38.57±15.65 | T2Lat=13.99±1.36 | T2P99=21.82±1.57 | T2IPDV=2.33±0.04 | T3Lat=28.73 | EdgeQ=1.22 | E=0.1454 | EEE=68.5% | TSN= 71.0% | Inf=3.39ms
+CNC-Only (No RL)         | R= -10.67±0.63 | T1M= 0.00 | T2M=28.90±1.67 | T2Lat=13.36±0.10 | T2P99=19.09±0.14 | T2IPDV=1.99±0.02 | T3Lat= 3.13 | EdgeQ=0.40 | E=0.1621 | EEE=83.4% | TSN= 86.5% | Inf=6.04ms
+GCL-D3QN (Proposed)      | R=  -8.58±0.82 | T1M= 0.00 | T2M=21.00±2.19 | T2Lat=12.38±0.18 | T2P99=18.49±0.17 | T2IPDV=2.33±0.03 | T3Lat= 3.13 | EdgeQ=0.15 | E=0.1624 | EEE=82.9% | TSN= 88.2% | Inf=2.60ms
+  --- Statistical Tests (n=150 paired episodes, Holm-Bonferroni) ---
+  [GCL-D3QN vs CNC-Only (No RL)]
+    reward  : diff= +2.0919 | d= +1.98 | p_tH=4.85e-53 | p_wH=1.86e-25
+    t2_miss : diff= -7.8956 | d= -2.89 | p_tH=1.00e-73 | p_wH=1.86e-25
+    t2_lat  : diff= -0.9833 | d= -4.88 | p_tH=4.25e-105 | p_wH=1.86e-25
+    t2_p99  : diff= -0.5805 | d= -1.23 | p_tH=1.50e-31 | p_wH=2.53e-22
+    t2_ipdv : diff= +0.3481 | d= +3.86 | p_tH=1.04e-90 | p_wH=1.86e-25
+    edge_q  : diff= -0.2457 | d= -1.62 | p_tH=2.55e-43 | p_wH=1.86e-25
+    energy  : diff= +0.0003 | d= +0.02 | p_tH=7.83e-01 | p_wH=7.61e-01
+  [GCL-D3QN vs GCL-PPO (SOTA PG)]
+    reward  : diff=+16.6147 | d= +2.23 | p_tH=5.52e-59 | p_wH=1.86e-25
+    t2_miss : diff=-17.5689 | d= -1.17 | p_tH=3.25e-29 | p_wH=1.86e-25
+    t2_lat  : diff= -1.6174 | d= -1.16 | p_tH=5.31e-29 | p_wH=1.86e-25
+    t2_p99  : diff= -2.1085 | d= -1.19 | p_tH=7.61e-30 | p_wH=1.86e-25
+    t2_ipdv : diff= -0.0014 | d= -0.02 | p_tH=8.41e-01 | p_wH=5.85e-01
+    edge_q  : diff= -1.0651 | d= -0.97 | p_tH=1.04e-22 | p_wH=1.86e-25
+    energy  : diff= +0.0170 | d= +0.53 | p_tH=2.72e-09 | p_wH=5.20e-09
+  [GCL-D3QN vs Vanilla D3QN]
+    reward  : diff= +7.4629 | d= +2.57 | p_tH=7.63e-67 | p_wH=1.86e-25
+    t2_miss : diff=-17.6389 | d= -2.55 | p_tH=2.03e-66 | p_wH=1.86e-25
+    t2_lat  : diff= -1.6505 | d= -2.59 | p_tH=2.67e-67 | p_wH=1.86e-25
+    t2_p99  : diff= -1.7711 | d= -1.30 | p_tH=1.28e-33 | p_wH=2.89e-23
+    t2_ipdv : diff= +0.2999 | d= +1.35 | p_tH=6.34e-35 | p_wH=1.39e-22
+    edge_q  : diff= +0.0599 | d= +0.80 | p_tH=6.10e-18 | p_wH=6.41e-18
+    energy  : diff= -0.0277 | d= -1.64 | p_tH=2.08e-43 | p_wH=6.09e-25
+
+================ ABLATION (DEFAULT, seed=42) ================
+DQN                    | R= -16.07 | T1M= 0.00% | T2M=37.98% | T2P99=19.49 | T2IPDV=2.03 | T3Lat= 3.14 | EEE= 73.4% | TSN= 80.2%
+DDQN                   | R= -10.89 | T1M= 0.00% | T2M=25.09% | T2P99=18.22 | T2IPDV=1.83 | T3Lat= 3.14 | EEE= 71.7% | TSN= 82.0%
+Vanilla D3QN           | R= -10.01 | T1M= 0.00% | T2M=25.85% | T2P99=18.07 | T2IPDV=1.71 | T3Lat= 3.14 | EEE= 77.2% | TSN= 84.6%
+GCL-PPO (SOTA PG)      | R= -12.73 | T1M= 0.00% | T2M=18.91% | T2P99=19.11 | T2IPDV=2.13 | T3Lat=25.96 | EEE= 84.5% | TSN= 98.6%
+CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | T3Lat= 3.14 | EEE= 89.1% | TSN= 98.8%
+GCL-D3QN (Proposed)    | R=  -4.25 | T1M= 0.00% | T2M=13.85% | T2P99=18.00 | T2IPDV=2.14 | T3Lat= 3.14 | EEE= 88.9% | TSN= 98.5%
+
+================ LAMBDA_Q SWEEP (DEFAULT) ================
+lQ=0.00 | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | EdgeQ=0.42 | Inf=4.05ms
+lQ=0.20 | R=  -4.16 | T1M= 0.00% | T2M=14.41% | T2P99=18.03 | T2IPDV=2.00 | EdgeQ=0.18 | Inf=5.57ms
+lQ=0.40 | R=  -4.27 | T1M= 0.00% | T2M=14.06% | T2P99=18.00 | T2IPDV=2.11 | EdgeQ=0.15 | Inf=5.85ms
+lQ=0.60 | R=  -4.26 | T1M= 0.00% | T2M=13.93% | T2P99=18.02 | T2IPDV=2.13 | EdgeQ=0.14 | Inf=5.78ms
+lQ=0.80 | R=  -4.26 | T1M= 0.00% | T2M=13.92% | T2P99=18.00 | T2IPDV=2.14 | EdgeQ=0.13 | Inf=5.92ms
+lQ=1.00 | R=  -4.25 | T1M= 0.00% | T2M=13.85% | T2P99=18.00 | T2IPDV=2.14 | EdgeQ=0.12 | Inf=1.92ms
+
+================ THETA_CTRL SWEEP (DEFAULT) ================
+th=0.65 | T1M= 0.00% | T2M=16.10% | Miss= 8.59% | T2P99=18.26 | R=  -4.84
+th=0.75 | T1M= 0.00% | T2M=15.07% | Miss= 8.04% | T2P99=18.06 | R=  -4.56
+th=0.85 | T1M= 0.00% | T2M=13.85% | Miss= 7.39% | T2P99=18.00 | R=  -4.25
+th=0.95 | T1M= 0.00% | T2M=12.30% | Miss= 6.56% | T2P99=17.69 | R=  -3.83
+th=1.05 | T1M= 5.83% | T2M=11.23% | Miss= 7.16% | T2P99=17.45 | R=  -4.38
+th=1.15 | T1M=14.17% | T2M=10.77% | Miss= 8.58% | T2P99=17.34 | R=  -5.67
+
+================ S6 ROBUSTNESS (DEFAULT, CRN) ================
+--- payload_noise ---
+  val=   0 | GCL-PPO (SOTA PG)      | R= -12.73 | T1M= 0.00% | T2M=18.91% | T2P99=19.11 | T2IPDV=2.13 | TSN= 98.6%
+  val=   0 | CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | TSN= 98.8%
+  val=   0 | GCL-D3QN (Proposed)    | R=  -4.25 | T1M= 0.00% | T2M=13.85% | T2P99=18.00 | T2IPDV=2.14 | TSN= 98.5%
+  val=   5 | GCL-PPO (SOTA PG)      | R= -12.82 | T1M= 0.00% | T2M=18.85% | T2P99=19.27 | T2IPDV=2.15 | TSN= 97.9%
+  val=   5 | CNC-Only (No RL)       | R=  -6.75 | T1M= 0.00% | T2M=22.51% | T2P99=19.02 | T2IPDV=1.87 | TSN= 98.1%
+  val=   5 | GCL-D3QN (Proposed)    | R=  -4.39 | T1M= 0.00% | T2M=13.89% | T2P99=18.12 | T2IPDV=2.16 | TSN= 97.9%
+  val=  10 | GCL-PPO (SOTA PG)      | R= -13.01 | T1M= 0.00% | T2M=18.92% | T2P99=19.37 | T2IPDV=2.16 | TSN= 97.3%
+  val=  10 | CNC-Only (No RL)       | R=  -7.13 | T1M= 0.00% | T2M=23.04% | T2P99=19.32 | T2IPDV=1.93 | TSN= 97.4%
+  val=  10 | GCL-D3QN (Proposed)    | R=  -4.48 | T1M= 0.00% | T2M=13.84% | T2P99=18.24 | T2IPDV=2.17 | TSN= 97.4%
+  val=  15 | GCL-PPO (SOTA PG)      | R= -13.20 | T1M= 0.00% | T2M=18.95% | T2P99=19.43 | T2IPDV=2.19 | TSN= 96.9%
+  val=  15 | CNC-Only (No RL)       | R=  -7.45 | T1M= 0.00% | T2M=23.39% | T2P99=19.36 | T2IPDV=2.00 | TSN= 96.9%
+  val=  15 | GCL-D3QN (Proposed)    | R=  -4.59 | T1M= 0.00% | T2M=13.85% | T2P99=18.39 | T2IPDV=2.19 | TSN= 97.1%
+  val=  20 | GCL-PPO (SOTA PG)      | R= -13.38 | T1M= 0.36% | T2M=18.98% | T2P99=19.55 | T2IPDV=2.21 | TSN= 96.4%
+  val=  20 | CNC-Only (No RL)       | R=  -7.85 | T1M= 0.36% | T2M=23.59% | T2P99=19.89 | T2IPDV=2.09 | TSN= 96.6%
+  val=  20 | GCL-D3QN (Proposed)    | R=  -4.76 | T1M= 0.36% | T2M=13.85% | T2P99=18.52 | T2IPDV=2.21 | TSN= 96.6%
+--- clock_sync ---
+  val=   0 | GCL-PPO (SOTA PG)      | R= -12.73 | T1M= 0.00% | T2M=18.91% | T2P99=19.11 | T2IPDV=2.13 | TSN= 98.6%
+  val=   0 | CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | TSN= 98.8%
+  val=   0 | GCL-D3QN (Proposed)    | R=  -4.25 | T1M= 0.00% | T2M=13.85% | T2P99=18.00 | T2IPDV=2.14 | TSN= 98.5%
+  val=   5 | GCL-PPO (SOTA PG)      | R= -12.77 | T1M= 0.00% | T2M=18.96% | T2P99=19.14 | T2IPDV=2.14 | TSN= 98.5%
+  val=   5 | CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.39% | T2P99=18.74 | T2IPDV=1.82 | TSN= 98.7%
+  val=   5 | GCL-D3QN (Proposed)    | R=  -4.29 | T1M= 0.00% | T2M=13.90% | T2P99=18.02 | T2IPDV=2.15 | TSN= 98.4%
+  val=  20 | GCL-PPO (SOTA PG)      | R= -12.96 | T1M= 0.00% | T2M=19.07% | T2P99=19.37 | T2IPDV=2.17 | TSN= 98.3%
+  val=  20 | CNC-Only (No RL)       | R=  -6.39 | T1M= 0.00% | T2M=21.65% | T2P99=19.02 | T2IPDV=1.84 | TSN= 98.5%
+  val=  20 | GCL-D3QN (Proposed)    | R=  -4.39 | T1M= 0.00% | T2M=14.00% | T2P99=18.17 | T2IPDV=2.16 | TSN= 98.3%
+  val=  50 | GCL-PPO (SOTA PG)      | R= -13.32 | T1M= 0.00% | T2M=19.38% | T2P99=19.68 | T2IPDV=2.21 | TSN= 97.8%
+  val=  50 | CNC-Only (No RL)       | R=  -6.70 | T1M= 0.00% | T2M=21.97% | T2P99=19.57 | T2IPDV=1.89 | TSN= 98.1%
+  val=  50 | GCL-D3QN (Proposed)    | R=  -4.71 | T1M= 0.00% | T2M=14.33% | T2P99=18.53 | T2IPDV=2.21 | TSN= 97.9%
+  val= 100 | GCL-PPO (SOTA PG)      | R= -13.93 | T1M= 0.00% | T2M=19.90% | T2P99=19.99 | T2IPDV=2.29 | TSN= 96.9%
+  val= 100 | CNC-Only (No RL)       | R=  -7.32 | T1M= 0.00% | T2M=22.59% | T2P99=20.15 | T2IPDV=1.98 | TSN= 97.4%
+  val= 100 | GCL-D3QN (Proposed)    | R=  -5.27 | T1M= 0.00% | T2M=15.03% | T2P99=18.97 | T2IPDV=2.30 | TSN= 97.2%
+--- gcl_reconfig ---
+  val=  10 | GCL-PPO (SOTA PG)      | R= -12.73 | T1M= 0.00% | T2M=18.91% | T2P99=19.11 | T2IPDV=2.13 | TSN= 98.6%
+  val=  10 | CNC-Only (No RL)       | R=  -6.23 | T1M= 0.00% | T2M=21.43% | T2P99=18.73 | T2IPDV=1.82 | TSN= 98.8%
+  val=  10 | GCL-D3QN (Proposed)    | R=  -4.25 | T1M= 0.00% | T2M=13.85% | T2P99=18.00 | T2IPDV=2.14 | TSN= 98.5%
+  val=  20 | GCL-PPO (SOTA PG)      | R= -23.26 | T1M= 0.00% | T2M=30.58% | T2P99=21.67 | T2IPDV=3.41 | TSN= 86.7%
+  val=  20 | CNC-Only (No RL)       | R= -12.52 | T1M= 0.00% | T2M=29.73% | T2P99=20.75 | T2IPDV=2.61 | TSN= 88.5%
+  val=  20 | GCL-D3QN (Proposed)    | R= -12.86 | T1M= 0.00% | T2M=25.55% | T2P99=20.53 | T2IPDV=3.41 | TSN= 87.4%
+  val=  50 | GCL-PPO (SOTA PG)      | R= -27.86 | T1M= 0.00% | T2M=38.31% | T2P99=22.39 | T2IPDV=3.43 | TSN= 79.3%
+  val=  50 | CNC-Only (No RL)       | R= -15.41 | T1M= 0.00% | T2M=34.07% | T2P99=21.02 | T2IPDV=2.73 | TSN= 82.0%
+  val=  50 | GCL-D3QN (Proposed)    | R= -16.82 | T1M= 0.00% | T2M=33.22% | T2P99=21.25 | T2IPDV=3.44 | TSN= 80.7%
+  val= 100 | GCL-PPO (SOTA PG)      | R= -29.19 | T1M= 0.00% | T2M=40.45% | T2P99=22.61 | T2IPDV=3.42 | TSN= 76.6%
+  val= 100 | CNC-Only (No RL)       | R= -16.35 | T1M= 0.00% | T2M=35.51% | T2P99=21.12 | T2IPDV=2.74 | TSN= 79.2%
+  val= 100 | GCL-D3QN (Proposed)    | R= -17.94 | T1M= 0.00% | T2M=35.41% | T2P99=21.26 | T2IPDV=3.42 | TSN= 78.1%

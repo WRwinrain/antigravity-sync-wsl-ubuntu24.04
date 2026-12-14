@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Headers: ['scenario', 'source_timestamp', 'num_devices', 'f_edge_ghz', 'method', 'short_label', 'reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'overall_latency_ms', 'p99_latency_ms', 'latency_jitter_ms', 'type1_jitter_ms', 'mean_gcl_wait_ms', 'edge_cpu_util_pct', 'edge_total_energy_j', 'edge_efficiency_mcycles_per_j', 'jains_fairness', 'total_energy_j', 'eee_power_saving_pct', 'tsn_compliance_rate', 'slot_collision_rate', 'network_idle_resource_pct', 'mean_inference_time_ms']
+scenario	method	reward	latency_jitter_ms	type1_jitter_ms	p99_latency_ms	overall_latency_ms	total_energy_j	eee_power_saving_pct	deadline_miss_rate	miss_rate_type1	miss_rate_type2	tsn_compliance_rate	mean_inference_time_ms
+default	Static Slicing	-1094.7752	3.1219	0.0003	24.7603	11.3071	0.2509	0.0000	37.2556	0.0000	69.8542	85.8722	0.0115
+default	Vanilla D3QN	279.5721	1.7687	0.0569	17.4227	8.7500	0.1127	64.3004	24.5167	0.0000	45.9688	71.6136	0.6282
+default	CNC-Only (No RL)	820.2437	1.4367	0.1073	18.3046	8.1996	0.0912	84.6116	7.4944	0.0000	14.0521	97.6030	1.2851
+default	GCL-D3QN (Proposed)	841.1037	1.1270	0.1073	15.3217	7.7070	0.0870	84.4895	8.0111	0.0000	15.0208	97.4568	2.0519
+heavy_vision	Static Slicing	-1956.2106	3.6550	0.0004	25.5635	13.6506	0.3994	0.0000	48.2750	0.0000	68.9643	84.0833	0.0125
+heavy_vision	Vanilla D3QN	-399.3913	2.6259	0.0571	18.8940	11.1725	0.2341	38.9874	35.4542	0.0000	50.6488	63.1127	0.6095
+heavy_vision	CNC-Only (No RL)	346.1319	2.1267	0.1043	17.0343	10.1339	0.1725	69.5151	16.6167	0.0000	23.7381	84.7005	1.6418
+heavy_vision	GCL-D3QN (Proposed)	344.2167	2.0958	0.1043	16.8586	10.0946	0.1683	69.4888	17.0333	0.0000	24.3333	84.5509	2.3580
+strict_deadline	Static Slicing	-1375.7508	2.3711	0.0010	24.0403	8.7302	0.2110	0.0000	33.9000	0.0000	84.7500	87.6556	0.0111
+strict_deadline	Vanilla D3QN	-1654.8329	2.8457	0.0717	22.8539	8.7836	0.0842	52.6702	38.4889	0.0000	96.2222	80.7778	0.5773
+strict_deadline	CNC-Only (No RL)	431.2631	1.8167	0.1056	26.8762	8.4404	0.0684	82.5922	11.5722	0.0000	28.9306	98.1508	1.1293
+strict_deadline	GCL-D3QN (Proposed)	547.3720	0.7342	0.1056	13.0071	5.6729	0.0716	82.5930	11.5500	0.0000	28.8750	97.6851	1.7768
+congested_edge	Static Slicing	-1427.6649	3.4568	0.0003	25.9638	11.8953	0.2515	0.0000	39.7833	0.0000	74.5938	85.8722	0.0109
+congested_edge	Vanilla D3QN	-898.1716	2.9049	0.0697	22.0174	10.8414	0.1610	40.2618	41.6778	0.0000	78.1458	69.5455	0.6014
+congested_edge	CNC-Only (No RL)	404.6891	2.2797	0.1073	27.3852	10.5407	0.1169	71.2275	20.8944	0.0000	39.1771	95.7969	1.2979
+congested_edge	GCL-D3QN (Proposed)	471.7321	1.3083	0.1073	16.8543	8.7753	0.1151	71.2503	21.3556	0.0000	40.0417	95.2096	1.9046
+large_scale	Static Slicing	-978.9430	3.5674	0.0009	25.7027	11.1977	0.4978	0.0000	36.0972	0.0000	72.1944	75.2111	0.0188
+large_scale	Vanilla D3QN	-108.7815	2.7042	0.0613	21.3120	9.4107	0.2753	50.6764	31.9667	0.0000	63.9333	59.0476	0.6872
+large_scale	CNC-Only (No RL)	848.2462	1.5491	0.1053	16.8401	7.8462	0.2051	76.3199	10.3750	0.0000	20.7500	83.1231	2.3321
+large_scale	GCL-D3QN (Proposed)	847.3536	1.5215	0.1053	16.6788	7.8091	0.1994	76.3037	10.7778	0.0000	21.5556	82.9571	3.2072

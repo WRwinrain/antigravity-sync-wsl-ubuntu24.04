@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[P1] IIoT 센서 네트워크의 스케줄링·오프로딩 공동 최적화를 위한 TSN GCL 인지형 심층 강화학습 (GCL-D3QN)
+[P2] TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Sensor Networks
+English title word count: 14

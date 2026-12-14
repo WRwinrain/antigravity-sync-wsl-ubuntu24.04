@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.json extr: {'dx_mm': 0, 'dy_mm': -11.87, 'dz_mm': -22.83, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.json extr: {'dx_mm': 0, 'dy_mm': -11.87, 'dz_mm': -22.83, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.json extr: {'dx_mm': 0, 'dy_mm': -11.87, 'dz_mm': -22.83, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.json extr: {'dx_mm': 0, 'dy_mm': -11.87, 'dz_mm': -22.83, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+01_1DToF_sample/calibration/calib_config.json extr: None eff_K: None dist: None
+01_1DToF_sample/calibration/calib_corners_cache.json extr: None eff_K: None dist: None
+01_1DToF_sample/calibration/calib_result.json extr: None eff_K: None dist: None
+02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.json extr: {'dx_mm': 0, 'dy_mm': -37.53, 'dz_mm': -22.5, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.json extr: {'dx_mm': 0, 'dy_mm': -37.53, 'dz_mm': -22.5, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.json extr: {'dx_mm': 0, 'dy_mm': -37.53, 'dz_mm': -22.5, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.json extr: {'dx_mm': 0, 'dy_mm': -37.53, 'dz_mm': -22.5, 'pitch_deg': 0, 'yaw_deg': 0, 'roll_deg': 0, 'distance_mode': 'z_depth'} eff_K: 3546.93 dist: [-0.064128, 0.354235, 0.001336, 0.001756, 0.045661]
+02_8x8ToF_sample/calibration/calib_config.json extr: None eff_K: None dist: None
+02_8x8ToF_sample/calibration/calib_corners_cache.json extr: None eff_K: None dist: None
+02_8x8ToF_sample/calibration/calib_result.json extr: None eff_K: None dist: None

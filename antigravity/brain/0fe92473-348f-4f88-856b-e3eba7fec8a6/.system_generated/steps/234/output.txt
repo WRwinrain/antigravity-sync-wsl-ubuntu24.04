@@ -1,0 +1,22 @@
+Duration: 3m54s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-0zhip7kn because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+=== congested_edge (trained at lQ=0.85 | elapsed 189.8s) ===
+Method                 |  Reward | T1Miss | T2Miss | T3Lat | T2Lat | T2P99 | T2IPDV | EdgeQ |  NodeE |  EEE% | Comp% | Infms
+----------------------------------------------------------------------------------------------------------------------------------
+Local-Only             | -120.93 | 46.50% | 99.77% |  3.14 | 35.02 | 56.01 |   9.99 |  0.00 | 0.3885 |   0.0 | 100.0 |  0.00
+Decoupled (Best-Effort) | -411.76 | 100.00% | 97.60% |  3.14 | 28.81 | 35.55 |   2.33 | 14.03 | 0.1822 |   0.0 |  27.3 |  0.01
+Greedy-Slot (Heuristic) |  -71.88 | 46.50% | 89.55% |  3.14 | 25.19 | 36.62 |   3.20 | 10.61 | 0.1229 |  24.0 |  80.8 |  0.03
+Vanilla D3QN           |  -24.83 |  0.00% | 54.07% |  3.14 | 15.55 | 24.41 |   2.56 |  1.20 | 0.1283 |  63.5 |  86.2 |  0.56
+GCL-PPO (SOTA PG)      |  -67.31 |  0.00% | 88.95% | 41.47 | 23.99 | 35.11 |   2.92 |  9.51 | 0.1408 |  29.0 |  99.7 |  1.32
+CNC-Only (No RL)       |  -21.66 |  0.00% | 59.91% |  3.14 | 15.96 | 22.86 |   1.65 |  2.82 | 0.0944 |  88.5 |  99.1 |  2.58
+GCL-D3QN (Proposed)    |  -20.08 |  0.00% | 51.76% |  3.14 | 15.39 | 23.54 |   1.97 |  2.54 | 0.0946 |  86.5 |  98.6 |  4.11
+  lQ=0.00 | R= -21.66 | T2Miss=59.91% | T2Lat=15.96 | T2P99=22.86 | T2IPDV= 1.65 | EdgeQ= 2.82 | E=0.0944 | EEE=88.5%
+  lQ=0.25 | R= -19.80 | T2Miss=52.96% | T2Lat=15.47 | T2P99=23.21 | T2IPDV= 1.80 | EdgeQ= 2.53 | E=0.0936 | EEE=86.9%
+  lQ=0.50 | R= -19.81 | T2Miss=51.80% | T2Lat=15.41 | T2P99=23.54 | T2IPDV= 1.89 | EdgeQ= 2.53 | E=0.0942 | EEE=86.6%
+  lQ=0.85 | R= -20.08 | T2Miss=51.76% | T2Lat=15.39 | T2P99=23.54 | T2IPDV= 1.97 | EdgeQ= 2.54 | E=0.0946 | EEE=86.5%
+  lQ=1.25 | R= -20.29 | T2Miss=51.99% | T2Lat=15.40 | T2P99=23.44 | T2IPDV= 2.00 | EdgeQ= 2.54 | E=0.0946 | EEE=86.5%
+  lQ=1.75 | R= -20.58 | T2Miss=52.30% | T2Lat=15.40 | T2P99=23.54 | T2IPDV= 2.05 | EdgeQ= 2.56 | E=0.0949 | EEE=86.4%

@@ -1,0 +1,6 @@
+Duration: 7m47s
+Command exited with code 0.
+
+Command output:
+[S4 MINLP Oracle 단독 실행] M=10 정확 전역 최적해 비교 중...
+[S4 MINLP 완료 | 462.2s] result_scenarios/20261214_final_5seed_factored/report_milp.json

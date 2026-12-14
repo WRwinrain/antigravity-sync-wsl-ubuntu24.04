@@ -1,0 +1,88 @@
+The search for ""MV-CS050-10UM" pixel format resolution harvesters python" returned the following summary:
+To configure and capture images from the **Hikrobot MV-CS050-10UM** (a 5 MP monochrome USB3 industrial camera powered by the Sony IMX264 sensor)[1] using Python and the **Harvesters** image acquisition library[2], you can use GenICam node maps to control the resolution and pixel format[3].
+
+### Camera Specifications at a Glance:
+* **Resolution (Max):** $2448 \times 2048$ pixels[1]
+* **Pixel Formats Supported:** `Mono 8`, `Mono 10`, `Mono 10Packed`, `Mono 12`, `Mono 12Packed`[1]
+* **GenTL Producer:** Requires the Hikrobot GenTL producer (`.cti` file, typically supplied via the MVS SDK installation).
+
+---
+
+### Python Harvesters Code Example
+
+The following script demonstrates how to initialize Harvester, load the Hikrobot GenTL driver, connect to the MV-CS050-10UM, set the custom resolution and pixel format, and stream image buffers into a NumPy array[3].
+
+```python
+import numpy as np
+from harvesters.core import Harvester
+
+# Initialize Harvester
+h = Harvester()
+
+# 1. Add the Hikrobot GenTL Producer (.cti file)
+# Note: Update this path to where your MVS GenTL cti file is located 
+# (e.g., C:/Program Files/MVS/Runtime/Win64_x64/MvGenTLProvider.cti)
+h.add_file("path/to/MvGenTLProvider.cti")
+
+# 2. Update device info list and check if device is found
+h.update_device_info_list()
+print("Available devices:", h.device_info_list)
+
+if len(h.device_info_list) > 0:
+    # 3. Create an image acquirer for the first device found (MV-CS050-10UM)
+    ia = h.create_image_acquirer(0)
+
+    # 4. Configure Resolution and Pixel Format via Node Map
+    # Full resolution for MV-CS050-10UM is 2448 x 2048
+    ia.remote_device.node_map.Width.value = 2448
+    ia.remote_device.node_map.Height.value = 2048
+    
+    # Optional: Set offsets if cropping (e.g., OffsetValueX / OffsetValueY)
+    ia.remote_device.node_map.OffsetX.value = 0
+    ia.remote_device.node_map.OffsetY.value = 0
+
+    # Set Pixel Format (e.g., 'Mono8' or 'Mono12')
+    ia.remote_device.node_map.PixelFormat.value = "Mono8"
+
+    # 5. Start Image Acquisition
+    ia.start_image_acquisition()
+
+    # 6. Fetch a buffer and process the image data
+    try:
+        with ia.fetch_buffer() as buffer:
+            # Extract component (MV-CS050-10UM is mono, so component index is 0)
+            component = buffer.payload.components[0]
+            
+            # Reshape 1D raw data payload into a 2D NumPy array matching your resolution
+            # If using 'Mono8', data type is uint8. For 'Mono12/10', adjustments might be needed depending on packing.
+            image_2d = component.data.reshape(component.height, component.width)
+            
+            print(f"Acquired image shape: {image_2d.shape}")
+            print(f"Min intensity: {image_2d.min()}, Max intensity: {image_2d.max()}")
+
+            # Example: If you want to visualize or save it using OpenCV/Matplotlib
+            # import cv2
+            # cv2.imshow("MV-CS050-10UM", image_2d)
+            # cv2.waitKey(1)
+
+    finally:
+        # 7. Clean up acquisition and release resources
+        ia.stop_image_acquisition()
+        ia.destroy()
+        h.reset()
+else:
+    print("No Hikrobot cameras found. Check connections and CTI file path.")
+```
+
+### Key Considerations:
+1. **CTI File Location:** Ensure you point `h.add_file()` to Hikrobot's actual `.cti` file installed by the **Hikrobot MVS SDK**. 
+2. **Pixel Format Strings:** When changing `PixelFormat.value`, ensure the string matches GenICam naming standards exactly (e.g., `"Mono8"`, `"Mono10"`, `"Mono12"`). If you run into formatting incompatibilities with packed formats, using `"Mono8"` is the most robust starting point[4].
+3. **Buffer Reshaping:** Harvester yields a 1D NumPy array (`component.data`), which you can easily map back to your defined camera dimensions using `component.height` and `component.width` inside `.reshape()`[3].
+
+Sources:
+[1] [maxxvision.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPSQlSlmsvmATsz5ddI3hc_RtStwlcv7SFQ_Jx3oYrnufS3P_Hl94j8egZtcbefCdN3iey81ky-Ytc1OHqHvKdUWLwYWxqq0_lMIGzUozcTGeTZ8oMYPaVEvwswTZCZDM4pO2RC5328ltxdGfpYDkVjI68fymWsPQSqek5h_DnSVBD9EINfSukRrc1oJQ=)
+[2] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMg4tgl6bSCQiAy3fGWFgUqRCcKks3N6LiVYsVy-2nQW44FbpKxG37ynAARJWX5KeOP7VtTrwAbZTqv6zUDgjIeFoU-Pn0k4NDsY9a8M91YVLzisoL6RrCf_uXHDsdwFQesRwjMLl85A==)
+[3] [zenodo.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh3MkwdhGKY3nQOph4rFOuwobiR7crAR5MGpgJzNO4uWxckEVXJah0QqVGkbKd8vmH2y5uUM8K1ioDHJTna-hURPHZ3rUDS8jaI6iIGWLyu0gbSKCG3kA=)
+[4] [criticallink.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5v458sCVUm8WBdrj5OEWWELOKD7vv0P-w2FiZ2XfJDXO0vaAeao30jd8NJrcwiJBPTnY0lP6EseqRj-gGohnqxftwflL8HqJpawYlRfIw3ZkWnXoz-Z8ALJvCfQI3F0-kbQM3Bg0hHkVUE_oCt8-1Wt_A)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

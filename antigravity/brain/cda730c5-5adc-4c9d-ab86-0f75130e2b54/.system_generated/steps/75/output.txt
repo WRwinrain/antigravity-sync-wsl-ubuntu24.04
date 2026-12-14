@@ -1,0 +1,51 @@
+The search for "harvesters python 1.4 "create(" "start(" "fetch(" deprecated create_image_acquirer" returned the following summary:
+In **Harvesters Python** (version 1.4 and newer), several methods related to image acquisition initialization have been updated or deprecated to clean up the API design. 
+
+Here is what you need to know about the deprecated methods and their modern replacements:
+
+### 1. `create_image_acquirer()` $\rightarrow$ Deprecated, use `create()`
+* **Old way (Deprecated):**
+  ```python
+  ia = harvester.create_image_acquirer(0)
+  ```
+  *This will trigger a `DeprecationWarning` stating: `please consider to use create() instead of create_image_acquirer()`[1].*
+* **Modern way (Harvesters 1.4+):**
+  ```python
+  ia = harvester.create(0)
+  ```
+
+---
+
+### 2. Image Acquirer & Buffer Lifecycle Methods (`start`, `fetch`, etc.)
+Depending on the exact version/wrapper context, legacy code sometimes used variations like `start_image_acquisition()` or `fetch_buffer()`. In the standardized API flow, the core `ImageAcquirer` and context managers handle things like this:
+
+* **Creating and Context Management:**
+  ```python
+  with harvester.create(0) as ia:
+      # Start acquisition
+      ia.start()
+      
+      # Fetch buffer data
+      with ia.fetch() as buffer:
+          # Process your buffer/component data here
+          component = buffer.payload.components[0]
+          print(component.data)
+          
+      # Stop acquisition
+      ia.stop()
+  ```
+
+### Summary of Changes:
+| Legacy Method | Modern Replacement | Notes |
+| :--- | :--- | :--- |
+| `harvester.create_image_acquirer(...)`[1] | `harvester.create(...)`[2] | Replaced to streamline device instantiation. |
+| `ia.start_image_acquisition()`[3] | `ia.start()`[4] | Shortened for consistency. |
+| `ia.fetch_buffer()`[3] | `ia.fetch()`[4] | Shortened for consistency. |
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHEL8SdXQQ46kogSnXTwTnRTmLXB7Rwqi16JoNUxP6MgWXw_A13MhD3-heTSUqxbtnl3yFss20OmSvFYmJ-OsiVGbHHwEjvB3a0Sk0E5hT74jJb7-Qx4yT9B_vc5M3nGGRDK1XdQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ0cuEf3TZ-lgOR2cAy-bGj82nrjJZ9KKCmsjhtVa3trGc2wrBuIeKq-mrJEF1qSRnBmBsVah4N-vK_dH9sC-eETo8BQV1_6kVDLd8vZLLxVYS9j31CYmCi_94qkarZVnk0EkmDvwoxDaQ2lvNLqpUvGbkF8O6e-VsScimV4M=)
+[3] [zenodo.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9y6PNtBKZoT59QwB0LfJ4pDjshR6kC47zQHabzTKB4K5Iu40dX4RHirU0lux0RkLtgdssiM2IFRdNz6ojA5eyXsg-BnQJypy5yRRDgiNeaZ76uhMTKuQ=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHebExAJsbM6VKR6Mf7M1PL9NDYolug6fVE_ewVt7zNcS-UgZpUiHEfkxhzxSHsrpmVc_F4_eacG4YqUOGtTqm1RK6i0YWWnZSsdgYw4G04vw2x5CzBG0ERVW0hBNx2YDnEfuZcBwgBmAznMN16ud0U4XOffdQuXJN8iMDwawZ76B9UZTxhsAXiF2hihNAV4Jz_)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,7 @@
+Duration: 3m32s
+Command exited with code 0.
+
+Command output:
+coop=0.00 gae=0.90 | R= -12.12 | T2M=17.98% | T2P99=18.92 | T2IPDV=2.15 | T3Lat=25.62 | EdgeQ=0.39 | EEE= 84.9%
+coop=0.15 gae=0.90 | R= -12.12 | T2M=17.98% | T2P99=18.92 | T2IPDV=2.15 | T3Lat=25.62 | EdgeQ=0.39 | EEE= 84.9%
+coop=0.40 gae=0.80 | R= -12.12 | T2M=17.98% | T2P99=18.92 | T2IPDV=2.15 | T3Lat=25.62 | EdgeQ=0.39 | EEE= 84.9%

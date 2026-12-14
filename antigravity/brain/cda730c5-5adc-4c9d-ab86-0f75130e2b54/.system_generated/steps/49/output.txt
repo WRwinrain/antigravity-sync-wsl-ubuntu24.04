@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+001. Image_20260828160535698.bmp (2448, 2048) RGB BMP
+001. Image_20261202192350860.bmp (2448, 2048) RGB BMP

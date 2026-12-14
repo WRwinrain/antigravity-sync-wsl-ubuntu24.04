@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_v2.docx: 825 paragraphs ===
+[0] Article  |  MDPI Sensors 투고용 한국어 내용 확정 초안 (v2: 다목적 최적화 중심 + CNC-Only 포함)
+[1] 스마트 팩토리 이종 트래픽 환경에서 무손실 경성 실시간 제어 하의 지터·꼬리 지연·에너지 다목적 최적화를 위한 TSN GCL 인지형 심층 강화학습 오프로딩 기법 (GCL-D3QN)
+[2] TSN GCL-Aware Deep Reinforcement Learning for Multi-Objective Jitter, Tail-Latency, and Energy Optimization in Smart Factory AI Vision Offloading unde
+[3] [저자명 1] 1, [저자명 2] 1,*   |   1 [소속 기관 및 학과], 대한민국   |   *Correspondence: corresponding@email.ac.kr
+[4] Highlights (MDPI Sensors 선택 권장 항목)
+[5] What are the main findings?
+[6] •  CNC 안전 조율기와 Z-score 정규화 D3QN Q-가이던스를 결합한 GCL-D3QN은 5종 스마트 팩토리 시나리오 전체에서 경성 실시간 제어 드랍률 0.00%를 완벽히 유지하면서, 규칙 기반 CNC-Only(No RL) 대비 시간축 지터를 최대 59.6%(s
+[7] •  IEEE 802.1Qbv GCL 슬롯 스케줄링, 5단계 MEC 부분 오프로딩, DVFS 및 IEEE 802.3az EEE 저전력 슬립을 단일 교차 계층 MDP로 통합하여, 전 시나리오에서 69.5~84.5%의 유휴 절전율과 1.78~3.21 ms 수준의 실시간 선
+[8] What are the implications of the main findings?
+[9] •  근시안적 규칙 기반 CNC 스케줄러(CNC-Only)만으로는 엄격 마감·엣지 병목 구간의 꼬리 지연과 지터 급증을 억제하기 어려우며, 장기 가치를 학습하는 DRL Q-가이던스와의 계층적 결합이 산업용 TSN-MEC의 다목적 파레토(Pareto) 최적화에 필수적임을
+[10] •  정규화 Q-가이던스 가중치(λ_Q) 조절만으로 마감 초과율과 지터·꼬리 지연·에너지 소비 간의 다목적 운용점을 정밀 제어할 수 있어, 차세대 인더스트리 5.0 결정론적 엣지 네트워크 컨트롤러 설계의 실용적 지침을 제공한다.
+[11] Abstract (MDPI Sensors Guideline: ≤ 200 words)
+[12] [국문 요약] 현대 스마트 팩토리에서는 경성 실시간 로봇·모션 제어(Type 1), 대용량 AI 비전 결함 검사(Type 2), 설비 센서 모니터링(Type 3)이 단일 산업용 유선 네트워크 위에서 공존한다. 단말 단독 처리는 AI 비전 지연을 폭증시키고, 일반 Bes
+[13] [English Abstract (193 words)] Modern smart factories concurrently execute hard real-time robotic control, AI vision inspection, and sensor monitoring
+[14] Keywords: smart factory; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; multi-objective optimization; jitter minimization; Energy-Efficient Ethernet 
+=== TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx: 874 paragraphs ===
+[0] 스마트 팩토리 환경에서 마감 기한 보장과 드랍 최소화를 위한TSN GCL 인지형 심층 강화학습 기반 AI 비전 작업 오프로딩 기법
+[1] TSN GCL-Aware Deep Reinforcement Learning for Deadline-Guaranteed andDrop-Minimized AI Vision Task Offloading in Smart Factories (GCL-D3QN)
+[2] [저자명 1]* · [저자명 2]  |  [소속 기관 / 연구실명]  |  SCIE 투고용 국문 초안 (2026)
+[3] 초 록 (Abstract)
+[4] 최근 스마트 팩토리와 공장 자동화의 고도화에 따라 고속 비전 카메라 기반의 AI 결함 검사, 정밀 로봇 제어, 그리고 다중 센서 모니터링이 단일 산업용 네트워크 인프라 위에서 동시에 수행되고 있다. 그러나 연산 자원이 제한된 산업용 종단 디바이스(iED)에서 대용량 A
+[5] 주제어: 스마트 팩토리, 시간민감형 네트워킹(TSN), IEEE 802.1Qbv GCL, AI 비전 작업 오프로딩, 모바일 엣지 컴퓨팅(MEC), 심층 강화학습(D3QN), 임계 시간 조율, 저전력 이더넷(EEE)
+[6] Abstract—With the rapid advancement of smart factories and industrial automation, AI vision-based quality inspection, precision robotic control, and s
+[7] Index Terms—Smart factory, Time-Sensitive Networking (TSN), IEEE 802.1Qbv, AI vision offloading, Mobile Edge Computing (MEC), Deep Reinforcement Learn
+[8] 1. 서론 (Introduction)
+[9] 1.1 연구 배경
+[10] 4차 산업혁명과 인더스트리 4.0(Industry 4.0)의 확산에 따라 제조 현장은 기존의 폐쇄적이고 정적인 PLC(Programmable Logic Controller) 기반 자동화에서 인공지능(AI), 사물인터넷(IIoT), 그리고 고속 네트워크가 융합된 지능형 
+[11] 이러한 차세대 스마트 팩토리 환경에서는 단순한 평균 처리량(Throughput) 향상을 넘어, 각 공정 작업이 정해진 마감 기한(Deadline) 내에 결정론적(Deterministic)으로 완료되는 시간민감형(Time-Sensitive) 생산 공장 제어 기술이 필수적
+[12] 1.2 문제 제기
+[13] AI 비전 기반 공정 제어의 실시간성을 확보하기 위해 산업 현장에서는 산업용 종단 디바이스(Industrial End Device, iED)의 연산 부하를 근거리 모바일 엣지 컴퓨팅(Mobile Edge Computing, MEC) 서버로 분산하는 작업 오프로딩(Tas
+[14] • 종단 단말 단독 처리의 연산 병목 및 작업 드랍: 일반적인 임베디드 산업 단말(예: 2 GHz급 로컬 CPU)은 대용량 AI 비전 추론 작업을 단독 처리할 경우 평균 36 ms(최대 54 ms) 이상이 소요되어 10~20 ms 마감 기한을 거의 100% 초과(드랍)
+0f5bd20 (HEAD -> main, origin/main) update
+b8d3b05 시뮬레이션 업데이트 및 논문 초안 작성
+cd6a017 chore: remove backup folder from git
+542017a Initial commit
+36713f1 Initial commit

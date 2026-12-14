@@ -1,0 +1,7 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+ep= 2 loss=5.6223 | T2_u=[3 3 3 3 3 3 3 3] | T3_u=[3 3 3 3] | T3_e=[1 1 1 1]
+ep=10 loss=2.9342 | T2_u=[3 3 3 3 3 3 3 3] | T3_u=[3 3 3 3] | T3_e=[1 1 1 1]
+ep=20 loss=2.1036 | T2_u=[4 4 4 4 4 4 4 4] | T3_u=[4 4 4 4] | T3_e=[1 1 1 1]

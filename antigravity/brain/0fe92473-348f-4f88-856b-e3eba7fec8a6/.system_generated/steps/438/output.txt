@@ -1,0 +1,12 @@
+Duration: 1m20s
+Command exited with code 0.
+
+Command output:
+==================================================================================================
+[GCL-PPO 학습] scenario='congested_edge', M=15, ep=250, seed=42, device=cuda
+==================================================================================================
+[GCL-PPO     ] Ep [  1/250] | R:  -66.42 | Miss:  28.3% | T2Miss:  53.1% | T2IPDV: 10.56ms | EdgeQ: 0.65ms
+[GCL-PPO     ] Ep [100/250] | R:  -55.00 | Miss:  48.5% | T2Miss:  90.9% | T2IPDV: 3.34ms | EdgeQ: 6.80ms
+[GCL-PPO     ] Ep [200/250] | R:  -82.14 | Miss:  52.3% | T2Miss:  97.8% | T2IPDV: 3.33ms | EdgeQ: 13.60ms
+[GCL-PPO     ] Ep [250/250] | R:  -61.50 | Miss:  42.7% | T2Miss:  79.7% | T2IPDV: 3.98ms | EdgeQ: 7.67ms
+[CONGESTED PPO] R= -72.77 | T1M= 0.00% | T2M=93.95% | T2P99=36.03 | T2IPDV=2.55 | T3Lat=44.32 | EdgeQ=12.08 | EEE= 50.8% | Inf=2.17ms

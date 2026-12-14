@@ -1,0 +1,26 @@
+The search for "MDPI transfer manuscript journal APC waiver discount valid OR lost OR maintain" returned the following summary:
+When handling a manuscript transfer between journals within MDPI’s publishing portfolio (either via automatic alternative journal selection or a direct transfer following a rejection)[1], the status of **APC waivers, discounts, and vouchers** generally depends on how they were tied to the original submission:
+
+### 1. Reviewer Vouchers / Special Vouchers
+* **Maintained / Re-applicable:** If you hold a valid MDPI reviewer voucher or a specific discount code that was associated with your author account, it is **not lost** permanently. 
+* **Rule:** Vouchers are non-transferable to other people[2], but they can be applied to future or transferred submissions *before* the manuscript is accepted and the final invoice is generated[2][3]. If a paper is rejected or transferred, you can map or re-apply valid active vouchers to the new SuSy submission profile as long as it happens prior to acceptance[2][4].
+
+### 2. Institutional Discounts (IOAP)
+* **Maintained (if criteria are met):** If your institution participates in MDPI’s Institutional Open Access Program (IOAP) or a society partnership, the discount remains **valid** provided that the new target journal is also covered under MDPI's open access framework and you correctly submit/transfer using your institutional credentials and profile settings[5].
+
+### 3. Journal-Specific Waivers or Invitations
+* **Often Lost / Subject to Re-evaluation:** If you were granted a special full waiver, partial waiver, or an editorial board/guest editor discount tied strictly to a *specific* journal or a unique Special Issue, **that specific waiver does not automatically carry over** to a different journal. Each MDPI journal manages its own budget, waiver allocations, and pricing structures independently. 
+
+### What should you do?
+* **Check your SuSy Portal:** Look at the submission details for the newly transferred manuscript to see if the discount or voucher reflects under your invoice/discount options.
+* **Contact the Editorial Office:** Because policies can vary by discipline and journal[2], the safest approach is to directly message the Assistant Editor or Editorial Office of the *new target journal* immediately upon transfer to confirm whether any previous discount or special consideration can be honored or re-applied[6].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXCm8TjBRz4gkAZcnuGKp0pUEM4nTWm23Lv4-bBXfLD46EeY2x9xMtacoCjwT8bTlujCsBOS24FR-zGfJrRSgHHSFRv_-ofKyIYt6QV33lzzqtQNwrCS8uAwLlAflnEYoAAQ==)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKbTc3d2VIkxeCufq_Seq_pIBLqunSV8OuqNbWsTDspMme2Y7KEzWTjfDCH2uDCvMwp_m31D-QIkLrKNw-MfspWa82eFI5gdzIuSR__w==)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM-9R61i6ZHeY8GdDYX0vxSG_24LtGd74yf8kTNUkwua6S9y6fiJsgk_eMHCoTRctGwNLXF5wMTrJ1y5tlsNSRNhANP4BMjJMJF4rIE9EMlc2pyOxAzsZy)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr1GPO4yRVaA5A72Efuz5_921qyZbe1U7nIFWv7jvyY4iqb37CS9buUMhV43f9qGKOqXPCwfPPL_wxBRNVy6scvsCsaOeRZvpbINsbsvSYQjXmoMk6Ujw60tnJ30OxvMLBDpuDrWqc4tvyfMaDdN5z_Lg8UPrtLvVrysTkbouuKw==)
+[5] [cicy.mx](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGit-Rl1dHHt-N2RBfm7porH-0J29ZQie_W81UbYD1SrjgQQ1E_ig5SFaPFZW0Npa7BuTee9FQJv22ELlhWalEeeDVRLsGAdtzyK6L5eFJoygm3iVFzByD4AQlDh1EmpKAfIC9MsqLK6sudjat_szEGrB8sOSiULilEe3q5akI8)
+[6] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtLHNgJOvoYzICBRELhUFrCxcNg_8tqamh0HGLSCTuyRGXFEsZRUeqxjpp3BWP089zKOcXiqF8wiuqMJLdeZOY0yweKAOWb3pzPZawEyeAOvlVO4Lx-ICWbXZOjquXl42OMAK-EYUjOsO4RJqZQE9WWhIYdQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

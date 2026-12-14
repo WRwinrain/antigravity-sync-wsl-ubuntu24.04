@@ -1,0 +1,26 @@
+The search for "site:github.com/pimoroni/vl53l5cx-python "def __init__" OR "i2c_dev" OR "/dev/i2c"" returned the following summary:
+Based on the Pimoroni `vl53l5cx-python` (`vl53l5cx-ctypes`) repository and documentation, by default, the library interacts with the sensor over I2C bus 1 (`/dev/i2c-1`) at the default 7-bit address `0x29`[1]. 
+
+When instantiating the sensor class (`tof = vl53l5cx.vl53l5cx()`), the constructor automatically handles the initialization sequence[1]. Because the VL53L5CX requires a substantial firmware upload of over 80KB on startup[1], initialization can take a few moments. If the sensor has not lost power or been reset since its last initialization, you can bypass this step using the `skip_init=True` argument[1]:
+
+```python
+import vl53l5cx
+
+# Initialize using default /dev/i2c-1 and address 0x29
+tof = vl53l5cx.vl53l5cx()
+
+# Alternatively, skip the heavy 80KB+ firmware upload if already initialized
+# tof = vl53l5cx.vl53l5cx(skip_init=True)
+
+tof.start_ranging()
+
+while True:
+    if tof.data_ready():
+        data = tof.get_data()
+        print(data.distance_mm)
+```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhhiMD90XtGGY72eagHcyNpmchI8Vghbd_w96u6noP5cl80P2e2dT4bJrw5Wk7vMKjJQxQPFXtiil6vA-rmpW0XyhTe32xrQcV0n8CpHxFBGVKL4_O7ka05JlxO2NN_Fj8-cpc29cJB9LB3u-iZ-aHAWTbxdIWcw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

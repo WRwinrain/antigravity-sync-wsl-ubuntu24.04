@@ -1,0 +1,5 @@
+{
+  "summary":  "Publication-grade final simulation analysis report covering 5 IIoT scenarios x 5 independent seeds (150 paired episodes/scenario), Holm-Bonferroni corrected statistical tests, ablation study, hyperparameter sensitivity sweeps, S4 exact nonlinear MINLP optimality gap, and S6 CRN robustness evaluation.",
+  "updatedAt":  "2026-12-14T08:19:11.919297094Z",
+  "userFacing":  true
+}
