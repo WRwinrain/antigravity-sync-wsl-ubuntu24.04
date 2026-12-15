@@ -1,0 +1,28 @@
+The search for ""Port__get_url_info_list" OR "_get_url_info_list" UnicodeDecodeError harvesters" returned the following summary:
+The error involving `_gentl.Port__get_url_info_list(self)` and a `UnicodeDecodeError` typically surfaces when using the **Harvesters** library (Python GenTL consumer framework) alongside specific third-party GenTL producers (such as certain versions of Hikrobot's MVS `.cti` files or other camera manufacturers)[1][2]. 
+
+### Root Cause
+1. **GenTL URL Info String Encoding Mismatch:** When Harvesters attempts to retrieve device or node map URL info via `port.url_info_list` (which calls down into the underlying GenTL C-library binding `Port__get_url_info_list`)[3], it expects the returned byte stream or string paths to decode properly[4].
+2. **Non-UTF-8 / Raw Byte Returns:** Certain GenTL producers return file paths, XML URLs, or device strings encoded in local ANSI, cp949, latin-1, or containing raw/corrupted byte sequences (e.g., bytes like `0xfb`[4]) that violate strict UTF-8 decoding rules. 
+3. **Python Version Sensitivity:** This often becomes prominent or starts throwing hard crashes on newer Python environments (such as Python 3.11+) where underlying string/bytes conversions or strict decoding configurations in wrappers behave differently than in older versions (like Python 3.7 or 3.8)[3][1].
+
+---
+
+### Potential Workarounds & Solutions
+
+* **1. Update your GenTL Producer (`.cti` file):**
+  Check with your camera vendor (e.g., Hikrobot, Matrix Vision, etc.) for the latest version of their GenTL Producer SDK. Manufacturers frequently patch string-handling bugs or compatibility issues with newer Python/GenICam standards in newer releases.
+
+* **2. Downgrade Python (Temporary Workaround):**
+  If you are locked into using a specific vendor SDK version that outputs incompatible byte sequences, running your application on an older Python version (such as Python 3.8 or 3.9) where the string coercion is more forgiving can sometimes bypass the strict `UnicodeDecodeError`.
+
+* **3. Patching or Wrapping the GenTL Call:**
+  If you have control over your local environment's site-packages, you can inspect `harvesters/core.py` around the `_retrieve_file_path` or `port.url_info_list` handling[3]. If the underlying `genicam` package wrapper enforces rigid `utf-8` decoding on binary strings returned by the C-extension, wrapping the call in a try-except block or modifying how bytes are decoded to handle `errors='ignore'` or `errors='replace'` can prevent the crash (though upstream fixes in `harvesters` or `genicam` packages are ideal).
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGmFeZ751PULo3bpSn_PpzD_7iPgeQDi4v5ZFB0qGo4EQpuSVd2amN855Qy361dbubKOlkU2t5P9TQOcJL4LTkwZb0xE59aWXUI2eodXSASLIhq1a0E_LhgJ7vl1ZoE9Arzlblpw==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGmFeZ751PULo3bpSn_PpzD_7iPgeQDi4v5ZFB0qGo4EQpuSVd2amN855Qy361dbubKOlkU2t5P9TQOcJL4LTkwZb0xE59aWXUI2eodXSASLIhq1a0E_LhgJ7vl1ZoE9Arzlblpw==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmUyGtATuLPJNxsd3Baobl_ahhNDNMK-R0WGryEMVxFwd2cmi4dhJoBX78SVKU6QMfPgpztmL-rjBqTHWjuvjBfuYu08AXR1Nfvib0tVNUcSNt8s_TVpnTELV1wYMpF6Ge6Lli-Q==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGmFeZ751PULo3bpSn_PpzD_7iPgeQDi4v5ZFB0qGo4EQpuSVd2amN855Qy361dbubKOlkU2t5P9TQOcJL4LTkwZb0xE59aWXUI2eodXSASLIhq1a0E_LhgJ7vl1ZoE9Arzlblpw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

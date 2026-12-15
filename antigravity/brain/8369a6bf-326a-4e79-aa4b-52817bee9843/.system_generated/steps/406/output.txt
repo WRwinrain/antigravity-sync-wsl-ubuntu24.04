@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_v2.docx | Paragraphs=194 | Tables=14 | InlineShapes=7 | EN Abstract=189 words | Refs=44/44 (STRICT SEQUENTIAL VERIFIED!)
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_EN_Submission.docx | Paragraphs=167 | Tables=36 | InlineShapes=7 | Abstract=189 words | Refs=44/44 (STRICT SEQUENTIAL VERIFIED!)

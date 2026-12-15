@@ -1,0 +1,28 @@
+The search for "pypi "vl53l5cx" "bus_id" OR "smbus2" python VL53L5CXLinux OR VL53L5CX" returned the following summary:
+The terms in your query correspond to the **`VL53L5CX`** Python package available on PyPI, which provides a pure-Python native implementation/transliteration of STMicroelectronics' VL53L5CX Ultra Lite Driver (ULD) originally written in C[1].
+
+### Key Details about this Package:
+* **PyPI Package Name:** `VL53L5CX`[1]
+* **I/O Communication Backend:** It relies on **`smbus2`** for I2C communication (tested primarily on the Raspberry Pi)[1]. 
+* **Origin:** It is a port of the implementation found in GitHub repositories like `thingswebuilt/VL53L5CX` (specifically adapted for Raspberry Pi chunk-addressing and data size constraints)[1].
+
+### Installation
+You can install it directly via pip:
+```bash
+pip install VL53L5CX
+```
+
+### Alternative Packages for VL53L5CX in Python:
+Depending on your exact hardware platform and preference, you might also run into these related PyPI packages:
+1. **`vl53l5cx-ctypes`** (formerly Pimoroni's wrapper): A CTypes-based wrapper that interacts directly with the compiled C ULD source files[2].
+2. **`circuitpython-vl53lxcx`** / **`adafruit-circuitpython-vl53l5cx`**: Adafruit's CircuitPython libraries for running the sensor on supported microcontrollers or Linux boards via Blinka[3][4].
+3. **`qwiic-vl53l5cx-py`**: SparkFun’s package tailored for their Qwiic ecosystem across Python, MicroPython, and CircuitPython[5].
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH38w0w0RJEk6yU_1pm8NvGu2tZZtl7cSQDZGYAX-VdX6RTee-edrQo_sb6aj5W0YqOHFelPXF7-DV1Mdj9LGGyHhHlSGSC_pz0JZHXLpmhzzvzGPJcX1D-)
+[2] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGo6F4wZy1YyLqyLVJD0ZLeWxGEta9T572ls7li5uBq2sndITkKzkerfmpdzog5a47dFC0sszyIrQDYALfj8w6TXJ2wR4ChM_jjACappgIFO7Aienbm71w4zXrD2Rz9g==)
+[3] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZSTnmdmx2vNlM9PTJJTBFqlxEA50YgPP80iVzqsQsUxpEj6yNAT52V5-D125Tmbzm6YC2Y6qhAeMBmA0aV5zbguNztKbX5bIC6OGn1c6n7jucrTPHJR9pNAhaftEi2Zyu_S02OvU=)
+[4] [circuitpython.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4uXEPwgCvsFc5fm4gqDTnInUQDKJrgm1v05TExSQiJwKWDPwpuXdH4uQNJDV8xMouWjhsPKe-sne5CnHw6ZctzwmPwHRBcocyzm90QcsvegCVSVRXaD5t6imHpgEMr5aHAfswMtXpQkCsLwfd4rCW7Q==)
+[5] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1o72gX55UMpqVDBFulllrpBlggFhHQvdz6lnf_c9ZCajPcoKsUnd0RWnqHmw0IUjMC-VjWgL8iCeXKld4KvhSvkaMmFoV8EwCATJdGJyo2g1ielBduo3aTKga46TpmW2KoQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,37 @@
+Command exited with code 0.
+
+Command output:
+00 <p    > Type of the Paper (Article, Review, Communication, etc.)Type of the Paper (Article, R
+01 <p    > TitleTitleTitle
+02 <p    > Firstname Lastname 1, Firstname Lastname 2 and Firstname Lastname 2,*Firstname Lastna
+03 <tbl  > Academic Editor: Firstname LastnameAcademic Editor: Firstname LastnameAcademic Editor
+04 <p    > 1	Affiliation 1; e-mail@e-mail.com11	Affiliation 1; e-mail@e-mail.comAffiliation 1; e
+05 <p    > 2	Affiliation 2; e-mail@e-mail.com22	Affiliation 2; e-mail@e-mail.comAffiliation 2; e
+06 <p    > *	Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there 
+07 <p    > HighlightsHighlightsHighlights
+08 <p    > This is an optional section, the goal of which is to increase the discoverability and
+09 <p    > What are the main findings?What are the main findings?What are the main findings?
+10 <p    > First bullet.First bullet.First bullet.
+11 <p    > Second bullet.Second bullet.Second bullet.
+12 <p    > What are the implications of the main findings?What are the implications of the main 
+13 <p    > First bullet.First bullet.First bullet.
+14 <p    > Second bullet.Second bullet.Second bullet.
+15 <p    > AbstractAbstractAbstract
+16 <p    > A single paragraph of about 200 words maximum. For research articles, abstracts shoul
+17 <p    > Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords speci
+18 <p    > 
+19 <p    > 0. How to Use This Template0. How to Use This Template0. How to Use This Template
+20 <p    > The template details the sections that can be used in a manuscript. Note that each se
+21 <p    > Remove this paragraph and start section numbering with 1. For any questions, please c
+22 <p    > 1. Introduction1. Introduction1. Introduction
+23 <p    > The introduction should briefly place the study in a broad context and highlight why 
+24 <p    > 2. Materials and Methods2. 2. Materials and MethodsMaterials and Methods
+25 <p    > The Materials and Methods should be described with sufficient detail to allow others 
+26 <p    > Research manuscripts reporting large datasets that are deposited in a publicly availa
+27 <p    > Interventionary studies involving animals or humans, and other studies that require e
+--- end of body ---
+108 <p    > 
+109 <p    > Author 1, A.B. Title of Thesis. Level of Thesis, Degree-Granting University, Location
+110 <p    > Title of Site. Available online: URL (accessed on Day Month Year).Title of Site. Avai
+111 <p    > Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publi
+112 <sectPr> 

@@ -1,0 +1,15 @@
+Command exited with code 1.
+
+Command output:
+LOG OK: test_1d_tof_20261215_151554.log (1026 bytes)
+LOG OK: test_8x8_tof_20261215_151527.log (1794 bytes)
+LOG OK: test_camera_20261215_151528.log (1185 bytes)
+Traceback (most recent call last):
+  File "<string>", line 17, in <module>
+  File "/home/winrain/projects/MonoDistVision/MDV/sensors/tof_1d.py", line 42, in parse_measurement
+    res = super().parse_measurement(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/MonoDistVision/MDV/sensors/tof_zone.py", line 232, in parse_measurement
+    stripped = raw_text.strip()
+               ^^^^^^^^^^^^^^
+AttributeError: 'PosixPath' object has no attribute 'strip'

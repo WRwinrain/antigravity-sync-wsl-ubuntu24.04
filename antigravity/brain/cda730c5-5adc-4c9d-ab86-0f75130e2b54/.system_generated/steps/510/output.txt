@@ -1,0 +1,14 @@
+Command exited with code 1.
+
+Command output:
+1:import csv
+2:import glob
+3:import json
+4:import os
+5:from typing import Any, Dict, List, Optional, Tuple
+6:import numpy as np
+7:from PIL import Image, ImageOps
+10:RESERVED_SCENARIO_SUBDIRS = frozenset({"calibration", "sensor_calibration"})
+11:VALID_IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".bmp", ".webp")
+52:        and d not in RESERVED_SCENARIO_SUBDIRS
+67:def extract_k_from_meta(

@@ -1,0 +1,9 @@
+The search for "site:docs.opencv.org "COLOR_BayerBG2BGR" "COLOR_BayerRG2BGR" "RGGB" "second row"" returned the following summary:
+Based on the OpenCV documentation for color conversions, the two-letter naming scheme (such as `COLOR_BayerBG2BGR` or `COLOR_BayerRG2BGR`) determines the pattern type based on specific elements within the Bayer grid[1]:
+
+> *“The two letters $C_1$ and $C_2$ in the conversion constants `CV_Bayer` $C_1C_2$`2BGR` and `CV_Bayer` $C_1C_2$`2RGB` indicate the particular pattern type. These are components from the **second row, second and third columns**, respectively.”*[1]
+
+Sources:
+[1] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMkwNHeC560PPvBVfK5xWk66ZGoGWLlGdzu6SoTDIwAgf_U8TaD93NNV6i3CeXI9Gu1YWcqi5ngwkeGmk7IXO80_zZPScFT6i4bUpWAF2d0V5kmRXEU-1U9NDHkejrIvVPb8Zxajoc-R2Umu6Mx62ygrf4kpff7KQ3EvsPy_friD_vyU-ejp50facCO-o2U5vi-AdvQulHYlKV5w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

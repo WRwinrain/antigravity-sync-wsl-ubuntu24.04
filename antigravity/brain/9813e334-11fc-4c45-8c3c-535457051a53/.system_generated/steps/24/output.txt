@@ -1,0 +1,30 @@
+The search for "published papers "Time-Sensitive Networking" AND "computation offloading" titles authors journal year" returned the following summary:
+Here are published academic papers combining concepts from **Time-Sensitive Networking (TSN)** and **computation/task offloading** (typically within Industrial IoT, edge-cloud collaboration, and deterministic networks):
+
+### 1. 
+* **Title:** Deterministic Scheduling and Network Structure Optimization for Time-Critical Computing Tasks in Industrial IoT[1][2]
+* **Authors:** Yujiao Hu, Yining Zhu, Huayu Zhang, Yan Pan, Qingmin Jia, Renchao Xie, Gang Yang, and F. Richard Yu[2]
+* **Journal:** IEEE Transactions on Networking (ToN)[2]
+* **Year:** 2025[2]
+
+### 2. 
+* **Title:** IndustEdge: A Time-Sensitive Networking Enabled Edge-Cloud Collaborative Intelligent Platform for Smart Industry[3][4]
+* **Authors:** Yimeng Wang, Shusen Yang, Xuebin Ren, Peng Zhao, Cong Zhao, and Xinyu Yang[4]
+* **Journal:** IEEE Transactions on Industrial Informatics[4]
+* **Year:** 2022 *(Paper accepted/online in 2021)*[4][5]
+
+### 3. 
+* **Title:** Latency-Optimized Computation Offloading for Cloud-Edge-Local Smart Manufacturing[6]
+* **Authors:** (Research focusing on TSN/LAN/5G-integrated smart manufacturing offloading frameworks)[6]
+* **Journal:** IEEE / Computer Networks / Related IEEE Transactions (active preprint/published literature stream bridging TSN task allocation)[6]
+* **Year:** 2026[6]
+
+Sources:
+[1] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOXTpfMh3mvThukgSh_i7BmCQIXnEotd6lkKClLpz81NFQtauMeKhLL7Fcoy_nrWb3SQ2avmsPSB_wQpv0BcLPhX8hJcRM7IKZKJYCNQDqw73x7XH4pAluDhm1otaVmNYN2dYI8FO1K2d-irYrqWWwAJ-uulyhTDlzqg==)
+[2] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8FSLIBuksdZa50O7rBNwECf5vJWbJ9g9vy-_dME57C8bjOk0iBxiUqX44dT678xSekcUO3mNRdK2tzr0qfF_1g34s5S4AADj4nF2yd57z4gDMrGM=)
+[3] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH37_o0ArKkOis1uEQtlN-XvSLuMUJQn-dcuQFEGoMjpJGBBBkSOZnmAIjWNG_zPfw47gQ7T19HetXpsDk2sS2TN0vd3aFNfDlai21OVCEq2LyXOUI_FrXzE7XOxIY8ZZ5qnybKEHRHyNwCWr-I3sLPltShBm6FNXvdBg==)
+[4] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqsEseyAQpiKQ62E9wRns78jjUFYomZLbfJi8L2lWH9UPy1742-Pt1HsGqTpCuMOC9xIbE7E5Kbnppaz8WLF2rOvdOIZFPYvE_sTfASOLQiQtdkeo=)
+[5] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlwlUp9gEeWEkfSVSZJ4sRW_rbCGLuh7VS0uKxljCktA1vbY1NyPbzDjZAFjv2TGEjHJR_Dn4FNGtkqW3c5MbQLzFBZ_Ub9A4YqXtTN8PsgjFpyQSHHR-lfhXaBa-WDNe60Up2zSIpVgsftIdKyEx4yv20rzQ=)
+[6] [buyya.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6y4M-jiytA8wUHtEbMKpH9HCFdMbGjIUFXecabXHgjibEsE2XdQQczHyMQaTzZBjDoQdaleFDgvev7e7PVJzXRAHGDGbh_PojMPF2-9t5s1UIWSGPsw1pDy4-eaa_sWWT8e9J8R71QZz94sc1kb8=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

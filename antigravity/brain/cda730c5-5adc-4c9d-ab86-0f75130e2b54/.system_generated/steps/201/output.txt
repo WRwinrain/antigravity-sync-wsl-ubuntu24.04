@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+[VL53L1X] 연결 완료: /dev/i2c-1 (0x29, backend=mock)
+[Headless] 1D ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L1X bus=1] state=CONNECTED ()
+[VL53L1X bus=1] 1584.9 mm (1.585 m) | status=0 (OK) | signal=2095.9kcps | 20.0 Hz
+[Saved] /tmp/standalone_copy/data_collection/captures/tof_1d/tof_1d_bus1_20261215_113406_985.txt
+[VL53L5CX] /dev/i2c-3 펌웨어 업로드 및 초기화 시작...
+[Headless] 8x8 ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L5CX bus=3] state=INITIALIZING (Uploading ~80KB firmware...)
+[VL53L5CX] 연결 완료: /dev/i2c-3 (0x29, backend=mock, 15Hz)
+
+[VL53L5CX bus=3] valid=62/64 | 18.6 Hz (mm)
+   1382  1400  1418  1436  1454  1472  1490   ---
+   1412  1430  1448  1466  1484  1502  1520  1538
+   1442  1460  1478  1496  1514  1532  1550  1568
+   1472  1490  1508   933   927   936  1580  1598
+   1502  1520   939   915   902   920  1610  1628
+   1532  1550   939   916   903   920  1640  1658
+   1562  1580  1598   934   928   936  1670  1688
+    ---  1610  1628  1646  1664  1682  1700  1718
+[Saved] /tmp/standalone_copy/data_collection/captures/tof_8x8/tof_8x8_bus3_20261215_113407_761.txt
+STANDALONE_COPY_OK
+/tmp/standalone_copy/data_collection/captures/tof_1d:
+합계 12
+drwxrwxrwx 2 winrain winrain 4096 12월 15 11:34 .
+drwxrwxrwx 4 winrain winrain 4096 12월 15 11:34 ..
+-rw------- 1 winrain winrain  232 12월 15 11:34 tof_1d_bus1_20261215_113406_985.txt
+
+/tmp/standalone_copy/data_collection/captures/tof_8x8:
+합계 12
+drwxrwxrwx 2 winrain winrain 4096 12월 15 11:34 .
+drwxrwxrwx 4 winrain winrain 4096 12월 15 11:34 ..
+-rw------- 1 winrain winrain 1049 12월 15 11:34 tof_8x8_bus3_20261215_113407_761.txt

@@ -1,0 +1,21 @@
+The search for ""Multitask Offloading Strategy for Edge Computing in Time-Sensitive Networking" journal year abstract method" returned the following summary:
+The details for the journal article **"Multitask Offloading Strategy for Edge Computing in Time-Sensitive Networking"** are outlined below[1]:
+
+* **Journal Year:** **2022** (Published in *Mobile Information Systems*, December 2022)[1].
+* **Authors:** Junhua Chen, Chenggen Pu, Ping Wang, Xueda Huang, Yan Zhang, and Yanfei Liu[1].
+
+### **Abstract Summary**
+While edge computing and task offloading effectively improve network response speed and stability, applying them to **Time-Sensitive Networking (TSN)**—which requires guaranteed bounded latency and low jitter—remains underexplored[2]. This paper establishes a formal task offloading stream transmission framework for TSN environments to handle multi-task offloading from edge devices to edge computing servers (ECS) while co-existing with standard TSN traffic streams[3][2].
+
+### **Methodology**
+1. **Queueing Theory Modeling:** The authors utilize queueing theory to quantitatively model the task offloading stream transmission and derive the average response time for tasks processed within the TSN-integrated edge computing system[2].
+2. **Game-Theoretic Formulation:** They formulate the competitive task offloading behavior among multiple edge devices as an **exact potential game**. A backward method is introduced to construct a specific utility function for the devices, targeting the minimization of the overall average response time for all tasks[4].
+3. **Distributed Algorithm (DSDA-MO):** To solve the game and find the **Nash equilibrium**, they propose a **Distributed and Sequential Decision-making Algorithm for Multitask Offloading (DSDA-MO)**, enabling edge devices to adaptively and efficiently make optimal offloading decisions[4].
+
+Sources:
+[1] [cqut.edu.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElFZDF1v4Ppbn2iY1E1GjjWR36Fll-hWfhHTEhMjMK3qxIES0_L-0ssbtxTGAm4mIGJ3aS5xjofoFgQhywtXzDXubdYwQZu1h1x2mt4mFl1Q7tF_Mgjr8fkXqatEfDLy_nyA==)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjRaG-Lc2LNpM5uvowIAWK0ihZGLZ4wAJzl1YV7bPSOKyh8akl4SozBbBnBu_dNWwkIciEHxqnqgeck4Rl8-gyNHwUBWkOyV_40gImL81zS357yfWY68DsHrQiLbfm1WZ4mkY4lMEJ5YXkHfquhGbAYEdwH1zv-0XOAML62DJCC3DdPgxbvgZuDWuEq__0zcSj8Zdi6DyBYcjt5EfS2iTRFKLh5Repz0bjafGl5ysCBp_E0LiXC4yuX-UP--4LI0462-_KiOVrPE44dD0JVCsjjk6Ll3fZHiRDSR1JvUB4DaAPwvWm3QZCnHAdoBw3Rx3bZ86uv7VCi8uW7gX1_w==)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvyW8V-LevAlO9PBETkWckcnQaPK5qPsvrdWOeDzazdq9nyC4IqFaIVVcEaz_MD2oigEwOtISZbK4SCvK5zVkAIN7W0hZt-oseah8xLnFZKLOKZmdYiVfTaiJbqJaRujhK1l8wmRK3OnyCYNADmaxvHzvAdo0nSCmDcHocS7ftxLIaA7Nmjowt-7-21G6P2w31sLiJPPlmZxcT7atpqMIC4FXonLTf3AiOiVRpaP_T0qTTnExASAcVecJRqzscBzE=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjjeoHjWCee-CItvE4xXg30kyvNbwMfCBdPedYKNNvD8S3ywGzPqdNx2bp3PaAEqdX_ioIm5swb7kAkZFp66M8NM4U9atK1y8DcezLGAYjYSAeUpmEt7mHK5AiyLOhxy7Rk-WCBR41ADGrTGBDKG-Kt-1gNm9TtdQWqktQooOQtnkC8JrJoVUe5J8bWC00l8PQNt3iLscifPrEes_y3o-ysM9eyvhso8L4as7f-I4PUTXuEI2CY9pwCVxDfj0cyw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

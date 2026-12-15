@@ -1,0 +1,410 @@
+Command exited with code 0.
+
+Command output:
+합계 8752
+drwxr-xr-x 16 winrain winrain    4096 12월 14 17:40  .
+dr-xr-xr-x  3 winrain winrain      60 12월 15 10:45  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 14 17:42  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-rw-rw-  1 winrain winrain 1242925 12월  8 11:09  GCL_D3QN_Paper_Introduction.pptx
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 3832335 12월  8 14:55  TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+-rw-rw-rw-  1 winrain winrain 3548322 12월 14 17:40  TSN_GCL_D3QN_Sensors_Draft_v2.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 14 16:11  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+drwxrwxrwx  8 winrain winrain    4096 12월 14 17:36  backup
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   10213 12월 14 16:10  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 14 15:12  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  4 winrain winrain    4096 12월 14 17:31  paper_figures
+drwxr-xr-x  2 winrain winrain    4096 12월 14 17:40  paper_scripts
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx  9 winrain winrain    4096 12월 14 16:46  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+-rw-r--r--  1 winrain winrain   81272 12월  8 16:28  sensors-template.docx
+-rw-r--r--  1 winrain winrain   81691 12월  8 16:23  sensors-template.dot
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'
+.
+./sensors-template.dot
+./result_scenarios
+./result_scenarios/20261207_151833_scenario_comparison
+./result_scenarios/20261207_151833_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261207_151833_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261207_151833_scenario_comparison/plots
+./result_scenarios/20261207_151833_scenario_comparison/plots/dashboard
+./result_scenarios/20261207_151833_scenario_comparison/plots/individual
+./result_scenarios/20261214_fast_check
+./result_scenarios/20261214_fast_check/per_seed_large_scale.csv
+./result_scenarios/20261214_fast_check/report_large_scale.json
+./result_scenarios/20261214_fast_check/per_seed_default.csv
+./result_scenarios/20261214_fast_check/per_seed_strict_deadline.csv
+./result_scenarios/20261214_fast_check/report_default.json
+./result_scenarios/20261214_fast_check/report_strict_deadline.json
+./result_scenarios/20261123_153120_scenario_comparison
+./result_scenarios/20261123_153120_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261123_153120_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261123_153120_scenario_comparison/plots
+./result_scenarios/20261123_153120_scenario_comparison/plots/dashboard
+./result_scenarios/20261123_153120_scenario_comparison/plots/individual
+./result_scenarios/20261214_s1_s6_multiseed
+./result_scenarios/20261214_s1_s6_multiseed/report_milp.json
+./result_scenarios/20261214_s1_s6_multiseed/per_seed_congested_edge.csv
+./result_scenarios/20261214_s1_s6_multiseed/per_seed_large_scale.csv
+./result_scenarios/20261214_s1_s6_multiseed/report_large_scale.json
+./result_scenarios/20261214_s1_s6_multiseed/per_seed_default.csv
+./result_scenarios/20261214_s1_s6_multiseed/report_congested_edge.json
+./result_scenarios/20261214_s1_s6_multiseed/report_heavy_vision.json
+./result_scenarios/20261214_s1_s6_multiseed/per_seed_strict_deadline.csv
+./result_scenarios/20261214_s1_s6_multiseed/merged_full_report.json
+./result_scenarios/20261214_s1_s6_multiseed/report_default.json
+./result_scenarios/20261214_s1_s6_multiseed/report_strict_deadline.json
+./result_scenarios/20261214_s1_s6_multiseed/per_seed_heavy_vision.csv
+./result_scenarios/20261214_final_5seed_factored
+./result_scenarios/20261214_final_5seed_factored/report_milp.json
+./result_scenarios/20261214_final_5seed_factored/per_seed_congested_edge.csv
+./result_scenarios/20261214_final_5seed_factored/per_seed_large_scale.csv
+./result_scenarios/20261214_final_5seed_factored/report_large_scale.json
+./result_scenarios/20261214_final_5seed_factored/merged_per_seed.csv
+./result_scenarios/20261214_final_5seed_factored/per_seed_default.csv
+./result_scenarios/20261214_final_5seed_factored/report_congested_edge.json
+./result_scenarios/20261214_final_5seed_factored/report_heavy_vision.json
+./result_scenarios/20261214_final_5seed_factored/per_seed_strict_deadline.csv
+./result_scenarios/20261214_final_5seed_factored/merged_full_report.json
+./result_scenarios/20261214_final_5seed_factored/report_default.json
+./result_scenarios/20261214_final_5seed_factored/report_strict_deadline.json
+./result_scenarios/20261214_final_5seed_factored/per_seed_heavy_vision.csv
+./result_scenarios/20261214_factored_fast_check
+./result_scenarios/20261214_factored_fast_check/per_seed_congested_edge.csv
+./result_scenarios/20261214_factored_fast_check/per_seed_large_scale.csv
+./result_scenarios/20261214_factored_fast_check/report_large_scale.json
+./result_scenarios/20261214_factored_fast_check/per_seed_default.csv
+./result_scenarios/20261214_factored_fast_check/report_congested_edge.json
+./result_scenarios/20261214_factored_fast_check/report_heavy_vision.json
+./result_scenarios/20261214_factored_fast_check/per_seed_strict_deadline.csv
+./result_scenarios/20261214_factored_fast_check/report_default.json
+./result_scenarios/20261214_factored_fast_check/report_strict_deadline.json
+./result_scenarios/20261214_factored_fast_check/per_seed_heavy_vision.csv
+./result_scenarios/20261207_140046_scenario_comparison
+./result_scenarios/20261207_140046_scenario_comparison/selected_scenarios_manifest.json
+./result_scenarios/20261207_140046_scenario_comparison/cross_scenario_summary_metrics.csv
+./result_scenarios/20261207_140046_scenario_comparison/plots
+./result_scenarios/20261207_140046_scenario_comparison/plots/dashboard
+./result_scenarios/20261207_140046_scenario_comparison/plots/individual
+./results
+./results/20261207_133111_heavy_vision
+./results/20261207_133111_heavy_vision/scenario_config.json
+./results/20261207_133111_heavy_vision/plots
+./results/20261207_133111_heavy_vision/plots/dashboard
+./results/20261207_133111_heavy_vision/plots/individual
+./results/20261207_133111_heavy_vision/raw_data
+./results/20261207_133111_heavy_vision/raw_data/evaluation
+./results/20261207_133111_heavy_vision/raw_data/training
+./results/20261207_134517_congested_edge
+./results/20261207_134517_congested_edge/scenario_config.json
+./results/20261207_134517_congested_edge/plots
+./results/20261207_134517_congested_edge/plots/dashboard
+./results/20261207_134517_congested_edge/plots/individual
+./results/20261207_134517_congested_edge/raw_data
+./results/20261207_134517_congested_edge/raw_data/evaluation
+./results/20261207_134517_congested_edge/raw_data/training
+./results/20261207_132355_default
+./results/20261207_132355_default/scenario_config.json
+./results/20261207_132355_default/plots
+./results/20261207_132355_default/plots/dashboard
+./results/20261207_132355_default/plots/individual
+./results/20261207_132355_default/raw_data
+./results/20261207_132355_default/raw_data/evaluation
+./results/20261207_132355_default/raw_data/training
+./results/20261207_145109_heavy_vision
+./results/20261207_145109_heavy_vision/scenario_config.json
+./results/20261207_145109_heavy_vision/plots
+./results/20261207_145109_heavy_vision/plots/dashboard
+./results/20261207_145109_heavy_vision/plots/individual
+./results/20261207_145109_heavy_vision/raw_data
+./results/20261207_145109_heavy_vision/raw_data/evaluation
+./results/20261207_145109_heavy_vision/raw_data/training
+./results/20261123_152311_congested_edge
+./results/20261123_152311_congested_edge/scenario_config.json
+./results/20261123_152311_congested_edge/plots
+./results/20261123_152311_congested_edge/plots/dashboard
+./results/20261123_152311_congested_edge/plots/individual
+./results/20261123_152311_congested_edge/raw_data
+./results/20261123_152311_congested_edge/raw_data/evaluation
+./results/20261123_152311_congested_edge/raw_data/training
+./results/20261207_145806_strict_deadline
+./results/20261207_145806_strict_deadline/scenario_config.json
+./results/20261207_145806_strict_deadline/plots
+./results/20261207_145806_strict_deadline/plots/dashboard
+./results/20261207_145806_strict_deadline/plots/individual
+./results/20261207_145806_strict_deadline/raw_data
+./results/20261207_145806_strict_deadline/raw_data/evaluation
+./results/20261207_145806_strict_deadline/raw_data/training
+./results/20261123_152650_large_scale
+./results/20261123_152650_large_scale/scenario_config.json
+./results/20261123_152650_large_scale/plots
+./results/20261123_152650_large_scale/plots/dashboard
+./results/20261123_152650_large_scale/plots/individual
+./results/20261123_152650_large_scale/raw_data
+./results/20261123_152650_large_scale/raw_data/evaluation
+./results/20261123_152650_large_scale/raw_data/training
+./results/20261123_154651_default
+./results/20261123_154651_default/scenario_config.json
+./results/20261123_154651_default/plots
+./results/20261123_154651_default/plots/dashboard
+./results/20261123_154651_default/plots/individual
+./results/20261123_154651_default/raw_data
+./results/20261123_154651_default/raw_data/evaluation
+./results/20261123_154651_default/raw_data/training
+./results/20261207_133826_strict_deadline
+./results/20261207_133826_strict_deadline/scenario_config.json
+./results/20261207_133826_strict_deadline/plots
+./results/20261207_133826_strict_deadline/plots/dashboard
+./results/20261207_133826_strict_deadline/plots/individual
+./results/20261207_133826_strict_deadline/raw_data
+./results/20261207_133826_strict_deadline/raw_data/evaluation
+./results/20261207_133826_strict_deadline/raw_data/training
+./results/20261207_150432_congested_edge
+./results/20261207_150432_congested_edge/scenario_config.json
+./results/20261207_150432_congested_edge/plots
+./results/20261207_150432_congested_edge/plots/dashboard
+./results/20261207_150432_congested_edge/plots/individual
+./results/20261207_150432_congested_edge/raw_data
+./results/20261207_150432_congested_edge/raw_data/evaluation
+./results/20261207_150432_congested_edge/raw_data/training
+./results/20261123_163313_default
+./results/20261123_163313_default/scenario_config.json
+./results/20261123_163313_default/plots
+./results/20261123_163313_default/plots/dashboard
+./results/20261123_163313_default/plots/individual
+./results/20261123_163313_default/raw_data
+./results/20261123_163313_default/raw_data/evaluation
+./results/20261123_163313_default/raw_data/training
+./results/20261207_135208_large_scale
+./results/20261207_135208_large_scale/scenario_config.json
+./results/20261207_135208_large_scale/plots
+./results/20261207_135208_large_scale/plots/dashboard
+./results/20261207_135208_large_scale/plots/individual
+./results/20261207_135208_large_scale/raw_data
+./results/20261207_135208_large_scale/raw_data/evaluation
+./results/20261207_135208_large_scale/raw_data/training
+./results/20261123_151142_default
+./results/20261123_151142_default/scenario_config.json
+./results/20261123_151142_default/plots
+./results/20261123_151142_default/plots/dashboard
+./results/20261123_151142_default/plots/individual
+./results/20261123_151142_default/raw_data
+./results/20261123_151142_default/raw_data/evaluation
+./results/20261123_151142_default/raw_data/training
+./results/20261207_144410_default
+./results/20261207_144410_default/scenario_config.json
+./results/20261207_144410_default/plots
+./results/20261207_144410_default/plots/dashboard
+./results/20261207_144410_default/plots/individual
+./results/20261207_144410_default/raw_data
+./results/20261207_144410_default/raw_data/evaluation
+./results/20261207_144410_default/raw_data/training
+./results/20261207_151046_large_scale
+./results/20261207_151046_large_scale/scenario_config.json
+./results/20261207_151046_large_scale/plots
+./results/20261207_151046_large_scale/plots/dashboard
+./results/20261207_151046_large_scale/plots/individual
+./results/20261207_151046_large_scale/raw_data
+./results/20261207_151046_large_scale/raw_data/evaluation
+./results/20261207_151046_large_scale/raw_data/training
+./results/20261123_151932_strict_deadline
+./results/20261123_151932_strict_deadline/scenario_config.json
+./results/20261123_151932_strict_deadline/plots
+./results/20261123_151932_strict_deadline/plots/dashboard
+./results/20261123_151932_strict_deadline/plots/individual
+./results/20261123_151932_strict_deadline/raw_data
+./results/20261123_151932_strict_deadline/raw_data/evaluation
+./results/20261123_151932_strict_deadline/raw_data/training
+./results/20261123_151531_heavy_vision
+./results/20261123_151531_heavy_vision/scenario_config.json
+./results/20261123_151531_heavy_vision/plots
+./results/20261123_151531_heavy_vision/plots/dashboard
+./results/20261123_151531_heavy_vision/plots/individual
+./results/20261123_151531_heavy_vision/raw_data
+./results/20261123_151531_heavy_vision/raw_data/evaluation
+./results/20261123_151531_heavy_vision/raw_data/training
+./envs
+./envs/tsn_switch.py
+./envs/traffic.py
+./envs/__pycache__
+./envs/__pycache__/traffic.cpython-312.pyc
+./envs/__pycache__/__init__.cpython-312.pyc
+./envs/__pycache__/tsn_edge_env.cpython-312.pyc
+./envs/__pycache__/tsn_switch.cpython-312.pyc
+./envs/__init__.py
+./envs/tsn_edge_env.py
+./backup
+./backup/result_scenarios
+./backup/result_scenarios/20261123_122034_scenario_comparison
+./backup/result_scenarios/20261123_122034_scenario_comparison/selected_scenarios_manifest.json
+./backup/result_scenarios/20261123_122034_scenario_comparison/cross_scenario_summary_metrics.csv
+./backup/result_scenarios/20261123_122034_scenario_comparison/plots
+./backup/result_scenarios/20261123_151056_scenario_comparison
+./backup/result_scenarios/20261123_151056_scenario_comparison/selected_scenarios_manifest.json
+./backup/result_scenarios/20261123_151056_scenario_comparison/cross_scenario_summary_metrics.csv
+./backup/result_scenarios/20261123_151056_scenario_comparison/plots
+./backup/results
+./backup/results/20261123_150117_congested_edge
+./backup/results/20261123_150117_congested_edge/scenario_config.json
+./backup/results/20261123_150117_congested_edge/plots
+./backup/results/20261123_150117_congested_edge/raw_data
+./backup/results/20261123_145740_strict_deadline
+./backup/results/20261123_145740_strict_deadline/scenario_config.json
+./backup/results/20261123_145740_strict_deadline/plots
+./backup/results/20261123_145740_strict_deadline/raw_data
+./backup/results/20261123_145220_heavy_vision
+./backup/results/20261123_145220_heavy_vision/scenario_config.json
+./backup/results/20261123_145220_heavy_vision/plots
+./backup/results/20261123_145220_heavy_vision/raw_data
+./backup/results/20261123_144744_default
+./backup/results/20261123_144744_default/scenario_config.json
+./backup/results/20261123_144744_default/plots
+./backup/results/20261123_144744_default/raw_data
+./backup/results/20261123_150521_large_scale
+./backup/results/20261123_150521_large_scale/scenario_config.json
+./backup/results/20261123_150521_large_scale/plots
+./backup/results/20261123_150521_large_scale/raw_data
+./backup/envs
+./backup/envs/tsn_switch.py
+./backup/envs/traffic.py
+./backup/envs/__pycache__
+./backup/envs/__pycache__/traffic.cpython-312.pyc
+./backup/envs/__pycache__/__init__.cpython-312.pyc
+./backup/envs/__pycache__/tsn_edge_env.cpython-312.pyc
+./backup/envs/__pycache__/tsn_switch.cpython-312.pyc
+./backup/envs/__init__.py
+./backup/envs/tsn_edge_env.py
+./backup/requirements.txt
+./backup/__pycache__
+./backup/__pycache__/config.cpython-312.pyc
+./backup/agents
+./backup/agents/networks.py
+./backup/agents/baselines.py
+./backup/agents/__pycache__
+./backup/agents/__pycache__/d3qn_agent.cpython-312.pyc
+./backup/agents/__pycache__/__init__.cpython-312.pyc
+./backup/agents/__pycache__/baselines.cpython-312.pyc
+./backup/agents/__pycache__/replay_buffer.cpython-312.pyc
+./backup/agents/__pycache__/networks.cpython-312.pyc
+./backup/agents/replay_buffer.py
+./backup/agents/d3qn_agent.py
+./backup/agents/__init__.py
+./backup/utils
+./backup/utils/__pycache__
+./backup/utils/__pycache__/__init__.cpython-312.pyc
+./backup/utils/__pycache__/runner.cpython-312.pyc
+./backup/utils/__pycache__/storage.cpython-312.pyc
+./backup/utils/__pycache__/visualizer.cpython-312.pyc
+./backup/utils/visualizer.py
+./backup/utils/__init__.py
+./backup/utils/runner.py
+./backup/utils/storage.py
+./backup/config.py
+./backup/compare_scenarios.py
+./backup/main.py
+./backup/TSN_GCL_D3QN_Sensors_Draft_v2_pre_final_sim.docx
+./backup/run.sh
+./requirements.txt
+./__pycache__
+./__pycache__/config.cpython-312.pyc
+./__pycache__/main.cpython-312.pyc
+./__pycache__/tsn_edge_d3qn_sim.cpython-312.pyc
+./__pycache__/run_full_evaluation.cpython-312.pyc
+./참고 문헌
+./참고 문헌/(필수 추가)electronics-15-04083.pdf
+./참고 문헌/(필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf
+./참고 문헌/Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf
+./참고 문헌/Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+./참고 문헌/AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf
+./참고 문헌/(필수 추가)symmetry-17-01700.pdf
+./참고 문헌/(필수 추가)sensors-26-04969-v2.pdf
+./참고 문헌/Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf
+./참고 문헌/(우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf
+./참고 문헌/A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf
+./paper_scripts
+./paper_scripts/build_manuscript_docx.py
+./agents
+./agents/cnc_coordinator.py
+./agents/networks.py
+./agents/baselines.py
+./agents/__pycache__
+./agents/__pycache__/cnc_coordinator.cpython-312.pyc
+./agents/__pycache__/d3qn_agent.cpython-312.pyc
+./agents/__pycache__/__init__.cpython-312.pyc
+./agents/__pycache__/baselines.cpython-312.pyc
+./agents/__pycache__/replay_buffer.cpython-312.pyc
+./agents/__pycache__/networks.cpython-312.pyc
+./agents/__pycache__/ppo_agent.cpython-312.pyc
+./agents/replay_buffer.py
+./agents/d3qn_agent.py
+./agents/__init__.py
+./agents/ppo_agent.py
+./utils
+./utils/__pycache__
+./utils/__pycache__/__init__.cpython-312.pyc
+./utils/__pycache__/stats.cpython-312.pyc
+./utils/__pycache__/runner.cpython-312.pyc
+./utils/__pycache__/storage.cpython-312.pyc
+./utils/__pycache__/visualizer.cpython-312.pyc
+./utils/stats.py
+./utils/visualizer.py
+./utils/__init__.py
+./utils/runner.py
+./utils/storage.py
+./TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+./TSN_GCL_D3QN_Sensors_Draft_v2.docx
+./paper_figures
+./paper_figures/out
+./paper_figures/out/fig6_s4_minlp_oracle.pdf
+./paper_figures/out/fig4_training_convergence.pdf
+./paper_figures/out/fig7_s6_robustness.pdf
+./paper_figures/out/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out/fig4_training_convergence.png
+./paper_figures/out/fig2_default_multimetric.pdf
+./paper_figures/out/fig3_cross_scenario_performance.pdf
+./paper_figures/out/fig5_ablation_and_sensitivity.png
+./paper_figures/out/fig1_system_architecture_gcl.png
+./paper_figures/out/fig7_s6_robustness.png
+./paper_figures/out/fig1_system_architecture_gcl.pdf
+./paper_figures/out/fig2_default_multimetric.png
+./paper_figures/out/fig3_cross_scenario_performance.png
+./paper_figures/out/fig6_s4_minlp_oracle.png
+./paper_figures/generate_all_figures.py
+./paper_figures/__pycache__
+./paper_figures/__pycache__/fig_results.cpython-312.pyc
+./paper_figures/__pycache__/__init__.cpython-312.pyc
+./paper_figures/__pycache__/generate_all_figures.cpython-312.pyc
+./paper_figures/__pycache__/fig_architecture.cpython-312.pyc
+./paper_figures/__pycache__/fig_style.cpython-312.pyc
+./paper_figures/fig_architecture.py
+./paper_figures/__init__.py
+./paper_figures/fig_results.py
+./paper_figures/README.md
+./paper_figures/fig_style.py
+./config.py
+./compare_scenarios.py
+./README.md
+./run_full_evaluation.py
+./main.py
+./GCL_D3QN_Paper_Introduction.pptx
+./sensors-template.docx
+./experiments
+./experiments/__pycache__
+./experiments/__pycache__/robustness_eval.cpython-312.pyc
+./experiments/__pycache__/__init__.cpython-312.pyc
+./experiments/__pycache__/milp_oracle.cpython-312.pyc
+./experiments/robustness_eval.py
+./experiments/__init__.py
+./experiments/milp_oracle.py
+./run.sh

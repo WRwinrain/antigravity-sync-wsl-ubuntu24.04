@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[Camera][Patch] System.register_event UnicodeDecodeError -> NotImplementedException 변환 ('utf-8' codec can't decode byte 0x8b in position 0: invalid start byte)
+REGISTER_EVENT PATCH UNIT TEST OK: NotImplementedException Hikrobot CTI non-UTF8 exception in System.register_event

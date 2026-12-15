@@ -1,0 +1,33 @@
+The search for ""ZTSafe" "Time-Sensitive" authors year abstract safety shield GCL" returned the following summary:
+### **Title:**
+**ZTSafe: Safety-Certified Risk-Adaptive Scheduling for Zero-Trust Time-Sensitive Industrial Networks**[1]
+
+### **Authors:**
+Haozhe Zhou, Hang Lei, and Maolin Yang[2] 
+*(School of Information and Software Engineering, University of Electronic Science and Technology of China)*[2]
+
+### **Year:**
+2026 (Published in *Future Internet*, August 30, 2026)[3][4]
+
+---
+
+### **Abstract:**
+Zero-trust security continuously re-evaluates the trustworthiness of industrial devices and reacts by rerouting, isolating, or rescheduling traffic[1]. In a time-sensitive network (TSN) that carries feedback control loops, however, every such reaction is itself a control-plane disturbance: a reroute that meets every deadline can still deliver stale measurements, and an optimizer that crashes mid-reconfiguration can leave the network in an undefined state[1]. 
+
+This paper presents **ZTSafe**, a scheduling architecture that treats physical safety—not attack blocking—as the object of guarantee[1]. The guarantee has two distinct layers: compliance with the communication contract yields a deterministic invariance result conditional on the stated plant, disturbance, synchronization, and trusted-base assumptions, whereas the risk bound’s $1-\delta$ coverage is an empirical probabilistic calibration result[1]. 
+
+ZTSafe:
+1. **Synthesizes communication safety contracts** offline and per control loop, bounding delay, age of information (AoI), consecutive losses, jitter, and path risk such that the physical state remains in its safe set under those assumptions[1];
+2. **Converts zero-trust evidence** into conservative risk upper bounds and dynamically couples the admissible path-risk budget to the runtime safety margin of the physical plant[1][5]; and
+3. **Places the scheduling optimizer outside the trusted computing base (TCB)**: an independent runtime safety shield checks every proposed schedule against the contracts, and on solver timeout, crash, or infeasibility, the system atomically switches to a pre-checked fallback instead of executing an unverified approximate solution[1].
+
+Tested on a hardware TSN testbed with three physical control loops across fourteen attack and fault scenarios, ZTSafe reduces safe-set violations by $92.9\%$ relative to the strongest baseline[1].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAlOKnEjosx7KzvHm5ntCjehlLppQx26s0XapFF07xrypeZD7aKwfLmRcIQBE0gEfjBkii3V8TlhJMHGlrEesMPBXDfuamrJK1ySp8ak9lAURuBl8csBz9w4gGvu4=)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1HENBZng1HItc_RAtnWy63thGtj-J_h-EF0-cBsaYCZf3X60YjvQ0HiTEvoa1gB5uxaqYPKtuZlthPE2sq3r2lE76r68j8XTcQ3imLP1tX4XlaTM_018V5iOyZE0=)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAlOKnEjosx7KzvHm5ntCjehlLppQx26s0XapFF07xrypeZD7aKwfLmRcIQBE0gEfjBkii3V8TlhJMHGlrEesMPBXDfuamrJK1ySp8ak9lAURuBl8csBz9w4gGvu4=)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7ntCvBUENnhqGv9M1_pFYSNHQJzRKNAOQfCrcz-zhoWRdHF-rGXKRH7wpw63xW2e8RLqGugUjxdLGaM4tEz4Y4Rgn-BQ4ge8uXEp3XSgm3N9a2bLx0_X7ng==)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAlOKnEjosx7KzvHm5ntCjehlLppQx26s0XapFF07xrypeZD7aKwfLmRcIQBE0gEfjBkii3V8TlhJMHGlrEesMPBXDfuamrJK1ySp8ak9lAURuBl8csBz9w4gGvu4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

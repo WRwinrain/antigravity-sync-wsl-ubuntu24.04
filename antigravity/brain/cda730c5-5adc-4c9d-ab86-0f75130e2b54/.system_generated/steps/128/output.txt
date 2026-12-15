@@ -1,0 +1,92 @@
+The search for ""qwiic_vl53l5cx" OR "VL53L5CX" "smbus2" python bus_id i2c_driver example" returned the following summary:
+When working with the SparkFun Qwiic VL53L5CX Time-of-Flight sensor in Python on Linux platforms (such as a Raspberry Pi), the library utilizes an underlying I2C abstraction layer (`qwiic_i2c`) which natively hooks into **`smbus2`** to manage communication over specific I2C buses (`bus_id`)[1][2][3].
+
+Below is an example of how to initialize and use the SparkFun Qwiic VL53L5CX Python package, including how to specify a custom `bus_id` via the underlying `qwiic_i2c` driver if you are not using the default bus (e.g., changing from Bus 1 to Bus 3)[4].
+
+### Installation Requirements
+Make sure you have installed the required packages via pip[2]:
+```bash
+pip install sparkfun-qwiic-vl53l5cx smbus2
+```
+
+### Python Example Code
+
+```python
+import time
+import qwiic_vl53l5cx
+import qwiic_i2c
+
+def run_vl53l5cx_example():
+    print("SparkFun Qwiic VL53L5CX Example with Custom Bus ID")
+
+    # Optional: If you need to explicitly target a specific Linux I2C bus ID 
+    # (e.g., SMBus(3) on a Raspberry Pi or Jetson), configure it using qwiic_i2c 
+    # before initializing the sensor device.
+    CUSTOM_BUS_ID = 1  # Change this to your specific bus_id if required (e.g., 3)
+    
+    print(f"Initializing I2C driver on bus_id: {CUSTOM_BUS_ID}")
+    # Force the underlying driver to target the designated bus
+    i2c_driver = qwiic_i2c.get_i2c_driver(iBus=CUSTOM_BUS_ID)
+
+    # Initialize the VL53L5CX device, passing the custom driver if necessary
+    # Note: If using default settings, you can simply call qwiic_vl53l5cx.QwiicVL53L5CX()
+    tof = qwiic_vl53l5cx.QwiicVL53L5CX()
+
+    # Check if the device is connected and operational
+    if not tof.is_connected():
+        print("The VL53L5CX sensor isn't connected to the system. Please check your wiring/Qwiic cable.")
+        return
+
+    # Initialize the sensor firmware
+    print("Initializing VL53L5CX sensor (uploading firmware, this may take a moment)...")
+    if not tof.init():
+        print("Sensor initialization failed.")
+        return
+
+    print("Sensor initialized successfully!")
+
+    # Configure sensor parameters
+    tof.set_resolution(4)          # Set resolution: 4 for 4x4 (16 zones), or 64 for 8x8 (64 zones)
+    tof.set_ranging_frequency_hz(10) # Set output data rate to 10 Hz
+    
+    # Start continuous measurements
+    tof.start_ranging()
+    print("Ranging started. Point the sensor at an object...")
+
+    try:
+        while True:
+            # Check if new ranging data is ready to be read
+            if tof.check_data_ready():
+                # Retrieve the measurement data structure
+                data = tof.get_ranging_data()
+                
+                print("\n--- New Frame ---")
+                # print chip temperature 
+                if hasattr(data, 'silicon_temp_degc'):
+                    print(f"Chip Temperature: {data.silicon_temp_degc} °C")
+
+                # Print out distance values from the 4x4 or 8x8 zones (in mm)
+                resolution_size = 4 if tof.get_resolution() == 4 else 8
+                
+                for row in range(resolution_size):
+                    row_data = data.distance_mm[row * resolution_size : (row + 1) * resolution_size]
+                    print(" ".join(f"{dist:4d}mm" for dist in row_data))
+            
+            time.sleep(0.05)
+
+    except KeyboardInterrupt:
+        print("\nStopping ranging...")
+        tof.stop_ranging()
+        print("Program exited.")
+
+if __name__ == '__main__':
+    run_vl53l5cx_example()
+```
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN2PtOIkmv7oMNmL4qBfxlnRxS982yXr1lUwuDJLWsJPCMDQ9jzWTUZs2bZTgsxuZ-_GdjWFcfJIwAzcc3wcmxANPT9b_nNwFJHda-JNKnL6uubFEf9nZ32VTI-9M7aVyi7w==)
+[2] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjCU1Y4bnRLxZVlJUFkMFGdGAuVzPuLaW_tjjGGvbKKqoybW2alOzNeS9mXt7_Y2K8h_wa5vCkytwb-MX79R9TWYG1IPi_0U4ysToh_nYe4_f4qTBgS5quqJc=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZWMPbOQm_KsLBKxHDVnzQ6V-rlj3jH77PxYS-KRCk6lDlJFjtDiqYX29-VHl8msIo-IAkaxScspuIAI47D11eYVByjZH7tTd1W9wCkyA2ibHDleJuXU1haDQnHePDg9ns5pc4prgFGoOlfPNhWIcptYx_vmfITl7t0ll3aVeiUX8=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHDlSsQ4bM9ipKU5y8Hn-PqMNeMdDVqvqkBQbiM1xVgvBCH0FzIYhqYDerx8_vyQCkcrdCMTB9Y7KbuF3goiaO9TwXra18f_lwYAgEw6En_J3j-9OfOPYuHvp_U5OMnY00avaUPrDVfw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

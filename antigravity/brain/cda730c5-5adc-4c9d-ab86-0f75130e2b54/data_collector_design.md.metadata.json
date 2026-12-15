@@ -1,0 +1,6 @@
+{
+  "summary": "Architecture and implementation design for the standalone FastAPI `data_collector/` application combining all `dataset_manager` features with live Hikrobot camera acquisition, multi-bus 1D/8x8 ToF sensor hub (auto-detect + manual bus fallback), live chessboard calibration capture, synchronized dataset acquisition, and real-time camera-sensor projection overlay.",
+  "updatedAt": "2026-12-15T08:10:45.357171650Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

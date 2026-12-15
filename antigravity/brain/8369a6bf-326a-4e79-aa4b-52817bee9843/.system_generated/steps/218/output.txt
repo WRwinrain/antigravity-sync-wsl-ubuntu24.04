@@ -1,0 +1,101 @@
+Duration: 3m12s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-kg_gu8b7 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[Merge] Computing seed-level stats + clean 4-thread lambda_Q sweep + aggregating shards...
+[Merge DONE in 186.2s] Saved /home/winrain/projects/mynetsim/result_scenarios/20261214_final_5seed_factored/p1_supplementary_report.json
+=== 1. 5-SEED ABLATION (default) ===
+Vanilla D3QN (Flat 70)          : R= -8.47+-1.76 | T2M=20.17+-4.98% | P99=17.41 | T3= 3.12 | EQ=0.08 | EEE=77.5% | TSN=84.7%
+CNC-Only (No RL)                : R= -5.89+-0.32 | T2M=20.57+-0.79% | P99=18.60 | T3= 3.12 | EQ=0.38 | EEE=89.0% | TSN=98.8%
+GCL-PPO (250 ep)                : R=-12.22+-1.09 | T2M=15.78+-1.67% | P99=18.49 | T3=25.40 | EQ=0.29 | EEE=71.4% | TSN=98.8%
+DQN (Flat 70)                   : R=-10.47+-0.87 | T2M=24.71+-2.06% | P99=18.09 | T3= 3.12 | EQ=0.06 | EEE=75.0% | TSN=82.9%
+DDQN (Flat 70)                  : R=-12.51+-2.67 | T2M=28.44+-3.96% | P99=18.85 | T3= 3.12 | EQ=0.13 | EEE=65.2% | TSN=82.4%
+GCL-D3QN (w/o Global Context)   : R= -3.58+-0.28 | T2M=11.96+-0.77% | P99=17.74 | T3= 3.12 | EQ=0.10 | EEE=88.6% | TSN=98.7%
+GCL-D3QN (w/o Coop Reward)      : R= -3.36+-0.77 | T2M=11.59+-1.86% | P99=17.59 | T3= 3.12 | EQ=0.10 | EEE=88.0% | TSN=98.7%
+GCL-D3QN (w/o Shielded Mask)    : R= -4.21+-0.74 | T2M=12.55+-1.00% | P99=17.83 | T3= 3.12 | EQ=0.11 | EEE=83.6% | TSN=98.7%
+GCL-D3QN (Proposed, Full)       : R= -3.94+-0.28 | T2M=12.10+-1.12% | P99=17.75 | T3= 3.12 | EQ=0.10 | EEE=84.5% | TSN=98.7%
+
+=== 2. 5-SEED ABLATION (congested_edge) ===
+CNC-Only (No RL)                : R=-23.09+-0.54 | T2M=61.10+-1.09% | P99=23.24 | EQ=3.12
+GCL-D3QN (Proposed, Full)       : R=-18.93+-2.40 | T2M=47.98+-4.63% | P99=23.48 | EQ=2.03
+GCL-D3QN (w/o Coop Reward)      : R=-22.68+-6.00 | T2M=52.81+-7.54% | P99=25.42 | EQ=2.70
+GCL-D3QN (w/o Global Context)   : R=-19.20+-2.06 | T2M=47.77+-4.40% | P99=23.20 | EQ=1.94
+GCL-D3QN (w/o Shielded Mask)    : R=-18.01+-1.41 | T2M=45.98+-3.25% | P99=22.62 | EQ=1.82
+
+=== 3. 5-SEED FIXED LAMBDA_Q SWEEP ===
+lQ=0.00: R= -5.89+-0.32 | T2M=20.57% | P99=18.60 | IPDV=1.83 | EQ=0.38 | Inf=2.47+-0.06ms
+lQ=0.20: R= -3.61+-0.48 | T2M=12.48% | P99=17.84 | IPDV=1.97 | EQ=0.14 | Inf=4.61+-0.11ms
+lQ=0.40: R= -3.78+-0.33 | T2M=11.98% | P99=17.71 | IPDV=2.06 | EQ=0.12 | Inf=4.58+-0.05ms
+lQ=0.60: R= -3.86+-0.30 | T2M=12.02% | P99=17.71 | IPDV=2.10 | EQ=0.11 | Inf=4.56+-0.05ms
+lQ=0.80: R= -3.90+-0.30 | T2M=12.05% | P99=17.73 | IPDV=2.11 | EQ=0.10 | Inf=4.59+-0.07ms
+lQ=1.00: R= -3.94+-0.28 | T2M=12.10% | P99=17.75 | IPDV=2.12 | EQ=0.10 | Inf=1.51+-0.02ms
+
+=== 4. 5-SEED THETA_CTRL SWEEP ===
+th=0.65: T1M= 0.00% | T2M=14.48% | AllM= 7.72% | P99=18.05 | R= -4.57
+th=0.75: T1M= 0.00% | T2M=13.38% | AllM= 7.14% | P99=17.91 | R= -4.27
+th=0.80: T1M= 0.00% | T2M=12.78% | AllM= 6.81% | P99=17.87 | R= -4.11
+th=0.85: T1M= 0.00% | T2M=12.10% | AllM= 6.45% | P99=17.75 | R= -3.94
+th=0.95: T1M= 0.00% | T2M=10.71% | AllM= 5.71% | P99=17.51 | R= -3.56
+th=1.05: T1M= 5.34% | T2M= 9.81% | AllM= 6.30% | P99=17.34 | R= -4.11
+th=1.15: T1M=13.41% | T2M= 9.62% | AllM= 7.81% | P99=17.26 | R= -5.44
+
+=== 5. 5-SEED ROBUSTNESS ===
+-- payload_noise --
+  val=  0 CNC-Only (No RL)    : R= -5.89+-0.32 | T1M=0.00% | T2M=20.57% | TSN=98.8%
+  val=  0 GCL-D3QN (Proposed) : R= -3.94+-0.28 | T1M=0.00% | T2M=12.10% | TSN=98.7%
+  val=  0 GCL-PPO (SOTA PG)   : R=-12.22+-1.09 | T1M=0.00% | T2M=15.78% | TSN=98.8%
+  val= 10 CNC-Only (No RL)    : R= -6.69+-0.33 | T1M=0.00% | T2M=22.11% | TSN=97.7%
+  val= 10 GCL-D3QN (Proposed) : R= -4.19+-0.26 | T1M=0.00% | T2M=12.25% | TSN=97.6%
+  val= 10 GCL-PPO (SOTA PG)   : R=-12.53+-1.07 | T1M=0.00% | T2M=15.85% | TSN=97.7%
+  val= 20 CNC-Only (No RL)    : R= -7.65+-0.21 | T1M=0.49% | T2M=23.27% | TSN=96.6%
+  val= 20 GCL-D3QN (Proposed) : R= -4.47+-0.27 | T1M=0.49% | T2M=12.18% | TSN=96.8%
+  val= 20 GCL-PPO (SOTA PG)   : R=-12.87+-1.08 | T1M=0.49% | T2M=15.87% | TSN=96.6%
+-- clock_sync --
+  val=  0 CNC-Only (No RL)    : R= -5.89+-0.32 | T1M=0.00% | T2M=20.57% | TSN=98.8%
+  val=  0 GCL-D3QN (Proposed) : R= -3.94+-0.28 | T1M=0.00% | T2M=12.10% | TSN=98.7%
+  val=  0 GCL-PPO (SOTA PG)   : R=-12.22+-1.09 | T1M=0.00% | T2M=15.78% | TSN=98.8%
+  val= 20 CNC-Only (No RL)    : R= -6.09+-0.29 | T1M=0.00% | T2M=20.85% | TSN=98.6%
+  val= 20 GCL-D3QN (Proposed) : R= -4.10+-0.27 | T1M=0.00% | T2M=12.27% | TSN=98.4%
+  val= 20 GCL-PPO (SOTA PG)   : R=-12.46+-1.07 | T1M=0.00% | T2M=15.96% | TSN=98.4%
+  val= 50 CNC-Only (No RL)    : R= -6.36+-0.36 | T1M=0.00% | T2M=21.13% | TSN=98.3%
+  val= 50 GCL-D3QN (Proposed) : R= -4.39+-0.28 | T1M=0.00% | T2M=12.60% | TSN=98.1%
+  val= 50 GCL-PPO (SOTA PG)   : R=-12.83+-1.05 | T1M=0.00% | T2M=16.29% | TSN=97.9%
+  val=100 CNC-Only (No RL)    : R= -6.90+-0.39 | T1M=0.00% | T2M=21.69% | TSN=97.6%
+  val=100 GCL-D3QN (Proposed) : R= -4.87+-0.30 | T1M=0.00% | T2M=13.14% | TSN=97.4%
+  val=100 GCL-PPO (SOTA PG)   : R=-13.41+-1.04 | T1M=0.00% | T2M=16.81% | TSN=97.1%
+-- gcl_reconfig --
+  val= 10 CNC-Only (No RL)    : R= -5.89+-0.32 | T1M=0.00% | T2M=20.57% | TSN=98.8%
+  val= 10 GCL-D3QN (Proposed) : R= -3.94+-0.28 | T1M=0.00% | T2M=12.10% | TSN=98.7%
+  val= 10 GCL-PPO (SOTA PG)   : R=-12.22+-1.09 | T1M=0.00% | T2M=15.78% | TSN=98.8%
+  val= 20 CNC-Only (No RL)    : R=-12.22+-0.30 | T1M=0.00% | T2M=28.79% | TSN=88.7%
+  val= 20 GCL-D3QN (Proposed) : R=-12.59+-0.29 | T1M=0.00% | T2M=24.02% | TSN=87.5%
+  val= 20 GCL-PPO (SOTA PG)   : R=-22.85+-0.72 | T1M=0.00% | T2M=27.83% | TSN=86.8%
+  val= 50 CNC-Only (No RL)    : R=-14.99+-0.27 | T1M=0.00% | T2M=33.45% | TSN=82.5%
+  val= 50 GCL-D3QN (Proposed) : R=-15.98+-0.53 | T1M=0.00% | T2M=31.09% | TSN=81.0%
+  val= 50 GCL-PPO (SOTA PG)   : R=-26.86+-0.74 | T1M=0.00% | T2M=35.41% | TSN=79.6%
+  val=100 CNC-Only (No RL)    : R=-15.76+-0.39 | T1M=0.00% | T2M=34.59% | TSN=80.6%
+  val=100 GCL-D3QN (Proposed) : R=-17.07+-0.54 | T1M=0.00% | T2M=33.08% | TSN=78.8%
+  val=100 GCL-PPO (SOTA PG)   : R=-28.14+-0.81 | T1M=0.00% | T2M=37.46% | TSN=77.1%
+-- theta_ctrl=0.80 @ ±20% payload noise --
+  GCL-PPO (SOTA PG)   : R=-13.02 | T1M=0.00% | T2M=16.69% | TSN=96.7%
+  CNC-Only (No RL)    : R= -7.82 | T1M=0.00% | T2M=24.14% | TSN=96.6%
+  GCL-D3QN (Proposed) : R= -4.57 | T1M=0.00% | T2M=12.82% | TSN=96.9%
+
+=== 6. GREEDY EVAL CHECKPOINTS (default, 5-seed) ===
+  ep=  1: -90.39 +- 16.85
+  ep= 25:  -8.97 +- 9.91
+  ep= 50:  -4.12 +- 0.57
+  ep= 75:  -4.16 +- 0.64
+  ep=100:  -4.09 +- 0.57
+  ep=125:  -4.08 +- 0.56
+  ep=150:  -4.05 +- 0.49
+  ep=175:  -4.03 +- 0.51
+  ep=200:  -4.06 +- 0.55
+  ep=225:  -4.11 +- 0.58
+  ep=250:  -4.05 +- 0.54
+
+=== 7. EXTENDED 1000-EP TUNED PPO ===
+  default        : R=-10.63+-0.67 | T2M=14.43+-1.44% | P99=18.18 | T3=24.99 | EQ=0.20
+  congested_edge : R=-47.92+-15.27 | T2M=75.17+-14.82% | P99=28.28 | T3=35.02 | EQ=5.46

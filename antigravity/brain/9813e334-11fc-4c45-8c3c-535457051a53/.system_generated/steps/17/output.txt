@@ -1,0 +1,33 @@
+The search for ""TSN" "joint" "scheduling" "offloading" "IIoT" OR "industrial"" returned the following summary:
+Research intersecting **Time-Sensitive Networking (TSN)**, **joint scheduling**, **task offloading**, and the **Industrial Internet of Things (IIoT)** typically focuses on solving critical bottlenecks in industrial edge/fog computing[1][2]. 
+
+The primary challenge in modern smart factories and Industry 4.0 environments is how to manage computation-intensive and latency-critical tasks simultaneously. Devices at the edge (such as sensors, actuators, and controllers) often have limited local processing power and must offload tasks to edge or cloud servers[2][3]. However, transferring these tasks creates heavy communication traffic that can cause network congestion and violate strict deterministic deadlines unless communication and computation resources are optimized *jointly*[4][3].
+
+Key aspects and recent research trends in this domain include:
+
+### 1. The Core Problem: Joint Optimization
+* **Communication-Computation Coupling:** Task offloading decisions (where and when to process a task) directly dictate the data packet generation patterns. Conversely, network transmission schedules (such as TSN's Time-Aware Shaper/TAS configuration) dictate whether an offloaded task can meet its strict end-to-end deadline[5]. 
+* **Mixed-Criticality Traffic:** Industrial networks must handle both hard real-time traffic (e.g., control loops, safety messages) and best-effort traffic[1]. Joint scheduling frameworks aim to provide deterministic guarantees for time-sensitive streams while efficiently utilizing residual bandwidth for non-critical tasks[6].
+
+### 2. Methodologies and Techniques
+* **Deterministic Network Integration:** TSN protocols (like IEEE 802.1Qbv for time-aware shaping) are leveraged to eliminate jitter and bound latencies[5]. Because routing and scheduling are left open by standard TSN specifications[7], researchers develop custom **joint routing and scheduling algorithms** or queue-mapping mechanisms to align computation offloading with network gates[4].
+* **Control Architectures (Cloud-Edge-End):** Frameworks often structure the problem across three tiers (End devices, Edge/Fog nodes, and Cloud)[8][3]. Optimization models map task queues and handle resource allocation dynamically.
+* **Advanced Mathematical & AI Models:** 
+  * **Model-Driven Approaches:** Formulating the problem as Mixed-Integer Linear Programming (MILP), constrained-restricted mixed linear programming, or multi-stage Markov Decision Processes (MDP) to minimize overall system cost, energy consumption, and delay[4][3][2].
+  * **Data-Driven / Reinforcement Learning:** Utilizing Deep Reinforcement Learning (DRL) and Graph Neural Networks (GNNs) (e.g., graph-guided value-decomposition Multi-Agent Reinforcement Learning) to adapt to dynamic task arrivals and complex industrial topologies where traditional model-driven algorithms become too computationally heavy[8][4].
+
+### 3. Typical Performance Goals
+* **Minimizing End-to-End Latency:** Ensuring that tight deadlines required by industrial closed-loop control systems are strictly met[3].
+* **Fairness and Scalability:** Ensuring equitable resource distribution among competing edge devices (fairness-aware offloading) while keeping execution times for the scheduling algorithms fast enough (e.g., sub-second level for thousands of flows) to handle large-scale factory setups[1][7].
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnJj93x4Qzj4Oe0EMZ41E_hNY9CmyLhLkZZ1lp9KXyhX11iHjam_MatFjUPtA3PqktHBIy-6zl85By2sTy00hbCve74OBDWcvyrmALaV2yAqOTQuKpFQ8wBevkZFNUtdQgR9XnJbg3OYPBGx32Lr1OLZ_UQDv076qDHOM4PzaEiLv6jyr5a2tZyEYQVkUQ2to2AYVRhOCYvlvHK3gOdIe4qTDVjbDPuWED587ZX9Y2cK-NPAc-h-DKnx-NyaiAVPhG5ofanEhfRtIHcGqJw5xTugmLHP-fYBy2PEvO7Qp7Slj7UQ==)
+[2] [tuwien.ac.at](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG20mkzos7O_iIMBdBIWPDe9JcIGVrL26Jd1D3pcDKkzOaCCq0HJY7558rvu4YOeUdLTmSFuBqDTicqCe4NqRBqHRq_7szkN77A4yC9qrTKzkp4JPLu9D9W_JE7g2CKAiMqGTY2SE4yoFQk_jbJ05ZRvetmtpL9Jo0NaPlYWK8CQv0aNeKuLGkmay0op4I=)
+[3] [diva-portal.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5SMh1CjS0ZR3F8I_YZl9jHlxL97GstemjOQJD_xVDp7TaLfw-ty1E7Y1DianaeEMP8ipUi60orhBwKOgmzULwvnzD5aVBZi-k2MR5PBdKX9ycjd-QdufX8THoosLI2x6IQMDwfAlAeQWWmfVIo0k_KeUO1A==)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnJj93x4Qzj4Oe0EMZ41E_hNY9CmyLhLkZZ1lp9KXyhX11iHjam_MatFjUPtA3PqktHBIy-6zl85By2sTy00hbCve74OBDWcvyrmALaV2yAqOTQuKpFQ8wBevkZFNUtdQgR9XnJbg3OYPBGx32Lr1OLZ_UQDv076qDHOM4PzaEiLv6jyr5a2tZyEYQVkUQ2to2AYVRhOCYvlvHK3gOdIe4qTDVjbDPuWED587ZX9Y2cK-NPAc-h-DKnx-NyaiAVPhG5ofanEhfRtIHcGqJw5xTugmLHP-fYBy2PEvO7Qp7Slj7UQ==)
+[5] [tum.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1i5olwuwC-LaY7E33xq-8hTIzFyCGnTJFSj454L3mS9pRsS4nk1Zi75_bPBfGecmMfDgEVl2xgiXdby1Q-z7lfTwo5Xah5873Y4s6tYfHCFWY69z9LzR5mYSOOUGDthCw6jqhK0JFtjmYODXj9rJH7sHgrc1Axv--qmlQPYNZgqKY4EU=)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs4_APK3f2LTttLPDK2W1JcL4koGvWU71xwqybIzvbT0_1kY2BOsF39xAq2Wqjw1SeEsQ1PRmeUQLi75qeFIdlbhMnroKTW00fm_gLvUuVxKtqoKrXkQ==)
+[7] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYINZCYVelXUoAPmaOi9qyH9jxq-wUgQtQ_YcQuN1xRhdMvGax_InSoe5sIKmNFkrSpcU4gQ22qC9nOKwgjQd23sTKAVAsEoIevQza3UsNukxyUl3UfSeXut_rqvy5fyE-1hlEbdzF0tGvWFJfCJHfkphGkp6VxMrzVdOk0-t99qXAgE0o7tLEfiiFLnEa1HNRXllNJAc1fCxATYWVMxXrvt60ocA1EW0Z2KaMHZoi9fKrZ-k9duQFxDViwnFnAzIiIbvpunz8iaHO7BHFQbg_fh0AKXl-crPCWKKmypySYNwdSVs=)
+[8] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVax089vW8Z8yylgvNzxXBOehObGWaML6ye9ifVLPl5Mn4QG7DP6WMlNJH9FjpG_G6cqTfztJR-zHIJYyuy1Aewj8jp8eYMewPBS-Aq8QLByWKNE7QH0TFhi6ylw40)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

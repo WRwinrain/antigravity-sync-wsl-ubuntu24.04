@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r-- 1 winrain winrain 5242 12월 15 07:33 test/data_collection/logs/test_camera_nopatch_20261215_163219.log

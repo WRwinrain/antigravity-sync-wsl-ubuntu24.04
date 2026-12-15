@@ -1,0 +1,51 @@
+The search for ""qwiic_i2c" "get_i2c_driver" "iBus" smbus2 linux raspberry pi" returned the following summary:
+The terms provided (`qwiic_i2c`, `get_i2c_driver`, `iBus`, `smbus2`, `linux`, `raspberry pi`) are core components of **SparkFun’s Qwiic Python library ecosystem** (`sparkfun-qwiic-i2c`) used to interface hardware sensors and boards over I2C on single-board computers like the Raspberry Pi[1][2].
+
+### How They Work Together
+
+1. **`qwiic_i2c` & `get_i2c_driver()`**
+   SparkFun's abstraction layer (`Qwiic_I2C_Py`) automatically detects the host platform (e.g., Raspberry Pi, Nvidia Jetson, Linux desktop) and loads the correct underlying driver[3][2]. The `get_i2c_driver()` function initializes and returns this platform-specific I2C object[3].
+
+2. **`iBus` Parameter**
+   When running on Linux/Raspberry Pi computers, you can explicitly target a specific hardware or software I2C bus index (such as `/dev/i2c-1` or an alternate bus) using the `iBus` keyword argument[4][2]:
+   ```python
+   import qwiic_i2c
+
+   # Get the default I2C bus driver
+   my_bus = qwiic_i2c.get_i2c_driver()
+
+   # Explicitly target I2C bus 1 on a Raspberry Pi
+   my_bus = qwiic_i2c.get_i2c_driver(iBus=1)
+
+   # Or target a different bus if configured (e.g., bus 3)
+   my_bus = qwiic_i2c.get_i2c_driver(iBus=3)
+```
+
+3. **`smbus2` & Linux**
+   Under the hood on standard Linux environments like Raspberry Pi OS, SparkFun's Linux driver implementation relies on Python packages like **`smbus2`** (or standard `smbus`) to talk directly to the Linux kernel's user-space `i2c-dev` driver (`/dev/i2c-*`)[4].
+
+---
+
+### Common Setup on Raspberry Pi
+
+If you are setting up a SparkFun Qwiic device on a Raspberry Pi using these tools, the typical workflow involves:
+
+1. **Enable I2C on the Raspberry Pi:**
+   Run `sudo raspi-config`, navigate to *Interface Options*, and enable **I2C**.
+
+2. **Install the Dependencies:**
+   Install the SparkFun Qwiic I2C library (which pulls in `smbus2` automatically or depends on it for Linux implementations)[5][2]:
+   ```bash
+   python3 -m venv ~/qwiic_env
+   source ~/qwiic_env/bin/activate
+   pip install sparkfun-qwiic-i2c
+   ```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx_jea5XhPkOAS0R6psZTSmloZqMHZGTdli6zr_-6X_RQoQve2O4iNr833AcllQF0h0ZnqkNoVaRTMcES5N1oPwMKIVKtMUvD8mS_mg0zDir_i4iO--nCbCmmGnEUifMITSH0u4D__hFrjNf04Dk1LhwEtRlk6nNkJ_mw4_aIZZQ==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzEXUsDRVGFw38stBo14iByEzmWDWkxLAzItCdyaeZdOd6RmhvZTkBg0SOxTBLmfS4HtLY0AOsWemptMHLenBO2KJiEEVDrGtm27LHhDf8qXWdwMqK_-SJP7l7KD4=)
+[3] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbpMBMutwVlhNquQYH0ZngIuxMuATb6H6dfNuJv5fVbIkRI6cVZ_GRh9xLPWH_k4BcdvoOoy8TyHcVngBiqYRMGcNgVWIqsZg_S403HLYbj6-s45ahH9cwpDYzci8cbj60rGc3acnMxEPDIwRjl5U5vMrtDTf9mUCb5g==)
+[4] [industrialmonitordirect.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh15VVYzovhk6rJjtxsKfQZQmPEWIsvAvPSF7BojJbWdceEeo1LEcWAlyKa-nK7dbjgFRZphyT8qsVEchQntvFgre6ZV_usz661xiK2H2h5f_P4DiM2Q3vZ69q1vGM9YQCUWm_XwQKBvYfgaLE92LfGxy_3LDOEtWApy-xBhgHn0aFwbDQPjXMQHF3oARuFi7oQLU3e5Xzq21atJCOWJOkIYUxw3kdEaU=)
+[5] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhTO_bjfw58XYxCkJTdstpTxau2LnfQ5X3ah-RL_mYWjlwA0cguPjxjpFxbZW3uRFIfFkFS9LuEL3YxiORz608q2j1PsiapmzF88wBsMFOIHTKc_1RX9cxQ5N-7NHGH9h5y6c26F3zYSrzX3iB7YWVL-0_SR1sXzJWKzOPGLg3sNKtmhJ7l0FcdfDeCw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

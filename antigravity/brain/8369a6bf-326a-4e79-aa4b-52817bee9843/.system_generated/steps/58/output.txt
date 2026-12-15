@@ -1,0 +1,61 @@
+Command exited with code 0.
+
+Command output:
+=== TABLE 6 (5-seed means across 5 scenarios) ===
+-- default --
+  Local-Only            : R=-120.07, T1M= 44.6, T2M=99.77, T2Lat=34.97, T2P99=55.85, IPDV=9.98, EdgeQ= 0.00, E=0.3880, TSN=100.0, Inf=0.00
+  Decoupled (Best-Effort): R=-318.78, T1M=100.0, T2M=86.20, T2Lat=22.94, T2P99=30.66, IPDV=1.62, EdgeQ=11.47, E=0.1821, TSN= 26.7, Inf=0.01
+  Greedy-Slot (Heuristic): R= -24.07, T1M= 44.6, T2M=26.27, T2Lat=12.32, T2P99=19.32, IPDV=3.02, EdgeQ= 0.11, E=0.1327, TSN= 81.3, Inf=0.04
+  Vanilla D3QN          : R=  -8.47, T1M=  0.0, T2M=20.17, T2Lat=12.24, T2P99=17.41, IPDV=1.82, EdgeQ= 0.08, E=0.0926, TSN= 84.7, Inf=0.91
+  GCL-PPO (SOTA PG)     : R= -11.59, T1M=  0.0, T2M=15.19, T2Lat=11.55, T2P99=18.35, IPDV=2.14, EdgeQ= 0.25, E=0.0718, TSN= 98.8, Inf=2.36
+  CNC-Only (No RL)      : R=  -5.89, T1M=  0.0, T2M=20.57, T2Lat=12.51, T2P99=18.60, IPDV=1.83, EdgeQ= 0.38, E=0.0722, TSN= 98.8, Inf=3.04
+  GCL-D3QN (Proposed)   : R=  -3.94, T1M=  0.0, T2M=12.10, T2Lat=11.22, T2P99=17.75, IPDV=2.12, EdgeQ= 0.10, E=0.0818, TSN= 98.7, Inf=1.96
+-- heavy_vision --
+  Local-Only            : R=-152.42, T1M= 43.5, T2M=99.76, T2Lat=34.99, T2P99=55.92, IPDV=9.97, EdgeQ= 0.00, E=0.6249, TSN=100.0, Inf=0.00
+  Decoupled (Best-Effort): R=-335.61, T1M=100.0, T2M=96.54, T2Lat=27.89, T2P99=35.29, IPDV=2.32, EdgeQ=13.65, E=0.2354, TSN= 11.6, Inf=0.02
+  Greedy-Slot (Heuristic): R= -53.06, T1M= 43.5, T2M=59.15, T2Lat=16.88, T2P99=30.75, IPDV=3.16, EdgeQ= 3.28, E=0.2079, TSN= 71.0, Inf=0.06
+  Vanilla D3QN          : R= -22.77, T1M=  0.0, T2M=34.26, T2Lat=13.60, T2P99=20.65, IPDV=2.03, EdgeQ= 0.48, E=0.1581, TSN= 70.0, Inf=0.86
+  GCL-PPO (SOTA PG)     : R= -38.29, T1M=  0.0, T2M=49.58, T2Lat=15.72, T2P99=26.43, IPDV=2.49, EdgeQ= 3.02, E=0.1413, TSN= 87.6, Inf=2.72
+  CNC-Only (No RL)      : R= -21.47, T1M=  0.0, T2M=38.48, T2Lat=14.16, T2P99=20.69, IPDV=1.99, EdgeQ= 1.41, E=0.1326, TSN= 89.9, Inf=4.30
+  GCL-D3QN (Proposed)   : R= -14.85, T1M=  0.0, T2M=23.47, T2Lat=12.65, T2P99=19.48, IPDV=2.30, EdgeQ= 0.55, E=0.1456, TSN= 91.9, Inf=2.40
+-- strict_deadline --
+  Local-Only            : R=-114.26, T1M= 43.7, T2M=100.00, T2Lat=35.11, T2P99=56.02, IPDV=10.03, EdgeQ= 0.00, E=0.3214, TSN=100.0, Inf=0.00
+  Decoupled (Best-Effort): R=-192.38, T1M=100.0, T2M= 8.80, T2Lat= 8.99, T2P99=13.06, IPDV=1.32, EdgeQ= 0.15, E=0.1812, TSN= 39.9, Inf=0.01
+  Greedy-Slot (Heuristic): R= -27.21, T1M= 43.7, T2M=28.84, T2Lat=10.56, T2P99=16.89, IPDV=2.92, EdgeQ= 0.00, E=0.1341, TSN= 78.4, Inf=0.04
+  Vanilla D3QN          : R= -13.63, T1M=  0.0, T2M=54.14, T2Lat=12.93, T2P99=18.77, IPDV=2.08, EdgeQ= 0.00, E=0.0730, TSN= 90.3, Inf=0.81
+  GCL-PPO (SOTA PG)     : R=  -9.15, T1M=  0.0, T2M=30.59, T2Lat=11.08, T2P99=16.55, IPDV=2.06, EdgeQ= 0.05, E=0.0508, TSN= 99.6, Inf=2.05
+  CNC-Only (No RL)      : R=  -3.11, T1M=  0.0, T2M=28.92, T2Lat=11.21, T2P99=16.04, IPDV=1.63, EdgeQ= 0.00, E=0.0569, TSN= 99.6, Inf=2.36
+  GCL-D3QN (Proposed)   : R=  -2.34, T1M=  0.0, T2M=22.88, T2Lat=10.53, T2P99=15.86, IPDV=2.01, EdgeQ= 0.00, E=0.0641, TSN= 99.4, Inf=1.70
+-- congested_edge --
+  Local-Only            : R=-120.07, T1M= 44.6, T2M=99.77, T2Lat=34.97, T2P99=55.85, IPDV=9.98, EdgeQ= 0.00, E=0.3880, TSN=100.0, Inf=0.00
+  Decoupled (Best-Effort): R=-412.09, T1M=100.0, T2M=97.75, T2Lat=28.84, T2P99=35.39, IPDV=2.35, EdgeQ=14.07, E=0.1821, TSN= 26.5, Inf=0.01
+  Greedy-Slot (Heuristic): R= -72.89, T1M= 44.6, T2M=91.15, T2Lat=25.59, T2P99=36.54, IPDV=3.26, EdgeQ=11.02, E=0.1223, TSN= 80.9, Inf=0.04
+  Vanilla D3QN          : R= -25.14, T1M=  0.0, T2M=57.22, T2Lat=15.92, T2P99=23.70, IPDV=2.28, EdgeQ= 1.12, E=0.1144, TSN= 86.4, Inf=0.88
+  GCL-PPO (SOTA PG)     : R= -57.24, T1M=  0.0, T2M=78.56, T2Lat=21.34, T2P99=31.03, IPDV=3.49, EdgeQ= 6.95, E=0.1090, TSN= 98.6, Inf=2.34
+  CNC-Only (No RL)      : R= -23.09, T1M=  0.0, T2M=61.10, T2Lat=16.16, T2P99=23.24, IPDV=1.90, EdgeQ= 3.12, E=0.0954, TSN= 98.9, Inf=3.15
+  GCL-D3QN (Proposed)   : R= -18.93, T1M=  0.0, T2M=47.98, T2Lat=14.88, T2P99=23.48, IPDV=2.35, EdgeQ= 2.03, E=0.1028, TSN= 98.8, Inf=1.82
+-- large_scale --
+  Local-Only            : R=-114.10, T1M= 44.0, T2M=99.81, T2Lat=35.23, T2P99=56.05, IPDV=10.10, EdgeQ= 0.00, E=0.7480, TSN=100.0, Inf=0.00
+  Decoupled (Best-Effort): R=-353.18, T1M=100.0, T2M=93.50, T2Lat=26.07, T2P99=34.22, IPDV=2.22, EdgeQ=12.71, E=0.3672, TSN= 12.8, Inf=0.02
+  Greedy-Slot (Heuristic): R= -27.21, T1M= 44.0, T2M=31.78, T2Lat=13.02, T2P99=20.10, IPDV=3.09, EdgeQ= 0.24, E=0.2775, TSN= 68.2, Inf=0.07
+  Vanilla D3QN          : R= -16.04, T1M=  0.0, T2M=38.64, T2Lat=14.03, T2P99=20.32, IPDV=2.03, EdgeQ= 0.09, E=0.1901, TSN= 73.6, Inf=0.85
+  GCL-PPO (SOTA PG)     : R= -25.19, T1M=  0.0, T2M=38.57, T2Lat=13.99, T2P99=21.82, IPDV=2.33, EdgeQ= 1.22, E=0.1454, TSN= 71.0, Inf=3.39
+  CNC-Only (No RL)      : R= -10.67, T1M=  0.0, T2M=28.90, T2Lat=13.36, T2P99=19.09, IPDV=1.99, EdgeQ= 0.40, E=0.1621, TSN= 86.5, Inf=6.04
+  GCL-D3QN (Proposed)   : R=  -8.58, T1M=  0.0, T2M=21.00, T2Lat=12.38, T2P99=18.49, IPDV=2.33, EdgeQ= 0.15, E=0.1624, TSN= 88.2, Inf=2.60
+
+=== TABLE 7 (stat tests) ===
+default         vs CNC-Only (No RL)  : dR= +1.95 (d=+2.10, pt=4.8e-56, pw=1.8e-25) | dT2M= -8.47 (d=-3.06, pt=6.3e-77) | dP99=-0.88 (pw=7.9e-24) | dEQ=-0.28 | dE=+0.0096 (pt=1.4e-26)
+default         vs GCL-PPO (SOTA PG) : dR= +7.66 (d=+5.01, pt=9.6e-107, pw=1.7e-25) | dT2M= -3.09 (d=-1.40, pt=2.3e-36) | dP99=-0.47 (pw=3.0e-25) | dEQ=-0.15 | dE=+0.0100 (pt=3.2e-21)
+default         vs Vanilla D3QN      : dR= +4.54 (d=+2.62, pt=8.3e-68, pw=1.9e-25) | dT2M= -8.07 (d=-1.71, pt=2.2e-45) | dP99=+0.28 (pw=2.8e-03) | dEQ=+0.03 | dE=-0.0107 (pt=8.7e-39)
+heavy_vision    vs CNC-Only (No RL)  : dR= +6.62 (d=+3.19, pt=1.7e-79, pw=1.9e-25) | dT2M=-15.01 (d=-4.22, pt=3.9e-96) | dP99=-1.10 (pw=5.8e-23) | dEQ=-0.86 | dE=+0.0129 (pt=7.9e-48)
+heavy_vision    vs GCL-PPO (SOTA PG) : dR=+23.44 (d=+1.53, pt=2.4e-40, pw=1.9e-25) | dT2M=-26.11 (d=-1.82, pt=1.4e-48) | dP99=-5.36 (pw=1.9e-25) | dEQ=-2.47 | dE=+0.0043 (pt=2.5e-02)
+heavy_vision    vs Vanilla D3QN      : dR= +7.92 (d=+3.49, pt=1.3e-84, pw=1.9e-25) | dT2M=-10.79 (d=-2.24, pt=2.7e-59) | dP99=-1.14 (pw=5.8e-18) | dEQ=+0.07 | dE=-0.0125 (pt=1.3e-26)
+strict_deadline vs CNC-Only (No RL)  : dR= +0.76 (d=+1.17, pt=3.0e-29, pw=2.3e-22) | dT2M= -6.03 (d=-2.35, pt=5.3e-62) | dP99=-0.22 (pw=2.2e-07) | dEQ=-0.00 | dE=+0.0072 (pt=5.3e-50)
+strict_deadline vs GCL-PPO (SOTA PG) : dR= +6.81 (d=+1.60, pt=3.0e-42, pw=1.9e-25) | dT2M= -7.71 (d=-0.57, pt=2.8e-10) | dP99=-0.68 (pw=5.5e-13) | dEQ=-0.05 | dE=+0.0134 (pt=1.0e-27)
+strict_deadline vs Vanilla D3QN      : dR=+11.29 (d=+3.44, pt=1.1e-83, pw=1.9e-25) | dT2M=-31.26 (d=-3.22, pt=4.9e-80) | dP99=-2.83 (pw=2.7e-25) | dEQ=+0.00 | dE=-0.0088 (pt=1.6e-49)
+congested_edge  vs CNC-Only (No RL)  : dR= +4.16 (d=+1.57, pt=7.7e-42, pw=2.1e-23) | dT2M=-13.12 (d=-2.40, pt=5.3e-63) | dP99=-0.16 (pw=4.0e-03) | dEQ=-1.08 | dE=+0.0074 (pt=1.9e-35)
+congested_edge  vs GCL-PPO (SOTA PG) : dR=+38.30 (d=+1.89, pt=1.9e-50, pw=1.9e-25) | dT2M=-30.58 (d=-1.40, pt=2.4e-36) | dP99=-8.04 (pw=4.7e-25) | dEQ=-4.92 | dE=-0.0061 (pt=6.8e-02)
+congested_edge  vs Vanilla D3QN      : dR= +6.20 (d=+1.92, pt=4.9e-51, pw=1.2e-24) | dT2M= -9.24 (d=-1.37, pt=1.4e-35) | dP99=-0.65 (pw=1.9e-06) | dEQ=+0.92 | dE=-0.0116 (pt=3.8e-47)
+large_scale     vs CNC-Only (No RL)  : dR= +2.09 (d=+1.98, pt=4.8e-53, pw=1.9e-25) | dT2M= -7.90 (d=-2.89, pt=1.0e-73) | dP99=-0.58 (pw=2.5e-22) | dEQ=-0.25 | dE=+0.0003 (pt=7.8e-01)
+large_scale     vs GCL-PPO (SOTA PG) : dR=+16.61 (d=+2.23, pt=5.5e-59, pw=1.9e-25) | dT2M=-17.57 (d=-1.17, pt=3.2e-29) | dP99=-2.11 (pw=1.9e-25) | dEQ=-1.07 | dE=+0.0170 (pt=2.7e-09)
+large_scale     vs Vanilla D3QN      : dR= +7.46 (d=+2.57, pt=7.6e-67, pw=1.9e-25) | dT2M=-17.64 (d=-2.55, pt=2.0e-66) | dP99=-1.77 (pw=2.9e-23) | dEQ=+0.06 | dE=-0.0277 (pt=2.1e-43)

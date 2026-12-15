@@ -1,0 +1,47 @@
+The search for "list arXiv papers on Time-Sensitive Networking 802.1Qbv GCL scheduling with deep reinforcement learning or computation offloading titles authors year arXiv ID" returned the following summary:
+Here are relevant arXiv papers addressing **Time-Sensitive Networking (TSN) IEEE 802.1Qbv / Gate Control List (GCL) scheduling** combined with **Deep Reinforcement Learning (DRL)** or **edge computing/computation offloading**:
+
+1. **AI-based Dynamic Schedule Calculation in Time Sensitive Networks using GCN-TD3**[1][2]
+   * **Authors:** Syed Tasnimul Islam and Anas Bin Muslim[2]
+   * **Year:** 2024
+   * **arXiv ID:** [arXiv:2405.05019](https://arxiv.org/abs/2405.05019)[2]
+   * **Focus:** Combines Graph Convolutional Networks (GCN) with Twin Delayed Deep Deterministic Policy Gradient (TD3) to dynamically compute and update schedules (and manage the resulting GCL lengths) for time-triggered flows in TSN[1][2].
+
+2. **Multi-Agent Reinforcement Learning for Online Traffic Scheduling in Time-Sensitive Application**[3][4]
+   * **Authors:** Marcos Carvalho, Fatih Temiz, Shavbo Salehi, Melike Erol-Kantarci, and Daniel F. Macedo[5]
+   * **Year:** 2026
+   * **arXiv ID:** [arXiv:2608.05346](https://arxiv.org/abs/2608.05346)[4]
+   * **Focus:** Proposes a multi-agent reinforcement learning framework using HAPPO to handle queue-level online traffic scheduling for TSN integrated with Mobile Edge Computing (MEC) supporting latency-sensitive workloads like Extended Reality (XR)[3].
+
+3. **Deadline-Aware Multi-Agent Reinforcement Learning for TSN-Based Vehicular Edge Networks**[6]
+   * **Authors:** Bernardo A. C. Pereira, Marcos Carvalho, Fatih Temiz, Shavbo Salehi, Melike Erol-Kantarci, Andreas Gavrielides, Johann M. Marquez-Barja, and Daniel F. Macedo[7]
+   * **Year:** 2026
+   * **arXiv ID:** [arXiv:2610.09870](https://arxiv.org/abs/2610.09870)[6]
+   * **Focus:** Investigates queue-level scheduling in TSN-enabled Vehicular Edge Computing (VEC) environments—focusing on task/computation execution deadlines and network resource allocation—using Multi-Agent Proximal Policy Optimization (MAPPO)[6].
+
+4. **Multi-Agent Transformer for Queue-Level XR Traffic Scheduling in TSN Networks**[8][9]
+   * **Authors:** (Noted in related MEC/TSN literature mapping multi-agent attention mechanisms across co-located traffic queues)[9]
+   * **Year:** 2026
+   * **arXiv ID:** [arXiv:2608.05346 / associated tracking datasets] *(Note: shares context with multi-agent edge offloading/scheduling spaces)*[9]
+   * **Focus:** Applies a multi-agent transformer architecture to capture inter-queue dependencies for heterogeneous XR traffic workloads over TSN-integrated edge systems[9]. 
+
+5. **Learning-Based Traffic Classification for Mixed-Critical Flows in Time-Sensitive Networking**[10]
+   * **Authors:** Rubi Debnath, Luxi Zhao, and Sebastian Steinhorst[11]
+   * **Year:** 2025
+   * **arXiv ID:** [arXiv:2503.07893](https://arxiv.org/abs/2503.07893)[10]
+   * **Focus:** Uses a Proximal Policy Optimization (PPO)-based deep reinforcement learning approach named "TTASelector" to solve the NP-hard Traffic-Type Assignment (TTA) problem, mapping mixed-critical flows to appropriate TSN schedulers/shapers[10].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx7ofb5tA4TUYY5i9HtiF8hjUxJqXvJaMjXmx2m5v2gAN52oNGCGVYH_EJ3_azk8Y1OpDlzdSAD4y_H8KbJy-ZxTfM9N8i56j2unitvm0CaHdFPKbDX5cF0A==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8U5skVXoVl4MsI2fRWJi8q_vGXKbloh1NrUy4iCDUeUlH1JKkIE0_fY81MFFKAdkys-takGlw5DrwsGeUJ9pAGBQu2JAA8Tvl596Lazeb6xZy2h4negI)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKpDU_pYc095EBDlq-eqdQT7fuEKZpKdyUGvaEhXnnY_--b5ibmWdZb_PgIF7w1c9-HU15NyJgykcF0MOvv9DO4ZzMLjNFLTN_yAMj9qLvSktO7c52Z-U=)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-FJKiY-F3_KFLUW5WL7IwIiW40QJPodewZFfhS-mYJEO1sqIEXbb29pcOkir-WPdUp9XU7PLLDynzDl6vgpqqZYh_YpiR7Bq-6lcA5_-NlSzB1_Fj3A==)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAnCgS_OBzA3Prv7OkMwT4M-PxFaA0uXU5eigw6cyhYIZlA-HJw6ab_CVZs2FHRxCHrzW4i3PJGu5eIQyXYaVRIlHjtRy88Tx_mysuaePF1Kn_vJHnKg==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHov2OSpUm2P2aKFjIRRcbNPrFMpKq0IjkYRNUu5OEe2x8gZX1_9jhNDwusWoqh97L_sS-Bq3VKLt8MyRpjUWl0RCLtlRNATo8MhPF9uri6DlVDWhyrfg==)
+[7] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ0Sck_NdAexz0Lsi4rIfvCkYHGenjbKASq9w0bj1a3CEUZM3avPeap-Yh9sPgVY05CvTct5Oub452lOASY_GChpceywXF0GW9xCNpfe4lsuxMN8nPkhbe)
+[8] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMlFi6oJqSq8ivfBFKa8pGQAj5vpPj4mN8TVNsHAVYGBXd5QPctQSiah_ePtuBaBvf7wEV-v23rCOm1bpoZFOuVPKR9Zz0RrEnlTMwiXELGZcqTdhp-5Y=)
+[9] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7vhBKharFJnStLfhLxTuG1UmTb9vTBcFkqyKAuElNpRE0jQchWagTFt117KcE65P_1fqniuJBdlT_PyS1Gf7p_7OVHQu6np_08ZRkFYCa7gMLnEp5TQ==)
+[10] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF76Nmlx13Ks6Ybhdlf-cdpXjfoPJwg8HJhBGwcaV_-1UNorwvgxaYyVvi7z7leyOE3I3SBrfLr8eSlhm89vrB1KdVzTWABZRwzHEYsJcT65Q58FEB1hA==)
+[11] [scilit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqNeAvLZqs-tUqsZN4qF-c5FVEvXy4v-6HMCic2kjovtoqWHUJDwT9Fw4LLT0n3GUbBJoMpMdEKOPxgKBO6_ERHe7LeY9kT_uLCSa6lEy83NE3OXMzYq2KrSSZI7Q=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

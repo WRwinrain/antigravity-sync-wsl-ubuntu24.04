@@ -1,0 +1,90 @@
+The search for "OpenCV COLOR_BAYER_BG2BGR vs COLOR_BAYER_RG2BGR GenICam BayerRG8 harvesters" returned the following summary:
+When working with GenICam-compliant cameras (such as via the Python **Harvesters** library)[1] and processing raw images using **OpenCV**, matching the camera's GenICam pixel format (e.g., `BayerRG8`) to the correct OpenCV conversion flag (`COLOR_BAYER_...`) is critical[2]. If they do not match, your output image will feature heavy color distortion, inverted skin tones, or a strange crosshatch/grid artifact[3].
+
+---
+
+### 1. Understanding the Terms
+
+* **GenICam `BayerRG8`**: 
+  This is a standardized pixel format string defined by the GenICam/EMVA standard. It describes the top-left starting pixel of the 2×2 Bayer color filter array (CFA) on the physical sensor. 
+  * **RG** indicates that the **R**ed and **G**reen pixels alternate on the **first (top) row**.
+  * The second row will naturally start with Green and Blue (GB), meaning the full 2x2 pattern layout is **RGGB**.
+  * The `8` specifies that each pixel is represented by 8 bits (1 byte).
+
+* **OpenCV `COLOR_BAYER_...`**:
+  OpenCV’s `cv2.cvtColor()` function uses specific enumeration flags to perform demosaicing (converting a single-channel Bayer mosaic into a 3-channel color image)[4][5]. 
+  * The naming convention explicitly maps out the layout expected at the **top-left corner** of the source image and the **target channel order**.
+
+---
+
+### 2. `COLOR_BAYER_RG2BGR` vs `COLOR_BAYER_BG2BGR`
+
+* **`cv2.COLOR_BAYER_RG2BGR` (The Correct Match for `BayerRG8`)**
+  * **Source Layout Expected:** RGGB (Top-left row starts with Red-Green). This matches a camera set to `BayerRG8`[6].
+  * **Target Format:** BGR (OpenCV’s native 3-channel layout: Blue, Green, Red)[7].
+  * **Result:** Correct color reproduction. Red objects map to the red channel, blue to blue.
+
+* **`cv2.COLOR_BAYER_BG2BGR` (Mismatched)**
+  * **Source Layout Expected:** BGGR (Top-left row starts with Blue-Green). This matches a camera set to `BayerBG8`.
+  * **Target Format:** BGR.
+  * **Result:** If you pass a `BayerRG8` image into this function, OpenCV will assume the top-left pixel is Blue instead of Red. This completely inverts the red and blue channels, turning blue skies bright yellow/orange and red objects cyan/blue.
+
+---
+
+### 3. How to Use `BayerRG8` with Harvesters and OpenCV
+
+When pulling a frame from Harvesters, the raw data buffer needs to be reshaped into a 2D NumPy array using the image's height and width, then passed to OpenCV[8].
+
+```python
+import cv2
+import numpy as np
+from harvesters.core import Harvester
+
+# ... Initialize Harvester, add GenTL producer, create image acquirer (ia) ...
+
+# 1. Ensure your camera is configured to BayerRG8
+ia.remote_device.node_map.PixelFormat.value = 'BayerRG8'
+
+ia.start_image_acquisition()
+
+try:
+    with ia.fetch_buffer() as buffer:
+        # Extract component payload data
+        component = buffer.payload.components[0]
+        
+        # Reshape 1D buffer data to 2D single-channel Bayer grid (Height x Width)
+        raw_img = component.data.reshape(component.height, component.width)
+        
+        # 2. Convert BayerRG8 to OpenCV BGR using the correct flag
+        bgr_image = cv2.cvtColor(raw_img, cv2.COLOR_BAYER_RG2BGR)
+        
+        # Now you can display or save the properly demosaiced image
+        cv2.imshow('Color Image', bgr_image)
+        cv2.waitKey(1)
+
+finally:
+    ia.stop_image_acquisition()
+```
+
+### Summary Quick-Reference Matrix
+
+| GenICam Camera Pixel Format | Correct OpenCV Conversion Flag (`cv2.cvtColor`) |
+| :--- | :--- |
+| `BayerRG8` | `cv2.COLOR_BAYER_RG2BGR` (or `COLOR_BAYER_RG2RGB`) |
+| `BayerBG8` | `cv2.COLOR_BAYER_BG2BGR` (or `COLOR_BAYER_BG2RGB`) |
+| `BayerGB8` | `cv2.COLOR_BAYER_GB2BGR` (or `COLOR_BAYER_GB2RGB`)[9] |
+| `BayerGR8` | `cv2.COLOR_BAYER_GR2BGR` (or `COLOR_BAYER_GR2RGB`)[10] |
+
+Sources:
+[1] [ufsc.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdTsDiRo1Sgc-dup5abP2Tdsm-ZhfaAkIhClgBwkRfTAIOLi14cR8P2bZrvWqlOabDJeOTitE8sesyltICgHrudjKCSsfGlYGxyFU7-0kpwUWOTuBdriqHNYWmZjyzAwb0bKO9sfQET-Uyp3JVDUg4Jp5Bi18vQKrkbI9TeBNLVLjFxcPkqe9qzKS4iMqBX4JNcDjUlotb5Z-eB3WdTkMJd4VPguSeSSHrytT0ff5Igkm8LwNoRn61)
+[2] [aipl.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkEHeilLOz9S9JoaWLtPJLvTORtFBnD6fwW5xScO0XDJjEF88p2NrRYz8r4FsKv4LjFByPP43hfli509DL8uelt-hIj7PlBXki1CzlQNMdxo9WFdtrKj6ilGv2AkUOSMz43DoDDA==)
+[3] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9xMEUGUJ_OBJvFRwwBwdGb3-R4-shDo9o3lC4iu6Wf5WBitX9i0SCoElaFe9ldp-astUCGSB_EzeVZnFMTY54vengCYMItolYIQQc6cQDKgZweAZuErj1wv1VE_62CMQ7JrIs9JsbtkxxAM3At4G3Vpg0y5R_OyddKkECsigvEJc538_m6Hu12rKxu0hF)
+[4] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH60a3RIEv7bIgR5c4ZMe4l5JgGP-GRqpkfbVgBk3B-b5SFqx3ECr2qUUdQxG1q_jR7mQh3czjeKSz9wbPM9PbbK5s1U_kDfxNYzHhxU0lpjR-YeDLZW0w1YxlQA1qOmYakLjr5jnIVn1mmy6bf1AKIjiIFwisupsjrqy4kdRsPQoyojbX2-zwcq_jhxg5tS9moeodfX7I=)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbXy9RQCk_59vNpwBa5Aykb0kpc8dCI8MEXPkaW3_u4iFgVfPTVcPHPkBwtul-kVMPcBa6zad30gOdg4kZ4w_ewnKaERZOy-X3cN8XHWvJN1tiHYsEMpnjamqryI63_0oYAFM=)
+[6] [opencv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9kuhV6suSoQTa-Lnb2tlLnjCWsYCCM4W7eN5XK5dVHTAkTU4qDYQ_LwBubaB6sB08BEWR99M4ACXfGkTyNnLzBLvUnzPRHtkqRloekKcECH8Y4DoIV5wBxKgUCH2vJL0fMiRx2QHqGKgyTzL_BqYG6xxUehp5NureNGSEpA==)
+[7] [geeksforgeeks.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3U5-ItDaw0CsOXQLWPn-BqsSBbx9uQ_MmD8Iv12xwPIKtDNShXw4CIA-rNabJnhSxVwl9y0TQWfb-uNFcbbn9kDrt3eOH-lbY-gml-AaoQi6kpiq9ErMNedur3eDMTjTZq184eioBESLq6j4qOROt9cJdxGhuEhb0Jmhve4nDZ2tF)
+[8] [hatenablog.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeX69oG2HuvwJPbKv3PJvj1ySUs3L5GA8mhXb6VCECx9EuH1kSkhkXD7M-DIQsr1B9ankGTE4Uc2-Yszt_z2AKC09MfjbtWsuW89AbZUpuy8CHtxDbyG_fr9_MlHESL_iyR5cQs00KALqjgzikuw==)
+[9] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH60a3RIEv7bIgR5c4ZMe4l5JgGP-GRqpkfbVgBk3B-b5SFqx3ECr2qUUdQxG1q_jR7mQh3czjeKSz9wbPM9PbbK5s1U_kDfxNYzHhxU0lpjR-YeDLZW0w1YxlQA1qOmYakLjr5jnIVn1mmy6bf1AKIjiIFwisupsjrqy4kdRsPQoyojbX2-zwcq_jhxg5tS9moeodfX7I=)
+[10] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXbzOiS8FtOSH5d7YIujk7K0sCGvVVo1Q5qbnmFbHKKoXkpZHd8pSXbHcWUWa34HfJsbe4LvGi2iYUA2BAkzLq3unp__ik4vBuqqLhuEklGDMpE5u9POGtllP6_EXBoITxNRwIUfmLFGekXxEMD_OYnAn2GMFk-Ao1DCxzctpjfqCkOuZdposDk_6D4U5qScoGSuPt10h_)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

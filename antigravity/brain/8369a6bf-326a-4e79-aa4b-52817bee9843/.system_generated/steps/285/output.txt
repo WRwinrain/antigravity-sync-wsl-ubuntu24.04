@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+=== default ablation ===
+  CNC-Only (No RL)              : R=-5.89±0.32 [np.float64(-5.68), np.float64(-5.78), np.float64(-6.23), np.float64(-6.23), np.float64(-5.52)] (p_R=0.0001) | T2M=2056.88±78.88% (p_T2=0.0000) | EQ=0.38
+  GCL-PPO (250 ep)              : R=-12.22±1.09 [np.float64(-12.04), np.float64(-13.9), np.float64(-11.76), np.float64(-12.46), np.float64(-10.96)] (p_R=0.0001) | T2M=1577.71±167.28% (p_T2=0.0004) | EQ=0.29
+  DQN (Flat 70)                 : R=-10.47±0.87 [np.float64(-9.65), np.float64(-10.25), np.float64(-11.08), np.float64(-9.73), np.float64(-11.63)] (p_R=0.0001) | T2M=2470.62±205.83% (p_T2=0.0001) | EQ=0.06
+  DDQN (Flat 70)                : R=-12.51±2.67 [np.float64(-16.58), np.float64(-10.16), np.float64(-10.74), np.float64(-11.24), np.float64(-13.82)] (p_R=0.0027) | T2M=2844.38±396.14% (p_T2=0.0013) | EQ=0.13
+  GCL-D3QN (w/o Global Context) : R=-3.58±0.28 [np.float64(-3.25), np.float64(-3.41), np.float64(-3.66), np.float64(-4.0), np.float64(-3.6)] (p_R=0.0095) | T2M=1196.46±76.86% (p_T2=0.6435) | EQ=0.10
+  GCL-D3QN (w/o Coop Reward)    : R=-3.36±0.77 [np.float64(-2.82), np.float64(-4.7), np.float64(-3.25), np.float64(-3.12), np.float64(-2.91)] (p_R=0.1469) | T2M=1158.54±186.09% (p_T2=0.6489) | EQ=0.10
+  GCL-D3QN (w/o Shielded Mask)  : R=-4.21±0.74 [np.float64(-3.43), np.float64(-4.03), np.float64(-3.9), np.float64(-4.26), np.float64(-5.42)] (p_R=0.4111) | T2M=1254.79±99.97% (p_T2=0.2677) | EQ=0.11
+  GCL-D3QN (Proposed, Full)     : R=-3.94±0.28 [np.float64(-3.48), np.float64(-4.05), np.float64(-3.94), np.float64(-4.25), np.float64(-3.95)] | T2M=1209.79±111.88% | EQ=0.10
+Traceback (most recent call last):
+  File "<stdin>", line 46, in <module>
+  File "<stdin>", line 30, in analyze
+IndexError: list index out of range

@@ -1,0 +1,66 @@
+The search for ""qwiic_vl53l5cx" "get_ranging_data" "distance_mm" "target_status" "signal_per_spad" OR "ambient"" returned the following summary:
+It looks like you are working with code or documentation related to the **SparkFun Qwiic ToF Imager (VL53L5CX)**[1] or the underlying STMicroelectronics VL53L5CX Ultra Lite Driver (ULD) API[2]. 
+
+When fetching measurement data using functions like `getRangingData()`[3] (which populates a results structure such as `VL53L5CX_ResultsData`[4]), the sensor returns multi-zone arrays containing rich diagnostic and spatial information for each pixel/zone[5][4]. 
+
+Here is a breakdown of what these specific fields represent:
+
+### 1. `distance_mm`
+* **What it is:** The measured distance from the sensor to the target object, given in millimeters (`int16_t`)[6].
+* **Usage:** In an 8x8 configuration, this array typically holds 64 values (or up to 128/192 if multiple targets per zone are enabled, depending on `VL53L5CX_NB_TARGET_PER_ZONE`)[6]. 
+
+### 2. `target_status`
+* **What it is:** A status code indicating the reliability, confidence, or validity of the measurement for that specific zone (`uint8_t`)[6].
+* **Significance:** 
+  * Values like **`5` or `9`** typically indicate a **valid, reliable ranging measurement** (ranging OK)[6][5].
+  * Other status codes can mean the target is invalid, phase consistency is poor, or ambient light saturation is interfering. Developers often filter out any readings where `target_status` is not 5 or 9 to prevent erratic "ghost" or frozen old data when an object moves out of range[3][7].
+
+### 3. `signal_per_spad`
+* **What it is:** The signal rate of returning photons per Single Photon Avalanche Diode (SPAD), measured in **kcps/SPAD** (kilo counts per second per SPAD)[6][8].
+* **Usage:** It represents the strength of the return signal reflected from the target[8]. A highly reflective object close to the sensor will yield a high `signal_per_spad`, whereas a dark, distant, or poorly reflective object will yield a very low value. (Note: Some implementations convert this to a floating-point intensity by scaling it, e.g., dividing by `2048.0`[9]).
+
+### 4. `ambient_per_spad`
+* **What it is:** The ambient infrared noise level measured per SPAD in **kcps/SPAD** when the sensor's VCSEL (laser) is *not* emitting light[6][8].
+* **Usage:** This helps gauge how much environmental infrared interference (such as sunlight or certain types of artificial indoor lighting) is present, which can affect the sensor's maximum range and accuracy[10][8].
+
+---
+
+### Typical Implementation Snippet (C / C++)
+If you are parsing these fields in an Arduino sketch, your loop generally looks like this[11]:
+
+```cpp
+VL53L5CX_ResultsData measurementData;
+
+if (myImager.isDataReady() == true) {
+    if (myImager.getRangingData(&measurementData)) {
+        for (int i = 0; i < 64; i++) {
+            uint8_t status = measurementData.target_status[i];
+            int16_t distance = measurementData.distance_mm[i];
+            uint32_t signal = measurementData.signal_per_spad[i];
+            uint32_t ambient = measurementData.ambient_per_spad[i];
+
+            // Filter for valid targets (status 5 or 9 are typically good)
+            if (status == 5 || status == 9) {
+                // Process valid distance, signal strength, etc.
+            }
+        }
+    }
+}
+```
+
+If you are looking for specific troubleshooting help, code formatting, or a filter implementation regarding these variables, please let me know how I can assist further!
+
+Sources:
+[1] [arduino.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_FPpMU9SYV-B9Gg6OVxM41RuI25MGfA3k6XrCRWex842TPIg_Hb_61BiZXKe-1jkCMEh0D33_6TOqStLAvdxoY67QFJpuv38pfaI1caHno-ZjKKUr_0pjuKIQJ2sAaBjguWhJvSJaBdg5x0rPeFojQn7CQtE4_Y_qzA==)
+[2] [unimelb.edu.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqR29IShFhqlYZNUSauNE9Q2f_XgKmnyrS5e_PPVbSIputWJ_O2k3nFN12Kz0C3VVgAQK6EuVa_1hxKw7x2P_ARziDjAgVY6346ckOSLWhC5ro4bsc1kpsi250vh2zfyU7kk-GRZbm-jImGq-5rtE5Y4Ylg6wKbobIgUGJmRE2k1-g0D_h1fQgJwcEBsE9XHTCMO3tjaaCXppriqqeuypkd0hUf3bC9KJTYWj4fGyGGZccPUv7RQXHEdDFi5TLGKs574S6d_NY5QqITERKQUL5mvOCt5tKgL-xgt4g0aPeGwQOFQ==)
+[3] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfwW9nOeFNfTHweo9hJyOQkUhWpIcUlf2LFkOR5aj8bOD2j1QRuEG-s4yGuJyg_Oo5qnb9jedl0yr22IDAg2X5xFx_fInfnCh_hDAusQZfnF_VW2GV2Uvav5DdGZvATwPDrrrxn1wZM_uwXWowWgSbpRJfTnKySeGfRI1wy5Gn8t8zY0U5w-FUfJaT4P9G)
+[4] [unimelb.edu.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqR29IShFhqlYZNUSauNE9Q2f_XgKmnyrS5e_PPVbSIputWJ_O2k3nFN12Kz0C3VVgAQK6EuVa_1hxKw7x2P_ARziDjAgVY6346ckOSLWhC5ro4bsc1kpsi250vh2zfyU7kk-GRZbm-jImGq-5rtE5Y4Ylg6wKbobIgUGJmRE2k1-g0D_h1fQgJwcEBsE9XHTCMO3tjaaCXppriqqeuypkd0hUf3bC9KJTYWj4fGyGGZccPUv7RQXHEdDFi5TLGKs574S6d_NY5QqITERKQUL5mvOCt5tKgL-xgt4g0aPeGwQOFQ==)
+[5] [dronebotworkshop.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUBpdnqWJon9MaaTUqHMeY2qZdMNVIQJdv0vQDlvRuvKRr2oLBQ3ukEYi7krfJptOokknZyoSRe3Wb3qkBtoBUQwXqI3ik4dOCeBha3YWtwR_HgOBRfNftw_LKlQ9LithJOQ_YWDaFt5zs0oJs7gpD-OnLdUCvCK8HoPjGCGZqoENyPFsagKHWETzrJBBEyyCtFJTtcVM=)
+[6] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9eA79lARMqRHktM-x5tDRx4oRHC26FU1wDQXZCt_E1DvA1RwM8l6ZAXoXibHl3JJUeYGjDMUZiG8DdKkdgzcFLBh6M77V6K7u1De36mkD2WsqARMs9hx1p4MEQpVK8bB1Qu4H42CJG4iK2pjF0vOwIMhIZd9AlnSMwwWrHW9IzEUPaRiDy1mbOjXmhLP9e3aKDA==)
+[7] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbgwy7QYBzHDkUGslfUNz1OLJx5aKDj2fUfO57MGeKS67fEWITMW1tIt-K1mSnh-EDYsQ1QKLz7Uj8skqq4OUsI43krgOStP0fvjF0LdcM7tPI-9EExMQLI4x7oku8nloZpp7vaYxKQ_EvNric6JiqMUGbRVM7ajNoI4Muds3ZjBrQHC8B9CYkonFi2V4L9fYY5q99_-9U-JP1ihLicRK-VTMBjlsEwIuJzKi_jQeyd-iCJa8jFrpLSr156O5UUA0zLsV5hPDRRrdCZgKn4U0eUy1mcUG8wsQPwKzaeRVfOz9riLxE4UzX_92xw5QnjbY=)
+[8] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzNoThjHrP7N-Xp6OJgJHLoI4fm9GeXSkTOvceIF7kClfoPfln2SPOkwZzULcclBaddTOPfllOxhpmySK1KvS65yyxjk6SCyKUPQ2dpuFz0lzlLOZ8igc4Haj0gbb05haBukftbdBpMP50nlRR80bdd6Wi5GKG2w==)
+[9] [arduino.cc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFgYosaUmiHkSdn8hHFlUerGraJQ1QcYREPIgg7MndEkkmOacxzv8EhcT-7JZmLPWQKsMzA8Ubt79HAo-tKmObfrGGtxI16fHgc5xBCk1lYg7bIZaAMUoEKQ9-LyY7Fs94cezlYxJppWteiv8osKha4NXHJLDomuaRDoULX1QvPX8=)
+[10] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH-z3Q5_6c6RBflynGYCYcfNR1W-be49yQmvQS55VXUxYNtvYPX40DbDkzfnNnL0KNjG-aNOxkY9XQ0ktTzP8hhUVCoNLmkiHU8dq-RNDZAFzo7DpQSKgE5ARCd18EsYqHEG_PVlx6QiKCUnk0UQpeGYuf)
+[11] [elecfans.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH10p-BlUq04weqdUTHzYYyXrdshqzKZM5zvi2fohPR1OEJfaf0jT8c-E3r_YzuME7eMntpCsgK1czAVfALtEhj9_p59lpCeAZBGDYG4Hw3SYjTJdqR_WtepVEsJqLT37R6xKfY-Q8F)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

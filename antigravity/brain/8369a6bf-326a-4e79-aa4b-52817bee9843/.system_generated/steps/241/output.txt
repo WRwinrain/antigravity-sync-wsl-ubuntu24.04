@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+Local-Only              : PDV=21.26+-0.21
+Decoupled (Best-Effort) : PDV=5.81+-0.18
+Greedy-Slot (Heuristic) : PDV=7.35+-0.05
+Vanilla D3QN            : PDV=5.32+-0.36
+GCL-PPO (SOTA PG)       : PDV=7.13+-0.29
+CNC-Only (No RL)        : PDV=6.27+-0.13
+GCL-D3QN (Proposed)     : PDV=6.85+-0.10

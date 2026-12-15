@@ -1,0 +1,45 @@
+The search for ""sparkfun-qwiic-vl53l5cx" OR "qwiic_vl53l5cx" distance_mm wrong OR scale OR 4 OR get_ranging_data" returned the following summary:
+If you are seeing incorrect distances, wrong scaling, or unexpected indexing issues when calling `getRangingData()` on the SparkFun Qwiic VL53L5CX (or equivalent `qwiic_vl53l5cx` Python/Arduino libraries), it typically stems from one of three common pitfalls:
+
+### 1. Multi-Target Index Scaling (`VL53L5CX_NB_TARGET_PER_ZONE`)
+The VL53L5CX sensor supports tracking **multiple targets per zone** (up to 4 targets) using ST's internal histogram processing[1][2]. 
+* **The Issue:** By default, the Ultra Lite Driver (ULD) configuration might be set up or interpreted with `VL53L5CX_NB_TARGET_PER_ZONE = 1`[3]. However, if your compilation environment, header file (`platform.h` / `vl53l5cx_api.h`), or Python wrapper has `VL53L5CX_NB_TARGET_PER_ZONE` set to **4**, the layout of `distance_mm` changes from a flat 64-element array into a flattened array of size $64 \times 4 = 256$[4][5].
+* **The Fix:** If you loop through zones 0 to 63 and try to access `measurementData.distance_mm[i]` directly while multi-target mode is active (or vice-versa), you will pull completely wrong indices or scale shifts. 
+  * If multi-target is enabled, you must access elements via: 
+    $$\text{Index} = (\text{ZoneIndex} \times \text{NB\_TARGET\_PER_ZONE}) + \text{TargetIndex}$$
+  * If you only want the closest/strongest single target per zone, ensure `VL53L5CX_NB_TARGET_PER_ZONE` is explicitly set to `1` in your configuration header/setup.
+
+### 2. Out-of-Range Sticky Data (Returning "Old" or "Wrong" Values)
+* **The Issue:** When an object moves out of the sensor's field of view or beyond its maximum range (~4 meters), the VL53L5CX does *not* always magically reset those zones to `0`[6][7]. Instead, the `distance_mm` array can retain the **last valid reading** or output stale/garbage data[6][7]. 
+* **The Fix:** Never rely on `distance_mm` alone. You must cross-reference it with **`target_status`** and **`nb_target_detected`**[4][3]:
+  ```cpp
+  int status = measurementData.target_status[i];
+  // Status 5 or 9 typically represent a valid measurement in ST's ULD
+  if (measurementData.nb_target_detected[i] > 0 && (status == 5 || status == 9)) {
+      int distance = measurementData.distance_mm[i];
+      // Process valid distance...
+  } else {
+      // Treat as out-of-range, invalid, or ignored
+  }
+  ```
+  Ignoring data when `target_status` is invalid resolves the illusion of "wrong scaling or stuck numbers" caused by old frame buffers persisting[4].
+
+### 3. Resolution Mismatch (4x4 vs. 8x8 Buffer Offsets)
+* **The Issue:** The sensor boots up in **4x4 mode (16 zones)** by default[8][9]. If you call `myImager.setResolution(8 * 8)` but your code or loop structure still processes data assuming 16 zones (or parses a 64-zone block incorrectly), data indices will overlap or scale wrongly by a factor related to the grid blocks[10].
+* **The Fix:** Ensure that right after calling `begin()`, you explicitly set your desired resolution (`setResolution(4 * 4)` or `setResolution(8 * 8)`), and dynamically scale your loops using `myImager.getResolution()` rather than hardcoding bounds[11][12].
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLjMRKjqv8UyeFEgzc_9Z6sn5x-2Y5V6EWvZf5I3sUH2eC0pT-buAdOiW7Q50UVPlQLzw4usQJNosnq3Xlmonf-woTPNRkVxq30vajfFfPmyWRRiKibn6Y03r0qfPsJmNgmJzAURWUiWZG-wUOR4w49pdCuDSY)
+[2] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwUbHn77ay1GJro0nAfcr1vadP-SrwGIpChsBhVM6J6IVJxu0TotLQh2zs_CZlLPjUjGX7BMb9M6z7PdYWTx-ThYQBeodR3HmbSkN5oKJzB9PyPoMxHiH8uFSpz_Gb44loaE7jCDHBFrq4Cfo-K_lc5l8gEIibn351JRMr_IwuVqsxOMI_qunu9-kTWoxh0kjhAubVYm_O0YAdES320YD5PqTvGaQ5lTBOZuCiP_bcY4i40lHG4hSxRYZ_rl4B5aJ6hgRyTx-NPY0Fm1Bp7OSOFkoISUVOmI48QX-pWApAIOyM769odwAACoQQlai7TZd4weE=)
+[3] [redcan.pl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsxUOUi95dCn_MJFi4Iab1sU2m7iCMOSErZkm-L58V46AvD2neZ9xsXzIqdS_qY_tKzbRnYWOYX_KXzmGWamC2bkZ_nGkHLpPiDHo5UAiW1G-oMjAoRHMzXnJuyBe_UxVlQvBWMB7hllTuUowJ)
+[4] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcyXpNVJv20LloI3DSQe4LRtoLG16qSumxJUGHz_AFSk_JSoMERB8wrjZ8TvweaBn86GDJSH96odbwrThAqMSSgOV4V3E75-g9KpEJAEn_cJRrMEqLvtntUU2IbbUrBrEsM_05JmQlIP1HUSuVMxYUbV3QPv5IJ4Za8g9BXCQofuf5Pvg2naUfZgTwiC74tzWqAtgq1f9gQ7Lfy8GevTyTiP76xiO2lXS8jw8AIIDgHSTA0QWgfDtcgELvXt0ZdEyM5q0ilRyO2I0-wU-vvStu-PZWcpYZLC5nn4GU-VLXHSKZ0laTR6ZI)
+[5] [unimelb.edu.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2rroDp7pIH8S5LOd9gG7ijUj99l4XBOiQE9CpKXu8yzZBj8MEBEAXBSGWMI6DKhhMPanJlDbiAWoT-KoIeNv1dthBvDgctWqnb0T5kyV_QuPk9FuM69MPkZoAy_HmWivFaMvFO6txngLUl-OxDyX2S3JvlBGMlUEdf7pVV2VKo7OrhdjWreMM4cK91q4J2CRxrXU5d-5_GZrGqE4aLiFS97RUtcGLkiDTKUllZe0cXlTPTVjDsrSVP1-YtcGyGH9Mn_EbhrE3JkNEo8eFXhw84e3u5UFQzDtrm7R_4wn5zew2lw==)
+[6] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI6SRjBBz36h8n6zJJOChDiHrUx10GoVcegFWAezMBRUBZUp9EufsISUY58rL2blTzu4b0vMp3X1qy14vovZvs-HaVMcVTOwDCxtqP9PZ_qJRZjBMlNC3XTJrqE2nJts906nGJRBByEzg1dG3D8-jMJmtRsHEKCts4CSyW3aq5XtRRF6jPl2E5SvUKx6cH)
+[7] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcyXpNVJv20LloI3DSQe4LRtoLG16qSumxJUGHz_AFSk_JSoMERB8wrjZ8TvweaBn86GDJSH96odbwrThAqMSSgOV4V3E75-g9KpEJAEn_cJRrMEqLvtntUU2IbbUrBrEsM_05JmQlIP1HUSuVMxYUbV3QPv5IJ4Za8g9BXCQofuf5Pvg2naUfZgTwiC74tzWqAtgq1f9gQ7Lfy8GevTyTiP76xiO2lXS8jw8AIIDgHSTA0QWgfDtcgELvXt0ZdEyM5q0ilRyO2I0-wU-vvStu-PZWcpYZLC5nn4GU-VLXHSKZ0laTR6ZI)
+[8] [csdn.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdee11ZnJCri9kTZG0GUBsZeuU0QXNfKOZnu_NzXDaBCgeh1oOo1_4dLG7y2gMVC_XxT7ndhdgpjUnSnKBpYhNOdfPZRV6l_vKFavCECArP2Wq07BI5cFTwKg-WWdbj0HPLJA-Z3uGRL0=)
+[9] [hatenablog.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgZloCqcY-huJZ2iQmm5X8jFN_IxB69Qj_I_ROYr8jzmky-WLIYhdM3U-uGZYYBMNQeNksGmmTmyc4xHkmHIuCkpMTPSjPx4i-IM_0iMT2H70d1DcCStEhsdB15I4zIdEZZdc4rL2sVcpr6wjJ_cN)
+[10] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE80R8Iisj44esCdgGcbWo7dYgzXKaCa4YL0IeQwHE6pto_S9yMrhQoTa1eL1Zraw9Ts3XNq2wg4xn7JW0N8XKV6cRPEAkgIKqxMY42U-Tn8BmY8TsaoxeM45YGugyvSeg2gDyh0qeKreVFCybWoR4acYGjm_NkyqF5rqEIi8Rk__mUT2Qw8RZWENJ-sN8gGkBnbnDqPUb1tjjoS3EFEajdRVJ6JceJEBQz5RoZfY9QFcsZbznGVWqR8BGFLcrpapvnd-m-E8xnTzaMqv1t0mYcPE0syWDxeT7_kod4Tcn3alDe3Us-)
+[11] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYOatMjSNcMD4Ts9_TcW2jXcHxnidwtSxtKE_DhhlvGjE6R2uHbYBh2801JF8Ivb7E-HaHGheF8-vNiVp_VPEA35Bu927xmYNdTSACSk7yVTQpWbVfb4t0zQz0UnEC5mjgwyunIPsvjeLRypUy04K9XjrCyPl7_D7uulxSP7r1wFa0)
+[12] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpwYjCgvljH6Puvt-vxDdph8Aur0AtrGw7YPxnY5PJmAJZA4GbTagMTLOWgTIXF4MsnL8JbZQeVILc8tprsnIjRVHkcAZUtv5RnXImPszN6E5TXHDb4EKxFbCN7qWHsUzBGJo=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

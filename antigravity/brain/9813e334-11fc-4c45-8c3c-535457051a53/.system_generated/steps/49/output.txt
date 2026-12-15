@@ -1,0 +1,15 @@
+The search for ""Determinacy-Oriented Task Offloading Scheduling" "TSN" IEEE TII authors year abstract" returned the following summary:
+Based on your query, here are the details for the paper matching those keywords[1]:
+
+* **Title:** Determinacy-Oriented Task Offloading Scheduling Against DoS Attack for TSN-Based Edge Computing Architecture[1]
+* **Journal:** *IEEE Transactions on Industrial Informatics* (IEEE TII)[1]
+* **Authors:** Xin Li, Yingxiu Chen, Meihan Lin, Yonghui Liang, Cailian Chen, Qimin Xu, and Xinping Guan[1]
+* **Year:** 2024 (Vol. 20, No. 5, pp. 7449–7458)[1]
+* **Abstract Summary / Highlights:** 
+The paper investigates edge computing architectures integrated with Time-Sensitive Networking (TSN) for industrial automation systems, which are vulnerable to security threats such as Denial of Service (DoS) attacks[1][2]. To guarantee the strict timing and reliability requirements of industrial tasks under malicious network uncertainties, the authors propose a **Robust and Deterministic Task Offloading Scheduling (RDTOS)** strategy[2]. This strategy aims to minimize the number of overdue (late) tasks by explicitly identifying worst-case scenarios of uncertain DoS attacks while accounting for individual task priorities/importance[2]. To tackle the high computational complexity of the optimization problem, they further introduce a two-layer decomposition algorithm (extending column-and-constraint generation methods) and validate its performance using a practical TSN-Edge Computing (TSN-EC) testbed[2].
+
+Sources:
+[1] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlwD_znoD-DFlIsf3qdCb5P55fCTldMbfwBMyhVdDl_YTx6ko6jJcj-4cwSamUHgBK6Iu0Ih_I-s5TqjxD9QL-abwhWXgS1RwbDBd9MNx4OBC3ug==)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6OGCO2hPz326MNBI1gRgKPNNKX-uxSr5Ibf3IJ4yx4BSAkbzKkm64j16XkTxSum5ypnbMbZ8jyB8zKYWyhl7DLXJMvdk39fZKvAEGdjPhGcP6EDcwaqBemRiNT5PE-oxobLG3k98OCgDiV6YrGgIwWfF5pE6XrexV3YrNJYMsF7Vj7SkU11YG6GBoAuOAkcAS5Zm0pDPyirifPSg3Lnmswic0tzzwSmfd05aRQT8282BjAXqRXZ1n)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

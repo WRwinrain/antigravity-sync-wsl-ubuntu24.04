@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[Camera][Patch] GenTL Port.url_info_list UnicodeDecodeError 우회 ('utf-8' codec can't decode byte 0x94 in position 0: invalid start byte) -> 빈 목록([]) 반환
+[Camera][Patch] GenTL Port.url_info_list UnicodeDecodeError 우회 ('utf-8' codec can't decode byte 0x94 in position 0: invalid start byte) -> 빈 목록([]) 반환
+PATCH UNIT TEST OK: FakePort.url_info_list bypassed UnicodeDecodeError -> []

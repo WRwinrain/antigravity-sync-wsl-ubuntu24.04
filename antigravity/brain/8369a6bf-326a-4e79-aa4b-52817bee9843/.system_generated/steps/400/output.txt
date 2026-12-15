@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+Aligned ablation GCL-PPO: {'mean': -11.5945, 'std': 1.5458} {'mean': 15.1854, 'std': 2.2394}
+  payload_noise: [(0, -11.5945, 15.1854), (5, -11.7465, 15.2438), (10, -11.9186, 15.3021), (15, -12.0487, 15.3125), (20, -12.2331, 15.2833)]
+  clock_sync: [(0, -11.5945, 15.1854), (5, -11.6473, 15.2354), (20, -11.8265, 15.3771), (50, -12.2124, 15.7438), (100, -12.79, 16.25)]
+  gcl_reconfig: [(10, -11.5945, 15.1854), (20, -22.3159, 27.3479), (50, -26.3488, 34.8687), (100, -27.6271, 36.9479)]
+  th80@20% GCL-PPO: -12.3739 16.0667 T1M= 0.0
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-jjrv80ct because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+Regenerated Figure 7: paper_figures/out/fig7_s6_robustness.png

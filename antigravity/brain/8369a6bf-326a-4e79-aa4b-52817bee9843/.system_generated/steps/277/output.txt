@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+================================================================================
+INSPECTING: TSN_GCL_D3QN_Sensors_EN_Submission.docx
+Non-empty paragraphs: 164, Tables: 36
+Raw underscore math tokens in Word text: 553 occurrences, unique=211, sample=['A_ctrl', 'A_m', 'A_safe(s', 'A_t', 'B_edge', 'B_edge(t)', 'B_edge(t),', 'B_edge(t+1)', 'B_edge)', 'B_edge),', 'C_1', 'C_2', 'C_3', 'C_m', 'C_m,', 'D_GCL', 'D_base', 'D_base,m', 'D_edge,q', 'D_edge,q(t)']
+Raw LaTeX braces (^{} or _{}): 24, sample=['^{10}', '^{M×10}', '^{M×9}', '^{N_2}', '_{c ∈ A_safe(s_{t+1,m}', '_{c ∈ {0..9}', "_{c'}", '_{k=1}', '_{m ∉ T1}', '_{m=1}', '_{s ∈ {2..8}', '_{s_m*}', '_{t+1,m}', '_{t,m}', '_{t=1}']
+Raw ASCII carets (^): 10, sample=['10^-5', '10^-6', '4^N2', '70^M', 'm^coop', 'm^eff']
+Headings:
+  [MDPI_2.1_heading1] 1. Introduction
+  [MDPI_2.1_heading1] 2. Related Work
+  [MDPI_2.2_heading2] 2.1. IEEE 802.1Qbv TSN MAC Scheduling for Deterministic IIoT Networks
+  [MDPI_2.2_heading2] 2.2. MEC Partial Offloading and DVFS/EEE Energy Optimization in IIoT
+  [MDPI_2.2_heading2] 2.3. DRL, Policy Gradients, and Safety-Constrained Coordination in Industrial Networks
+  [MDPI_2.1_heading1] 3. System Model and Problem Formulation
+  [MDPI_2.2_heading2] 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look-Ahead Pipeline
+  [MDPI_2.2_heading2] 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Markovian Vision Bursts
+  [MDPI_2.2_heading2] 3.3. TSN GCL Latency, Inter-Cycle Lindley MEC Queue, Parallel-Slack DVFS, and RFC 3393 IPDV
+  [MDPI_2.2_heading2] 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model
+  [MDPI_2.2_heading2] 3.5. Multi-Objective Optimization Problem Formulation
+  [MDPI_2.1_heading1] 4. Proposed Method: Hierarchical 10-Action GCL-D3QN
+  [MDPI_2.2_heading2] 4.1. Nine-Dimensional Augmented-State MDP and Hierarchical Action Factorization
+  [MDPI_2.2_heading2] 4.2. Context-Aware D3QN Architecture and Shielded Double-Q Bellman Target
+  [MDPI_2.2_heading2] 4.3. Deterministic CNC Safety Shield, Soft-Packing Slot Mapper, and Pareto Interpolation
+  [MDPI_2.1_heading1] 5. Experimental Evaluation
+  [MDPI_2.2_heading2] 5.1. Simulation Setup, Two-Level Statistical Protocol, and Baselines
+  [MDPI_2.2_heading2] 5.2. Default Scenario Five-Seed Multi-Objective Comparison
+  [MDPI_2.2_heading2] 5.3. Cross-Scenario Generalization and Two-Level Statistical Significance
+  [MDPI_2.2_heading2] 5.4. Convergence, Five-Seed Unconfounded Ablation, Extended GCL-PPO, and Sensitivity
+  [MDPI_2.2_heading2] 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and Complexity Analysis
+  [MDPI_2.2_heading2] 5.6. Five-Seed Zero-Shot Robustness Under Deployment Non-Idealities (CRN)
+  [MDPI_2.1_heading1] 6. Discussion
+  [MDPI_2.1_heading1] 7. Conclusions
+  [MDPI_2.1_heading1] Abbreviations
+  [MDPI_2.1_heading1] References
+Wide tables (>=10 cols): [(27, 8, 14, ['Method', 'Reward ↑', 'T1M%', 'T2M% ↓']), (28, 36, 12, ['Scenario', 'Method', 'Reward ↑', 'T1M%'])]
+Citation sample: ['[1–5]', '[6–8]', '[9–11]', '[12–18]', '[19–24]', '[25]', '[26,27]', '[28]', '[12]', '[28]', '[13,14,17]', '[15,16]']
+Korean characters leaked into EN doc: []
+Equation numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+Equation refs count: 23 unique nums: [1, 4, 5, 6, 7, 8, 9, 10, 11, 14, 19, 20, 21]
+Figure refs: [1, 2, 3, 4, 5, 6, 7] | Table refs: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+================================================================================
+INSPECTING: TSN_GCL_D3QN_Sensors_Draft_v2.docx
+Non-empty paragraphs: 186, Tables: 14
+Raw underscore math tokens in Word text: 582 occurrences, unique=228, sample=['A_ctrl', 'A_m', 'A_safe(s', 'A_t', 'B_edge', 'B_edge(t)', 'B_edge(t),', 'B_edge(t+1)', 'B_edge)', 'B_edge),', 'C_m', 'C_m,', 'D_GCL', 'D_base', 'D_base,m', 'D_edge,q(t)', 'D_edge,q(t),', 'D_edge,q,', 'D_edge,q,m', 'D_intra,m']
+Raw LaTeX braces (^{} or _{}): 29, sample=['^{10}', '^{M×10}', '^{M×9}', '^{N_2}', '_{c ∈ A_safe(s_{t+1,m}', '_{c ∈ {0..9}', "_{c'}", '_{c}', '_{k=1}', '_{m ∉ T1}', '_{m=1}', '_{s ∈ {2..8}', '_{s_m*}', '_{t+1,m}', '_{t,m}']
+Raw ASCII carets (^): 11, sample=['10^-5', '10^-6', '4^N2', '70^M', 'm^coop', 'm^eff']
+Headings:
+  [Heading 1] Highlights
+  [Heading 1] Abstract
+  [Heading 1] 1. 서론 (Introduction)
+  [Heading 1] 2. 관련 연구 (Related Work)
+  [Heading 2] 2.1. 결정론적 IIoT 네트워크를 위한 IEEE 802.1Qbv TSN MAC 스케줄링
+  [Heading 2] 2.2. IIoT 네트워크의 MEC 부분 오프로딩 및 DVFS·EEE 에너지 최적화
+  [Heading 2] 2.3. IIoT 네트워크에서의 DRL, 정책 경사(PPO) 및 안전 제약 조율
+  [Heading 1] 3. 시스템 모델 및 다목적 최적화 문제 정의 (System Model & Problem Formulation)
+  [Heading 2] 3.1. 유선 결정론적 IIoT 네트워크 토폴로지, GCL 구조 및 선행 추론 타임라인
+  [Heading 2] 3.2. 이종 IIoT 센서 트래픽, 산업 센서 물리 근거 및 2-상태 마르코프 버스트 모델
+  [Heading 2] 3.3. TSN GCL 지연, 사이클 간 MEC 이월 큐, 병렬 슬랙 DVFS 및 표준 RFC 3393 IPDV
+  [Heading 2] 3.4. 센서 노드 DVFS 및 IEEE 802.3az EEE 에너지 모델
+  [Heading 2] 3.5. 다목적 최적화 문제 정식화 (Problem Formulation)
+  [Heading 1] 4. 제안 기법: 계층적 10-행동 분해 기반 GCL-D3QN (Proposed Method)
+  [Heading 2] 4.1. 9차원 확장 상태 MDP 및 계층적 10-행동 공간 분해
+  [Heading 2] 4.2. 전역 문맥 결합 D3QN 및 Shielded Double-Q Bellman 타깃
+  [Heading 2] 4.3. CNC 안전 쉴드, 결정론적 TSN 슬롯 매퍼 및 파레토 보간 (Algorithm 1)
+  [Heading 1] 5. 실험 환경 및 다목적 성능 평가 (Experimental Evaluation)
+  [Heading 2] 5.1. 시뮬레이션 설정, 시드·에피소드 2단계 통계 프로토콜 및 비교 기법
+  [Heading 2] 5.2. 기본 시나리오(default) 5-시드 다목적 성능 비교
+  [Heading 2] 5.3. 5종 IIoT 네트워크 시나리오 교차 비교 및 시드·에피소드 통계 검정
+  [Heading 2] 5.4. 5-시드 학습 수렴성, 비교란 Ablation, 확장 GCL-PPO 공정 검증 및 민감도 분석
+  [Heading 2] 5.5. 소규모 제약 비선형 MINLP Oracle 대조 및 계산 복잡도 평가
+  [Heading 2] 5.6. 실제 IIoT 배포 비이상성에 대한 5-시드 강건성 민감도 분석 (CRN Zero-Shot)
+  [Heading 1] 6. 토의 (Discussion)
+  [Heading 1] 7. 결론 (Conclusions)
+  [Heading 1] Back Matter
+  [Heading 1] Abbreviations
+  [Heading 1] References
+Wide tables (>=10 cols): [(5, 8, 14, ['기법', '보상 ↑', 'T1M%', 'T2M% ↓']), (6, 36, 12, ['시나리오', '기법', '보상 ↑', 'T1M%'])]
+Citation sample: ['[1–5]', '[6–8]', '[9–11]', '[12–18]', '[19–24]', '[25]', '[26,27]', '[28]', '[12]', '[28]', '[13,14,17]', '[15,16]']
+Equation numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+Equation refs count: 13 unique nums: [1, 2, 4, 5, 6, 7, 8, 9, 21]
+Figure refs: [1, 2, 3, 4, 5, 6, 7] | Table refs: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]

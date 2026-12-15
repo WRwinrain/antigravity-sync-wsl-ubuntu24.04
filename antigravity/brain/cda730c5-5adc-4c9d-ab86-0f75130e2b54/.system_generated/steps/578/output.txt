@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+1) STANDALONE BRIDGE & DEFAULT PARAMS OK: ['tof_1d', 'tof_zone']
+2) bus1 (tof_1d) TXT PARSE + PROJECTION OK: status=PASS, in_bounds=100.0%
+2) bus2 (tof_zone) TXT PARSE + PROJECTION OK: status=WARN, in_bounds=58.1%
+3) STANDALONE END-TO-END HARDWARE & PROJECTION TEST PASSED!

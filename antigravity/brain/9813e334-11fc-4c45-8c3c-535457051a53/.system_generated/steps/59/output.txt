@@ -1,0 +1,11 @@
+The search for ""802.1Qbv" "partial offloading" OR "computation offloading" OR "MEC" paper title authors year venue" returned the following summary:
+* **Paper Title:** Cross-Period Joint Scheduling of Task and Network in IEEE 802.1Qbv Time-Sensitive Networks[1]
+* **Authors:** Pengyu Wang, Hailong Zhu, Huayu Zhang, and Tao Huang[1]
+* **Year:** 2024[1]
+* **Venue:** 2024 IEEE 24th International Conference on Communication Technology (ICCT)[2]
+
+Sources:
+[1] [connectedpapers.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQN1P8WGGe5Ark4Ot_iEEz101XoQ3dR3zsp1C0EFHnLGOHAWhgIPB-ZyTPioYpwS7rLzW4lqUEKRc-aU98ZwCKmE9RwfXOIGNXQj_fh41VVwjwp2YAxQN9O-RyCbJkd4g44q1MlryOnHbzWtgeH-dOiswFW5em1LdanYJSJqHLNJwkam_nEE-nEDYAXORUTpsjlzR-hv6OnxJSuEXeLIW036c4AEdvDvvGCeHH4YtkxvbzOxtkvfx-yyx6tr_ui8J6YvR3ZQ==)
+[2] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC2hCa75yPy8If2DBTzmrlEBe_VEUlVqjvLZOMwlDWNwZsck1URacxKHvFIQC9QIGTf3hdNwTcxGNbXf5KqypstopjKGAiaG8yirO-tOl710RR)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

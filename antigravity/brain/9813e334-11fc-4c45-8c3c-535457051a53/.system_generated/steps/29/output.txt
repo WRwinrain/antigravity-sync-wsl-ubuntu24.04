@@ -1,0 +1,30 @@
+The search for ""task offloading" "TSN" "reinforcement learning" OR "DRL" OR "DQN" OR "D3QN" paper title authors year" returned the following summary:
+Here are relevant research papers matching task offloading, Time-Sensitive Networking (TSN), and deep reinforcement learning techniques (such as DRL, DQN, or D3QN):
+
+1. **Industrial Deterministic Computation and Networking Resource Scheduling via Deep Reinforcement Learning**[1]
+   * **Authors:** Bosong Huang, Weiting Zhang, Ruibin Guo, et al.[1]
+   * **Year:** 2025[1]
+   * **Summary/Context:** Focuses on a D3QN-based resource scheduling and task allocation algorithm tailored for industrial IoT utilizing a **TSN-5G** network architecture[1].
+
+2. **Deep Reinforcement Learning-Based Adaptive Scheduling for Wireless Time-Sensitive Networking**[2]
+   * **Authors:** Hanjin Kim, Young-Jin Kim, Won-Tae Kim[2]
+   * **Year:** 2024[2]
+   * **Summary/Context:** Proposes an adaptive offloading and scheduling mechanism (DRL-OS) based on **Double Dueling Deep Q-Network (D3QN)** for wireless **TSN** environments to manage task sizes, deadlines, queues, and battery constraints[2].
+
+3. **Deep Reinforcement Learning for Task Offloading in Mobile Edge Computing Systems**[3]
+   * **Authors:** Ming Tang, Vincent W.S. Wong[3]
+   * **Year:** 2020 (arXiv)[3]
+   * **Summary/Context:** Integrates LSTM, Dueling DQN, and Double-DQN (D3QN elements) into a distributed deep reinforcement learning framework to handle non-divisible, delay-sensitive task offloading under edge load dynamics[3].
+
+4. **Task Offloading via Prioritized Experience-Based Double Dueling DQN in Edge-Assisted IIoT**[4]
+   * **Authors:** *(Multiple IIoT / Edge Computing researchers)*[4]
+   * **Year:** 2026[4]
+   * **Summary/Context:** Proposes the **P-D3QN** scheme (Prioritized experience-based Double Dueling DQN) to optimize computation-intensive task offloading accuracy and convergence speed in complex Industrial IoT environments[4].
+
+Sources:
+[1] [sciengine.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlgqu5rBHdDV-djukFm-FRv5DHMGNT2kTvdNTap8ntLfVGeYqHR_kyAkJsL3YvR8xnLIH4m3g6vx84YPG1cQrMWVfETP1HpbXj8xIQS8hffwC7lpQpa8g7CW9N0HyNeK1HA97jEzdss7YRe_N12gRtW2l126OyQephHBTd2ysgDjMNhyE=)
+[2] [rndcircle.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdNeuFczJBuPtqZHbF6DyNRYAlkdr9ApKkeCICxZfHCvWrq2kf_L9OLDeQ4aO4Rp4iNPujcYYYVAIb6hZY19MNq5cSxzi-9OGpyW-Ds-MT32TIBAsohQHrZ4Rojnl_WMgw25QcrKoOZccyzMDG0W9nilULL8cNpKsxK7uGWw==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVH3CSXyh0t1azUixPkiuYg2TGkERoyT0c2ZZKxwKPxjeXVNsEoiwhR7GFk5KQ2tiOFsfVh27EZD5VNOygPJUUTiTG2K8gw3yEh_6XoQuusMzpps1j)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCi9u63GHZy5qbcybKVe91gDZRsb58rU3P_0OTC1kqoaC86QIWcacFdmDMU9Ka719gnJsVPBe4v-9peETb-wbczjOJmlQgLILfntjY5v8BaM9if40NffazAn94eAOdVzPZhVyeO_o-tPYnSUbuE9Cy6AVExR2_fJWYiMuyTLDQdyAd_GTWmnHgkcOmV499flpXHeRnx-h-2TVfZUBNoQ4_GHoHSQr_Ntwinmbn9nkiCtcw20PxytgJoR-VrIAiqxJcw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

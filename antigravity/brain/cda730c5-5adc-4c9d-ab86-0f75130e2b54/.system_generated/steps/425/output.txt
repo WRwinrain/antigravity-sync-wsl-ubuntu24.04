@@ -1,0 +1,10 @@
+Command was terminated by signal or canceled.
+
+Command output:
+2026-12-15 16:01:38.995 [INFO] 로그 파일 기록 시작: /tmp/mdv_v4/logs/test_camera_20261215_160138.log
+2026-12-15 16:01:39.000 [INFO] === test_camera 시작 | OS=Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39 | Python=3.12.3 | mock=False | log=/tmp/mdv_v4/logs/test_camera_20261215_160138.log ===
+2026-12-15 16:01:39.001 [INFO] ================================================================
+2026-12-15 16:01:39.001 [INFO] [산업용 카메라 (Hikrobot Harvesters)] 연결 설정
+2026-12-15 16:01:39.001 [INFO]   - 현재 CTI 경로 : /tmp/nonexistent_test.cti (파일 없음)
+2026-12-15 16:01:39.001 [INFO] ================================================================
+1) GenTL .cti 경로 입력 [Enter=/tmp/nonexistent_test.cti]: 

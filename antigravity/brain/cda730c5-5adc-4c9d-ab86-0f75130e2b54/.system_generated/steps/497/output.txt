@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+MDV/sensors/base.py:88:    def project_to_image(
+MDV/sensors/base.py:99:    def evaluate_alignment(
+MDV/sensors/base.py:110:    def render_overlay(
+MDV/sensors/tof_1d.py:48:    def render_overlay(
+MDV/sensors/tof_zone.py:382:    def project_to_image(
+MDV/sensors/tof_zone.py:549:    def evaluate_alignment(
+MDV/sensors/tof_zone.py:623:    def render_overlay(

@@ -1,0 +1,16 @@
+Duration: 17m14s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-t5bnz5t1 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[SeedWorker 123] start | device=CUDA
+  [Seed 123] GCL-PPO(250) done 87.9s | R=-13.90
+  [Seed 123] DQN (Flat 70)                  done  84.3s | R=-10.25, T2M=21.52%, P99=17.90
+  [Seed 123] DDQN (Flat 70)                 done  91.6s | R=-10.16, T2M=26.52%, P99=17.06
+  [Seed 123] GCL-D3QN (w/o Global Context)  done 117.4s | R= -3.41, T2M=11.85%, P99=17.59
+  [Seed 123] GCL-D3QN (w/o Coop Reward)     done 119.9s | R= -4.70, T2M=14.82%, P99=18.46
+  [Seed 123] GCL-D3QN (w/o Shielded Mask)   done 118.6s | R= -4.03, T2M=13.12%, P99=17.92
+  [Seed 123] GCL-D3QN (Proposed, Full)      done 129.3s | R= -4.05, T2M=11.38%, P99=17.51
+  [Seed 123] theta_ctrl sweep done 31.1s
+[SeedWorker 123] ALL DONE in 1027.1s | th80@20% T1M=0.00%

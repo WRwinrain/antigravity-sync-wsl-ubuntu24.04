@@ -1,0 +1,77 @@
+The search for ""MvProducerGEV.cti" "/opt/MVS/lib/aarch64" harvesters python" returned the following summary:
+Using Hikrobot's **MVS SDK** for Linux on an **AArch64** architecture (such as NVIDIA Jetson or ARM64-based Linux boards) with the **Harvesters** Python library requires pointing to the correct GenTL Producer (`MvProducerGEV.cti`) path[1][2].
+
+On ARM64 Linux installations of Hikrobot MVS, the library path typically places the 64-bit ARM libraries under `/opt/MVS/lib/aarch64/` (unlike x86_64 systems which use `/opt/MVS/lib/64/`)[3][2].
+
+### 1. Correct CTI File Path for AArch64
+The GigE Vision transport layer CTI file for ARM64 MVS is located at:
+```text
+/opt/MVS/lib/aarch64/MvProducerGEV.cti
+```
+
+### 2. Example Python Code using Harvesters
+To initialize the Harvester core and load the Hikrobot GenTL producer on your ARM64 Linux system, use the following template[1][4]:
+
+```python
+import time
+from harvesters.core import Harvester
+
+def main():
+    h = Harvester()
+    
+    # Specify the correct AArch64 path for Hikrobot MVS CTI file
+    cti_path = "/opt/MVS/lib/aarch64/MvProducerGEV.cti"
+    
+    # Add the CTI file (keep it in its original installation path so it can resolve relative dependencies)
+    h.add_file(cti_path)
+    
+    # Update device list
+    h.update()
+    
+    print(f"Number of devices found: {len(h.device_info_list)}")
+    for device in h.device_info_list:
+        print(device)
+        
+    if len(h.device_info_list) > 0:
+        # Create an image acquirer for the first camera found
+        ia = h.create(0)
+        
+        # Optional: Configure basic parameters (e.g., PixelFormat or ExposureTime)
+        # ia.device.node_map.ExposureTime.set_value(10000)
+        
+        try:
+            ia.start()
+            print("Image acquisition started.")
+            
+            # Fetch a single buffer/frame
+            with ia.fetch() as buffer:
+                component = buffer.payload.components[0]
+                print(f"Acquired image - Width: {component.width}, Height: {component.height}")
+                
+        finally:
+            ia.stop()
+            ia.destroy()
+            
+    h.reset()
+
+if __name__ == "__main__":
+    main()
+```
+
+### 3. Troubleshooting Tips for AArch64 / Linux
+* **Missing Shared Libraries (`.so` dependencies):** A `.cti` file relies heavily on neighboring shared libraries inside the MVS SDK directory (like `libMvCameraControl.so`)[5]. If Harvesters throws a `LogicalErrorException` or fails to load the file, ensure your environment's library paths are populated[6]. You can export them before running your script:
+  ```bash
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/MVS/lib/aarch64
+  ```
+* **USB3 vs. GigE Cameras:** If you are using a USB3 Vision camera instead of a GigE camera, replace `MvProducerGEV.cti` with the USB3 counterpart if available in that directory (`MvProducerU3V.cti`).
+* **Root/Permissions:** On some ARM Linux setups (especially embedded carrier boards), accessing network interfaces or USB host controllers for industrial cameras may require running your script with elevated permissions (`sudo python3 your_script.py`) or setting up proper udev rules provided by the MVS SDK.
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFmHqnle_JKeBVsV5e5jElLYrKN-ScyBGC7ybwZFFRpWeGQHB2SYIRonbbD3fots3ZO2j-JkIfWrojUMYYRu9DsGgdK1rZTzfYKVYP52S0iN1Kh1oA_qBs-UHdbeOJuDtU_FmbFw==)
+[2] [faun.pub](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbHnxIa-9IfqHbchflRzdYzBUPggs9WB4eHacBt1mCawewpipt6Q2I9ZHyYCH1mmsp6JK_bOI6R1FTYFTz3NJi_Gttj49tJVR1QXwC71S0Q85_r90pB6dLV2qzcXsYSgC4fOQZdMd1OYVMKfDloVAPOU3u_qlp2IxZbjXtuOXPwcIDlpB_DwRjWYSD-79QsdeqWIItlpILKWC4aeHsmDm2nf4=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgXoILmatoaGGdRlsnyWkt5MwAjpeRCp4KSlN_cvMdfwHUCt-KnPQownv4B2Gnz133vAD_hTcO5mOhBDhij-pX21ADXhw9GSo16pUTT8eqs-fdnA4uPSxaRkMzHBW7J6XyNaofMw==)
+[4] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHljdnNibEustwFJvVLJc7933QNKnf4z-qNTGucc7Jliss1Rb1rS-DeYkPI2lvVCmxkRXtbWwt0_tDBbIjW2zv_1cFtdKCCWjJ3lIVemVllSdaGQmmNL4xNVs0yr6hPdwlyttTHrRnJ7mQJ0ZBt4g==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfJGJ2b23R7ppMuDlykWCesKIdbftKWPBELeZ-yVjid2-wzhLE-cUlMkzev96GmcGkY-UUzZ_yYh63t9OvSJC1_hV21xowcC_Ik-h8fkBffWW-8-BEmms8NS84gm94GtQUw2Loc_8=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB2olTi5O_HHcKi67tcFlMeW4DqL63kM4CFEUl4bLGqaU8wnRj4FK1ouqB7y4x6Mgo7vBctPgQIdhk_Je1fbpJFU0mfSos6Q8n32cxoZl6y6bjYFBRSWuG0dsXSlnJzsHW2HLRfUKWgw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

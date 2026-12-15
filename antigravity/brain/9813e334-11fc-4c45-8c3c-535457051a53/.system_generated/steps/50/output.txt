@@ -1,0 +1,26 @@
+The search for ""Q-Learning Approach for Gate Control List Scheduling in Time Sensitive Networks" authors year abstract action masking" returned the following summary:
+### **Paper Overview**
+
+* **Title:** *Q-Learning Approach for Gate Control List Scheduling in Time-Sensitive Networks*[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[2]
+* **Publication Year:** **2026** (Presented at the IEEE/IFIP Network Operations and Management Symposium - NOMS 2026)[2]
+
+---
+
+### **Abstract**
+Ensuring deterministic communication over Ethernet is a core challenge addressed by Time-Sensitive Networking (TSN). It relies on scheduling traffic as defined by the IEEE 802.1Qbv standard and its Gate Control List (GCL). To guarantee end-to-end deadlines in industrial and automotive networks, the paper proposes a Q-learning-based approach to optimize GCL scheduling. Modeled as a Markov Decision Process (MDP), the RL agent learns optimal policies by navigating defined states, actions, and rewards. Validated in OMNeT++/INET under heterogeneous traffic, the solution ensures deadline compliance and maximizes network utilization while demonstrating superior scalability and faster runtimes compared to exact baselines (such as SMT or ILP solvers)[3][4].
+
+---
+
+### **Context on Action Masking & Reinforcement Learning Formulation**
+While exact optimization formulations (like ILP/SMT) suffer from combinatorial explosion as network sizes and the number of critical flows grow[4], framing GCL schedule generation as a Reinforcement Learning/Q-learning problem[3] requires careful handling of strict timing and structural constraints (e.g., non-overlapping transmission windows, queue configurations, and link capacities). 
+
+* **Action Masking** is typically leveraged in such constrained network scheduling MDP environments to dynamically invalidate or filter out illegal/infeasible actions (such as scheduling a transmission window that violates cycle boundaries, causes frame collisions, or misses hard deadlines) at a given state. By preventing the agent from selecting rule-violating configurations, action masking drastically shrinks the effective search space, accelerates training convergence, and ensures that the learned Q-policies consistently output structurally valid and deadline-compliant GCL schedules.
+
+Sources:
+[1] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGql2SBDlZH5bowlIktF6HPtemy23dwv9ODlQGQW02EB70L7BLu7wSp8eyJAw9GqrpdmEuXnHvhnlr3m1CN6XOW2YFmi8tigyF14RgXRYlgjTMr9G4Rl4L9IL9mTHzUX3gA)
+[2] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcG3NWdNviuOWZVJfurfeRCELYLM83QfdLbluLr8ntwNTEp4D6QiQOSXlFUYVARJYxnd84Ftum92lxDk4KMOlOqsXzB1qZ_gTjQ_gWlvAGKkUO9XFPpEfIqpi3ixSzVAU=)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGql2SBDlZH5bowlIktF6HPtemy23dwv9ODlQGQW02EB70L7BLu7wSp8eyJAw9GqrpdmEuXnHvhnlr3m1CN6XOW2YFmi8tigyF14RgXRYlgjTMr9G4Rl4L9IL9mTHzUX3gA)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaDhcwMf-Y0fUbelQdPvwFq2FqFyij46cDca_DnW9GFM-kHfF46OYSQ1Mec3gFIpobu9MBm51_lAuSgqakQu1YIAvvXJNf5Uoh35CG_TYRjnDepNYmZMahlqTdWai4c7p)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

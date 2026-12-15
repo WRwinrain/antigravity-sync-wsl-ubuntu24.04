@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+1) STANDALONE BRIDGE & DEFAULT PARAMS OK: ['tof_1d', 'tof_zone']
+Traceback (most recent call last):
+  File "<string>", line 17, in <module>
+  File "/tmp/mdv_standalone_test/data_collector/hardware/__init__.py", line 3, in <module>
+    from hardware.camera_driver import DEFAULT_RPI_GEV_CTI, HikrobotCameraManager
+  File "/tmp/mdv_standalone_test/data_collector/hardware/camera_driver.py", line 20, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'

@@ -1,0 +1,71 @@
+Command exited with code 0.
+
+Command output:
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+KeyError: 'scenarios'
+"""
+[통합 평가 파이프라인] S1~S6 전체 개선사항 통합 실행 및 통계 분석 스크립트
+- 병렬 시나리오 워커(--scenarios, --skip-milp, --only-milp) 지원
+- 5종 IIoT 네트워크 시나리오 x 5개 독립 학습 시드(42, 100, 2024, 7, 123)
+- 7종 비교군 + Ablation(DQN, DDQN) + lambda_Q/theta_ctrl 민감도 + S4 MINLP Oracle(단일 & 40-스텝) + S6 강건성
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import random
+import time
+from dataclasses import replace
+from datetime import datetime
+from pathlib import Path
+from typing import Any, Dict, List
+
+import numpy as np
+import torch
+
+from agents.baselines import (
+    CNCOnlyPolicy,
+    GCLD3QNPolicy,
+    GCLPPOPolicy,
+    GreedyLeastLoadedPolicy,
+    VanillaD3QNPolicy,
+    build_benchmark_policies,
+)
+from agents.cnc_coordinator import CNCSafetyCoordinator
+from config import SCENARIO_PRESETS, build_config
+from envs.tsn_edge_env import TSNEdgeOffloadingEnv
+from experiments.milp_oracle import solve_exact_single_cycle_oracle
+from experiments.robustness_eval import run_robustness_suite
+from utils.runner import evaluate_all_methods, train_d3qn_pipeline
+from utils.stats import holm_bonferroni, summarize_paired_comparison
+
+
+def set_global_seed(seed: int) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+    torch.set_num_threads(4)
+
+
+def run_milp_optimality_gap(
+    episodes: int = 250,
+    eval_snapshots: int = 80,
+    multi_cycle_episodes: int = 5,
+    lambda_q: float = 1.0,
+    seed: int = 42,
+) -> Dict[str, Any]:
+    """
+    [S4] 소규모 M=10 (T1=2, T2=5, T3=3, F_edge=32 GHz) 정확 비선형 MINLP Oracle 비교:
+    1) 단일 사이클(1-Step) 정확 전역 최적해 대비 Optimality Gap (%) 및 풀이 시간 비교
+    2) 다중 사이클(40-Step Episode) Rolling 1-Step Exact MINLP vs 장기 학습 GCL-D3QN 비교
+    """
+    cfg_m10 = build_config(
+        scenario="default",
+        num_devices=10,
+        f_edge_ghz=32.0,
+        num_episodes=episodes,

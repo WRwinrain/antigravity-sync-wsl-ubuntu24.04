@@ -1,0 +1,11 @@
+The search for "site:github.com/sparkfun/qwiic_vl53l5cx_py "begin" OR "linux" OR "raspberry" OR "slow" OR "chunk" OR "issues"" returned the following summary:
+The search results from the `sparkfun/qwiic_vl53l5cx_py` repository show details regarding its setup, platform support, and known issues:
+
+* **Supported Platforms:** The package supports Python, MicroPython, and CircuitPython[1]. For standard Linux/Python platforms, it explicitly targets devices like the **Raspberry Pi** and NVIDIA Jetson Orin Nano (via the SparkFun Qwiic SHIM)[1].
+* **Known Issues:** An active bug report on the repository highlights an **I2C deadlock/infinite hang on `start_ranging()` when using 4x4 resolution** (`set_resolution(16)`)[2]. In this scenario, `check_data_ready()` never returns `True` due to a payload or block header parsing mismatch in Python compared to the C++ API[2]. As a temporary workaround, users run the sensor in its default **8x8 mode** and poll the 64 zones[2].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZbDYgXKnUaSlFvnE5D8At5x-J_lusPXv5kjNYF9q1TpN3FCFBUMp6eB_6yjOQHyJKSE8W3qSftR5uh05oXkSAYIXNeUIoNj8luBZ8i7VfGHwYUhe2_FyMeC4O0PnMNBGW35s=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrbn_wpa01vMmUixoHsYeolRSYBSzphS9k75YPn4sIxyBLIzeffsgUvExlCjOynmLdJ55tncjwUdWzyq_j54E-6K2xQqCnmdBzcnX0JQrD80JhncB7-6evWQ0zV2zXsR7C3wzhgUFiJcLrJUc=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

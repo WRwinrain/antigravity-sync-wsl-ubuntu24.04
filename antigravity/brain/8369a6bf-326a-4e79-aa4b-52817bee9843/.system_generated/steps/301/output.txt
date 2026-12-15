@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+T 6 [MDPI_1.7_abstract]: Highlights
+T 7 [MDPI_1.7_abstract]: This is an optional section, the goal of which is to increase the discoverability and readability of the article via search engines and other scholars. Highlights should not be a copy of the abstract, but a simple overview allowing the reader to quickly and simply find out what the article is about and what can be cited from it. Each of these parts should be up to 2 bullet points.
+T 8 [MDPI_3.1_text]: What are the main findings?
+T 9 [MDPI_3.8_bullet]: First bullet.
+T10 [MDPI_3.8_bullet]: Second bullet.
+T11 [MDPI_3.1_text]: What are the implications of the main findings?
+T12 [MDPI_3.8_bullet]: First bullet.
+T13 [MDPI_3.8_bullet]: Second bullet.
+T14 [MDPI_1.7_abstract]: Abstract
+T15 [MDPI_1.7_abstract]: A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the work. We strongly encourage authors to use the following style of structured abstracts, but without headings: (1) Background: Place the question addressed in a broad context and highlight the purpose of the study. (2) Methods: Briefly describe the main methods or treatments applied. (3) Results: Summarize the article’s main findings. (4) Conclusions: Indicate the main conclusions or interpretations. The abstract should be an objective representation of the article and it must not contain results that are not presented and substantiated in the main text and should not exaggerate the main conclusions.
+T16 [MDPI_1.8_keywords]: Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the article yet reasonably common within the subject discipline.)

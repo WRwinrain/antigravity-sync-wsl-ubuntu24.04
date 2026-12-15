@@ -1,0 +1,46 @@
+Command exited with code 0.
+
+Command output:
+[VL53L5CX] /dev/i2c-3 연결 및 초기화 시작 (backend=auto)...
+[Headless] 8x8 ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L5CX bus=3] state=INITIALIZING (Connecting / initializing VL53L5CX...)
+[VL53L5CX] 연결 완료: /dev/i2c-3 (0x29, backend=mock, 15Hz)
+
+[VL53L5CX bus=3] valid=62/64 | 18.6 Hz (mm)
+   1382  1400  1418  1436  1454  1472  1490   ---
+   1412  1430  1448  1466  1484  1502  1520  1538
+   1442  1460  1478  1496  1514  1532  1550  1568
+   1472  1490  1508   933   927   936  1580  1598
+   1502  1520   939   916   902   920  1610  1628
+   1532  1550   939   916   903   920  1640  1658
+   1562  1580  1598   934   928   937  1670  1688
+    ---  1610  1628  1646  1664  1682  1700  1718
+usage: test_8x8_tof.py [-h] [--bus [BUS ...]] [--force-bus] [--addr ADDR]
+                       [--freq-hz FREQ_HZ] [--backend {auto,ctypes,qwiic}]
+                       [--skip-init] [--no-fast-connect] [--flip-x] [--flip-y]
+                       [--min-m MIN_M] [--max-m MAX_M] [--save-dir SAVE_DIR]
+                       [--headless] [--mock] [--max-frames MAX_FRAMES]
+                       [--save-once]
+
+8x8 Zone ToF (VL53L5CX) 다중 I2C 버스 테스트 및 모니터링
+
+options:
+  -h, --help            show this help message and exit
+  --bus [BUS ...]       특정 I2C 버스 번호 지정 (미지정 시 /dev/i2c-* 자동 탐색)
+  --force-bus           --bus 지정 시 ID 프로브를 건너뛰고 강제 연결
+  --addr ADDR           I2C 주소 (기본: 0x29)
+  --freq-hz FREQ_HZ     8x8 측정 주기 Hz (1~15, 기본: 15)
+  --backend {auto,ctypes,qwiic}
+                        드라이버 백엔드 선택 (기본: auto = 고속 vl53l5cx-ctypes 우선)
+  --skip-init           펌웨어 업로드를 강제 생략 (센서 전원이 유지되어 이미 초기화된 경우 전용)
+  --no-fast-connect     최초 연결 시 skip_init 빠른 연결 시도를 끄고 즉시 펌웨어 업로드 수행
+  --flip-x              좌우 반전 적용
+  --flip-y              상하 반전 적용
+  --min-m MIN_M         컬러 스케일 최소 거리(m)
+  --max-m MAX_M         컬러 스케일 최대 거리(m)
+  --save-dir SAVE_DIR   TXT 저장 폴더
+  --headless            GUI 창 없이 콘솔 로그로만 모니터링
+  --mock                실제 센서 없이 가상 8x8 ToF 데이터로 동작 검증
+  --max-frames MAX_FRAMES
+                        headless 모드에서 지정 프레임 수 출력 후 종료 (0=무제한)
+  --save-once           첫 유효 프레임 수신 시 자동으로 TXT 1회 저장

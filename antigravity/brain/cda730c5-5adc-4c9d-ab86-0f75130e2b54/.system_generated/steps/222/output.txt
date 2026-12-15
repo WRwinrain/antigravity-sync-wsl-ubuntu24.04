@@ -1,0 +1,31 @@
+The search for ""vl53l5cx" python "skip_init" OR "without firmware" OR "already initialized"" returned the following summary:
+In Python wrappers for the STMicroelectronics **VL53L5CX** Time-of-Flight sensor (such as the `vl53l5cx-python` package), the initialization routine normally takes a few seconds because it has to upload a massive **~80+ KB firmware blob** over I2C every time the driver class is instantiated[1][2].
+
+If your hardware has **not lost power or been reset** since it was last initialized, you can bypass this slow download and initialization phase by passing the `skip_init=True` argument[1]:
+
+```python
+import vl53l5cx
+
+# Skip the ~80KB firmware upload/re-initialization for a faster startup
+tof = vl53l5cx.vl53l5cx(skip_init=True)
+
+# Configure and start ranging as normal
+tof.start_ranging()
+
+while True:
+  if tof.data_ready():
+    data = tof.get_data()
+    # Process your distance data here...
+```
+
+### Key Considerations:
+* **Power State:** `skip_init=True` will only work if the sensor is already powered, active, and retains its firmware state from a previous initialization[1]. If the sensor was power-cycled, hard-reset, or put into a deep sleep mode that wiped its volatile memory, skipping initialization will cause communication or data retrieval failures.
+* **I2C Speed:** If you *do* have to initialize the sensor freshly each time, ensure your I2C bus clock is running reliably at a higher rate (e.g., `400kHz` or higher) to minimize the multi-second boot delay[3][4].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbhoDUxSRme7yYuBcm4gWtN8sU2OVV0nVuMmaPo6hdZ4IJL3UWq8ishr39NEtYr1bV0DFHRCZ-TVas0M2l-wtDjD4tVlPUAHaLp0sfmfdclj2AC8v0SuAMshmeDfoiY8hTIi25eQZDhpI8sQEATreKRIj9OdLm)
+[2] [circuitpython.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsutyOCAfVxRNztmi-V5frgy1GoxHmplHlRKfFQI4h3k8uk8a08cMyEtDXsKzxUapOkaFVGAnWOsyFaGKp78f0wVs-s657ZzPiMc7A368agUIJzRWbpOFdlB-2xP4o9sxYbc3dAK0fkvI3PWsgZmRaaGnvmZiTfxM=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPHrvurKFy06wcVpbY1ViVSDUOIAV_3Lc6YiVVvaJPtVSjF63ekkU5OND7-fmYky5ijX04X4o26yu3Sz9qvdWai8lJmtcbWFo1i9c-wRZwBfa0X2u3q9MRq1U9br4Xi8A=)
+[4] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh3BpYAaOYlGDi-Dkhrk1DeaMXWNNeY2HBVyNVrdLzuh8JYUeDLTJT9hNabOwJJa2D246RELO8Rdc8M00EFOD2ocnRsd-g3Ss2Y41RTmhJk8OxkgaWMYmxXWccCmJl0sBW_1IawsODdqh2QbfkLewvplfyCVQv_9Y8tikHv5IJsucdcg5ACcs3UTMsc1KH7MZqRnM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,18 @@
+The search for ""joint" "offloading" "Time-Sensitive Networking" OR "TSN" paper title authors IEEE OR Elsevier OR MDPI" returned the following summary:
+Here are prominent peer-reviewed research papers from **IEEE**, **Elsevier**, and **MDPI** that investigate joint task offloading/scheduling strategies in conjunction with **Time-Sensitive Networking (TSN)**:
+
+### 1. 
+* **Paper Title:** *Determinacy-Oriented Task Offloading Scheduling Against DoS Attack for TSN-Based Edge Computing Architecture*[1]
+* **Authors:** Xin Li, Yingxiu Chen, Meihan Lin, Yonghui Liang, Cailian Chen, Qimin Xu, and Xinping Guan[1]
+* **Publisher / Source:** IEEE (*IEEE Transactions on Industrial Informatics*)[1]
+
+### 2. 
+* **Paper Title:** *Time-Triggered Task Offloading Scheduling in TSN-Based Edge Computing Power Networks*[2]
+* **Authors:** Hongrui Nie, Yang Wu, Weifeng Zhu, Jinzuo Zhong, Hang Yang, and Yu Zhou[2]
+* **Publisher / Source:** IEEE (*IEEE Access*)[2]
+
+Sources:
+[1] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeWPeNY92jx2n4b_d0AjwO9nXzrBFVMrdHPNJEPQwfmQccavIf_FSkc8wwmrVLbNtPuWFqn4fUTP9w2eKbrlXRas-7De5oNaSWV-XJUbgI5aiz0w==)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELrtJp8sJcnoeRx9mhXGefqZpJICTG7L9a7iIe38o3xCqsoYKc0FuQDbKuM4R17rFpOCkn7tUAslzBsXVW49b_uIf-gQTZoF7dIPWhUjjgU36VEIgCXsJ7VwzVuF0=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

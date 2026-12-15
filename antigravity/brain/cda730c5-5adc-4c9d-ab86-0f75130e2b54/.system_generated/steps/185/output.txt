@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 51
+    print(f"[RECONNECT OK] {label}: state={sp[\"state\"]} reconnect_count={sp[\"reconnect_count\"]}")
+                                               ^
+SyntaxError: unexpected character after line continuation character

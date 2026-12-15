@@ -1,0 +1,20 @@
+The search for "MDPI Sensors "Highlights" optional mandatory "What are the main findings"" returned the following summary:
+In the author guidelines for the MDPI journal ***Sensors***, the **"Highlights"** section is classified as **optional** (unlike some other MDPI journals where it has transitioned to mandatory)[1][2]. 
+
+Its purpose is to improve the discoverability, readability, and search engine optimization (SEO) of the article[1]. 
+
+When choosing to include the Highlights section, MDPI *Sensors* outlines a specific structure consisting of short bullet points divided into two primary prompts[1]:
+
+1. **What are the main findings?** (Up to 2 bullet points summarizing core results)[1]
+2. **What are the implications of the main findings?** (Up to 2 bullet points summarizing broader significance or impact)
+
+### Key Rules for MDPI Highlights:
+* **Not a copy of the abstract:** They should be distinct, simplified bullet points rather than lifted text[1].
+* **Concise format:** Each subsection should have a maximum of 2 bullet points[1].
+* **Purpose:** Designed so readers (and search engines) can quickly grasp what the article is about and what can be cited from it[1].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz0df1nZrv6HiqKmZo8tJ3PdYNtJph6wiRQlSVi7kJtciLQGsKAvLdALMmSN-a38PVRz6ju4xDSJnFV7ustlCDGsenPMjBmoma_AbMPzWUCI-WQ-at8LQpkyGa4q33u4aMNmNEYZkW)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJORV7U-HHLnowK7NDjBEsK1Owb1ytUKx-PNkhAdJBPPbaI4d6QuzOVA3jatBaxLRHaxFNcPP8H6bAER354Ra3Z7CGRl0XiZgtFDi7s_zbIWPpg_uhSit8sFA-uYlijxEYvTob_UY4eL-_zmIumBT33E34FfUjY8cE)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 winrain winrain 53 12월  2 11:04 /home/winrain/projects/MonoDistVision/venvs/base/bin/python -> /home/winrain/miniconda3/envs/unidepth/bin/python3.10
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 /home/winrain/projects/MonoDistVision/venvs/base/bin/python3 -> python
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 /home/winrain/projects/MonoDistVision/venvs/base/bin/python3.10 -> python
+/home/winrain/.local/bin/uv

@@ -1,0 +1,98 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:4:향후 `MDV/hardware/` 모듈로 최소한의 수정만으로 이식할 수 있도록
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:8:from __future__ import annotations
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:10:from dataclasses import dataclass
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:11:from datetime import datetime
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:12:import glob
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:13:import os
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:14:from pathlib import Path
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:15:import re
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:16:import sys
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:17:import tempfile
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:18:from typing import Any, Dict, List, Optional, Sequence, Tuple
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:20:import numpy as np
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:23:PROJECT_ROOT = CURRENT_DIR.parents[1]
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:24:for _p in (str(CURRENT_DIR), str(PROJECT_ROOT)):
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:29:    from MDV.sensors.tof_zone import _depth_to_bgr as _mdv_depth_to_bgr
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:40:    """1D / 8x8 ToF 센서 공용 측정 컨테이너 (향후 MDV/hardware 표준 컨테이너 호환)."""
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:59:    MDV/sensors/tof_zone.py의 `_depth_to_bgr`과 동일한 컬러 스케일을 공유합니다.
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:110:        from smbus2 import SMBus, i2c_msg
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:114:        ) from exc
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:183:    """SensorReading을 `MDV/sensors` 및 `dataset_manager` 표준 섹션형 `.txt` 문자열로 직렬화합니다.
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:185:    반환 문자열은 `MDV.sensors.get_sensor_handler(...).parse_measurement()`로
+/home/winrain/projects/MonoDistVision/test/data_collection/i2c_utils.py:271:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:12:  4. `s` 키 입력 시 현재 시점의 측정값을 `MDV/sensors/` 및 `dataset_manager` 표준 섹션형 `.txt`로 저장
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:22:from __future__ import annotations
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:24:import argparse
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:25:import math
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:26:from pathlib import Path
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:27:import sys
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:28:import threading
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:29:import time
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:30:from typing import Dict, List, Optional, Sequence, Tuple
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:32:import numpy as np
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:35:PROJECT_ROOT = SCRIPT_DIR.parents[1]
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:36:for _p in (str(SCRIPT_DIR), str(PROJECT_ROOT)):
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:40:from i2c_utils import (
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:88:            import qwiic_i2c
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:89:            import qwiic_vl53l1x
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:107:            import VL53L1X
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:120:            ) from exc
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:485:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:622:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:687:            import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_1d_tof.py:689:            win_name = "MDV Test - 1D ToF (VL53L1X)"
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:12:  4. `s` 키 입력 시 현재 시점의 8x8 측정값을 `MDV/sensors/` 및 `dataset_manager` 표준 섹션형 `.txt`로 저장
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:22:from __future__ import annotations
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:24:import argparse
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:25:import math
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:26:from pathlib import Path
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:27:import sys
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:28:import threading
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:29:import time
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:30:from typing import Dict, List, Optional, Sequence, Tuple
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:32:import numpy as np
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:35:PROJECT_ROOT = SCRIPT_DIR.parents[1]
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:36:for _p in (str(SCRIPT_DIR), str(PROJECT_ROOT)):
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:40:from i2c_utils import (
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:94:            import qwiic_i2c
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:95:            import qwiic_vl53l5cx
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:115:            import vl53l5cx_ctypes
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:133:            ) from exc
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:540:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:696:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:766:            import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_8x8_tof.py:768:            win_name = "MDV Test - 8x8 Zone ToF (VL53L5CX)"
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:8:     CLI(`--cti`), 환경변수(`MDV_CTI_PATH`), 설정파일(`.camera_cti_config.json`), 실행 중 단축키(`c`)로 경로 수정 가능
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:22:from __future__ import annotations
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:24:import argparse
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:25:from dataclasses import dataclass
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:26:from datetime import datetime
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:27:import json
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:28:import os
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:29:from pathlib import Path
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:30:import queue
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:31:import sys
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:32:import threading
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:33:import time
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:34:from typing import Any, Dict, List, Optional, Tuple
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:36:import numpy as np
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:39:PROJECT_ROOT = SCRIPT_DIR.parents[1]
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:40:for _p in (str(SCRIPT_DIR), str(PROJECT_ROOT)):
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:44:from i2c_utils import atomic_write_text, can_use_opencv_gui
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:60:    """산업용 카메라 표준 프레임 컨테이너 (향후 MDV/hardware 공용 계약 호환)."""
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:93:    """우선순위: CLI(--cti) -> 저장 설정파일 -> 환경변수(MDV_CTI_PATH) -> 라즈베리파이 기본 경로."""
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:99:    env_val = os.environ.get("MDV_CTI_PATH", "").strip()
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:114:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:191:        import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:269:        import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:353:            from harvesters.core import Harvester
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:469:        import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:538:        import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:540:        sample_dir = PROJECT_ROOT / "test" / "sensor_calibration" / "test_input"
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:565:        import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:651:    import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:772:            import cv2
+/home/winrain/projects/MonoDistVision/test/data_collection/test_camera.py:774:            win_name = "MDV Test - Hikrobot MV-CA050-12GC (Harvesters)"

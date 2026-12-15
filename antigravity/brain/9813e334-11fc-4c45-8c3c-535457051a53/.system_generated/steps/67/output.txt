@@ -1,0 +1,1 @@
+{"results":[{"id":"antigravity-plugins-official/plugin/scientific-literature","name":"Scientific Literature","kind":"plugin","description":"Search, synthesize, and review scientific literature, clinical trials, and preprints."}]}

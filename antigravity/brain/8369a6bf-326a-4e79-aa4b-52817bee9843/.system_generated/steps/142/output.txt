@@ -1,0 +1,11 @@
+Task: 8369a6bf-326a-4e79-aa4b-52817bee9843/task-89
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/8369a6bf-326a-4e79-aa4b-52817bee9843/.system_generated/tasks/task-89.log
+Log output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-ggb2lzow because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Device: CUDA NVIDIA GeForce RTX 3060
+
+[Exp 2-4] 5-Seed Unconfounded Ablation + Fixed Sweeps + 5-Seed Robustness...
+
+Last progress: 10m10s ago

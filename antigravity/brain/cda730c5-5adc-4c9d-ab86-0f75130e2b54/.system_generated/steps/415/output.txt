@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[Camera][Patch] GenTL Port.url_info_list UnicodeDecodeError 우회 ('utf-8' codec can't decode byte 0xed in position 0: unexpected end of data) -> 빈 목록([]) 반환
+[Camera][Patch] Device._create_node_map 로컬 포트 오류 우회 (RuntimeError: The target port does not hold any URL.) -> node_map=None
+[Camera][Patch] GenTL Port.url_info_list UnicodeDecodeError 우회 ('utf-8' codec can't decode byte 0xed in position 0: unexpected end of data) -> 빈 목록([]) 반환
+2-STAGE HARVESTERS PATCH UNIT TEST OK

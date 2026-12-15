@@ -1,0 +1,31 @@
+The search for "site:github.com/sparkfun/Qwiic_VL53L1X_Py "set_distance_mode" OR "check_for_data_ready" OR "get_range_status"" returned the following summary:
+Based on the SparkFun Qwiic VL53L1X Python package (`sparkfun/Qwiic_VL53L1X_Py`), here are the definitions and descriptions for the methods you queried:
+
+### 1. `set_distance_mode(DM)`
+* **Description:** Programs the distance mode of the sensor[1].
+* **Parameters:** 
+  * `DM` (int): 
+    * `1` — Short mode (max distance is limited to ~1.3 m, provides better ambient light immunity)[2].
+    * `2` — Long mode (can range up to 4 m in the dark with a 200 ms timing budget; **default**)[2].
+
+### 2. `check_for_data_ready()`
+* **Description:** Checks if new ranging data is available by polling the dedicated sensor register[3].
+* **Returns:** 
+  * `1` (or `True`) — Data is ready[3].
+  * `0` (or `False`) — Data is not ready yet[3].
+
+### 3. `get_range_status()`
+* **Description:** Returns the ranging status error code for the latest measurement[4].
+* **Returns:** Ranging status error code (integer)[4]:
+  * `0` — No error[4]
+  * `1` — Sigma failed (measurement variance is too high)[4]
+  * `2` — Signal failed (returned signal is too weak)[4]
+  * `7` — Wrap-around (target distance is ambiguous due to phase wrap-around)[4]
+
+Sources:
+[1] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn_OJ-ev_8c_09fhOJbs1mPCk8THyJHcVMft2cicdR-8DUaNZd9uRZqW6fKaQuURTru_nl2nBNKsc_Aqt_2X1hwRdz7kvqd8qXYz3gR2Mg49hd129iCiLiKNI90_3o2iUF1i-16OmV7gxGuXoPPuJW2_I=)
+[2] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_A-ulM8PJlhRLI3rwzQVslsHzXm5HngO4u0QBvlZUGR9wuJfLGUvDG1PBNjUE7OykmzuQL7C-p_P47_Oro3Eh_uF7pxKQ4idh9ORT_31FajTBRh_rfIOMpJy09RSNrycm5W55V8-qEOUY580gMU0dmL6lpqI8ZXx-lTo6Z-wIAYJ8)
+[3] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn_OJ-ev_8c_09fhOJbs1mPCk8THyJHcVMft2cicdR-8DUaNZd9uRZqW6fKaQuURTru_nl2nBNKsc_Aqt_2X1hwRdz7kvqd8qXYz3gR2Mg49hd129iCiLiKNI90_3o2iUF1i-16OmV7gxGuXoPPuJW2_I=)
+[4] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn_OJ-ev_8c_09fhOJbs1mPCk8THyJHcVMft2cicdR-8DUaNZd9uRZqW6fKaQuURTru_nl2nBNKsc_Aqt_2X1hwRdz7kvqd8qXYz3gR2Mg49hd129iCiLiKNI90_3o2iUF1i-16OmV7gxGuXoPPuJW2_I=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

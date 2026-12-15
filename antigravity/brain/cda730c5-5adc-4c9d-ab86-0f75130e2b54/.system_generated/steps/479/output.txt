@@ -1,0 +1,143 @@
+Command exited with code 0.
+
+Command output:
+MDV/sensors
+MDV/sensors/__init__.py
+MDV/sensors/__pycache__
+MDV/sensors/__pycache__/__init__.cpython-310.pyc
+MDV/sensors/__pycache__/__init__.cpython-312.pyc
+MDV/sensors/__pycache__/base.cpython-310.pyc
+MDV/sensors/__pycache__/base.cpython-312.pyc
+MDV/sensors/__pycache__/registry.cpython-310.pyc
+MDV/sensors/__pycache__/registry.cpython-312.pyc
+MDV/sensors/__pycache__/tof_1d.cpython-310.pyc
+MDV/sensors/__pycache__/tof_1d.cpython-312.pyc
+MDV/sensors/__pycache__/tof_zone.cpython-310.pyc
+MDV/sensors/__pycache__/tof_zone.cpython-312.pyc
+MDV/sensors/base.py
+MDV/sensors/presets.json
+MDV/sensors/registry.py
+MDV/sensors/samples
+MDV/sensors/samples/.gitkeep
+MDV/sensors/tof_1d.py
+MDV/sensors/tof_zone.py
+dataset_manager
+dataset_manager/__pycache__
+dataset_manager/__pycache__/app.cpython-312.pyc
+dataset_manager/app.py
+dataset_manager/requirements.txt
+dataset_manager/routers
+dataset_manager/routers/__init__.py
+dataset_manager/routers/__pycache__
+dataset_manager/routers/__pycache__/__init__.cpython-310.pyc
+dataset_manager/routers/__pycache__/__init__.cpython-312.pyc
+dataset_manager/routers/__pycache__/calibration.cpython-310.pyc
+dataset_manager/routers/__pycache__/calibration.cpython-312.pyc
+dataset_manager/routers/__pycache__/images.cpython-310.pyc
+dataset_manager/routers/__pycache__/images.cpython-312.pyc
+dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc
+dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc
+dataset_manager/routers/__pycache__/sensor_calibration.cpython-310.pyc
+dataset_manager/routers/__pycache__/sensor_calibration.cpython-312.pyc
+dataset_manager/routers/calibration.py
+dataset_manager/routers/images.py
+dataset_manager/routers/scenarios.py
+dataset_manager/routers/sensor_calibration.py
+dataset_manager/schemas
+dataset_manager/schemas/__init__.py
+dataset_manager/schemas/__pycache__
+dataset_manager/schemas/__pycache__/__init__.cpython-310.pyc
+dataset_manager/schemas/__pycache__/__init__.cpython-312.pyc
+dataset_manager/schemas/__pycache__/models.cpython-310.pyc
+dataset_manager/schemas/__pycache__/models.cpython-312.pyc
+dataset_manager/schemas/models.py
+dataset_manager/services
+dataset_manager/services/__init__.py
+dataset_manager/services/__pycache__
+dataset_manager/services/__pycache__/__init__.cpython-310.pyc
+dataset_manager/services/__pycache__/__init__.cpython-312.pyc
+dataset_manager/services/__pycache__/calibration_service.cpython-310.pyc
+dataset_manager/services/__pycache__/calibration_service.cpython-312.pyc
+dataset_manager/services/__pycache__/image_service.cpython-310.pyc
+dataset_manager/services/__pycache__/image_service.cpython-312.pyc
+dataset_manager/services/__pycache__/sensor_service.cpython-310.pyc
+dataset_manager/services/__pycache__/sensor_service.cpython-312.pyc
+dataset_manager/services/__pycache__/storage_service.cpython-310.pyc
+dataset_manager/services/__pycache__/storage_service.cpython-312.pyc
+dataset_manager/services/calibration_service.py
+dataset_manager/services/image_service.py
+dataset_manager/services/sensor_service.py
+dataset_manager/services/storage_service.py
+dataset_manager/static
+dataset_manager/static/css
+dataset_manager/static/css/style.css
+dataset_manager/static/index.html
+dataset_manager/static/js
+dataset_manager/static/js/api.js
+dataset_manager/static/js/calibration.js
+dataset_manager/static/js/canvas.js
+dataset_manager/static/js/explorer.js
+dataset_manager/static/js/i18n.js
+dataset_manager/static/js/main.js
+dataset_manager/static/js/measurements.js
+dataset_manager/static/js/sensor_calibration.js
+dataset_manager/static/js/state.js
+test/sensor_calibration/test_input
+test/sensor_calibration/test_input/01_1DToF_sample
+test/sensor_calibration/test_input/01_1DToF_sample/001. Image_20260828160535698
+test/sensor_calibration/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.json
+test/sensor_calibration/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.raw_backup
+test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358
+test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.json
+test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.raw_backup
+test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612
+test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.json
+test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.raw_backup
+test/sensor_calibration/test_input/01_1DToF_sample/004. Image_20260828160925872
+test/sensor_calibration/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.json
+test/sensor_calibration/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.raw_backup
+test/sensor_calibration/test_input/01_1DToF_sample/01_1DToF_sample.json
+test/sensor_calibration/test_input/01_1DToF_sample/calibration
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/001. Image_20261104121508400.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/002. Image_20261104121645839.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/003. Image_20261104120947519.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/004. Image_20261104121029012.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/005. Image_20261104121104879.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/006. Image_20261104121233789.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/007. Image_20261104121400640.bmp
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/calib_config.json
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/calib_corners_cache.json
+test/sensor_calibration/test_input/01_1DToF_sample/calibration/calib_result.json
+test/sensor_calibration/test_input/02_8x8ToF_sample
+test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860
+test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.raw_backup
+test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753
+test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.raw_backup
+test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496
+test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.raw_backup
+test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257
+test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.raw_backup
+test/sensor_calibration/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/001. Image_20261104121508400.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/002. Image_20261104121645839.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/003. Image_20261104120947519.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/004. Image_20261104121029012.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/005. Image_20261104121104879.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/006. Image_20261104121233789.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/007. Image_20261104121400640.bmp
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/calib_config.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/calib_corners_cache.json
+test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/calib_result.json

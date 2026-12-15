@@ -1,0 +1,43 @@
+The search for ""Deep-Reinforcement-Learning-Based Scheduler for Time-Aware Shaper" OR "Timeslot Scheduling with Reinforcement Learning Using a Double Deep Q-Network" abstract method" returned the following summary:
+Here are the abstracts and key methodologies for the two requested networking and scheduling papers:
+
+---
+
+### 1. "Deep-Reinforcement-Learning-Based Scheduler for Time-Aware Shaper" 
+*(Note: Often published as "Deep-Reinforcement-Learning-based Scheduler for Time-Aware Shaper in In-Vehicle Networks" / "Fast Time-Aware Shaper Scheduling for In-Vehicle Networks via Deep Reinforcement Learning")*[1][2]
+
+* **Abstract Summary:**
+  Modern distributed systems (such as software-defined vehicles and automotive Ethernet) rely on Time-Sensitive Networking (TSN) and the Time-Aware Shaper (TAS) to guarantee deterministic, low-latency communication for critical data traffic[1][2]. However, generating and updating TAS schedules that adapt to dynamically evolving traffic patterns is an NP-hard problem that traditional heuristics or static optimization methods struggle to solve efficiently[3]. This work introduces an adaptive Deep Reinforcement Learning (DRL) scheduler that learns to configure TAS schedules directly from the network state while satisfying strict timing and standard-compliance requirements[1][2].
+* **Methodology:**
+  * **Network Representation:** Uses Graph Neural Networks (GNNs) to encode complex in-vehicle network topologies, routing paths, and multi-class traffic workloads[4][2].
+  * **RL Framework:** Models the scheduling task as a Markov Decision Process (MDP) where the DRL agent interacts with the network environment to learn scheduling policies[2].
+  * **Optimization Goal:** Balances conflicting objectives including deadline satisfaction success rates, low packet latency, and near-ideal resource/bandwidth utilization[1][2].
+  * **Validation:** Combines the learning agent with analytical validation rules to ensure standard compliance, outperforming traditional heuristics like Earliest Deadline First (EDF)[1][2].
+
+---
+
+### 2. "Timeslot Scheduling with Reinforcement Learning Using a Double Deep Q-Network" 
+*(Published by Jihye Ryu et al., Electronics / KICS)*[5][6]
+
+* **Abstract Summary:**
+  To address the limitations of conventional fixed priority schemes (like Strict Priority or Weighted Round Robin) in adapting to dynamic network traffic and diverse quality-of-service (QoS) requirements, this paper proposes a timeslot packet scheduling algorithm using a Double Deep Q-Network (DDQN)[5][7]. The objective is to autonomously manage priority queues and slot allocations so that more time-critical packets successfully meet their deadlines[5][8].
+* **Methodology:**
+  * **Environment Modeling:** Implements a timeslot-based network simulation environment (using tools like SimPy) featuring single-node and multi-node topologies with mixed-priority traffic flows[8][9].
+  * **DDQN Agent:** Utilizes a Double Deep Q-Network to mitigate the overestimation bias inherent in standard DQN, determining the optimal scheduling action (which packet stream to serve next) based on current network states[5][8].
+  * **Reward Function Design:** Constructs a custom reward function formulated around:
+    1. The difference/margin between a packet’s estimated transmission delay and its strict deadline.
+    2. The pre-defined priority level of the packet[5].
+  * **Performance Evaluation:** Compares the DDQN agent against conventional heuristics (Strict Priority and Weighted Round Robin), demonstrating higher cumulative rewards (scores) and a greater percentage of packets delivered within deadlines[8][9].
+
+Sources:
+[1] [estue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESz9nqYOTA4fQ-nRpPaLTYFUpQ5PHN3o6XdmJZDhQ2SIqs0rLDfqRGRU_80_4keKwaynVoYk5r7q7CBP6bCh70ntgh1lrDX5tE1DGqNnwlv5LTAjeugfEasXn6r43l7TjmT89Fshnl8BneBgPfNenT)
+[2] [tue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZae2lUWc3fzyhiH7jjnMyG-owyTOOYcicbAKt0UKLwXcbS26bnirZb3xfVc1EeLCao6GUYQ2yrSLw4_7aQ-Pqc8WmLPIBeWEWBRoOBENH16RR_XR69B7-DwRUt1fMu1FwiaLbFrMLtb2p7oMYpgeZeQD64Vd5di8Rwo9ijjHlICQw-FGnn8_kRomvc1z9-RhW2Np7-1S1XIvN9Hoqmg4YfCc5otk=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn9MZr_B-kn-fp_nH51Gbu8bY_CO8lDChTDRI-1bZH6s7wBufFtKN095d1XlQesw41xNXKZfSTEaSp1elCNu35Kjx1BWp5xQBeL2aNthVrazyIzW06fzDKe5Xgs9Oz)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcLFIQXQp7YXUbkKq_0H6FcVq5KyAm1o1E7_jwe5OrpLfJ3YdQjeQTpEYpHzz0IKBDctdO89iJJBpiasdcXzZvkZpJWnFu8Xn2p6t8jPM7PZ1wHenm_P7v0QuufC5MDOVK7RSSMIEH2EoGoXO5AtIhQhUwOTkei334FwhNtMm0EwTXu_iLjdD_5WsWVNhovmF5uq6wyb2WDdekS7LfW1bsxCm95GzfUywxQurNxzZ7cjahxjIjFN3MNL0qvtZm-XFvqQ==)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcNX8HIGH6xDbN7akFKJnD6jr2V9_4NKFlbS_swgFpJbmE3MAUReOU_oIFE14bsSvCD88xiWxVmSZcbRn1zyhJmPLZmkIfOcytVnG3N2PV0SXQjayFqWGpcK5VwOeG)
+[6] [openalex.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsf8jjJdgbif51m5wElN4bBGOtvTzSIaBibK5mGmMoKB2U_NR0xON8inanEDMApTUQeFZGjvMIDjYC2BMiF8fuMmlzNgS_weawSGuPnNlnrtqSx0TzrQ==)
+[7] [etri.re.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyCjjvq5On-DHYqO-Jdk-YTEQmemWJ4D1XGuN9v8nyNo51JQWYf-N1pMW40EG8POfMHpwSRtef_AVCc4oPmC8TS-ePrqZ54c3p751yS4RR6N3cNALLEuJ-wywb_4Jn9s45IT8Pampx)
+[8] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqnyxkYgRdmLUburk95eG501m5v2XMYDis15IrhSuqoQvoe4XTQ9sPthSIz5U_vGoNtquXV7njzuNYehFBxkNB30c-qAlvaUQm7sO3K4KDSR0hgPJab-l-XFEAI6Fk1jCwMCdnTnxM4YGcoLICt5M=)
+[9] [dbpia.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw-f4Q22M53cSEcQe7qGj8tlffn4_4GN1LoNnIwBMlMdGV6h1Fe-I4KMvRyD0T1k4SWtj2YAW4Nsv3vZYPCWXfON_H57NE7lg6Hl11oA1IIcbcv8WXUNGTSX5GtzvUzHBPtfq78zc5BO9KrX5MBArppQimCbFm0w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

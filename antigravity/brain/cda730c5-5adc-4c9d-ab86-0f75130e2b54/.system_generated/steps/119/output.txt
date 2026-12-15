@@ -1,0 +1,105 @@
+The search for ""adafruit-circuitpython-vl53l1x" OR "VL53L1X" "smbus2" raspberry pi multiple i2c bus" returned the following summary:
+Using multiple **VL53L1X** Time-of-Flight sensors on a Raspberry Pi across **multiple I2C buses** using Python libraries like `smbus2` or the Adafruit CircuitPython ecosystem (`adafruit-circuitpython-vl53l1x` / `vl53l1x`) involves handling a common hardware constraint: **all VL53L1X sensors boot up with the exact same default I2C address (`0x29`)[1].**
+
+When utilizing multiple I2C buses (such as the default hardware bus `i2c-1` and an additional software/GPIO-based I2C bus like `i2c-3`[2] enabled via `dtoverlay=i2c-gpio`), you have two distinct architectural approaches depending on your chosen library.
+
+---
+
+### Option 1: Using `smbus2` and the `vl53l1x` package (Pimoroni/Community Driver)
+The PyPI package `vl53l1x` relies natively on `smbus2`[1]. It natively supports specifying *which* Linux I2C bus number you want to target via the `i2c_bus` parameter[1].
+
+If you have multiple buses, you can isolate sensors by putting them on separate physical/software buses (e.g., Sensor A on `i2c-1`, Sensor B on `i2c-3`). 
+
+#### Example Code (`smbus2` / `vl53l1x` package):
+```python
+import time
+import VL53L1X
+
+# Initialize Sensor 1 on I2C bus 1, default address 0x29
+tof1 = VL53L1X.VL53L1X(i2c_bus=1, i2c_address=0x29)
+tof1.open()
+tof1.start_ranging(1)  # 1 = Short range, 2 = Medium, 3 = Long
+
+# Initialize Sensor 2 on a secondary I2C bus (e.g., i2c-3 created via i2c-gpio overlay)
+# If Sensor 2 is also at 0x29, it won't conflict with Sensor 1 because it's on a separate bus!
+tof2 = VL53L1X.VL53L1X(i2c_bus=3, i2c_address=0x29)
+tof2.open()
+tof2.start_ranging(1)
+
+try:
+  while True:
+    dist1 = tof1.get_distance()
+    dist2 = tof2.get_distance()
+    print(f"Sensor on Bus 1: {dist1} mm | Sensor on Bus 3: {dist2} mm")
+    time.sleep(0.1)
+
+finally:
+  tof1.stop_ranging()
+  tof2.stop_ranging()
+```
+
+#### How to enable multiple buses for `smbus2` on Raspberry Pi:
+1. Open `/boot/config.txt` (or `/boot/firmware/config.txt` on newer Raspberry Pi OS versions).
+2. Add a software I2C overlay designating custom GPIO pins[2]:
+   ```text
+   dtoverlay=i2c-gpio,bus=3,i2c_gpio_sda=23,i2c_gpio_scl=24
+   ```
+3. Reboot the Pi. Running `i2cdetect -l` should show `i2c-1` and `i2c-3`[2].
+
+---
+
+### Option 2: Using CircuitPython (`adafruit-circuitpython-vl53l1x`)
+If you prefer Adafruit's CircuitPython libraries (`adafruit_vl53l1x`), bus management is handled via `board.I2C()` or `busio.I2C()`[3]. 
+
+While CircuitPython on Linux maps `board.I2C()` to `/dev/i2c-1` by default, you can explicitly initialize custom buses using `busio.I2C` pointing to different SCL/SDA pins. 
+
+However, **if you have more than one sensor per bus**, changing individual I2C addresses dynamically using the sensor's **XSHUT (Shutdown) pin** is required[4]. If you are distributing sensors across *different* buses, you only need XSHUT if a single bus still hosts more than one sensor[4].
+
+#### Example Code (CircuitPython with Multiple Buses):
+```python
+import time
+import board
+import busio
+import adafruit_vl53l1x
+
+# Define Bus 1 (Default Raspberry Pi SCL/SDA pins: GPIO 3 and GPIO 2)
+i2c_bus_1 = board.I2C()
+
+# Define Bus 3 (Using alternative GPIO pins via busio, e.g., GPIO 24 for SCL, GPIO 23 for SDA)
+# Ensure you have enabled i2c-gpio or compatible pin definitions in your environment
+i2c_bus_3 = busio.I2C(scl=board.D24, sda=board.D23)
+
+# Initialize sensors on separate buses
+sensor_bus1 = adafruit_vl53l1x.VL53L1X(i2c_bus_1)
+sensor_bus3 = adafruit_vl53l1x.VL53L1X(i2c_bus_3)
+
+sensor_bus1.start_ranging()
+sensor_bus3.start_ranging()
+
+while True:
+  if sensor_bus1.data_ready:
+    print(f"Bus 1 Distance: {sensor_bus1.distance} cm")
+    sensor_bus1.clear_interrupt()
+
+  if sensor_bus3.data_ready:
+    print(f"Bus 3 Distance: {sensor_bus3.distance} cm")
+    sensor_bus3.clear_interrupt()
+
+  time.sleep(0.05)
+```
+
+---
+
+### Key Takeaways & Best Practices
+1. **When to use Multiple Buses vs. Address Changing:** 
+   * If you only have **2 sensors**, putting them on **separate I2C buses** (e.g., `i2c-1` and an `i2c-gpio` software bus) lets you keep both at address `0x29` without messing with XSHUT wiring logic[2].
+   * If you have **3+ sensors**, combining multiple buses *and* changing secondary addresses via XSHUT re-mapping allows scaling to a large array of sensors[4].
+2. **Power Constraints:** Each VL53L1X draws roughly ~19mA during active ranging[3]. Ensure your Raspberry Pi's 3.3V rail can handle the combined current if you are powering multiple sensors directly from the board[3]. For more than 2–3 sensors, power them via an external 3.3V regulated power supply (sharing a common Ground with the Pi).
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH397xGu8A2sfe442dPFULgTztPmnA5VXYSyPwAV4Vy9dFxMHOghXjNNkpooSzqvuDj7KAnrtr2Uu7kokHewe49vt8lBDJdcgSt7fUdJ-I70rekLyU7A0=)
+[2] [raspberrypi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9QnbwWlgvQTe2OxS__OZibttjH8Ucg6bGQT7flE6Bs5pXs2NbsBhm063Sge9cxC45GPAV74eYtwUZ520WTPyMDEgm6TZYOCixt5dedj8FzYUcoQkyjeUhmyLxqLbv_ja7i4Hwu5syx9B9fQ==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOwXuWterAd2bt8to2MVB0sG4F5it5L0YbLSEoXsLfa4U4a6Ug1HeI4-DPE_6ZVDiKG37DXhdLJvwF61n88RX_hhj5vlH9Uk2Pl_f4jBK2yN8bVKQUSUKYCH1wzT5ZveyXvXpOwHEhD-75sK-dIrrS82neUjtwrUmD0gYMHbehQhivpoGa18eRX4JvrkdHYPxe7iG_yrQwKYwnUAYNBjz4jTZY_7USwr9mXrU=)
+[4] [ros.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBl_38xYh74Xe6lb4fEncjvG92TyiE8Z1SGwOtVOh27Vj_rJp2X8cwMDBH5PcqPQhX4UNbf6U0D9ZAELDlBLYMIqW0vpWix_x7NWQ058oOg6jN4hHeIrFaOpikHG7EyZ0ClrdUrjo6QDesNbRwywe4U20a3fBCml7snx7F_x7RYxuey_eHSv-xfSz7)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

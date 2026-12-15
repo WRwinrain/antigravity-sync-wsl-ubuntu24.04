@@ -1,0 +1,23 @@
+The search for ""Time-Sensitive" "DVFS" "offloading" "reinforcement learning" OR "DRL" paper title authors year" returned the following summary:
+Here are prominent papers matching your search criteria on time-sensitive computation offloading, dynamic voltage and frequency scaling (DVFS), and deep reinforcement learning (DRL) / reinforcement learning:
+
+1. **Title:** Energy-Efficient Computation Offloading With DVFS Using Deep Reinforcement Learning for Time-Critical IoT Applications in Edge Computing[1]
+   * **Authors:** Saroj Kumar Panda, Man Lin, and Ti Zhou[2]
+   * **Year:** 2023 (Published in *IEEE Internet of Things Journal*, 2022/2023)[3][2]
+
+2. **Title:** Energy-Efficient Computation with DVFS using Deep Reinforcement Learning for Multi-Task Systems in Edge Computing[4]
+   * **Authors:** Xinyi Li, Ti Zhou, Man Lin, et al.[2][5]
+   * **Year:** 2024 / 2025 (arXiv preprint / ongoing research)[4][3]
+
+3. **Title:** CPU frequency scheduling of real-time applications on embedded devices with temporal encoding-based deep reinforcement learning[2]
+   * **Authors:** Ti Zhou and Man Lin[2]
+   * **Year:** 2023[2]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJoJOPYyR8lqBxXEvRhhxmfdYXkKlpgNySDPl2zUUqkxr_ueLaLHOCrbwrzx6SHzHUXHN054Ibl3f9DtIvBfATmBaUIIY5W4iJ4RnaynD8LNIn0gAz2t966tGA3UFjOuVXbES24XAazyXll4m0FkOaxhiXY_VtMvb76VOe9esw_n5WHj1lpFm4EyQV9pevL9BSSEAfKzhT8ac6eJt9Hn9wbdXcigizADX0jpb68VF6xo_1fx8nL2KKA6lFnmDKbno=)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH-JonJ5vuuxEb1MpcZkcaSZyTaCdGrfdr6Z2HoPF4PTZU7ZAr7dnOUVXcjyaavyMPgO2BmvoVauK8op44xVyPl1g_OgnRM3pF4hTxlPN5aUsLwJc1r7-6Hpa_2-pRlZw1eFLzJ8Cz90AJtiTO4eNIBlK8zKhATLzZ9FRKp57hPAxyj99YgPZy8095rybX4Ia7ZLyMTn-Al4AkjpSYbPVhZ6MkOQvtkXFm0vljijZUi8XefpGprOTavAswvNMkh-HEskFIBzjSQrrFwglRKH8-Oyq0o4KUccU-8w==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWW3vP18MLaimiw9KTkOPhAkj1aS9LTiUjeYNKBPixERXYBYTTljv4LllGHfZPvS4eJlC7eAn_QVeMTkmM0GyeBCFugeXIyXku4SUbtKRjdzJtq3SBKef6)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU-Mzk86Og7pvutcIn7WbIjMpfKQBmnU-YH4GvFaJDIsc1bpFE0s91VQhP80VeoMf_GhOnsfXS1r1S5h4FFK5QsOpoO8DuLBNeBIymy2PN2OTJPp7R_AJd)
+[5] [themoonlight.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3uX3gLLTZ8H73AYnULI4GP6WY0vDsgSN-6aJM2g7hTQv23_76JQ2CTXpxsz6HcX-2dzDYUYkQchpdklVv_IluZsLi7vx3QeJ5jn1ZHwzo5Lq2bcmWr4kRxRz1KmyoD3g-2I2lPIv25yXJXfg6jQwwQ8B5yWhGjXWehy0lAjvwgf5SVMv1IzYVitfQmhMtgdgPWMqBsF8_PPWMnHY2GrG2FdgFNqMLsYt8aApenGYdz46fLtdAPVkDcVLq28LliergdnWttQt1Mmpos_Wl)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

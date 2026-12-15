@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+2026-12-15 16:29:53.912 [INFO] 로그 파일 기록 시작: /tmp/mdv_v5/logs/test_camera_nopatch_20261215_162953.log
+2026-12-15 16:29:53.918 [INFO] === test_camera_nopatch 시작 | OS=Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39 | Python=3.12.3 | mock=False | log=/tmp/mdv_v5/logs/test_camera_nopatch_20261215_162953.log ===
+2026-12-15 16:29:53.918 [INFO] [Camera] 자동 설정 적용 (mock=False, cti=/tmp/nonexistent_test.cti, index=0, pixel_format=(카메라 기본), photo_ext=bmp)
+2026-12-15 16:29:53.918 [INFO] [Camera] 연결 시도 시작 (mock=False, device_index=0, cti=/tmp/nonexistent_test.cti)
+2026-12-15 16:29:53.918 [INFO] [Camera] 환경 정보: LD_LIBRARY_PATH=/usr/lib/wsl/lib: | GENICAM_GENTL64_PATH=(미설정)
+2026-12-15 16:29:53.918 [ERROR] [Camera Error] CTI 파일을 찾을 수 없습니다: /tmp/nonexistent_test.cti.
+라즈베리파이 64-bit GigE 기본 경로: /opt/MVS/lib/aarch64/MvProducerGEV.cti
+2026-12-15 16:29:53.919 [INFO] [Headless] 카메라 모니터링 시작 (Ctrl+C로 종료)...
+2026-12-15 16:29:53.919 [INFO] [Camera] state=ERROR (CTI 파일을 찾을 수 없습니다: /tmp/nonexistent_test.cti.
+라즈베리파이 64-bit GigE 기본 경로: /opt/MVS/lib/aarch64/MvProducerGEV.cti)
+2026-12-15 16:29:53.919 [INFO] === test_camera 종료 (로그 파일: /tmp/mdv_v5/logs/test_camera_nopatch_20261215_162953.log) ===

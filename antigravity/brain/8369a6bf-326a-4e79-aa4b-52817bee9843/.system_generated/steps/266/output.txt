@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Table 0 (1x1): Academic Editor: Firstname Lastname Rece
+Table 1 (3x3): Title 1 | Title 2 | Title 3
+Table 2 (2x2):  | 
+Table 3 (10x4): Title 1 | Title 2 | Title 3 | Title 4
+Table 4 (1x2): a = 1, | (1)
+Table 5 (1x2): a = b + c + d + e + f + g + h + i + j +  | (2)
+Table 6 (4x2): MDPI | Multidisciplinary Digital Publishing Ins
+Table 7 (3x3): Title 1 | Title 2 | Title 3

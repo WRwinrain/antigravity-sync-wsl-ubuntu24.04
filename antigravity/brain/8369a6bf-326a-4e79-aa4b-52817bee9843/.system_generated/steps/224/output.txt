@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/mynetsim/paper_figures/generate_all_figures.py (+8/-0 lines).

@@ -1,0 +1,21 @@
+The search for "site:mdpi.com/1424-8220 "What are the main findings" 2025 OR 2026" returned the following summary:
+The search query targets papers in the MDPI journal *Sensors* (ISSN 1424-8220, indicated by the path `/1424-8220`) published in 2025 or 2026 that feature the specific structured subheading **"What are the main findings"**. 
+
+Recent articles published in *Sensors* use structured highlights sections (such as "What are the main findings?" and "What are the implications of the main findings?") to summarize technical outcomes. Examples of recent studies containing these exact sections include:
+
+* **Adaptive Deep Learning for Satellite Navigation (Nov 2026):** Research proposing an adaptive parallel fusion of CNN and LSTM networks for short-term BeiDou satellite clock bias prediction[1]. 
+* **Star Image Denoising (Nov 2026):** A study introducing a sector-support geometry and radial-angular weighting scheme for side-window filtering (SA-SWF) to improve star image denoising and structural preservation[2].
+* **Agricultural Robotics (Nov 2026):** A review outlining key embodied intelligence technologies for mountainous characteristic agricultural robots, detailing the capabilities and deployment roadmaps of multimodal perception and aerial-ground collaboration[3].
+* **Sensor-Based Loneliness Detection (Mar 2026):** A systematic review evaluating passive sensor technologies combined with artificial intelligence and multimodal data fusion to detect behavioral markers of social isolation and loneliness in older adults[4].
+* **Brain PET Image Harmonization (July 2025):** Research introducing a novel image-based data-driven harmonization protocol estimating scanner-specific filters for brain FDG-PET without phantom scans[5].
+
+If you are looking for information on a specific article, topic, or finding within this dataset, please provide additional keywords to narrow down the search.
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXHmcCXstF4vBguopfpBH9yk8IUWnN55cFlL-LPAwQp8I4mppI2aly2wHLBvA_Yoy02g3JncWoBJ5B7wryVak4sg_vgldDKU2vYh_kAYmDSAcRbB13WlvQoreQQJ9CpmRnN6o=)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrZhWFeI3jfLg0FD3VeGa1Kk9jDZSHN0U_GkhomEfJTmRXMkW1y5K81tgJP9xBtgCRbEvAT2EENWv8ae7USOMZHBgwn4VYokN-YZJyg34qOIWyEX2JCVpe3S-ZV7Ehu63KeUo=)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeIdizbnUOTOmeeE68iLWpsNtK1IZ3PNoaj1BFe32mLPrgxcFAvaACCif38NAonE-OBFP-7oCHHTlfV-Pph1fvnYgfutLLtsVjIE2Enh9hNMJx9TeVywPHC3IaQ3c8-_dRm2M=)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSTJ74GH4gIEn7LW-GvoOWkTwv60Yzv8RWsH8PZIP-thRBpjI6eBO6ViAn6ZjD4RVRteLZWcxrdLOSJ6oZlxlQptpAT0p_KL-0tT77tYrLU3J2pTdvw1tNNz2-3ge)
+[5] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSUVJ3fyy1LUVUnEeeouAiLzyWG-IeAunGZMwWlAn-IIAFS60cUO4BywWbrCUxlKEPl28wOD2NTl9ko5SXXMBvMoggI5lMwAgMuJ2_4jI0sxLuDFqFSKQGOgq8lisRaw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,50 @@
+The search for "site:github.com/sparkfun/qwiic_vl53l5cx_py "get_ranging_data" "target_status" "signal_per_spad" "distance_mm"" returned the following summary:
+In the SparkFun Qwiic VL53L5CX Python package (`sparkfun/qwiic_vl53l5cx_py`), the method **`get_ranging_data()`** returns a measurement data object (or structure wrapper) containing results for each zone (up to 16 zones for 4x4 resolution or 64 zones for 8x8 resolution)[1][2]. 
+
+The properties you specified—**`target_status`**, **`signal_per_spad`**, and **`distance_mm`**—are arrays mapped inside this result object[3][2]:
+
+* **`distance_mm`**: A list/array containing the measured distance values for each zone in millimeters[4][2].
+* **`target_status`**: A list/array providing the status or confidence metric for the target detected in each zone (e.g., status values indicating valid measurements, phase consistency errors, signal rate errors, etc.)[2].
+* **`signal_per_spad`**: A list/array representing the quantity of photons measured during the VCSEL pulse per Single Photon Avalanche Diode (SPAD) for each zone[2].
+
+### Quick Code Example
+```python
+import qwiic_vl53l5cx
+import time
+
+# Initialize the sensor
+myVL53L5CX = qwiic_vl53l5cx.QwiicVL53L5CX()
+
+if not myVL53L5CX.is_connected():
+    print("The device isn't connected to the system.")
+    exit(1)
+
+myVL53L5CX.begin()
+myVL53L5CX.set_resolution(8 * 8)  # Set to 8x8 resolution (64 zones)[1]
+myVL53L5CX.start_ranging()[1]
+
+while True:
+    if myVL53L5CX.check_data_ready():
+        # Retrieve the ranging data structure
+        measurement_data = myVL53L5CX.get_ranging_data()[1]
+
+        # Access specific arrays for a given zone index (e.g., zone 0)
+        zone_index = 0
+        dist = measurement_data.distance_mm[zone_index]
+        status = measurement_data.target_status[zone_index]
+        signal = measurement_data.signal_per_spad[zone_index]
+
+        print(
+            f"Zone {zone_index} -> Distance: {dist} mm, Status: {status}, Signal/SPAD: {signal}"
+        )
+
+    time.sleep(0.005)
+```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhIKKH9AekG91K2Xob_gyp6uFeY77dhfDocSDANM_-NJWRQyaF1WbMyqUq1L4wIndvagZ00yiHFh7u3IVaXlDNmMaJXAaDyRpa7gQUtmVEh7Aw-de2Bqjsuzz7UeJYjjfKxFY=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoXINyYWgsWKdEribZ2fEabK7d9d5GSn5CNoolxqHeNB2VhvscZ0VGVIKjHAidvhXM8HgznTvnKxoyu2x1stTtSYVCix0pKZbCGR4ncurlktw-qHooCTQGGyGp52no37m7FuJng0M6XthFYn5jZVStbTDDDSWgTQ==)
+[3] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs-7W_AJp-Es19lhWEbCvcYLafBPTvCWinmNSJZU44HJCBCupMSUEQ8QQ1pwl3ktv53wRQOtsB319xzTOakV5CSysGqUCSqlS-ilH4JfB6wvvgeiH4zt1WhFf7obk4VNLQfu3DRfE-u1oqxqKr3Q27LNNObd23n3runnZRIs42ynp5g7HBnj-wCpuYZbUGKRa6_C0021bNlYqGh_7dJ-dygMz7Db0Sark_meNARhmZ)
+[4] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl4oRIVrHaMLHLtU4DdgEXzSmaS2LtMiqbmhNJFarKKSrz_zthmMhVuw6ADsyyL6wE1Deb07RWSCGKTjxxdGlOO2Rq0K0My1Gwf7WYMOTRfrehMm7EP7iyXEvZM4pwrgRA1g==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

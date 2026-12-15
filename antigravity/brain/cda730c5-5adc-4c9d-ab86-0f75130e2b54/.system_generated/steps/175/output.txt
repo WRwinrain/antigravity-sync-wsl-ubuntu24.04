@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+18:반드시 프로젝트 루트의 `prompt_data_collector.md` 명세서 전체와 기존 프로젝트 파일(`MDV/sensors/`, `MDV/io.py`, `MDV/util.py`, `dataset_manager/`, `test/test_input/`)을 먼저 읽고 이해한 뒤, 아래 3가지 산출물을 프로젝트 규약에 맞춰 구현해줘.
+56:  > `prompt_data_collector.md`의 1~2장, 5~7장을 참고하여 `data_collector/` 폴더를 생성하고 기능별 파일 분할 구조의 FastAPI 웹 프로그램을 구현해줘. `MDV/sensors/`와 `MDV/util.py`, `MDV/io.py`를 직접 재사용하고, 카메라 내부 파라미터 기본값은 비워두고(입력 시 보정), 센서 내부/외부 파라미터 기본값은 `test/test_input/` 시나리오 JSON에서 로드하며, 실시간 정합 모니터링과 동기화 촬영(센서 선택 저장 / 전체 동시 저장)을 구현해줘.
+91:├── test/test_input/                   # ★ 센서 내부/외부 파라미터 기본값 참조 시나리오 폴더
+114:| `MDV/io.py` | `load_scenario_meta(scenario_path)` | `test/test_input/` 내 시나리오 JSON 로드 |
+184:  - 사진 파일명 권장 규칙: `Image_YYYYMMDDHHMMSSfff.bmp` (기존 `test/test_input/`의 `Image_20261202192350860.bmp` 형식과 호환) 및 `.png` 선택 옵션
+199:    4. 참고 후보 자동 점검: `/opt/MVS/lib/armhf/MvProducerGEV.cti`, `/opt/MVS/lib/64/MvProducerGEV.cti`, `/opt/MVS/lib/aarch64/MvProducerU3V.cti`
+220:  6. **개발/검증용 `--mock` 모드**: 물리 카메라가 없는 PC에서도 테스트 패턴/샘플 BMP(`test/test_input/` 이미지 또는 동적 패턴)로 모든 UI·촬영·녹화 동작을 검증할 수 있게 지원.
+350:├── config.py                     # 기본 경로/설정 (라즈베리파이 CTI 경로, test/test_input 경로, 저장 폴더, I2C 스캔, --mock 옵션)
+362:│   ├── defaults_service.py       # test/test_input/ 시나리오 JSON에서 센서 기본값 로드 (카메라 K는 기본 빈 값 보장)
+417:  - *(편의 옵션)*: 초기 기본값은 반드시 비워두되, 테스트 편의를 위해 사용자가 **직접 버튼을 클릭했을 때만** `test/test_input/` 시나리오 JSON의 참고 $K$/왜곡 값을 폼에 채워주는 수동 버튼("참고 K 불러오기")은 제공할 수 있습니다(자동 적용 절대 금지).
+419:#### (2) 센서 내부 파라미터 & 외부 파라미터 (기본값 = `test/test_input/` 시나리오 JSON 데이터)
+420:- `data_collector/services/defaults_service.py`는 프로그램 시작 시 `MDV.io.load_scenario_meta()`를 이용해 프로젝트 내 `test/test_input/` 시나리오 JSON을 동적으로 읽어 센서 유형별 기본값으로 적용합니다(파일이 없을 경우에만 아래 수치로 폴백).
+421:- **실제 `test/test_input/` 기준 기본값 상세**:
+425:| **1D ToF (`vl53l1x_1d`, `tof_1d`)** | `test/test_input/01_1DToF_sample/01_1DToF_sample.json` | `grid_shape: [1, 1]`, `fov_input_mode: "hv"`, `fov_h_deg: 27.0`, `fov_v_deg: 27.0`, `angle_mode: "tangent"`, `flip_x: false`, `flip_y: false`, `valid_statuses: [0]`, `min_distance_m: 0.04`, `max_distance_m: 4.0` | `dx_mm: 0.0`, `dy_mm: -11.87`, `dz_mm: -25.61`, `pitch_deg: 0.0`, `yaw_deg: 0.0`, `roll_deg: 0.0`, `distance_mode: "z_depth"` |
+426:| **8×8 Zone ToF (`vl53l5cx_8x8`, `tof_zone`)** | `test/test_input/02_8x8ToF_sample/02_8x8ToF_sample.json` | `grid_shape: [8, 8]`, `fov_input_mode: "hv"`, `fov_h_deg: 45.0`, `fov_v_deg: 45.0`, `fov_diag_deg: 63.0`, `angle_mode: "tangent"`, `flip_x: false`, `flip_y: false`, `valid_statuses: [5, 9]`, `min_distance_m: 0.05`, `max_distance_m: 4.0` | `dx_mm: 0.0`, `dy_mm: -37.53`, `dz_mm: -22.5`, `pitch_deg: 0.0`, `yaw_deg: 0.0`, `roll_deg: 0.0`, `distance_mode: "z_depth"` |
+431:  - `기본값 복원 (test/test_input)` 버튼 제공.
+483:1. **Hikrobot MVS SDK & `MvProducerU3V.cti` (ARM64)**:
+484:   - 기본 경로: `/opt/MVS/lib/aarch64/MvProducerU3V.cti`
+485:   - `MvProducerU3V.cti`는 `libMvCameraControl.so` 등 동일 디렉터리의 공유 라이브러리에 의존하므로, 실행 전 환경변수 설정 필요:
+510:- [ ] **기존 프로젝트 무결성**: `MDV/sensors/`, `dataset_manager/`, `test/test_input/` 등 기존 코드·데이터를 훼손하지 않았는가?
+514:  - [ ] CTI 기본값이 `/opt/MVS/lib/aarch64/MvProducerU3V.cti`이며 GUI에서 경로 수정·찾아보기 가능
+523:  - [ ] 초기 기동 시 카메라 내부/왜곡 파라미터가 **빈 값(보정 OFF)** 이고, 센서 내부/외부 파라미터는 `test/test_input/` 시나리오 JSON에서 정상 로드되는지 확인

@@ -1,0 +1,1 @@
+Applied 4 edits (4 replacements) in /home/winrain/projects/MonoDistVision/test/sensor_calibration/test_da3_sensor_distance.py (+7/-7 lines).

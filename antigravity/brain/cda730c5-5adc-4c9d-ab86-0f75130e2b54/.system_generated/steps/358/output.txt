@@ -1,0 +1,73 @@
+The search for "pypi vl53l5cx python library raspberry pi" returned the following summary:
+If you want to use the **STMicroelectronics VL53L5CX** 8x8 multi-zone Time-of-Flight (ToF) sensor[1] with Python on a **Raspberry Pi**[2], there are a few distinct libraries available on PyPI depending on your setup preferences (e.g., Adafruit CircuitPython/Blinka ecosystem, Pimoroni's CTypes wrapper, or pure Python options).
+
+---
+
+### Option 1: Adafruit CircuitPython Driver (Recommended for ease of use)
+Adafruit provides a well-maintained library that runs on Raspberry Pi via **Adafruit-Blinka** (which emulates the CircuitPython API on Linux). 
+
+1. **Enable I2C** on your Raspberry Pi using `sudo raspi-config`[2].
+2. **Install the PyPI package:**
+   ```bash
+   pip3 install adafruit-circuitpython-vl53l5cx
+   ```
+3. **Example Code:**
+   ```python
+   import time
+   import board
+   from adafruit_vl53l5cx import vl53l5cx
+
+   i2c = board.I2C()
+   sensor = vl53l5cx.VL53L5CX(i2c)
+   
+   # Set resolution to 8x8 (or RESOLUTION_4X4)
+   sensor.resolution = vl53l5cx.RESOLUTION_8X8
+   sensor.ranging_frequency = 10
+   sensor.start_ranging()
+
+   width = 8 
+
+   while True:
+       if sensor.data_ready:
+           data = sensor.ranging_data
+           for row in range(width):
+               zones = data.distance[row * width : (row + 1) * width]
+               print(" ".join(f"{mm:5d}" for mm in zones))
+           print("-" * 40)
+       time.sleep(0.1)
+   ```
+
+---
+
+### Option 2: Pimoroni CTypes Wrapper (`vl53l5cx-ctypes`)
+Pimoroni provides a Python wrapper built directly over ST’s official C Ultra Light Driver (ULD) via `ctypes`[2]. 
+
+1. **Enable I2C and optimize speed** (The VL53L5CX uploads a heavy firmware chunk on startup, so bumping up the I2C baudrate helps performance)[2]:
+   * Open configuration: `sudo nano /boot/firmware/config.txt` (or `/boot/config.txt` on older OS versions)
+   * Ensure I2C is active and add a higher baud rate (e.g., `400000`):
+     ```text
+     dtparam=i2c_arm=on,i2c_arm_baudrate=400000
+     ```
+   * Reboot your Pi.
+2. **Install the PyPI package:**[2]
+   ```bash
+   pip3 install vl53l5cx-ctypes
+   ```
+
+---
+
+### Option 3: Pure Python Implementation (`VL53L5CX`)
+There is also a lightweight pure-Python translation of the driver available on PyPI which relies on `smbus2` for communication[3].
+
+1. **Install the PyPI package:**[3]
+   ```bash
+   pip3 install VL53L5CX
+   ```
+2. *Note:* Make sure `smbus2` is installed and I2C is enabled on your Raspberry Pi before running scripts with this package.
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRzIh9-JZ00yZHdf-eWCUTgiPHY-rL3I8W0fN8HqWzbsiS084vLv3apZKy4l3njPlKKg9o-JISZZjxCS-r5DXyNB4VnBibf008mednhhU9hXX1Bm5hR3wMYU-m1zAco99)
+[2] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi0Ih4o8E7clQ7POfD4WIZsrDKtHxp1GKqH4SmvEBizrhoYH-qjPjHzQnIg5wA_qmcvWUc9JEUKMl8a5c0nH3zVgmz_V1DxlMhqAYqpQrc-87JN4IG3DO5JrurDaTmNQ==)
+[3] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXx9uchox7hDWsk3ogajh17LamLBaXAbGo12ZLIjk3eGRGBuJcW1QTRPBSaC3_61guMR3H3zgsle9GqPDhOdPc2lIN7R3IKmIdkACziGyafXtNavGFwUgh)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

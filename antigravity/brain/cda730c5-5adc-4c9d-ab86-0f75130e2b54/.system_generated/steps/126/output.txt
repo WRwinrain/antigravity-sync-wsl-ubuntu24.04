@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+/usr/bin/python3
+activate       activate.xsh	 fonttools     pyftsubset  watchfiles
+activate.bat   activate_this.py  idna	       python	   websockets
+activate.csh   deactivate.bat	 normalizer    python3
+activate.fish  dotenv		 numpy-config  python3.10
+activate.nu    f2py		 pydoc.bat     ttx
+activate.ps1   fastapi		 pyftmerge     uvicorn
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ModuleNotFoundError: No module named 'cv2'

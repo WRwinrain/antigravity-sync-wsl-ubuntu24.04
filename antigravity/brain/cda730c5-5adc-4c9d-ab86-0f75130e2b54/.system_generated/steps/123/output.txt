@@ -1,0 +1,19 @@
+The search for ""vl53l5cx_ctypes" "i2c_dev" OR "i2c_bus" OR "bus_id" github source" returned the following summary:
+The source code repository you are looking for is **Pimoroni's VL53L5CX Python CTypes wrapper library**:
+
+* **GitHub Repository:** [pimoroni/vl53l5cx-python](https://github.com/pimoroni/vl53l5cx-python)[1]
+* **PyPI Package:** `vl53l5cx-ctypes`[1]
+
+### Context regarding I2C Bus parameters (`i2c_dev`, `i2c_bus`, `bus_id`)
+In this specific CTypes implementation (`vl53l5cx_ctypes`), low-level I2C handling interfacing with the ST Ultra Lite Driver (ULD) C code is typically managed via `smbus`/`smbus2` targeting `/dev/i2c-1` (I2C bus 1) by default[2][3]. 
+
+If you are looking into how the platform layer implements the bus initialization, read/write hooks, or adapting it for a custom bus/device ID (`bus_id` / `i2c_bus` / `i2c_dev`), you can inspect the underlying implementation files inside the repository:
+* The Python wrapper logic: [`vl53l5cx_ctypes/__init__.py`](https://github.com/pimoroni/vl53l5cx-python/tree/main/vl53l5cx_ctypes)
+* The C platform layer bindings bridging Python `ctypes` to the ST sensor driver functions.
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXqmNlA8CistHsce2S4zDVETPTvBeF7yCKM7uCLDOu8ETNW25i7wSVIoPpz93Fynw1j5K2wOZiNHbaun7Mez6Do2Eus_xKruOSm4wNdE_PosAolxPiWGjyzUyezGge)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoQj6DxQemLWNHaJdwDdrCTIN0BSXNmxkNcn0JZ7b327JTKFlnjbGeWq8Tg41AQsbkdFr6D3Qc0VInT1i_td9I94E3eBioXikvzwOdk4VEnT70PxOxkCiPeAiZQVIQBegYPomWuTOBn0BdFTqBR8bKvChN-Ufi)
+[3] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkTCsnVs-uyAqes_2Xlzf9DYi6qN5VcRD_kENFmOtXPzq1Q9I6W6StAeQ1G2UP1sidVf1i3UD2Tadcb8Ry0H-2ffO3_3dNJfTvB9sGmD5x5KaKEdODvLiKGQfHXKCIvWnYlHYC9modeoMz38_Z8kLdiTQy7UuH8NUxeRUWUnh4LnjR-GWuUlTvn_GIq_hiUXtJQ3XkYohE8fJEFILWVFI=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

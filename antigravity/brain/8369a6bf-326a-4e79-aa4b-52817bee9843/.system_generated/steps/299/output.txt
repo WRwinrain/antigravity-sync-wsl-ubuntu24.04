@@ -1,0 +1,65 @@
+Command exited with code 0.
+
+Command output:
+=== HIGHLIGHTS LENGTHS ===
+P 5 ( 10 chars) [MDPI_1.7_abstract]: Highlights
+P 6 ( 27 chars) [MDPI_3.2_text_no_indent]: What are the main findings?
+P 7 (436 chars) [MDPI_3.8_bullet]: Hierarchical 10-action factorization (5×2 cooperative D3QN + deterministic CNC safety shield and slot mapper) achieves a 25/25 sweep across five IIoT scenarios and five independent seeds, guaranteeing 0.00% hard real-time control sensor (Type 1) drops while cutting vision sensor (Type 2) deadline misses by 20.9–41.2% over CNC-Only (independent seed-level paired t-test p ≤ 0.0016; conditional episode-level Holm-corrected p < 0.0001).
+P 8 (450 chars) [MDPI_3.8_bullet]: Pure learned Q-inference (λ_Q = 1.0) synthesizes cycle schedules in 1.70–2.60 ms for M = 15–30 nodes (1.51 ms under isolated single-process 4-thread measurement on default)—up to 2.32× faster than CNC-Only and 243× faster than a small-scale restricted exact MINLP oracle—while delivering 3.3× higher reward robustness under ±20% payload prediction noise and restoring 0.00% control drops via the analytical shield margin condition θ_ctrl ≤ 1 − δ_max.
+P 9 ( 47 chars) [MDPI_3.2_text_no_indent]: What are the implications of the main findings?
+P10 (435 chars) [MDPI_3.8_bullet]: Sequential myopic CNC schedulers suffer from MEC priority-weighted sharing externalities and inter-cycle compute backlog accumulation, whereas on-policy GCL-PPO remains structurally trapped by the RFC 3393 IPDV transition barrier even under a 4× training budget (1,000 episodes) with CleanRL stabilization—demonstrating why off-policy Bellman optimality with hierarchical factorization is uniquely suited to deterministic IIoT control.
+P11 (302 chars) [MDPI_3.8_bullet]: With >74% look-ahead timing headroom inside a 10 ms TSN hypercycle, monotonic tolerance up to 100 μs IEEE 802.1AS clock drift, and an explicit uncertainty-aware safety threshold design rule (θ_ctrl ≤ 1 − δ_max), the framework provides actionable guidelines for industrial TSN-MEC controller deployment.
+P12 (1506 chars) [MDPI_1.7_abstract]: Abstract: Modern Industrial Internet of Things (IIoT) networks concurrently transport closed-loop hard real-time control sensor, bursty high-bandwidth vision sensor, and condition-monitoring telemetry traffic over shared wired deterministic links. Local execution overwhelms vision sensors, best-effort mobile edge computing (MEC) disrupts control stability, and sequential myopic centralized network controllers (CNC-Only) suffer from MEC contention externalities and inter-cycle compute backlog accumulation. We propose GCL-D3QN, a Time-Sensitive Networking (TSN) Gate Control List (GCL)-aware Dueling Double Deep Q-Network with hierarchical action factorization for joint IEEE 802.1Qbv scheduling, partial offloading, parallel-slack DVFS, and IEEE 802.3az Energy-Efficient Ethernet (EEE) control. Formulated as a nine-dimensional augmented-state Markov decision process with Markovian vision bursts, Lindley MEC queues, and RFC 3393 IPDV, GCL-D3QN decouples cooperative 10-action value learning from a deterministic CNC safety shield and slot mapper. Across five IIoT scenarios (up to M=30) over five independent seeds against six baselines—including extended 1000-episode tuned GCL-PPO—and a small-scale nonlinear MINLP oracle, GCL-D3QN achieves a 25/25 sweep with 0.00% control drops, cuts vision misses by 20.9–41.2% over CNC-Only (seed-level p ≤ 0.0016), achieves 1.70–2.60 ms inference (243× faster than MINLP), and validates 3.3× higher noise robustness with an analytical shield margin condition.
+P13 (242 chars) [MDPI_1.8_keywords]: Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision sensors; cross-layer optimization; Energy-Efficient Ethernet (EEE); mobile edge computing (MEC); Dueling Double DQN (D3QN)
+
+=== TABLE 7 (p-value sci notation check) ===
+Scenario | Comparison | Reward Δ [95% CI] | p_seed / p_ep,Holm | T2 Miss Δ (p_seed) | T2 P99 Δ (p_seed) | EdgeQ Δ (p_seed) | Energy Δ (p_seed)
+default | vs. CNC-Only | +1.95 [+1.57,+2.33] | 0.0001 / <0.0001 | -8.47%p (5.0×10^-6) | -0.85 ms (<0.0001) | -0.28 ms (<0.0001) | +0.0096 J (0.083)
+ | vs. GCL-PPO | +7.66 [+5.90,+9.41] | 0.0003 / <0.0001 | -3.09%p (0.0083) | -0.60 ms (0.020) | -0.15 ms (0.046) | +0.0100 J (0.130)
+ | vs. Vanilla D3QN | +4.54 [+2.59,+6.49] | 0.0030 / <0.0001 | -8.07%p (0.0166) | +0.34 ms (0.303) | +0.03 ms (0.013) | -0.0107 J (0.031)
+heavy_vision | vs. CNC-Only | +6.62 [+5.73,+7.52] | 3.3×10^-5 / <0.0001 | -15.01%p (8.2×10^-6) | -1.21 ms (<0.001) | -0.86 ms (<0.0001) | +0.0129 J (0.013)
+ | vs. GCL-PPO | +23.44 [+8.05,+38.83] | 0.0134 / <0.0001 | -26.11%p (0.0050) | -6.94 ms (0.047) | -2.47 ms (0.032) | +0.0043 J (0.718)
+
+=== TABLE 12 (robustness) ===
+Non-Ideality Factor | Level | GCL-D3QN (R / T2M%) | CNC-Only (R / T2M%) | GCL-PPO (R / T2M%) | GCL T1M% | GCL TSN%
+Payload Pred. Noise (±%) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -12.22 / 15.78% | 0.00% | 98.7%
+ | 10 | -4.19 / 12.25% | -6.69 / 22.11% | -12.53 / 15.85% | 0.00% | 97.6%
+ | 20 | -4.47 / 12.18% | -7.65 / 23.27% | -12.87 / 15.87% | 0.49% | 96.8%
+↳ Analytical θ_ctrl=0.80 | 20 | -4.57 / 12.82% | -7.82 / 24.14% | -13.02 / 16.69% | 0.00% | 96.9%
+802.1AS Clock Drift (μs) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -12.22 / 15.78% | 0.00% | 98.7%
+ | 50 | -4.39 / 12.60% | -6.36 / 21.13% | -12.83 / 16.29% | 0.00% | 98.1%
+ | 100 | -4.87 / 13.14% | -6.90 / 21.69% | -13.41 / 16.81% | 0.00% | 97.4%
+GCL Reconfig Period (ms) | 10 | -3.94 / 12.10% | -5.89 / 20.57% | -12.22 / 15.78% | 0.00% | 98.7%
+ | 20 | -12.59 / 24.02% | -12.22 / 28.79% | -22.85 / 27.83% | 0.00% | 87.5%
+ | 50 | -15.98 / 31.09% | -14.99 / 33.45% | -26.86 / 35.41% | 0.00% | 81.0%
+ | 100 | -17.07 / 33.08% | -15.76 / 34.59% | -28.14 / 37.46% | 0.00% | 78.8%
+
+=== CHECK Eq. vs Equation ===
+Tbl 24: Input : Reserved cycle-t state S_t ∈ R^{M×9}, CPU-mirror D3QN(θ), shield threshold θ_ctrl = 0.85, λ_Q = 1.0
+Output: Joint actions A_t = {(u_
+
+=== TEMPLATE HIGHLIGHTS SPEC ===
+T 0 [MDPI_1.1_article_type]: Type of the Paper (Article, Review, Communication, etc.)
+T 1 [MDPI_1.2_title]: Title
+T 2 [MDPI_1.3_authornames]: Firstname Lastname 1, Firstname Lastname 2 and Firstname Lastname 2,*
+T 3 [MDPI_1.6_affiliation]: 1	Affiliation 1; e-mail@e-mail.com
+T 4 [MDPI_1.6_affiliation]: 2	Affiliation 2; e-mail@e-mail.com
+T 5 [MDPI_1.6_affiliation]: *	Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, add author initials
+T 6 [MDPI_1.7_abstract]: Highlights
+T 7 [MDPI_1.7_abstract]: This is an optional section, the goal of which is to increase the discoverability and readability of the article via search engines and othe
+T 8 [MDPI_3.1_text]: What are the main findings?
+T 9 [MDPI_3.8_bullet]: First bullet.
+T10 [MDPI_3.8_bullet]: Second bullet.
+T11 [MDPI_3.1_text]: What are the implications of the main findings?
+T12 [MDPI_3.8_bullet]: First bullet.
+T13 [MDPI_3.8_bullet]: Second bullet.
+T14 [MDPI_1.7_abstract]: Abstract
+T15 [MDPI_1.7_abstract]: A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the work. We strongly en
+T16 [MDPI_1.8_keywords]: Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the article yet reasonably common within the sub
+T18 [MDPI_2.1_heading1]: 0. How to Use This Template
+T19 [MDPI_3.1_text]: The template details the sections that can be used in a manuscript. Note that each section has a corresponding style, which can be found in 
+T20 [MDPI_3.1_text]: Remove this paragraph and start section numbering with 1. For any questions, please contact the Editorial Office of the journal or support@m
+T21 [MDPI_2.1_heading1]: 1. Introduction
+T22 [MDPI_3.1_text]: The introduction should briefly place the study in a broad context and highlight why it is important. It should define the purpose of the wo
+T23 [MDPI_2.1_heading1]: 2. Materials and Methods
+T24 [MDPI_3.1_text]: The Materials and Methods should be described with sufficient detail to allow others to replicate and build on the published results. Please

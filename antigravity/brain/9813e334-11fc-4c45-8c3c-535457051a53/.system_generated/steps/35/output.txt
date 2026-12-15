@@ -1,0 +1,43 @@
+The search for ""Time-Sensitive Networking" "energy" "scheduling" "802.1Qbv" OR "GCL" paper title authors year IEEE" returned the following summary:
+While comprehensive research intersecting **Time-Sensitive Networking (TSN)**, **energy optimization**, and **IEEE 802.1Qbv / Gate Control List (GCL) scheduling** is actively growing (particularly in smart grids[1], energy internet infrastructures[2], and green automotive systems[3]), strict literature searches on IEEE Xplore indicate that *purely energy-minimized hardware scheduling papers specifically targeting 802.1Qbv GCL synthesis* often frame "energy" under broader terms like *energy harvesting, thermal-aware control co-design, or smart grid automation*. 
+
+Below are foundational and representative peer-reviewed IEEE papers and architectural studies closely aligned with your search terms:
+
+### 1. Seminal Papers on IEEE 802.1Qbv & GCL Schedule Optimization (Foundation)
+* **Title:** *Scheduling Real-Time Communication in IEEE 802.1Qbv Time Sensitive Networks*[4]
+* **Authors:** Silviu S. Craciunas, Ramon Serna Oliver, and Wilfried Steiner[5]
+* **Year:** 2016 (Presented at RTNS / IEEE-associated contexts)[6]
+* **Focus:** Formalizes the mathematical window-based constraints for creating IEEE 802.1Qbv Gate Control List (GCL) schedules using SMT/ILP solvers, establishing the core configuration baseline used across automation and energy network research[7][5].
+
+### 2. Process-Aware and Thermal-Energy Co-Design Papers 
+* **Title:** *Thermal-Aware TSN Scheduling Cut Simulated Latency Under Combined Disturbances* / Related Energy-Industrial Frameworks (*ENERGY-LEAD / TAR-JRS*)[8][9]
+* **Authors:** Published via open-access research tracking industrial cyber-physical and energy distribution systems[8].
+* **Year:** 2026[8]
+* **Focus:** Links physical system state variables (such as thermal storage and energy processes) with IEEE 802.1Qbv GCL scheduling to prevent energy-efficiency degradation and excessive power/temperature overshoot caused by network latency.
+
+### 3. Smart Grid & Energy Internet Communication Papers (IEEE)
+* **Title:** *Research on Real-Time Communication Algorithm of Substation Based on Time-Sensitive Network*[2]
+* **Authors:** Indexed in IEEE-supported Energy Internet and Energy System Integration conference proceedings[2].
+* **Year:** 2022[2]
+* **Focus:** Investigates the joint routing and offline GCL scheduling configuration tailored specifically to power substation automation and energy network constraints under the IEEE 802.1Qbv standard[2].
+
+### 4. Comprehensive Surveys & Benchmarks (IEEE / RTAS)
+* **Title:** *Real-Time Scheduling for 802.1Qbv Time-Sensitive Networking (TSN): A Systematic Review and Experimental Study*[10]
+* **Authors:** Chuan-Yu Xue, Tianyu Zhang, Yuanbin Zhou, Mark Nixon, Andrew Loveless, and Song Han[11]
+* **Year:** 2024 (IEEE RTAS)[11]
+* **Focus:** A benchmark review analyzing 17 representative GCL scheduling solutions across industrial and mission-critical applications (including energy and automation verticals), evaluating schedulability, optimization constraints, and runtime limits[10].
+
+Sources:
+[1] [joconline.com.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp5ICUqMgN-XnHr5Eer_OguUvJIvTE4gTboCvitntdHLKlt9NyqE6BoxCU6fCXamtCYm9qsvvbel2b6n0d1ylNxIWf_ffBR84vHFCK0MYP_AObVeFWk29HjmztBJQlyHHgoA==)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzJ_xu1q1laRl_AGgFy_EHbWvBlibGAyokdxNJJnram4mk128mhiGxe7YeowW7fYpNiI7eCqJDSUKKRI2fScCTWNy3aN7HYdoMJpB5OZFoVaJw92JD-yVLNq-NFxuM)
+[3] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFsr_fkV9rGfzy550ujFs5Yfh2T_BO6uc4oYU9jAhUznjDUNNNgASVWcXloAXKuqA9ZDt82gNP0WYs0xk88adKVX5yBisB4Yq7sO61N5KZNK11kFP-wg95DcB1UGGm3gLHojCn5nMqX1MHkufFGa7hqSXxSvvh6jX8zvcio_eQU8hHkrgItu-nKDq1bPee9Pu244EgzZ8znk27yqhN11bCM-bhNbvSSouooCVslSYyWoZ1DDpI5j4-XT65oOLKD3w=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwspK7kKlZjlibe_SdcHj-KTRavwxhaLsB7cgRd8GdW74IGBXvWwTzubOzGhg745B6-jJOGDqp220LDUv4YzTYLq1fVXp-kuULCDZNvrvMlW73wS_WQs-aA3qbo5PuBv4qebx2yML8ETEq7FQ8C47pD3wLy2hAfiCIRXrp2yKCi7pApsMgYs4t37Jdvr6Jnm3xxq051ZpsKatM87lrw2-YqLajFepJB03BxIC2oFBbf8sS)
+[5] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ_VIbXfAlq663n9mZe00I8pnZ6gI5gV3UqztfSKYvNjITr1mDK3g5aWDCoPmrgsXZo0mwA_FDyz5vkCB4zC_rY1QUt9Y5y0Lf_eyx6EGPISVZmlzEur4kO-O3amrceFhfw2HhY9uE7kBoQ6gKe2G3Kjo3q3Hq-fDFbVzg3Xc-TueqKcDVTvWArXuNJ9E5H9ivKSOS8_JR11jAGcx-A9VUVIo9r3qCY-rTs46kdOWzdlgU)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKM_b7JZwGMMY2VbBsJnVih54nPbmDs8rVQ5ybDCkf7KMP6WXQyEgcJOKbMHkXPYQrNlFO8vcyd8K7Jj623tFyKAdd636qZU9HtMNWUMJG4fM3N9K0CLASew==)
+[7] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2rvo_GZILbBi80CkHVXKsupu8csnUfBS932M6rjoDO_Mkw2_TiwMyie3j3c-gKCuThTTXY8SL65MGgFp8tl3qA-MJP7FVhx6Ld6-8nEf9kv30yQx2OrsHTNHReH9JCGG6R2qWKd1-LeJPpK-IvEsmXXr1RQs=)
+[8] [bioengineer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEmfN-cWMGT2kYJvYRfSWg4c49GQieODA_3FRCouX25dmuGt9aXaq8wTIKl05kih6I-wfBODvB_pc0BcV4TC2hqa-OHhC03hBZm1bbY1TNNYG_7Ycx4DLYEo5yZSlIEtzkCHu8mxRrvxTHvovMCF8KBVIQ_LDB4cYJ93egwcyXOJumvZ8TiP-ifd2NRSW5P8A7W7wI1YQE5UePG68m)
+[9] [bioengineer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt4-TV0rA3Fqi21OKak77H96iJt5esVUwq6KFzGCwdB_Z0qIxbEMCNgTq8IeGQU6A9dEqJv6xYsvhMAQeTSKrRqIiRRl0_GcZbsa5agUrEDUronmlfa7ydGGsuRzk_Pk9WoPJBwfqHW1TvEXet9t0bWoP_Yp9M6gK4HrTkO7qeyXkh7hbrZDUdO-9BJS9IkBqRvyaqwWlPkk34iF25)
+[10] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBmDkNQdQ2exYMoSZmXDEZtyzQ-Qmq81F6kG8t5wNj8A4n9hEM6MHxnaynLFqfiKbWS2pMMxNEJcXK3OWAB-lGRz7sJPErIZah3QTdqL-89bNi52cx7iiKDnXZBQqohnlsqpSiFUTG5z4Tck4zgme8YqgUx9qL_hmejyPVNjqQiZqNy_F9GybyV8GORCLoEfwU0C2Xxs9PTGjTBuadcY0yJr4K7YpM66ls-vtLndQ_-6MOUxR_jU64--L7z5GjtcqW)
+[11] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqiXyT0H3X-EpbCE4BldeRCyVKKgVH3fMF6_KuIOTjwpMSQppPsT6iuIB3RdHvtEQdOmUeG4G1QJn__GdPy6UKqbc_aNGtcbMo0QrShVEeSjfAJJEps26UXtLEiVqvW9Zjkkp0OclWRF2uEkFV_3llJBBb3giQ3mrFHGztbqfpS7fwS1_lPokx0BC-WBMdCF8lmnEknZu2TsgtLpEmdAitjdUkrKAmVebj4MEn4tyUkMOdYwGLKUJQ9J2sb4vER7c7-g==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,134 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftotext
+=== 참고 문헌/(우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf ===
+13682
+
+IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY, VOL. 73, NO. 9, SEPTEMBER 2024
+
+D3QN-Based Multi-Priority Computation Offloading
+for Time-Sensitive and Interference-Limited
+Industrial Wireless Networks
+Chi Xu , Senior Member, IEEE, Peifeng Zhang , Graduate Student Member, IEEE,
+Haibin Yu , Senior Member, IEEE, and Yonghui Li , Fellow, IEEE
+
+Abstract—Industrial wireless networks (IWNs) are generally
+time-sensitive and interference-limited to guarantee real-time
+=== 참고 문헌/(필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf ===
+Journal of Network and Systems Management
+https://doi.org/10.1007/s10922-026-10086-x
+
+(2026) 34:103
+
+Adaptive Computation Offloading Decision Optimization in
+MEC-Assisted FL
+Taikuong Iv1 · Seyha Ros1 · Sreyleak Sam1 · Seokhoon Kim1,2
+Received: 4 November 2025 / Revised: 19 April 2026 / Accepted: 23 April 2026
+© The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature
+2026
+
+=== 참고 문헌/(필수 추가)electronics-15-04083.pdf ===
+Article
+
+A Multi-Timescale Control Framework for Energy
+and SLA-Aware O-RAN Network Slicing
+Sovanndoeur Riel 1 , Seyha Ros 1 , Taikuong Iv 1 , Inseok Song 1 , Seungwoo Kang 1
+1
+
+2
+
+*
+
+and Seokhoon Kim 1,2, *
+=== 참고 문헌/(필수 추가)sensors-26-04969-v2.pdf ===
+Article
+
+Hierarchical Model Selection and Control for Latency-Energy
+Optimization in MEC-Assisted Vehicular Networks
+Inseok Song 1 , Seungwoo Kang 1 , Seyha Ros 1
+1
+
+2
+
+*
+
+and Seokhoon Kim 1,2, *
+=== 참고 문헌/(필수 추가)symmetry-17-01700.pdf ===
+Article
+
+DRL-Based Adaptive Time Threshold Client Selection FL
+Sreyleak Sam 1 , Taikuong Iv 1 , Rothny Mom 1 , Seungwoo Kang 1 , Inseok Song 1 , Seyha Ros 1 ,
+Sovanndoeur Riel 1 and Seokhoon Kim 1,2, *
+1
+
+2
+
+*
+
+Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea;
+=== 참고 문헌/AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf ===
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 26, NO. 1, FIRST QUARTER 2024
+
+619
+
+AI-Empowered Fog/Edge Resource Management for
+IoT Applications: A Comprehensive Review,
+Research Challenges, and Future Perspectives
+Guneet Kaur Walia , Mohit Kumar , Member, IEEE, and Sukhpal Singh Gill
+
+Abstract—The proliferation of ubiquitous Internet of Things
+(IoT) sensors and smart devices in several domains embracing
+healthcare, Industry 4.0, transportation and agriculture are giving rise to a prodigious amount of data requiring ever-increasing
+=== 참고 문헌/A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf ===
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 27, NO. 4, AUGUST 2025
+
+2129
+
+A Comprehensive Survey of Wireless
+Time-Sensitive Networking (TSN): Architecture,
+Technologies, Applications, and Open Issues
+Kouros Zanbouri , Graduate Student Member, IEEE, Md. Noor-A-Rahim , Jobish John , Member, IEEE,
+Cormac J. Sreenan , Senior Member, IEEE, H. Vincent Poor , Life Fellow, IEEE,
+and Dirk Pesch , Senior Member, IEEE
+
+Abstract—Time-sensitive networking (TSN) is expected to be a
+=== 참고 문헌/Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf ===
+IEEE INTERNET OF THINGS JOURNAL, VOL. 12, NO. 24, 15 DECEMBER 2025
+
+53593
+
+Distributed Network Slicing for Time-Sensitive
+Edge Learning in Edge Computing-Supported
+IoT Networks
+Yingyu Li , Member, IEEE, Anqi Huang , Yong Xiao , Senior Member, IEEE,
+Xiaohu Ge , Senior Member, IEEE, Guangming Shi , Fellow, IEEE, and Walid Saad , Fellow, IEEE
+
+Abstract—Network slicing is one of the key enablers for B5G
+and 6G to support diversified Internet of Things (IoT) services
+=== 참고 문헌/Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf ===
+IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 28, 2026
+
+5049
+
+Edge-Cloud Collaborative Computing on Distributed
+Intelligence and Model Optimization: A Survey
+Jing Liu , Member, IEEE, Yao Du , Graduate Student Member, IEEE, Kun Yang , Jiaqi Wu , Yan Wang ,
+Xiping Hu , Senior Member, IEEE, Zehua Wang , Member, IEEE, Yang Liu , Member, IEEE,
+Peng Sun , Senior Member, IEEE, Azzedine Boukerche , Fellow, IEEE,
+and Victor C. M. Leung , Life Fellow, IEEE
+
+Abstract—Edge-cloud collaborative computing (ECCC) has
+=== 참고 문헌/Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf ===
+VOL. 8, NO. 4, APRIL 2024
+
+5000304
+
+Sensor integration
+
+Edge Computing for Latency-Critical Task Offloading in Industry 5.0
+Bhabesh Mali1
+
+, Abhishek Hazra2
+
+, Nabajyoti Mazumdar3

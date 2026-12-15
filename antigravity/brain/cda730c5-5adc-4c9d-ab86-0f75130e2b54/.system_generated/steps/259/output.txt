@@ -1,0 +1,33 @@
+The search for ""pimoroni" "vl53l5cx-python" "vl53l5cx_ctypes/__init__.py" "i2c_dev" OR "SMBus" OR "ioctl"" returned the following summary:
+It looks like you might be looking into an error or code pattern related to Pimoroni's `vl53l5cx-python` package (packaged on PyPI as `vl53l5cx-ctypes`)[1], specifically how its low-level C wrapper (`vl53l5cx_ctypes/__init__.py`) communicates over Linux I2C using `smbus2`/`i2c-dev` via `i2c_rdwr` and `ioctl`[2].
+
+If you are encountering an error like **`OSError: [Errno 121] Remote I/O error`** or **`[Errno 5] Input/output error`** during initialization[2] (often when the driver attempts to upload the massive ~80KB+ firmware payload to the VL53L5CX sensor on startup[3]), here are the most common causes and fixes:
+
+### 1. I2C Baud Rate / Clock Stretching Issues
+Because the VL53L5CX requires uploading a large firmware block right after initialization[3], standard I2C speeds can sometimes cause timeouts or clock-stretching failures on certain Linux SBCs (like Raspberry Pi). 
+* **Fix:** Increase your I2C bus baud rate in `/boot/config.txt` (or `/boot/firmware/config.txt` on newer OS versions)[4]:
+  ```text
+  dtparam=i2c_arm=on,i2c_arm_baudrate=400000
+  ```
+  *(Note: 400kHz is standard, though some setups push it further[4]. Make sure to reboot your Pi afterward).*
+
+### 2. Hardware / Wiring Check (`Errno 121`)
+`Errno 121` (`Remote I/O error`) typically means the Raspberry Pi is trying to talk over I2C to the specified address (`0x29` by default)[3], but the sensor isn't acknowledging (NACK).
+* Verify your wiring (SDA, SCL, VCC, GND).
+* Check if the device is detected by running:
+  ```bash
+  i2cdetect -y 1
+  ```
+  You should see `29` on the grid. If it's missing, check for loose connections, incorrect pinouts, or power issues.
+
+***
+
+*If you had a more specific question about lines in `vl53l5cx_ctypes/__init__.py` or code implementation details, please feel free to provide the snippet or context!*
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPAfWACM-be6jMwrd0P9rr8uXomapa-Do3mJBqDD_OhdrKn-FasTkxmfieBlNgegfsqbHRowj2blNPgmYEKiIzQymCTDHc3UvInvoF4-ht1xDznA4NZKV_JwJCtNoVWA==)
+[2] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMKREGBP10peVMqGDQ9_SuhEtyVPrb7O76z2Ufrii7KNiElORbPYzZ5CpEF8r104c5cKJ0bFRw5cbz4yGi7FJkq48eiy1akx_CatUV3yG9M3zpzKe8x0xTml3EHOklcbelkW5gzNbrSO2uIgyl6oyh2Gvf21hmIS5ah_ZDBJ4a2LVLoRPoT7AMGdyxYPwEjXGmgFYiQk8VRQ_FIKjRGOM=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrubpK342fQPp7NOykbrqX2BhpspTQpc1X34R9j5_vUxcDwRjK4XuLM-r5hi16EqUMgypkyDjX32PeYInjqCE9_So1-POKEg_3GYsYnciQK2OvQKSyQyP98lmvgO3yf570GC6ddC_9mUqwF551kVYhBi3J6Jj_Bg==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkixXYfakMqfe7WCx7ZjT4YI2d5dqwczLoLMWHP-htxEHB6kfRai0KwKD-2caF-3EYUoww1LuAj1NNWV_t82aPmakjEWuqE8sZPhxFud9xl8nsQ6FFJp5lzobRjF78WnAT)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

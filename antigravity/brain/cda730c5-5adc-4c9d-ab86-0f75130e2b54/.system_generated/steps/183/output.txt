@@ -1,0 +1,72 @@
+Command exited with code 1.
+
+Command output:
+[VL53L1X] 연결 완료: /dev/i2c-1 (0x29, backend=mock)
+[Headless] 1D ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L1X bus=1] state=CONNECTED ()
+[VL53L1X bus=1] 1584.7 mm (1.585 m) | status=0 (OK) | signal=2095.9kcps | 20.0 Hz
+[Saved] /tmp/mdv_verify/tof_1d/tof_1d_bus1_20261215_113154_022.txt
+[VL53L1X bus=1] 1777.3 mm (1.777 m) | status=0 (OK) | signal=2074.9kcps | 22.1 Hz
+[VL53L5CX] /dev/i2c-3 펌웨어 업로드 및 초기화 시작...
+[Headless] 8x8 ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L5CX bus=3] state=INITIALIZING (Uploading ~80KB firmware...)
+[VL53L5CX] 연결 완료: /dev/i2c-3 (0x29, backend=mock, 15Hz)
+
+[VL53L5CX bus=3] valid=62/64 | 18.6 Hz (mm)
+   1382  1400  1418  1436  1454  1472  1490   ---
+   1412  1430  1448  1466  1484  1502  1520  1538
+   1442  1460  1478  1496  1514  1532  1550  1568
+   1472  1490  1508   934   927   936  1580  1598
+   1502  1520   939   916   903   920  1610  1628
+   1532  1550   940   916   904   921  1640  1658
+   1562  1580  1598   935   928   937  1670  1688
+    ---  1610  1628  1646  1664  1682  1700  1718
+[Saved] /tmp/mdv_verify/tof_8x8/tof_8x8_bus3_20261215_113223_626.txt
+
+[VL53L5CX bus=3] valid=62/64 | 16.2 Hz (mm)
+   1382  1400  1418  1436  1454  1472  1490   ---
+   1412  1430  1448  1466  1484  1502  1520  1538
+   1442  1460  1478  1496  1514  1532  1550  1568
+   1472  1490  1508   987   973   975  1580  1598
+   1502  1520  1538   974   951   955   978  1628
+   1532  1550  1568   976   956   959   980  1658
+   1562  1580  1598  1616   979   980  1670  1688
+    ---  1610  1628  1646  1664  1682  1700  1718
+usage: test_camera.py [-h] [--cti CTI] [--save-cti]
+                      [--device-index DEVICE_INDEX]
+                      [--pixel-format PIXEL_FORMAT]
+                      [--preview-width PREVIEW_WIDTH]
+                      [--photo-ext {bmp,png,jpg}] [--video-scale VIDEO_SCALE]
+                      [--save-dir SAVE_DIR] [--headless] [--mock]
+                      [--max-frames MAX_FRAMES] [--save-once]
+                      [--record-seconds RECORD_SECONDS]
+
+Hikrobot MV-CA050-12GC (Harvesters GigE) 테스트 및 모니터링
+
+options:
+  -h, --help            show this help message and exit
+  --cti CTI             GenTL .cti 경로 (기본:
+                        /opt/MVS/lib/aarch64/MvProducerGEV.cti)
+  --save-cti            --cti로 지정한 경로를 .camera_cti_config.json에 기본값으로 저장
+  --device-index DEVICE_INDEX
+                        연결할 GenTL 장치 인덱스 (기본: 0)
+  --pixel-format PIXEL_FORMAT
+                        강제 설정할 PixelFormat (예: BayerRG8, RGB8Packed)
+  --preview-width PREVIEW_WIDTH
+                        OpenCV 창 표시 폭(px), 0=원본 (사진 촬영은 항상 원본 해상도)
+  --photo-ext {bmp,png,jpg}
+                        사진 저장 포맷 (기본: bmp 무손실)
+  --video-scale VIDEO_SCALE
+                        동영상 녹화 해상도 배율 (0.2~1.0, 라즈베리파이 기본 0.5)
+  --save-dir SAVE_DIR   사진/동영상 저장 폴더
+  --headless            GUI 창 없이 콘솔 모드로 실행
+  --mock                물리 카메라 없이 샘플 이미지로 동작 검증
+  --max-frames MAX_FRAMES
+                        headless 모드에서 지정 프레임 수 확인 후 종료 (0=무제한)
+  --save-once           첫 프레임 수신 시 사진 1장 자동 저장
+  --record-seconds RECORD_SECONDS
+                        headless 테스트용 자동 녹화 시간(초)
+  File "<string>", line 13
+    print(f"[PARSER OK] {sid}: {files[0]} -> warnings={res[\"warnings\"]} summary={res[\"sensor_data\"][\"summary\"]}")
+                                                            ^
+SyntaxError: unexpected character after line continuation character

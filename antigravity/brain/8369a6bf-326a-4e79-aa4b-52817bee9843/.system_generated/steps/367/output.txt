@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/mynetsim/paper_scripts/docx_math_fmt.py (+8/-7 lines).

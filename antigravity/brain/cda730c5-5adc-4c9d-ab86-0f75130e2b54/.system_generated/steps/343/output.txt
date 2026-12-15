@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+PARSE OK: tof_1d -> tof_1d_bus1_20261215_151526_289.txt, keys=['sensor_data', 'warnings'], valid_count=None
+PARSE OK: tof_zone -> tof_8x8_bus1_20261215_151527_605.txt, keys=['sensor_data', 'warnings'], valid_count=None
+합계 148
+drwxrwxrwx 3 winrain winrain  4096 12월 15 11:31 .
+drwxr-xr-x 4 winrain winrain  4096 12월 15 11:26 ..
+-rw-r--r-- 1 winrain winrain  5808 12월 15 15:15 README.md
+drwxrwxrwx 2 winrain winrain  4096 12월 15 15:15 __pycache__
+-rw-r--r-- 1 winrain winrain 12662 12월 15 15:10 i2c_utils.py
+-rw-r--r-- 1 winrain winrain   914 12월 15 13:43 requirements_rpi.txt
+-rw-r--r-- 1 winrain winrain 27261 12월 15 15:11 test_1d_tof.py
+-rw-r--r-- 1 winrain winrain 33448 12월 15 15:12 test_8x8_tof.py
+-rw-r--r-- 1 winrain winrain 44490 12월 15 15:14 test_camera.py

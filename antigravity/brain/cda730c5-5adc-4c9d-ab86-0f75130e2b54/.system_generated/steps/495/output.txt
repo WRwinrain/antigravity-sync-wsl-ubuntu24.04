@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+283:            <!-- [모드 1] 측정 GT & 개별 이미지 패널 -->
+284:            <div id="panelMeasurements" class="flex-1 flex flex-col overflow-hidden hidden">
+561:            <!-- [모드 2] 카메라 캘리브레이션 전용 패널 -->
+562:            <div id="panelCalibration" class="flex-1 flex flex-col overflow-hidden hidden text-xs">
+743:            <!-- [모드 2.5] 센서 캘리브레이션 전용 패널 -->
+744:            <div id="panelSensorCalibration" class="flex-1 flex flex-col overflow-hidden hidden text-xs">
+1000:            <!-- [모드 3] 시나리오 요약 & 기본 정보 패널 -->
+1001:            <div id="panelScenario" class="flex-1 flex flex-col overflow-hidden hidden text-xs">

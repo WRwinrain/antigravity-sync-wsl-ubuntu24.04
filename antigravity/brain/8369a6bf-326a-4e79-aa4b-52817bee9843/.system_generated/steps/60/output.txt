@@ -1,0 +1,32 @@
+Command exited with code 1.
+
+Command output:
+sensors-template.docx first 25 non-empty lines:
+  Type of the Paper (Article, Review, Communication, etc.)
+  Title
+  Firstname Lastname 1, Firstname Lastname 2 and Firstname Lastname 2,*
+  Academic Editor: Firstname Lastname
+  Received: date
+  Revised: date
+  Accepted: date
+  Published: date
+  Copyright: © 2026 by the authors. Submitted for possible open access publication under the terms and conditions of the C
+  1Affiliation 1; e-mail@e-mail.com
+  2Affiliation 2; e-mail@e-mail.com
+  *Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple corresponding authors, 
+  Highlights
+  This is an optional section, the goal of which is to increase the discoverability and readability of the article via sea
+  What are the main findings?
+  First bullet.
+  Second bullet.
+  What are the implications of the main findings?
+  First bullet.
+  Second bullet.
+  Abstract
+  A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the 
+  Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the article yet reasonably c
+  0. How to Use This Template
+  The template details the sections that can be used in a manuscript. Note that each section has a corresponding style, wh
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ModuleNotFoundError: No module named 'pypdf'

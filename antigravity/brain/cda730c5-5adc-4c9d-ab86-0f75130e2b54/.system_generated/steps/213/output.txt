@@ -1,0 +1,80 @@
+The search for ""vl53l5cx_ctypes" "i2c_dev" smbus2 python example" returned the following summary:
+Using the **`vl53l5cx-ctypes`** library (maintained by Pimoroni as a CTypes wrapper around ST's VL53L5CX Ultra-Lite Driver) on a platform like the Raspberry Pi relies internally on **`smbus2`** to perform low-level I2C block transactions (`i2c_rdwr`)[1][2].
+
+Below is a complete, minimal Python example demonstrating how to initialize the sensor, configure its resolution and ranging frequency, and continuously fetch distance data.
+
+### Prerequisites
+Make sure you have installed the required packages via pip[1][3]:
+```bash
+pip install smbus2 vl53l5cx-ctypes
+```
+*(Ensure I2C is enabled on your device via `sudo raspi-config`[1].)*
+
+### Python Example Code
+
+```python
+import time
+import atexit
+import vl53l5cx_ctypes
+
+print("Initializing VL53L5CX distance sensor...")
+
+# By default, the wrapper targets bus 1 (standard for Raspberry Pi /dev/i2c-1)
+# and the default sensor I2C address (0x29).
+tof = vl53l5cx_ctypes.VL53L5CX()
+
+# Configure resolution: 
+# Options are 4*4 (faster update rate, up to 60Hz) or 8*8 (higher resolution, up to 15Hz)[4][5]
+tof.set_resolution(8 * 8)
+
+# Set the ranging frequency in Hz (e.g., 10 Hz)
+tof.set_ranging_frequency_hz(10)
+
+print("Starting ranging...")
+tof.start_ranging()
+
+# Ensure ranging is cleanly stopped when the script exits
+atexit.register(tof.stop_ranging)
+
+try:
+    while True:
+        # Check if new measurement data is ready from the sensor
+        if tof.data_ready():
+            data = tof.get_data()
+            
+            # data.distance_mm is a list containing 64 values (for 8x8 resolution) 
+            # or 16 values (for 4x4 resolution). 
+            # Let's print the distance of the center zone (e.g., index 27 or a quick summary).
+            center_distance = data.distance_mm[27]
+            print(f"Center zone distance: {center_distance} mm")
+            
+            # Optional: If you want to view the full 8x8 grid array textually
+            # grid_8x8 = [data.distance_mm[i:i+8] for i in range(0, 64, 8)]
+            # print(grid_8x8)
+
+        time.sleep(0.05)
+
+except KeyboardInterrupt:
+    print("Stopping...")
+finally:
+    tof.stop_ranging()
+```
+
+### Troubleshooting Tips for `smbus2` & `vl53l5cx_ctypes`
+1. **`OSError: [Errno 121] Remote I/O error` or `[Errno 5] Input/output error`**: 
+   * This typically happens during initialization when the driver attempts to upload the hefty firmware payload to the sensor via `i2c_rdwr`[2][6]. 
+   * Check your wiring (SDA, SCL, Power 3.3V, and Ground). 
+   * If your I2C clock speed is too slow or encountering interference, consider bumping up the I2C baudrate in `/boot/config.txt` to `400000` (400 kHz)[1]:
+     ```text
+     dtparam=i2c_arm=on,i2c_arm_baudrate=400000
+     ```
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIb85vgkT45H0lEBgE2BDNST_Khs37TM6TktNVIJGFw2r-Ai6q8IU-lir_R07heBvbiyryPa3G5sZdhrsbXMLFS46McaV-hIT1T4Netl5FZoQ1D1j66qgigGqHeUq91A==)
+[2] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjnWihE8KwzyTTEmU8dc-TK8oIHFfm0u7K49MpMXpR-E10936MSrAIIS9Ro5x5Pla7hl_6cU1LQbwVrce7tLaWgqGKYLXp2IIxrrq3H8iRtvh9fSoxAaXItTOqCLkKYv1KQSkBJlcqjElkzQW9sOsaHqYI3yYVNr38NUHfNRYq7x410wx7iqW8y_y4EkfdpG5hSL49K_D74koQnvhJmt8=)
+[3] [engineersgarage.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRkIVoZ7A-lcENKDZ53wZwJPxEjDwyJ1tK6Eo4xRLyma3uDMdUlizSxjnw7vDEbXt66fDgd7SYzEBQ6CY1_E_BEhd5_1EbmZtJgMYvVOYofX_a6RSjtzKzXd5eRCMH5U2vqqgi-f1Rx83U-WmxfbGJgSu9C4IsHHqcnHFUQjwnbznbVgwZl6_TJiZu8HI=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu-SdVBQmD5TQ4lZj9vWDiMVGUXezQTvgwNSTEkTTq5wkMX-6_GZdSRk_mGWqgFIkIFhd7929HWrbQxkqQ2rlYdLvM2TCyZ7jj0pyvJrqAINowA9oeI4xLVIL_vBVuMxlcmwo4NOgOlScSlmbw9PPGSvHJJlUv2g==)
+[5] [qiita.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHva3xYUhN_zHanpAploWzLzG_Pmzr3idvj9HDnsJuW4hW5mgpQ_1vS7cMeeUMBI_nLK_TLFQNLSzOSBt9cYNyuPUMcvPs65RI-l_8j0Y9YXWqIrKbajUYiYmnGV_UwQo1r-qLmceoRTRJP)
+[6] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENnRXHGWVcKQBslu8pyu5ts5uuTOk132dr0uE-3GkkMbOlMfDiFBUjp36HOy5d_CqMqZBn-9bwJwCKFDd7fgT6UOBfYNeHMFsPpCsLMo1sQ3sIEPHeBG5sjn05Yanp86KO07GS7XojvdeUjK9jFY97HM9fdh1xxuVyL1g9ZIp2Nwjdr1S8S7wGTM2mm83Uqn5w-xC0f0uQLuJHlz2QeWY=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

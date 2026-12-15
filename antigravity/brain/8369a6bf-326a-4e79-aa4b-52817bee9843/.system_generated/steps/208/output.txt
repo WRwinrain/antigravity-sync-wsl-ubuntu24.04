@@ -1,0 +1,2 @@
+You have 1 background task(s) currently running:
+[{"taskId":"8369a6bf-326a-4e79-aa4b-52817bee9843/task-204","toolName":"run_command","toolSummary":"Run congested_edge ablation seed 4","description":".venv/bin/python experiments/run_p1_supplementary.py --mode congested_abl --seed-idx 4","startTime":"2026-12-15T02:35:11Z","logUri":"file:///home/winrain/.gemini/antigravity/brain/8369a6bf-326a-4e79-aa4b-52817bee9843/.system_generated/tasks/task-204.log"}]

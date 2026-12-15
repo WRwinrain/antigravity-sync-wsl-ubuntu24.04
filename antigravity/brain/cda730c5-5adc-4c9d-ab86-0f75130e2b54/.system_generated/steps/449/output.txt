@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+TIMEOUT PATCH UNIT TEST OK: TimeoutException Hikrobot CTI non-UTF8 TimeoutException

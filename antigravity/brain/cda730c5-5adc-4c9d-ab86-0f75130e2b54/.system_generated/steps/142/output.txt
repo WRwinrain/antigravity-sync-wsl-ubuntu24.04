@@ -1,0 +1,15 @@
+The search for "site:docs.sparkfun.com/qwiic_vl53l5cx_py "def begin" OR "def init" OR "def check_data_ready" OR "def get_ranging_data"" returned the following summary:
+Based on the SparkFun Qwiic VL53L5CX Python package documentation (`qwiic_vl53l5cx_py`), here are the details for those methods within the `QwiicVL53L5CX` class:
+
+* **`begin(self)`**: Initializes the device with default parameters[1]. *(Example usage: `if myVL53L5CX.begin() == False:`)*[2]
+* **`check_data_ready(self)`**: Checks if new data is ready by polling I2C[3]. *(Example usage: `if myVL53L5CX.check_data_ready():`)*[2]
+* **`get_ranging_data(self)`**: Gets the ranging data, using the selected output[3]. *(Example usage: `measurement_data = myVL53L5CX.get_ranging_data()`)*[2]
+
+*(Note: In this Python library, initialization/setup uses `begin()` rather than an explicit `init()` method).*
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwEZf5qeOcsZCYMB3d_e7Ktf95E-1t8DyGH3ClFhrh4g1DSlo_HmXItU28bb2AZxzLZdgU_M5WN4Z5-SL_f3NWbfFefmcybeNlPu5p0iePrkhK-XTim-zgHAqMYxQIlUbwpiP9P7YcWXi3UrCtXfarP8uynqINWO-UD2Lh5LxL_nGxJ4dyw-y3l8HblOzvpkX1QjL-GlK_c6rK10s1O9JqWg29k70=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL_WAF17lfJbSiQihSDmNO55kYPfZXKgm1iVFjrcdJcc2yszSl14SqiiGwqkhZF7aavgcqLnI1N245Cdgy2k56t64D0P5dfH8LcBKM7UgtJOg4-ijiKu40cFztDLn7MwKoUvk=)
+[3] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlROr4IY5jmwIwk4V0DgJKZgBhOql_354-PCkl-7zngbykuHTcHghBqoDx9CyujqiPcJdcqB5IfKehs-yHYNUXsT-9iYtevil3eqIcvTT8FpYl_m9oq4DkJhAFwvG8hl7flj6NcmpleISiURGpWdrljoYCZ1Yi3hA_cyNq3EUPl6BNR3pP7SLZ19lFCYurj5_lkbxAknhAO1CaiM7H7QmJQEsWYjI=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

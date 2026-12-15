@@ -1,0 +1,43 @@
+The search for "published papers "802.1Qbv" "Gate Control List" "deep reinforcement learning" OR "D3QN" OR "DQN" titles authors year venue" returned the following summary:
+Here are published papers that combine **IEEE 802.1Qbv / Gate Control Lists (GCL)** and **Deep Reinforcement Learning (DRL / DQN)** for traffic scheduling and network configuration in Time-Sensitive Networking (TSN):
+
+1. **Title:** Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning[1][2]
+   * **Authors:** Mohamed El Amine Chabane, et al.[3][2]
+   * **Year:** 2024[2]
+   * **Venue:** IEEE Network Operations and Management Symposium (NOMS)[1]
+
+2. **Title:** Deep-Reinforcement-Learning-Based Scheduler for Time-Aware Shaper in In-Vehicle Networks[4]
+   * **Authors:** Mohammadparsa Karimi, Majid Nabi, Andrew T. Nelson, Kees G.W. Goossens, A.A. (Twan) Basten[5]
+   * **Year:** 2025[4]
+   * **Venue:** IEEE Vehicular Technology Conference (VTC2025-Spring) / Eindhoven University of Technology Research Portal[6][7]
+
+3. **Title:** Deep Reinforcement Learning aided No-wait Flow Scheduling in Time-Sensitive Networks[8]
+   * **Authors:** Xiaolong Wang, Haipeng Yao, Tianle Mai, Yunjie Liu[9]
+   * **Year:** 2022[8]
+   * **Venue:** IEEE Wireless Communications and Networking Conference (WCNC)[8]
+
+4. **Title:** Timeslot Scheduling with Reinforcement Learning Using a Double Deep Q-Network[10]
+   * **Authors:** Jihye Ryu, Juhyeok Kwon, Jeong-Dong Ryoo, Taesik Cheung, Jinoo Joung[11]
+   * **Year:** 2023[10]
+   * **Venue:** MDPI Electronics[10]
+
+5. **Title:** FlexTAS: Flexible Gating Control for Enhanced Time-Sensitive Networking Deployment[12]
+   * **Authors:** Jiashuo Lin, Weichao Li, Xingbo Feng, Shuangping Zhan, Lewei Ning, Yi Wang, Tao Wang, Hai Wan, Bo Tang, Xiaofeng Tao[12]
+   * **Year:** 2025[12]
+   * **Venue:** IEEE Transactions on Industrial Informatics[12]
+
+Sources:
+[1] [tue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgAgz05AI0lbSxmOlb71TZbftwIE1HyhJ6DxCuUW_GEhoONVJHpMteDHiVcbkZw1X76Gf30orzs9oehc4_xviFA1MPGbOjzGuONYma3cNm8GgqNiIA9EvttV7ukRD1SSkNoW_cgyLCFyvFqCBxng==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7mEkeg5-AkWCjajMG5-sSvwHM58gY91KN-SlRGayQVnUFj2_kEsOmXKxKw30WAaJIaSd_qzA8nDECLwWOJKY7fU8qnVzaWheUvVTQd8ANWUePDRFn-5s=)
+[3] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmvqibgk2VEIG7I3DlOM0q9JjG_tDweyoDeI9j3FGAt60mTqN6G630ScZFQZv-w3oS_kKyN24hapzL3ShKirn02qIdWluQWOs_dqyax4KwM-erGx87qBQHvwZ6xq5j6KxD)
+[4] [tue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ZszQPmODjrgoEq9qeXuviwfeXmxA9YufRkRlOTwqCpYB0NB3kCxSadAy2UdufTesgCf4uEgQM7fSJ5i00SakFqPh7eszJqaJPKRVK1s4oEABNcnc6xqpGd2hx6oWQW8WWbEP2oD0QgiohsSOKbethuUtvTqZ0n07O_HRQrTXema5n3UVDq9rV8oOeATWAUoNxrKWBf-6EzhPKHbnfb1R_hGaDH0=)
+[5] [tue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ZszQPmODjrgoEq9qeXuviwfeXmxA9YufRkRlOTwqCpYB0NB3kCxSadAy2UdufTesgCf4uEgQM7fSJ5i00SakFqPh7eszJqaJPKRVK1s4oEABNcnc6xqpGd2hx6oWQW8WWbEP2oD0QgiohsSOKbethuUtvTqZ0n07O_HRQrTXema5n3UVDq9rV8oOeATWAUoNxrKWBf-6EzhPKHbnfb1R_hGaDH0=)
+[6] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKHFwr44_tmfLtvN-kY-FO50hew811VoRZ3S2cK-jDuxp2mhBZ14rZZ3ugtbmKOM3evlgMaAfp9eKMXzHT9lnLujErwUrv_Hr8bxy_eF6F8HOfwznuBUBVfg==)
+[7] [tue.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ZszQPmODjrgoEq9qeXuviwfeXmxA9YufRkRlOTwqCpYB0NB3kCxSadAy2UdufTesgCf4uEgQM7fSJ5i00SakFqPh7eszJqaJPKRVK1s4oEABNcnc6xqpGd2hx6oWQW8WWbEP2oD0QgiohsSOKbethuUtvTqZ0n07O_HRQrTXema5n3UVDq9rV8oOeATWAUoNxrKWBf-6EzhPKHbnfb1R_hGaDH0=)
+[8] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGerRvSQJJrKqNGJm92UjQwB8lPpnZ2QkBD3wY0UohyZO9V80ZS3LwbWcKtlpb5RsjAeA88gQQFfY5LsRaucbHoXpU4woJ0v_NfaDZYNvbuOYW1bxrAiqgM1a8=)
+[9] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHic1rEv5qQlVdwW3v4yP7CH8og4BzuILzUuNjTCq3Sg9ZVrPH9r0ASWqSQhYz68Jf-DHw1yJ6YCDxFYZOjyozkougjyczlg3vH7l8TcU9QbYbgL20iIrpOxqMBCyY5M4Ayf2-coYqDb2WV70RRWnDOCdCdo9RKP43dWaTecvJUVPXMsD0Z9qzO_ZySMF4jqkid3_8x3uIo1dPlxZ2dJveSS2jj043k-3y8FZATG9JpOoSJuS7lrcKnKr3q_IsylV1I1Kkt-RWdIz75VhN2)
+[10] [etri.re.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhsvnnOFaJ8VWaSQ2_cKxusVcj1SsUfPCh-lpx5f7a0tSZ8ivwE_Se8pmbG12FeVhziPVAs5C98OVlutL-5Q6wEsFEI3Isu5jG-WE42i5aniPYO3BSb30XfbGlCzQ_EKQEaRNfXrLl)
+[11] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGl3HK995f2A6JdHfp9wUEwDPJCmsftYwerMnYOQ32hMzNK9ZSBcsbWIHd72AE5SpKbJytXBJj7E_UOVNi5Pl3GeNAOEOH_3mLBE2ByRn2OaHtQGD-EfiZUa-GiRkNmhFW6vESiBraCEMWtZbYLbGU8L5HyrM6iyaxdYKcWXGiL6Y4QQ2FI5feOkGGoAmd-WFKX0SBHBFrONI=)
+[12] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK4WpXAPuw47aYKuZRpf6KngeP-qG-SzjbC_TQ00rpbtDls7pzktvqjLl-UWGRtKidSaw410uLdlg_CUvFOm6e8YDjA4frrYJNDvlQSF3rvfixpuNjpfOHijE=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

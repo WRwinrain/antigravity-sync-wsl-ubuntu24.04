@@ -14,7 +14,7 @@ seen_nuxs: {
   uids: 81
 }
 agent_onboarding_completed: AGENT_ONBOARDING_STATE_COMPLETED
-last_selected_agent_model: MODEL_PLACEHOLDER_M535
+last_selected_agent_model: MODEL_PLACEHOLDER_M532
 migrate_convos_into_projects: MIGRATION_STATUS_COMPLETED
 installation_uuid: "160906c2-f8de-474f-ab57-d2a19159ee87"
 migrate_retroactive_projects: RETROACTIVE_MIGRATION_STATUS_COMPLETED_UNNECESSARY

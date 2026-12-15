@@ -1,0 +1,16 @@
+The search for ""computation offloading" "802.1Qbv" OR "Time-Aware Shaper" OR "Gate Control List" paper title authors year" returned the following summary:
+Here are notable research papers matching the intersection of **computation offloading** (or task/edge offloading) and **IEEE 802.1Qbv / Time-Aware Shaper / Gate Control List**:
+
+* **Title:** Deterministic Scheduling and Network Structure Optimization for Time-Critical Computing Tasks in Industrial IoT[1]
+* **Authors:** Yujiao Hu, Yining Zhu, Huayu Zhang, Yan Pan, Qingmin Jia, Renchao Xie, Gang Yang, and F. Richard Yu[2]
+* **Year:** 2025 (Published in *IEEE Transactions on Networking*)[2]
+
+---
+
+*If you had a specific different paper in mind, please provide additional context (such as partial author names, venue, or specific keywords), and I can narrow it down further.*
+
+Sources:
+[1] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgvx-dlHIGdsd4dA68-1IwvqsIyo_donQ2y0yqkh-wafDSwGsFZ2podCYyBlrikcNJ0xBmvBmdT8Ek4HGMhL1ep1Kgb-Tj4uRUeN2BEDMB22smvVRNE7r4dCH6CQeM0fkiTY9EMCnbg7Waie29yMJ63inYjceSXP3yJE4=)
+[2] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2O4cqAEAWXtkGwJMocLT3nxiFTQ9urGPopeszgczYWjmYozEwWvS9-C_Ca0RJSGqKY1NQxCZ4InndFZ1ylF0DxYhvupv04SoYBNLpYV6rhAecscg=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

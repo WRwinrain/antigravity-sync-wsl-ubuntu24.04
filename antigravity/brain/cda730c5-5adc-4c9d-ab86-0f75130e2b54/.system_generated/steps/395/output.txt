@@ -1,0 +1,72 @@
+The search for "github sparkfun Qwiic_VL53L5CX_Py qwiic_vl53l5cx.py get_ranging_data distance_mm" returned the following summary:
+In the SparkFun Python package for the VL53L5CX Time-of-Flight sensor (`sparkfun/qwiic_vl53l5cx_py`), the `get_ranging_data()` method retrieves a measurement object containing arrays for all sensor zones (such as 4x4 or 8x8 pixels)[1][2]. 
+
+Specifically, **`distance_mm`** is an attribute of that measurement data object representing a list of target distances measured in millimeters for each zone[3][2].
+
+### Basic Usage Example
+
+Here is how `get_ranging_data()` and `.distance_mm` are typically used in a script (based on SparkFun's Example 1 - Distance Array)[1]:
+
+```python
+import time
+from math import sqrt
+import qwiic_vl53l5cx
+import sys
+
+def runExample():
+    print("\nQwiic VL53L5CX Example - Distance Array\n")
+    
+    # Initialize the sensor
+    myVL53L5CX = qwiic_vl53l5cx.QwiicVL53L5CX()
+
+    if myVL53L5CX.is_connected() == False:
+        print("The device isn't connected to the system. Please check your connection", file=sys.stderr)
+        return
+
+    print("Initializing sensor board. This can take up to 10s. Please wait.")
+    if myVL53L5CX.begin() == False:
+        print("Sensor initialization unsuccessful. Exiting...", file=sys.stderr)
+        sys.exit(1)
+
+    # Set resolution to 8x8 (64 zones) or 4x4 (16 zones)
+    myVL53L5CX.set_resolution(8 * 8) 
+    image_resolution = myVL53L5CX.get_resolution()
+    image_width = int(sqrt(image_resolution))
+
+    # Start continuous ranging measurements
+    myVL53L5CX.start_ranging()
+
+    while True:
+        # Check if new measurement data is ready from the sensor
+        if myVL53L5CX.check_data_ready():
+            # Fetch the measurement data container object
+            measurement_data = myVL53L5CX.get_ranging_data()
+
+            # Access distance_mm array (contains 16 or 64 elements depending on resolution)
+            for y in range(0, (image_width * (image_width - 1)) + 1, image_width):
+                for x in range(image_width - 1, -1, -1):
+                    # Print distance in mm for each pixel/zone
+                    print("\t", measurement_data.distance_mm[x + y], end="")
+                print("\n")
+
+        time.sleep(0.005)
+
+if __name__ == '__main__':
+    try:
+        runExample()
+    except (KeyboardInterrupt, SystemExit):
+        print("Exiting...")
+```
+
+### Key Details:
+* **`myVL53L5CX.start_ranging()`**: Must be called prior to fetching data loops[2].
+* **`myVL53L5CX.check_data_ready()`**: Polls the sensor to check if a new set of multi-zone results has been computed[4].
+* **`measurement_data.distance_mm`**: A list/array holding the millimeter values for each zone index. Depending on your configuration, it contains either 16 entries (for 4x4 mode) or 64 entries (for 8x8 mode)[1][2].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqodTSAW3FAfflvl9f0IPgeZ2g8J9M5t7PPItSXuTjLOHYHZ1_oLYeLztFFIglI7UJ_qFv8iOFnBZkSSqVE6lfeFV6mgwsvrmstgp5_dWwtb3AgxPPbiqPLRVnk0hmU12Y-Q==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH3X_b2FOxQh1uBtHMLSjVjfx_wrXtKaESuJvgdFuOYmQB_wzflWhMjUfxg9250AYQzhae0LFQBpVstDK8plSuuf2TVZqH_sTQvp2uy_GPKCifB7YxLhsOsz5lWwB9mzVulZmlJbTeRPedDaWPy4WADCNT92g9)
+[3] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHir-dz2U1-5O5aIuMtZTC8_m0kItVd8XbRwBpzXla7tky2eqcKnVR5nkgVWY9CjfOjqfOhBCnCq3T3VT7-QUJro6X39OL4kGgxcl8jZMZHuyyuN9_ak_SwftilCKb_wouC)
+[4] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBWlh9WtF47KN94KpXbckQEb5JYHKSTLrk-6db2uSSnAc7cMnoc1lTbVOUyYhn-J6a9M9daY_b1ZStZX3_3hUC32CW2-mFUrDnT101Sqrfgui-0SJ2qt9w8Uh-Hl-e9pGogQtj2b3PloMJ6pNfyPZYb1Kv8mJNSeO5k2kNy5uHT5lzB229A-rC3Tk=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

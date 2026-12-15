@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+result_scenarios/20261214_final_5seed_factored/report_congested_edge.json elapsed_sec: 1453.02
+result_scenarios/20261214_final_5seed_factored/report_default.json elapsed_sec: 1844.88
+result_scenarios/20261214_final_5seed_factored/report_heavy_vision.json elapsed_sec: 1733.07
+result_scenarios/20261214_final_5seed_factored/report_large_scale.json elapsed_sec: 1696.07
+result_scenarios/20261214_final_5seed_factored/report_milp.json elapsed_sec: 462.23
+result_scenarios/20261214_final_5seed_factored/report_strict_deadline.json elapsed_sec: 1425.99

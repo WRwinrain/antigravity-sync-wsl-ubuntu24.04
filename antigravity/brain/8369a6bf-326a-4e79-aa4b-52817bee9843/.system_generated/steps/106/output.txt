@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_figures/fig_architecture.py:310: SyntaxWarning: invalid escape sequence '\l'
+  "\n   Min-wait, zero-miss, soft-packing + $O(M \log M)$ lexsort\n"
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[OK] fig1 -> paper_figures/out/fig1_system_architecture_gcl.png (+ .pdf)

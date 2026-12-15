@@ -1,0 +1,19 @@
+The search for "site:github.com/sparkfun/Qwiic_VL53L5CX_Py distance_mm OR ">> 2" OR "/ 4" OR wrong OR issue" returned the following summary:
+The `sparkfun/qwiic_vl53l5cx_py` repository contains the Python package implementation for the SparkFun Qwiic VL53L5CX Time-of-Flight sensor[1]. 
+
+In this repository, distance readings across the sensor's zone array are extracted in millimeters through the `distance_mm` attribute of the measurement results structure (demonstrated in Example 1 – *DistanceArray*):
+
+```python
+measurement_data = myVL53L5CX.get_ranging_data()
+print(measurement_data.distance_mm[x + y])
+```[2]
+
+### Known Issues & Behaviors
+* **4x4 Resolution Lockup / Deadlock:** An active issue (`#1`) points out that attempting to set the sensor resolution to 4x4 (`set_resolution(16)`) followed by `start_ranging()` can cause an I2C bus hang or deadlock where `check_data_ready()` never returns `True`[3]. This occurs because payload/block-header size parsing in Python differs from the standard C++ implementation for 4x4 mode[3]. A temporary workaround is running the sensor exclusively in **8x8 mode** (`set_resolution(8*8)`)[2][3].
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE41DQGc67HuIsUQtavvDYk6efzbMqS_vJ4DqhKEguMoXBxGwhHKqy0w2OPcLNtxxXs2cp4R_m6PdAa7f_CJ_LYQDBnCs-ZsgnkG0Ri1VU4x9YUCuyf9gLwCac3CH_jrbYK)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMeheC_ZIJ2YngyJYwxPFOUU-Cbm_lcvpCE4NvYKUOgonPy0qPNNE2nrJC1shSZVAfgAZuLRMT1NW5RIdNMO3VfeF1uFhKqpDRVSYWyjtA_pA8QH1WREX-CmncgxIZlLIFCh4=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEXBd6gHMPB-fyi7wVY4KBloF3HHug1dOaKe8j34NIyj7F-RIErTPF1tZswoAehonnHQzlNDihjh7WuAnhL85hWoRo7gNrbBBiHrgVC7GDkDhdB6tC8nxQL2ir4CoRmr7MwUbWJIh87ARWHw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

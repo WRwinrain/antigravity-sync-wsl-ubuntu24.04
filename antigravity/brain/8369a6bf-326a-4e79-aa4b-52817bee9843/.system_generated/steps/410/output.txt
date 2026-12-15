@@ -1,0 +1,71 @@
+Command exited with code 0.
+
+Command output:
+================ VERIFY: EN Submission (TSN_GCL_D3QN_Sensors_EN_Submission.docx) ================
+Sections (3):
+  Sec 0: orient=PORTRAIT (0), 8.27x11.69in, margins(L/R/T/B)=0.50/0.50/0.98/0.63, type=continuous, titlePg=True, pgNumStart=True
+  Sec 1: orient=LANDSCAPE (1), 11.69x8.27in, margins(L/R/T/B)=0.60/0.60/0.75/0.60, type=nextPage, titlePg=False, pgNumStart=False
+  Sec 2: orient=PORTRAIT (0), 8.27x11.69in, margins(L/R/T/B)=0.50/0.50/0.98/0.63, type=nextPage, titlePg=False, pgNumStart=False
+Real Word sub runs: 527, sup runs: 53 | raw _/^ braces: 0, raw carets: 0
+Data tables summary:
+  Tbl  0:  1x 1, font=[], hdr=['Academic Editor:']
+  Tbl  1:  9x 6, font=[7.0], hdr=['Literature Categ', 'Wired 802.1Qbv G', 'Partial Offload ', 'Hard Shield & Sl', 'Parallel DVFS & ']
+  Tbl  2:  4x 8, font=[7.0], hdr=['Traffic Class', 'Industrial Senso', 'Default Mix', 'Payload Tm (KB)', 'Cm (Mcyc/KB)']
+  Tbl 24:  2x 1, font=[7.0, 8.5], hdr=['Algorithm 1. Hie']
+  Tbl 25:  6x 6, font=[7.0], hdr=['Scenario', 'Nodes (M)', 'MEC Fedge', 'Traffic Mix (T1/', 'Type 2 Deadline']
+  Tbl 26:  8x 4, font=[7.0], hdr=['System / Physica', 'Setting', 'DRL Training Par', 'Setting']
+  Tbl 27:  8x12, font=[7.5], hdr=['Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Tbl 28: 36x12, font=[8.0], hdr=['Scenario', 'Method', 'Reward ↑', 'T1M%', 'T2M% ↓']
+  Tbl 29: 16x 8, font=[7.0], hdr=['Scenario', 'Comparison', 'Reward Δ [95% CI', 'pseed / pep,Holm', 'T2 Miss Δ (pseed']
+  Tbl 30: 16x 9, font=[7.0], hdr=['Scenario', 'Model Variant', '|Am|', 'Reward ↑', 'T2 Miss ↓']
+  Tbl 31:  7x 8, font=[7.0], hdr=['λQ', 'Reward ↑', 'T1M%', 'T2 Miss ↓', 'T2P99 (ms)']
+  Tbl 32:  8x 7, font=[7.0], hdr=['θctrl', 'T1M% ↓', 'T2M% ↓', 'Overall Miss', 'T2P99 (ms)']
+  Tbl 33:  7x 8, font=[7.0], hdr=['Method', '1-Step R', '40-Step R ↑', 'T1M%', 'T2M% ↓']
+  Tbl 34: 12x 7, font=[7.0], hdr=['Non-Ideality Fac', 'Level', 'GCL-D3QN (R / T2', 'CNC-Only (R / T2', 'GCL-PPO (R / T2M']
+  Tbl 35: 22x 4, font=[7.5], hdr=['3GPP', '3rd Generation P', 'ISN', 'Industrial Senso']
+GCL-PPO cross-table consistency check:
+  Tbl 27 R 5: GCL-PPO (SOTA PG) | -11.59±1.55 | 0.00 | 15.19±2.24 | 11.55 | 18.35 | 2.14 | 0.25 | 0.0718 | 76.6 | 98.8 | 2.36
+  Tbl 28 R 5:  | GCL-PPO (SOTA PG) | -11.59 | 0.0 | 15.19 | 11.55 | 18.35 | 2.14 | 0.25 | 0.0718 | 98.8 | 2.36
+  Tbl 28 R12:  | GCL-PPO (SOTA PG) | -38.29 | 0.0 | 49.58 | 15.72 | 26.43 | 2.49 | 3.02 | 0.1413 | 87.6 | 2.72
+  Tbl 30 R 4:  | GCL-PPO (250 ep) | 10 | -11.59±1.55 | 15.19±2.24% | 18.35 | 25.24 | 0.25 | 98.8%
+  Tbl 34 R 1: Payload Pred. Noise (±%) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+  Tbl 34 R 5: 802.1AS Clock Drift (μs) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+  Tbl 34 R 8: GCL Reconfig Period (ms) | 10 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+Data Availability: Data Availability Statement: The data and simulation code presented in this study are available on request from the corresponding author due to ongoing follow-up research and institutional intellectual property restrictions.
+Eq table (20) : yt,m = rmcoop(t) + γ · Qtarget(st+1,m, c*; θ⁻),   c* = argmaxc Qest(st+1,m, c; θ)  [c ∈ Asafe(st+1,m)]
+Eq table (21) : SlotCost(s) = DGCL,wait(s) + 20.0 · I(missgate,s) + (4.0 + 3.0 · Os) · I(Os > 10⁻⁴) + 1.8 · ns
+Equation refs (13): ['Equation (10)', 'Equation (19)', 'Equation (20)', 'Equation (21)', 'Equation (4)', 'Equation (5)', 'Equation (7)', 'Equation (8)', 'Equation (9)', 'Equations (1)–(3)', 'Equations (11)–(13)', 'Equations (14)–(18)', 'Equations (6)–(7)']
+
+================ VERIFY: KR Draft (TSN_GCL_D3QN_Sensors_Draft_v2.docx) ================
+Sections (3):
+  Sec 0: orient=PORTRAIT (0), 8.50x11.00in, margins(L/R/T/B)=0.82/0.82/0.78/0.78, type=nextPage(default), titlePg=False, pgNumStart=False
+  Sec 1: orient=LANDSCAPE (1), 11.00x8.50in, margins(L/R/T/B)=0.62/0.62/0.62/0.62, type=nextPage(default), titlePg=False, pgNumStart=False
+  Sec 2: orient=PORTRAIT (0), 8.50x11.00in, margins(L/R/T/B)=0.82/0.82/0.78/0.78, type=nextPage(default), titlePg=False, pgNumStart=False
+Real Word sub runs: 549, sup runs: 52 | raw _/^ braces: 0, raw carets: 0
+Data tables summary:
+  Tbl  0:  9x 6, font=[7.5], hdr=['선행 연구 / 범주', '유선 802.1Qbv GCL', '부분 오프로딩·MEC 이월 큐', '경성 안전 쉴드·슬롯 매퍼', '병렬 DVFS & 802.3a']
+  Tbl  1:  4x 8, font=[7.5], hdr=['트래픽 클래스', '센서 노드 유형 및 물리 응용', '기본 비율', '페이로드 Tm (KB)', 'Cm (Mcyc/KB)']
+  Tbl  2:  2x 1, font=[7.5, 8.5], hdr=['Algorithm 1. 계층적']
+  Tbl  3:  6x 6, font=[7.5], hdr=['시나리오명', '센서 수 (M)', '엣지 용량 Fedge', '트래픽 비율 (T1/T2/T3', 'Type 2 마감']
+  Tbl  4:  8x 4, font=[7.5], hdr=['시스템 / 물리 파라미터', '설정값', 'DRL 학습 파라미터', '설정값']
+  Tbl  5:  8x12, font=[7.5], hdr=['기법', '보상 ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Tbl  6: 36x12, font=[8.0], hdr=['시나리오', '기법', '보상 ↑', 'T1M%', 'T2M% ↓']
+  Tbl  7: 16x 8, font=[7.0], hdr=['시나리오', '비교 대조', 'Reward Δ [95% CI', 'pseed / pep,Holm', 'T2 Miss Δ (pseed']
+  Tbl  8: 16x 9, font=[7.0], hdr=['시나리오', '변형 모델', '|Am|', '보상 ↑', 'T2 Miss ↓']
+  Tbl  9:  7x 8, font=[7.0], hdr=['λQ', '보상 ↑', 'T1M%', 'T2 Miss ↓', 'T2 P99 (ms)']
+  Tbl 10:  8x 7, font=[7.0], hdr=['θctrl', 'T1M% ↓', 'T2M% ↓', '전체 Miss', 'T2 P99 (ms)']
+  Tbl 11:  7x 8, font=[7.0], hdr=['기법', '1-Step 보상', '40-Step 보상 ↑', 'T1M%', 'T2M% ↓']
+  Tbl 12: 12x 7, font=[7.0], hdr=['비이상성 요인', '강도', 'GCL-D3QN (R / T2', 'CNC-Only (R / T2', 'GCL-PPO (R / T2M']
+  Tbl 13: 23x 4, font=[7.5], hdr=['Abbreviation', 'Full Term', 'Abbreviation', 'Full Term']
+GCL-PPO cross-table consistency check:
+  Tbl  5 R 5: GCL-PPO (SOTA PG) | -11.59±1.55 | 0.00 | 15.19±2.24 | 11.55 | 18.35 | 2.14 | 0.25 | 0.0718 | 76.6 | 98.8 | 2.36
+  Tbl  6 R 5:  | GCL-PPO (SOTA PG) | -11.59 | 0.0 | 15.19 | 11.55 | 18.35 | 2.14 | 0.25 | 0.0718 | 98.8 | 2.36
+  Tbl  6 R12:  | GCL-PPO (SOTA PG) | -38.29 | 0.0 | 49.58 | 15.72 | 26.43 | 2.49 | 3.02 | 0.1413 | 87.6 | 2.72
+  Tbl  8 R 4:  | GCL-PPO (250 ep, 동일 예산) | 10 | -11.59±1.55 | 15.19±2.24% | 18.35 | 25.24 | 0.25 | 98.8%
+  Tbl 12 R 1: 페이로드 예측 오차 (±%) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+  Tbl 12 R 5: 802.1AS 시각 오차 (μs) | 0 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+  Tbl 12 R 8: GCL 재구성 주기 (ms) | 10 | -3.94 / 12.10% | -5.89 / 20.57% | -11.59 / 15.19% | 0.00% | 98.7%
+Data Availability: Data Availability Statement: The data and simulation code presented in this study are available on request from the corresponding author due to ongoing follow-up research and institutional intellectual property restrictions.
+KR Eq: yt,m = rmcoop(t) + γ · Qtarget(st+1,m, c*; θ⁻),   c* = argmaxc Qest(st+1,m, c; θ)  [c ∈ Asafe(st+1,m)]	(20)
+KR Eq: SlotCost(s) = DGCL,wait(s) + 20.0 · I(missgate,s) + (4.0 + 3.0 · Os) · I(Os > 10⁻⁴) + 1.8 · ns	(21)
+Equation refs (19): ['식 (1)–(3)', '식 (10)', '식 (11)–(13)', '식 (12)', '식 (14)–(18)', '식 (15)', '식 (16)', '식 (17)', '식 (18)', '식 (19)', '식 (2)', '식 (20)', '식 (21)', '식 (4)', '식 (5)', '식 (6)–(7)', '식 (7)', '식 (8)', '식 (9)']

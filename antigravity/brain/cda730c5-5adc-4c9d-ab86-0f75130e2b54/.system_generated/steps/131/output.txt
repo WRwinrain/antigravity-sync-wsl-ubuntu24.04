@@ -1,0 +1,27 @@
+The search for ""class QwiicVL53L5CX" "def __init__" i2c_driver address github sparkfun" returned the following summary:
+In the SparkFun Qwiic VL53L5CX Python package (`sparkfun/qwiic_vl53l5cx_py`), the constructor signature for the `QwiicVL53L5CX` class is defined as follows[1]:
+
+```python
+def __init__(self, address=None, i2c_driver=None, dataPath="/lib/qwiic_vl53l5cx/vl53l5cx_bin"):
+```
+
+### Parameters:
+* **`address`** *(int, optional)*: The custom I2C address for the VL53L5CX sensor (if it has been changed from its default address). If left as `None`, it defaults to the standard factory address.
+* **`i2c_driver`** *(object, optional)*: An instance of a custom I2C driver interface (from SparkFun's Qwiic I2C Python library ecosystem). If `None`, it initializes using the default platform-specific I2C driver.
+* **`dataPath`** *(str, optional)*: The file path to the required firmware binaries directory needed by the VL53L5CX driver (`/lib/qwiic_vl53l5cx/vl53l5cx_bin` by default).
+
+### Example Usage:
+```python
+import qwiic_vl53l5cx
+
+# Initialize with default settings
+my_sensor = qwiic_vl53l5cx.QwiicVL53L5CX()
+
+# Or initialize with a custom address if needed
+# my_sensor = qwiic_vl53l5cx.QwiicVL53L5CX(address=0x30)
+```
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHThR2PSJ7UVRbGydV9lvjfcIxS8XCGbzUp22DTIM87ZxqpYsRWd2YSMf1-mgrDIkIYtn7t57UDZDtmOWO_LNYsiuKufFDgOWYl9h0r79-HAk9B9WFf7UonDzS1tKt-u7cE6rvD_UFjc_aZ34EwY7fQgi43twxTmAH5Gumco7fHtI51Y5w0YH3DMYtvjRHiXWKq0gH-QZ7wKW6Q5l61zgzhbYOo7C4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

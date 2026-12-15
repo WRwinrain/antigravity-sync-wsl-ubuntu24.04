@@ -1,0 +1,5 @@
+Duration: 3m21s
+A1: OpenCV 창(cv2.imshow) 또는 콘솔 로그 기반 최소 테스트
+A2: (Recommended) 아직 미설치 — 추천 라이브러리 조합과 requirements 제공 요청
+A3: (Recommended) 서로 다른 I2C 버스(예: /dev/i2c-1, i2c-3 등)에 각각 직결 (주소 모두 0x29)
+A4: 1번 사항으로 하는데 내가 카메라 모델명을 잘못 말해줬어 mv-ca050-12gc 카메라야

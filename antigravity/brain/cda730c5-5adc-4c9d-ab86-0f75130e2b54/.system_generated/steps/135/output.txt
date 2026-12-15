@@ -1,0 +1,86 @@
+The search for ""qwiic_vl53l1x" "i2c_driver" "get_distance" "get_range_status" "get_signal_rate" OR "VL53L1X" python" returned the following summary:
+The keywords you provided are associated with the **SparkFun Qwiic VL53L1X Python package** (`sparkfun-qwiic-vl53l1x`), which allows you to interface with the VL53L1X Time-of-Flight (ToF) distance sensor over I2C using Python, MicroPython, or CircuitPython[1][2]. 
+
+Here is an overview of what these specific methods do and how they are used within the library:
+
+### Key Library Methods
+
+1. **`i2c_driver`**: 
+   * Handles the underlying I2C communication[3][4]. By default, the package leverages SparkFun's `qwiic_i2c` driver framework so you typically don’t need to configure an explicit driver object manually[4].
+2. **`get_distance()`**: 
+   * Returns the distance measured by the sensor in millimeters (`int`)[5].
+3. **`get_range_status()`**: 
+   * Returns the ranging status error code to help determine the reliability or validity of the measurement[6][7]:
+     * `0`: No error[7]
+     * `1`: Sigma failed (measurement precision is poor)[6][7]
+     * `2`: Signal failed (return signal is too weak)[6][7]
+     * `7`: Wrap-around (target distance is ambiguous due to phase wrap-around)[6][7]
+4. **`get_signal_rate()`**: 
+   * Returns the returned signal rate in **kcps** (kilo counts per second)[6], reflecting how much infrared light is successfully reflected back from the target.
+
+---
+
+### Quickstart Code Example
+
+Below is a typical example showing how to initialize the sensor and call these functions (similar to SparkFun's *Example 3: Status and Rate*):
+
+```python
+import time
+import qwiic_vl53l1x
+
+print("VL53L1X Distance Sensor Test\n")
+
+# Create sensor object (defaults to I2C address 0x29 / 0x52 shifted)
+ToF = qwiic_vl53l1x.QwiicVL53L1X()
+
+# Check if sensor initializes correctly
+if ToF.sensor_init() is None:
+    print("Sensor online!\n")
+else:
+    print("Failed to initialize sensor.")
+    exit(1)
+
+# Optional: Set distance mode (1 = Short, 2 = Medium, 3 = Long)
+ToF.set_distance_mode(1)
+
+try:
+    while True:
+        # Start measurement
+        ToF.start_ranging()
+        time.sleep(0.005)
+        
+        # Read data values
+        distance = ToF.get_distance()       # Distance in mm
+        range_status = ToF.get_range_status() # Status code (0 = ok)
+        signal_rate = ToF.get_signal_rate()   # Signal rate in kcps
+        
+        # Stop ranging cycle to prepare for the next read
+        ToF.stop_ranging()
+        
+        print(f"Distance: {distance} mm | Status: {range_status} | Signal Rate: {signal_rate:.2f} kcps")
+        
+        time.sleep(0.1)
+
+except KeyboardInterrupt:
+    print("\nExiting program.")
+```
+
+### Installation
+
+If you need to install the package on a compatible platform (like a Raspberry Pi or Linux SBC via PyPI), run[1][8][9]:
+```bash
+pip install sparkfun-qwiic-vl53l1x
+```
+
+Sources:
+[1] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5hV_1vi3n-sZQMIiJsCZqU5ymd6hTQaD7OpSKgHQBgWVf6qKhYcUWjuo3_AgIPQ6YGEFXOD20RAu8BdmP3mZ36b5QWthvCosMTZyHKlwocCfteJjFfGivkUzeFfnO)
+[2] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErF3qXUyko5_UQmEi_N5JNMYezmDpESS9avW972hWCZ4HdNVlFjFE-Cikc8gFOOCmau3v2mZWZvG74ILrYUjuuE3Xp6mNHWZuXM_j_lUNGBH-xpoy4hV4qdKvbiZPrPLKg)
+[3] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYtJps1VaofJDCVAhP8WnC4mjtp0rtrdcytpnc53K8aTyf3kzTzKzlLMK1MOQh2v3cY2Fmu3Ko-p39J3y0-vKaLTjKjCV0MH9kVCi8Jj2iZfi2aWHY3Hrfu6Cr0tF0UzbrJjmxy2DZLRifRTpmMBgw385e)
+[4] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDgIEJZRtwEu-SzKCWrYSExIqRXlYZUwQhqwS5ECDjlGRX6zaJy-vmPS7IkKtw2_xicILN8ZTvYDEGFpJ_gfu2twUcXlOTrRkQyv2eGIpbPAfu62mybs5OlQPLeccJWpeJs7-EcS70SP1tWVjzlMuzPXl7nKlUukz4zQbSgtcBACw7fqLDmfRdzuPJ7bjoqDZbgg==)
+[5] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfMPkLLnEBvpz5RurIky6vMJ0ADcm0qhd5Ccd1jaeSPWqWfIlF8H3I8EwupmsZmZMrC7nSFquQuf-jN1UuCMa_k8bUlZi02pmh7dTP57OQ-UsL-aI0Pv3Id-JDXLXIguHWfzJi50yygDXWSEOzKjT7iQQolr91g9-odyVxlT9wiN8J_A==)
+[6] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVpeOvbVY9i5jS0-3U6YaiapSUC4dXXQ_FUzKVotWqYLYzJahVa6M51XIC3Yrjm3bDqTVTMztB6XvPBIRhyKCCPBlJckYHSW7NVAy4Cdqb_ZPDPILnPsLJke2Snj3dSbmj3ULDGrh6UuM8w_7HU7vqgXS5)
+[7] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc2_ndBlXrNbMKAldA0CU9E97gyN5T4WQmaibwTG9_H_Xlj8omfS3wGjydXw8_d39nRDHo2vrWIE1MivEy-3OQG3a3QrTaMXae_0kE8x9KN87vT2BH8mqQc3RnMfiH6FYErobKgmtBol8tkeBC8rsNSHJV0aA2eF8Kgw6H5XrdHubAnOSXhHjz-DdUO88EZs7a0A==)
+[8] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5hV_1vi3n-sZQMIiJsCZqU5ymd6hTQaD7OpSKgHQBgWVf6qKhYcUWjuo3_AgIPQ6YGEFXOD20RAu8BdmP3mZ36b5QWthvCosMTZyHKlwocCfteJjFfGivkUzeFfnO)
+[9] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCAiCVRx8jWsezIH6nLlHmw9BuVL6gCzZtVbnAyydv8JLCKhQMd0sVz04_7a08MeIBJqRpIgaA0eY9jvlzWG3Q3JQJDmNWafQoo7ff6Wyn4hgJsnm76aR9kbW8UTeIzSl1KQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

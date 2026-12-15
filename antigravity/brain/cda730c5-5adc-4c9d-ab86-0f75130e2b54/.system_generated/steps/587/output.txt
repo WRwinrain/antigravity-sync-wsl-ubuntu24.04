@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/data_collector/static/js/collector_live.js starting at line 257 (+8/-1 lines).

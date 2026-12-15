@@ -1,0 +1,18 @@
+The search for ""Time-Triggered Task Offloading Scheduling in TSN-Based Edge Computing Power Networks" authors journal year abstract method" returned the following summary:
+Here are the details for the research paper **"Time-Triggered Task Offloading Scheduling in TSN-Based Edge Computing Power Networks"**[1]:
+
+* **Authors:** Hongrui Nie, Yang Wu, Weifeng Zhu, Jiahui Zhong, Hao Yang, and Yu Zhou[1][2]
+* **Journal:** *IEEE Access*[1]
+* **Year:** 2025[1]
+* **Abstract:** 
+  Computing power networks (CPNs)—which connect distributed computing resources over communication networks—have emerged as a next-generation paradigm to optimize resource allocation[1]. To transcend the performance ceilings of standalone computing power and successfully handle rigorous time-sensitive services, integrating edge computing with Time-Sensitive Networking (TSN) is a promising solution[1]. This paper proposes a joint communication-offloading and scheduling (JCOS) scheme that facilitates computing power sharing while guaranteeing absolute task determinacy[1]. 
+* **Method:** 
+  * **Resource & Service Modeling:** Establishes abstract modeling for computing power node measurements and computing power demands to enable a unified quantification of resources and services[1].
+  * **Task Dependency Mapping:** Connects application tasks using Directed Acyclic Graphs (DAG)[1]. 
+  * **Co-Design / Framework:** Formulates and implements a joint optimization framework leveraging deterministic time-triggered mechanisms (such as mapping coordination with TSN features, routing, and slot allocation) to solve time-sensitive task offloading and execution constraints in edge computing power networks.
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKPy1ZVodS8a9xLi7wi4xAtoy8L-a6Ep7Jj1busR8BD0zaoOWiBHhN8-JyxuUb6BD4QHBX4SNY66J8XBqauwAnPhnC-yN8EVC5o5wmWbetS_af1LC6z6UimRq7FJ2zZvzjTCRQvAW6l2wk7mAgmVVD7X1Tt31dvgHCCJz7S-EBTLWNDwTu3Er1i87qYE2redokEwfiv7XJ7xbUMiVXZAJA5XSBwCF7-l05YvL56A0PaRkOyg153GwAXP5gTnr6Y1F5URq4yBhZ46g_i5igNXcvA1YPBBYkyQM8DFFjHbwCemlo63U=)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMujP-558-LCuRCLiMnNFwty73ZlAZ6zu1BRb9Jgk2d4hs6SrZ_rq2KJh1oLCE3mSCtr72kknUM4ea2iPKv8Pa5dK8qymrnDaQz5rk-e8SImw6r57NCNWxRPwr8zw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

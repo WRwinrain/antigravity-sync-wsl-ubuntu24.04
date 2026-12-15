@@ -1,0 +1,59 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-i5an_ai3 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+CUDA: True NVIDIA GeForce RTX 3060
+default        : train last-20 mean=-5.99, train ep250=-6.76, eval GCL=-3.94, eval CNC=-5.89
+heavy_vision   : train last-20 mean=-17.15, train ep250=-21.29, eval GCL=-14.85, eval CNC=-21.47
+strict_deadline: train last-20 mean=-3.70, train ep250=-3.37, eval GCL=-2.34, eval CNC=-3.11
+congested_edge : train last-20 mean=-20.35, train ep250=-23.26, eval GCL=-18.93, eval CNC=-23.09
+large_scale    : train last-20 mean=-10.10, train ep250=-10.39, eval GCL=-8.58, eval CNC=-10.67
+
+=== SEED-LEVEL (n=5) PAIRED STATS: GCL-D3QN vs CNC-Only ===
+
+[default]
+  reward              : diff= +1.9526 95%CI=[ +1.5733,  +2.3320] t=+14.29 p_t=1.3926e-04 p_w=0.0625 d= +6.39
+  miss_rate_type2     : diff= -8.4708 95%CI=[ -9.1832,  -7.7585] t=-33.02 p_t=5.0185e-06 p_w=0.0625 d=-14.77
+  t2_mean_lat_ms      : diff= -1.2969 95%CI=[ -1.3716,  -1.2221] t=-48.18 p_t=1.1103e-06 p_w=0.0625 d=-21.55
+  t2_p99_lat_ms       : diff= -0.8482 95%CI=[ -0.9834,  -0.7130] t=-17.42 p_t=6.3731e-05 p_w=0.0625 d= -7.79
+  t2_ipdv_ms          : diff= +0.2940 95%CI=[ +0.2523,  +0.3358] t=+19.55 p_t=4.0408e-05 p_w=0.0625 d= +8.74
+  mean_edge_queue_ms  : diff= -0.2825 95%CI=[ -0.3056,  -0.2593] t=-33.84 p_t=4.5493e-06 p_w=0.0625 d=-15.13
+  total_energy_j      : diff= +0.0096 95%CI=[ -0.0020,  +0.0213] t= +2.30 p_t=8.3120e-02 p_w=0.1250 d= +1.03
+
+[heavy_vision]
+  reward              : diff= +6.6220 95%CI=[ +5.7258,  +7.5183] t=+20.51 p_t=3.3351e-05 p_w=0.0625 d= +9.17
+  miss_rate_type2     : diff=-15.0119 95%CI=[-16.4386, -13.5852] t=-29.21 p_t=8.1740e-06 p_w=0.0625 d=-13.06
+  t2_mean_lat_ms      : diff= -1.5093 95%CI=[ -1.6397,  -1.3788] t=-32.13 p_t=5.5965e-06 p_w=0.0625 d=-14.37
+  t2_p99_lat_ms       : diff= -1.2103 95%CI=[ -1.5900,  -0.8307] t= -8.85 p_t=8.9956e-04 p_w=0.0625 d= -3.96
+  t2_ipdv_ms          : diff= +0.3078 95%CI=[ +0.2683,  +0.3473] t=+21.63 p_t=2.7043e-05 p_w=0.0625 d= +9.67
+  mean_edge_queue_ms  : diff= -0.8589 95%CI=[ -0.9794,  -0.7384] t=-19.79 p_t=3.8462e-05 p_w=0.0625 d= -8.85
+  total_energy_j      : diff= +0.0129 95%CI=[ +0.0045,  +0.0214] t= +4.25 p_t=1.3184e-02 p_w=0.0625 d= +1.90
+
+[strict_deadline]
+  reward              : diff= +0.7627 95%CI=[ +0.4437,  +1.0817] t= +6.64 p_t=2.6725e-03 p_w=0.0625 d= +2.97
+  miss_rate_type2     : diff= -6.0333 95%CI=[ -6.8077,  -5.2590] t=-21.63 p_t=2.7015e-05 p_w=0.0625 d= -9.67
+  t2_mean_lat_ms      : diff= -0.6850 95%CI=[ -0.7615,  -0.6085] t=-24.86 p_t=1.5545e-05 p_w=0.0625 d=-11.12
+  t2_p99_lat_ms       : diff= -0.1744 95%CI=[ -0.5793,  +0.2304] t= -1.20 p_t=2.9766e-01 p_w=0.4375 d= -0.53
+  t2_ipdv_ms          : diff= +0.3812 95%CI=[ +0.3076,  +0.4548] t=+14.38 p_t=1.3580e-04 p_w=0.0625 d= +6.43
+  mean_edge_queue_ms  : diff= -0.0009 95%CI=[ -0.0043,  +0.0026] t= -0.70 p_t=5.2206e-01 p_w=0.6250 d= -0.31
+  total_energy_j      : diff= +0.0072 95%CI=[ +0.0032,  +0.0111] t= +5.02 p_t=7.4022e-03 p_w=0.0625 d= +2.24
+
+[congested_edge]
+  reward              : diff= +4.1552 95%CI=[ +1.5839,  +6.7265] t= +4.49 p_t=1.0934e-02 p_w=0.0625 d= +2.01
+  miss_rate_type2     : diff=-13.1167 95%CI=[-17.9264,  -8.3069] t= -7.57 p_t=1.6312e-03 p_w=0.0625 d= -3.39
+  t2_mean_lat_ms      : diff= -1.2768 95%CI=[ -1.8416,  -0.7121] t= -6.28 p_t=3.2883e-03 p_w=0.0625 d= -2.81
+  t2_p99_lat_ms       : diff= +0.2449 95%CI=[ -1.5917,  +2.0816] t= +0.37 p_t=7.2996e-01 p_w=1.0000 d= +0.17
+  t2_ipdv_ms          : diff= +0.4566 95%CI=[ +0.4054,  +0.5077] t=+24.78 p_t=1.5739e-05 p_w=0.0625 d=+11.08
+  mean_edge_queue_ms  : diff= -1.0839 95%CI=[ -1.6102,  -0.5576] t= -5.72 p_t=4.6270e-03 p_w=0.0625 d= -2.56
+  total_energy_j      : diff= +0.0074 95%CI=[ +0.0016,  +0.0132] t= +3.55 p_t=2.3740e-02 p_w=0.0625 d= +1.59
+
+[large_scale]
+  reward              : diff= +2.0919 95%CI=[ +1.0409,  +3.1430] t= +5.53 p_t=5.2381e-03 p_w=0.0625 d= +2.47
+  miss_rate_type2     : diff= -7.8956 95%CI=[-10.6429,  -5.1482] t= -7.98 p_t=1.3371e-03 p_w=0.0625 d= -3.57
+  t2_mean_lat_ms      : diff= -0.9833 95%CI=[ -1.2026,  -0.7640] t=-12.45 p_t=2.3934e-04 p_w=0.0625 d= -5.57
+  t2_p99_lat_ms       : diff= -0.5964 95%CI=[ -0.7335,  -0.4594] t=-12.08 p_t=2.6922e-04 p_w=0.0625 d= -5.40
+  t2_ipdv_ms          : diff= +0.3481 95%CI=[ +0.3001,  +0.3960] t=+20.16 p_t=3.5769e-05 p_w=0.0625 d= +9.01
+  mean_edge_queue_ms  : diff= -0.2457 95%CI=[ -0.2940,  -0.1975] t=-14.14 p_t=1.4526e-04 p_w=0.0625 d= -6.32
+  total_energy_j      : diff= +0.0003 95%CI=[ -0.0160,  +0.0165] t= +0.05 p_t=9.6491e-01 p_w=1.0000 d= +0.02

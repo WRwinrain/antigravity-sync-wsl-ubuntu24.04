@@ -1,0 +1,13 @@
+Duration: 25m9s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-bacmjcd2 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[PPO-1000ep Worker default] start
+  [PPO-1000ep default | Seed   42 | 361.7s] R=-10.49, T2M=14.81%, T3Lat=24.74ms, EdgeQ=0.18ms
+  [PPO-1000ep default | Seed  100 | 363.9s] R=-10.22, T2M=13.30%, T3Lat=24.81ms, EdgeQ=0.19ms
+  [PPO-1000ep default | Seed 2024 | 280.9s] R=-11.60, T2M=16.14%, T3Lat=25.67ms, EdgeQ=0.28ms
+  [PPO-1000ep default | Seed    7 | 246.3s] R= -9.88, T2M=12.62%, T3Lat=24.41ms, EdgeQ=0.14ms
+  [PPO-1000ep default | Seed  123 | 249.4s] R=-10.98, T2M=15.26%, T3Lat=25.31ms, EdgeQ=0.22ms
+[PPO-1000ep Worker default] ALL DONE in 1502.2s

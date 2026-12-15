@@ -1,0 +1,32 @@
+The search for "site:github.com/sparkfun/Qwiic_I2C_Py "def get_i2c_driver" "iBus" OR "LinuxI2C"" returned the following summary:
+In the SparkFun `Qwiic_I2C_Py` library, `qwiic_i2c.get_i2c_driver()` is the core cross-platform function used to initialize and retrieve the I2C driver instance for whatever hardware platform your Python script is running on (such as Linux/Raspberry Pi, MicroPython, or CircuitPython)[1][2].
+
+### Usage Examples
+
+* **Default I2C Bus:**
+  ```python
+  import qwiic_i2c
+
+  my_bus = qwiic_i2c.get_i2c_driver()
+```
+
+* **Linux (e.g., Raspberry Pi) specifying an I2C bus index via `iBus`:**
+  ```python
+  import qwiic_i2c
+
+  # Specify a non-default Linux I2C bus number (e.g., bus 1)
+  my_bus = qwiic_i2c.get_i2c_driver(iBus=1)
+```
+
+* **MicroPython / CircuitPython specifying custom pins:**
+  ```python
+  import qwiic_i2c
+
+  my_bus = qwiic_i2c.get_i2c_driver(sda=0, scl=1, freq=100000)
+```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWO5To4djBm01ewQDoMfzw9pNaWuSllCQvdKeWUUkPdTpX7M7NRqhQleDQSHwA7vzjBP3aHdI06MqryIha_z7el9_DPYqSgSHJh4BlzEcs8HU6HHehi0BQgmxiCLCC)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQD1T5UB0oLsTFxuTxj_OwIX8n14cSn5N3EfXz3NQa3yhK0xvScL-Ae8BAz63oOwx1o3mm4qFpz2It8onU1ILiDXThIUayeOyo6tPT6l_0mB5MyNLmeENWmqkfo6WK--VtdXC8iLXqlIuBNKfzUKHOYuhBola7G1aM-VdNDMNaOA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

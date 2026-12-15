@@ -1,0 +1,31 @@
+The search for ""vl53l5cx_ctypes/__init__.py" "class VL53L5CX" "i2c_dev" OR "i2c_addr" OR "bus"" returned the following summary:
+In the **`vl53l5cx_ctypes`** library (developed by Pimoroni as a ctypes Python wrapper for the STMicroelectronics VL53L5CX Ultra Lite Driver)[1][2], the `VL53L5CX` class constructor (`__init__`) manages communication via `smbus2` / `i2c` under the hood. 
+
+By default, the driver is hardcoded to use **I2C bus 1** (`/dev/i2c-1`) and device **address `0x29`**[3]. 
+
+Depending on the specific version or how you want to configure or instantiate it, parameters like bus or address handling can be structured as follows:
+
+### Default Initialization
+```python
+import vl53l5cx_ctypes
+
+# Uses default i2c bus (1) and default address (0x29)
+sensor = vl53l5cx_ctypes.VL53L5CX()
+```
+
+### Keyword Arguments for Initialization
+Depending on whether you are initializing with a faster startup (skipping firmware reload if already active)[4]:
+```python
+# Skip firmware re-upload if the sensor is already powered and initialized
+sensor = vl53l5cx_ctypes.VL53L5CX(skip_init=True)
+```
+
+*(Note: If you need to change the underlying I2C `bus` or `address` (`i2c_addr`) because you are running multiple sensors or using a different bus number, standard `vl53l5cx_ctypes` versions typically do not expose `bus` or `i2c_addr` directly as parameters in `__init__`. Instead, they default to `address=0x29` on bus `1`[3]. To use alternative addresses or busses, you would traditionally need to modify the internal `smbus2` device initialization block inside `vl53l5cx_ctypes/__init__.py` where `i2c_addr` / `i2c_dev` / SMBus port connections are established).*
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV-weeqUb-zcAwhhp2hcmR2jvCET1FpfMssdmccnL6KhlZk51QgOG4pz0qz8YYh0rVCnhdWiJyrX95UGWY73uKWBVI4tJNRMNq9ugZUmOCt609ILlV8M-0JsI0RvK4)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj-aRbbLriALMZGe9ksZNx7NmVry4LKnC8mPxKW6NtJCxV9TQu2OI2_iuGsWCjH7DNxw7bi_Kg7REKz-7Yd0pV3_1HEf4hlMJBGLFQ5MpBuVGYE1nJmqGfCERP2DZCj9A=)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIbry6jKLuWgCdNjFak-moURgIaSKEfHncNB3C-HUs75Da1lGuLmAFI_59OCPwUTN_mYMJ8ezQBbWs_gCd05Ymg9k1odY5UBJPD6Sd0fC9uVkRgPeM5-E1mA8OVH9_RS3hK-TDy6bMtlNf_KniyXoXbJEKgt5WRA==)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNHiBvSBdNsZvLR4Fy96B_DPLZznLaFmMz1lYEKpdw3DFefFyc59aJ9SV1IlW7BCSSm0XYSBH32MXcBGtfMC-foI3ZwRXrVSEtVXEVaFgS19QicOzvEzktcH8GfBbGrajcag0nMAd45o0_kYIGXFe7y70fQsjg)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

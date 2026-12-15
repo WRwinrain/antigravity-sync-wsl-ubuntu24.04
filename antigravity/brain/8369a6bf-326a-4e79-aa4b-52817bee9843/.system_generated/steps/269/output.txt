@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_EN_Submission.docx | Paragraphs=172 | Tables=36 | InlineShapes=7 | Abstract=189 words | Refs=44/44 (STRICT SEQUENTIAL VERIFIED!)
+=== FINAL AUDIT: TSN_GCL_D3QN_Sensors_Draft_v2.docx ===
+  Paragraphs=199, Tables=14, Images=7, Words~11657
+  Any literal ** ? False
+  Any (S4)/(S6) ? False
+  Any Smart Factory ? False
+  Refs count=44 | First ref: 1. Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edg | Last ref: 44. 3GPP TS 22.104; Service Requirements for Cyber-Physical Contr
+=== FINAL AUDIT: TSN_GCL_D3QN_Sensors_EN_Submission.docx ===
+  Paragraphs=172, Tables=36, Images=7, Words~11247
+  Any literal ** ? False
+  Any (S4)/(S6) ? False
+  Any Smart Factory ? False
+  Refs count=44 | First ref: Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge c | Last ref: 3GPP TS 22.104; Service Requirements for Cyber-Physical Control A

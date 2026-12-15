@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+[VL53L5CX] /dev/i2c-3 연결 및 초기화 시작 (vl53l5cx-ctypes)...
+[Headless] 8x8 ToF 모니터링 시작 (Ctrl+C로 종료)...
+[VL53L5CX bus=3] state=INITIALIZING (Connecting / initializing VL53L5CX...)
+[VL53L5CX] 연결 완료: /dev/i2c-3 (0x29, backend=mock, 15Hz)
+
+[VL53L5CX bus=3] valid=62/64 | 18.6 Hz (mm)
+   1382  1400  1418  1436  1454  1472  1490   ---
+   1412  1430  1448  1466  1484  1502  1520  1538
+   1442  1460  1478  1496  1514  1532  1550  1568
+   1472  1490  1508   933   927   936  1580  1598
+   1502  1520   939   915   902   920  1610  1628
+   1532  1550   939   916   903   920  1640  1658
+   1562  1580  1598   934   928   937  1670  1688
+    ---  1610  1628  1646  1664  1682  1700  1718
+CLEAN_NO_QWIIC_L5CX

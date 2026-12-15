@@ -1,0 +1,29 @@
+The search for ""Time-Sensitive Networking" "partial offloading" OR "task offloading" "MEC" OR "edge computing" paper title authors year" returned the following summary:
+Here are relevant research papers matching your criteria intersecting **Time-Sensitive Networking (TSN)**, **edge computing / MEC**, and **task/partial offloading**:
+
+### 1. 
+* **Paper Title:** Energy-Aware Offloading in Time-Sensitive Networks with Mobile Edge Computing[1]
+* **Authors:** (Available via arXiv)[1]
+* **Year:** 2020[1]
+* **Key Focus:** Investigates joint optimization of task offloading and resource allocation to minimize energy consumption in MEC networks where time-sensitive tasks are processed via **partial offloading**.
+
+### 2.
+* **Paper Title:** Multitask Offloading Strategy for Edge Computing in Time-Sensitive Networking[2]
+* **Authors:** Junhua Chen, Chenggen Pu, Ping Wang, Xueda Huang, Yan Zhang, and Yanfei Liu[3]
+* **Year:** 2022[3]
+* **Key Focus:** Focuses on multitask offloading architectures and strategies leveraging edge computing integrated within Time-Sensitive Networking (TSN) frameworks.
+
+### 3.
+* **Paper Title:** Towards a Partial Computation Offloading in In-networking Computing-Assisted MEC: A Digital Twin Approach[4][5]
+* **Authors:** Ibrahim Aliyu, Awwal Arigi, Seungmin Oh, Tai-Won Um, and Jinsul Kim[5]
+* **Year:** 2024[5]
+* **Key Focus:** Addresses latency minimization via collaborative **partial task offloading** from user equipment to in-network computing and Multi-access Edge Computing (MEC) systems using ultra-reliable low-latency links.
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKYBtKHyE43rra331kxkm28rBUyrGWKfVzYy_X1nTo96t62oHKakYMdrXTczvtS936hP3kdQyNRDxJJgF7jKHa8ojoqeKMsoWN2pwvOHVgglhRuNWQRw==)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmkOAcSADSEgRv1STXD5WBSc3Mf6YIWHPOSqiHGiPbywDt5psFqjLY3gxUJEbz7DvLZa77G7zlRmauozD9v5PDiY0rSuwkMmmqfX-49b3cE4JYyJ5khQEw1JbCDJKV15y0fxZNIwkj8mnEdNaGXuZUEME7vuj7JGq4eEculvzid0s-fxWqZgJ-eOuCzIoZJnOmL2XCQnhNsiolyNDOMDPWTWN0dsorgmOkgjEtrhX_Tj5qVWG7a4g1L7GEfpLRSmw=)
+[3] [cqut.edu.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHFJvYl4V8l9YqDru7nJ5LtTHTQbVSD2-T1RcisZETaBog24nxlnC9qAKzr8daZbJO0c7WWITFq36R2DY1wBJmruHvgQLNij_7NaC5mnNVaYKJ3SzS4Q4RcQyE2_BNGbwmJg==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-8Ua8jt6kANw4VE0RvNBbQNrdZXGyRyHErIe2gGXbEMqp52iu9Ige7aBaA_yTQ7cHy1QKy1zwMgaBGCMdJHNeKfK0rV6fMI31en5UjX-3TZd7nL5Otw==)
+[5] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtZsQgxKmKLzCZ16l3cKppYCodIxR3w-BeQz-f0YFG6Ib5uUxrc6Q3qqiB1qDWyDCI8czvXFe1IR7FQLPLhIw4PRCbzcNpy5Isn5q90tIQnmyz42UWL9fM6d8q89cR3XhPmOn5iqfkxOlD4jJ5WSpXz6Tf2lq8xSk5AFX5q9LKbNXplGkDdSB5PQd72zSi2F_5CYfBYZYgB-qsp2-BN6aO-_xmESPaaP0GvOlEEJZhCXYw6g-NTRC16GPFNTG9Ixr9WuBYc4VAGrkhX66_Pg56q_0=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

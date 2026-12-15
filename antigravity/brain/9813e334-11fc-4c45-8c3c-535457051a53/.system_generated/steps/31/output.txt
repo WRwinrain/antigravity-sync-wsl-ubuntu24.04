@@ -1,0 +1,31 @@
+The search for ""Energy-Efficient Ethernet" OR "802.3az" "Time-Sensitive Networking" OR "802.1Qbv" OR "TSN" paper title authors year" returned the following summary:
+Here are relevant research papers addressing **Energy-Efficient Ethernet (IEEE 802.3az)** and aspects of **Time-Sensitive Networking (TSN / IEEE 802.1)**:
+
+### 1. 
+* **Title:** Strategies and Services for Energy Efficiency in Real-Time Ethernet Networks[1]
+* **Authors:** F. Tramarin, S. Vitturi, and others (frequently published in IEEE transactions concerning industrial networking and real-time Ethernet integrating EEE)
+* **Year:** (Extensively developed across multiple works through 2015–2026, e.g., *IEEE Transactions on Industrial Informatics* / *IEEE Transactions on Communications*[2][3])
+
+### 2. 
+* **Title:** An energy efficient ethernet strategy based on traffic prediction and shaping[2]
+* **Authors:** A. Cenedese, F. Tramarin, and S. Vitturi[2]
+* **Year:** 2017[2]
+
+### 3. 
+* **Title:** A Comprehensive Review on Time Sensitive Networks with a Special Focus on Its Applicability to Industrial Smart and Distributed Measurement Systems[4]
+* **Authors:** The review covers intersectional topics including IEEE 802.1 TSN standards alongside physical layer mechanisms like Energy Efficient Ethernet (EEE / 802.3az)[4]
+* **Year:** 2022[4]
+
+### 4. 
+* **Title:** Energy Efficient Ethernet for Real-Time Industrial Networks[5]
+* **Authors:** S. Vitturi and others[5]
+* **Year:** 2015[5]
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0acONNirxhMuooNKjsmPSCCAphAaeWP_xAYOnReun8NMmp1n4g1EEVyJBNIsDzey2RBzasA08O9axBi4Ad3X2_Wca_L51HptIgPFVkRxiTD3Sz1uM3mk4wBBC6j4D8J3R0jsJMSaERM3WwAncfveh72ws-5NY4WWTQRtIIeASCPZpUrrr9SYE1FGUieTPpgLfzpLNlYDRAJ1SdyT2_iOeWiPoZrHVCAle7MhJhwUk8eyqLq8=)
+[2] [caida.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnrc9g4gNbvj3TGf0rra8dAIUgfXevzYc_HIJlRGCUwPrGULnalWwUxmvZdTXIsJY8Ukk1kZGaVG9tsnlYNqQOVB928MAWu1dOH-B6bgcvEaeCgg2_c8lJFHv2Wvre8AGS37sHxOXHPHu6zJfDd_cCVTg=)
+[3] [researcher.life](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjWCmItSM-Qu6Bmz3Ort1aBJ5spVtODc-SVqwW3bUDJ85cQR3cO5gq6X7Ylz7c0s-sKNW1ODk2DgZDDWl8QpUNBCGZ-a9cpMTmCjZ43AFcWWFKObk6oSdNkQT_xS8o-jU0ag1N63GQkISw7Qzphc5IvE8PLPbNuzl3vy2eZTxSi-wZcVPfmYFF)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGb2zkVHPtQXJs6WakaHbrFPJgcifvMK97Vw3iHckGqq7eMDkcylz4iqpDY22R39pjURKTYW-pmQUbjtVie6HkeonyBGQA5zaXWDluwv5tJoEfu8xmf4Vbaj1BG3k=)
+[5] [researcher.life](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy1OfIW0sexiYgLcGfsaD-Ym3cEDY_efGb6Rd8wAkwDGNttCF_7l8O8u7mzALixHV6c2oYrLY6Cc_1zj45OJ4omkwKxBZ_mtOudyakpcZwlztFgm0idl1I1jXMRicOieg-BEB8OaRvJwpLTJ9Qv03S4IJO4TJEj3RoyHl39C8PJfaBLbhZDMdUcOKhdJVAic_Kq7ONbQhLwUR6HqPU0uq_I7B5WAGrQdPOFXZsNguexvEhAQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

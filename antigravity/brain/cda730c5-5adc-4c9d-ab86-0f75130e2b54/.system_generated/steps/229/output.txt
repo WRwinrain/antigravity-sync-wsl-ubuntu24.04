@@ -1,0 +1,23 @@
+The search for ""vl53l5cx_ctypes" "i2c_dev" OR "i2c_bus" OR "bus_id" OR "/dev/i2c-" pimoroni github issue" returned the following summary:
+It looks like you might be searching for details regarding I2C bus configuration, addressing, or platform communication issues within Pimoroni's **`vl53l5cx-python`** (`vl53l5cx_ctypes`) library repository[1]. 
+
+By default, the library is hardcoded to use **I2C bus 1 (`/dev/i2c-1`)** and the default sensor address **`0x29`** (as documented in its reference)[2]. Because it relies on a C-wrapper (`ctypes`) around STMicroelectronics’ Ultra Lite Driver (ULD)[1], changing underlying hardware parameters like alternative bus numbers or specific driver behaviors often requires navigating specific constraints or recompiling elements of the wrapper[3].
+
+If you are trying to resolve an issue related to I2C communication, bus switching, or resource conflicts on your device, here are key contexts from the repository:
+
+1. **Default I2C Bus & Path:** The driver maps directly to `/dev/i2c-1` by default[2]. If you are using a platform or carrier board where the sensor is wired to a different bus (e.g., `/dev/i2c-0` or `/dev/i2c-2`), the standard wrapper does not expose a clean runtime argument in the Python constructor to change the bus ID out-of-the-box.
+2. **Baud Rate Constraints:** Because initializing the VL53L5CX requires uploading a massive firmware block (>80KB) over I2C on startup[4], slow I2C bus speeds can cause timeouts or block other devices[5]. Pimoroni recommends increasing the I2C baud rate in `/boot/config.txt` (e.g., `dtparam=i2c_arm=on,i2c_arm_baudrate=400000` or higher) to speed up initialization and data packet transfers[1].
+3. **Shared Bus Bottlenecks:** As noted in repository discussions (such as Issue #11 regarding run-time configuration of data types)[6], pulling the full packet of metrics (`distance_mm`, `reflectance`, `signal_per_spad`, etc.)[7] across a busy 100kHz/400kHz I2C bus can introduce substantial latency if other devices or peripherals share that same bus[5]. 
+
+If you are encountering a specific error message (such as a device busy exception, permission denial, or segmentation fault), sharing the traceback or your specific hardware platform (e.g., Raspberry Pi model, Ubuntu vs. Raspberry Pi OS) can help pinpoint the exact fix or workaround.
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZWkX4hnrQ0QbduHKO9LJHLTpGVD6vSzJ7L1AhLeMuy6aX3LmE9tsQCxrJITE9Ac57DKxEjVX-J7YXM3BQPZOg4VK0AW7F_Rh812K71-FGwOyqSGSVfSFRqcxcAp1Skw==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLmbNQMuEPQNlM-X66hDXKrRu5hIa04fqLXW_EuxTQDB5340HCDQRUtLt2nHjdyclBZYKTrtmFp8QQ4P6Wjjou0d0070FyVGPr69h1wKb1O4Z4L60h6Uj-_OVWXSLpHJzTRIYll4OHYiT2Zysh6Ku9HA9eGZONiA==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3lARtGifpLW7Yry6sp_x5LFpPUHstmLtPYLGvWwx37MKzOyzF338Vlrdutr31kNL3vM-_oB5eQ7hej6xSrAjYlOHShhSihWL8esXcyz_OlHcyrMQ6BbGnQKw1DZDVh3_RcROuFfEXt3u1sCtuZ5-4RVv-kiQQ)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSFB9eLPYiGtDLH2M484wrmkBA2mMqDvkv78HQ_gHDBolwUUjwgLhcaLZqw-f3kcNOrYQ_Jf68LH8xJ-ELXdoelZ2WZQtTaJSOKW6ub05e4J-IRus211i3DHkvqO-pwEDTFHWDuaOCPIFfP2CD1JUanPCdubH-3Q==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnme2DYmdIXI4lwHUCoaM17Ka9RnGS2ux4t8hXTWPSJWw_wM4wzqkfvaVS88iSTPAPA8MXBvlz18_nlLAL_F3jW4U8NFFBN7G3f5st7RUsZ9sLtXvUx03xZKAdI1w1o99FweKWDe-ri3TcsA==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE39Qgs24unba9N63LNxlsyZsvVxVpKbyhqJeohwjs9jzHDemethWQGN8LpiUFrqB5UCS-0nGkSj7C_HI2wG2Vf0WSalc8vi5Ap9td7ijr8MJAf8TZz6sbCdpjpXlJO0NoXIWTBdu_5mQU_CQ==)
+[7] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnme2DYmdIXI4lwHUCoaM17Ka9RnGS2ux4t8hXTWPSJWw_wM4wzqkfvaVS88iSTPAPA8MXBvlz18_nlLAL_F3jW4U8NFFBN7G3f5st7RUsZ9sLtXvUx03xZKAdI1w1o99FweKWDe-ri3TcsA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,45 @@
+The search for ""MV-CA050-12GC" pixel format resolution GigE harvesters MvProducerGEV.cti" returned the following summary:
+The search query references technical details for the **Hikrobot MV-CA050-12GC** industrial area scan camera, its supported pixel formats and resolution, and its usage with GigE transport layer transport layers/harvesters via the GenICam GenTL producer file (`MvProducerGEV.cti`)[1][2]. 
+
+Here is a summary of the technical specifications and integration details for this setup:
+
+### 1. Camera Specifications (`MV-CA050-12GC`)
+* **Type:** 5 MP 2/3" CMOS GigE Color Area Scan Camera (Sony IMX264, Global Shutter)[2]
+* **Maximum Resolution:** $2448 \times 2048$ pixels[2]
+* **Maximum Frame Rate:** 24.1 fps (at full resolution)[2]
+* **Pixel Size:** $3.45\,\mu\text{m} \times 3.45\,\mu\text{m}$[2]
+
+### 2. Supported Pixel Formats
+Because the `MV-CA050-12GC` is a **color** camera, it supports standard mono, raw Bayer pattern, and unpacked/packed color formats[2]:
+* **Mono:** Mono 8, Mono 10, Mono 12[2]
+* **Bayer Color Patterns:** Bayer RG 8, Bayer RG 10, Bayer RG 10p, Bayer RG 12, Bayer RG 12p[2]
+* **RGB / YUV Formats:** RGB 8, BGR 8, YUV422Packed, YUV422_YUYV_Packed[2]
+
+*(Note: Depending on whether you use raw Bayer or processed RGB formats, your host application or GenTL consumer needs to execute color interpolation/demosaicing if raw Bayer streams are fetched).*
+
+### 3. GigE GenTL Producer (`MvProducerGEV.cti`)
+* **Purpose:** `MvProducerGEV.cti` is Hikrobot’s GigE Vision GenTL Transport Layer (CTI) producer file[1]. It comes bundled with the Hikrobot MVS (Machine Vision Software) development package[1].
+* **Harvesters Integration:** Python libraries like GenICam *Harvesters* use this `.cti` file to discover, initialize, and stream images from Hikrobot GigE cameras over standard Ethernet interfaces[1]:
+  ```python
+  from harvesters.core import Harvester
+
+  h = Harvester()
+  # Standard path for Hikrobot MVS runtime CTI file on Windows:
+  h.add_file(
+      "C:\\Program Files (x86)\\Common Files\\MVS\\Runtime\\Win64_x64\\MvProducerGEV.cti"
+  )
+  h.update()
+
+  # Create acquisition interface for the device
+  ia = h.create(0)
+
+  # Example of accessing node map features like PixelFormat
+  # ia.device.node_map.PixelFormat.value = 'BayerRG8'
+  ia.start()
+```
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdh9yorBDzFEqxHhso_8xZUmiyZaYBVPEXRkB5ffucrL7ROLSuuEhlKnR17Wiro7qrbLVx7uhvu3dVqX1fjDZoyXZX7clKPzeuL4J1eJYgveC1VZk0D_S58xxX1ShSesarVxM92sY=)
+[2] [yesvision.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE94THDxQPlbOZM8VksFK5IERyAHwJxi6PcF_r17dqvZ3Bv3DVIWw8kYcBFveROe1niVEnTjKq8pfaQv7mDLI8LhHlEKLfACVRu2otPnhBxrIBjbXw2tbmhMWrRYZhFmdPv8a0sm5rQdaGY0PcJDXEqKVa49CO2UAFMHdP1pq3zZnp33Y0t3TUalArFmovIY8vBA1D3OCT8Sw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

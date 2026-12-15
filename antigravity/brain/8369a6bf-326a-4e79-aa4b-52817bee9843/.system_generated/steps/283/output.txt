@@ -1,0 +1,129 @@
+Command exited with code 1.
+
+Command output:
+Tools available: {'soffice': None, 'libreoffice': None, 'pdftoppm': '/usr/bin/pdftoppm', 'pdftotext': '/usr/bin/pdftotext'}
+
+=== AUDIT: EN Submission (TSN_GCL_D3QN_Sensors_EN_Submission.docx) ===
+Paragraphs: 172, Total tables: 36, Eq tables: 21, Data tables: 15
+Equations in eq tables: ['(1)', '(2)', '(3)', '(4)', '(5)', '(6)', '(7)', '(8)', '(9)', '(10)', '(11)', '(12)', '(13)', '(14)', '(15)', '(16)', '(17)', '(18)', '(19)', '(20)', '(21)']
+  (1): τ_tx,m = (u_m · T_m + 0.10 · Q_m) / R_link
+  (2): D_GCL_wait,m = D_base,m + D_intra,m + 1.5 · O_m
+  (3): τ_net,m = D_GCL_wait,m + τ_tx,m + D_prop
+  (4): Q_m(t+1) = min(5000, 0.5 · Q_m(t) + 0.2 · T_m)  if τ_tot,m > w_m,   else  0.2 · Q_m(t)
+  (5): B_edge(t+1) = clip( max(0, B_edge(t) + Σ_{m ∉ T1} u_m W_m − η_edge F_edge T_cycle), 0, 1.5 F_ed
+  (6): ω_m = u_m · W_m · ρ_m ,   f_edge,m = F_edge · (ω_m / Σ_k ω_k)
+  (7): τ_edge,m = I(m ∉ T1)·(B_edge(t)/F_edge) + (u_m W_m)/f_edge,m = I(m ∉ T1)·(B_edge(t)/F_edge) + (
+  (8): f_eff,m = clip( ((1 − u_m) W_m) / max(0.2, min(τ_off,m, 0.96 w_m)), 0.45 f_local, f_local )   (
+  (9): τ_tot,m = max( τ_local,eff,m + τ_stall,m,  I(u_m > 0)·(τ_net,m + τ_edge,m) ) + 0.02 · I(e_m = 1
+  (10): IPDV_m(t) = | τ_tot,m(t) − τ_tot,m(t−1) |   (t ≥ 2)
+  (11): E_local,m = (κ · f_eff,m³ · τ_local,eff,m + P_local · τ_stall,m) / 1000 ,   E_tx,m = P_tx · τ_t
+  (12): E_wait,m = (P_sleep·T_inact,m)/1000  [e_m=1, comp∧¬coll];  (P_idle·T_wq,m + P_sleep·T_pure,m)/1
+  (13): E_tot,m = E_local,m + E_tx,m + E_wait,m
+  (14): (P1)  min_π  E [ Σ_{t=1}^T γ^(t−1) Σ_{m=1}^M ( τ_tot,m + α E_tot,m + w_jit IPDV_m + Φ_miss,m − 
+  (15): Φ_miss,m = v_m · (0.5 + (τ_tot,m − w_m) / max(1, w_m)) · I(τ_tot,m > w_m)
+  (16): Ψ_tsn,m = I(u_m > 0) · [ c_comp · I(comp_m) − c_viol · I(¬comp_m) − c_coll · I(coll_m) ]   (c_c
+  (17): Ψ_eee,m = w_eee · max(0, 1 − E_wait,m / E_wait,m^(0)) · I(e_m = 1, τ_tot,m ≤ w_m)   (w_eee = 18
+  (18): Ψ_idle,m = β · max(0, 1 − τ_tx,m / T_slot) · (1 − 0.35 u_m) · I(τ_tot,m ≤ w_m, comp_m)   (β = 8
+  (19): r_m^coop(t) = (1 − α_coop) · r_m(t) + α_coop · (1/M) Σ_{k=1}^M r_k(t)   (α_coop = 0.40)
+  (20): y_{t,m} = r_m^coop(t) + γ · Q_target( s_{t+1,m}, argmax_{c ∈ A_safe(s_{t+1,m})} Q_est(s_{t+1,m}
+  (21): SlotCost(s) = D_GCL_wait(s) + 20.0 · I(miss_gate,s) + (4.0 + 3.0 · O_s) · I(O_s > 10⁻⁴) + 1.8 ·
+Equation refs (23): ['Eq. (21)', 'Equation (10)', 'Equation (19)', 'Equation (20)', 'Equation (21)', 'Equation (4)', 'Equation (5)', 'Equation (7)', 'Equation (8)', 'Equation (9)', 'Equations (1)–(3)', 'Equations (11)–(13)', 'Equations (14)–(18)', 'Equations (6)–(7)']
+Table refs: ['Table 1', 'Table 10', 'Table 11', 'Table 12', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9', 'Tables 6', 'Tables 9']
+Figure refs: ['Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', 'Figure 5', 'Figure 6', 'Figure 7']
+Raw math tokens -> underscores: 556, carets: 19, braces: 24
+  Sample underscores: ['λ_Q', 'θ_ctrl', 'δ_max', 'θ_ctrl', 'δ_max', 'B_edge', 'B_edge', 'u_m', 'e_m,', 'S_shared']
+  Sample carets: ['m^eff', 'm^eff', '70^M', 'R^{M', '1}^{10', '4^{N', '1}^T', '1}^M', 'm^coop', '1}^M']
+  Sample braces: ['^{M×9}', '_{t,m}', '_{t,m}', '_{t,m}', '_{t,m}', "_{c'}", '_{t,m}', '_{t+1,m}', '^{10}', '^{N_2}']
+  Keyword 'Firstname' (1): Firstname1 Lastname1 1 and Firstname2 Lastname2 1,*
+  Keyword 'Zenodo' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generation scripts, and multi-seed datasets sup
+  Keyword 'GitHub' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generation scripts, and multi-seed datasets sup
+  Keyword 'Data Availability' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generation scripts, and multi-seed datasets sup
+  Keyword 'OMNeT' (1): Shakarami, A.; Ghobaei-Arani, M.; Shahidinejad, A. A survey on the computation offloading approaches in mobile edge computing: A machine learning-based perspect
+  Table idx=0: 1x1, hdr=['Academic Editor: Firstname Lastname\nReceived: date\nRevised: date\nAccepted: date\nPublished: date\nCopyright: © 2026 by the authors. Submitted for possible open access publication under the terms and conditions of the Creative Commons Attribution (CC BY) license.']
+  Table idx=1: 9x6, hdr=['Literature Category / Study', 'Wired 802.1Qbv GCL', 'Partial Offload & MEC Queue', 'Hard Shield & Slot Mapper', 'Parallel DVFS & 802.3az EEE']
+  Table idx=2: 4x8, hdr=['Traffic Class', 'Industrial Sensor Application (PCP Queue)', 'Default Mix', 'Payload T_m (KB)', 'C_m (Mcyc/KB)']
+  Table idx=24: 2x1, hdr=['Algorithm 1. Hierarchical 10-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination']
+  Table idx=25: 6x6, hdr=['Scenario', 'Nodes (M)', 'MEC F_edge', 'Traffic Mix (T1/T2/T3)', 'Type 2 Deadline']
+  Table idx=26: 8x4, hdr=['System / Physical Parameter', 'Setting', 'DRL Training Parameter', 'Setting']
+  Table idx=27: 8x14, hdr=['Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Table idx=28: 36x12, hdr=['Scenario', 'Method', 'Reward ↑', 'T1M%', 'T2M% ↓']
+  Table idx=29: 16x8, hdr=['Scenario', 'Comparison', 'Reward Δ [95% CI]', 'p_seed / p_ep,Holm', 'T2 Miss Δ (p_seed)']
+  Table idx=30: 16x9, hdr=['Scenario', 'Model Variant', '|A_m|', 'Reward ↑', 'T2 Miss ↓']
+  Table idx=31: 7x8, hdr=['λ_Q', 'Reward ↑', 'T1M%', 'T2 Miss ↓', 'T2P99 (ms)']
+  Table idx=32: 8x7, hdr=['θ_ctrl', 'T1M% ↓', 'T2M% ↓', 'Overall Miss', 'T2P99 (ms)']
+  Table idx=33: 7x8, hdr=['Method', '1-Step R', '40-Step R ↑', 'T1M%', 'T2M% ↓']
+  Table idx=34: 12x7, hdr=['Non-Ideality Factor', 'Level', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)']
+  Table idx=35: 22x4, hdr=['3GPP', '3rd Generation Partnership Project', 'ISN', 'Industrial Sensor Network']
+  Kim, S. refs (4):
+    Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC-ass
+    Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw. Sys
+    Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware O-RA
+    Sam, S.; Iv, T.; Mom, R.; Kang, S.; Song, I.; Ros, S.; Riel, S.; Kim, S. DRL-based adaptive time threshold client select
+  Approx total word count: 14053
+
+=== AUDIT: KR Draft (TSN_GCL_D3QN_Sensors_Draft_v2.docx) ===
+Paragraphs: 199, Total tables: 14, Eq tables: 0, Data tables: 14
+Equation paragraphs (21):
+  τ_tx,m = (u_m · T_m + 0.10 · Q_m) / R_link	(1)
+  D_GCL_wait,m = D_base,m + D_intra,m + 1.5 · O_m	(2)
+  τ_net,m = D_GCL_wait,m + τ_tx,m + D_prop	(3)
+  Q_m(t+1) = min(5000, 0.5 · Q_m(t) + 0.2 · T_m)  if τ_tot,m > w_m,   else  0.2 · Q_m(t)	(4)
+  B_edge(t+1) = clip( max(0, B_edge(t) + Σ_{m ∉ T1} u_m W_m − η_edge F_edge T_cycle), 0, 1.5 F_edge T_
+  ω_m = u_m · W_m · ρ_m ,   f_edge,m = F_edge · (ω_m / Σ_k ω_k)	(6)
+  τ_edge,m = I(m ∉ T1) · (B_edge(t) / F_edge) + (u_m · W_m) / f_edge,m = I(m ∉ T1) · (B_edge(t) / F_ed
+  f_eff,m = clip( ((1 − u_m) W_m) / max(0.2, min(τ_off,m, 0.96 w_m)), 0.45 f_local, f_local )   (if 0 
+  τ_tot,m = max( τ_local,eff,m + τ_stall,m,  I(u_m > 0)·(τ_net,m + τ_edge,m) ) + 0.02 · I(e_m = 1, u_m
+  IPDV_m(t) = | τ_tot,m(t) − τ_tot,m(t−1) |   (t ≥ 2)	(10)
+  E_local,m = (κ · f_eff,m³ · τ_local,eff,m + P_local · τ_stall,m) / 1000 ,   E_tx,m = P_tx · τ_tx,m /
+  E_wait,m = (P_sleep·T_inact,m)/1000  [e_m=1, comp∧¬coll];   (P_idle·T_wq,m + P_sleep·T_pure,m)/1000 
+  E_tot,m = E_local,m + E_tx,m + E_wait,m	(13)
+  (P1)  min_π  E [ Σ_{t=1}^T γ^(t−1) Σ_{m=1}^M ( τ_tot,m + α E_tot,m + w_jit IPDV_m + Φ_miss,m − Ψ_tsn
+  Φ_miss,m = v_m · (0.5 + (τ_tot,m − w_m) / max(1, w_m)) · I(τ_tot,m > w_m)	(15)
+  Ψ_tsn,m = I(u_m > 0) · [ c_comp · I(comp_m) − c_viol · I(¬comp_m) − c_coll · I(coll_m) ]   (c_comp=6
+  Ψ_eee,m = w_eee · max(0, 1 − E_wait,m / E_wait,m^(0)) · I(e_m = 1, τ_tot,m ≤ w_m)   (w_eee = 18)	(17
+  Ψ_idle,m = β · max(0, 1 − τ_tx,m / T_slot) · (1 − 0.35 u_m) · I(τ_tot,m ≤ w_m, comp_m)   (β = 8)	(18
+  r_m^coop(t) = (1 − α_coop) · r_m(t) + α_coop · (1/M) Σ_{k=1}^M r_k(t)   (α_coop = 0.40)	(19)
+  y_{t,m} = r_m^coop(t) + γ · Q_target( s_{t+1,m}, argmax_{c ∈ A_safe(s_{t+1,m})} Q_est(s_{t+1,m}, c; 
+  SlotCost(s) = D_GCL_wait(s) + 20.0 · I(miss_gate,s) + (4.0 + 3.0 · O_s) · I(O_s > 10⁻⁴) + 1.8 · n_s	
+Equation refs (13): ['식 (1)–(3)', '식 (2)', '식 (21)', '식 (4)', '식 (5)', '식 (6)–(7)', '식 (7)', '식 (8)', '식 (9)']
+Table refs: ['표 1', '표 10', '표 11', '표 12', '표 2', '표 3', '표 4', '표 5', '표 6', '표 7', '표 8', '표 9']
+Figure refs: ['그림 1', '그림 2', '그림 3', '그림 4', '그림 5', '그림 6', '그림 7']
+Raw math tokens -> underscores: 589, carets: 20, braces: 29
+  Sample underscores: ['λ_Q', 'θ_ctrl', 'δ_max', 'θ_ctrl', 'δ_max', 'θ_ctrl', 'δ_max', 'f_edge,m', 'ω_m', 'ω_k']
+  Sample carets: ['m^eff', 'm^eff', '1}^T', '1}^M', '70^M', 'R^{M', 'm^coop', 'm^coop', '1}^M', '1}^{10']
+  Sample braces: ['_{m ∉ T1}', '_{t=1}', '_{m=1}', '^{M×9}', '_{t,m}', '_{k=1}', '_{t,m}', '_{t,m}', '_{t,m}', '_{t,m}']
+  Keyword 'Author 1' (2): [Author 1] 1, [Author 2] 1,*   |   1 [Department, University, City Postal Code, Republic of Korea]   |   *Correspondence: corresponding@email.ac.kr
+  Keyword 'Zenodo' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generators, and multi-seed datasets will be mad
+  Keyword 'GitHub' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generators, and multi-seed datasets will be mad
+  Keyword 'Data Availability' (1): Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generators, and multi-seed datasets will be mad
+  Keyword 'OMNeT' (1): 9. Shakarami, A.; Ghobaei-Arani, M.; Shahidinejad, A. A survey on the computation offloading approaches in mobile edge computing: A machine learning-based persp
+  Table idx=0: 9x6, hdr=['선행 연구 / 범주', '유선 802.1Qbv GCL', '부분 오프로딩·MEC 이월 큐', '경성 안전 쉴드·슬롯 매퍼', '병렬 DVFS & 802.3az EEE']
+  Table idx=1: 4x8, hdr=['트래픽 클래스', '센서 노드 유형 및 물리 응용 (PCP 큐)', '기본 비율', '페이로드 T_m (KB)', 'C_m (Mcyc/KB)']
+  Table idx=2: 2x1, hdr=['Algorithm 1. 계층적 10-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차 (Cycle t Look-Ahead)']
+  Table idx=3: 6x6, hdr=['시나리오명', '센서 수 (M)', '엣지 용량 F_edge', '트래픽 비율 (T1/T2/T3)', 'Type 2 마감']
+  Table idx=4: 8x4, hdr=['시스템 / 물리 파라미터', '설정값', 'DRL 학습 파라미터', '설정값']
+  Table idx=5: 8x14, hdr=['기법', '보상 ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Table idx=6: 36x12, hdr=['시나리오', '기법', '보상 ↑', 'T1M%', 'T2M% ↓']
+  Table idx=7: 16x8, hdr=['시나리오', '비교 대조', 'Reward Δ [95% CI]', 'p_seed / p_ep,Holm', 'T2 Miss Δ (p_seed)']
+  Table idx=8: 16x9, hdr=['시나리오', '변형 모델', '|A_m|', '보상 ↑', 'T2 Miss ↓']
+  Table idx=9: 7x8, hdr=['λ_Q', '보상 ↑', 'T1M%', 'T2 Miss ↓', 'T2 P99 (ms)']
+  Table idx=10: 8x7, hdr=['θ_ctrl', 'T1M% ↓', 'T2M% ↓', '전체 Miss', 'T2 P99 (ms)']
+  Table idx=11: 7x8, hdr=['기법', '1-Step 보상', '40-Step 보상 ↑', 'T1M%', 'T2M% ↓']
+  Table idx=12: 12x7, hdr=['비이상성 요인', '강도', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)']
+  Table idx=13: 23x4, hdr=['Abbreviation', 'Full Term', 'Abbreviation', 'Full Term']
+  Kim, S. refs (4):
+    35. Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC
+    40. Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw.
+    41. Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware 
+    42. Sam, S.; Iv, T.; Mom, R.; Kang, S.; Song, I.; Ros, S.; Riel, S.; Kim, S. DRL-based adaptive time threshold client se
+  Approx total word count: 15022
+
+=== PAIRED SEED-LEVEL ABLATION STATS ===
+
+[default ablation] shard keys: ['seed', 'seed_idx', 'elapsed_sec', 'ablation', 'eval_checkpoints', 'theta_ctrl_sweep', 'robustness']
+  subkeys: ['CNC-Only (No RL)', 'GCL-PPO (250 ep)', 'DQN (Flat 70)', 'DDQN (Flat 70)', 'GCL-D3QN (w/o Global Context)', 'GCL-D3QN (w/o Coop Reward)', 'GCL-D3QN (w/o Shielded Mask)', 'GCL-D3QN (Proposed, Full)']
+  metric keys: ['reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 't1_mean_lat_ms', 't2_mean_lat_ms', 't2_p99_lat_ms', 't2_pdv_ms', 't2_ipdv_ms', 't3_mean_lat_ms', 'mean_edge_queue_ms', 'total_energy_j', 'eee_power_saving_pct', 'tsn_compliance_rate', 'mean_inference_time_ms']
+Traceback (most recent call last):
+  File "<stdin>", line 125, in <module>
+  File "<stdin>", line 114, in inspect_and_analyze
+KeyError: 'type2_miss_rate'

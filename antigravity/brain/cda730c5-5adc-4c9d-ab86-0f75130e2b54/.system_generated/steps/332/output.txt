@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+2026-12-15 15:15:54.660 [INFO] 로그 파일 기록 시작: /tmp/mdv_v2/logs/test_1d_tof_20261215_151554.log
+2026-12-15 15:15:54.660 [INFO] [Mock] 1D ToF (VL53L1X) 가상 I2C 버스 선택: /dev/i2c-1
+2026-12-15 15:15:54.662 [INFO] [VL53L1X] /dev/i2c-1 (0x29) 연결 및 초기화 시도...
+2026-12-15 15:15:54.662 [INFO] [Headless] 1D ToF 모니터링 시작 (bus=/dev/i2c-1, Ctrl+C로 종료)...
+2026-12-15 15:15:54.662 [INFO] [VL53L1X] 연결 완료: /dev/i2c-1 (0x29, backend=mock, init=0.00s)
+2026-12-15 15:15:54.662 [INFO] [VL53L1X bus=1] state=CONNECTED ()
+2026-12-15 15:15:26.338 [INFO] [VL53L1X bus=1] 1585.3 mm (1.585 m) | status=0 (OK) | signal=2095.9kcps | 20.0 Hz
+2026-12-15 15:15:26.344 [INFO] [Saved] /tmp/mdv_v2/1d/tof_1d_bus1_20261215_151526_289.txt
+2026-12-15 15:15:26.594 [INFO] [VL53L1X bus=1] 1778.0 mm (1.778 m) | status=0 (OK) | signal=2074.8kcps | 22.1 Hz
+2026-12-15 15:15:26.641 [INFO] 1D ToF 테스트 종료.

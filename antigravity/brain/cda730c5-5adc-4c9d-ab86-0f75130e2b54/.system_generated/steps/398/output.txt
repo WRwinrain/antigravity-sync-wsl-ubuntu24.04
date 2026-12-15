@@ -1,0 +1,35 @@
+The search for ""qwiic_vl53l5cx" "distance_mm" bug OR wrong OR 4x OR millimeter" returned the following summary:
+Based on community discussions, GitHub repositories, and known behaviors regarding the SparkFun Qwiic VL53L5CX (and the underlying STMicroelectronics VL53L5CX Ultra Lite Driver / firmware), issues or unexpected behavior tied to `distance_mm` arrays typically stem from a few common architectural behaviors rather than a strict code syntax "bug":
+
+### 1. Stale / "Sticky" Data When Targets Move Out of Range
+* **The Symptom:** When an object or person moves away from the sensor or out of the Field of View (FOV)—especially into an open space or a room larger than the sensor's max range—the `distance_mm` array often **fails to clear or return to 0/maximum**, instead holding onto the last valid "stale" reading[1][2]. 
+* **The Cause:** The sensor firmware does not always overwrite or invalidate zones with a clean "out of range" flag if it fails to capture a new robust photon return. Consequently, old distance values persist in the `measurement_data.distance_mm[]` buffer[2].
+* **The Workaround:** Always check the corresponding **Target Status** (`target_status` or `range_status`) for each zone rather than blindly trusting `distance_mm`[3]. Valid status codes (typically `5` or `9` depending on ST's API version) indicate a reliable target, whereas other statuses or stagnant values should be filtered out or treated as invalid/out-of-range via software logic.
+
+### 2. Resolution Switching (4x4 vs. 8x8) and Array Indexing Mismatches
+* **The Symptom:** When toggling between `4x4` and `8x8` resolutions using functions like `set_resolution()`, developers frequently run into indexing errors, misaligned grids, or wrong millimeter readouts mapped to physical locations[4].
+* **The Cause:** 
+  * The raw underlying ST driver data structure can be transposed relative to standard Cartesian expectations[5]. 
+  * If you switch resolutions dynamically without recalculating the image width mapping (`image_width = int(sqrt(image_resolution))` or using `4` vs `8`), loops parsing `distance_mm[index]` will read out-of-bounds or misaligned zone coordinates[6][5].
+
+### 3. Ghost Readings and Ambient Reflections
+* **The Symptom:** Millimeter outputs reporting bizarre, static intermediate distances (e.g., locking onto a flat value across multiple zones) even when the path appears clear[7].
+* **The Cause:** Internal cover-glass reflections, multi-path reflections off nearby walls/floors, or ambient lighting conditions can saturate specific pads[8]. ST's dynamic stutter/target ordering settings (`CLOSEST` vs `STRONGEST`) heavily dictate whether `distance_mm` returns the intended target or an internal stray reflection[5][9].
+
+### Recommendations to Fix / Mitigate:
+1. **Check Status Flags First:** Implement a condition that ignores `distance_mm` values if the target status is unverified[3].
+2. **Implement Software Filtering:** Because the sensor can leave trailing values or jump on empty space, many implementations use a baseline delta check or simple temporal smoothing (ignoring sudden single-frame spikes or tracking persistent static frames)[5][9].
+3. **Verify Grid Math:** Ensure your nested loops use the active resolution width bounds (`4` for 4x4 mode, `8` for 8x8 mode) when parsing the `distance_mm` array elements[6].
+
+Sources:
+[1] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzH4FFngEbeDr4S_pcxRYcmnxXGeFiCAe0xBCVi_dlO8Aq9C5Mi0wYDrbJG0y0o9FdXoYR-IDid39n0IdaDptr6Z01-0a29ltaPTn8hgAgfTQlgBkRT9QqwWXA5W8rtGF9VaHLik15IS_4RmpRsC69JqobhlQo3MWcme-RsQyqky4kDB-0ZWF88MBljygP)
+[2] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2qZk6ZTQSlTRsrpqSr2JLvsEpHvwayCAtx4009kqZXG_ZkN1jWmR_plrfAN3myA2NLNaH5alLC0Afp8UEciNKgt4vy7S3Isxyfv0WyDkQsRVBAtuab-J80jAp03kA6t6NfIuwNeVyfa48GDZ8GSeLUiNO8Mbklnwjogc9WO5heo0kazrAIYPU6HCXpaaD11fQH_CYHJSwL9453XT2qatuzu-GcB7BGOcAZHCm28f0JG4Cs956ZYA79ABfnDty4yNaXjbNBY-AKREXrRm6-L4E-mkzP05htfmGYh-pfGt5zFeVYY5SLOh)
+[3] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4LaOsFGHH4enF8w61Wf7tju77Z663mR7RV7z5oi83SDJ2nF2xjB9vfvtu49yu4X6hP6JamUHfUV6LW610JixONFYiSGddG0YuLbb1PQ5EPjyvNBfPRDOAgx3DbiNr1DeiobtLuRfmnA4FfSXGpIQGmqRwFAr_q0D3elmy_uCOfuZsRTzWt7i5Tt9ZchueMM7Y2wyBLuibwLU0KxSRJ_OC-OWPfZFKg==)
+[4] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbaxOVCP1tphe-EHA5btJ3LrTwS259iJ2uK35CaX3l_nVp5GZSASas8BDtDSmYp9fpCjQzi2pqZCFUo3b6W_tQKNDsZMqSMEd0ug2FifEeaXs23wyx4KXjlRuncyx21zFc-GFq2eO1pd3YCupFFe1OvZHsoOa6e9u6WwXoOmC0Hd-sXgc5ImSabOrz83U1i_xCa9npjPpgKFHm)
+[5] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEzjfZCcTU1BeUdu-9ns5qTucKnrr5PT1xz0bflrANkahaRLLZCCXmxYkPl9LEmuMlfLWUgBGD3WaP663s0k6K600T3DfnKMExK6OI8CpSacTmdDqmRprBAu9ep2gXOJIexcRLc8WyxmyHyA6QI1J11xxn35pihtg7xYtiue8ljwtK)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcN3EKaTZRxYRj6JFJwLVGWigtoM9G5DcoNHyc7POfIDlcxkqT8SFrT_oe4CTKAfSxqTrsgdt8o51qsZgXzFknvIv6d97OODSIeP-5ADL5JGgmWIUKEqpDOEaAPWCn7VXRxhY=)
+[7] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4LaOsFGHH4enF8w61Wf7tju77Z663mR7RV7z5oi83SDJ2nF2xjB9vfvtu49yu4X6hP6JamUHfUV6LW610JixONFYiSGddG0YuLbb1PQ5EPjyvNBfPRDOAgx3DbiNr1DeiobtLuRfmnA4FfSXGpIQGmqRwFAr_q0D3elmy_uCOfuZsRTzWt7i5Tt9ZchueMM7Y2wyBLuibwLU0KxSRJ_OC-OWPfZFKg==)
+[8] [st.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4LaOsFGHH4enF8w61Wf7tju77Z663mR7RV7z5oi83SDJ2nF2xjB9vfvtu49yu4X6hP6JamUHfUV6LW610JixONFYiSGddG0YuLbb1PQ5EPjyvNBfPRDOAgx3DbiNr1DeiobtLuRfmnA4FfSXGpIQGmqRwFAr_q0D3elmy_uCOfuZsRTzWt7i5Tt9ZchueMM7Y2wyBLuibwLU0KxSRJ_OC-OWPfZFKg==)
+[9] [sparkfun.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETryFA_ZXnlzXPhj_3xgbXV0C9LVNTJowBvn5cL_sR8idLFgKWDesMzOxVhKLISJXxRVtiSkW_D_DSUgWj27QwJYV1RdZJC6TsJf9RF1E-p4o3Gi1uSGI_7RM27tROxyasFRos3ezCaDH-IhSZ7h9sm32lmr8cEWYvC9eBCUnTKRnv7Mc=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

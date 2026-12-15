@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+UI CROSS-CHECK OK: 87 handler fns verified, 58 DOM IDs verified!

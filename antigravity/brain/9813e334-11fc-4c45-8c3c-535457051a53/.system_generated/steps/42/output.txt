@@ -1,0 +1,19 @@
+The search for ""Industrial Deterministic Computation and Networking Resource Scheduling via Deep Reinforcement Learning" authors journal year abstract method TSN D3QN" returned the following summary:
+Here are the details for the paper **"Industrial Deterministic Computation and Networking Resource Scheduling via Deep Reinforcement Learning"**[1]:
+
+* **Authors:** Bosong Huang, Weiting Zhang, Ruibin Guo, et al.[1]
+* **Journal:** *Chinese Journal of Electronics*[1]
+* **Year:** 2025 (Vol. 34, No. 4, pp. 1275–1283)[1]
+* **Abstract:** 
+  The paper addresses the growing demand for multi-dimensional resources (storage, computation, and network) driven by intelligent industrial Internet of Things (IoT) applications (such as real-time quality detection and smart fault alerts)[1]. Because integrating these disparate capacities into a unified network poses significant challenges, the authors propose a resource scheduling algorithm designed to achieve flexible adaptation of network resources in industrial IoT environments[1]. Simulation results demonstrate that the proposed approach significantly improves task allocation efficiency, reduces latency, and optimizes resource utilization when network resources are constrained[1].
+* **Method:** 
+  The authors formulate the resource allocation and task scheduling problem and employ a **Dueling Double Deep Q-Network (D3QN)** framework[1]. D3QN is an advanced deep reinforcement learning (DRL) technique that separates value and advantage function estimations to avoid overestimation bias and improve policy evaluation, enabling the system to learn optimal deterministic computation and networking resource schedules under complex constraints.
+* **TSN (Time-Sensitive Networking):** 
+  The network scenario adopts a **TSN-5G integrated network architecture**, primarily consisting of TSN switches and 5G base stations[1]. This architecture is utilized to provide deterministic communication and strict quality-of-service (QoS) guarantees required by time-sensitive industrial applications.
+* **D3QN:** 
+  As noted above, **Dueling Double Deep Q-Network (D3QN)** serves as the core deep reinforcement learning algorithm used to intelligently handle multidimensional resource scheduling (coordinating storage, computation, and TSN-5G network resources)[1].
+
+Sources:
+[1] [sciengine.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7uXKWLaXsoImrgNoifYPvI1lwA7ETVzywihtGpghPzM9X0yB8-RkJRlJtDzr_C9pCYgf4pT4XzW3aXyej4w4TLcJKhQKAO77LRc6sot1m8w32OrmfGz5L_g_j6KirMdHvggHYiTRYdFN-BCy9B0kQXbkFGAW7_HIraTtttOPu4rKKUeb1)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

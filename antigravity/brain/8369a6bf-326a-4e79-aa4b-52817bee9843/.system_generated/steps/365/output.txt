@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+IN : D_GCL_wait,m = D_base,m + D_intra,m + 1.5 · O_m
+OUT: [('D', 'normal'), ('GCL', 'sub'), ('wait,m', 'sub'), (' = D', 'normal'), ('base,m', 'sub'), (' + D', 'normal'), ('intra,m', 'sub'), (' + 1.5 · O', 'normal'), ('m', 'sub')]
+IN : τ_full_local,m > θ_ctrl·w_m
+OUT: [('τ', 'normal'), ('full', 'sub'), ('local,m', 'sub'), (' > θ', 'normal'), ('ctrl', 'sub'), ('·w', 'normal'), ('m', 'sub')]
+IN : I(miss_gate,s)
+OUT: [('I(miss', 'normal'), ('gate,s', 'sub'), (')', 'normal')]
+IN : congested
+_edge
+OUT: [('congested\n', 'normal'), ('edge', 'sub')]
+IN : P_tx,P_q,P_idle,P_slp
+OUT: [('P', 'normal'), ('tx', 'sub'), (',P', 'normal'), ('q', 'sub'), (',P', 'normal'), ('idle', 'sub'), (',P', 'normal'), ('slp', 'sub')]
+IN : E_wait,m^(0)
+OUT: [('E', 'normal'), ('wait,m', 'sub'), ('(0)', 'sup')]
+IN : γ^(t−1)
+OUT: [('γ', 'normal'), ('t−1', 'sup')]
+IN : O(4^{N_2} N_2³)
+OUT: [('O(4', 'normal'), ('N₂', 'sup'), (' N', 'normal'), ('2', 'sub'), ('³)', 'normal')]
+IN : 5.0×10^-6
+OUT: [('5.0×10', 'normal'), ('−6', 'sup')]
+IN : r_m^coop(t) = (1 − α_coop) · r_m(t)
+OUT: [('r', 'normal'), ('m', 'sub'), ('coop', 'sup'), ('(t) = (1 − α', 'normal'), ('coop', 'sub'), (') · r', 'normal'), ('m', 'sub'), ('(t)', 'normal')]
+IN : a_m^eff = max(0, a_m + ε_sync)
+OUT: [('a', 'normal'), ('m', 'sub'), ('eff', 'sup'), (' = max(0, a', 'normal'), ('m', 'sub'), (' + ε', 'normal'), ('sync', 'sub'), (')', 'normal')]
+IN : p_seed / p_ep,Holm
+OUT: [('p', 'normal'), ('seed', 'sub'), (' / p', 'normal'), ('ep,Holm', 'sub')]
+IN : τ_local,eff,m + τ_stall,m
+OUT: [('τ', 'normal'), ('local,eff,m', 'sub'), (' + τ', 'normal'), ('stall,m', 'sub')]
+IN : D_edge,q(t) = B_edge(t)/F_edge
+OUT: [('D', 'normal'), ('edge,q', 'sub'), ('(t) = B', 'normal'), ('edge', 'sub'), ('(t)/F', 'normal'), ('edge', 'sub')]
+IN : u_m* ← 0.50
+OUT: [('u', 'normal'), ('m', 'sub'), ('*', 'sup'), (' ← 0.50', 'normal')]
+IN : SlotCost(s) = D_{GCL,wait}(s) + 20.0 · I(miss_{gate,s})
+OUT: [('SlotCost(s) = D', 'normal'), ('GCL,wait', 'sub'), ('(s) + 20.0 · I(miss', 'normal'), ('gate,s', 'sub'), (')', 'normal')]
+IN : y_{t,m} = r_m^coop(t) + γ · Q_target(s_{t+1,m}, c*; θ⁻),  c* = argmax_c Q_est(s_{t+1,m}, c; θ)  [c ∈ A_safe(s_{t+1,m})]
+OUT: [('y', 'normal'), ('t,m', 'sub'), (' = r', 'normal'), ('m', 'sub'), ('coop', 'sup'), ('(t) + γ · Q', 'normal'), ('target', 'sub'), ('(s', 'normal'), ('t+1,m', 'sub'), (', c*; θ⁻),  c* = argmax', 'normal'), ('c', 'sub'), (' Q', 'normal'), ('est', 'sub'), ('(s', 'normal'), ('t+1,m', 'sub'), (', c; θ)  [c ∈ A', 'normal'), ('safe', 'sub'), ('(s', 'normal'), ('t+1,m', 'sub'), (')]', 'normal')]

@@ -1,0 +1,99 @@
+Command exited with code 0.
+
+Command output:
+Sections: 1 Tables: 8
+[00 | MDPI_1.1_article_type   ] Type of the Paper (Article, Review, Communication, etc.)
+[01 | MDPI_1.2_title          ] Title
+[02 | MDPI_1.3_authornames    ] Firstname Lastname 1, Firstname Lastname 2 and Firstname Lastname 2,*
+[03 | MDPI_1.6_affiliation    ] 1	Affiliation 1; e-mail@e-mail.com
+[04 | MDPI_1.6_affiliation    ] 2	Affiliation 2; e-mail@e-mail.com
+[05 | MDPI_1.6_affiliation    ] *	Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are multiple co
+[06 | MDPI_1.7_abstract       ] Highlights
+[07 | MDPI_1.7_abstract       ] This is an optional section, the goal of which is to increase the discoverability and readability of
+[08 | MDPI_3.1_text           ] What are the main findings?
+[09 | MDPI_3.8_bullet         ] First bullet.
+[10 | MDPI_3.8_bullet         ] Second bullet.
+[11 | MDPI_3.1_text           ] What are the implications of the main findings?
+[12 | MDPI_3.8_bullet         ] First bullet.
+[13 | MDPI_3.8_bullet         ] Second bullet.
+[14 | MDPI_1.7_abstract       ] Abstract
+[15 | MDPI_1.7_abstract       ] A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertin
+[16 | MDPI_1.8_keywords       ] Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the arti
+[18 | MDPI_2.1_heading1       ] 0. How to Use This Template
+[19 | MDPI_3.1_text           ] The template details the sections that can be used in a manuscript. Note that each section has a cor
+[20 | MDPI_3.1_text           ] Remove this paragraph and start section numbering with 1. For any questions, please contact the Edit
+[21 | MDPI_2.1_heading1       ] 1. Introduction
+[22 | MDPI_3.1_text           ] The introduction should briefly place the study in a broad context and highlight why it is important
+[23 | MDPI_2.1_heading1       ] 2. Materials and Methods
+[24 | MDPI_3.1_text           ] The Materials and Methods should be described with sufficient detail to allow others to replicate an
+[25 | MDPI_3.1_text           ] Research manuscripts reporting large datasets that are deposited in a publicly available database sh
+[26 | MDPI_3.1_text           ] Interventionary studies involving animals or humans, and other studies that require ethical approval
+[27 | MDPI_3.1_text           ] In this section, where applicable, authors are required to disclose details of how generative artifi
+[28 | MDPI_2.1_heading1       ] 3. Results
+[29 | MDPI_3.1_text           ] This section may be divided by subheadings. It should provide a concise and precise description of t
+[30 | MDPI_2.2_heading2       ] 3.1. Subsection
+[31 | MDPI_2.3_heading3       ] 3.1.1. Subsubsection
+[32 | MDPI_3.5_text_before_list] Bulleted lists look like this:
+[33 | MDPI_3.8_bullet         ] First bullet;
+[34 | MDPI_3.8_bullet         ] Second bullet;
+[35 | MDPI_3.8_bullet         ] Third bullet.
+[36 | MDPI_3.5_text_before_list] Numbered lists can be added as follows:
+[37 | MDPI_3.7_itemize        ] First item;
+[38 | MDPI_3.7_itemize        ] Second item;
+[39 | MDPI_3.7_itemize        ] Third item.
+[40 | MDPI_3.1_text           ] The text continues here.
+[41 | MDPI_2.2_heading2       ] 3.2. Figures, Tables and Schemes
+[42 | MDPI_3.1_text           ] All figures and tables should be cited in the main text as Figure 1, Table 1, etc.
+[44 | MDPI_5.1_figure_caption ] Figure 1. This is a figure. Schemes follow the same formatting.
+[45 | MDPI_4.1_table_caption  ] Table 1. This is a table. Tables should be placed in the main text near the first time they are cite
+[46 | MDPI_4.3_table_footer   ] 1 Tables may have a footer.
+[47 | MDPI_3.1_text           ] The text continues here (Figure 2 and Table 2).
+[48 | MDPI_5.1_figure_caption ] Figure 2. This is a figure. Schemes follow the same formatting. If there are multiple panels, they s
+[49 | MDPI_4.1_table_caption  ] Table 2. This is a table. Tables should be placed in the main text near the first time they are cite
+[50 | MDPI_4.3_table_footer   ] * Tables may have a footer.
+[51 | MDPI_2.2_heading2       ] 3.3. Formatting of Mathematical Components
+[52 | MDPI_3.1_text           ] This is example 1 of an equation:
+[53 | MDPI_3.2_text_no_indent ] the text following an equation need not be a new paragraph if it continues a sentence. Please punctu
+[54 | MDPI_3.1_text           ] This is example 2 of an equation:
+[55 | MDPI_3.2_text_no_indent ] If the text following an equation starts a new sentence, it should be a new paragraph. Please punctu
+[56 | MDPI_3.1_text           ] Theorem-type environments (including propositions, lemmas, corollaries, etc.) can be formatted as fo
+[57 | MDPI_8.2_theorem        ] Theorem 1. Example text of a theorem. Theorems, propositions, lemmas, etc., should be numbered seque
+[58 | MDPI_3.1_text           ] The text continues here. Proofs must be formatted as follows:
+[59 | MDPI_8.3_proof          ] Proof of Theorem 1. Text of the proof. Note that the phrase “of Theorem 1” is optional if it is clea
+[60 | MDPI_3.1_text           ] The text continues here.
+[61 | MDPI_2.1_heading1       ] 4. Discussion
+[62 | MDPI_3.1_text           ] Authors should discuss the results and how they can be interpreted from the perspective of previous 
+[63 | MDPI_2.1_heading1       ] 5. Conclusions
+[64 | MDPI_3.1_text           ] This section is not mandatory but can be added to the manuscript if the discussion is unusually long
+[65 | MDPI_2.1_heading1       ] 6. Patents
+[66 | MDPI_3.1_text           ] This section is not mandatory but may be added if there are patents resulting from the work reported
+[67 | MDPI_6.2_back_matter    ] Supplementary Materials: The following supporting information can be downloaded at https://www.mdpi.
+[68 | MDPI_6.2_back_matter    ] Author Contributions: For research articles with several authors, a short paragraph specifying their
+[69 | MDPI_6.2_back_matter    ] Funding: Please add: “This research received no external funding” or “This research was funded by NA
+[70 | MDPI_6.2_back_matter    ] Institutional Review Board Statement: In this section, please add the Institutional Review Board Sta
+[71 | MDPI_6.2_back_matter    ] Informed Consent Statement: Any research article describing a study involving humans should contain 
+[72 | MDPI_6.2_back_matter    ] Written informed consent for publication must be obtained from participating patients who can be ide
+[73 | MDPI_6.2_back_matter    ] Data Availability Statement: It is mandatory for the authors to include a “Data Availability Stateme
+[74 | MDPI_6.2_back_matter    ] Acknowledgments: In this section, you can acknowledge any support given that is not covered by the a
+[75 | MDPI_6.2_back_matter    ] Conflicts of Interest: Declare conflicts of interest or state “The authors declare no conflicts of i
+[76 | MDPI_2.1_heading1       ] Abbreviations
+[77 | MDPI_3.2_text_no_indent ] The following abbreviations are used in this manuscript:
+[78 | MDPI_2.1_heading1       ] Appendix A
+[79 | MDPI_2.2_heading2       ] Appendix A.1
+[80 | MDPI_3.1_text           ] The appendix is an optional section that can contain details and data supplemental to the main text—
+[81 | MDPI_4.1_table_caption  ] Table A1. This is a table caption.
+[82 | MDPI_2.1_heading1       ] Appendix B
+[83 | MDPI_3.1_text           ] All appendix sections must be cited in the main text. In the appendices, figures, tables, etc., shou
+[84 | MDPI_2.1_heading1       ] References
+[85 | MDPI_8.1_references     ] References must be numbered in order of appearance in the text (including citations in tables and le
+[87 | MDPI_8.1_references     ] Citations and references in the Supplementary Materials are permitted provided that they also appear
+[89 | MDPI_8.1_references     ] In the text, reference numbers should be placed in square brackets [ ] and placed before the punctua
+[91 | MDPI_8.1_references     ] Author 1, A.B.; Author 2, C.D. Title of the article. Abbreviated Journal Name Year, Volume, page ran
+[92 | MDPI_8.1_references     ] Author 1, A.; Author 2, B. Title of the chapter. In Book Title, 2nd ed.; Editor 1, A., Editor 2, B.,
+[93 | MDPI_8.1_references     ] Author 1, A.; Author 2, B. Book Title, 3rd ed.; Publisher: Publisher Location, Country, 2008; pp. 15
+[94 | MDPI_8.1_references     ] Author 1, A.B.; Author 2, C. Title of Unpublished Work. Abbreviated Journal Name year, phrase indica
+[95 | MDPI_8.1_references     ] Author 1, A.B. (University, City, State, Country); Author 2, C. (Institute, City, State, Country). P
+[96 | MDPI_8.1_references     ] Author 1, A.B.; Author 2, C.D.; Author 3, E.F. Title of Presentation. In Proceedings of the Name of 
+[98 | MDPI_8.1_references     ] Author 1, A.B. Title of Thesis. Level of Thesis, Degree-Granting University, Location of University,
+[99 | MDPI_8.1_references     ] Title of Site. Available online: URL (accessed on Day Month Year).
+[100 | MDPI_6.3_notes          ] Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are sol

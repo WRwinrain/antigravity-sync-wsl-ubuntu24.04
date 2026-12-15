@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_EN_Submission.docx: 2 residual _/^ segments ===
+  [sub   ] 'c ∈ A_safe(s_{t+1,m})'  <--  'y_{t,m} = r_m^coop(t) + γ · Q_target( s_{t+1,m}, argmax_{c ∈ A_safe(s_{t+1,m})} Q_est(s_{t+1,m}, c; '
+  [sub   ] 's_m*'  <--  'Input : Reserved cycle-t state S_t ∈ R^{M×9}, CPU-mirror D3QN(θ), shield threshold θ_ctrl = 0.85, λ_'
+=== TSN_GCL_D3QN_Sensors_Draft_v2.docx: 2 residual _/^ segments ===
+  [sub   ] 'c ∈ A_safe(s_{t+1,m})'  <--  'y_{t,m} = r_m^coop(t) + γ · Q_target( s_{t+1,m}, argmax_{c ∈ A_safe(s_{t+1,m})} Q_est(s_{t+1,m}, c; '
+  [sub   ] 's_m*'  <--  'Input : 다음 사이클 9차원 예약 상태 S_t ∈ R^{M×9}, CPU 미러 D3QN(θ), 제어 임계비율 θ_ctrl = 0.85, λ_Q = 1.0\nOutput: 전 센'

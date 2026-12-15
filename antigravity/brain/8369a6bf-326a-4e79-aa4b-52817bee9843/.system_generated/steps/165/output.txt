@@ -1,0 +1,17 @@
+Task: 8369a6bf-326a-4e79-aa4b-52817bee9843/task-153
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/8369a6bf-326a-4e79-aa4b-52817bee9843/.system_generated/tasks/task-153.log
+Log output:
+<truncated 2 lines>
+reated a temporary cache directory at /tmp/matplotlib-uu98pl1i because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[SeedWorker 42] start | device=CUDA
+  [Seed 42] GCL-PPO(250) done 85.8s | R=-12.46
+  [Seed 42] DQN (Flat 70)                  done  98.7s | R= -9.73, T2M=26.07%, P99=17.51
+  [Seed 42] DDQN (Flat 70)                 done  98.4s | R=-11.24, T2M=27.82%, P99=17.92
+  [Seed 42] GCL-D3QN (w/o Global Context)  done 128.0s | R= -4.00, T2M=13.20%, P99=17.92
+  [Seed 42] GCL-D3QN (w/o Coop Reward)     done 130.1s | R= -3.12, T2M=11.18%, P99=17.36
+  [Seed 42] GCL-D3QN (w/o Shielded Mask)   done 128.2s | R= -4.26, T2M=13.92%, P99=18.00
+  [Seed 42] GCL-D3QN (Proposed, Full)      done 127.0s | R= -4.25, T2M=13.85%, P99=18.00
+  [Seed 42] theta_ctrl sweep done 31.3s
+
+Last progress: 1m10s ago

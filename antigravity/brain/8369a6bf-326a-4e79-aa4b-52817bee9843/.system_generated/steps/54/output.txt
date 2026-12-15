@@ -1,0 +1,132 @@
+Command exited with code 0.
+
+Command output:
+Total unique cited: 50
+First appearance order: [1, 2, 3, 33, 35, 23, 24, 32, 4, 5, 13, 6, 7, 8, 9, 10, 11, 12, 18, 19, 20, 21, 22, 26, 38, 40, 41, 39, 31, 34, 14, 15, 16, 17, 29, 27, 25, 28, 30, 36, 37, 180, 480, 225, 600, 0, 42, 100, 2024, 123]
+Uncited refs (1..41): []
+First-appearance out-of-order pairs (ref, prev_max): [(23, 35), (24, 35), (32, 35), (4, 35), (5, 35), (13, 35), (6, 35), (7, 35), (8, 35), (9, 35), (10, 35), (11, 35), (12, 35), (18, 35), (19, 35), (20, 35), (21, 35), (22, 35), (26, 35), (39, 41), (31, 41), (34, 41), (14, 41), (15, 41), (16, 41), (17, 41), (29, 41), (27, 41), (25, 41), (28, 41), (30, 41), (36, 41), (37, 41), (225, 480), (0, 600), (42, 600), (100, 600), (123, 2024)]
+English Abstract word count: 191
+
+--- Checking Refs 25-41 ---
+[P172 | Normal] 25. Roberty, A.; Besnard, Q.; Ben Hadj Said, S.; Ridouard, F.; Bauer, H.; Geniet, A. Configuring the IEEE 802.1Q Time-Aware Shaper with deep reinforcement learning. In Proceedings of the IEEE/IFIP Network Operations and Management Symposium (NOMS), Seoul, Korea, 6–10 May 2024; pp. 1–7. https://doi.org/10.1109/NOMS59830.2024.10575623.
+[P173 | Normal] 26. Xu, C.; Zhang, P.; Yu, H.; Li, Y. D3QN-based multi-priority computation offloading for time-sensitive and interference-limited industrial wireless networks. IEEE Trans. Veh. Technol. 2024, 73, 13682–13695. https://doi.org/10.1109/TVT.2024.3387567.
+[P174 | Normal] 27. Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw. Syst. Manage. 2026, 34, 103. https://doi.org/10.1007/s10922-026-10086-x.
+[P175 | Normal] 28. Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware O-RAN network slicing. Electronics 2026, 15, 4083. https://doi.org/10.3390/electronics15184083.
+[P176 | Normal] 29. Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC-assisted vehicular networks. Sensors 2026, 26, 4969. https://doi.org/10.3390/s26154969.
+[P177 | Normal] 30. Sam, S.; Iv, T.; Mom, R.; Kang, S.; Song, I.; Ros, S.; Riel, S.; Kim, S. DRL-based adaptive time threshold client selection FL. Symmetry 2025, 17, 1700. https://doi.org/10.3390/sym17101700.
+[P178 | Normal] 31. Zanbouri, K.; Noor-A-Rahim, M.; John, J.; Sreenan, C.J.; Poor, H.V.; Pesch, D. A comprehensive survey of wireless Time-Sensitive Networking (TSN): Architecture, technologies, applications, and open issues. IEEE Commun. Surveys Tuts. 2025, 27, 2129–2165. https://doi.org/10.1109/COMST.2024.3486618.
+[P179 | Normal] 32. Walia, G.K.; Kumar, M.; Gill, S.S. AI-empowered fog/edge resource management for IoT applications: A comprehensive review, research challenges, and future perspectives. IEEE Commun. Surveys Tuts. 2024, 26, 619–669. https://doi.org/10.1109/COMST.2023.3338015.
+[P180 | Normal] 33. Mali, B.; Hazra, A.; Mazumdar, N.; Gurusamy, M. Edge computing for latency-critical task offloading in Industry 5.0. IEEE Sensors Lett. 2024, 8, 5000304. https://doi.org/10.1109/LSENS.2024.3379832.
+[P181 | Normal] 34. Li, Y.; Huang, A.; Xiao, Y.; Ge, X.; Shi, G.; Saad, W. Distributed network slicing for time-sensitive edge learning in edge computing-supported IoT networks. IEEE Internet Things J. 2025, 12, 53593–53608. https://doi.org/10.1109/JIOT.2025.3621568.
+[P182 | Normal] 35. Liu, J.; et al. Edge-cloud collaborative computing on distributed intelligence and model optimization: A survey. IEEE Commun. Surveys Tuts. 2026, 28, 5049–5095. https://doi.org/10.1109/COMST.2026.3669216.
+[P183 | Normal] 36. IEC/IEEE 60802; Time-Sensitive Networking Profile for Industrial Automation. IEEE/IEC Joint Project: Piscataway, NJ, USA, 2024.
+[P184 | Normal] 37. 3GPP TS 22.104; Service Requirements for Cyber-Physical Control Applications in Vertical Domains (Release 18). 3rd Generation Partnership Project (3GPP): Sophia Antipolis, France, 2023.
+[P185 | Normal] 38. Demichelis, C.; Chimento, P. IP Packet Delay Variation Metric for IP Performance Metrics (IPPM); RFC 3393; Internet Engineering Task Force (IETF): Fremont, CA, USA, 2002. https://doi.org/10.17487/RFC3393.
+[P186 | Normal] 39. IEEE Std 802.1AS-2020; IEEE Standard for Local and Metropolitan Area Networks—Timing and Synchronization for Time-Sensitive Applications. IEEE: Piscataway, NJ, USA, 2020.
+[P187 | Normal] 40. Schulman, J.; Wolski, F.; Dhariwal, P.; Radford, A.; Klimov, O. Proximal policy optimization algorithms. arXiv 2017, arXiv:1707.06347.
+[P188 | Normal] 41. Huang, S.; Dossa, R.F.J.; Raffin, A.; Kanervisto, A.; Wang, W. The 37 implementation details of proximal policy optimization. In Proceedings of the ICLR Blog Track, 2022.
+
+--- MINLP full JSON ---
+{
+  "num_devices": 10,
+  "f_edge_ghz": 32.0,
+  "single_cycle_snapshots": 80,
+  "multi_cycle_episodes": 5,
+  "single_cycle_gap": {
+    "Exact MINLP Oracle": {
+      "mean_step_reward": 0.16564,
+      "cost_gap_pct": 0.0,
+      "mean_solve_ms": 448.897
+    },
+    "Greedy-Slot": {
+      "mean_step_reward": -0.34225,
+      "reward_gap_abs": 0.50789,
+      "cost_gap_pct": 60.872,
+      "mean_solve_ms": 0.041,
+      "t1_miss_pct": 45.0,
+      "t2_miss_pct": 22.0
+    },
+    "Vanilla D3QN": {
+      "mean_step_reward": -0.02939,
+      "reward_gap_abs": 0.19503,
+      "cost_gap_pct": 23.375,
+      "mean_solve_ms": 1.228,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 18.25
+    },
+    "GCL-PPO": {
+      "mean_step_reward": 0.04123,
+      "reward_gap_abs": 0.12442,
+      "cost_gap_pct": 14.912,
+      "mean_solve_ms": 2.433,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 7.25
+    },
+    "CNC-Only": {
+      "mean_step_reward": 0.13485,
+      "reward_gap_abs": 0.03079,
+      "cost_gap_pct": 3.691,
+      "mean_solve_ms": 2.554,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 6.0
+    },
+    "GCL-D3QN": {
+      "mean_step_reward": 0.05278,
+      "reward_gap_abs": 0.11286,
+      "cost_gap_pct": 13.527,
+      "mean_solve_ms": 1.931,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 15.25
+    }
+  },
+  "multi_cycle_rolling_comparison": {
+    "Rolling 1-Step Exact MINLP": {
+      "reward": 1.9453,
+      "t1_miss": 0.0,
+      "t2_miss": 5.3,
+      "t2_ipdv": 0.9665,
+      "edge_q": 0.1421,
+      "solve_ms": 439.8695
+    },
+    "Greedy-Slot": {
+      "reward": -22.5624,
+      "t1_miss": 44.0,
+      "t2_miss": 22.6,
+      "t2_ipdv": 3.3888,
+      "edge_q": 0.1365,
+      "solve_ms": 0.036
+    },
+    "Vanilla D3QN": {
+      "reward": -10.6019,
+      "t1_miss": 0.0,
+      "t2_miss": 28.7,
+      "t2_ipdv": 2.0899,
+      "edge_q": 0.2756,
+      "solve_ms": 0.9075
+    },
+    "GCL-PPO": {
+      "reward": -9.2539,
+      "t1_miss": 0.0,
+      "t2_miss": 12.6,
+      "t2_ipdv": 1.9859,
+      "edge_q": 0.3284,
+      "solve_ms": 2.28
+    },
+    "CNC-Only": {
+      "reward": -2.8596,
+      "t1_miss": 0.0,
+      "t2_miss": 16.8,
+      "t2_ipdv": 1.6068,
+      "edge_q": 0.4366,
+      "solve_ms": 2.7043
+    },
+    "GCL-D3QN": {
+      "reward": -2.1475,
+      "t1_miss": 0.0,
+      "t2_miss": 9.9,
+      "t2_ipdv": 1.928,
+      "edge_q": 0.1603,
+      "solve_ms": 1.8085
+    }
+  }
+}

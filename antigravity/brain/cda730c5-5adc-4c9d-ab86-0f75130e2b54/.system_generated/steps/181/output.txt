@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+PY_COMPILE_OK
+numpy: 1.26.4 PIL: 10.2.0
+ls: '/home/winrain/miniconda3/envs'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다

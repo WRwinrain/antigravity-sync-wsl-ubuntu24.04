@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[OK] fig2 -> paper_figures/out/fig2_default_multimetric.png (+ .pdf)
+[OK] fig6 -> paper_figures/out/fig6_s4_minlp_oracle.png (+ .pdf)

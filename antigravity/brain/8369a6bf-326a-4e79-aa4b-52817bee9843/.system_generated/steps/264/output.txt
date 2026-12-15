@@ -1,0 +1,68 @@
+Command exited with code 0.
+
+Command output:
+=== MDPI_8.1_references ===
+<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" w:type="paragraph" w:customStyle="1" w:styleId="MDPI81references">
+  <w:name w:val="MDPI_8.1_references"/>
+  <w:qFormat/>
+  <w:rsid w:val="002532CA"/>
+  <w:pPr>
+    <w:numPr>
+      <w:numId w:val="23"/>
+    </w:numPr>
+    <w:adjustRightInd w:val="0"/>
+    <w:snapToGrid w:val="0"/>
+    <w:spacing w:line="280" w:lineRule="atLeast"/>
+    <w:jc w:val="both"/>
+  </w:pPr>
+  <w:rPr>
+    <w:rFonts w:ascii="Palatino Linotype" w:eastAsia="Times New Roman" w:hAnsi="Palatino Linotype"/>
+    <w:color w:val="000000"/>
+    <w:sz w:val="18"/>
+    <w:lang w:eastAsia="de-DE" w:bidi="en-US"/>
+  </w:rPr>
+</w:style>
+
+=== MDPI_3.8_bullet ===
+<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" w:type="paragraph" w:customStyle="1" w:styleId="MDPI38bullet">
+  <w:name w:val="MDPI_3.8_bullet"/>
+  <w:qFormat/>
+  <w:rsid w:val="00DC04F0"/>
+  <w:pPr>
+    <w:numPr>
+      <w:numId w:val="20"/>
+    </w:numPr>
+    <w:adjustRightInd w:val="0"/>
+    <w:snapToGrid w:val="0"/>
+    <w:spacing w:line="280" w:lineRule="atLeast"/>
+    <w:jc w:val="both"/>
+  </w:pPr>
+  <w:rPr>
+    <w:rFonts w:ascii="Palatino Linotype" w:eastAsia="Times New Roman" w:hAnsi="Palatino Linotype"/>
+    <w:color w:val="000000"/>
+    <w:szCs w:val="22"/>
+    <w:lang w:eastAsia="de-DE" w:bidi="en-US"/>
+  </w:rPr>
+</w:style>
+
+=== MDPI_3.9_equation ===
+<w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" w:type="paragraph" w:customStyle="1" w:styleId="MDPI39equation">
+  <w:name w:val="MDPI_3.9_equation"/>
+  <w:qFormat/>
+  <w:rsid w:val="00E93210"/>
+  <w:pPr>
+    <w:adjustRightInd w:val="0"/>
+    <w:snapToGrid w:val="0"/>
+    <w:spacing w:before="120" w:after="120" w:line="280" w:lineRule="atLeast"/>
+    <w:ind w:left="709"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:rPr>
+    <w:rFonts w:ascii="Palatino Linotype" w:eastAsia="Times New Roman" w:hAnsi="Palatino Linotype"/>
+    <w:snapToGrid w:val="0"/>
+    <w:color w:val="000000"/>
+    <w:szCs w:val="22"/>
+    <w:lang w:eastAsia="de-DE" w:bidi="en-US"/>
+  </w:rPr>
+</w:style>
+

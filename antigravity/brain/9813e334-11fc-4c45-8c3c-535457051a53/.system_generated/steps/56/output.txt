@@ -1,0 +1,35 @@
+The search for ""DRL-OS" "Time-Sensitive Networking" OR "Hanjin Kim" "Wireless Time-Sensitive Networking" D3QN offloading abstract year venue" returned the following summary:
+The query combines terms associated with two distinct, highly relevant research works focusing on **Time-Sensitive Networking (TSN)**, **Deep Reinforcement Learning (DRL)**, and **D3QN (Double Dueling Deep Q-Network)**[1][2]. 
+
+Depending on which specific framework you are looking for, details for both matching papers are outlined below:
+
+---
+
+### 1. The Hanjin Kim / Wireless TSN Paper (featuring DRL-OS / D3QN)
+* **Authors:** Hanjin Kim, Young-Jin Kim, and Won-Tae Kim[1]
+* **Title:** *Deep Reinforcement Learning-Based Adaptive Scheduling for Wireless Time-Sensitive Networking*[1]
+* **Year:** 2024 (Published August 15, 2024)[1]
+* **Venue:** *Sensors* (MDPI), Vol. 24, Issue 16, Page 5281[3]
+* **Key DRL Mechanism:** Uses a DRL-based scheduler referred to in lab documentation/proposals as **DRL-OS**, which is built on a **double dueling deep Q-network (D3QN)** architecture to process task size, deadlines, queue status, and residual battery levels for optimized scheduling[4].
+* **Abstract Summary:** 
+  Time-sensitive networking (TSN) technologies have expanded into the wireless domain, but adapting them to IEEE 802.11 environments creates challenges due to competitive channel utilization and dynamic wireless traits that cause transmission delays. This paper proposes a wireless TSN model for exclusive channel access alongside a novel deep reinforcement learning-based time-sensitive traffic scheduler (named WISE / DRL-OS framework). The DRL framework learns repetitive transmission patterns of time-sensitive traffic to mitigate latency under changing wireless conditions. Experimental evaluations demonstrate that the mechanisms successfully restrict processing delay within tight requirements and guarantee TSN stream scalability[1].
+
+---
+
+### 2. The Offloading-Specific D3QN Paper (Industrial Wireless Networks)
+If your query leans more heavily toward *computation offloading* utilizing D3QN for time-sensitive tasks:
+* **Authors:** Chi Xu, Peifeng Zhang, Haibin Yu, and Yonghui Li[2]
+* **Title:** *D3QN-Based Multi-Priority Computation Offloading for Time-Sensitive and Interference-Limited Industrial Wireless Networks*[2]
+* **Year:** 2024 (Published online/Sep 2024)[5]
+* **Venue:** *IEEE Transactions on Vehicular Technology* (TVT), Vol. 73, Issue 9, pp. 13682–13693[5]
+* **Abstract Summary:** 
+  Industrial wireless networks (IWNs) must guarantee real-time performance and reliability for critical tasks despite being resource-limited and interference-limited. By employing Multi-Access Edge Computing (MEC), this paper proposes a multi-priority computation offloading scheme (D3QN-MPCOS) for end-edge orchestrated computing. The overall task delay minimization problem is formulated under constraints like task deadlines, edge computing capabilities, and peak co-channel interference. To navigate the explosive state space and find optimal offloading decisions, computing ratios, and transmit powers, the framework leverages **D3QN (Double and Dueling Deep Q-Network)** integrated with a priority-driven reward structure[2].
+
+Sources:
+[1] [nih.gov](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpe_4ee18BHQmeHUQc4hul81EEMK5Tjc4hKiT10kH2X0RlHwuP0IrRPTisOI30qR53wKRszXOjpHMCPMuyfOkQqnmfZNyTtEg-kbhMo1wjgi3duRjynsnGCK0AEuD0)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBJQZj6Ss9F-6Mn8uWLkusVGyuQmLtpfuebC1Wb4j46moqX5NevdHuMXg1Dyx-G3Y0Yz8Crf41E1Jj0pbhLjwTwi-Hu91MQflMmUufhYJRsdvrxlUbQYtT7ma18WzPfAzgGwmYPv6bhd9OCCc59Mw5YKIGyjzRoaJeo-Temky9rDXHF9hCG5hS9g-E9S12OkyTibEmtxSKv7e-zz5T6fWv30t-ofBtObKPmKRlqK2hkEQjOeUu0i8UuZkwYX9aw11QiEBiqZCgMwi_zil1RDzbU2wk0RW1gm8kr94aXH9ka1ws)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv0CogYIbhh2WT3wRcLdCj-b4IERoN7JtMHCPWRywDIBfrgY2zHdujF2gWHQWQFcJe2BoNX3vt1zXvQborpkhrXc08xSm-0Ss5T05jgcZAJ_E-3XCBSDPjuIoEtgDC)
+[4] [rndcircle.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbTqbImkf8GZcBzN9NeD1lFuFqbss_n90S9svlv6__sfE4Es38qwjwPcQ9pY3CmPUjGzRdUFdRR45AjN6JnFY7M9Zmhv_sRZaGjOJ_L55U7AmeucAErscgh5LaINkMaBiZYAvjhwGD53JBZyvX3eCGpigebvpdRAtx-eo8ww==)
+[5] [ucas.edu.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwWZONnodSf2Hi5OvWCGH9VTJifEm1r4dfCoGc-favBBkmGeOZG1sxKKmUTrrbDkoOROfqmWCYpQLsfmbTYfUbnT7Uy-hovRdBTi2ZPOuBOFozsgkPOg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

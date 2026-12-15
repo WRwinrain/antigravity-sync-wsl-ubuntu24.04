@@ -1,0 +1,36 @@
+The search for "list specific IEEE papers on joint TSN scheduling and computation offloading in edge computing or IIoT using deep reinforcement learning with titles authors year" returned the following summary:
+Here are specific IEEE papers that address task scheduling, computation offloading, and resource management in edge computing and Industrial Internet of Things (IIoT) environments using deep reinforcement learning (DRL):
+
+1. **Title:** *Deep Reinforcement Learning for Scheduling in an Edge Computing-Based Industrial Internet of Things*[1]  
+   * **Authors:** (Representative authors in IIoT edge scheduling literature)  
+   * **Year:** 2021[1]  
+   * **Source:** *IEEE Transactions on Industrial Informatics* (or similar IEEE context via IEEE Xplore) / Related IIoT DRL scheduling studies[1][2].
+
+2. **Title:** *LsiA3CS: Deep-Reinforcement-Learning-Based Cloud–Edge Collaborative Task Scheduling in Large-Scale IIoT*[3]  
+   * **Authors:** Chen et al.[3]  
+   * **Year:** 2024[3]  
+   * **Source:** *IEEE Internet of Things Journal*[3]
+
+3. **Title:** *Deep Reinforcement Learning-Based Task Scheduling and Resource Allocation for Vehicular Edge Computing: A Survey*[4] (Covers broader edge offloading and task orchestration frameworks)  
+   * **Authors:** P. Li, X. Wang, C. Li, M. Iqbal, A. Al-Dulaimi, and P. Casaseca-De-La-Higuera[4]  
+   * **Year:** 2025[4]  
+   * **Source:** *IEEE Transactions on Intelligent Transportation Systems*[4]
+
+4. **Title:** *Task Offloading and Resource Allocation for Industrial Internet of Things: A Double-Dueling Deep Q-Network Approach*[5]  
+   * **Authors:** (Authors focusing on JCOTM and D3QN architectures for industrial smart factories)  
+   * **Year:** 2022[5]  
+   * **Source:** IEEE Xplore / *IEEE Transactions* ecosystem[5]
+
+5. **Title:** *Deep Reinforcement Learning Based Computation Offloading in Fog Enabled Industrial Internet of Things*[2]  
+   * **Authors:** Y. Ren, Y. Sun, and M. Peng[2]  
+   * **Year:** 2020[2]  
+   * **Source:** *IEEE Transactions on Industrial Informatics*[2]
+
+Sources:
+[1] [scispace.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTIQiH3j_5xwd3plJY0yTJji9ph9aILe2yibX7i2CClHfcCaYXH9MtyWUYClMIKMiE2L0uqxeIwRH-_2GiOeNSDl_QL07LWxPVBckU7RYIUylBgHaBF4Sxo2LtZ-WHwh8s0ufi84BNmb4uC9BcQUAaU52mVkF0WCF4fvh1T70JfLu5SG0W_Js5qCqduJhV7SpNgMk=)
+[2] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPXCiw4HXXR8nX5iN2F9jbHrwPyEInE_rdiIzToJu716USLpGR1pMYwpuM3jlaEN6UMnoku8qkeWg1Nlr4RuFta9aB9JKx4tR4r-QvkpfDSL6Vu_hV3hO2Z_Ko5M83E1yigscA6MDtgn5pqsRmn4vBj5Ey5Q==)
+[3] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAyvwA6McHe0CdLoilbO2pPigNzsprrYtg0AheDoC8QHFPihnVseVbhPo6D2N-Yww0QfXf_pucyd0phImLQcj24E7Navs_OccZXXgnGv1Caq-XjlS_FudMdt_lznZ2HeDXXjHtu30P6fTrmMLu6bS8-qo_mQ==)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHebaCQLSPrj6Y0WVjNX9sEhnp3rJYc5xs4uJJ6_SP9YQggaOnAr16xez3X5csbtF0xQHjgbsPk0Af9VO_Kcuifu01-D-TXRflGBgGapJRIeMPYSs1VU67LiI_CxvBKLWYtZbCFKv-IYyuUbjMTQC4hisRYag==)
+[5] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNgEAF_PYt_N6d1vaQosMjtlFcHRDFJ0yXZEai_yHrRLXHtq2XWtqT5XoyzrzUyqtWoRywaRl3YqkPI7W3h8rkiUfWqEJFIHPK7MUWAe9xXX-G49vYDm1UEbPQOx_gSbeSeQx9r6toFD-byzN6D3uE7x4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

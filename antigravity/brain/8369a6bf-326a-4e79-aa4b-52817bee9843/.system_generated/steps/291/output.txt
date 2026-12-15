@@ -1,0 +1,132 @@
+Command exited with code 0.
+
+Command output:
+CSV cols: ['scenario', 'seed', 'method', 'reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'overall_latency_ms', 't1_mean_lat_ms']
+Methods: ['CNC-Only (No RL)', 'Decoupled (Best-Effort)', 'GCL-D3QN (Proposed)', 'GCL-PPO (SOTA PG)', 'Greedy-Slot (Heuristic)', 'Local-Only', 'Vanilla D3QN']
+
+=== congested_edge ablation vs Full GCL-D3QN ===
+  Full GCL-D3QN                 : R=-18.93±2.40 [-17.89, -17.49, -22.87, -19.49, -16.92] | T2M=47.98±4.63%
+  GCL-D3QN (w/o Coop Reward)    : R=-22.68±6.00 [-32.93, -21.45, -21.81, -19.95, -17.27] (p_R=0.2718) | T2M=52.81±7.54% (p_T2=0.2657) | EQ=2.70
+  GCL-D3QN (w/o Global Context) : R=-19.20±2.06 [-17.18, -20.89, -21.75, -17.38, -18.79] (p_R=0.8106) | T2M=47.77±4.40% (p_T2=0.9287) | EQ=1.94
+  GCL-D3QN (w/o Shielded Mask)  : R=-18.01±1.41 [-16.27, -18.35, -20.1, -17.96, -17.36] (p_R=0.2445) | T2M=45.98±3.25% (p_T2=0.1507) | EQ=1.82
+
+=== EN SUBMISSION HEADINGS & CAPTIONS ===
+  [MDPI_1.7_abstract] (1 words): Highlights
+  [MDPI_1.7_abstract] (190 words): Abstract: Modern Industrial Internet of Things (IIoT) networks concurrently transport closed-loop hard real-time control
+  [MDPI_1.8_keywords]: Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision 
+  [MDPI_2.1_heading1]: 1. Introduction
+  [MDPI_2.1_heading1]: 2. Related Work
+  [MDPI_2.2_heading2]: 2.1. IEEE 802.1Qbv TSN MAC Scheduling for Deterministic IIoT Networks
+  [MDPI_2.2_heading2]: 2.2. MEC Partial Offloading and DVFS/EEE Energy Optimization in IIoT
+  [MDPI_2.2_heading2]: 2.3. DRL, Policy Gradients, and Safety-Constrained Coordination in Industrial Networks
+  [MDPI_4.1_table_caption]: Table 1. Comparison of representative prior literature and the proposed GCL-D3QN framework across key cross-layer capabi
+  [MDPI_2.1_heading1]: 3. System Model and Problem Formulation
+  [MDPI_2.2_heading2]: 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look-Ahead Pipeline
+  [MDPI_5.1_figure_caption]: Figure 1. (a) Wired deterministic IIoT sensor network topology and hierarchical 10-action GCL-D3QN architecture (upper c
+  [MDPI_2.2_heading2]: 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Markovian Vision Bursts
+  [MDPI_4.1_table_caption]: Table 2. Heterogeneous IIoT sensor traffic classes, physical industrial workloads, and Markovian vision burst specificat
+  [MDPI_2.2_heading2]: 3.3. TSN GCL Latency, Inter-Cycle Lindley MEC Queue, Parallel-Slack DVFS, and RFC 3393 IPDV
+  [MDPI_2.2_heading2]: 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model
+  [MDPI_2.2_heading2]: 3.5. Multi-Objective Optimization Problem Formulation
+  [MDPI_2.1_heading1]: 4. Proposed Method: Hierarchical 10-Action GCL-D3QN
+  [MDPI_2.2_heading2]: 4.1. Nine-Dimensional Augmented-State MDP and Hierarchical Action Factorization
+  [MDPI_2.2_heading2]: 4.2. Context-Aware D3QN Architecture and Shielded Double-Q Bellman Target
+  [MDPI_2.2_heading2]: 4.3. Deterministic CNC Safety Shield, Soft-Packing Slot Mapper, and Pareto Interpolation
+  [MDPI_2.1_heading1]: 5. Experimental Evaluation
+  [MDPI_2.2_heading2]: 5.1. Simulation Setup, Two-Level Statistical Protocol, and Baselines
+  [MDPI_4.1_table_caption]: Table 3. Five heterogeneous IIoT evaluation scenario presets (5 independent training seeds × 30 evaluation episodes each
+  [MDPI_4.1_table_caption]: Table 4. Physical system parameters and complete DRL (GCL-D3QN and GCL-PPO) training hyperparameters.
+  [MDPI_2.2_heading2]: 5.2. Default Scenario Five-Seed Multi-Objective Comparison
+  [MDPI_4.1_table_caption]: Table 5. Default scenario (M = 15, 50 GHz) five-seed multi-objective comparison across seven online policies (Mean ± Std
+  [MDPI_5.1_figure_caption]: Figure 2. Default scenario (5-seed Mean ± Std) multi-objective comparison: (a) Type 2 vision deadline miss rate (−41.2% 
+  [MDPI_2.2_heading2]: 5.3. Cross-Scenario Generalization and Two-Level Statistical Significance
+  [MDPI_4.1_table_caption]: Table 6. Cross-scenario five-seed mean performance across five IIoT presets and seven online baselines.
+  [MDPI_4.1_table_caption]: Table 7. Paired statistical tests for GCL-D3QN vs. top three baselines (primary: independent seed-level n = 5, df = 4; s
+  [MDPI_5.1_figure_caption]: Figure 3. Five-scenario cross-comparison (5-seed Mean ± Std; bounded rate bars clipped to [0, 100%]): (a) cumulative rew
+  [MDPI_2.2_heading2]: 5.4. Convergence, Five-Seed Unconfounded Ablation, Extended GCL-PPO, and Sensitivity
+  [MDPI_5.1_figure_caption]: Figure 4. Five-seed training convergence curves (w = 11 moving average, Mean ± 95% CI) with final greedy evaluation mean
+  [MDPI_4.1_table_caption]: Table 8. Five-seed unconfounded component ablation (default & congested_edge) and 4×-budget (1,000-episode) CleanRL-tune
+  [MDPI_4.1_table_caption]: Table 9. Five-seed sensitivity to Pareto blending weight λ_Q on default (clean single-process 4-thread timing, Mean ± St
+  [MDPI_4.1_table_caption]: Table 10. Five-seed sensitivity to Type 1 hard real-time safety shield threshold θ_ctrl on default (GCL-D3QN, Mean).
+  [MDPI_5.1_figure_caption]: Figure 5. (a) Five-seed component ablation on default (Mean ± Std); (b) 5-seed Pareto weight λ_Q sweep showing 3.0× infe
+  [MDPI_2.2_heading2]: 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and Complexity Analysis
+  [MDPI_4.1_table_caption]: Table 11. Small-scale restricted exact MINLP oracle comparison (M = 10, 32 GHz; 80 single-cycle snapshots & 40-step clos
+  [MDPI_5.1_figure_caption]: Figure 6. Small-scale restricted exact MINLP oracle comparison (M = 10, 32 GHz): (a) 40-step closed-loop Type 2 miss rat
+  [MDPI_2.2_heading2]: 5.6. Five-Seed Zero-Shot Robustness Under Deployment Non-Idealities (CRN)
+  [MDPI_4.1_table_caption]: Table 12. Five-seed zero-shot robustness analysis under deployment non-idealities on default (CRN, representative levels
+  [MDPI_5.1_figure_caption]: Figure 7. Five-seed CRN zero-shot deployment robustness (Mean ± Std): (a) look-ahead payload prediction noise ±0–20% (3.
+  [MDPI_2.1_heading1]: 6. Discussion
+  [MDPI_2.1_heading1]: 7. Conclusions
+  [MDPI_2.1_heading1]: Abbreviations
+  [MDPI_2.1_heading1]: References
+
+=== EN SUBMISSION EQUATION REFS ===
+  P43: Here, Q_m(t) denotes the residual per-device backlog (KB) evolving per Equation (4); D_base,m is gate-open wait (rolling over to (T_cycle − a_m^eff) + t_open,s upon gate miss); D_intra,m is intra-slot serialization wait ordered by descending PCP and ascending arrival; and O_m = max(0, t_start,m + τ_tx,m − t_close,s) is slot overflow (ms). While strict single-frame 802.1Qbv guard bands defer overflowing frames to the next hypercycle, large vision payloads are segmented across 1,500 B Ethernet MTUs; hence 1.5 · O_m serves as an analytical spillover-penalty surrogate (packet-level 802.1Qbu preemption is discussed as future work in Section 6).
+  P44: At the industrial MEC server, inter-cycle compute backlog B_edge(t) (Mcycles) for non-hard-RT traffic (Type 2/3) follows the Lindley recursion in Equation (5) (effective pipeline efficiency η_edge = 0.92, cap 1.5 · F_edge · T_cycle; Type 1 compute accounts for ≤1.5% of MEC capacity and executes on preemptive threads with zero carry-over wait). Offloaded tasks share server capacity via priority-weighted processor sharing (ρ_m ∈ {48.0, 2.5, 1.0} for Types 1/2/3), yielding Equations (6)–(7):
+  P45: An important structural property revealed by the right-hand expansion of Equation (7) is that workload-weighted allocation cancels u_m W_m in numerator and denominator, making edge execution time (Σ_k ω_k)/(F_edge · ρ_m) proportional to the aggregate priority-weighted offload demand Σ_k ω_k and inversely proportional to class priority ρ_m. This exact mechanism (i) creates a sharp multi-node congestion externality whenever vision sensors selfishly inflate u_m, and (ii) causes low-priority Type 3 sensors (ρ_3 = 1.0) to experience ~25–36 ms edge latency whenever they offload even small tasks, compared to 3.12 ms locally.
+  P46: Local computation and edge offloading (τ_off,m = τ_net,m + τ_edge,m) execute in parallel. To preserve strict time-energy consistency, DVFS lowers effective local frequency f_eff,m (down to 0.45 f_local = 0.9 GHz) strictly during positive parallel slack (Equation (8)), and the resulting elongated local execution time τ_local,eff,m = (1 − u_m)W_m / f_eff,m plus local backlog buffering delay τ_stall,m = I(u_m = 0)·(0.04 Q_m / f_local) (0.04 Mcycles/KB) directly enter end-to-end latency τ_tot,m (Equation (9)). The 0.02 ms overhead reflects IEEE 802.3az EEE LPI wake-up time (T_w ≈ 16.5–20 μs) [6]. Cycle-to-cycle jitter follows IETF RFC 3393 IPDV [25] (Equation (10)), supplemented by per-class P99 latency and PDV (P99 − P50).
+  P51: subject to (C1) Pr[τ_tot,m(t) > w_m | m ∈ Type 1] = 0, (C2) u_m ∈ {0, 0.25, 0.50, 0.75, 1.0}, (C3) s_m ∈ {2, …, 8} (Type 1 in Protected Window {0, 1}), (C4) e_m ∈ {0, 1}, and (C5) Σ_m f_edge,m ≤ F_edge. Due to fractional resource coupling (Equations (6)–(7)), inter-cycle Lindley queues (Equation (5)), Markovian bursts, and IPDV state coupling (Equation (10)), (P1) is a stochastic mixed-integer nonlinear program (MINLP) that is NP-hard with flat combinatorial action space 70^M.
+  P55: Rather than outputting all 70 flat (u_m, s_m, e_m) tuples, GCL-D3QN factorizes decision making into two layers: (1) an upper cooperative DRL policy selects only the 10 core control actions |A_ctrl| = 5(u_m) × 2(e_m) = 10 per device (7× reduction), and (2) a lower deterministic CNC coordinator maps each positive offload decision u_m > 0 to its optimal TSN slot s*(u_m). To internalize shared MEC externalities (Σ ω_k and B_edge), raw per-device reward r_m = 0.01·(−τ_tot,m − α E_tot,m − w_jit IPDV_m − Φ_miss,m + Ψ_tsn,m + Ψ_eee,m + Ψ_idle,m) (α = 140, w_jit = 10) is blended with the team mean via Equation (19):
+  P57: Each device's 9-dimensional normalized state is concatenated with the 9-dimensional mean state across all M nodes and a 1-dimensional normalized device index m/(M−1), forming a 19-dimensional feature vector processed by a shared encoder (Linear 19→256, LayerNorm, ReLU, Linear 256→256, LayerNorm, ReLU) followed by Dueling value and advantage heads (each Linear 256→128, ReLU, Linear 128→1 or 10) producing Q(s_{t,m}, c) = V(s_{t,m}) + (A(s_{t,m}, c) − mean_{c'} A(s_{t,m}, c')). (Because normalized positional encoding assumes class-ordered indices, models are trained per topology size M.) To prevent unvisited shielded actions from inducing off-manifold Bellman overestimation, next-state safety masks M_{t+1,m} ∈ {0, 1}^{10} are stored in the replay buffer (capacity 20,000) and applied inside the Shielded Double-Q Bellman target (Equation (20), γ = 0.98, Adam optimizer, SmoothL1 loss, gradient clipping max_norm = 5.0):
+  P58: Compared to on-policy policy gradients (GCL-PPO), off-policy Bellman optimality provides two decisive structural advantages: (i) high sample efficiency via experience replay (surpassing CNC-Only in greedy evaluation within 50 episodes), and (ii) immunity to the RFC 3393 IPDV local optimum. Under Equation (7) and an initially uniform stochastic policy (P(u>0) = 0.8 vs. P(u=0) = 0.2), whenever a Type 3 sensor occasionally explores local execution (3.12 ms) from offloading (~30 ms), the immediate one-step IPDV spike (|3.12 − 30| ms) drives on-policy advantage negative and pushes P(u=0) → 0. By contrast, Equation (20)'s max operator directly bootstraps the long-term return of sustained local execution (0 IPDV + positive EEE/idle reward), escaping the barrier immediately without any manual Type 3 rule.
+  P60: The lower CNC layer processes sensor nodes in lexicographic order of descending priority v_m, ascending deadline w_m, and ascending arrival a_m. (1) For Type 1 control sensors, if local latency exceeds θ_ctrl · w_m (default θ_ctrl = 0.85 → 1.70 ms) or residual backlog Q_m > 1.0 KB, the shield mandates u_m* = 0.50, e_m* = 1 inside Protected Window Slots 0–1 (arrival slot preferred if load < 75%, else least-loaded protected slot), structurally guaranteeing 0.00% control drops. (2) For Type 2/3 sensors in default pure-Q mode (λ_Q = 1.0), 1-step physical enumeration is skipped and (u_m*, e_m*) is taken directly from argmax Q[m, c]. Whenever u_m* > 0, the mapper assigns the shared slot s ∈ {2, …, 8} minimizing the hierarchical slot cost in Equation (21), prioritizing gate-miss avoidance (20.0) > overflow minimization (4.0 + 3.0·O_s) > collision avoidance (1.8·n_s) > minimum wait (D_GCL_wait). Under high vision density (14–15 cameras over 7 slots), soft-packing into the minimum-overflow slot avoids catastrophic local fallback (46 ms) and stabilizes P99 at 18–19 ms. When 0 < λ_Q < 1, z-score normalization z(x) = (x − μ_x)/σ_x interpolates between myopic CNC-Only (λ_Q = 0, skipping the neural forward pass) and pure GCL-D3QN (λ_Q = 1). Total online complexity is O(M log M + M(|S_shared| + d_h²)) (d_h = 256), summarized in Algorithm 1.
+  P112: Our multi-seed evaluations, unconfounded ablations, and extended baselines yield four core insights for deterministic IIoT network control. First, why GCL-D3QN consistently outperforms sequential 1-step CNC-Only: Equation (7)'s workload cancellation couples every offloading node's edge execution time to the aggregate priority-weighted load Σ ω_k, while overflow accumulates in B_edge(t+1) (Equation (5)). CNC-Only suffers both from single-pass sequential estimation (u_init = 0.65) and myopic neglect of inter-cycle backlog. By combining discounted Bellman learning (γ = 0.98) with cooperative reward shaping (α_coop = 0.40), GCL-D3QN proactively throttles slack-bearing vision sensors, reducing vision misses by 20.9–41.2% and EdgeQ by up to 73.7%—with our congested_edge ablation confirming that α_coop = 0.40 prevents catastrophic multi-node congestion collapse (−22.68±6.00 → −18.93±2.40).
+  P113: Second, why on-policy GCL-PPO fails structurally under RFC 3393 IPDV: Even when granted a 4× training budget (1,000 episodes = 40,000 steps) alongside CleanRL separate trunks, per-node advantage normalization, linear LR annealing, entropy annealing, and running return normalization [27], GCL-PPO remains locked in the Type 3 offloading local optimum across 5/5 seeds (24.99 ms on default; 35.02 ms on congested_edge). Because Equation (7) places Type 3 offloading around 25–36 ms, rare transitions to local execution (3.12 ms) incur a massive one-step IPDV spike (|3.12 − 30| ms) that drives on-policy advantage negative. Off-policy Shielded Double-Q Bellman backups (Equation (20)) bypass this transition barrier by directly evaluating the long-term return of sustained local execution.
+
+=== EN SUBMISSION BACKMATTER ===
+  P118 [MDPI_6.2_back_matter]: Author Contributions: Conceptualization, F.L.1 and F.L.2; methodology, F.L.1; software, F.L.1; validation, F.L.1 and F.L.2; formal analysis, F.L.1; investigation, F.L.1; writing—original draft preparation, F.L.1; writing—review and editing, F.L.2; supervision, F.L.2. All authors have read and agreed to the published version of the manuscript.
+  P119 [MDPI_6.2_back_matter]: Funding: This research received no external funding. [Update grant details prior to final submission.]
+  P120 [MDPI_6.2_back_matter]: Institutional Review Board Statement: Not applicable.
+  P121 [MDPI_6.2_back_matter]: Informed Consent Statement: Not applicable.
+  P122 [MDPI_6.2_back_matter]: Data Availability Statement: The complete simulation source code, P0/P1 supplementary evaluation scripts, figure generation scripts, and multi-seed datasets supporting this study will be archived in a public repository (GitHub/Zenodo DOI) upon publication and are available from the corresponding author upon request.
+  P123 [MDPI_6.2_back_matter]: Conflicts of Interest: The authors declare no conflicts of interest.
+  P171 [MDPI_6.3_notes]: Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+=== EN SUBMISSION TABLE FONTS & DIMENSIONS ===
+  Tbl 0: 1x1, font_pts=[], hdr=['Academic Editor: Fir']
+  Tbl 1: 9x6, font_pts=[7.0], hdr=['Literature Category ', 'Wired 802.1Qbv GCL', 'Partial Offload & ME', 'Hard Shield & Slot M', 'Parallel DVFS & 802.', 'Real-Time (≤10 ms)']
+  Tbl 2: 4x8, font_pts=[7.0], hdr=['Traffic Class', 'Industrial Sensor Ap', 'Default Mix', 'Payload T_m (KB)', 'C_m (Mcyc/KB)', 'Deadline w_m (ms)']
+  Tbl 24: 2x1, font_pts=[7.0, 8.5], hdr=['Algorithm 1. Hierarc']
+  Tbl 25: 6x6, font_pts=[7.0], hdr=['Scenario', 'Nodes (M)', 'MEC F_edge', 'Traffic Mix (T1/T2/T', 'Type 2 Deadline', 'Primary Evaluation F']
+  Tbl 26: 8x4, font_pts=[7.0], hdr=['System / Physical Pa', 'Setting', 'DRL Training Paramet', 'Setting']
+  Tbl 27: 8x14, font_pts=[6.0], hdr=['Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat', 'T2P99']
+  Tbl 28: 36x12, font_pts=[6.0], hdr=['Scenario', 'Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Tbl 29: 16x8, font_pts=[6.0], hdr=['Scenario', 'Comparison', 'Reward Δ [95% CI]', 'p_seed / p_ep,Holm', 'T2 Miss Δ (p_seed)', 'T2 P99 Δ (p_seed)']
+  Tbl 30: 16x9, font_pts=[6.5], hdr=['Scenario', 'Model Variant', '|A_m|', 'Reward ↑', 'T2 Miss ↓', 'T2P99']
+  Tbl 31: 7x8, font_pts=[7.0], hdr=['λ_Q', 'Reward ↑', 'T1M%', 'T2 Miss ↓', 'T2P99 (ms)', 'IPDV (ms)']
+  Tbl 32: 8x7, font_pts=[7.0], hdr=['θ_ctrl', 'T1M% ↓', 'T2M% ↓', 'Overall Miss', 'T2P99 (ms)', 'Reward ↑']
+  Tbl 33: 7x8, font_pts=[7.0], hdr=['Method', '1-Step R', '40-Step R ↑', 'T1M%', 'T2M% ↓', 'EdgeQ (ms)']
+  Tbl 34: 12x7, font_pts=[6.5], hdr=['Non-Ideality Factor', 'Level', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)', 'GCL T1M%']
+  Tbl 35: 22x4, font_pts=[7.5], hdr=['3GPP', '3rd Generation Partn', 'ISN', 'Industrial Sensor Ne']
+
+=== CROSS-TABLE NUMBER CHECK (PPO / Ablation / Inf Time) ===
+  Tbl 26: GCL hypercycle / sub-slot | 10.0 ms / 1.0 ms (10 slots) | Seeds / training episodes | 5 [42,100,2024,7,123] / 250 ep (PPO ext.: 1,000 ep)
+  Tbl 26: Wired bandwidth / D_prop | 5.0 Gbps (625 KB/ms) / 0.05 ms | Discount γ / optimizer | 0.98 / Adam (D3QN clip 5.0; PPO 0.5/1.0)
+  Tbl 26: Vision Markov burst | p_enter=0.20, p_stay=0.65, 1.25× | PPO lr / clip / GAE λ | Actor 3×10⁻⁴, Critic 5×10⁻⁴ / ε=0.20 / λ=0.95
+  Tbl 26: Reward weights (α,w_jit,β,w_eee) | 140, 10, 8, 18 (scale 0.01) | PPO update / ent / KL | Every 4 ep (4 epochs, mb=32) / c_ent=0.02 / KL≤0.03
+  Tbl 27: GCL-PPO (SOTA PG) | -11.59±1.55 | 0.00 | 15.19±2.24 | 11.55 | 18.35 | 7.13 | 2.14 | 25.24 | 0.25 | 0.0718 | 76.6 | 98.8 | 2.36
+  Tbl 27: CNC-Only (No RL) | -5.89±0.32 | 0.00 | 20.57±0.79 | 12.51 | 18.60 | 6.27 | 1.83 | 3.12 | 0.38 | 0.0722 | 89.0 | 98.8 | 3.04
+  Tbl 27: GCL-D3QN (Proposed) | -3.94±0.28 | 0.00 | 12.10±1.12 | 11.22 | 17.75 | 6.85 | 2.12 | 3.12 | 0.10 | 0.0818 | 84.5 | 98.7 | 1.96
+  Tbl 28:  | GCL-PPO (SOTA PG) | -11.59 | 0.0 | 15.19 | 11.55 | 18.35 | 2.14 | 0.25 | 0.0718 | 98.8 | 2.36
+  Tbl 28:  | CNC-Only (No RL) | -5.89 | 0.0 | 20.57 | 12.51 | 18.60 | 1.83 | 0.38 | 0.0722 | 98.8 | 3.04
+  Tbl 28:  | GCL-D3QN (Proposed) | -3.94 | 0.0 | 12.10 | 11.22 | 17.75 | 2.12 | 0.10 | 0.0818 | 98.7 | 1.96
+  Tbl 28:  | GCL-PPO (SOTA PG) | -38.29 | 0.0 | 49.58 | 15.72 | 26.43 | 2.49 | 3.02 | 0.1413 | 87.6 | 2.72
+  Tbl 28:  | GCL-PPO (SOTA PG) | -9.15 | 0.0 | 30.59 | 11.08 | 16.55 | 2.06 | 0.05 | 0.0508 | 99.6 | 2.05
+  Tbl 28:  | GCL-PPO (SOTA PG) | -57.24 | 0.0 | 78.56 | 21.34 | 31.03 | 3.49 | 6.95 | 0.1090 | 98.6 | 2.34
+  Tbl 28:  | GCL-PPO (SOTA PG) | -25.19 | 0.0 | 38.57 | 13.99 | 21.82 | 2.33 | 1.22 | 0.1454 | 71.0 | 3.39
+  Tbl 29:  | vs. GCL-PPO | +7.66 [+5.90,+9.41] | 0.0003 / <0.0001 | -3.09%p (0.0083) | -0.60 ms (0.020) | -0.15 ms (0.046) | +0.0100 J (0.130)
+  Tbl 29:  | vs. GCL-PPO | +23.44 [+8.05,+38.83] | 0.0134 / <0.0001 | -26.11%p (0.0050) | -6.94 ms (0.047) | -2.47 ms (0.032) | +0.0043 J (0.718)
+  Tbl 29:  | vs. GCL-PPO | +6.81 [+1.00,+12.62] | 0.0313 / <0.0001 | -7.71%p (0.3083) | -0.68 ms (0.326) | -0.05 ms (0.373) | +0.0134 J (0.085)
+  Tbl 29:  | vs. GCL-PPO | +38.30 [+10.81,+65.80] | 0.0180 / <0.0001 | -30.58%p (0.0413) | -7.55 ms (0.041) | -4.92 ms (0.144) | -0.0061 J (0.777)
+  Tbl 29:  | vs. GCL-PPO | +16.61 [+7.52,+25.71] | 0.0071 / <0.0001 | -17.57%p (0.0586) | -3.33 ms (0.008) | -1.07 ms (0.068) | +0.0169 J (0.340)
+  Tbl 30:  | GCL-PPO (250 ep) | 10 | -11.59±1.55 | 15.19±2.24% | 18.35 | 25.24 | 0.25 | 98.8%
+  Tbl 30:  | GCL-PPO (1,000 ep, tuned) | 10 | -10.63±0.67 | 14.43±1.44% | 18.18 | 24.99 | 0.20 | 98.8%
+  Tbl 30:  | GCL-D3QN (w/o Global Ctx) | 10 | -3.58±0.28 | 11.96±0.77% | 17.74 | 3.12 | 0.10 | 98.7%
+  Tbl 30:  | GCL-D3QN (Proposed, Full) | 10 | -3.94±0.28 | 12.10±1.12% | 17.75 | 3.12 | 0.10 | 98.7%
+  Tbl 30:  | GCL-PPO (1,000 ep, tuned) | 10 | -47.92±15.27 | 75.17±14.82% | 28.28 | 35.02 | 5.46 | 98.9%
+  Tbl 30:  | GCL-D3QN (Proposed, Full) | 10 | -18.93±2.40 | 47.98±4.63% | 23.48 | 3.12 | 2.03 | 98.8%
+  Tbl 31: 0.00 (CNC-Only) | -5.89±0.32 | 0.00% | 20.57±0.79% | 18.60 | 1.83 | 0.38 | 2.47±0.06
+  Tbl 31: 1.00 (Default) | -3.94±0.28 | 0.00% | 12.10±1.12% | 17.75 | 2.12 | 0.10 | 1.51±0.02
+  Tbl 33: GCL-PPO | +0.0412 | -9.25 | 0.0% | 12.6% | 0.33 | 2.28 | Feasible
+  Tbl 34: Non-Ideality Factor | Level | GCL-D3QN (R / T2M%) | CNC-Only (R / T2M%) | GCL-PPO (R / T2M%) | GCL T1M% | GCL TSN%
+  Tbl 35: EEE | Energy-Efficient Ethernet (IEEE 802.3az) | PPO | Proximal Policy Optimization

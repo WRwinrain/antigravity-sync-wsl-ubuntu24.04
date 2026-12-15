@@ -1,0 +1,32 @@
+The search for ""joint" "task offloading" "TSN" OR "Time-Sensitive Networking" "DRL" OR "DQN" OR "PPO" 2024 OR 2025 OR 2026 paper title authors" returned the following summary:
+Here are relevant academic paper titles and authors matching your criteria (focusing on joint task/flow offloading or resource scheduling intersecting Time-Sensitive Networking/TSN or Edge Computing with Deep Reinforcement Learning methods like DRL, DQN, or PPO for the 2024–2026 period):
+
+1. **Paper Title:** End-to-End Routing for Jointly Ultra-Service and Regular-Service Flows in TSN: An Evolutionary Transformer-Based DRL Approach[1]
+   * **Authors:** Mengjie Guo, Qiang Wu, Ran Wang, Rixin Wu[1]
+   * **Year:** 2026 (IEEE/ACM Transactions or related journals)
+
+2. **Paper Title:** Deadline-Aware Multi-Agent Reinforcement Learning for TSN-Based Vehicular Edge Networks[2]
+   * **Context/Topic:** Combines multi-agent deep reinforcement learning (DRL/PPO variants) with TSN-based vehicular edge computing for joint task offloading and scheduling under strict deadlines.
+   * **Year:** 2026
+
+3. **Paper Title:** Multi-Agent Deep Reinforcement Learning Based Dynamic Task Offloading in a Device-to-Device Mobile-Edge Computing Network to Minimize Average Task Delay with Deadline Constraints[3]
+   * **Authors:** (Published in collaborative MEC/D2D literature utilizing Multi-Agent Proximal Policy Optimization - MAPPO)[3]
+   * **Year:** 2024[4]
+
+4. **Paper Title:** Digital Twin-assisted Reinforcement Learning for Resource-aware Microservice Offloading in Edge Computing[5]
+   * **Authors:** Research leveraging DRL for online joint microservice offloading and bandwidth allocation[5].
+   * **Year:** 2024[5]
+
+5. **Paper Title:** Dependency-Aware Task Offloading Strategy via Heterogeneous Graph Neural Network and Deep Reinforcement Learning[6]
+   * **Authors:** Jinming Wu, Yuan Zou, Xudong Zhang, et al.[6]
+   * **Year:** 2025[6]
+
+Sources:
+[1] [openreview.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvWdsBFqD_Zj6F4I92HRwNhS7YCMOzV4YPlO0wqloZDIh-tHboip--0L9t5hsA7xB7KEWrLEQuCIDflz-3KyNGEuaesuWtpiSHiLubjCizYv-sYzwUOxQj9_NOrq49AAb0TN4=)
+[2] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKReXc36p6ZZL-Lr4X8-96JPizVOO9rUItE9xHo5c_2UtrYCu1XkMb-tFNC19oLTIZcl7BKYj_wlGNjz9IyKXYmlC2qsGynl0KhyzzNP2hOqvpyKryWExgsts6GRU=)
+[3] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKMJ8mxYnWH7pjZRJe_3Gr-IL7J5PcJv2rOFqWfr3rQuRVvo91Npu-g1AMMyWKEbT8j5V10qQ463_e0k3ijy0OeJceWM4Fnj2orgGgqRZpWxK95G8qLe89QtZ8_nAgcJb141wMw3kFJICH05MW5EuwJuNKH3eWyrfhCqWpYR8UIIaqXg==)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBwWTcUx9KrJIMazoX7BBqJmQMdzsRoZ27Hfdkrdim4ywtytZ2UmEChY7DRfqUGsgO_OR6ZWYkOhL_yL5iHyAid74dvWMbMTBA0_N9ipLNBqemvjvCSfBRQEVAv5VVL1DAPrgQ5NuE3JZcbUQ4QoKC5jEUp_SnOzi6bMRYD2eX84i-WYxzRJ3Jccw0X0-SK3yHfVvenSwG1yl0XxLnRSw7SMUftMgKy3_EXSu3ScZTx260D0usq7ido9I-dYmwFE8xdyuwTZhkOnQ21unB14qf5xkm3w-IqoaK2mPmskOefEvACIcHBRQYQQoA5sEo0xmooKXFgovMfBYdPL3FAEMKlHav_6jMswZO9D4r4sIBb2OXBYYvAEXADYO0)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAjkOYPhsAe_NWLZJNeWM9_ffT-LcJYtRDLKUhrI6wSKY3HRZ5pEXhWWjycq5wE_YKyIwHa1OUxbSHlTmomiFoYYNXwJBDPwTY2_-fvUfAsIp14FC6)
+[6] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh0fHdra1L7ZLOsHvluoLXjkQvFx7WY6c6U8jYls1zqCyrTdyTYxKANRvbHX8ma2SmDKiWkp5l2C8dnSHx9bDvUa7HV9GVzbVuYSR943xWy1qyqnQFEkfs4x9zsXu6zSvgLYDipFXNysozHUkHQ7_zApMHiGKwwIDKPYX3x7AqqXs=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

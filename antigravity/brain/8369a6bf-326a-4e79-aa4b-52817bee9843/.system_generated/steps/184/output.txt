@@ -1,0 +1,11 @@
+Command was terminated by signal or canceled.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-rds38yll because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[congested_edge | seed 42] w/o Coop Reward     : R=-19.95, T2M=48.36%, EQ=2.04
+[congested_edge | seed 42] w/o Global Context  : R=-17.38, T2M=44.76%, EQ=1.56
+[congested_edge | seed 42] w/o Shielded Mask   : R=-17.96, T2M=46.40%, EQ=1.82
+[congested_edge | seed 100] w/o Coop Reward     : R=-32.93, T2M=64.53%, EQ=4.71

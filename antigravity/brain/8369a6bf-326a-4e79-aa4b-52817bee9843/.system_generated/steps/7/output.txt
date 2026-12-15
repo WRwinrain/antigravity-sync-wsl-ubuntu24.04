@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+Extracted 188 paragraphs, 14 tables, 345 lines to /home/winrain/.gemini/antigravity/brain/8369a6bf-326a-4e79-aa4b-52817bee9843/scratch/manuscript_extracted.txt
+Total words approx: 11340
+envs/:
+합계 60
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 .
+drwxr-xr-x 16 winrain winrain  4096 12월 14 17:40 ..
+-rw-r--r--  1 winrain winrain   378 11월  2 12:52 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 14 16:23 __pycache__
+-rw-r--r--  1 winrain winrain  4467 12월 14 14:46 traffic.py
+-rw-r--r--  1 winrain winrain 23950 12월 14 16:23 tsn_edge_env.py
+-rw-r--r--  1 winrain winrain 11274 12월 14 14:33 tsn_switch.py
+
+result_scenarios/20261214_final_5seed_factored/:
+합계 1196
+drwxrwxrwx 2 winrain winrain   4096 12월 14 17:17 .
+drwxrwxrwx 9 winrain winrain   4096 12월 14 16:46 ..
+-rw-rw-rw- 1 winrain winrain 543787 12월 14 17:17 merged_full_report.json
+-rw-rw-rw- 1 winrain winrain  45474 12월 14 17:17 merged_per_seed.csv
+-rw-rw-rw- 1 winrain winrain   9568 12월 14 17:10 per_seed_congested_edge.csv
+-rw-rw-rw- 1 winrain winrain   9269 12월 14 17:16 per_seed_default.csv
+-rw-rw-rw- 1 winrain winrain   9489 12월 14 17:15 per_seed_heavy_vision.csv
+-rw-rw-rw- 1 winrain winrain   9440 12월 14 17:14 per_seed_large_scale.csv
+-rw-rw-rw- 1 winrain winrain   9420 12월 14 17:09 per_seed_strict_deadline.csv
+-rw-rw-rw- 1 winrain winrain 102902 12월 14 17:10 report_congested_edge.json
+-rw-rw-rw- 1 winrain winrain 133501 12월 14 17:16 report_default.json
+-rw-rw-rw- 1 winrain winrain 102914 12월 14 17:15 report_heavy_vision.json
+-rw-rw-rw- 1 winrain winrain 102676 12월 14 17:14 report_large_scale.json
+-rw-rw-rw- 1 winrain winrain   2632 12월 14 16:53 report_milp.json
+-rw-rw-rw- 1 winrain winrain 101995 12월 14 17:09 report_strict_deadline.json

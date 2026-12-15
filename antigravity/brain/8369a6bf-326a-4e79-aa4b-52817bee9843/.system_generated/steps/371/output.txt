@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+MDPI_3.1_text           : L_ind=1.81in, R_ind=0.00in
+MDPI_4.1_table_caption  : L_ind=1.81in, R_ind=0.00in
+MDPI_4.3_table_footer   : L_ind=1.81in, R_ind=0.00in
+MDPI_5.1_figure_caption : L_ind=1.81in, R_ind=0.00in

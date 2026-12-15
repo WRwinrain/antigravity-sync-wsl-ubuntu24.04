@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Linux sandbox 5.15.167.4-microsoft-standard-WSL2 #1 SMP Tue Nov 5 00:21:55 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+합계 3068
+drwxr-xr-x  5 winrain winrain    4096 12월  4 14:29 .
+drwxr-xr-x 17 winrain winrain    4096 12월 14 17:30 ..
+-rw-rw-rw-  1 winrain winrain 1524908 12월  3 16:25 ToF_Sensor_Depth_Calibration_Report_EN.docx
+-rw-rw-rw-  1 winrain winrain 1525498 12월  3 16:25 ToF_Sensor_Depth_Calibration_Report_KO.docx
+drwxrwxrwx  2 winrain winrain    4096 12월  3 11:35 __pycache__
+-rw-r--r--  1 winrain winrain   65161 12월  3 16:04 test_da3_sensor_distance.py
+drwxr-xr-x  4 winrain winrain    4096 12월  3 15:00 test_input
+drwxr-xr-x  3 winrain winrain    4096 12월  3 16:05 test_output
+ls: '/dev/i2c*'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+ls: '/opt/MVS/lib/aarch64/MvProducerU3V.cti'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다

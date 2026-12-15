@@ -1,0 +1,71 @@
+Command exited with code 1.
+
+Command output:
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/winrain/projects/mynetsim/paper_figures/generate_all_figures.py", line 64, in <module>
+    main()
+  File "/home/winrain/projects/mynetsim/paper_figures/generate_all_figures.py", line 59, in main
+    out_path = builders[key]()
+               ^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/paper_figures/generate_all_figures.py", line 49, in <lambda>
+    "fig1": lambda: generate_fig1_architecture(args.out, dpi=args.dpi),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/paper_figures/fig_architecture.py", line 632, in generate_fig1_architecture
+    return save_figure(fig, out_dir, "fig1_system_architecture_gcl", dpi=dpi)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/paper_figures/fig_style.py", line 115, in save_figure
+    fig.savefig(png_path, dpi=dpi)
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 3515, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/backend_bases.py", line 2257, in print_figure
+    self.figure.draw(renderer)
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 94, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 3282, in draw
+    mimage._draw_list_compositing_images(
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/axes/_base.py", line 3372, in draw
+    mimage._draw_list_compositing_images(
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 853, in draw
+    bbox, info, _ = self._get_layout(renderer)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 479, in _get_layout
+    w, h, d = _get_text_metrics_with_cache(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 59, in _get_text_metrics_with_cache
+    return get_text_metrics(text, fontprop.copy(), ismath, dpi)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/text.py", line 125, in _text_metrics
+    return local_renderer.get_text_width_height_descent(text, fontprop, ismath)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/backends/backend_agg.py", line 259, in get_text_width_height_descent
+    parse = self.mathtext_parser.parse(s, self.dpi, prop)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/mathtext.py", line 86, in parse
+    return self._parse_cached(s, dpi, prop, antialiased, load_glyph_flags)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/mathtext.py", line 100, in _parse_cached
+    box = self._parser.parse(s, fontset, fontsize, dpi)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py", line 2350, in parse
+    raise ValueError("\n" + err.explain(0)) from None
+ValueError: 
+f_{\mathrm{edge},m} = F_{\mathrm{edge}} \cdot (\omega_m / \sum\nolimits_k \omega_k)
+                                                              ^
+ParseFatalException: Unknown symbol: \nolimits, found '\'  (at char 62), (line:1, col:63)

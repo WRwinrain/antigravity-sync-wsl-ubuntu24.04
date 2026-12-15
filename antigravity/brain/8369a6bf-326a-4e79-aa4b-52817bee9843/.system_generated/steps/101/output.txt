@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+Paragraph styles: ['MDPI_1.1_article_type', 'MDPI_1.2_title', 'MDPI_1.3_authornames', 'MDPI_1.4_history', 'MDPI_1.6_affiliation', 'MDPI_1.7_abstract', 'MDPI_1.8_keywords', 'MDPI_1.9_line', 'MDPI_3.2_text_no_indent', 'MDPI_3.1_text', 'MDPI_3.3_text_space_after', 'MDPI_3.5_text_before_list', 'MDPI_3.6_text_after_list', 'MDPI_3.7_itemize', 'MDPI_3.8_bullet', 'MDPI_3.9_equation', 'MDPI_3.a_equation_number', 'MDPI_4.1_table_caption', 'MDPI_4.2_table_body', 'MDPI_4.3_table_footer', 'MDPI_5.1_figure_caption', 'MDPI_5.2_figure', 'MDPI_2.3_heading3', 'MDPI_2.1_heading1', 'MDPI_2.2_heading2', 'MDPI_8.1_references', 'MDPI_3.4_text_space_before', 'MDPI_8.2_theorem', 'MDPI_8.3_proof', 'MDPI_6.1_citation', 'MDPI_6.2_back_matter', 'MDPI_6.3_notes', 'MDPI_1.5_academic_editor', 'MDPI_4.1.1_one_table_caption', 'MDPI_5.1.1_one_figure_caption', 'MDPI_7.2_copyright', 'MDPI_7.1_footnotes']
+Total paragraphs in template: 101
+  [00 | MDPI_1.1_article_type] Type of the Paper (Article, Review, Communication, etc.)
+  [01 | MDPI_1.2_title] Title
+  [02 | MDPI_1.3_authornames] Firstname Lastname 1, Firstname Lastname 2 and Firstname Lastname 2,*
+  [03 | MDPI_1.6_affiliation] 1	Affiliation 1; e-mail@e-mail.com
+  [04 | MDPI_1.6_affiliation] 2	Affiliation 2; e-mail@e-mail.com
+  [05 | MDPI_1.6_affiliation] *	Correspondence: e-mail@e-mail.com; Tel.: (optional; include country code; if there are m
+  [06 | MDPI_1.7_abstract] Highlights
+  [07 | MDPI_1.7_abstract] This is an optional section, the goal of which is to increase the discoverability and read
+  [08 | MDPI_3.1_text] What are the main findings?
+  [09 | MDPI_3.8_bullet] First bullet.
+  [10 | MDPI_3.8_bullet] Second bullet.
+  [11 | MDPI_3.1_text] What are the implications of the main findings?
+  [12 | MDPI_3.8_bullet] First bullet.
+  [13 | MDPI_3.8_bullet] Second bullet.
+  [14 | MDPI_1.7_abstract] Abstract
+  [15 | MDPI_1.7_abstract] A single paragraph of about 200 words maximum. For research articles, abstracts should giv
+  [16 | MDPI_1.8_keywords] Keywords: keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific t
+  [18 | MDPI_2.1_heading1] 0. How to Use This Template
+  [19 | MDPI_3.1_text] The template details the sections that can be used in a manuscript. Note that each section
+  [20 | MDPI_3.1_text] Remove this paragraph and start section numbering with 1. For any questions, please contac
+  [21 | MDPI_2.1_heading1] 1. Introduction
+  [22 | MDPI_3.1_text] The introduction should briefly place the study in a broad context and highlight why it is
+  [23 | MDPI_2.1_heading1] 2. Materials and Methods
+  [24 | MDPI_3.1_text] The Materials and Methods should be described with sufficient detail to allow others to re
+  [25 | MDPI_3.1_text] Research manuscripts reporting large datasets that are deposited in a publicly available d
+  [26 | MDPI_3.1_text] Interventionary studies involving animals or humans, and other studies that require ethica
+  [27 | MDPI_3.1_text] In this section, where applicable, authors are required to disclose details of how generat
+  [28 | MDPI_2.1_heading1] 3. Results
+  [29 | MDPI_3.1_text] This section may be divided by subheadings. It should provide a concise and precise descri
+  [30 | MDPI_2.2_heading2] 3.1. Subsection
+  [31 | MDPI_2.3_heading3] 3.1.1. Subsubsection
+  [32 | MDPI_3.5_text_before_list] Bulleted lists look like this:
+  [33 | MDPI_3.8_bullet] First bullet;
+  [34 | MDPI_3.8_bullet] Second bullet;

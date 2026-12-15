@@ -1,0 +1,28 @@
+The search for ""2608.05346" OR "2610.09870" arXiv TSN MEC scheduling abstract method" returned the following summary:
+The arXiv papers matching your identifiers focus on **Time-Sensitive Networking (TSN)** and **Mobile Edge Computing (MEC) / Vehicular Edge Networks** utilizing **Multi-Agent Reinforcement Learning (MARL)** for traffic scheduling[1][2]. Below are the details and abstracts for both papers:
+
+---
+
+### 1. arXiv:2608.05346
+* **Title:** *Multi-Agent Reinforcement Learning for Online Traffic Scheduling in Time-Sensitive Application*[3]
+* **Authors:** Marcos Carvalho, Fatih Temiz, Shavbo Salehi, Melike Erol-Kantarci, Daniel F. Macedo[4]
+* **Abstract Method Summary:** 
+  The paper addresses the limitation of existing TSN scheduling solutions that rely on static optimization or centralized models unable to handle evolving co-located extended reality (XR) traffic flows in MEC environments[1]. It proposes a **Multi-Agent Reinforcement Learning (MARL)** framework where each TSN queue acts as an autonomous agent[1]. To capture inter-queue dependencies and jointly optimize service delivery across queues, the framework employs the **Heterogeneous-Agent Proximal Policy Optimization (HAPPO)** algorithm[1].
+
+---
+
+### 2. arXiv:2610.09870
+* **Title:** *Deadline-Aware Multi-Agent Reinforcement Learning for TSN-Based Vehicular Edge Networks*[2]
+* **Authors:** Bernardo A. C. Pereira, Marcos Carvalho, Fatih Temiz, Shavbo Salehi, Melike Erol-Kantarci, Andreas Gavrielides, Johann M. Márquez-Barja, Daniel F. Macedo[5]
+* **Abstract Method Summary:** 
+  This work targets deadline-critical mixed traffic management in highly dynamic vehicular edge computing (VEC) environments, where high vehicle mobility requires tightening latency budgets[6]. To overcome the slow adaptation times of traditional optimization models (like ILP or SMT) and limitations of single-agent RL, the authors propose a **deadline-aware MARL** framework[6]. Each TSN queue is managed by an autonomous agent that learns to jointly determine service order and time-slot durations to minimize deadline misses[6]. The approach utilizes **Multi-Agent Proximal Policy Optimization (MAPPO)** under a Centralized Training with Decentralized Execution (CTDE) paradigm[6].
+
+Sources:
+[1] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDl7VSdOR3vwMWZBsOXrV4C-6Q5b0XODkzfVRkLSM2qyV3MbhxbrUFQJqQwLdQ-IvBDmV2t3qlyh96jd3ZaBMb3-zDF9Ylj-MIo5KnLv-7kCMZezOGg==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw7bEt2lgk9_8eF3IRstnyLZWmwvPdKr3MK55RUisBr0qIki6t3daTOEIBhofX614IYx0pSR3f87K7_FYplasZf_hxZEezFDImaz1hS4alSCmg5TkRJA==)
+[3] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEab6l6hCZH04RtT94NEYNW1rZj03aeMywkvM8wEu0U-PsTEc4K7t0X0qjP87UKukRlD54ahLTdg4hE9wShi5dVxk6XoNGp5fyArKoNxKwy6hjKw8fa_g==)
+[4] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0pYsSEmYWDjWK_Uosu_ZU055kHLVdqt32BKdoZF7RTI1w90fr9BJVD2QErR08sW3DX5GDd3jOli6j7lRX42H1IKDaLW2JQ66ba8EQL1dSQUqNyavF7ng=)
+[5] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwCTJ1hO3Hg4QRmlrecfiUNCALTE5QwnP0Y2kPMJ2_AETBJJ_qQZajZlbm-DQWSLF4GY40Z52DFWggwXNDuRGuKrwMAIODCMB9N4_lsgRWKEQoJ3AbZmzuKQ==)
+[6] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC03_cGo5kV6L2F-ErVcLeE1Qycg-uuAwmRPS7d7-cVw3ClX1Xf9rhYS3xtVRWYV6vQQIOKRTkC7qWzsu1tsPUn0_hcQVEnniun3tt9vtRs71RsKF3_Q==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

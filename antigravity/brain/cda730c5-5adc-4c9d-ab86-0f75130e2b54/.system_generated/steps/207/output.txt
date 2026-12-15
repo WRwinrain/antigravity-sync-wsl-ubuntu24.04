@@ -1,0 +1,26 @@
+The search for "site:github.com/pimoroni/vl53l5cx-python "i2c_dev" OR "smbus" OR "skip_init" OR "VL53L5CX"" returned the following summary:
+Based on the documentation and repository structure for **pimoroni/vl53l5cx-python**, here is how `skip_init` and basic initialization work for the VL53L5CX Time-of-Flight sensor wrapper:
+
+### Using `skip_init`
+By default, when you construct the `vl53l5cx` class, the sensor automatically initializes itself[1]. This initialization process requires uploading over 80KB of firmware data to the sensor over I2C[1]. 
+
+If your sensor has already been initialized and has not lost power or been reset, you can bypass this time-consuming firmware upload by passing the `skip_init=True` argument[1]:
+
+```python
+import vl53l5cx
+
+# Initialize with skip_init for a faster startup if the sensor is already powered/configured
+tof = vl53l5cx.vl53l5cx(skip_init=True)
+```
+
+### Basic Setup & Defaults
+* **I2C Bus & Address:** By default, the library uses I2C bus 1 (`/dev/i2c-1`) and the default sensor address `0x29`[2].
+* **Driver Type:** This library uses a CTypes-based Python wrapper (`vl53l5cx_ctypes`) built around STMicroelectronics' Ultra Light Driver (ULD) C code for the VL53L5CX[3][4].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH9FhVhentdOd7sbHQqjrzrxfaY5TBGvGZyj3_Ano_f-pW8fodvD8kZEf7SPhZcyMXpo3K-1e3HB2rMY1XnQx-9Boznr9tJEBnjgkjmHGs35AQGDnpRcXlzBC4kkEAdzJYznYtQBEbLn8r2Ncpco_tTiNQR-NG)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMf40HmDrlxyzpnrOKgL4G_BmJWQ8rYK6ChowCcHu2unkDcjNxxf1JFKHdDdWVRCa2KdvmllzRUbPaCqIBpjRq6R65yIdlQsit4t9x4pQVjRSlxW2XzwG2jXdegIumKp2Eyl2_D-KO1A6SRhS1x5EOuZ92SANYzw==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9EPjuyNF2BZDYNOjfAziDNedffZRf2xCmOir23Dhf4nIBnL_moP4-2q7Nojq58HsBOhRqFd4t3esnphwvrRfzPsANT9p5DncN9cKxGAyDANVhfO26Ar3cH5yHwR38Cg4=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh_P2ikL0OjPrg0v8wEis7ZwGhnRwiA_-Q7VecqUHPv8Mt0pMQuQJ5kYU-JB4roT5e1e3Fr0144l37pN1ZhQpEG10uoFqVPeEo-Zafyh14_zo4Ybb4pG3K_qTUrIQQ4mZ5)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

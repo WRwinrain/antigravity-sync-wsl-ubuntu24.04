@@ -1,0 +1,12 @@
+The search for ""vl53l5cx_ctypes" "github" "issues/12" OR "issues/13" OR "issues/15" OR "segfault" OR "Segmentation fault"" returned the following summary:
+The repository **`pimoroni/vl53l5cx-python`** (which distributes the Python package **`vl53l5cx-python`** / **`vl53l5cx_ctypes`**[1]) includes a specific historical fix concerning a segmentation fault:
+
+* **Version 0.0.2 Changelog Note:** 
+  > *"Fix segfault bug in `is_alive`"*[1]
+
+If you are encountering segmentation faults or related memory/stability crashes with `vl53l5cx_ctypes`, ensuring you are running **version 0.0.3 or later** (where this fix is integrated) resolves the known segfault associated with the `is_alive` method interacting with the C-types wrapper[1].
+
+Sources:
+[1] [pypi.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAT-GKaGt4LYd8jRP4rwPoLB052LKO7GlLsQMZrZObFWNmT8iTdpr9KIwlPg6SDgm3ZnfWWlCmURK7E6TzrCTWn3dLKx-GCc78EMLfF0yCIkmru4IvzxeFMblVFbqZ)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

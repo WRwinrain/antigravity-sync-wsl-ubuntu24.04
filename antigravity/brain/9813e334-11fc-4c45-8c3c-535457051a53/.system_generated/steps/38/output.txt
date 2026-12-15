@@ -1,0 +1,27 @@
+The search for ""joint" "TSN" "computing" "scheduling" "reinforcement learning" OR "DRL" "IEEE" paper title authors year" returned the following summary:
+Here are notable IEEE papers matching your criteria focusing on joint routing/computing and scheduling in Time-Sensitive Networks (TSN) using deep reinforcement learning (DRL) / reinforcement learning (RL):
+
+1. **Paper Title:** *DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking*[1]
+   * **Authors:** Xiaowu He, Xiang-Wen Zhuge, Fan Dang, Wang Xu, and Zheng Yang[2]
+   * **Year:** 2023 *(Published in IEEE INFOCOM 2023 - IEEE Conference on Computer Communications)*[1]
+
+2. **Paper Title:** *Dijkstra-Guided Deep Reinforcement Learning for Joint Optimization of Routing and Scheduling in Time-Sensitive Networking*[3]
+   * **Authors:** Yi-Qin Lu, Lizhuo Lin, Wei-Qiang Pan, and Jian-Cheng Qin[3]
+   * **Year:** 2026 *(Published in the International Seminar on Artificial Intelligence, Networking and Information Technology / IEEE Xplore)*[3]
+
+3. **Paper Title:** *Reliable Routing and Scheduling in Time Sensitive Networks Based on Reinforcement Learning*[4]
+   * **Authors:** Hao Cheng, Lei Yang, Qingfeng Zhang, and Weiping Zhu[4]
+   * **Year:** 2025 *(Published in IEEE Transactions on Network Science and Engineering)*[4]
+
+4. **Paper Title:** *An Ensemble Deep Reinforcement Learning-Based Asynchronous Scheduling Mechanism for 5G-TSN*[5]
+   * **Authors:** Junjian Zhang, Sifan Long, Qing Zhang, Lin-Feng Luo, Ming Zhao, Feng-Xiao Tang, and Nei Kato[5]
+   * **Year:** 2026 *(Published in IEEE Open Journal of the Communications Society)*[5]
+
+Sources:
+[1] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUg8-_gibZHbhNJkJdmO0i33Z6va97aPksBg_MxUxG2IR3_X8xORXmGk6x_eW01_Il2Z1TH5X_laKr0mI4KzKURmG8mLtj3QE_-ws2dOK4PhqHjQjaZUXQxxVn5l09eJkm-JERdj4br5gaSXYf6rcSAJA=)
+[2] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXpYL0OldKq2y4uQ3-nMt6v0g_bliKdOx1xWrsvNjAzJbyL__gh1Gqhi49mQriNYx356iR2XRnPQgJF-WXvA4Z_ikKrGwAecVCxQcEZk2Y8jMzCRH5lMD9S2ssflAfgWa-v6fQDPzPIpRBZC9rk8ROEUA2BJ_PZKPKekyvDmal6iAmexA=)
+[3] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsp-Gw5idztc9ALCyiKJS1iXIMU725u0D8PBSX2_r4-INVw_5FftcewtZisMT1-t_D3T2PfgcHz8VlMOanj-l5OTGISWS_QV51KEp4rXL1pnl-TiwZEdkNBg1FSZ4Dpko18WSkekPwFDLmgUDspB3utCG2y6Kn2Gn_b5HIqnRLG37X8fDP5VqkmRdZPjE03_RjxvP0Re1cy84Sy8hGI-IDORRRV5qZCLL1F1WhM835it09ZiYOMtDfTyJtPS1TsA==)
+[4] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq6gV306vxsU4pF_JGnNDe33Q5sJsBRlDeGKCu7_dVzXnX8BdcomrBBTL65PDjAcbciJT9Xg7uzsfw1xddLouxfgS1UWgwyPRsao5XDqrntToLZfm33jf5MVem20XTbztN1qa08VwzxhLlrHvrTZ46c7fWEiRmzHw0Xmf5Uqn5AarnDD8SLPZJOMPKdO8jYXb9LPgs2JgnSU3d_8GRiXzzIgVCbopnaPhlh-KS_PjcRKC26khpV35DuazTUW-SDnwU)
+[5] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEse3f1L0Gb6Za7I6J7zUZYvJWwsSqvv4Xb_gwXbNItAcVHO5YOYeT0Kxe4PxAmZAFd22IN_trdWgFyIUxFj2-A1T1tMYmyFV-niDJE4rT4AHneyWsxfGBBYh_RzrboSTe-WxCwZWu445i1W5ixwmrcPcrtoMUkq-cxHEiU2oIIFSMK7qtmlmy5ZhzYCbpbwA_V3O30P0y_gbHSFzBLiJwJcihMSexL402t9yq7hqigO4_Q7eTf77Wsz1Cy3qCsOOGUfg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

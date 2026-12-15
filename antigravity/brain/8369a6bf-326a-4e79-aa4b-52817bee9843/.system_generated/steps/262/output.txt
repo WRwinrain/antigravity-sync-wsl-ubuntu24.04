@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_EN_Submission.docx | Paragraphs=193 | Tables=15 | InlineShapes=7 | Abstract=189 words | Refs=44/44 (STRICT SEQUENTIAL VERIFIED!)
+MDPI_8.1_references XML: <w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16sdtdh="http://schemas.m
+Template ref p[85] numPr: <CT_NumPr '<w:numPr>' at 0x7fefbb378dc0> | text: References must be numbered in order of appearance in the te

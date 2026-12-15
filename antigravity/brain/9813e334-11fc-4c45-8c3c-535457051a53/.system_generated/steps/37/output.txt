@@ -1,0 +1,31 @@
+The search for ""GCL" "deep reinforcement learning" "action mask" OR "shield" OR "hierarchical" "TSN" paper title authors year" returned the following summary:
+Based on your query combining **GCL** (Gate Control List / Time-Sensitive Networking), **deep reinforcement learning**, and feasibility constraints like **action masking**, **shielding**, or **hierarchical** structures, here are the relevant papers matching these concepts:
+
+### 1. Action-Masked / Q-Learning Approach for GCL Scheduling
+* **Paper Title:** Q-Learning Approach for Gate Control List Scheduling in Time Sensitive Networks[1]
+* **Authors:** M. Sarkiss et al. (Presented at IEEE/IFIP NOMS)[2]
+* **Year:** 2026[1]
+* **Key Concept:** Models GCL scheduling as an MDP enforced via **action masking** to guarantee valid queue explorations and constraints (such as non-preemption and buffer capacity) during reinforcement learning[3].
+
+### 2. Deep Deterministic Policy Gradient (DDPG) with GCL States in 5G-TSN
+* **Paper Title:** Deep Reinforcement Learning-Based Joint Scheduling of 5G and TSN in Industrial Networks[4]
+* **Authors:** Yuan Zhu, Lingling Shi, et al.[5]
+* **Year:** 2023[4]
+* **Key Concept:** Proposes a joint scheduling mechanism incorporating **Gate Control List (GCL)** states in the TSN domain using DDPG to guarantee deterministic transmission[4].
+
+### 3. Hierarchical DRL & Safety/Risk-Adaptive Shielding Frameworks for TSN / Networks
+* **Paper Title:** ZTSafe: Safety-Certified Risk-Adaptive Scheduling for Zero-Trust Time-Sensitive Industrial Networks[6]
+* **Authors:** R. Debnath, D. B. Mateu, L. Zhao, S. S. Craciunas, P. Pop, and S. Steinhorst[7]
+* **Year:** 2026[6]
+* **Key Concept:** Features an untrusted **hierarchical** optimizer proposing **GCL** schedules paired with a trusted runtime **safety shield** (checker) to enforce strict determinism and constraints.
+
+Sources:
+[1] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMrff4RuSF8-ANxTJxhusWrjaeBSkVg3dQ2AVm33guHpH5k2V5XzQZ-lhFZh0lzjFi2GTjpqVoMGtt82o7KK5BB4p7eM6xx75JSD06uGuGgbl0ldDozfHGTFyJcVLhcA2_)
+[2] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAdGa9kH4qSkF092uAXorvaSMQd_dBINLOaXlwGOPiI8uAOkVNVCSHL5JDnFXnhkqibCvJum9qJdjrLHd_WlsA0qFOodiMMQfqyx4a1hbOU5FazwYoKirlhx2mRVLmR20n)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQUZdkhX3msaBPAQK76st58Lbgyh7d7I9ZBM8E0QlfGvNHlgco8Vgm4UdjKCxz5BdTY1pJT-ddqE9XaK2vuj28fWGR-XKrXVTiFCpxjrPDkPgIIrLd7NcICchinEKHCg==)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGPteYHXvNXlNae9V1t5m3EVVw6XtPerwnFc71Y0plgmjo6p5YT04e52EkkMLL_OIumP1niRzll1rTYS95R0u2Rph_SxnOM3NdGTQyI6K30cK-hYVNjWUZJF14MPhx6A==)
+[5] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1G3nh-lTa4TivcXhWL1U-MMeq30_lB4_JlM-Zi2swTHGbGZpu-UJlQR8YJAqFYAIGdiwT9W7rA2eDEbKdp1QpkRsf8VRhvSQWdZ8kUkHtie21v_eFFgPc0KtK3HyNTmdXt8VVH_ICcAPGXNwGwt0u2XzeTImQZ7mZBsA4C6nL5XANR5nf68gzdkU6UlaUZyEc9ocMDfwYIY6805ZyGhW7QGNxiKtn7dNqKnLaRsHR1eF9X3NjG6AvIcqCrcpK8bR1)
+[6] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKB5sexBYCsNdEJ91B3ZPMmTmJE5oFaQBRPSDaJ81a29wIF1nh1Uj75xuN8d1B8R3jEN17jsSWsjcoX2CfbxQ_SV0PLhmpIqMy4oZNUGBn6u6JLYyEqZz1OPyOnXM=)
+[7] [uni-salzburg.at](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdEyleRWEE9kP_zDYHoClO59uFeHUyG2yQM7r8zkt414LEodvXGfzW5y20yAS2LwokZG6sM9n8iuCPQX9XJJWd7eq_8letse7bkVEbAYrKhXf55DV-NKdbz7NiSu0bTiVtA_e6u6GAHg6TMDG5DwckN0fkxLsyYMbQVOvO0O0zg_hpdOzK)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

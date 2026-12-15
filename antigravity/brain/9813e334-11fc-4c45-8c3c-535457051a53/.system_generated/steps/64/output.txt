@@ -1,0 +1,25 @@
+The search for ""Cross-Period Joint Scheduling of Task and Network in IEEE 802.1Qbv Time-Sensitive Networks" abstract method" returned the following summary:
+The paper **"Cross-Period Joint Scheduling of Task and Network in IEEE 802.1Qbv Time-Sensitive Networks"** (authored by Pengyu Wang, Hailong Zhu, Huayu Zhang, and Tao Huang, published at ICCT)[1] addresses the co-design and synthesis problem of application-level schedules in distributed time-triggered systems[2]. 
+
+### **Core Motivation & Problem**
+In modern cyber-physical systems (such as industrial automation and automotive electronics), periodic application tasks are executed across distributed processing units (end stations) and communicate via switched Ethernet networks governed by IEEE 802.1Qbv Time-Sensitive Networking (TSN) standards[2][3][4]. 
+* **The Limitation:** Most prior studies optimize either the task scheduling on end stations or the network-level routing and Gate Control List (GCL) scheduling in isolation, or they assume simplified task models[2]. 
+* **The Challenge:** Real-world systems feature tasks and communication flows with **diverse and non-harmonized periods (cross-period characteristics)**. Coordinating tasks execution dependencies, end-to-end data propagation, and strict time-triggered network constraints across varying periods creates a massive combinatorial complexity barrier for schedule synthesis.
+
+### **Methodology Approach**
+To solve this joint optimization problem, the paper typically adopts a rigorous formal optimization framework (such as **Integer Linear Programming (ILP)** or **Satisfiability Modulo Theories (SMT)**) to capture end-to-end timing constraints across both compute nodes and network switches:
+
+1. **Integrated System Modeling:** 
+   * Formulates a unified model encompassing end-station task execution (release times, execution times, deadlines) and network-level packet transmission (routing paths, switch queuing, link propagation, and IEEE 802.1Qbv Time-Aware Shaper (TAS) gate operations).
+2. **Cross-Period Relationship Constraints:** 
+   * Establishes mathematical constraints that handle tasks and frames operating on different harmonic or non-harmonic periods. This ensures that data produced by a task in one period is correctly aligned with network transmission windows and safely consumed by subsequent tasks without violating data-dependency or buffer limits.
+3. **Schedule Synthesis Strategy:** 
+   * Translates the cross-layer, cross-period dependencies into a constraint-solving problem to co-synthesize static schedules (CPU allocation and network GCLs) that guarantee deterministic execution, bounded latency, and zero jitter for safety-critical traffic.
+
+Sources:
+[1] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH95uZLhoDCCgkc60Uc2gx5W-vbEZDvEgcGig4msGQVAg6yuYBxR8zrM2-yg9DwUsBCQjejXMLpYUCml2hLYdvZgs_oTpz50KJ8oPepRijsUJA=)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH04moSgTmSRD6Df68IRxsAi6q4XmYWFIfjfyY_pJ04Zvjg-3tz8XL-P6Y6-XIil5oRgbnKQfj1m3IA78sRRV-P34wHiC_jfNd8LKcfFTD7RqK8uhVjxPCu0l-xhbc8NoGKNYdCumK3ksgFQTOiOc1bRyNgbE5hCTELz8T1CECbvhdNvRrH7PiDdmTUpYoqXhBQ_xO_Y49Ypv6Dm-oH9-6LwO0KpodHQh0FiedcCriWfNp0TftLzeB-RVhsq69X0_n-5g==)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH04moSgTmSRD6Df68IRxsAi6q4XmYWFIfjfyY_pJ04Zvjg-3tz8XL-P6Y6-XIil5oRgbnKQfj1m3IA78sRRV-P34wHiC_jfNd8LKcfFTD7RqK8uhVjxPCu0l-xhbc8NoGKNYdCumK3ksgFQTOiOc1bRyNgbE5hCTELz8T1CECbvhdNvRrH7PiDdmTUpYoqXhBQ_xO_Y49Ypv6Dm-oH9-6LwO0KpodHQh0FiedcCriWfNp0TftLzeB-RVhsq69X0_n-5g==)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY73y-cvXsxhazHR3Y_V9Z3DkEUo01hMlF3rMRryou5XaXDU5eXiHvfyykSxoP84opS0XxtJtSbyBu2auRQjd2jqUDRaMZar5WR8KSgBNP_rjSE0ovbal482fTCY39X4qyKAdmQPBfMFwFHqjk8EhorR62byVXZo7aOlXa9IPzUgQ9hQzKVic4DFdGESAZau0UgI_LyZ3U4xAheh1E3Rmn3J2Vss2bemBjXjZs0FTF3rJhZb0=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

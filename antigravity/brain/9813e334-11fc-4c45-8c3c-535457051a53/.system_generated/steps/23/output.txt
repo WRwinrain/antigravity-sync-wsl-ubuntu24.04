@@ -1,0 +1,11 @@
+The search for "list IEEE papers combining Time-Sensitive Networking 802.1Qbv with Energy-Efficient Ethernet 802.3az or DVFS energy optimization titles authors year" returned the following summary:
+No specific IEEE Xplore papers were found directly combining **IEEE 802.1Qbv (Time-Aware Shaper / TSN)** with **IEEE 802.3az (Energy-Efficient Ethernet)** or **DVFS (Dynamic Voltage and Frequency Scaling)** under a single unified title. 
+
+While IEEE 802.1Qbv focuses strictly on deterministic, low-latency traffic scheduling through cyclic time windows, and 802.3az/DVFS focus on power reduction (via low-power idle states or scaling frequencies), combining them presents a fundamental design tension: putting physical links to sleep (802.3az) or scaling down processing speeds (DVFS) often conflicts with the strict deterministic delivery windows and tight bounded latencies mandated by 802.1Qbv schedulers. 
+
+To search for adjacent or intersecting research on IEEE Xplore, try broadening your query terms, such as:
+* `"Time-Sensitive Networking" AND "energy efficiency"`
+* `"802.1Qbv" AND "power consumption"`
+* `"TAS" AND "Energy-Efficient Ethernet"`
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

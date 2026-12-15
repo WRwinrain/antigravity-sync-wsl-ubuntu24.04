@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/data_collector/static/js/main.js (+6/-0 lines).

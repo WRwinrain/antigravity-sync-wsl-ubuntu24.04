@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+test/data_collection/logs/test_1d_tof_20261215_151727.log
+test/data_collection/logs/test_8x8_tof_20261215_151716.log
+test/data_collection/logs/test_8x8_tof_20261215_151746.log
+test/data_collection/logs/test_camera_20261215_151838.log
+test/data_collection/requirements_rpi.txt
