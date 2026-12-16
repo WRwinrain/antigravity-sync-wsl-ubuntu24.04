@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+2026-12-16 17:17:02,884 [INFO] dataset_manager: MDV Dataset Manager v4.1.1 시작 (collector_enabled=True, mode=mock, entry=dataset_manager, mock=True, vendored_mdv=False)
+2026-12-16 17:16:32,295 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 17:16:32,304 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 17:16:32,304 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 17:16:32,305 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+  OK: camera_only / selected_slots / all_slots & sensor_filled_slot_ids verified
+  OK: capture-sensors-for-image on empty image (1.04s, 2 slots averaged)
+  OK: early 409 (0.005s) & bulk overwrite (1.04s) verified
+
+ALL_V411_E2E_PASSED!
+2026-12-16 17:16:35,129 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...

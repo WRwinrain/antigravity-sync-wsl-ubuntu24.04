@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+V411_STATIC_AUDIT_PASS: ko=en=688, html_i18n=355, 0 missing DOM/handlers/toasts, JS balanced

@@ -1,0 +1,60 @@
+Command exited with code 0.
+
+Command output:
+151-          has_json = os.path.exists(img_json_path)
+152-          gt_count = 0
+153-          valid_gt_count = 0
+154-          is_undistorted = False
+155-          has_k = False
+156-          has_exif_k = False
+157-          has_sensor_data = False
+158-          has_sensor_params = False
+159:          sensor_data_slots_count = 0
+160-          sensor_total_slots_count = len(sc_sensors_map)
+161-          shooting_angle = None
+162-
+163-          if has_json:
+164-            try:
+165-              with open(img_json_path, "r", encoding="utf-8") as jf:
+166-                im_meta = json.load(jf)
+167-                meas = im_meta.get("measurements", [])
+--
+197-                sensor_total_slots_count = len(all_slot_ids)
+198-                for sid, s_ent in im_sensors.items():
+199-                  if sid in excluded_slots:
+200-                    continue
+201-                  if s_ent.get("intrinsics"):
+202-                    has_sensor_params = True
+203-                  sd = s_ent.get("sensor_data")
+204-                  if sd:
+205:                    sensor_data_slots_count += 1
+206-                    vr = (sd.get("summary") or {}).get("valid_ratio_pct")
+207-                    if vr is not None:
+208-                      sensor_valid_ratios.append(float(vr))
+209:                has_sensor_data = sensor_data_slots_count > 0
+210-                sa = im_meta.get("shooting_angle")
+211-                if isinstance(sa, dict) and (
+212-                    sa.get("pitch_deg") is not None
+213-                    or sa.get("yaw_deg") is not None
+214-                    or sa.get("roll_deg") is not None
+215-                ):
+216-                  shooting_angle = sa
+217-            except Exception:
+--
+226-              ),
+227-              "gt_count": gt_count,
+228-              "valid_gt_count": valid_gt_count,
+229-              "is_undistorted": is_undistorted,
+230-              "has_k": has_k,
+231-              "has_exif_k": has_exif_k,
+232-              "has_sensor_data": has_sensor_data,
+233-              "has_sensor_params": has_sensor_params,
+234:              "sensor_data_slots_count": sensor_data_slots_count,
+235-              "sensor_total_slots_count": sensor_total_slots_count,
+236-              "shooting_angle": shooting_angle,
+237-          })
+238-
+239-      sensor_summary = None
+240-      if has_sensor_calib:
+241-        sensor_summary = {
+242-            "sensor_name": sensor_display_name or sensor_id,

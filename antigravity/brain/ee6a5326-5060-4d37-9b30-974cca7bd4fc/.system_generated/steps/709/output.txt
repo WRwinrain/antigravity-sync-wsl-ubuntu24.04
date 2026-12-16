@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/collector_core.js:70:    ['dcViewerStreamImg', 'calibCapStreamImg', 'dsCapStreamImg'].forEach(bindFocusZoomInteractions);
+dataset_manager/static/js/collector_core.js:644:    ['dcViewerStreamImg', 'calibCapStreamImg', 'dsCapStreamImg', 'sensorLiveCameraPreviewImg'].forEach(stopStreamElement);
+dataset_manager/static/js/collector_core.js:1096:    ['dcViewerStreamImg', 'calibCapStreamImg', 'dsCapStreamImg'].forEach(id => {
+dataset_manager/static/js/collector_dataset.js:483:    startStreamElement('dsCapStreamImg');
+dataset_manager/static/js/collector_dataset.js:491:    stopStreamElement('dsCapStreamImg');
+dataset_manager/static/js/collector_dataset.js:608:    const pip = document.getElementById('dsCapTargetPip');
+dataset_manager/static/js/collector_dataset.js:609:    const pipTitle = document.getElementById('dsCapTargetPipTitle');
+dataset_manager/static/js/collector_dataset.js:610:    const pipBody = document.getElementById('dsCapTargetPipBody');
+dataset_manager/static/js/collector_dataset.js:611:    const pipImg = document.getElementById('dsCapTargetPipImg');
+dataset_manager/static/js/collector_dataset.js:612:    const pipMeta = document.getElementById('dsCapTargetPipMeta');
+dataset_manager/static/js/collector_dataset.js:664:    const pipBody = document.getElementById('dsCapTargetPipBody');
+dataset_manager/static/js/collector_dataset.js:791:    await runWithCaptureFeedback('btnDsCapSyncAll', 'dsCapViewportBox', async () => {
+dataset_manager/static/js/collector_dataset.js:836:    await runWithCaptureFeedback(btnId, 'dsCapViewportBox', async () => {
+dataset_manager/static/js/collector_dataset.js:945:    await runWithCaptureFeedback(triggerBtn, 'dsCapViewportBox', async () => {
+dataset_manager/static/index.html:521:                    <div id="dsCapViewportBox" class="flex-1 bg-black relative flex items-center justify-center overflow-hidden p-2 border-2 border-transparent transition-colors">
+dataset_manager/static/index.html:522:                        <img id="dsCapStreamImg" alt="Dataset Collection Live Stream" draggable="false"
+dataset_manager/static/index.html:525:                        <div id="dsCapTargetPip" class="hidden absolute top-3 right-3 z-10 w-56 bg-gray-950/92 border border-teal-500/80 rounded-lg shadow-2xl overflow-hidden backdrop-blur-sm">
+dataset_manager/static/index.html:527:                                <span class="font-bold text-teal-200 truncate" id="dsCapTargetPipTitle">🖼️ -</span>
+dataset_manager/static/index.html:533:                            <div id="dsCapTargetPipBody" class="p-1.5 space-y-1">
+dataset_manager/static/index.html:534:                                <img id="dsCapTargetPipImg" onclick="openSelectedTargetImageZoomModal()" alt="Selected Target Image PiP"
+dataset_manager/static/index.html:536:                                <div id="dsCapTargetPipMeta" class="text-[9px] font-mono text-gray-300 flex items-center justify-between px-0.5"></div>
