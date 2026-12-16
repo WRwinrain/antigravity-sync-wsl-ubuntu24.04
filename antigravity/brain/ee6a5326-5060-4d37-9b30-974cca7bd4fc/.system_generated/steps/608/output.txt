@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/services/hardware_context.py:501:        else os.environ.get("MDV_COLLECTOR_MOCK", "").strip().lower() in ("1", "true", "yes")
+dataset_manager/app.py:172:        os.environ["MDV_COLLECTOR_MOCK"] = "1"

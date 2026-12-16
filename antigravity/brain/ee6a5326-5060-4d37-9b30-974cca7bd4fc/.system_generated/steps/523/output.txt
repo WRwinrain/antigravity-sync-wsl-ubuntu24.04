@@ -1,0 +1,1 @@
+Applied 4 edits (4 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/app.py (+37/-9 lines).

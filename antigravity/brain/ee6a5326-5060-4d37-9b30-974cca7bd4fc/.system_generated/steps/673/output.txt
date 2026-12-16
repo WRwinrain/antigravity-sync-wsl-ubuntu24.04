@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+217-        sc_cfg = json.load(f)
+218-
+219-    if not sc_cfg.get("use_sensor_calibration", False):
+220:        raise HTTPException(status_code=400, detail="센서 캘리브레이션이 비활성화된 시나리오입니다.")
+221-
+222-    specs = hw.sensor_hub.get_worker_specs([payload.bus_key])
+223-    hw_spec = specs.get(payload.bus_key)
+--
+593-    with open(sc_json, "r", encoding="utf-8") as f:
+594-        sc_cfg = json.load(f)
+595-    if not sc_cfg.get("use_sensor_calibration", False):
+596:        raise HTTPException(status_code=400, detail="센서 캘리브레이션이 비활성화된 시나리오입니다.")
+597-
+598-    sc_sensors, active_slot_id = load_and_normalize_scenario_sensors(sc_cfg)
+599-    with open(meta_path, "r", encoding="utf-8") as f:

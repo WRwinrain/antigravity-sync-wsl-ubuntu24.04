@@ -1,0 +1,1 @@
+Applied 6 edits (6 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js (+16/-0 lines).

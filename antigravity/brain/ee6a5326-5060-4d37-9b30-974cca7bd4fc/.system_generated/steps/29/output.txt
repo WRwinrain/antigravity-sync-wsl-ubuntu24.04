@@ -1,0 +1,527 @@
+Command exited with code 1.
+
+Command output:
+--- dataset_manager/static/index.html	2026-12-03 18:48:14.836811545 +0900
++++ data_collector/static/index.html	2026-12-15 17:19:58.280379251 +0900
+@@ -3,7 +3,7 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>MDV Dataset & Calibration Manager</title>
++    <title>MDV Data Collector & Dataset Manager</title>
+     <!-- Tailwind CSS (CDN) -->
+     <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="/static/css/style.css?v=3.9">
+@@ -22,8 +22,25 @@
+     <!-- 상단 글로벌 네비게이션 바 -->
+     <header class="h-14 bg-gray-800 border-b border-gray-700 flex items-center justify-between px-4 z-10 shrink-0">
+         <div class="flex items-center space-x-3">
+-            <span class="text-xl font-bold tracking-wider text-blue-400">MDV Dataset Manager</span>
+-            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono">v3.5</span>
++            <span class="text-lg font-bold tracking-wider text-blue-400">MDV Data Collector</span>
++            <span class="text-[11px] text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono">v4.0</span>
++            <!-- 최상단 모드 전환: 데이터셋 관리 <-> 실시간 수집 & 정합 -->
++            <div class="flex items-center bg-gray-950 p-0.5 rounded-lg border border-gray-700 ml-1">
++                <button type="button" id="btnAppModeDataset" onclick="switchAppMode('dataset')"
++                        class="px-2.5 py-1 rounded-md text-xs font-bold bg-blue-600 text-white shadow transition">
++                    📂 데이터셋 관리
++                </button>
++                <button type="button" id="btnAppModeCollector" onclick="switchAppMode('collector')"
++                        class="px-2.5 py-1 rounded-md text-xs font-medium text-gray-300 hover:text-white hover:bg-gray-800 transition">
++                    🎥 실시간 수집 & 정합
++                </button>
++            </div>
++            <!-- 실시간 하드웨어 요약 배지 -->
++            <div class="hidden xl:flex items-center space-x-1.5 text-[11px] font-mono">
++                <span id="hdrCamStatusPill" class="px-2 py-0.5 rounded bg-gray-900 border border-gray-700 text-gray-400">📷 Cam: OFF</span>
++                <span id="hdrSensorStatusPill" class="px-2 py-0.5 rounded bg-gray-900 border border-gray-700 text-gray-400">📡 ToF: 0</span>
++                <span id="hdrRecPill" class="hidden px-2 py-0.5 rounded bg-rose-950 border border-rose-500 text-rose-300 font-bold animate-pulse">● REC 00:00</span>
++            </div>
+             <span id="unsavedBadge" class="hidden text-xs text-amber-300 bg-amber-950/90 border border-amber-600 px-2 py-0.5 rounded font-semibold animate-pulse" data-i18n="unsaved_badge">
+                 ● 미저장 변경
+             </span>
+@@ -265,6 +282,76 @@
+                     </div>
+                 </div>
+ 
++                <!-- 실시간 수집 & 카메라-센서 정합 중앙 워크스페이스 -->
++                <div id="collectorWorkspaceOverlay" class="absolute inset-0 bg-gray-950 hidden z-25 flex flex-col">
++                    <!-- 상단 실시간 제어 바 -->
++                    <div class="bg-gray-900 border-b border-gray-700 px-3 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0 text-xs">
++                        <div class="flex items-center space-x-2">
++                            <div class="flex bg-gray-950 p-0.5 rounded border border-gray-700">
++                                <button type="button" id="btnColPurposeDataset" onclick="setCollectorPurpose('dataset')"
++                                        class="px-2.5 py-1 rounded text-[11px] font-bold bg-emerald-600 text-white transition">
++                                    📸 데이터셋 수집
++                                </button>
++                                <button type="button" id="btnColPurposeCalib" onclick="setCollectorPurpose('calibration')"
++                                        class="px-2.5 py-1 rounded text-[11px] font-medium text-gray-300 hover:bg-gray-800 transition">
++                                    📐 캘리브레이션 촬영
++                                </button>
++                            </div>
++                            <label class="flex items-center space-x-1 cursor-pointer bg-gray-800 px-2 py-1 rounded border border-gray-700">
++                                <input type="checkbox" id="chkLiveOverlay" checked onchange="syncLiveOverlayConfig()" class="w-3.5 h-3.5 accent-teal-500">
++                                <span class="text-[11px] text-teal-200 font-semibold">🎯 정합 오버레이</span>
++                            </label>
++                            <label class="flex items-center space-x-1 cursor-pointer bg-gray-800 px-2 py-1 rounded border border-gray-700">
++                                <input type="checkbox" id="chkLiveUndistort" onchange="syncLiveOverlayConfig()" class="w-3.5 h-3.5 accent-indigo-500">
++                                <span class="text-[11px] text-indigo-200">왜곡 보정</span>
++                            </label>
++                            <select id="selLiveSlotFilter" onchange="syncLiveOverlayConfig()"
++                                    class="bg-gray-800 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                <option value="__all__">전체 센서 동시 표시</option>
++                            </select>
++                        </div>
++                        <div class="flex items-center space-x-2">
++                            <span id="colActiveScenarioBadge" class="text-[11px] font-mono text-amber-300 bg-amber-950/70 border border-amber-700/70 px-2 py-1 rounded">
++                                대상: (시나리오 선택)
++                            </span>
++                            <button type="button" id="btnLiveCaptureMain" onclick="triggerLiveCapture()"
++                                    class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs px-3.5 py-1.5 rounded-md font-bold shadow transition">
++                                📸 촬영 (Space)
++                            </button>
++                            <button type="button" id="btnLiveRecordToggle" onclick="toggleCameraRecording()"
++                                    class="bg-rose-700 hover:bg-rose-600 text-white text-xs px-3 py-1.5 rounded-md font-semibold shadow transition">
++                                ⏺ 녹화
++                            </button>
++                        </div>
++                    </div>
++
++                    <!-- 실시간 정합 상태 알림 스트립 -->
++                    <div id="liveOverlayInfoStrip" class="bg-gray-900/80 border-b border-gray-800 px-3 py-1 flex items-center justify-between text-[11px] text-gray-300 shrink-0">
++                        <span id="liveOverlayReasonText" class="truncate">실시간 대기 중...</span>
++                        <span id="liveOverlayMetricsText" class="font-mono text-teal-300 shrink-0 ml-2">-</span>
++                    </div>
++
++                    <!-- 중앙 라이브 카메라 MJPEG 뷰포트 -->
++                    <div class="flex-1 bg-black relative flex items-center justify-center overflow-hidden p-2">
++                        <img id="liveCameraStreamImg" alt="Live Industrial Camera Stream"
++                             class="max-w-full max-h-full object-contain rounded border border-gray-800 shadow-2xl">
++                        <div id="liveCaptureFlash" class="pointer-events-none absolute inset-0 bg-white/40 opacity-0 transition-opacity duration-150"></div>
++                    </div>
++
++                    <!-- 하단 실시간 1D / 8x8 ToF 센서 모니터링 스트립 -->
++                    <div class="h-44 bg-gray-900 border-t border-gray-700 p-2.5 flex flex-col shrink-0">
++                        <div class="flex items-center justify-between mb-1.5 text-[11px]">
++                            <span class="font-bold text-teal-300">📡 실시간 ToF 센서 모니터링 (1D 네모 / 8×8 컬러 격자)</span>
++                            <span id="liveSensorSummaryHint" class="text-gray-400 font-mono">연결된 센서 없음</span>
++                        </div>
++                        <div id="liveSensorCardsContainer" class="flex-1 flex items-stretch space-x-2.5 overflow-x-auto pb-0.5">
++                            <div class="flex-1 flex items-center justify-center text-xs text-gray-500 border border-dashed border-gray-700 rounded-lg">
++                                우측 [장치 연결] 탭에서 [⚡ 센서 자동 인식 연결] 또는 수동 버스 연결을 실행하세요.
++                            </div>
++                        </div>
++                    </div>
++                </div>
++
+                 <div id="emptyGuide" class="text-gray-500 text-sm pointer-events-none text-center" data-i18n="empty_guide_text">
+                     좌측 탐색기에서 시나리오, 캘리브레이션 또는 이미지를 선택하세요.
+                 </div>
+@@ -561,9 +648,14 @@
+             <!-- [모드 2] 카메라 캘리브레이션 전용 패널 -->
+             <div id="panelCalibration" class="flex-1 flex flex-col overflow-hidden hidden text-xs">
+                 <div class="p-3 border-b border-gray-700 bg-gray-900/90 space-y-2 shrink-0">
+-                    <button onclick="openCopyCalibModal()" class="w-full bg-indigo-800 hover:bg-indigo-700 border border-indigo-600/80 text-indigo-100 text-xs py-1.5 px-2.5 rounded font-semibold transition shadow" data-i18n="btn_copy_calib_from_sc">
+-                        📥 다른 시나리오에서 복사
+-                    </button>
++                    <div class="flex space-x-1.5">
++                        <button onclick="openLiveCalibrationCapture()" class="flex-1 bg-emerald-700 hover:bg-emerald-600 border border-emerald-500/80 text-white text-xs py-1.5 px-2 rounded font-bold transition shadow">
++                            📷 라이브 체커보드 촬영
++                        </button>
++                        <button onclick="openCopyCalibModal()" class="flex-1 bg-indigo-800 hover:bg-indigo-700 border border-indigo-600/80 text-indigo-100 text-xs py-1.5 px-2 rounded font-semibold transition shadow" data-i18n="btn_copy_calib_from_sc">
++                            📥 다른 시나리오에서 복사
++                        </button>
++                    </div>
+                     <!-- 값만 복사(링크) 시나리오 안내 배너 -->
+                     <div id="calibLinkBanner" class="hidden bg-amber-950/70 border border-amber-600/80 text-amber-200 rounded p-2 text-[11px] space-y-1.5">
+                         <div id="calibLinkBannerText">-</div>
+@@ -1105,6 +1197,309 @@
+                     </div>
+                 </div>
+             </div>
++
++            <!-- [모드 4] 실시간 데이터 수집 · 하드웨어 · 정합 파라미터 제어 패널 -->
++            <div id="panelCollector" class="flex-1 flex flex-col overflow-hidden hidden text-xs">
++                <div class="p-2.5 border-b border-gray-700 bg-gray-900/90 shrink-0">
++                    <div class="flex space-x-1 bg-gray-950 p-1 rounded border border-gray-800">
++                        <button type="button" data-tab-group="collector" data-tab-target="devices" onclick="switchPanelTab('collector', 'devices')"
++                                class="flex-1 py-1.5 px-2 text-[11px] font-bold rounded bg-blue-600 text-white shadow transition truncate">
++                            🔌 장치 연결
++                        </button>
++                        <button type="button" data-tab-group="collector" data-tab-target="params" onclick="switchPanelTab('collector', 'params')"
++                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate">
++                            🎯 정합 파라미터
++                        </button>
++                        <button type="button" data-tab-group="collector" data-tab-target="capture" onclick="switchPanelTab('collector', 'capture')"
++                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate">
++                            📸 촬영 / 녹화
++                        </button>
++                    </div>
++                </div>
++
++                <div class="flex-1 overflow-y-auto p-3.5 space-y-4">
++                    <!-- 탭 1: 장치 연결 (카메라 + ToF 자동인식/수동폴백) -->
++                    <div data-tab-pane="collector" data-tab-name="devices" class="space-y-4">
++                        <!-- 카메라 연결 카드 -->
++                        <div class="bg-gray-900/80 border border-blue-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="flex items-center justify-between border-b border-gray-800 pb-1.5">
++                                <span class="font-bold text-blue-300">📷 산업용 카메라 (Harvesters)</span>
++                                <span id="colCamStateBadge" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-gray-800 text-gray-300">DISCONNECTED</span>
++                            </div>
++                            <div class="space-y-1">
++                                <label class="text-[11px] text-gray-400 block">GenTL .cti 경로 (라즈베리파이 기본 GigE)</label>
++                                <div class="flex space-x-1">
++                                    <input type="text" id="colCamCtiInput" value="/opt/MVS/lib/aarch64/MvProducerGEV.cti"
++                                           class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] font-mono text-white">
++                                    <button type="button" onclick="scanCollectorCameras()"
++                                            class="bg-gray-700 hover:bg-gray-600 text-white px-2.5 py-1 rounded text-[11px] font-semibold shrink-0">
++                                        🔍 스캔
++                                    </button>
++                                </div>
++                            </div>
++                            <div class="space-y-1">
++                                <label class="text-[11px] text-gray-400 block">검색된 카메라 선택</label>
++                                <select id="colCamDeviceSelect" class="w-full bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                    <option value="0">[0] 기본 장치 (스캔 전)</option>
++                                </select>
++                            </div>
++                            <div class="grid grid-cols-2 gap-2">
++                                <div>
++                                    <label class="text-[10px] text-gray-400 block">PixelFormat (선택)</label>
++                                    <input type="text" id="colCamPixelFmt" placeholder="카메라 기본 (BayerRG8)"
++                                           class="w-full bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                </div>
++                                <div class="flex items-end pb-1">
++                                    <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
++                                        <input type="checkbox" id="colCamMockCheck" class="w-3.5 h-3.5 accent-amber-500">
++                                        <span>Mock 가상 카메라</span>
++                                    </label>
++                                </div>
++                            </div>
++                            <div class="flex space-x-2 pt-1">
++                                <button type="button" onclick="connectCollectorCamera()"
++                                        class="flex-1 bg-blue-600 hover:bg-blue-500 text-white py-1.5 rounded font-semibold transition">
++                                    ▶ 카메라 연결
++                                </button>
++                                <button type="button" onclick="disconnectCollectorCamera()"
++                                        class="bg-gray-700 hover:bg-gray-600 text-gray-200 px-3 py-1.5 rounded font-semibold transition">
++                                    ■ 해제
++                                </button>
++                            </div>
++                            <!-- 노출 / R-B 반전 제어 -->
++                            <div class="pt-2 border-t border-gray-800 space-y-2">
++                                <div class="flex items-center space-x-1.5">
++                                    <span class="text-[11px] text-gray-400 shrink-0">노출(us):</span>
++                                    <input type="number" id="colCamExposureInput" value="10000" min="50" max="500000" step="500"
++                                           class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-0.5 text-[11px] font-mono text-white">
++                                    <button type="button" onclick="applyCollectorCameraParams()"
++                                            class="bg-gray-700 hover:bg-gray-600 text-white px-2 py-0.5 rounded text-[11px]">적용</button>
++                                </div>
++                                <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
++                                    <input type="checkbox" id="colCamSwapRB" onchange="applyCollectorCameraParams()" class="w-3.5 h-3.5 accent-blue-500">
++                                    <span>R/B 채널 반전 확인 (Bayer 색상 점검)</span>
++                                </label>
++                            </div>
++                        </div>
++
++                        <!-- ToF 센서 허브 연결 카드 -->
++                        <div class="bg-gray-900/80 border border-teal-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="flex items-center justify-between border-b border-gray-800 pb-1.5">
++                                <span class="font-bold text-teal-300">📡 ToF 센서 허브 (1D / 8×8)</span>
++                                <span id="colSensorCountBadge" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-gray-800 text-gray-300">0 연결</span>
++                            </div>
++                            <div class="flex space-x-2">
++                                <button type="button" onclick="autoConnectSensors()"
++                                        class="flex-1 bg-teal-600 hover:bg-teal-500 text-white py-1.5 rounded font-bold shadow transition">
++                                    ⚡ 센서 자동 인식 연결
++                                </button>
++                                <button type="button" onclick="disconnectAllSensors()"
++                                        class="bg-gray-700 hover:bg-gray-600 text-gray-200 px-3 py-1.5 rounded font-semibold transition">
++                                    전체 해제
++                                </button>
++                            </div>
++                            <div id="colSensorScanSummary" class="text-[11px] font-mono text-gray-400 bg-gray-950 border border-gray-800 rounded p-2">
++                                자동 인식을 먼저 시도하세요. 미인식 버스는 아래에서 수동 연결할 수 있습니다.
++                            </div>
++
++                            <!-- 수동 버스 연결 폴백 폼 -->
++                            <div id="colSensorManualBox" class="bg-gray-950/90 border border-gray-700 rounded p-2.5 space-y-2">
++                                <div class="text-[11px] font-semibold text-amber-300">🔧 수동 버스 연결 (자동 미인식 시 폴백)</div>
++                                <div class="grid grid-cols-2 gap-2">
++                                    <div>
++                                        <label class="text-[10px] text-gray-400 block">I2C 버스 번호</label>
++                                        <input type="number" id="colManualBusInput" value="1" min="0" max="64"
++                                               class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1 text-[11px] font-mono text-white">
++                                    </div>
++                                    <div>
++                                        <label class="text-[10px] text-gray-400 block">센서 종류</label>
++                                        <select id="colManualSensorType" class="w-full bg-gray-900 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                            <option value="tof_1d">1D ToF (VL53L1X)</option>
++                                            <option value="tof_zone" selected>8×8 ToF (VL53L5CX)</option>
++                                        </select>
++                                    </div>
++                                </div>
++                                <div class="flex items-center space-x-2">
++                                    <label class="text-[10px] text-gray-400 shrink-0">8×8 스케일:</label>
++                                    <input type="number" id="colManualScaleInput" value="0.25" step="0.05"
++                                           class="w-20 bg-gray-900 border border-gray-700 rounded px-2 py-0.5 text-[11px] font-mono text-white">
++                                    <button type="button" onclick="manualConnectSensor()"
++                                            class="flex-1 bg-amber-600 hover:bg-amber-500 text-white py-1 rounded text-[11px] font-semibold transition">
++                                        + 수동 연결
++                                    </button>
++                                </div>
++                            </div>
++
++                            <!-- 연결된 센서 목록 및 시나리오 슬롯 바인딩 -->
++                            <div class="space-y-1.5">
++                                <div class="text-[11px] font-semibold text-gray-300">연결된 센서 & 시나리오 슬롯 매핑</div>
++                                <div id="colConnectedSensorsList" class="space-y-1.5 text-[11px] text-gray-400">
++                                    연결된 센서가 없습니다.
++                                </div>
++                            </div>
++                        </div>
++                    </div>
++
++                    <!-- 탭 2: 정합 파라미터 (카메라 K/D + 센서 내부/외부) -->
++                    <div data-tab-pane="collector" data-tab-name="params" class="space-y-4 hidden">
++                        <!-- 카메라 내부 파라미터 (기본 빈값 / 보정 OFF) -->
++                        <div class="bg-gray-900/80 border border-indigo-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="flex items-center justify-between border-b border-gray-800 pb-1.5">
++                                <span class="font-bold text-indigo-300">📷 카메라 내부 파라미터 (K / dist)</span>
++                                <span id="colCamKSourceBadge" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-gray-800 text-gray-400">미입력</span>
++                            </div>
++                            <p class="text-[10px] text-gray-400">
++                                기본값은 비워두며(왜곡 보정 OFF), 시나리오 캘리브레이션 K가 있으면 자동 사용됩니다.
++                            </p>
++                            <div class="flex flex-wrap gap-1.5">
++                                <button type="button" onclick="loadScenarioCameraKToCollector()"
++                                        class="bg-indigo-700 hover:bg-indigo-600 text-white text-[10px] px-2 py-1 rounded font-semibold">
++                                    시나리오 K 로드
++                                </button>
++                                <button type="button" onclick="loadReferenceCameraKToCollector()"
++                                        class="bg-sky-700 hover:bg-sky-600 text-white text-[10px] px-2 py-1 rounded font-semibold">
++                                    MV-CA050 참고 K 로드
++                                </button>
++                                <button type="button" onclick="clearCollectorCameraK()"
++                                        class="bg-gray-700 hover:bg-gray-600 text-gray-200 text-[10px] px-2 py-1 rounded">
++                                    비우기 (보정 OFF)
++                                </button>
++                            </div>
++                            <div class="grid grid-cols-2 gap-1.5 font-mono">
++                                <input type="number" step="any" id="colK_fx" placeholder="fx (빈값=미적용)" class="bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                <input type="number" step="any" id="colK_fy" placeholder="fy" class="bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                <input type="number" step="any" id="colK_cx" placeholder="cx" class="bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                <input type="number" step="any" id="colK_cy" placeholder="cy" class="bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                            </div>
++                            <div>
++                                <label class="text-[10px] text-gray-400 block mb-0.5">왜곡 계수 (k1, k2, p1, p2, k3 쉼표 구분)</label>
++                                <input type="text" id="colK_dist" placeholder="예: -0.064, 0.354, 0.001, 0.001, 0.045"
++                                       class="w-full bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] font-mono text-white">
++                            </div>
++                            <button type="button" onclick="applyCollectorParamsToLive()"
++                                    class="w-full bg-indigo-600 hover:bg-indigo-500 text-white py-1.5 rounded font-semibold transition">
++                                ✓ 실시간 정합에 카메라 K/D 적용
++                            </button>
++                        </div>
++
++                        <!-- 센서 내부/외부 파라미터 -->
++                        <div class="bg-gray-900/80 border border-teal-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="flex items-center justify-between border-b border-gray-800 pb-1.5">
++                                <span class="font-bold text-teal-300">📡 센서 내부 · 외부 파라미터</span>
++                                <button type="button" onclick="loadDefaultSensorParamsToCollector()"
++                                        class="bg-teal-700 hover:bg-teal-600 text-white text-[10px] px-2 py-0.5 rounded font-semibold">
++                                    test_input 기본값 로드
++                                </button>
++                            </div>
++                            <p class="text-[10px] text-gray-400">
++                                시나리오에 저장된 센서 캘리브레이션이 자동 반영되며, 아래에서 외부 파라미터를 실시간 미세조정할 수 있습니다.
++                            </p>
++                            <div>
++                                <label class="text-[10px] text-gray-400 block mb-0.5">편집 대상 센서(타입 또는 슬롯)</label>
++                                <select id="colParamSensorTarget" onchange="populateCollectorExtrinsicsForm()"
++                                        class="w-full bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                    <option value="tof_1d">1D ToF (VL53L1X)</option>
++                                    <option value="tof_zone" selected>8×8 Zone ToF (VL53L5CX)</option>
++                                </select>
++                            </div>
++                            <div class="grid grid-cols-3 gap-1.5 font-mono">
++                                <div><label class="text-[10px] text-gray-400">dx (mm)</label><input type="number" step="0.1" id="colExt_dx" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">dy (mm)</label><input type="number" step="0.1" id="colExt_dy" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">dz (mm)</label><input type="number" step="0.1" id="colExt_dz" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">pitch (°)</label><input type="number" step="0.1" id="colExt_pitch" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">yaw (°)</label><input type="number" step="0.1" id="colExt_yaw" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">roll (°)</label><input type="number" step="0.1" id="colExt_roll" value="0" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                            </div>
++                            <button type="button" onclick="applyCollectorParamsToLive()"
++                                    class="w-full bg-teal-600 hover:bg-teal-500 text-white py-1.5 rounded font-semibold transition">
++                                🎯 실시간 정합 오버레이 반영
++                            </button>
++                        </div>
++                    </div>
++
++                    <!-- 탭 3: 촬영 / 녹화 설정 -->
++                    <div data-tab-pane="collector" data-tab-name="capture" class="space-y-4 hidden">
++                        <div class="bg-gray-900/80 border border-emerald-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="font-bold text-emerald-300 border-b border-gray-800 pb-1.5">📁 저장 대상 시나리오</div>
++                            <div class="flex space-x-1.5">
++                                <select id="colTargetScenarioSelect" onchange="onCollectorScenarioChange(this.value)"
++                                        class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                    <option value="">-- 시나리오 선택 --</option>
++                                </select>
++                                <button type="button" onclick="openNewScenarioModal(true)"
++                                        class="bg-emerald-700 hover:bg-emerald-600 text-white px-2.5 py-1 rounded text-[11px] font-semibold shrink-0">
++                                    + 생성
++                                </button>
++                            </div>
++                        </div>
++
++                        <!-- 데이터셋 동기화 수집 옵션 -->
++                        <div id="colDatasetCaptureOptsBox" class="bg-gray-900/80 border border-gray-700 rounded-lg p-3 space-y-2.5">
++                            <div class="font-bold text-gray-200 border-b border-gray-800 pb-1.5">📸 데이터셋 동기화 촬영 옵션</div>
++                            <div class="space-y-1">
++                                <div class="flex items-center justify-between">
++                                    <span class="text-[11px] text-gray-300 font-semibold">동시 저장할 센서 선택</span>
++                                    <button type="button" onclick="selectAllCaptureSensors(true)" class="text-[10px] text-teal-400 hover:underline">전체 선택</button>
++                                </div>
++                                <div id="colCaptureSensorCheckboxes" class="space-y-1 bg-gray-950 border border-gray-800 rounded p-2 text-[11px] text-gray-400">
++                                    연결된 센서가 없으면 이미지만 저장됩니다.
++                                </div>
++                            </div>
++                            <div class="grid grid-cols-2 gap-2">
++                                <div>
++                                    <label class="text-[10px] text-gray-400 block">사진 저장 포맷</label>
++                                    <select id="colPhotoExtSelect" class="w-full bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                        <option value="bmp" selected>BMP (무손실)</option>
++                                        <option value="png">PNG (무손실)</option>
++                                        <option value="jpg">JPG</option>
++                                    </select>
++                                </div>
++                                <div class="flex items-end pb-1">
++                                    <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
++                                        <input type="checkbox" id="colSaveUndistortChk" class="w-3.5 h-3.5 accent-indigo-500">
++                                        <span>저장 시 왜곡보정</span>
++                                    </label>
++                                </div>
++                            </div>
++                            <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
++                                <input type="checkbox" id="colAlsoSaveTxtChk" class="w-3.5 h-3.5 accent-teal-500">
++                                <span>원본 센서 .txt 파일도 폴더에 함께 보관</span>
++                            </label>
++                        </div>
++
++                        <!-- 체커보드 캘리브레이션 촬영 옵션 -->
++                        <div id="colCalibCaptureOptsBox" class="bg-gray-900/80 border border-purple-800/60 rounded-lg p-3 space-y-2.5">
++                            <div class="font-bold text-purple-300 border-b border-gray-800 pb-1.5">📐 체커보드 캘리브레이션 촬영 설정</div>
++                            <div class="grid grid-cols-3 gap-1.5 font-mono">
++                                <div><label class="text-[10px] text-gray-400">그룹 ID</label><input type="text" id="colCalibGroupId" value="default" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">가로 코너(W)</label><input type="number" id="colCalibPatW" value="8" min="2" onchange="syncLiveOverlayConfig()" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                                <div><label class="text-[10px] text-gray-400">세로 코너(H)</label><input type="number" id="colCalibPatH" value="5" min="2" onchange="syncLiveOverlayConfig()" class="w-full bg-gray-950 border border-gray-700 rounded px-1.5 py-1 text-[11px] text-white"></div>
++                            </div>
++                            <div id="colLastCaptureLog" class="text-[11px] font-mono text-gray-400 bg-gray-950 border border-gray-800 rounded p-2">
++                                최근 촬영 기록 없음
++                            </div>
++                        </div>
++
++                        <!-- 동영상 녹화 설정 -->
++                        <div class="bg-gray-900/80 border border-rose-800/60 rounded-lg p-3 space-y-2">
++                            <div class="font-bold text-rose-300 border-b border-gray-800 pb-1.5">🎬 동영상 녹화</div>
++                            <div class="flex items-center space-x-2">
++                                <label class="text-[11px] text-gray-400 shrink-0">해상도 배율:</label>
++                                <select id="colVideoScaleSelect" class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white">
++                                    <option value="0.5" selected>0.5× (1224×1024 권장)</option>
++                                    <option value="0.75">0.75× (1836×1536)</option>
++                                    <option value="1.0">1.0× (2448×2048 원본)</option>
++                                </select>
++                                <button type="button" onclick="toggleCameraRecording()"
++                                        class="bg-rose-700 hover:bg-rose-600 text-white px-3 py-1 rounded text-[11px] font-semibold">
++                                    시작/중지
++                                </button>
++                            </div>
++                            <div id="colRecStatusText" class="text-[10px] font-mono text-gray-400">대기 중</div>
++                        </div>
++                    </div>
++                </div>
++            </div>
+         </aside>
+     </div>
+ 
+@@ -1549,6 +1944,7 @@
+     <script src="/static/js/calibration.js?v=5.3"></script>
+     <script src="/static/js/sensor_calibration.js?v=5.7"></script>
+     <script src="/static/js/measurements.js?v=5.7"></script>
+-    <script src="/static/js/main.js?v=4.7"></script>
++    <script src="/static/js/collector_live.js?v=1.0"></script>
++    <script src="/static/js/main.js?v=4.8"></script>
+ </body>
+ </html>
+=== main.js ===
+--- dataset_manager/static/js/main.js	2026-12-03 14:31:36.273630925 +0900
++++ data_collector/static/js/main.js	2026-12-15 17:19:58.350379225 +0900
+@@ -3,6 +3,7 @@
+     initCanvasModule();
+     initGlobalShortcuts();
+     initInputKeyHandlers();
++    if (typeof initCollectorModule === 'function') initCollectorModule();
+     loadScenarioList();
+ });
+ 
+@@ -107,6 +108,11 @@
+         }
+ 
+         if (e.code === 'Space' && !isTyping) {
++            if (state.appMode === 'collector' && typeof triggerLiveCapture === 'function') {
++                e.preventDefault();
++                triggerLiveCapture();
++                return;
++            }
+             state.isSpacePressed = true;
+             if (dropZone) dropZone.style.cursor = 'grab';
+         }
+=== state.js ===
+--- dataset_manager/static/js/state.js	2026-12-03 18:40:02.037056628 +0900
++++ data_collector/static/js/state.js	2026-12-15 17:19:58.310379239 +0900
+@@ -32,11 +32,13 @@
+     pendingSensorImport: null,    // { scenarioName, imgId, slotId, file, previewData }
+     _camKResetToSync: false,
+ 
+-    // 우측 4개 패널별 세부 탭 상태
++    // 우측 패널별 세부 탭 상태
++    appMode: 'dataset',           // 'dataset' | 'collector'
+     activeMeasTab: 'gt',          // 'gt' | 'camera' | 'sensor'
+     activeSensorTab: 'intrinsics',// 'intrinsics' | 'extrinsics' | 'preview'
+     activeCalibTab: 'spec',       // 'spec' | 'files'
+     activeScenarioTab: 'overview',// 'overview' | 'config'
++    activeCollectorTab: 'devices',// 'devices' | 'params' | 'capture'
+ 
+     scenarioData: null,
+     imageData: null,
+@@ -322,18 +324,21 @@
+     const pCalib = document.getElementById('panelCalibration');
+     const pSensor = document.getElementById('panelSensorCalibration');
+     const pScen = document.getElementById('panelScenario');
++    const pCol = document.getElementById('panelCollector');
+     const wsOverlay = document.getElementById('sensorWorkspaceOverlay');
+ 
+     if (pMeas) pMeas.classList.add('hidden');
+     if (pCalib) pCalib.classList.add('hidden');
+     if (pSensor) pSensor.classList.add('hidden');
+     if (pScen) pScen.classList.add('hidden');
++    if (pCol) pCol.classList.add('hidden');
+     if (wsOverlay && mode !== 'sensor_calib') wsOverlay.classList.add('hidden');
+ 
+     if (mode === 'measurements' && pMeas) pMeas.classList.remove('hidden');
+     else if (mode === 'calibration' && pCalib) pCalib.classList.remove('hidden');
+     else if (mode === 'sensor_calib' && pSensor) pSensor.classList.remove('hidden');
+     else if (mode === 'scenario' && pScen) pScen.classList.remove('hidden');
++    else if (mode === 'collector' && pCol) pCol.classList.remove('hidden');
+ }
+ 
+ function switchPanelTab(group, tabName) {
+@@ -341,6 +346,7 @@
+     else if (group === 'sensor') state.activeSensorTab = tabName;
+     else if (group === 'calib') state.activeCalibTab = tabName;
+     else if (group === 'scenario') state.activeScenarioTab = tabName;
++    else if (group === 'collector') state.activeCollectorTab = tabName;
+ 
+     document.querySelectorAll(`[data-tab-group="${group}"]`).forEach(btn => {
+         const isTarget = btn.getAttribute('data-tab-target') === tabName;

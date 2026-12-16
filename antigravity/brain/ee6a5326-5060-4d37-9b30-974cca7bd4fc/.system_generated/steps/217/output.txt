@@ -1,0 +1,29 @@
+Command exited with code 1.
+
+Command output:
+2026-12-16 12:47:26,827 [INFO] dataset_manager: MDV Dataset Manager v4.0 시작 (collector_enabled=False, mode=disabled, mock=False, vendored_mdv=False)
+[PASS] 1. Disabled mode hiding & 403 API guard verified
+2026-12-16 12:47:27,027 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 12:47:27,032 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 12:47:27,032 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 12:47:27,032 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS] 2. Screen (1) all 5 Raw Data save modes & per-sensor CSV verified
+2026-12-16 12:47:28,952 [INFO] services.hardware_context: [HardwareContext] Dataset Manager 복귀로 하드웨어 해제 (스냅샷: cam=True, sensors=2)
+2026-12-16 12:47:28,985 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 12:47:28,986 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 12:47:28,986 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 12:47:28,986 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS] 3. Option B leave/disconnect -> enter/auto-reconnect verified
+[PASS] 4. Screen (2-A) Camera Calibration capture verified
+[PASS] 5. Screen (2-B) HW-linked sensor slot auto-intrinsics & binding verified
+[PASS] 6. Screen (2-C) Multi-sensor sync/cam-only/individual overwrite+append verified
+[PASS] 7. Manual sensor save/delete .txt co-save & cleanup verified
+2026-12-16 12:47:31,467 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v4_e2e.py", line 393, in <module>
+    run_tests()
+  File "/tmp/test_v4_e2e.py", line 355, in run_tests
+    standalone_check = subprocess.run(
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/winrain/projects/MonoDistVision/venvs/base/bin/python', '-c', "import sys; sys.path=['/tmp/mdv_standalone_test'] + [p for p in sys.path if 'MonoDistVision' not in p]; import app; from compat.mdv_bridge import USING_VENDORED_MDV; assert USING_VENDORED_MDV is True; print('STANDALONE_IMPORT_OK')"]' returned non-zero exit status 1.

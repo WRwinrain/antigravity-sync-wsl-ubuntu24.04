@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+2026-12-16 16:40:13,620 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+  OK: version=4.1.0, default_entry=collector, collector_enabled=True
+2026-12-16 16:40:14,057 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 164, in <module>
+    assert ov_cfg.get("overlay_enabled") is False, f"Expected overlay_enabled=False, got {ov_cfg}"
+AssertionError: Expected overlay_enabled=False, got {'status': 'success', 'config': {'root_dir': 'test_dataset', 'scenario_name': None, 'overlay_enabled': False, 'undistort_enabled': False, 'chessboard_guide': False, 'chessboard_w': 8, 'chessboard_h': 5, 'slot_filter': '__all__', 'preview_width': 1224, 'focus_zoom': 1.0, 'focus_cx': 0.5, 'focus_cy': 0.5, 'lightweight_preview_on_record': True, 'camera_k_override': None, 'camera_dist_override': None, 'camera_k_ref_size': None, 'sensor_overrides': {}}, 'overlay_status': {'overlay_ready': False, 'using_approx_k': False, 'reason': '대기 중', 'k_source': 'none', 'undistort_applied': False, 'chessboard_found': False, 'focus_active': False, 'focus_zoom': 1.0, 'focus_sharpness': None, 'focus_roi': None, 'preview_size': None, 'source_size': None, 'lightweight_preview_active': False, 'slots': []}}

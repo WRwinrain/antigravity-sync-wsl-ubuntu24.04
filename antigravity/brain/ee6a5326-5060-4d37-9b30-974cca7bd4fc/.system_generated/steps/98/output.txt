@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/python3
+Python 3.12.3
+합계 12
+drwxr-xr-x  3 winrain winrain 4096 12월  2 11:04 .
+drwxr-xr-x 19 winrain winrain 4096 12월 16 12:26 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  5 winrain winrain 4096 12월  2 11:07 base

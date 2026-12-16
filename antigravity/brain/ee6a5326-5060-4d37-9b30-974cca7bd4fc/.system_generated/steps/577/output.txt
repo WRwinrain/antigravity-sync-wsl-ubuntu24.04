@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+[i18n] ko=670, en=670, ko_dups=[], en_dups=[]
+[HTML i18n] used=351, missing=[]
+[JS t()] missing={}
+[DOM IDs] missing={'explorer.js': ['scenarioCalibBatchBox', 'scenarioModeStatusBadge', 'scenarioModeStatusDesc', 'scenarioModeStatusTitle']}
+[HTML handlers] missing=['from', 'getElementById']
+[Hardcoded Korean showToast] {'collector_core.js': [(700, "showToast(alert.message || '녹화가 안전하게 자동 종료되었습니다.', 'error', 6500);")]}
+STATIC_AUDIT: ISSUES_FOUND

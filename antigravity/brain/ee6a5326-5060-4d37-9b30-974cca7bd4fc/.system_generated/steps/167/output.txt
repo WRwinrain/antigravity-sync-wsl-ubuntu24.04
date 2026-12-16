@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/sensor_calibration.js:866:function onSensorExtrinsicsInputChange() {
+dataset_manager/static/js/calibration.js:57:    applyCalibLinkReadOnlyUI();
+dataset_manager/static/js/calibration.js:62:function applyCalibLinkReadOnlyUI() {

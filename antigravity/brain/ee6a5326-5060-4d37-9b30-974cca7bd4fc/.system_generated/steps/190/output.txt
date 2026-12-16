@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+data_collector/:
+합계 52
+drwxrwxrwx  9 winrain winrain 4096 12월 15 17:21 .
+drwxr-xr-x 19 winrain winrain 4096 12월 16 12:26 ..
+-rw-r--r--  1 winrain winrain 3696 12월 15 17:21 README.md
+drwxrwxrwx  2 winrain winrain 4096 12월 15 17:21 __pycache__
+-rw-r--r--  1 winrain winrain 5407 12월 15 17:18 app.py
+drwxrwxrwx  5 winrain winrain 4096 12월 15 17:21 compat
+drwxrwxrwx  3 winrain winrain 4096 12월 15 17:21 hardware
+-rw-r--r--  1 winrain winrain  811 12월 15 17:21 requirements.txt
+drwxr-xr-x  3 winrain winrain 4096 12월 15 17:21 routers
+drwxr-xr-x  3 winrain winrain 4096 12월 15 17:21 schemas
+drwxr-xr-x  3 winrain winrain 4096 12월 15 17:21 services
+drwxr-xr-x  4 winrain winrain 4096 12월 15 17:13 static
+
+data_collector/compat/:
+합계 28
+drwxrwxrwx 5 winrain winrain 4096 12월 15 17:21 .
+drwxrwxrwx 9 winrain winrain 4096 12월 15 17:21 ..
+-rw-r--r-- 1 winrain winrain   65 12월 15 17:14 __init__.py
+drwxrwxrwx 2 winrain winrain 4096 12월 15 17:21 __pycache__
+drwxrwxrwx 2 winrain winrain 4096 12월 15 17:13 default_params
+-rw-r--r-- 1 winrain winrain 3807 12월 15 17:14 mdv_bridge.py
+drwxrwxrwx 4 winrain winrain 4096 12월 15 17:21 vendored_mdv

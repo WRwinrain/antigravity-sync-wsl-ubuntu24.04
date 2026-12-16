@@ -1,0 +1,13 @@
+Command exited with code 2.
+
+Command output:
+dataset_manager/routers/raw_collector.py:28:router = APIRouter(prefix="/api/raw", tags=["raw_collector"])
+dataset_manager/routers/system.py:12:router = APIRouter(prefix="/api/system", tags=["system"])
+dataset_manager/routers/images.py:32:router = APIRouter(prefix="/api/image", tags=["images"])
+dataset_manager/routers/scenarios.py:35:router = APIRouter(prefix="/api", tags=["scenarios"])
+dataset_manager/routers/dataset_collector.py:54:router = APIRouter(prefix="/api/collector", tags=["collector"])
+dataset_manager/routers/calibration.py:36:router = APIRouter(prefix="/api/calibration", tags=["calibration"])
+dataset_manager/routers/hardware_sensors.py:22:router = APIRouter(tags=["hardware_sensors"])
+dataset_manager/routers/sensor_calibration.py:50:router = APIRouter(prefix="/api/sensor", tags=["sensor_calibration"])
+dataset_manager/routers/hardware_camera.py:22:router = APIRouter(prefix="/api/hw/camera", tags=["hardware_camera"])
+grep: dataset_manager/routers/hw_*.py: 그런 파일이나 디렉터리가 없습니다

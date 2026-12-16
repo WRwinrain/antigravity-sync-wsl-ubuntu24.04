@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+91:class RawSaveSensorsRequest(BaseModel):
+92-    raw_dir: str = "rawdata"
+93-    selected_buses: Optional[List[str]] = None
+94-    average_1s: bool = True
+95-
+96-
+97:class RawSaveImageRequest(BaseModel):
+98-    raw_dir: str = "rawdata"
+99-    image_ext: str = "bmp"  # "bmp" | "png" | "jpg"
+100-
+101-
+102:class RawSaveSyncRequest(BaseModel):
+103-    raw_dir: str = "rawdata"
+104-    image_ext: str = "bmp"
+105-    selected_buses: Optional[List[str]] = None
+106-    average_1s: bool = True
+107-
+108-

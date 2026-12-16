@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/routers/hardware_camera.py:25:@router.get("/status")
+dataset_manager/routers/hardware_camera.py:34:@router.post("/scan")
+dataset_manager/routers/hardware_camera.py:42:@router.post("/connect")
+dataset_manager/routers/hardware_camera.py:69:@router.post("/quick-reconnect")
+dataset_manager/routers/hardware_camera.py:84:@router.post("/disconnect")
+dataset_manager/routers/hardware_camera.py:96:@router.post("/params")
+dataset_manager/routers/hardware_camera.py:109:@router.get("/stream")
+dataset_manager/routers/hardware_sensors.py:25:@router.get("/api/hw/sensors/status")
+dataset_manager/routers/hardware_sensors.py:34:@router.post("/api/hw/sensors/auto-connect")
+dataset_manager/routers/hardware_sensors.py:47:@router.post("/api/hw/sensors/manual-connect")
+dataset_manager/routers/hardware_sensors.py:71:@router.post("/api/hw/sensors/disconnect")
+dataset_manager/routers/hardware_sensors.py:85:@router.post("/api/hw/sensors/bind-slot")
+dataset_manager/routers/hardware_sensors.py:94:@router.get("/api/hw/live-snapshot")

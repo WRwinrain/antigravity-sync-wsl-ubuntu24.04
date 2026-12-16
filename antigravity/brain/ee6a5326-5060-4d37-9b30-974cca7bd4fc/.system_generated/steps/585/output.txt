@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+[JS balance] i18n.js: OK
+[JS balance] collector_core.js: OK
+[JS balance] collector_viewer.js: collector_viewer.js: unclosed string `
+[JS balance] collector_dataset.js: OK
+[JS balance] explorer.js: OK
+[JS balance] main.js: OK

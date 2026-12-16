@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+722: (backticks=1)     listEl.innerHTML = sensors.map(s => `
+731: (backticks=1)     `).join('');
+742: (backticks=1)         rawBox.innerHTML = sensors.map(s => `
+752: (backticks=1)         `).join('');
+828: (backticks=2)                 + list.map(p => `<button type="button" onclick="selectRawDirFromHistory('${p.replace(/'/g, "\\'")}')" class="text-[10px] font-mono bg-gray-800 hover:bg-gray-700 border border-gray-700 text-gray-300 px-1.5 py-0.5 rounded truncate max-w-[140px]">${p}</button>`).join('');

@@ -1,0 +1,50 @@
+Command exited with code 1.
+
+Command output:
+2026-12-16 12:47:34,693 [INFO] dataset_manager: MDV Dataset Manager v4.0 시작 (collector_enabled=False, mode=disabled, mock=False, vendored_mdv=False)
+[PASS] 1. Disabled mode hiding & 403 API guard verified
+2026-12-16 12:47:04,755 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 12:47:04,759 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 12:47:04,760 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 12:47:04,760 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS] 2. Screen (1) all 5 Raw Data save modes & per-sensor CSV verified
+2026-12-16 12:47:06,685 [INFO] services.hardware_context: [HardwareContext] Dataset Manager 복귀로 하드웨어 해제 (스냅샷: cam=True, sensors=2)
+2026-12-16 12:47:06,722 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 12:47:06,723 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 12:47:06,723 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 12:47:06,723 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS] 3. Option B leave/disconnect -> enter/auto-reconnect verified
+[PASS] 4. Screen (2-A) Camera Calibration capture verified
+[PASS] 5. Screen (2-B) HW-linked sensor slot auto-intrinsics & binding verified
+[PASS] 6. Screen (2-C) Multi-sensor sync/cam-only/individual overwrite+append verified
+2026-12-16 12:47:09,252 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v4_e2e.py", line 382, in <module>
+    run_tests()
+  File "/tmp/test_v4_e2e.py", line 337, in run_tests
+    st, _ = client.delete(
+  File "/tmp/test_v4_e2e.py", line 59, in delete
+    return self.request("DELETE", path)
+  File "/tmp/test_v4_e2e.py", line 40, in request
+    with urllib.request.urlopen(req, timeout=10) as resp:
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 1390, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/urllib/request.py", line 1361, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/http/client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/http/client.py", line 1342, in _send_request
+    self.putrequest(method, url, **skips)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/http/client.py", line 1176, in putrequest
+    self._validate_path(url)
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/http/client.py", line 1276, in _validate_path
+    raise InvalidURL(f"URL can't contain control characters. {url!r} "
+http.client.InvalidURL: URL can't contain control characters. '/api/sensor/delete-measurement?root_dir=/tmp/mdv_v4_e2e_z9xy2mua/ds&scenario_name=sc_e2e_multi&img_id=002. Image_20261216124708693&slot_id=vl53l1x_1d_bus1' (found at least ' ')

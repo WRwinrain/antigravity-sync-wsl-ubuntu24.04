@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/routers/hardware_camera.py (+39/-11 lines).

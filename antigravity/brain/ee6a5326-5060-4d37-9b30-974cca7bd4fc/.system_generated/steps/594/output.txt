@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 44, in <module>
+    SensorReading(
+TypeError: SensorReading.__init__() got an unexpected keyword argument 'timestamp'

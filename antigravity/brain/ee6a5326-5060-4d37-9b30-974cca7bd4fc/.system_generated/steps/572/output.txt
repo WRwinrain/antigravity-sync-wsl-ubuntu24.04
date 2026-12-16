@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/sensor_calibration.js:901:function onSensorExtrinsicsInputChange() {
+dataset_manager/static/js/sensor_calibration.js:906:    } else if (state.isSensorCalibMode && state.sensorWorkspaceTab === 'live' && typeof syncSensorCalibLivePreviewExtrinsics === 'function') {
+dataset_manager/static/js/sensor_calibration.js:907:        syncSensorCalibLivePreviewExtrinsics();
+dataset_manager/static/index.html:341:                                <input type="checkbox" id="chkSensorCalibLiveUndist" onchange="syncSensorCalibLivePreviewExtrinsics()" class="w-3.5 h-3.5 accent-indigo-500">
+dataset_manager/static/index.html:1218:                                    <input type="number" step="0.1" id="sen_ext_dx" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1222:                                    <input type="number" step="0.1" id="sen_ext_dy" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1226:                                    <input type="number" step="0.1" id="sen_ext_dz" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1230:                                    <input type="number" step="0.1" id="sen_ext_pitch" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1234:                                    <input type="number" step="0.1" id="sen_ext_yaw" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1238:                                    <input type="number" step="0.1" id="sen_ext_roll" value="0" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1 text-white font-mono">
+dataset_manager/static/index.html:1243:                                <select id="sen_ext_dist_mode" onchange="onSensorExtrinsicsInputChange()" class="w-full bg-gray-800 border border-gray-700 rounded px-2 py-1.5 text-white text-[11px]">
+dataset_manager/static/index.html:1251:                                <button type="button" id="btnImportViewerExtrinsics" onclick="importViewerParamsToSensorCalib()"
+dataset_manager/static/js/collector_dataset.js:330:function importViewerParamsToSensorCalib() {
+dataset_manager/static/js/collector_dataset.js:352:    if (typeof onSensorExtrinsicsInputChange === 'function') {
+dataset_manager/static/js/collector_dataset.js:353:        onSensorExtrinsicsInputChange();
+dataset_manager/static/js/collector_dataset.js:360:    syncSensorCalibLivePreviewExtrinsics();
+dataset_manager/static/js/collector_dataset.js:363:function syncSensorCalibLivePreviewExtrinsics() {

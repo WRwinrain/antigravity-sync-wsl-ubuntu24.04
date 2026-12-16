@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+data_collector/routers/__pycache__에만: collector.cpython-312.pyc
+data_collector/routers/__pycache__에만: hardware_camera.cpython-312.pyc
+data_collector/routers/__pycache__에만: hardware_sensors.cpython-312.pyc
+data_collector/routers에만: collector.py
+data_collector/routers에만: hardware_camera.py
+data_collector/routers에만: hardware_sensors.py
+data_collector/schemas/__pycache__에만: collector_models.cpython-312.pyc
+data_collector/schemas에만: collector_models.py
+data_collector/services/__pycache__에만: live_overlay_service.cpython-312.pyc
+data_collector/services에만: live_overlay_service.py
+data_collector/static/js에만: collector_live.js
+data_collector에만: README.md
+data_collector에만: compat
+data_collector에만: hardware
+dataset_manager/routers/__pycache__에만: __init__.cpython-310.pyc
+dataset_manager/routers/__pycache__에만: calibration.cpython-310.pyc
+dataset_manager/routers/__pycache__에만: images.cpython-310.pyc
+dataset_manager/routers/__pycache__에만: scenarios.cpython-310.pyc
+dataset_manager/routers/__pycache__에만: sensor_calibration.cpython-310.pyc
+dataset_manager/schemas/__pycache__에만: __init__.cpython-310.pyc
+dataset_manager/schemas/__pycache__에만: models.cpython-310.pyc
+dataset_manager/services/__pycache__에만: __init__.cpython-310.pyc
+dataset_manager/services/__pycache__에만: calibration_service.cpython-310.pyc
+dataset_manager/services/__pycache__에만: image_service.cpython-310.pyc
+dataset_manager/services/__pycache__에만: sensor_service.cpython-310.pyc
+dataset_manager/services/__pycache__에만: storage_service.cpython-310.pyc
+파일 dataset_manager/__pycache__/app.cpython-312.pyc와(과) data_collector/__pycache__/app.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/app.py와(과) data_collector/app.py이(가) 다릅니다
+파일 dataset_manager/requirements.txt와(과) data_collector/requirements.txt이(가) 다릅니다
+파일 dataset_manager/routers/__pycache__/__init__.cpython-312.pyc와(과) data_collector/routers/__pycache__/__init__.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/routers/__pycache__/calibration.cpython-312.pyc와(과) data_collector/routers/__pycache__/calibration.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/routers/__pycache__/images.cpython-312.pyc와(과) data_collector/routers/__pycache__/images.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc와(과) data_collector/routers/__pycache__/scenarios.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/routers/__pycache__/sensor_calibration.cpython-312.pyc와(과) data_collector/routers/__pycache__/sensor_calibration.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/routers/scenarios.py와(과) data_collector/routers/scenarios.py이(가) 다릅니다
+파일 dataset_manager/routers/sensor_calibration.py와(과) data_collector/routers/sensor_calibration.py이(가) 다릅니다
+파일 dataset_manager/schemas/__pycache__/__init__.cpython-312.pyc와(과) data_collector/schemas/__pycache__/__init__.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/schemas/__pycache__/models.cpython-312.pyc와(과) data_collector/schemas/__pycache__/models.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/__pycache__/__init__.cpython-312.pyc와(과) data_collector/services/__pycache__/__init__.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/__pycache__/calibration_service.cpython-312.pyc와(과) data_collector/services/__pycache__/calibration_service.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/__pycache__/image_service.cpython-312.pyc와(과) data_collector/services/__pycache__/image_service.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/__pycache__/sensor_service.cpython-312.pyc와(과) data_collector/services/__pycache__/sensor_service.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/__pycache__/storage_service.cpython-312.pyc와(과) data_collector/services/__pycache__/storage_service.cpython-312.pyc이(가) 다릅니다
+파일 dataset_manager/services/sensor_service.py와(과) data_collector/services/sensor_service.py이(가) 다릅니다
+파일 dataset_manager/static/index.html와(과) data_collector/static/index.html이(가) 다릅니다
+파일 dataset_manager/static/js/main.js와(과) data_collector/static/js/main.js이(가) 다릅니다
+파일 dataset_manager/static/js/state.js와(과) data_collector/static/js/state.js이(가) 다릅니다

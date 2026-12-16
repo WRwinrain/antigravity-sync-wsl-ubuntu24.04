@@ -1,0 +1,194 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/app.py-59-@asynccontextmanager
+dataset_manager/app.py-60-async def lifespan(_app: FastAPI):
+dataset_manager/app.py-61-    hw = init_hardware_context(app_dir=CURRENT_DIR)
+dataset_manager/app.py-62-    caps = hw.get_capabilities(refresh=False)
+dataset_manager/app.py-63-    logger.info(
+dataset_manager/app.py-64-        "MDV Dataset Manager v4.1.0 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+dataset_manager/app.py-65-        caps.get("collector_enabled"),
+dataset_manager/app.py-66-        caps.get("capability_mode"),
+dataset_manager/app.py:67:        caps.get("default_entry"),
+dataset_manager/app.py-68-        hw.mock,
+dataset_manager/app.py-69-        USING_VENDORED_MDV,
+dataset_manager/app.py-70-    )
+dataset_manager/app.py-71-    try:
+dataset_manager/app.py-72-        yield
+dataset_manager/app.py-73-    finally:
+dataset_manager/app.py-74-        logger.info("MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...")
+dataset_manager/app.py-75-        get_hardware_context().shutdown()
+--
+dataset_manager/app.py-132-            "Pragma": "no-cache",
+dataset_manager/app.py-133-            "Expires": "0",
+dataset_manager/app.py-134-        },
+dataset_manager/app.py-135-    )
+dataset_manager/app.py-136-
+dataset_manager/app.py-137-
+dataset_manager/app.py-138-def build_arg_parser(
+dataset_manager/app.py-139-    default_host: str = "127.0.0.1",
+dataset_manager/app.py:140:    default_entry: str = "dataset_manager",
+dataset_manager/app.py-141-    description: str = "MDV Dataset Manager & Data Collector",
+dataset_manager/app.py-142-) -> argparse.ArgumentParser:
+dataset_manager/app.py-143-    parser = argparse.ArgumentParser(description=description)
+dataset_manager/app.py-144-    parser.add_argument("--host", type=str, default=default_host, help=f"바인드 호스트 (기본: {default_host})")
+dataset_manager/app.py-145-    parser.add_argument("--port", type=int, default=8000, help="포트 번호 (기본: 8000)")
+dataset_manager/app.py-146-    parser.add_argument(
+dataset_manager/app.py-147-        "--entry",
+dataset_manager/app.py-148-        type=str,
+dataset_manager/app.py-149-        choices=("dataset_manager", "collector"),
+dataset_manager/app.py:150:        default=default_entry,
+dataset_manager/app.py:151:        help=f"기본 시작 화면 (기본: {default_entry})",
+dataset_manager/app.py-152-    )
+dataset_manager/app.py-153-    parser.add_argument("--mock", action="store_true", help="물리 카메라/센서 없이 Mock 모드로 실행")
+dataset_manager/app.py-154-    parser.add_argument("--force-collector", action="store_true", help="하드웨어 미감지 시에도 Data Collector UI 강제 활성화")
+dataset_manager/app.py-155-    parser.add_argument("--disable-collector", action="store_true", help="Data Collector 기능 강제 비활성화 (순수 Dataset Manager)")
+dataset_manager/app.py-156-    return parser
+dataset_manager/app.py-157-
+dataset_manager/app.py-158-
+dataset_manager/app.py-159-def run_server(
+dataset_manager/app.py-160-    default_host: str = "127.0.0.1",
+dataset_manager/app.py:161:    default_entry: str = "dataset_manager",
+dataset_manager/app.py-162-    description: str = "MDV Dataset Manager & Data Collector",
+dataset_manager/app.py-163-) -> None:
+dataset_manager/app.py-164-    import uvicorn
+dataset_manager/app.py-165-
+dataset_manager/app.py-166-    args = build_arg_parser(
+dataset_manager/app.py-167-        default_host=default_host,
+dataset_manager/app.py:168:        default_entry=default_entry,
+dataset_manager/app.py-169-        description=description,
+dataset_manager/app.py-170-    ).parse_args()
+dataset_manager/app.py-171-    if args.mock:
+dataset_manager/app.py-172-        os.environ["MDV_COLLECTOR_MOCK"] = "1"
+dataset_manager/app.py-173-    if args.force_collector:
+dataset_manager/app.py-174-        os.environ["MDV_COLLECTOR_MODE"] = "on"
+dataset_manager/app.py-175-    elif args.disable_collector:
+dataset_manager/app.py-176-        os.environ["MDV_COLLECTOR_MODE"] = "off"
+dataset_manager/app.py:177:    os.environ["MDV_DEFAULT_ENTRY"] = args.entry
+dataset_manager/app.py-178-
+dataset_manager/app.py-179-    init_hardware_context(
+dataset_manager/app.py-180-        mock=True if args.mock else None,
+dataset_manager/app.py-181-        force_collector=True if args.force_collector else None,
+dataset_manager/app.py-182-        disable_collector=True if args.disable_collector else None,
+dataset_manager/app.py:183:        default_entry=args.entry,
+dataset_manager/app.py-184-        app_dir=CURRENT_DIR,
+dataset_manager/app.py-185-        reset=True,
+dataset_manager/app.py-186-    )
+dataset_manager/app.py-187-    uvicorn.run(app, host=args.host, port=args.port)
+dataset_manager/app.py-188-
+dataset_manager/app.py-189-
+dataset_manager/app.py-190-if __name__ == "__main__":
+dataset_manager/app.py:191:    is_standalone = (CURRENT_DIR / ".standalone_collector").is_file()
+dataset_manager/app.py-192-    run_server(
+dataset_manager/app.py-193-        default_host="0.0.0.0" if is_standalone else "127.0.0.1",
+dataset_manager/app.py:194:        default_entry="collector" if is_standalone else "dataset_manager",
+dataset_manager/app.py-195-    )
+--
+dataset_manager/services/hardware_context.py-26-    """전역 하드웨어 매니저 + 가용성 판별 + 1번→2번 진입 게이트 + 복귀 해제/재진입 자동 재연결."""
+dataset_manager/services/hardware_context.py-27-
+dataset_manager/services/hardware_context.py-28-    def __init__(
+dataset_manager/services/hardware_context.py-29-        self,
+dataset_manager/services/hardware_context.py-30-        *,
+dataset_manager/services/hardware_context.py-31-        mock: bool = False,
+dataset_manager/services/hardware_context.py-32-        force_collector: bool = False,
+dataset_manager/services/hardware_context.py-33-        disable_collector: bool = False,
+dataset_manager/services/hardware_context.py:34:        default_entry: str = "dataset_manager",
+dataset_manager/services/hardware_context.py-35-        app_dir: Optional[Path] = None,
+dataset_manager/services/hardware_context.py-36-    ) -> None:
+dataset_manager/services/hardware_context.py-37-        self.app_dir = app_dir or Path(__file__).resolve().parent.parent
+dataset_manager/services/hardware_context.py-38-        self.project_root = self.app_dir.parent
+dataset_manager/services/hardware_context.py-39-        self.mock = bool(mock)
+dataset_manager/services/hardware_context.py-40-        self.force_collector = bool(force_collector)
+dataset_manager/services/hardware_context.py-41-        self.disable_collector = bool(disable_collector)
+dataset_manager/services/hardware_context.py:42:        self.default_entry = "collector" if str(default_entry or "").strip().lower() == "collector" else "dataset_manager"
+dataset_manager/services/hardware_context.py-43-
+dataset_manager/services/hardware_context.py-44-        search_roots = [
+dataset_manager/services/hardware_context.py-45-            self.project_root / "test" / "sensor_calibration" / "test_input",
+dataset_manager/services/hardware_context.py-46-            self.project_root / "data_collector" / "compat" / "default_params",
+dataset_manager/services/hardware_context.py-47-            self.app_dir / "compat" / "default_params",
+dataset_manager/services/hardware_context.py-48-        ]
+dataset_manager/services/hardware_context.py-49-        self.camera = UnifiedCameraManager(
+dataset_manager/services/hardware_context.py-50-            config_path=self.app_dir / ".camera_cti_config.json",
+--
+dataset_manager/services/hardware_context.py-270-            self._capabilities = caps
+dataset_manager/services/hardware_context.py-271-        return self.get_capabilities(refresh=False)
+dataset_manager/services/hardware_context.py-272-
+dataset_manager/services/hardware_context.py-273-    def get_capabilities(self, refresh: bool = False) -> Dict[str, Any]:
+dataset_manager/services/hardware_context.py-274-        if refresh or self._capabilities is None:
+dataset_manager/services/hardware_context.py-275-            return self.refresh_capabilities()
+dataset_manager/services/hardware_context.py-276-        with self._lock:
+dataset_manager/services/hardware_context.py-277-            caps = dict(self._capabilities)
+dataset_manager/services/hardware_context.py:278:        caps["default_entry"] = self.default_entry
+dataset_manager/services/hardware_context.py-279-        caps["session"] = self.get_session_gate_status(caps)
+dataset_manager/services/hardware_context.py-280-        caps["control"] = self.get_control_status()
+dataset_manager/services/hardware_context.py-281-        return caps
+dataset_manager/services/hardware_context.py-282-
+dataset_manager/services/hardware_context.py-283-    def is_collector_enabled(self) -> bool:
+dataset_manager/services/hardware_context.py-284-        caps = self.get_capabilities(refresh=False)
+dataset_manager/services/hardware_context.py-285-        return bool(caps.get("collector_enabled", False))
+dataset_manager/services/hardware_context.py-286-
+--
+dataset_manager/services/hardware_context.py-481-_HW_CTX: Optional[HardwareContext] = None
+dataset_manager/services/hardware_context.py-482-
+dataset_manager/services/hardware_context.py-483-
+dataset_manager/services/hardware_context.py-484-def init_hardware_context(
+dataset_manager/services/hardware_context.py-485-    *,
+dataset_manager/services/hardware_context.py-486-    mock: Optional[bool] = None,
+dataset_manager/services/hardware_context.py-487-    force_collector: Optional[bool] = None,
+dataset_manager/services/hardware_context.py-488-    disable_collector: Optional[bool] = None,
+dataset_manager/services/hardware_context.py:489:    default_entry: Optional[str] = None,
+dataset_manager/services/hardware_context.py-490-    app_dir: Optional[Path] = None,
+dataset_manager/services/hardware_context.py-491-    reset: bool = False,
+dataset_manager/services/hardware_context.py-492-) -> HardwareContext:
+dataset_manager/services/hardware_context.py-493-    global _HW_CTX
+dataset_manager/services/hardware_context.py-494-    if _HW_CTX is not None and not reset:
+dataset_manager/services/hardware_context.py-495-        return _HW_CTX
+dataset_manager/services/hardware_context.py-496-
+dataset_manager/services/hardware_context.py-497-    env_mode = os.environ.get("MDV_COLLECTOR_MODE", "auto").strip().lower()
+dataset_manager/services/hardware_context.py-498-    eff_mock = (
+dataset_manager/services/hardware_context.py-499-        bool(mock)
+dataset_manager/services/hardware_context.py-500-        if mock is not None
+dataset_manager/services/hardware_context.py-501-        else os.environ.get("MDV_COLLECTOR_MOCK", "").strip().lower() in ("1", "true", "yes")
+dataset_manager/services/hardware_context.py-502-    )
+dataset_manager/services/hardware_context.py-503-    eff_force = bool(force_collector) if force_collector is not None else (env_mode in ("on", "force", "true", "1"))
+dataset_manager/services/hardware_context.py-504-    eff_disable = bool(disable_collector) if disable_collector is not None else (env_mode in ("off", "disable", "false", "0"))
+dataset_manager/services/hardware_context.py-505-    eff_entry = (
+dataset_manager/services/hardware_context.py:506:        str(default_entry).strip().lower()
+dataset_manager/services/hardware_context.py:507:        if default_entry is not None
+dataset_manager/services/hardware_context.py:508:        else os.environ.get("MDV_DEFAULT_ENTRY", "dataset_manager").strip().lower()
+dataset_manager/services/hardware_context.py-509-    )
+dataset_manager/services/hardware_context.py-510-
+dataset_manager/services/hardware_context.py-511-    if _HW_CTX is not None:
+dataset_manager/services/hardware_context.py-512-        _HW_CTX.shutdown()
+dataset_manager/services/hardware_context.py-513-
+dataset_manager/services/hardware_context.py-514-    _HW_CTX = HardwareContext(
+dataset_manager/services/hardware_context.py-515-        mock=eff_mock,
+dataset_manager/services/hardware_context.py-516-        force_collector=eff_force,
+dataset_manager/services/hardware_context.py-517-        disable_collector=eff_disable,
+dataset_manager/services/hardware_context.py:518:        default_entry=eff_entry,
+dataset_manager/services/hardware_context.py-519-        app_dir=app_dir,
+dataset_manager/services/hardware_context.py-520-    )
+dataset_manager/services/hardware_context.py-521-    return _HW_CTX
+dataset_manager/services/hardware_context.py-522-
+dataset_manager/services/hardware_context.py-523-
+dataset_manager/services/hardware_context.py-524-def get_hardware_context() -> HardwareContext:
+dataset_manager/services/hardware_context.py-525-    global _HW_CTX
+dataset_manager/services/hardware_context.py-526-    if _HW_CTX is None:
+--
+data_collector/build_standalone.py-46-        if src.is_dir():
+data_collector/build_standalone.py-47-            shutil.copytree(src, out_dir / "compat" / sub, ignore=_IGNORE, dirs_exist_ok=True)
+data_collector/build_standalone.py-48-
+data_collector/build_standalone.py-49-    # 4) requirements.txt, README.md 및 단독 실행 기본 진입 마커 생성
+data_collector/build_standalone.py-50-    if (CURRENT_DIR / "requirements.txt").is_file():
+data_collector/build_standalone.py-51-        shutil.copy2(CURRENT_DIR / "requirements.txt", out_dir / "requirements.txt")
+data_collector/build_standalone.py-52-    if (CURRENT_DIR / "README.md").is_file():
+data_collector/build_standalone.py-53-        shutil.copy2(CURRENT_DIR / "README.md", out_dir / "README.md")
+data_collector/build_standalone.py:54:    (out_dir / ".standalone_collector").write_text("collector\n", encoding="utf-8")
+data_collector/build_standalone.py-55-
+data_collector/build_standalone.py-56-    return out_dir
+data_collector/build_standalone.py-57-
+data_collector/build_standalone.py-58-
+data_collector/build_standalone.py-59-def main() -> None:
+data_collector/build_standalone.py-60-    parser = argparse.ArgumentParser(description="Build standalone MDV Data Collector bundle for Raspberry Pi")
+data_collector/build_standalone.py-61-    parser.add_argument(
+data_collector/build_standalone.py-62-        "--out",

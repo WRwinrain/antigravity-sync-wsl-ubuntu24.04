@@ -1,0 +1,83 @@
+Command exited with code 1.
+
+Command output:
+--- dataset_manager/routers/scenarios.py	2026-12-03 18:22:59.687567237 +0900
++++ data_collector/routers/scenarios.py	2026-12-15 17:14:02.946147314 +0900
+@@ -7,7 +7,7 @@
+ import cv2
+ from fastapi import APIRouter, HTTPException
+ 
+-from MDV.io import RESERVED_SCENARIO_SUBDIRS, VALID_IMAGE_EXTS
++from compat.mdv_bridge import RESERVED_SCENARIO_SUBDIRS, VALID_IMAGE_EXTS
+ from schemas.models import (
+     BatchDeleteScenariosRequest,
+     ScenarioCreateRequest,
+=== sensor_calibration ===
+--- dataset_manager/routers/sensor_calibration.py	2026-12-03 18:47:03.596846110 +0900
++++ data_collector/routers/sensor_calibration.py	2026-12-15 17:14:02.976147301 +0900
+@@ -9,12 +9,10 @@
+ from fastapi.responses import FileResponse
+ import numpy as np
+ 
+-from MDV.io import (
++from compat.mdv_bridge import (
+     RESERVED_SCENARIO_SUBDIRS,
+     VALID_IMAGE_EXTS,
+     extract_k_from_meta,
+-)
+-from MDV.sensors import (
+     get_sensor_handler,
+     get_sensor_preset,
+     load_sensor_presets,
+=== sensor_service ===
+--- dataset_manager/services/sensor_service.py	2026-12-03 18:47:01.836846591 +0900
++++ data_collector/services/sensor_service.py	2026-12-15 17:14:02.996147295 +0900
+@@ -6,8 +6,12 @@
+ 
+ from PIL import Image
+ 
+-from MDV.io import RESERVED_SCENARIO_SUBDIRS, VALID_IMAGE_EXTS
+-from MDV.sensors import get_sensor_preset, normalize_extrinsics
++from compat.mdv_bridge import (
++    RESERVED_SCENARIO_SUBDIRS,
++    VALID_IMAGE_EXTS,
++    get_sensor_preset,
++    normalize_extrinsics,
++)
+ from services.storage_service import atomic_write_json, safe_read_json
+ 
+ 
+=== requirements ===
+--- dataset_manager/requirements.txt	2026-10-29 13:47:12.504467205 +0900
++++ data_collector/requirements.txt	2026-12-15 17:21:33.702457892 +0900
+@@ -1,6 +1,27 @@
++# ==============================================================================
++# MDV Integrated Data Collector & Dataset Manager (Raspberry Pi 5 / Python 3.10)
++# ==============================================================================
++# 설치 예시 (권장: Python 3.10 가상환경):
++#   python3.10 -m venv .venv
++#   source .venv/bin/activate
++#   pip install -r data_collector/requirements.txt
++
++# 1. FastAPI 웹 서버 및 실시간 WebSocket
+ fastapi
+ uvicorn[standard]
+ python-multipart
+-pillow
++
++# 2. 영상 처리 및 수치 연산
++numpy
+ opencv-python
+-numpy
+\ 파일 끝 개행 문자 없음
++pillow
++
++# 3. 산업용 카메라 (Hikrobot MV-CA050-12GC, GigE Vision - Harvesters GenTL 표준)
++harvesters
++genicam
++
++# 4. I2C 다중 버스 및 1D(VL53L1X) / 8x8(VL53L5CX) ToF 센서
++smbus2
++sparkfun-qwiic-i2c
++sparkfun-qwiic-vl53l1x
++sparkfun-qwiic-vl53l5cx

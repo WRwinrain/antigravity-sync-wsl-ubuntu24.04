@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+5:class ScenarioCreateRequest(BaseModel):
+6-  root_dir: str = "test_dataset"
+7-  scenario_name: str
+8-  config: Optional[Dict[str, Any]] = None
+9-
+10-
+11-class ScenarioUpdateRequest(BaseModel):
+12-  root_dir: str = "test_dataset"
+13-  scenario_name: str
+14-  config: Dict[str, Any] = Field(default_factory=dict)
+15-

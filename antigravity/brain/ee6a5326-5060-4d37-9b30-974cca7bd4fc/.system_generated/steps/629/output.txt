@@ -1,0 +1,17 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+2026-12-16 16:40:22,461 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+  OK: version=4.1.0, default_entry=collector, collector_enabled=True
+  OK: live-overlay-config default OFF & RAM persistence verified
+  OK: /api/collector/sensor-default-intrinsics verified for tof_zone & tof_1d
+=== [3/6] Testing Mock Camera/Sensor Connect, Safe GenTL Scan & Disconnect Guard ===
+2026-12-16 16:40:22,819 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 16:40:23,002 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 198, in <module>
+    assert st == 200 and cam_res.get("camera", {}).get("connected"), f"Camera connect failed: {st} {cam_res}"
+AssertionError: Camera connect failed: 200 {'status': 'success', 'camera': {'state': 'CONNECTED', 'ever_connected': True, 'backend': 'genicam', 'mock': True, 'cti_path': '/opt/MVS/lib/aarch64/MvProducerGEV.cti', 'cti_exists': False, 'device_index': 0, 'device_label': 'Mock MV-CA050-12GC (2448x2048)', 'device_info': {'index': 0, 'model': 'Mock MV-CA050-12GC (2448x2048)', 'serial_number': 'MOCK', 'tl_type': 'GEV'}, 'node_summary': {'Width': 2448, 'Height': 2048, 'PixelFormat': 'BGR8_MOCK', 'ExposureTime': 10000.0}, 'swap_rb': False, 'last_error': '', 'reconnect_count': 0, 'can_quick_reconnect': True, 'fps': 0.0, 'frame_id': 0, 'resolution': None, 'pixel_format': None, 'is_recording': False, 'rec_include_sensors': False, 'rec_elapsed_s': 0.0, 'rec_frames': 0, 'rec_dropped': 0, 'rec_output_dir': None, 'rec_output_path': None, 'rec_csv_rows': {}, 'rec_stop_reason': '', 'rec_disk_alert': None, 'rec_free_mb': None}, 'session': {'camera_connected_once': True, 'sensor_connected_once': False, 'camera_connected_now': True, 'sensor_connected_now': False, 'sensor_available': True, 'can_enter_dataset_mode': False, 'gate_reason': '1번 화면에서 센서를 최소 1회 연결하세요.', 'has_resume_snapshot': False}}

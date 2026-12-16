@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/MDV/hardware/sync_capture.py starting at line 1 (+98/-32 lines).

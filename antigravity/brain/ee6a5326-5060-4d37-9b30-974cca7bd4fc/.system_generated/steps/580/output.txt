@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+687:        dc_toast_cam_lost_runtime: "⚠️ 카메라 연결이 끊어졌습니다 ({state})",
+1381:        dc_toast_cam_lost_runtime: "⚠️ Camera connection lost ({state})",

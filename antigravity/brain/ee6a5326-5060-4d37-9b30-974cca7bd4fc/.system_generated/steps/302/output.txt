@@ -1,0 +1,29 @@
+Command exited with code 1.
+
+Command output:
+2026-12-16 13:33:13,410 [INFO] dataset_manager: MDV Dataset Manager v4.0 시작 (collector_enabled=True, mode=mock, mock=True, vendored_mdv=False)
+2026-12-16 13:33:13,632 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 13:33:13,641 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 13:33:13,641 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 13:33:13,642 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS 1] Normal preview + telemetry HUD fields: {'width': 2448, 'height': 2048} {'width': 1224, 'height': 1024}
+[PASS 2] Focus Zoom 4.0x ROI={'x1': 306, 'y1': 1280, 'x2': 918, 'y2': 1792, 'width': 612, 'height': 512}, sharpness=11.5
+[PASS 3] Single-active MJPEG session invalidation OK
+2026-12-16 13:33:14,351 [INFO] services.hardware_context: [HardwareContext] Dataset Manager 복귀로 하드웨어 해제 (스냅샷: cam=True, sensors=2)
+2026-12-16 13:33:14,386 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 13:33:14,387 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 13:33:14,387 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 13:33:14,387 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+[PASS 4] Leave clears ghost frame & focus_zoom; concurrent Option B reconnect OK
+2026-12-16 13:33:14,756 [INFO] services.hardware_context: [HardwareContext] Dataset Manager 복귀로 하드웨어 해제 (스냅샷: cam=True, sensors=2)
+usage: build_standalone.py [-h] [--out OUT]
+build_standalone.py: error: unrecognized arguments: --output /tmp/mdv_standalone_verify_uzqwvbfc/bundle
+2026-12-16 13:33:14,948 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v4_focus_stability.py", line 179, in <module>
+    main()
+  File "/tmp/test_v4_focus_stability.py", line 154, in main
+    subprocess.check_call(
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/subprocess.py", line 369, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/home/winrain/projects/MonoDistVision/venvs/base/bin/python', '/home/winrain/projects/MonoDistVision/data_collector/build_standalone.py', '--output', '/tmp/mdv_standalone_verify_uzqwvbfc/bundle']' returned non-zero exit status 2.

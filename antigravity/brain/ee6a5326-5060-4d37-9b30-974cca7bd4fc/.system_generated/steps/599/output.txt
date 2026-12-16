@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 67, in <module>
+    assert agg.aggregation["rejected_outlier_samples"] >= 1, f"expected outlier rejected, got {agg.aggregation}"
+KeyError: 'rejected_outlier_samples'

@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+합계 108
+drwxr-xr-x 2 winrain winrain 4096 12월  2 11:07 .
+drwxr-xr-x 5 winrain winrain 4096 12월  2 11:07 ..
+-rw-r--r-- 1 winrain winrain 4252 12월  2 11:04 activate
+-rw-r--r-- 1 winrain winrain 2681 12월  2 11:04 activate.bat
+-rw-r--r-- 1 winrain winrain 2631 12월  2 11:04 activate.csh
+-rw-r--r-- 1 winrain winrain 4342 12월  2 11:04 activate.fish
+-rw-r--r-- 1 winrain winrain 3959 12월  2 11:04 activate.nu
+-rw-r--r-- 1 winrain winrain 2765 12월  2 11:04 activate.ps1
+-rw-r--r-- 1 winrain winrain 3867 12월  2 11:04 activate.xsh
+-rw-r--r-- 1 winrain winrain 2383 12월  2 11:04 activate_this.py
+-rw-r--r-- 1 winrain winrain 1730 12월  2 11:04 deactivate.bat
+-rwxr-xr-x 1 winrain winrain  338 12월  2 11:07 dotenv
+-rwxr-xr-x 1 winrain winrain  342 12월  2 11:07 f2py
+-rwxr-xr-x 1 winrain winrain  336 12월  2 11:07 fastapi
+-rwxr-xr-x 1 winrain winrain  343 12월  2 11:07 fonttools
+-rwxr-xr-x 1 winrain winrain  333 12월  2 11:07 idna
+-rwxr-xr-x 1 winrain winrain  359 12월  2 11:07 normalizer
+-rwxr-xr-x 1 winrain winrain  342 12월  2 11:07 numpy-config
+-rw-r--r-- 1 winrain winrain 1219 12월  2 11:04 pydoc.bat
+-rwxr-xr-x 1 winrain winrain  340 12월  2 11:07 pyftmerge
+-rwxr-xr-x 1 winrain winrain  341 12월  2 11:07 pyftsubset
+lrwxrwxrwx 1 winrain winrain   53 12월  2 11:04 python -> /home/winrain/miniconda3/envs/unidepth/bin/python3.10
+lrwxrwxrwx 1 winrain winrain    6 12월  2 11:04 python3 -> python
+lrwxrwxrwx 1 winrain winrain    6 12월  2 11:04 python3.10 -> python
+-rwxr-xr-x 1 winrain winrain  338 12월  2 11:07 ttx
+-rwxr-xr-x 1 winrain winrain  337 12월  2 11:07 uvicorn
+-rwxr-xr-x 1 winrain winrain  337 12월  2 11:07 watchfiles
+-rwxr-xr-x 1 winrain winrain  339 12월  2 11:07 websockets

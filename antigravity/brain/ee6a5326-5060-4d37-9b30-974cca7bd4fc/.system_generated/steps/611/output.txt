@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+2026-12-16 16:39:24,121 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 121, in <module>
+    raise RuntimeError("Server did not start in time")
+RuntimeError: Server did not start in time

@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /tmp/test_v410_e2e.py (+15/-5 lines).

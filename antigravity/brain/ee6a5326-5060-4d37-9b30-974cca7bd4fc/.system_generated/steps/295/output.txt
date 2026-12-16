@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+i18n keys: ko=581, en=581
+i18n refs OK: html=326, js_t=231, missing=0
+Traceback (most recent call last):
+  File "<stdin>", line 28, in <module>
+AssertionError: Missing JS handlers: {'if'}

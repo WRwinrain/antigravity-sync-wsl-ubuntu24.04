@@ -1,0 +1,55 @@
+Duration: 17s
+Command exited with code 139.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+INFO:     Started server process [270889]
+INFO:     Waiting for application startup.
+2026-12-16 16:39:38,227 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18933 (Press CTRL+C to quit)
+INFO:     127.0.0.1:38060 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38070 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38086 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38102 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38108 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38118 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38124 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38140 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38148 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38156 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38166 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38172 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38176 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38192 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38196 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38198 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38200 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38210 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38222 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38238 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38250 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38256 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38268 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38276 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38278 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38286 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38302 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38310 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38314 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38322 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38336 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38350 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38356 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38360 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38372 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38384 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38386 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38388 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:38396 - "GET /api/collector/capabilities HTTP/1.1" 404 Not Found
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 123, in <module>
+    raise RuntimeError(f"Server did not start in time: {last_exc}")
+RuntimeError: Server did not start in time: HTTP Error 404: Not Found

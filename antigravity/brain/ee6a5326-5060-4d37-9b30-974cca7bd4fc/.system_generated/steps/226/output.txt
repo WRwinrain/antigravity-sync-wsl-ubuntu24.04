@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+ M data_collector/README.md
+ M data_collector/app.py
+ D data_collector/compat/mdv_bridge.py
+ D data_collector/hardware/__init__.py
+ D data_collector/hardware/camera_driver.py
+ D data_collector/hardware/i2c_scanner.py
+ D data_collector/hardware/sensor_hub.py
+ D data_collector/hardware/sync_capture.py
+ D data_collector/hardware/tof_1d_driver.py
+ D data_collector/hardware/tof_8x8_driver.py
+ D data_collector/hardware/types.py
+ D data_collector/routers/__init__.py
+ D data_collector/routers/calibration.py
+ D data_collector/routers/collector.py
+ D data_collector/routers/hardware_camera.py
+ D data_collector/routers/hardware_sensors.py
+ D data_collector/routers/images.py
+ D data_collector/routers/scenarios.py
+ D data_collector/routers/sensor_calibration.py
+ D data_collector/schemas/__init__.py
+ D data_collector/schemas/collector_models.py
+ D data_collector/schemas/models.py
+ D data_collector/services/__init__.py
+ D data_collector/services/calibration_service.py
+ D data_collector/services/image_service.py
+ D data_collector/services/live_overlay_service.py
+ D data_collector/services/sensor_service.py
+ D data_collector/services/storage_service.py
+ D data_collector/static/css/style.css
+ D data_collector/static/index.html
+ D data_collector/static/js/api.js
+ D data_collector/static/js/calibration.js
+ D data_collector/static/js/canvas.js
+ D data_collector/static/js/collector_live.js
+ D data_collector/static/js/explorer.js
+ D data_collector/static/js/i18n.js
+ D data_collector/static/js/main.js
+ D data_collector/static/js/measurements.js
+ D data_collector/static/js/sensor_calibration.js
+ D data_collector/static/js/state.js
+ M dataset_manager/app.py
+ M dataset_manager/requirements.txt
+ M dataset_manager/routers/scenarios.py
+ M dataset_manager/routers/sensor_calibration.py
+ M dataset_manager/services/sensor_service.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/calibration.js
+ M dataset_manager/static/js/explorer.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+ M dataset_manager/static/js/sensor_calibration.js
+ M dataset_manager/static/js/state.js
+?? MDV/hardware/
+?? backup/
+?? data_collector/build_standalone.py
+?? dataset_manager/.camera_cti_config.json
+?? dataset_manager/compat/
+?? dataset_manager/routers/dataset_collector.py
+?? dataset_manager/routers/hardware_camera.py
+?? dataset_manager/routers/hardware_sensors.py

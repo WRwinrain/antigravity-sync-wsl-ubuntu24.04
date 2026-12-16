@@ -1,0 +1,37 @@
+Command exited with code 0.
+
+Command output:
+---
+03d3fc6 (HEAD -> main, origin/main) 샘플 결과데이터 삭제
+0affbc8 add new function data_collector
+c0fa6cf 센서 데이터 관리 및 보정 기능 추가
+e784efa 깊이 추정 정보 파일 저장 기능 추가 및 센서보정 테스트 코드 추가
+a321235 first commit
+---
+합계 328
+drwxr-xr-x 18 winrain winrain   4096 12월 15 17:39 .
+dr-xr-xr-x  3 winrain winrain     60 12월 16 12:10 ..
+drwxr-xr-x  8 winrain winrain   4096 12월 15 17:49 .git
+-rw-r--r--  1 winrain winrain    606 12월  1 13:43 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+drwxr-xr-x  6 winrain winrain   4096 12월  3 16:50 MDV
+-rw-r--r--  1 winrain winrain  11415 12월  3 18:03 README.md
+drwxrwxrwx  2 winrain winrain   4096 12월  3 17:55 __pycache__
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxrwxrwx  9 winrain winrain   4096 12월 15 17:21 data_collector
+drwxr-xr-x  7 winrain winrain   4096 11월  5 13:41 dataset_manager
+drwxrwxrwx  8 winrain winrain   4096 11월 24 14:17 depth_algo
+-rw-r--r--  1 winrain winrain  55138 12월  3 16:54 execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  3 17:55 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34145 12월  3 18:53 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  26605 12월  3 18:53 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 11월 30 17:36 requires
+drwxrwxrwx  3 winrain winrain   4096 12월  2 13:21 scripts
+drwxr-xr-x  4 winrain winrain   4096 12월 15 11:26 test
+drwxr-xr-x  4 winrain winrain   4096 12월  4 15:01 test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 test_result
+drwxr-xr-x  3 winrain winrain   4096 12월  2 11:04 venvs
+-rw-r--r--  1 winrain winrain  14661 12월  3 18:53 version.md

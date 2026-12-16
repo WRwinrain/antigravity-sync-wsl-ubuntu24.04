@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+i18n keys: ko=567, en=567
+missing data-i18n in ko: []
+Missing t() key in collector_core.js: dcViewerStreamImg
+Missing t() key in collector_core.js: dcViewerStreamImg
+Missing t() key in collector_core.js: sensorLiveCameraPreviewImg
+Missing t() key in collector_core.js: div
+Missing t() key in collector_core.js: 2d
+Missing t() key in collector_viewer.js: option
+Missing t() key in collector_viewer.js: x
+Missing t() key in collector_viewer.js: dcViewerCaptureFlash
+Missing t() key in collector_viewer.js: dcViewerCaptureFlash
+Missing t() key in collector_dataset.js: calibCapStreamImg
+Missing t() key in collector_dataset.js: calibCapStreamImg
+Missing t() key in collector_dataset.js: calibCapFlash
+Missing t() key in collector_dataset.js: sensorLiveCameraPreviewImg
+Missing t() key in collector_dataset.js: dsCapStreamImg
+Missing t() key in collector_dataset.js: dsCapStreamImg
+Missing t() key in collector_dataset.js: dsCapFlash
+Missing t() key in collector_dataset.js: dsCapFlash
+missing DOM IDs in collector_*.js: []
+missing handler functions: ['preventDefault']

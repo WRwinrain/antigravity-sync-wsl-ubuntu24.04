@@ -1,0 +1,19 @@
+Command exited with code 2.
+
+Command output:
+grep: dataset_manager/routers/camera.py: 그런 파일이나 디렉터리가 없습니다
+grep: dataset_manager/routers/sensors_hw.py: 그런 파일이나 디렉터리가 없습니다
+dataset_manager/routers/system.py:7:from fastapi import APIRouter, Body, Depends, Query, Request
+dataset_manager/routers/system.py:12:router = APIRouter(prefix="/api/system", tags=["system"])
+dataset_manager/routers/system.py:22:@router.get("/capabilities")
+dataset_manager/routers/system.py:32:@router.post("/collector/enter")
+dataset_manager/routers/system.py:44:@router.post("/collector/leave")
+dataset_manager/routers/system.py:55:@router.post("/collector/claim-control")
+dataset_manager/routers/raw_collector.py:5:from fastapi import APIRouter, Depends, HTTPException, Query
+dataset_manager/routers/raw_collector.py:28:router = APIRouter(prefix="/api/raw", tags=["raw_collector"])
+dataset_manager/routers/raw_collector.py:31:@router.get("/disk-info")
+dataset_manager/routers/raw_collector.py:49:@router.post("/save-sensors")
+dataset_manager/routers/raw_collector.py:67:@router.post("/save-image")
+dataset_manager/routers/raw_collector.py:84:@router.post("/save-sync")
+dataset_manager/routers/raw_collector.py:103:@router.post("/record/start")
+dataset_manager/routers/raw_collector.py:128:@router.post("/record/stop")

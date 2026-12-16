@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+i18n keys: ko=612, en=612
+i18n refs OK: html=339, js_t=250, missing=0
+HTML handlers OK: 128 checked, missing=0
+collector_core.js DOM IDs OK: 42 checked, missing=0
+collector_viewer.js DOM IDs OK: 59 checked, missing=0
+collector_dataset.js DOM IDs OK: 44 checked, missing=0
+ALL STATIC AUDITS PASSED!

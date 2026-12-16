@@ -1,0 +1,408 @@
+Command exited with code 0.
+
+Command output:
+.
+./MDV
+./MDV/__init__.py
+./MDV/analysis.py
+./MDV/calibrators
+./MDV/calibrators/__init__.py
+./MDV/calibrators/base.py
+./MDV/calibrators/inverse.py
+./MDV/calibrators/linear.py
+./MDV/calibrators/registry.py
+./MDV/dist.py
+./MDV/env.py
+./MDV/estimators
+./MDV/estimators/__init__.py
+./MDV/estimators/base.py
+./MDV/estimators/depth_anything.py
+./MDV/estimators/metadepth.py
+./MDV/estimators/metric3d.py
+./MDV/estimators/nddepth.py
+./MDV/estimators/patchrefinerv2.py
+./MDV/estimators/unidepth.py
+./MDV/estimators/zoedepth.py
+./MDV/io.py
+./MDV/sensors
+./MDV/sensors/__init__.py
+./MDV/sensors/base.py
+./MDV/sensors/presets.json
+./MDV/sensors/registry.py
+./MDV/sensors/samples
+./MDV/sensors/tof_1d.py
+./MDV/sensors/tof_zone.py
+./MDV/util.py
+./MDV/visualize.py
+./README.md
+./checkerboard
+./checkerboard/app.py
+./checkerboard/requirements.txt
+./checkpoint
+./checkpoint/metadepth
+./checkpoint/metadepth/README.md
+./checkpoint/metadepth/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+./checkpoint/metadepth/hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+./checkpoint/nddepth
+./checkpoint/nddepth/README.md
+./checkpoint/nddepth/kittieigen.pth
+./checkpoint/nddepth/kittiofficial.pth
+./checkpoint/nddepth/nyu.pth
+./checkpoint/patchrefinerv2
+./checkpoint/patchrefinerv2/README.md
+./checkpoint/patchrefinerv2/prv2E_cityscapes.pth
+./checkpoint/patchrefinerv2/prv2M_u4k.pth
+./data_collector
+./data_collector/README.md
+./data_collector/app.py
+./data_collector/compat
+./data_collector/compat/__init__.py
+./data_collector/compat/default_params
+./data_collector/compat/default_params/01_1DToF_sample.json
+./data_collector/compat/default_params/02_8x8ToF_sample.json
+./data_collector/compat/mdv_bridge.py
+./data_collector/compat/vendored_mdv
+./data_collector/compat/vendored_mdv/__init__.py
+./data_collector/compat/vendored_mdv/io.py
+./data_collector/compat/vendored_mdv/sensors
+./data_collector/hardware
+./data_collector/hardware/__init__.py
+./data_collector/hardware/camera_driver.py
+./data_collector/hardware/i2c_scanner.py
+./data_collector/hardware/sensor_hub.py
+./data_collector/hardware/sync_capture.py
+./data_collector/hardware/tof_1d_driver.py
+./data_collector/hardware/tof_8x8_driver.py
+./data_collector/hardware/types.py
+./data_collector/requirements.txt
+./data_collector/routers
+./data_collector/routers/__init__.py
+./data_collector/routers/calibration.py
+./data_collector/routers/collector.py
+./data_collector/routers/hardware_camera.py
+./data_collector/routers/hardware_sensors.py
+./data_collector/routers/images.py
+./data_collector/routers/scenarios.py
+./data_collector/routers/sensor_calibration.py
+./data_collector/schemas
+./data_collector/schemas/__init__.py
+./data_collector/schemas/collector_models.py
+./data_collector/schemas/models.py
+./data_collector/services
+./data_collector/services/__init__.py
+./data_collector/services/calibration_service.py
+./data_collector/services/image_service.py
+./data_collector/services/live_overlay_service.py
+./data_collector/services/sensor_service.py
+./data_collector/services/storage_service.py
+./data_collector/static
+./data_collector/static/css
+./data_collector/static/css/style.css
+./data_collector/static/index.html
+./data_collector/static/js
+./data_collector/static/js/api.js
+./data_collector/static/js/calibration.js
+./data_collector/static/js/canvas.js
+./data_collector/static/js/collector_live.js
+./data_collector/static/js/explorer.js
+./data_collector/static/js/i18n.js
+./data_collector/static/js/main.js
+./data_collector/static/js/measurements.js
+./data_collector/static/js/sensor_calibration.js
+./data_collector/static/js/state.js
+./dataset_manager
+./dataset_manager/app.py
+./dataset_manager/requirements.txt
+./dataset_manager/routers
+./dataset_manager/routers/__init__.py
+./dataset_manager/routers/calibration.py
+./dataset_manager/routers/images.py
+./dataset_manager/routers/scenarios.py
+./dataset_manager/routers/sensor_calibration.py
+./dataset_manager/schemas
+./dataset_manager/schemas/__init__.py
+./dataset_manager/schemas/models.py
+./dataset_manager/services
+./dataset_manager/services/__init__.py
+./dataset_manager/services/calibration_service.py
+./dataset_manager/services/image_service.py
+./dataset_manager/services/sensor_service.py
+./dataset_manager/services/storage_service.py
+./dataset_manager/static
+./dataset_manager/static/css
+./dataset_manager/static/css/style.css
+./dataset_manager/static/index.html
+./dataset_manager/static/js
+./dataset_manager/static/js/api.js
+./dataset_manager/static/js/calibration.js
+./dataset_manager/static/js/canvas.js
+./dataset_manager/static/js/explorer.js
+./dataset_manager/static/js/i18n.js
+./dataset_manager/static/js/main.js
+./dataset_manager/static/js/measurements.js
+./dataset_manager/static/js/sensor_calibration.js
+./dataset_manager/static/js/state.js
+./depth_algo
+./depth_algo/depth_anything_3
+./depth_algo/depth_anything_3/api.py
+./depth_algo/depth_anything_3/cfg.py
+./depth_algo/depth_anything_3/configs
+./depth_algo/depth_anything_3/configs/da3-base.yaml
+./depth_algo/depth_anything_3/configs/da3-giant.yaml
+./depth_algo/depth_anything_3/configs/da3-large.yaml
+./depth_algo/depth_anything_3/configs/da3-small.yaml
+./depth_algo/depth_anything_3/configs/da3metric-large.yaml
+./depth_algo/depth_anything_3/configs/da3mono-large.yaml
+./depth_algo/depth_anything_3/configs/da3nested-giant-large.yaml
+./depth_algo/depth_anything_3/model
+./depth_algo/depth_anything_3/model/__init__.py
+./depth_algo/depth_anything_3/model/cam_dec.py
+./depth_algo/depth_anything_3/model/cam_enc.py
+./depth_algo/depth_anything_3/model/da3.py
+./depth_algo/depth_anything_3/model/dinov2
+./depth_algo/depth_anything_3/model/dpt.py
+./depth_algo/depth_anything_3/model/dualdpt.py
+./depth_algo/depth_anything_3/model/gs_adapter.py
+./depth_algo/depth_anything_3/model/gsdpt.py
+./depth_algo/depth_anything_3/model/reference_view_selector.py
+./depth_algo/depth_anything_3/model/utils
+./depth_algo/depth_anything_3/registry.py
+./depth_algo/depth_anything_3/specs.py
+./depth_algo/depth_anything_3/utils
+./depth_algo/depth_anything_3/utils/alignment.py
+./depth_algo/depth_anything_3/utils/api_helpers.py
+./depth_algo/depth_anything_3/utils/camera_trj_helpers.py
+./depth_algo/depth_anything_3/utils/constants.py
+./depth_algo/depth_anything_3/utils/export
+./depth_algo/depth_anything_3/utils/geometry.py
+./depth_algo/depth_anything_3/utils/gsply_helpers.py
+./depth_algo/depth_anything_3/utils/io
+./depth_algo/depth_anything_3/utils/layout_helpers.py
+./depth_algo/depth_anything_3/utils/logger.py
+./depth_algo/depth_anything_3/utils/memory.py
+./depth_algo/depth_anything_3/utils/model_loading.py
+./depth_algo/depth_anything_3/utils/parallel_utils.py
+./depth_algo/depth_anything_3/utils/pca_utils.py
+./depth_algo/depth_anything_3/utils/pose_align.py
+./depth_algo/depth_anything_3/utils/ray_utils.py
+./depth_algo/depth_anything_3/utils/read_write_model.py
+./depth_algo/depth_anything_3/utils/registry.py
+./depth_algo/depth_anything_3/utils/sh_helpers.py
+./depth_algo/depth_anything_3/utils/visualize.py
+./depth_algo/metadepth
+./depth_algo/metadepth/LICENSE
+./depth_algo/metadepth/__init__.py
+./depth_algo/metadepth/cnn
+./depth_algo/metadepth/cnn/__init__.py
+./depth_algo/metadepth/cnn/encoder.py
+./depth_algo/metadepth/da2
+./depth_algo/metadepth/da2/__init__.py
+./depth_algo/metadepth/da2/dpt.py
+./depth_algo/metadepth/mogev2
+./depth_algo/metadepth/mogev2/__init__.py
+./depth_algo/metadepth/mogev2/modules.py
+./depth_algo/metadepth/mogev2/moge_v2.py
+./depth_algo/metadepth/mogev2/utils.py
+./depth_algo/nddepth
+./depth_algo/nddepth/nddepth
+./depth_algo/nddepth/nddepth/networks
+./depth_algo/nddepth/nddepth_kittiofficial
+./depth_algo/nddepth/nddepth_kittiofficial/networks
+./depth_algo/patchrefinerv2
+./depth_algo/patchrefinerv2/upstream
+./depth_algo/patchrefinerv2/upstream/configs
+./depth_algo/patchrefinerv2/upstream/estimator
+./depth_algo/patchrefinerv2/upstream/external
+./depth_algo/unidepth
+./depth_algo/unidepth/layers
+./depth_algo/unidepth/layers/__init__.py
+./depth_algo/unidepth/layers/activation.py
+./depth_algo/unidepth/layers/attention.py
+./depth_algo/unidepth/layers/convnext.py
+./depth_algo/unidepth/layers/drop_path.py
+./depth_algo/unidepth/layers/layer_scale.py
+./depth_algo/unidepth/layers/mlp.py
+./depth_algo/unidepth/layers/nystrom_attention.py
+./depth_algo/unidepth/layers/positional_encoding.py
+./depth_algo/unidepth/layers/upsample.py
+./depth_algo/unidepth/models
+./depth_algo/unidepth/models/__init__.py
+./depth_algo/unidepth/models/backbones
+./depth_algo/unidepth/models/encoder.py
+./depth_algo/unidepth/models/unidepthv1
+./depth_algo/unidepth/models/unidepthv2
+./depth_algo/unidepth/ops
+./depth_algo/unidepth/ops/__init__.py
+./depth_algo/unidepth/ops/extract_patches
+./depth_algo/unidepth/ops/knn
+./depth_algo/unidepth/ops/losses
+./depth_algo/unidepth/ops/scheduler.py
+./depth_algo/unidepth/utils
+./depth_algo/unidepth/utils/__init__.py
+./depth_algo/unidepth/utils/camera.py
+./depth_algo/unidepth/utils/chamfer_distance.py
+./depth_algo/unidepth/utils/constants.py
+./depth_algo/unidepth/utils/coordinate.py
+./depth_algo/unidepth/utils/distributed.py
+./depth_algo/unidepth/utils/ema_torch.py
+./depth_algo/unidepth/utils/evaluation_depth.py
+./depth_algo/unidepth/utils/geometric.py
+./depth_algo/unidepth/utils/misc.py
+./depth_algo/unidepth/utils/positional_embedding.py
+./depth_algo/unidepth/utils/sht.py
+./depth_algo/unidepth/utils/validation.py
+./depth_algo/unidepth/utils/visualization.py
+./depth_algo/zoedepth
+./depth_algo/zoedepth/models
+./depth_algo/zoedepth/models/__init__.py
+./depth_algo/zoedepth/models/base_models
+./depth_algo/zoedepth/models/builder.py
+./depth_algo/zoedepth/models/depth_model.py
+./depth_algo/zoedepth/models/layers
+./depth_algo/zoedepth/models/model_io.py
+./depth_algo/zoedepth/models/zoedepth
+./depth_algo/zoedepth/models/zoedepth_nk
+./depth_algo/zoedepth/utils
+./depth_algo/zoedepth/utils/__init__.py
+./depth_algo/zoedepth/utils/arg_utils.py
+./depth_algo/zoedepth/utils/config.py
+./depth_algo/zoedepth/utils/easydict
+./depth_algo/zoedepth/utils/geometry.py
+./depth_algo/zoedepth/utils/misc.py
+./execute_all.py
+./export_chart_datasets.py
+./module_guide_algorithm.md
+./module_guide_sensor.md
+./note.md
+./report_chart_data
+./report_chart_data/benchmark_chart_datasets.xlsx
+./report_chart_data/csv
+./report_chart_data/csv/chart1_algorithm_all_backbones_aggregated.csv
+./report_chart_data/csv/chart1_algorithm_detail_range_performance.csv
+./report_chart_data/csv/chart1_algorithm_overall_error.csv
+./report_chart_data/csv/chart1_algorithm_range_performance.csv
+./report_chart_data/csv/chart2_all_backbones_range_summary.csv
+./report_chart_data/csv/chart2_backbone_model_comparison.csv
+./report_chart_data/csv/chart2_best_backbone_by_distance.csv
+./report_chart_data/csv/chart2_best_backbone_by_distance_std.csv
+./report_chart_data/csv/chart3_deviation_group_members.csv
+./report_chart_data/csv/chart3_distance_by_algorithm.csv
+./report_chart_data/csv/chart3_distance_by_algorithm_std.csv
+./report_chart_data/csv/chart3_distance_overall_and_groups.csv
+./report_chart_data/csv/chart4_all_models_by_distance_matrix.csv
+./report_chart_data/csv/chart4_angle_accuracy_1d.csv
+./report_chart_data/csv/chart4_angle_pitch_1d.csv
+./report_chart_data/csv/chart4_angle_yaw_1d.csv
+./report_chart_data/csv/chart4_best_model_per_distance.csv
+./report_chart_data/csv/chart5_angle_pitch_yaw_heatmap.csv
+./report_chart_data/csv/chart5_angle_pitch_yaw_matrix.csv
+./report_chart_data/csv/chart6_track_abcd_comparison.csv
+./report_chart_data/csv/chart6_track_abcd_short_range.csv
+./report_chart_data/csv/chart6_track_abcd_unidepth_da3_detail.csv
+./report_chart_data/csv/chart6_track_abcd_very_short_range.csv
+./report_chart_data/csv/chart7_inference_time_all_tracks.csv
+./report_chart_data/csv/chart7_inference_time_and_tradeoff.csv
+./report_chart_data/csv/chart7_single_vs_multi_by_distance.csv
+./report_chart_data/csv/chart7_single_vs_multi_object.csv
+./report_chart_data/csv/chart8_gt_vs_estimated_scatter.csv
+./report_chart_data/csv/chart8_inference_time_all_tracks.csv
+./report_chart_data/csv/chart8_inference_time_and_tradeoff.csv
+./report_chart_data/csv/chart8_single_vs_multi_by_distance.csv
+./report_chart_data/csv/chart8_single_vs_multi_object.csv
+./report_chart_data/csv/chart9_vram_all_tracks.csv
+./report_chart_data/csv/chart9_vram_comparison.csv
+./requires
+./requires/0.requirements_common.txt
+./requires/1.requirements_unidepth.txt
+./requires/2.requirements_metric3dv2.txt
+./requires/3.requirements_zoedepth.txt
+./requires/4.requirements_depthanything.txt
+./requires/5.requirements_nddepth.txt
+./requires/6_requirements_patchrefinerv2.txt
+./requires/7.requirements_metadepth.txt
+./scripts
+./scripts/1.run_unidepth.py
+./scripts/2.run_metric3d.py
+./scripts/3.run_zoedepth.py
+./scripts/4.run_depth_anything.py
+./scripts/5.run_nddepth.py
+./scripts/6.run_patchrefinerv2.py
+./scripts/7.run_metadepth.py
+./test
+./test/data_collection
+./test/data_collection/README.md
+./test/data_collection/i2c_utils.py
+./test/data_collection/requirements_rpi.txt
+./test/data_collection/test_1d_tof.py
+./test/data_collection/test_8x8_tof.py
+./test/data_collection/test_camera.py
+./test/data_collection/test_camera_nopatch.py
+./test/sensor_calibration
+./test/sensor_calibration/ToF_Sensor_Depth_Calibration_Report_EN.docx
+./test/sensor_calibration/ToF_Sensor_Depth_Calibration_Report_KO.docx
+./test/sensor_calibration/test_da3_sensor_distance.py
+./test/sensor_calibration/test_input
+./test/sensor_calibration/test_input/01_1DToF_sample
+./test/sensor_calibration/test_input/02_8x8ToF_sample
+./test/sensor_calibration/test_output
+./test_dataset
+./test_dataset/01_1DToF_sample
+./test_dataset/01_1DToF_sample/001. Image_20260828160535698
+./test_dataset/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.bmp
+./test_dataset/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.json
+./test_dataset/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.raw_backup
+./test_dataset/01_1DToF_sample/002. Image_20260828160644358
+./test_dataset/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.bmp
+./test_dataset/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.json
+./test_dataset/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.raw_backup
+./test_dataset/01_1DToF_sample/003. Image_20260828160813612
+./test_dataset/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.bmp
+./test_dataset/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.json
+./test_dataset/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.raw_backup
+./test_dataset/01_1DToF_sample/004. Image_20260828160925872
+./test_dataset/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.bmp
+./test_dataset/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.json
+./test_dataset/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.raw_backup
+./test_dataset/01_1DToF_sample/01_1DToF_sample.json
+./test_dataset/01_1DToF_sample/calibration
+./test_dataset/01_1DToF_sample/calibration/001. Image_20261104121508400.bmp
+./test_dataset/01_1DToF_sample/calibration/002. Image_20261104121645839.bmp
+./test_dataset/01_1DToF_sample/calibration/003. Image_20261104120947519.bmp
+./test_dataset/01_1DToF_sample/calibration/004. Image_20261104121029012.bmp
+./test_dataset/01_1DToF_sample/calibration/005. Image_20261104121104879.bmp
+./test_dataset/01_1DToF_sample/calibration/006. Image_20261104121233789.bmp
+./test_dataset/01_1DToF_sample/calibration/007. Image_20261104121400640.bmp
+./test_dataset/01_1DToF_sample/calibration/calib_config.json
+./test_dataset/01_1DToF_sample/calibration/calib_corners_cache.json
+./test_dataset/01_1DToF_sample/calibration/calib_result.json
+./test_dataset/02_8x8ToF_sample
+./test_dataset/02_8x8ToF_sample/001. Image_20261202192350860
+./test_dataset/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.bmp
+./test_dataset/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.json
+./test_dataset/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.raw_backup
+./test_dataset/02_8x8ToF_sample/002. Image_20261202192414753
+./test_dataset/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.bmp
+./test_dataset/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.json
+./test_dataset/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.raw_backup
+./test_dataset/02_8x8ToF_sample/003. Image_20261202192438496
+./test_dataset/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.bmp
+./test_dataset/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.json
+./test_dataset/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.raw_backup
+./test_dataset/02_8x8ToF_sample/004. Image_20261202192522257
+./test_dataset/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.bmp
+./test_dataset/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.json
+./test_dataset/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.raw_backup
+./test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json
+./test_dataset/02_8x8ToF_sample/calibration
+./test_dataset/02_8x8ToF_sample/calibration/001. Image_20261104121508400.bmp
+./test_dataset/02_8x8ToF_sample/calibration/002. Image_20261104121645839.bmp
+./test_dataset/02_8x8ToF_sample/calibration/003. Image_20261104120947519.bmp
+./test_dataset/02_8x8ToF_sample/calibration/004. Image_20261104121029012.bmp
+./test_dataset/02_8x8ToF_sample/calibration/005. Image_20261104121104879.bmp
+./test_dataset/02_8x8ToF_sample/calibration/006. Image_20261104121233789.bmp
+./test_dataset/02_8x8ToF_sample/calibration/007. Image_20261104121400640.bmp
+./test_dataset/02_8x8ToF_sample/calibration/calib_config.json
+./test_dataset/02_8x8ToF_sample/calibration/calib_corners_cache.json
+./test_dataset/02_8x8ToF_sample/calibration/calib_result.json
+./test_result
+./version.md

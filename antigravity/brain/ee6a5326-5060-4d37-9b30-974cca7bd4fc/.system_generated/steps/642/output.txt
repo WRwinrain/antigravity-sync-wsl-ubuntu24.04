@@ -1,0 +1,20 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+2026-12-16 16:41:01,160 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+  OK: version=4.1.0, default_entry=collector, collector_enabled=True
+  OK: live-overlay-config default OFF & RAM persistence verified
+  OK: /api/collector/sensor-default-intrinsics verified for tof_zone & tof_1d
+=== [3/6] Testing Mock Camera/Sensor Connect, Safe GenTL Scan & Disconnect Guard ===
+2026-12-16 16:41:01,467 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 16:41:01,472 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 16:41:01,473 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 16:41:01,473 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+2026-12-16 16:41:02,000 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 204, in <module>
+    from MDV.hardware.camera_driver import CameraDriver
+ImportError: cannot import name 'CameraDriver' from 'MDV.hardware.camera_driver' (/home/winrain/projects/MonoDistVision/MDV/hardware/camera_driver.py)

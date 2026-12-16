@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+[OK] Standalone bundle created at: /tmp/mdv_standalone_test
+실행 방법:
+  cd /tmp/mdv_standalone_test
+  pip install -r requirements.txt
+  python3 app.py --host 0.0.0.0 --port 8000
+/tmp/mdv_standalone_test:
+합계 64
+drwxrwxrwx  8 winrain winrain  4096 12월 16 12:41 .
+drwxrwxrwt 15 nobody  nogroup 20480 12월 16 12:41 ..
+-rw-r--r--  1 winrain winrain  3613 12월 16 12:41 README.md
+-rw-r--r--  1 winrain winrain  6320 12월 16 12:33 app.py
+drwxr-xr-x  4 winrain winrain  4096 12월 16 12:41 compat
+drwxr-xr-x  2 winrain winrain  4096 12월 16  2026 hardware
+-rw-r--r--  1 winrain winrain   811 12월 15 17:21 requirements.txt
+drwxr-xr-x  2 winrain winrain  4096 12월 16 12:33 routers
+drwxr-xr-x  2 winrain winrain  4096 12월 16 12:30 schemas
+drwxr-xr-x  2 winrain winrain  4096 12월 16 12:32 services
+drwxr-xr-x  4 winrain winrain  4096 11월  5 13:41 static
+
+/tmp/mdv_standalone_test/compat:
+합계 28
+drwxr-xr-x 4 winrain winrain 4096 12월 16 12:41 .
+drwxrwxrwx 8 winrain winrain 4096 12월 16 12:41 ..
+-rw-r--r-- 1 winrain winrain   38 12월 16 12:30 __init__.py
+drwxrwxrwx 2 winrain winrain 4096 12월 15 17:13 default_params
+-rw-r--r-- 1 winrain winrain 4937 12월 16 12:30 mdv_bridge.py
+drwxrwxrwx 3 winrain winrain 4096 12월 15 17:21 vendored_mdv
+
+/tmp/mdv_standalone_test/hardware:
+합계 140
+drwxr-xr-x 2 winrain winrain  4096 12월 16  2026 .
+drwxrwxrwx 8 winrain winrain  4096 12월 16 12:41 ..
+-rw-r--r-- 1 winrain winrain  1773 12월 16 12:30 __init__.py
+-rw-r--r-- 1 winrain winrain 32181 12월 16 12:30 camera_driver.py
+-rw-r--r-- 1 winrain winrain 16049 12월 16 12:30 capability_detector.py
+-rw-r--r-- 1 winrain winrain  5655 12월 16 12:28 i2c_scanner.py
+-rw-r--r-- 1 winrain winrain 11133 12월 16 12:30 sensor_hub.py
+-rw-r--r-- 1 winrain winrain  2868 12월 16 12:30 sync_capture.py
+-rw-r--r-- 1 winrain winrain 12094 12월 16 12:28 tof_1d_driver.py
+-rw-r--r-- 1 winrain winrain 14643 12월 16 12:28 tof_8x8_driver.py
+-rw-r--r-- 1 winrain winrain  9309 12월 16 12:28 types.py
+-rw-r--r-- 1 winrain winrain 16178 12월 16 12:30 video_sensor_recorder.py

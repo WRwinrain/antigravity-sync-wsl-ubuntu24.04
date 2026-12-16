@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/static/js/collector_viewer.js (+10/-2 lines).

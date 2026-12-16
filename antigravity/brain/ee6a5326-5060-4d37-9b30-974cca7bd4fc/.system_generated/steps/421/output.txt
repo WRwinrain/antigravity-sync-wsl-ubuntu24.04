@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+2026-12-16 13:51:40,749 [INFO] dataset_manager: MDV Dataset Manager v4.0 시작 (collector_enabled=True, mode=mock, mock=True, vendored_mdv=False)
+[PASS 0] GigE/Env diagnostics: False 2
+2026-12-16 13:51:40,956 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 13:51:40,964 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 13:51:40,965 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 13:51:40,965 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+2026-12-16 13:51:41,239 [INFO] services.hardware_context: [HardwareContext] 제어권 인계: tab-AAA -> tab-BBB
+[PASS 1] 1.1 B안 Hard Lock (423 block, readonly leave, claim-control) OK
+[PASS 2] I2C Watchdog fields OK: state=CONNECTED, stalled=False, stale_sec=0.0
+2026-12-16 13:51:41,354 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+[PASS 3] Camera Quick Reconnect OK
+[PASS 4] Disk Guard (507 block) + Lightweight Preview on Record (<=800px) OK
+2026-12-16 13:51:41,742 [INFO] services.hardware_context: [HardwareContext] 유휴 자동 해제 타이머 예약 (0.8s 후)
+2026-12-16 13:51:42,542 [INFO] services.hardware_context: [HardwareContext] 유휴 타이머 만료이나 녹화 중 — 자동 해제 보류 (5s 후 재확인)
+2026-12-16 13:51:42,543 [INFO] services.hardware_context: [HardwareContext] 유휴 자동 해제 타이머 예약 (5.0s 후)
+2026-12-16 13:51:42,957 [INFO] services.hardware_context: [HardwareContext] 유휴 자동 해제 타이머 예약 (0.8s 후)
+2026-12-16 13:51:43,757 [INFO] services.hardware_context: [HardwareContext] 유휴 타임아웃(1s) 도달 — 하드웨어 자동 안전 해제 실행
+2026-12-16 13:51:43,829 [INFO] services.hardware_context: [HardwareContext] Dataset Manager 복귀로 하드웨어 해제 (force=True, 스냅샷: cam=True, sensors=2)
+[PASS 5] 1.2 A안 Idle Auto-Disconnect (recording exempt, idle auto-disconnect + snapshot) OK
+[OK] Standalone bundle created at: /tmp/mdv_standalone_13_2ch5aanu/bundle
+실행 방법:
+  cd /tmp/mdv_standalone_13_2ch5aanu/bundle
+  pip install -r requirements.txt
+  python3 app.py --host 0.0.0.0 --port 8000
+[PASS 6] Standalone bundle zero-MDV import OK: STANDALONE_13_OK 4.0.0 True
+ALL 13 HARDENING E2E TESTS PASSED!
+2026-12-16 13:51:45,285 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...

@@ -1,0 +1,30 @@
+Command exited with code 1.
+
+Command output:
+=== [1/6] Testing aggregate_sensor_readings (MAD + ghost-zone + txt) ===
+  OK: z23=999.64mm (std=3.17mm), inliers=11/12, ghost_suppressed=True
+=== [2/6] Booting dataset_manager ASGI app with MDV_DEFAULT_ENTRY=collector ===
+2026-12-16 16:42:53,436 [INFO] dataset_manager: MDV Dataset Manager v4.1.0 시작 (collector_enabled=True, mode=mock, entry=collector, mock=True, vendored_mdv=False)
+  OK: version=4.1.0, default_entry=collector, collector_enabled=True
+  OK: live-overlay-config default OFF & RAM persistence verified
+  OK: /api/collector/sensor-default-intrinsics verified for tof_zone & tof_1d
+=== [3/6] Testing Mock Camera/Sensor Connect, Safe GenTL Scan & Disconnect Guard ===
+2026-12-16 16:42:53,741 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+2026-12-16 16:42:53,747 [INFO] MDV.hardware.tof_1d_driver: [VL53L1X] 연결 완료: /dev/i2c-1 (backend=mock, 0.00s)
+2026-12-16 16:42:53,747 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus1 (tof_1d, /dev/i2c-1)
+2026-12-16 16:42:53,748 [INFO] MDV.hardware.sensor_hub: [SensorHub] 워커 시작: bus2 (tof_zone, /dev/i2c-2)
+2026-12-16 16:42:54,100 [ERROR] MDV.hardware.camera_driver: [Camera Error] Simulated disconnect
+2026-12-16 16:42:54,190 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+  OK: GenTL safe scan protection & disconnect stale-frame clearing verified
+=== [4/6] Testing Raw Collector 1s Precision Averaging ===
+  OK: raw save-sensors (1.03s) & save-sync (1.26s) averaged cleanly
+=== [5/6] Testing Dataset Collector 1s Averaging & Early 409 Check ===
+  OK: capture-dataset (1.06s), early 409 (0.007s), overwrite (1.02s)
+=== [6/6] Testing data_collector/build_standalone.py Bundle ===
+2026-12-16 16:42:59,912 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v410_e2e.py", line 336, in <module>
+    sub = subprocess.run(
+  File "/home/winrain/miniconda3/envs/unidepth/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/winrain/projects/MonoDistVision/venvs/base/bin/python', '-c', "import sys; sys.path.insert(0, '/tmp/mdv_v410_e2e_kwxs3xzw/standalone_out'); from compat.mdv_bridge import aggregate_sensor_readings; import app as dm_app; from services.hardware_context import get_hardware_context; ctx = get_hardware_context(); assert dm_app.app.version == '4.1.0', dm_app.app.version; assert ctx.default_entry == 'collector', ctx.default_entry; print('STANDALONE_ZERO_MDV_OK', dm_app.app.version, ctx.default_entry)"]' returned non-zero exit status 1.

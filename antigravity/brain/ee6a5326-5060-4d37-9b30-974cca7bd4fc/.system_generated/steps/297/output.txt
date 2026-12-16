@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+HTML handlers OK: 124 checked, missing=0
+collector_core.js DOM IDs OK: 49 checked, missing=0
+collector_viewer.js DOM IDs OK: 50 checked, missing=0
+collector_dataset.js DOM IDs OK: 46 checked, missing=0
+ALL STATIC AUDITS PASSED!
