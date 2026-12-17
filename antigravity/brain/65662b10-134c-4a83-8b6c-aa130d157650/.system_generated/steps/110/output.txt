@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+합계 48
+drwxr-xr-x 12 winrain winrain 4096 12월 17 13:45 .
+drwxr-xr-x 19 winrain winrain 4096 12월 16 17:17 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  7 winrain winrain 4096 12월 11 17:33 01_1DToF_sample
+drwxr-xr-x  7 winrain winrain 4096 12월 11 17:33 02_8x8ToF_sample
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D0.3_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:33 CamA_D0.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D0.7_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D1.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D1.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D2.0_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D2.5_sg
+drwxr-xr-x 23 winrain winrain 4096 12월 17 13:32 CamA_D3.0_sg
+ls: 'test_dataset/T2_D2.5_CA_S2/calibration/'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다

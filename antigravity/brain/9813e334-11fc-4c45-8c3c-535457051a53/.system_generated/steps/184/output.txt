@@ -1,0 +1,16 @@
+The search for ""DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking" IEEE Xplore exact author list" returned the following summary:
+The exact author list for the paper *"DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking"* (published in IEEE INFOCOM) is[1][2]:
+
+* **Xiaowu He**[2]
+* **Xiangwen Zhuge**[2]
+* **Fan Dang**[2]
+* **Wang Xu** (also referred to in some contexts as Xu Wang)[3][4][2]
+* **Zheng Yang**[2]
+
+Sources:
+[1] [uni-stuttgart.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5O7HGFeM6HkOi6G7K5SsXKE0bSvPtofeZzBVUx3_ecMlXZRXVparqqNJ3xTyIRNnIOrWXaZFttfEdsLebkTNSbvu4cWugk6T9dVgUEsivVgY5PsRdpouvXonmDbkKBqHebGiAekpJeqk91_4urJgJ7EVcvmBnNg8aBbvaMvlapl39-OChM3w2Soz2Ig==)
+[2] [ieee-infocom.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErXR2FeQEsjo1xPI1-vW3xKu_QHATYT3VD46FBndw5ZUg-dd0mnccbWJbMnH1DRmaQ71r7-0aLrrPmwHIJmPnMw-wgbN1K6jvOhLWKwE4JiiEvVHDYCgO_qcoIXwkh23ENPbnfyXeiF7f9ku9x6P0okhNrWllnVSFXocG5pT6V-3I8b3PQ1w==)
+[3] [tsinghua.edu.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQJkp4FLVUko-cBh7iAA40MldpxaznlUGvfo64XZtbpUISqhcPF3Y6SxOO4-j5zo-VtJMkMcSqQqRvwMCO1P4EIU2N_XmA7Nf590MRtoXlleDVplci51lMFuUPJKCO1zVvy2c92DZGKMPQ4LYOy97fWMT0RX1BPq1JS1Z5BN3Tj4QwlmWv)
+[4] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp1Yd9Ctt1gcAquuhLtyCCa1wp9nJ26qTjPUGQ3p0qpQlsTgSsNq-ZBPbmJbuQcjXgK328_2yZcgxgwXcqywRfP2-71yV2027lFdbjM9NIWyUru7isL3EWNu46iuBqL5ScF8cjnEomVg4gMjSo6V3vKUM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

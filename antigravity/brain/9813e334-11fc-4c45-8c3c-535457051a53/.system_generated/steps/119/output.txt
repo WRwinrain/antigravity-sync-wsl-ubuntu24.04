@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 16
+    print(f"=== [{x.get(\"publication_year\")}] {x.get(\"display_name\")} ===")
+                         ^
+SyntaxError: unexpected character after line continuation character

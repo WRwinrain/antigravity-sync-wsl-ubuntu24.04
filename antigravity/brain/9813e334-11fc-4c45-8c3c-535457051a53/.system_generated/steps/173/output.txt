@@ -1,0 +1,12 @@
+The search for ""10.1109/LCN67947.2026.11660780" OR "IEEE LCN 2026" location date Chabane Sarkiss" returned the following summary:
+The details for **IEEE LCN 2026** (The 51st IEEE Conference on Local Computer Networks)[1], associated with the accepted paper tracking co-authored by researchers including *Mireille Sarkiss* (and related Université Paris-Saclay / CEA List / Télécom SudParis contributors like *Mohamed El Amine Chabane*)[2], are as follows:
+
+* **Location:** Coimbra, Portugal[3]
+* **Dates:** October 7–9, 2026[3]
+
+Sources:
+[1] [ieeelcn.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwX9uxZ1FaS8uSd6iyFiQEdD7TxGO6Qst7RVzEtwnD7ZRijKkdzz9YehJ_63h_9YKJyDcjoTPvD8KJxk_ynQO8oJvqYaoI0jgGcIeOpxA=)
+[2] [ieeelcn.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe2ZiC3wbI12yL8AldKgVqJrlc5_UU1_CmSwXJOKpE5l9YqJihVfpZIlvR8m6PvQhXdUKg3NCxs3-yCJJI3FH__OOnnc6RvygqrBGttt6DoeiAKBHfpKqg30F5wH_uqg6Q)
+[3] [ccfddl.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy647BzmXUya4F0FeHsa3SpPO8acdub9cnKI5k4IqLygZS8fjxKI76k-NtL3NWeuhkmdjX8vTyHL04aZAM5FO-xxdeMcGo2BY_BZbqOLN2jSG78_AjnDtRGq6u_Q==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

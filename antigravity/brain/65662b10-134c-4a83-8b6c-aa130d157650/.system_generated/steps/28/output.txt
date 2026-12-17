@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+numpy OK
+scipy OK
+PIL OK
+cv2 NO: No module named 'cv2'

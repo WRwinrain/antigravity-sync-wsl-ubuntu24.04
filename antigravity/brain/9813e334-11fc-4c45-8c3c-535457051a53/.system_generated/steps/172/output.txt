@@ -1,0 +1,12 @@
+The search for ""10.1109/INFOCOM53939.2023.10228875" DeepScheduler INFOCOM 2023 location date pages" returned the following summary:
+For the paper **"DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking"** (DOI: `10.1109/INFOCOM53939.2023.10228875`)[1] presented at IEEE INFOCOM 2023[1]:
+
+* **Location:** New York City, NY, USA[2]
+* **Date:** May 17–20, 2023[2]
+* **Pages:** pp. 1–10[2]
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvqHM7Cfj_mxrj85xcuU2t7xg3LFpNmj_XV3Qvk15ind3FCTqVUMdAsz0-OK7Tkpu9QvaY_Six1D2g4yb6WYjUYysuPoQa2-uh6E453tjL_JwZ6UrRiWaoaV_NkLnaAdMBmrZCM3xcrddUlxHiB9ynig-YfWDJ_n6NZ5fTJMCzDJgq6bJAKzoEnDCNKQ20VXsGt3FKE9XYaAL3QRpzabMfdoj8znuE2XZKP-Q0d03ckQEP)
+[2] [dblp.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3VDMK_MQgT6tnVF_V4kUyArQ-rz0TnEwY3N_gQuqWs2rkYfZVhPR-pZDSFWRYnSnf0nB4N8IAFgTQDslHYPrZpuPS_GtFh3M6BRSelDom8PVtBD6MTSSCN1iUfVQbRHDyrg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

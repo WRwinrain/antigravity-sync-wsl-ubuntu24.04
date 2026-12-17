@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 5
+    print(f"\n=== {name} (count={d.get(\"meta\",{}).get(\"count\")}) ===")
+                                        ^
+SyntaxError: unexpected character after line continuation character

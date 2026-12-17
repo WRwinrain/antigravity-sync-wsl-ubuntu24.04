@@ -1,0 +1,19 @@
+The search for ""IEC/IEEE 60802" publication year standard status 2024 2025 2026" returned the following summary:
+The status and timeline details for the **IEC/IEEE 60802** standard (*Time-Sensitive Networking Profile for Industrial Automation*) across 2024, 2025, and 2026 are as follows:
+
+* **2024–2025 (Draft & Development Status):** 
+  During this period, the joint project between IEC SC65C/WG18 and IEEE 802.1 continued working through advanced drafts (such as Draft 2.4 and subsequent iterations)[1][2], refining time-synchronization error generation requirements, YANG modules, and simulations for industrial automation profiles. 
+* **2026 (Publication Status):** 
+  * **Board Approval:** March 20, 2026 (IEEE SA Standards Board approval / IEC FDIS ballot phase)[3][1].
+  * **Publication Date:** **June 29, 2026**[3] (often referenced as June 28[4] or July 1[5] depending on the issuing body portal).
+  * **Current Standard Designation:** **IEC/IEEE 60802:2026** (Edition 1.0, dual-logo international standard)[6][1]. It is officially an **Active / Published Standard**[3][4].
+
+Sources:
+[1] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKVcd5CsBbpUviuMbrL_v5i1hEEwvW5JSERXGrRcjL4Tu18FbNPT4iU6V9rpiQ6XawVQsej03GFGKhnnLPa4UPv5j4CfDe4CVKO55WJj59SMJ9UHwihSldqgsgXrQ0Ag==)
+[2] [itu.int](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhTTxc_VYu4MGFsYdq6iZsYcgXWTPXjT0zSPuUktvc_2QARjTUwc5sz-SDZaAryIjVL7ScBgN2If8PWMr6fJo9ReO-QPrwVbqGvxGw7NbouaAiQsFdCVJilxRANiE29JqNJfG5p4V3XusNWriQoWTsqTeVpdH5u9gavZvp_lH2FaV53bXDvxZ48FLbBlPcTJhS_5NZqjaPmYBUzhfQ1Zx-HVLJq1s1QGgtrQ==)
+[3] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnBqhG-V9UoYm43_qai0LluJJI2eMlpDOZV45oB-bfeYAbBCJRtQPkC8ai_P0SF8XnI7sIwZZhj12czM3j40lYrXWmANAp2QYfeGAkhfCAdQJm4ILinNvWLAyu85vnH3b1xQ==)
+[4] [iteh.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBKbZyiddBBI_1EQ1CvBsSh1lDeFwuXac__slV3Ya2lJzJ9Y_HdahnWSQm8QDwQlxWrE2BkGwDrFCuaTskZ24YCS7K8y72LkFsyKZidp86ZsKly6yvq0eYzEqSJ8MhLFUyzyrt3DeMepGV8B4P9VLSErMT1qTyBVRmKnJ4zkvmLOpj5XYuSRulxXH1OLLGyoGGF3JROp1-q1iqqQm0Xw==)
+[5] [nen.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvolkbscN_juRH1I30pIF4Fkea6h1-jZufwLXLAlOfOpwGHpiJy78CXQ3lBFRekQKliYbUpSBCwKUDJxlRTRNkTWildFbzqdK53CD6Jw3wsKAQXGBld4t1jdJWauHkcvE9UKWeCRhB9FS70Auw)
+[6] [iec.ch](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI1g7PS3NYmZDhAd4cJbGXMkYnAv0d0uXgGAKbjnHzjZ0BtlrH3xnV2_Fzm9doTGU2_Hw9E52RL7XvTm9INwzdfYlIrYz46pXlp9aUF-gJQDBziRxX0Yc-yfYK_F7c6-vqcA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

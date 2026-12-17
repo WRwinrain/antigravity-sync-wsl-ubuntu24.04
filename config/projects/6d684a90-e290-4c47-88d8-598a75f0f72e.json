@@ -1,0 +1,12 @@
+{
+  "id": "6d684a90-e290-4c47-88d8-598a75f0f72e",
+  "name": "scientific-literature/citations_viewer",
+  "projectResources": {},
+  "permissionGrants": {
+    "permissionGrants": {},
+    "v2Migrated": true
+  },
+  "sidecar": {
+    "sidecarId": "scientific-literature/citations_viewer"
+  }
+}

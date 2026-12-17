@@ -1,5 +1,25 @@
 {
+  "plugins": {
+    "scientific-literature": {
+      "installProvenance": {
+        "installedAt": "2026-12-17T01:54:29.172084150Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/scientific-literature",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.1.0"
+      }
+    }
+  },
   "sidecars": {
+    "scientific-literature/citations_viewer": {
+      "projectId": "6d684a90-e290-4c47-88d8-598a75f0f72e",
+      "schemaVersion": 1
+    },
+    "scientific-literature/curated_dataset_viewer": {
+      "projectId": "8ce5ef2c-9ca2-4f56-8887-9f490226a76d",
+      "schemaVersion": 1
+    },
     "swarm/swarm_board": {
       "projectId": "9269c030-b1af-4952-80c1-78c1e0a5d37f",
       "resolvedPermissions": {},

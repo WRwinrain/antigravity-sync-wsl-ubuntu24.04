@@ -1,0 +1,12 @@
+{
+  "id": "8ce5ef2c-9ca2-4f56-8887-9f490226a76d",
+  "name": "scientific-literature/curated_dataset_viewer",
+  "projectResources": {},
+  "permissionGrants": {
+    "permissionGrants": {},
+    "v2Migrated": true
+  },
+  "sidecar": {
+    "sidecarId": "scientific-literature/curated_dataset_viewer"
+  }
+}

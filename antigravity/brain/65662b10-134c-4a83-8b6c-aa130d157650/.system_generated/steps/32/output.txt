@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== T2_D2.5_CA_S2 (pat=13x8, 7 images) ===
+  001. Image_20260828161229792.bmp: 9 boards
+  002. Image_20260828161509792.bmp: 9 boards
+  003. Image_20260828161822563.bmp: 9 boards
+  004. Image_20260828162306849.bmp: 9 boards
+  005. Image_20260828162638810.bmp: 9 boards
+  006. Image_20260828162927295.bmp: 9 boards
+  007. Image_20260828163129328.bmp: 9 boards
+Saved /home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/scratch/T2_D2.5_CA_S2_contact_sheet.png
+=== T2_D3.0_CA_S2 (pat=13x8, 7 images) ===
+  001. Image_20260828170349757.bmp: 8 boards
+  002. Image_20260828170611793.bmp: 9 boards
+  003. Image_20260828170734050.bmp: 6 boards
+  004. Image_20260828170944238.bmp: 9 boards
+  005. Image_20260828171345529.bmp: 9 boards
+  006. Image_20260828171510476.bmp: 6 boards
+  007. Image_20260828171641569.bmp: 7 boards
+Saved /home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/scratch/T2_D3.0_CA_S2_contact_sheet.png

@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+Syntax check: OK
+Synthetic tests (28/28 cases including flips & handheld tilt): ALL PASS
+Traceback (most recent call last):
+  File "<string>", line 38, in <module>
+  File "/home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/scratch/analyze_calib.py", line 201, in <module>
+    analyze_poses("T2_D2.5_CA_S2")
+  File "/home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/scratch/analyze_calib.py", line 104, in analyze_poses
+    res, cfg, boards_data, K, dist, pat_w, pat_h, sq = load_dataset(name)
+                                                       ^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/scratch/analyze_calib.py", line 78, in load_dataset
+    with open(os.path.join(cdir, "calib_result.json")) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/winrain/projects/MonoDistVision/test_dataset/T2_D2.5_CA_S2/calibration/calib_result.json'

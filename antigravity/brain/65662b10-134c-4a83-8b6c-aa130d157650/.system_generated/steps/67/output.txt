@@ -1,0 +1,12 @@
+Task: 65662b10-134c-4a83-8b6c-aa130d157650/task-62
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/.system_generated/tasks/task-62.log
+Log output:
+=== 1. VERIFY 180-DEGREE FLIP INVARIANCE (T2_D2.5_CA_S2) ===
+Raw     : RMS=0.153555, fx=3538.3733, fy=3559.4565, cx=1200.0500, cy=1010.5201
+Unflip  : RMS=0.153560, fx=3539.7808, fy=3560.8584, cx=1199.9616, cy=1010.4895
+Max diff: 1.41e+00 (elapsed -21.6s)
+
+=== 2. FULL PARAMETER UNCERTAINTY & MODEL VARIANTS ===
+
+Last progress: 1m3s ago

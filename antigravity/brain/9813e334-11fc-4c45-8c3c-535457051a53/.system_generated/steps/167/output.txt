@@ -1,0 +1,128 @@
+Command exited with code 0.
+
+Command output:
+
+=== serror2021 (count=1) ===
+  [2020] Challenges and Opportunities in Securing the Industrial Internet of Things
+    Authors: Martin Serror, Sacha Hack, Martin Henze, Marko Schuba, Klaus Wehrle
+    Venue: IEEE Transactions on Industrial Informatics | Vol=17 Iss=5 Pages=2985-2996 | DOI=https://doi.org/10.1109/tii.2020.3023507
+
+=== stuber2023 (count=1) ===
+  [2023] A Survey of Scheduling Algorithms for the Time-Aware Shaper in Time-Sensitive Networking (TSN)
+    Authors: Thomas Stüber, Lukas Osswald, Steffen Lindner, Michael Menth
+    Venue: IEEE Access | Vol=11 Iss=None Pages=61192-61233 | DOI=https://doi.org/10.1109/access.2023.3286370
+
+=== chen2021tpds (count=16) ===
+  [2020] Multi-Hop Multi-Task Partial Computation Offloading in Collaborative Edge Computing
+    Authors: Yuvraj Sahni, Jiannong Cao, Lei Yang, Yusheng Ji
+    Venue: IEEE Transactions on Parallel and Distributed Systems | Vol=32 Iss=5 Pages=1133-1145 | DOI=https://doi.org/10.1109/tpds.2020.3042224
+  [2019] Multi-Hop Cooperative Computation Offloading for Industrial IoT–Edge–Cloud Computing Environments
+    Authors: Zicong Hong, Wuhui Chen, Huawei Huang, Song Guo, Zibin Zheng
+    Venue: IEEE Transactions on Parallel and Distributed Systems | Vol=30 Iss=12 Pages=2759-2774 | DOI=https://doi.org/10.1109/tpds.2019.2926979
+  [2026] Truthful Online Double Auction-Based Resource Allocation Mechanisms for Partial Computation Offloading in Collaborative Edge Computing
+    Authors: Dongkuo Wu, Xingwei Wang, Xueyi Wang, Qiang He, Siyu Yan, Min Huang
+    Venue: IEEE Transactions on Mobile Computing | Vol=25 Iss=9 Pages=13428-13445 | DOI=https://doi.org/10.1109/tmc.2026.3674081
+  [2016] Distributed algorithm for energy efficient multi-hop computation offloading
+    Authors: Hussein Al-Shatri, Sabrina Muller, Anja Klein
+    Venue: International Conference on Communications | Vol=2016 Iss=None Pages=1-6 | DOI=https://doi.org/10.1109/icc.2016.7510809
+  [2020] CODE-V: Multi-hop computation offloading in Vehicular Fog Computing
+    Authors: Md. Muzakkir Hussain, M. M. Sufyan Beg
+    Venue: Future Generation Computer Systems | Vol=116 Iss=None Pages=86-102 | DOI=https://doi.org/10.1016/j.future.2020.09.039
+  [2019] Computational Offloading for Energy Constrained Devices in Multi-Hop Cooperative Networks
+    Authors: Colin Funai, Cristiano Tapparello, Wendi Heinzelman
+    Venue: IEEE Transactions on Mobile Computing | Vol=19 Iss=1 Pages=60-73 | DOI=https://doi.org/10.1109/tmc.2019.2892100
+  [2016] Mobile to Mobile Computational Offloading in Multi-Hop Cooperative Networks
+    Authors: Colin Funai, Cristiano Tapparello, Wendi Heinzelman
+    Venue: Globecom | Vol=2016 Iss=None Pages=1-7 | DOI=https://doi.org/10.1109/glocom.2016.7841994
+  [2020] PageRank-Based Multi-Hop Computation Offloading in D2D Networks
+    Authors: Wenhao Fan, Desheng Teng, Fan Wu, Yuanan Liu
+    Venue: IEEE Networking Letters | Vol=2 Iss=4 Pages=195-198 | DOI=https://doi.org/10.1109/lnet.2020.3037822
+  [2017] Delay optimization of computation offloading in multi-hop ad hoc networks
+    Authors: Mengyuan Wang, Hao Jin, Chenglin Zhao, Liang Dong
+    Venue: IEEE International Conference on Communications workshops | Vol=None Iss=None Pages=314-319 | DOI=https://doi.org/10.1109/iccw.2017.7962676
+  [2023] Multi-hop Computational Offloading with Reinforcement Learning for Industrial IoT Networks
+    Authors: Swagato Barman Roy, Ernest Tan, A. S. Madhukumar
+    Venue: IEEE Vehicular Technology Conference | Vol=None Iss=None Pages=1-5 | DOI=https://doi.org/10.1109/vtc2023-spring57618.2023.10200149
+
+=== ye2020 (count=60) ===
+  [2019] Deep Reinforcement Learning Based Resource Allocation for V2V Communications
+    Authors: Hao Ye, Geoffrey Ye Li, Biing-Hwang Fred Juang
+    Venue: IEEE Transactions on Vehicular Technology | Vol=68 Iss=4 Pages=3163-3173 | DOI=https://doi.org/10.1109/tvt.2019.2897134
+  [2018] Deep Reinforcement Learning for Resource Allocation in V2V Communications
+    Authors: Hao Ye, Geoffrey Ye Li
+    Venue: International Conference on Communications | Vol=None Iss=None Pages=1-6 | DOI=https://doi.org/10.1109/icc.2018.8422586
+  [2021] Deep Reinforcement Learning-Based Resource Allocation in Cooperative UAV-Assisted Wireless Networks
+    Authors: Phuong Luong, François Gagnon, Le‐Nam Tran, Fabrice Labeau
+    Venue: IEEE Transactions on Wireless Communications | Vol=20 Iss=11 Pages=7610-7625 | DOI=https://doi.org/10.1109/twc.2021.3086503
+  [2021] Deep Reinforcement Learning Resource Allocation in Wireless Sensor Networks With Energy Harvesting and Relay
+    Authors: Bin Zhao, Xiaohui Zhao
+    Venue: IEEE Internet of Things Journal | Vol=9 Iss=3 Pages=2330-2345 | DOI=https://doi.org/10.1109/jiot.2021.3094465
+  [2019] Resource Allocation in Wireless Networks With Deep Reinforcement Learning: A Circumstance-Independent Approach
+    Authors: Hyun-Suk Lee, Jinyoung Kim, Jang-Won Lee
+    Venue: IEEE Systems Journal | Vol=14 Iss=2 Pages=2589-2592 | DOI=https://doi.org/10.1109/jsyst.2019.2933536
+  [2023] Secure Deep Reinforcement Learning for Dynamic Resource Allocation in Wireless MEC Networks
+    Authors: Xin Hao, Phee Lep Yeoh, Changyang She, Branka S. Vucetic, Yonghui Li
+    Venue: IEEE Transactions on Communications | Vol=72 Iss=3 Pages=1414-1427 | DOI=https://doi.org/10.1109/tcomm.2023.3337376
+  [2024] Deep Reinforcement Learning for Resource Allocation in Wireless Communication Systems
+    Authors: Chettiyar Vani Vivekanand, Gokul Talele, B. Jaishanthi, Harihara Gopalan S, K. Maheswari, B. Uma Maheswari
+    Venue: International Conference on Science Technology Engineering and Mathematics (ICONSTEM) | Vol=None Iss=None Pages=1-5 | DOI=https://doi.org/10.1109/iconstem60960.2024.10568620
+  [2021] Deep Reinforcement Learning Based Wireless Resource Allocation for V2X Communications
+    Authors: Jiahang Li, Junhui Zhao, Xiaoke Sun
+    Venue: International Conference on Wireless Communications and Signal Processing (WCSP) | Vol=None Iss=None Pages=1-5 | DOI=https://doi.org/10.1109/wcsp52459.2021.9613367
+  [2022] Deep Reinforcement Learning for Resource Allocation in Multi-Band and Hybrid OMA-NOMA Wireless Networks
+    Authors: Cirine Chaieb, Fatma Abdelkefi, Wessam Ajib
+    Venue: IEEE Transactions on Communications | Vol=71 Iss=1 Pages=187-198 | DOI=https://doi.org/10.1109/tcomm.2022.3225163
+  [2025] A Survey of Quantum Deep Reinforcement Learning for Resource Allocation in Future Wireless Networks
+    Authors: Ni Made Erma Pratiwi Astiti, Byung Moo Lee
+    Venue: IEEE Communications Surveys & Tutorials | Vol=28 Iss=None Pages=109-148 | DOI=https://doi.org/10.1109/comst.2025.3638435
+
+=== panda2023 (count=3) ===
+  [2022] Energy-Efficient Computation Offloading With DVFS Using Deep Reinforcement Learning for Time-Critical IoT Applications in Edge Computing
+    Authors: Saroj Kumar Panda, Man Lin, Ti Zhou
+    Venue: IEEE Internet of Things Journal | Vol=10 Iss=8 Pages=6611-6621 | DOI=https://doi.org/10.1109/jiot.2022.3153399
+  [2025] Energy-Efficient Computation With DVFS Using Deep Reinforcement Learning for Multi-Task Systems in Edge Computing
+    Authors: Xinyi Li, Ti Zhou, Haoyu Wang, Man Lin
+    Venue: IEEE Transactions on Sustainable Computing | Vol=10 Iss=6 Pages=1116-1127 | DOI=https://doi.org/10.1109/tsusc.2025.3593971
+  [2022] Energy efficient edge computing computation offloading with DVFS using reinforcement learning for time-critical IoT applications
+    Authors: Saroj Kumar Panda
+    Venue: StFX Scholar | Vol=None Iss=None Pages=None-None | DOI=None
+
+=== sota_biblio (count=9) ===
+  [2024] Deep Reinforcement Learning-Based Adaptive Scheduling for Wireless Time-Sensitive Networking
+    Authors: Hanjin Kim, Young-Jin Kim, Won-Tae Kim
+    Venue: Sensors | Vol=24 Iss=16 Pages=5281-None | DOI=https://doi.org/10.3390/s24165281
+  [2025] Deterministic Scheduling and Network Structure Optimization for Time-Critical Computing Tasks in Industrial IoT
+    Authors: Yujiao Hu, Yining Zhu, Huayu Zhang, Yan Pan, Qingmin Jia, Renchao Xie, Gang Yang, Fei Richard Yu
+    Venue: IEEE Transactions on Networking | Vol=33 Iss=6 Pages=3391-3407 | DOI=https://doi.org/10.1109/ton.2025.3587916
+  [2026] Fairness-Aware Deterministic Joint Offloading and Scheduling for Industrial Edge Computing
+    Authors: Yingfei Yao, Nan Zhou, Shunchun Yao, Xiaojun Liang, Wenfeng Deng, Chunhua Yang, Weihua Gui
+    Venue: IEEE Transactions on Industrial Informatics | Vol=22 Iss=5 Pages=4032-4043 | DOI=https://doi.org/10.1109/tii.2026.3654608
+  [2025] Time-Triggered Task Offloading Scheduling in TSN-Based Edge Computing Power Networks
+    Authors: Hongrui Nie, Yang Wu, Weifeng Zhu, Jinzuo Zhong, Hang Yang, Yu Zhou
+    Venue: IEEE Access | Vol=13 Iss=None Pages=85979-85996 | DOI=https://doi.org/10.1109/access.2025.3568848
+  [2024] Determinacy-Oriented Task Offloading Scheduling Against DoS Attack for TSN-Based Edge Computing Architecture
+    Authors: Xin Li, Yingxiu Chen, Meihan Lin, Yonghui Liang, Cailian Chen, Qimin Xu, Xinping Guan
+    Venue: IEEE Transactions on Industrial Informatics | Vol=20 Iss=5 Pages=7449-7458 | DOI=https://doi.org/10.1109/tii.2024.3359449
+  [2025] Industrial Deterministic Computation and Networking Resource Scheduling via Deep Reinforcement Learning
+    Authors: Bosong Huang, Weiting Zhang, Ruibin Guo, Nian Tang, Wenhao Ye, Jian Jin
+    Venue: Chinese Journal of Electronics | Vol=34 Iss=4 Pages=1275-1283 | DOI=https://doi.org/10.23919/cje.2024.00.014
+  [2022] Multitask Offloading Strategy for Edge Computing in Time-Sensitive Networking
+    Authors: Junhua Chen, Chenggen Pu, Ping Wang, Xueda Huang, Yan Zhang, Yanfei Liu
+    Venue: Mobile Information Systems | Vol=2022 Iss=None Pages=1-17 | DOI=https://doi.org/10.1155/2022/1750192
+  [2024] Optimizing Deterministic Computing-Network Integration with TSN and Edge Computing Using MOGWO
+    Authors: Renhe Yan, Shihui Duan, Tao Fu
+    Venue: International Symposium on Semiconductor and Electronic Technology (ISSET) | Vol=None Iss=None Pages=593-597 | DOI=https://doi.org/10.1109/isset62871.2024.10779862
+  [2026] Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network
+    Authors: Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss
+    Venue: Conference on Local Computer Networks | Vol=None Iss=None Pages=1-9 | DOI=https://doi.org/10.1109/lcn67947.2026.11660780
+
+=== sota_extra (count=3) ===
+  [2023] DeepScheduler: Enabling Flow-Aware Scheduling in Time-Sensitive Networking
+    Authors: Xiaowu He, Xiangwen Zhuge, Fan Dang, Xu Wang, Zheng Yang
+    Venue: IEEE Conference on Computer Communications (INFOCOM) | Vol=None Iss=None Pages=1-10 | DOI=https://doi.org/10.1109/infocom53939.2023.10228875
+  [2014] Energy Efficient Ethernet for Real-Time Industrial Networks
+    Authors: Stefano Vitturi, Federico Tramarin
+    Venue: IEEE Transactions on Automation Science and Engineering | Vol=12 Iss=1 Pages=228-237 | DOI=https://doi.org/10.1109/tase.2014.2313735
+  [2016] An Energy Efficient Ethernet Strategy Based on Traffic Prediction and Shaping
+    Authors: Angelo Cenedese, Federico Tramarin, Stefano Vitturi
+    Venue: IEEE Transactions on Communications | Vol=65 Iss=1 Pages=1-1 | DOI=https://doi.org/10.1109/tcomm.2016.2623702

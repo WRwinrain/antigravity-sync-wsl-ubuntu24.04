@@ -1,0 +1,16 @@
+The search for ""10.1109/ISSET62871.2024.10779862" location date ISSET 2024 Yan Duan Fu" returned the following summary:
+The details for the specified conference paper associated with the DOI `10.1109/ISSET62871.2024.10779862` are as follows:
+
+* **Paper Title:** Optimizing Deterministic Computing-Network Integration with TSN and Edge Computing Using MOGWO[1]
+* **Authors:** Ren-He Yan, Shi-Hui Duan, and Tao Fu[2] *(Note: "Yan Duan Fu" refers to the authors' last names: Yan, Duan, and Fu)*
+* **Conference Name:** 2024 3rd International Symposium on Semiconductor and Electronic Technology (ISSET 2024)[3][4]
+* **Location:** Xi'an, China[3]
+* **Dates:** August 23–25, 2024[3]
+
+Sources:
+[1] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkUp0R9izRnewxzYDR4KWocqDeoF9uYrYoXUl-RI7Abc4Eqeva-EZuGRgPWBRSBZnCiW4eoJNex13QN2sZWHeNUbr76ZHtRRqw1ixG15Y4iunqK7xpnSVCprf6iHZJRqnEKp3qKsoRQKyNUGeeS-bq5_DfT3o3-ccsGsy4u03Iqc0v3HWG80Df1MXzZzxpEFi6rMfLx4vcP52hE1VmOaRaBqI6cZ3EThKlf0TTs-4I0MVOY1LPhPj7HVVSJDc-M8wR)
+[2] [semanticscholar.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHErKx2pKJPKIj7qf3NjIyyJjmHlXB5EAL1ovEe5oZ72c4vUEoChA4hvDziZQSA1mDg6WVPu2Azsquz0EpuR1402wO0qkNkEg2srNWiSoNCdf25jDGsCGPKmMg71WP2wS5ZOlOfCYLPXkD8SSanFQZMq88x8dYybp2FbkcsuCs9YYdfYuwwOMqr0uTYWLfN4Sp6XU4q7U9K4BNL-5JauLoH9qPlCRb9arAiTdWN0ql8fy1Xrzqy5JJKDtPPbuGkmigyzg==)
+[3] [conferenceindex.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZfuHmaDnQfOzsJlnra9D1G3cjaXESTKfEFt1JgQEnFTlqEtYbwF22566E3iQ0811O9yvpH4YBaKKp_oePxoZhKs62WmqBrqRqaoDT-ItEuDBzMhBT-LTpPv9wzK_lD_uYBk_1CdMrXO1SypmGZ5sGDp4Rfzg46e4azJVL_qow4x5l7d2EtOFFC1gVBfrX4vAI-PdjG5jvzcO_AtzO1pdf07RNgcyGHaH5MvNE-RCZCVoxucZywz4I_04=)
+[4] [nih.gov](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Af3rkXDKQcTqZMiDb_mnRW-E66LUh1mNMsMqgXT_-NwIOaCZWJ88s4eKEwZRV1gqBYIyzP3HlnlH9OlANN23-a2MUQd6lV6J2SZFbAvClTuzYm_bTatmdpu_YKr7XZ3LAmAz29smTQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

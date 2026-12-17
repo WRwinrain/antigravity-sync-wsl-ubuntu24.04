@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/services/calibration_service.py:703:    R, _ = cv2.Rodrigues(rvec)

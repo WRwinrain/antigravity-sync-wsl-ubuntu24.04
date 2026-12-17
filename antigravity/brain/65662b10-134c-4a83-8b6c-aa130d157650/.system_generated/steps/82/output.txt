@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+babc6fc (HEAD -> main, origin/main) ui 개선 업데이트
+bc92340 dataset_manager 업데이트
+03d3fc6 샘플 결과데이터 삭제
+0affbc8 add new function data_collector
+c0fa6cf 센서 데이터 관리 및 보정 기능 추가
+e784efa 깊이 추정 정보 파일 저장 기능 추가 및 센서보정 테스트 코드 추가
+a321235 first commit
+grep: dataset_manager/services/__pycache__/calibration_service.cpython-312.pyc: 바이너리 파일 일치함
+grep: dataset_manager/services/__pycache__/calibration_service.cpython-310.pyc: 바이너리 파일 일치함
+dataset_manager/services/calibration_service.py:701:  pose_counts = {"front": 0, "yaw_tilt": 0, "pitch_tilt": 0, "roll_dist": 0}
+dataset_manager/services/calibration_service.py:717:      pose_counts["roll_dist"] += 1
+dataset_manager/services/calibration_service.py:719:      pose_counts["yaw_tilt"] += 1
+dataset_manager/services/calibration_service.py:721:      pose_counts["pitch_tilt"] += 1
+dataset_manager/services/calibration_service.py:791:      "pose_distribution": pose_counts,
+dataset_manager/static/js/calibration.js:509:    const p = info.pose_distribution || {};
+dataset_manager/static/js/calibration.js:512:        yaw: p.yaw_tilt || 0,
+dataset_manager/static/js/calibration.js:513:        pitch: p.pitch_tilt || 0,
+dataset_manager/static/js/calibration.js:514:        roll: p.roll_dist || 0
+dataset_manager/app.py:2:"""MDV Dataset Manager & Integrated Data Collector (v4.1.0).
+dataset_manager/app.py:64:        "MDV Dataset Manager v4.1.1 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+dataset_manager/static/js/i18n.js:355:        // v3.5.1 탐색기 드릴다운, 링크 보호, 4패널 버튼/탭 통일
+dataset_manager/static/js/i18n.js:397:        // v3.5.2 센서 수동 직접 입력 & 형식 안내 / 샘플 다운로드
+dataset_manager/static/js/i18n.js:636:        // v4.1.0 신규 기능 · 1초 정밀 평균 · 데이터셋 복사 불러오기 · 호버/PiP 미리보기 · 한영 완비
+dataset_manager/static/js/i18n.js:1067:        // v3.5.1 Drill-down explorer, link guard, unified 4-panel UX
+dataset_manager/static/js/i18n.js:1109:        // v3.5.2 Manual sensor input & format guide / sample download
+dataset_manager/static/js/i18n.js:1348:        // v4.1.0 Features · 1s MAD Averaging · Scenario Copy Import · Hover/PiP Preview · Full EN Parity
+dataset_manager/static/js/collector_core.js:192:// 0.5 촬영 버튼 색상 유지·복귀 + 뷰포트 주황 테두리 시각 피드백 유틸 (v4.1.0)
+dataset_manager/static/js/collector_viewer.js:253:// 정합 미리보기 파라미터 제어 (v4.1.0: 기본값 없음 · 데이터셋 복사 & 수동 입력 · 서버 메모리 유지)
+dataset_manager/static/index.html:26:            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.1.1</span>

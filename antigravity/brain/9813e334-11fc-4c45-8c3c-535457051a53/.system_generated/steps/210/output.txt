@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+OpenAlex verified DOIs: 46 / 46
+Unresolved DOIs: []
+TSN_GCL_D3QN_Sensors_EN_Submission.docx: 54 references rendered | first=Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain ... | last=3GPP TS 22.104; Service Requirements for Cyber-Physical...
+TSN_GCL_D3QN_Sensors_Draft_v2.docx: 54 references rendered | first=1. Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockcha... | last=54. 3GPP TS 22.104; Service Requirements for Cyber-Phys...

@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+======================================================================
+FILE: (우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf | Pages=12
+DOIs p1: ['10.1109/TVT.2024.3387567']
+Key lines p1: ['IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY, VOL. 73, NO. 9, SEPTEMBER 2024', 'Digital Object Identifier 10.1109/TVT.2024.3387567']
+Last page head/tail: 'XU et al.: D3QN-BASED MULTI-PRIORITY COMPUTATION OFFLOADING FOR TIME-SENSITIVE AND INTERFERENCE-LIMITED (IWNS\n\n[18] C. L' ... ' limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:02:54 UTC from IEEE Xplore. Restrictions apply.\n\n\x0c'
+======================================================================
+FILE: (필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf | Pages=23
+DOIs p1: ['10.1007/s10922-026-10086-x']
+Key lines p1: ['https://doi.org/10.1007/s10922-026-10086-x']
+Last page head/tail: 'Journal of Network and Systems Management…\n\nPage 23 of 23\n\n103\n\n28. Jiang, H., Dai, X., Xiao, Z., Iyengar, A.: Joint tas' ... 'ng University, Asan, Korea\n\n2\n\nDepartment of Computer Software Engineering, Soonchunhyang University, Asan, Korea\n\n13\n\n\x0c'
+======================================================================
+FILE: (필수 추가)electronics-15-04083.pdf | Pages=25
+DOIs p1: ['10.3390/electronics15184083']
+Key lines p1: ['Electronics 2026, 15, 4083', 'https://doi.org/10.3390/electronics15184083']
+Last page head/tail: 'Electronics 2026, 15, 4083\n\n25.\n26.\n27.\n\n28.\n\n29.\n\n30.\n31.\n32.\n\n33.\n\n34.\n35.\n36.\n37.\n38.\n\n39.\n40.\n41.\n\n25 of 25\n\nFayad, ' ... 'any ideas, methods, instructions or products referred to in the content.\n\nhttps://doi.org/10.3390/electronics15184083\n\n\x0c'
+======================================================================
+FILE: (필수 추가)sensors-26-04969-v2.pdf | Pages=34
+DOIs p1: ['10.3390/s26154969']
+Key lines p1: ['Sensors 2026, 26, 4969', 'https://doi.org/10.3390/s26154969']
+Last page head/tail: 'Sensors 2026, 26, 4969\n\n31.\n32.\n33.\n34.\n35.\n36.\n37.\n38.\n39.\n40.\n41.\n42.\n43.\n\n34 of 34\n\nTam, P.; Kim, S. Graph-Based Lear' ... 'ting from any ideas, methods, instructions or products referred to in the content.\n\nhttps://doi.org/10.3390/s26154969\n\n\x0c'
+======================================================================
+FILE: (필수 추가)symmetry-17-01700.pdf | Pages=18
+DOIs p1: ['10.3390/sym17101700']
+Key lines p1: ['Citation: Sam, S.; Iv, T.; Mom, R.;', 'Symmetry 2025, 17, 1700. https://', 'doi.org/10.3390/sym17101700', 'Symmetry 2025, 17, 1700', 'https://doi.org/10.3390/sym17101700']
+Last page head/tail: 'Symmetry 2025, 17, 1700\n\n17.\n18.\n19.\n20.\n21.\n\n22.\n23.\n\n24.\n25.\n26.\n27.\n28.\n\n29.\n30.\n31.\n32.\n\n33.\n34.\n\n35.\n\n18 of 18\n\nHar' ... ' injury to\npeople or property resulting from any ideas, methods, instructions or products referred to in the content.\n\n\x0c'
+======================================================================
+FILE: AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf | Pages=51
+DOIs p1: ['10.1109/COMST.2023.3338015']
+Key lines p1: ['IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 26, NO. 1, FIRST QUARTER 2024', 'Digital Object Identifier 10.1109/COMST.2023.3338015']
+Last page head/tail: 'WALIA et al.: AI-EMPOWERED FOG/EDGE RESOURCE MANAGEMENT FOR IoT APPLICATIONS\n\n[199] I. Al Ridhawi, M. Aloqaily, Y. Kotb,' ... ' limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:15:44 UTC from IEEE Xplore. Restrictions apply.\n\n\x0c'
+======================================================================
+FILE: A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf | Pages=27
+DOIs p1: ['10.1109/COMST.2024.3486618']
+Key lines p1: ['IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 27, NO. 4, AUGUST 2025', 'Digital Object Identifier 10.1109/COMST.2024.3486618']
+Last page head/tail: 'ZANBOURI et al.: COMPREHENSIVE SURVEY OF WIRELESS TSN\n\nCormac J. Sreenan (Senior Member, IEEE)\nreceived the Ph.D. degree' ... 'ng. He contributes to international\nconference organization and is an editorial board member of a number of\njournals.\n\n\x0c'
+======================================================================
+FILE: Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf | Pages=17
+DOIs p1: ['10.1109/JIOT.2025.3621568']
+Key lines p1: ['IEEE INTERNET OF THINGS JOURNAL, VOL. 12, NO. 24, 15 DECEMBER 2025', '[DOI: 10.1109/JIOT.2025.3621568]. (Corresponding author: Xiaohu Ge.)', 'Digital Object Identifier 10.1109/JIOT.2025.3621568']
+Last page head/tail: 'LI et al.: DISTRIBUTED NETWORK SLICING FOR TIME-SENSITIVE EDGE LEARNING\n\n[26] J. Li, W. Liang, W. Xu, Z. Xu, Y. Li, and ' ... ' limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:20:10 UTC from IEEE Xplore. Restrictions apply.\n\n\x0c'
+======================================================================
+FILE: Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf | Pages=32
+DOIs p1: ['10.1109/COMST.2026.3669216']
+Key lines p1: ['IEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 28, 2026', 'https://doi.org/10.1109/COMST.2026.3669216, provided by the authors.', 'Digital Object Identifier 10.1109/COMST.2026.3669216']
+Last page head/tail: '5080\n\nIEEE COMMUNICATIONS SURVEYS & TUTORIALS, VOL. 28, 2026\n\n[288] C. Xue et al., “Omniforce: On human-centered, large ' ... ' limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:15:41 UTC from IEEE Xplore. Restrictions apply.\n\n\x0c'
+======================================================================
+FILE: Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf | Pages=4
+DOIs p1: ['10.1109/LSENS.2024.3379832']
+Key lines p1: ['VOL. 8, NO. 4, APRIL 2024', 'Digital Object Identifier 10.1109/LSENS.2024.3379832']
+Last page head/tail: '5000304\n\nVOL. 8, NO. 4, APRIL 2024\n\nrespectively. Overall, our work will help to improve resource utilization, and faste' ... ' limited to: Soonchunhyang Univ. Downloaded on December 07,2026 at 07:18:19 UTC from IEEE Xplore. Restrictions apply.\n\n\x0c'

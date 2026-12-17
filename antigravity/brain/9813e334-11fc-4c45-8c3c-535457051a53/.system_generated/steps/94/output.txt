@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 9
+    print(f"{i}. [{w.get(\"publication_year\")}] {w.get(\"display_name\")} | {\", \".join(authors)} | {venue} | cites={w.get(\"cited_by_count\")} | doi={w.get(\"doi\")} | id={w.get(\"id\")}")
+                          ^
+SyntaxError: unexpected character after line continuation character

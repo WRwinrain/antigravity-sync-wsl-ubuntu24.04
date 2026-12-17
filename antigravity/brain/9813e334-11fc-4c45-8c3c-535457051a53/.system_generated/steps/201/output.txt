@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 winrain winrain 15 11월  2 13:59 .venv/bin/python -> /usr/bin/python
+/home/winrain/.cache/conda

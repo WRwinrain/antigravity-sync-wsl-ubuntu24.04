@@ -1,0 +1,212 @@
+OpenAlex returned 31 / 36 DOIs
+
+[FOUND] wu2021 | doi=10.1109/jiot.2020.3025916
+    BIB: Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge computing for secure and scalable IIoT critical infrastructures in Industry 4.0. IEEE Internet Things J. 2021, 8, 2300–2317. https://doi.org/10.1109/JIOT.2020.3025916.
+    OA : [2020] Convergence of Blockchain and Edge Computing for Secure and Scalable IIoT Critical Infrastructures in Industry 4.0
+         Authors (3): Yulei Wu, Hong‐Ning Dai, Hao Henry Wang
+         Venue: IEEE Internet of Things Journal | Vol=8 Iss=4 Pages=2300-2317 | Cites=365
+
+[!!! NOT FOUND IN OPENALEX !!!] serror2021 | doi=10.1109/tii.2020.3017163
+    BIB: Serror, M.; Hack, S.; Henze, M.; Wehrle, K. Challenges and opportunities in securing the industrial Internet of Things. IEEE Trans. Ind. Informat. 2021, 17, 2985–2996. https://doi.org/10.1109/TII.2020.3017163.
+
+[FOUND] wang2020comst | doi=10.1109/comst.2020.2970550
+    BIB: Wang, X.; Han, Y.; Leung, V.C.M.; Niyato, D.; Yan, X.; Chen, X. Convergence of edge computing and deep learning: A comprehensive survey. IEEE Commun. Surveys Tuts. 2020, 22, 869–904. https://doi.org/10.1109/COMST.2020.2970550.
+    OA : [2020] Convergence of Edge Computing and Deep Learning: A Comprehensive Survey
+         Authors (6): Xiaofei Wang, Yiwen Han, Victor C. M. Leung, Dusit Tao Niyato, Xueqiang Yan, Xu Chen
+         Venue: IEEE Communications Surveys & Tutorials | Vol=22 Iss=2 Pages=869-904 | Cites=1825
+
+[FOUND] mali2024 | doi=10.1109/lsens.2024.3379832
+    BIB: Mali, B.; Hazra, A.; Mazumdar, N.; Gurusamy, M. Edge computing for latency-critical task offloading in Industry 5.0. IEEE Sensors Lett. 2024, 8, 5000304. https://doi.org/10.1109/LSENS.2024.3379832.
+    OA : [2024] Edge Computing for Latency-Critical Task Offloading in Industry 5.0
+         Authors (4): Bhabesh Mali, Abhishek Hazra, Nabajyoti Mazumdar, Mohan Gurusamy
+         Venue: IEEE Sensors Letters | Vol=8 Iss=4 Pages=1-4 | Cites=19
+
+[FOUND] liu2026 | doi=10.1109/comst.2026.3669216
+    BIB: Liu, J.; Du, Y.; Yang, K.; Wu, J.; Wang, Y.; Hu, X.; Wang, Z.; Liu, Y.; Sun, P.; Boukerche, A.; et al. Edge-cloud collaborative computing on distributed intelligence and model optimization: A survey. IEEE Commun. Surveys Tuts. 2026, 28, 5049–5095. https://doi.org/10.1109/COMST.2026.3669216.
+    OA : [2026] Edge-Cloud Collaborative Computing on Distributed Intelligence and Model Optimization: A Survey
+         Authors (11): Jing Liu, Yao Du, Kun Yang, Jiaqi Wu, Yan Wang, Xiping Hu ...
+         Venue: IEEE Communications Surveys & Tutorials | Vol=28 Iss=None Pages=5049-5080 | Cites=178
+
+[NO-DOI] ieee8023: IEEE Std 802.3-2022; IEEE Standard for Ethernet (Incorporating IEEE 802.3az EEE and IEEE 802.3bz 2.5G/5GBASE-T). IEEE: Piscataway, NJ, USA, 2022.
+[FOUND] jiang2021 | doi=10.1109/lcomm.2021.3051626
+    BIB: Jiang, W.; Wang, J.; Peng, L.; Wang, J. Generalized predictive control of the time window for Energy Efficient Ethernet with prediction. IEEE Commun. Lett. 2021, 25, 1491–1495. https://doi.org/10.1109/LCOMM.2021.3051626.
+    OA : [2021] Generalized Predictive Control of the Time Window for Energy Efficient Ethernet With Prediction
+         Authors (4): Wanchun Jiang, Jie Wang, Lijuan Peng, Jianxin Wang
+         Venue: IEEE Communications Letters | Vol=25 Iss=5 Pages=1491-1495 | Cites=3
+
+[FOUND] walia2024 | doi=10.1109/comst.2023.3338015
+    BIB: Walia, G.K.; Kumar, M.; Gill, S.S. AI-empowered fog/edge resource management for IoT applications: A comprehensive review, research challenges, and future perspectives. IEEE Commun. Surveys Tuts. 2024, 26, 619–669. https://doi.org/10.1109/COMST.2023.3338015.
+    OA : [2023] AI-Empowered Fog/Edge Resource Management for IoT Applications: A Comprehensive Review, Research Challenges, and Future Perspectives
+         Authors (3): Guneet Kaur Walia, Mohit Kumar, Sukhpal Singh Gill
+         Venue: IEEE Communications Surveys & Tutorials | Vol=26 Iss=1 Pages=619-669 | Cites=376
+
+[FOUND] shakarami2020 | doi=10.1016/j.comnet.2020.107496
+    BIB: Shakarami, A.; Ghobaei-Arani, M.; Shahidinejad, A. A survey on the computation offloading approaches in mobile edge computing: A machine learning-based perspective. Comput. Netw. 2020, 182, 107496. https://doi.org/10.1016/j.comnet.2020.107496.
+    OA : [2020] A survey on the computation offloading approaches in mobile edge computing: A machine learning-based perspective
+         Authors (3): Ali Shakarami, Mostafa Ghobaei‐Arani, Ali Shahidinejad
+         Venue: Computer Networks | Vol=182 Iss=None Pages=107496-107496 | Cites=379
+
+[FOUND] pham2020 | doi=10.1109/access.2020.3001277
+    BIB: Pham, Q.-V.; Fang, F.; Ha, V.N.; Piran, M.J.; Le, M.; Le, L.B.; Hwang, W.-J.; Ding, Z. A survey of multi-access edge computing in 5G and beyond: Fundamentals, technology integration, and state-of-the-art. IEEE Access 2020, 8, 116974–117017. https://doi.org/10.1109/ACCESS.2020.3001277.
+    OA : [2020] A Survey of Multi-Access Edge Computing in 5G and Beyond: Fundamentals, Technology Integration, and State-of-the-Art
+         Authors (8): Quoc‐Viet Pham, Fang Fang, Vu Nguyen Ha, Md. Jalil Piran, Mai Le, Long Bao Le ...
+         Venue: IEEE Access | Vol=8 Iss=None Pages=116974-117017 | Cites=1033
+
+[FOUND] huda2022 | doi=10.1016/j.jnca.2022.103341
+    BIB: Huda, S.M.A.; Moh, S. Survey on computation offloading in UAV-enabled mobile edge computing. J. Netw. Comput. Appl. 2022, 201, 103341. https://doi.org/10.1016/j.jnca.2022.103341.
+    OA : [2022] Survey on computation offloading in UAV-Enabled mobile edge computing
+         Authors (2): S. M. Asiful Huda, Sangman Moh
+         Venue: Journal of Network and Computer Applications | Vol=201 Iss=None Pages=103341-103341 | Cites=258
+
+[NO-DOI] ieee8021q: IEEE Std 802.1Q-2022; IEEE Standard for Local and Metropolitan Area Networks—Bridges and Bridged Networks (Incorporating IEEE 802.1Qbv TAS, IEEE 802.1Qbu Frame Preemption, and IEEE 802.1Qcc CNC). IEEE: Piscataway, NJ, USA, 2022.
+[FOUND] seol2021 | doi=10.1109/access.2021.3120769
+    BIB: Seol, Y.; Hyeon, D.; Min, J.; Kim, M.; Paek, J. Timely survey of Time-Sensitive Networking: Past and future directions. IEEE Access 2021, 9, 142506–142527. https://doi.org/10.1109/ACCESS.2021.3120769.
+    OA : [2021] Timely Survey of Time-Sensitive Networking: Past and Future Directions
+         Authors (5): Youhwan Seol, Doyeon Hyeon, Junhong Min, Moonbeom Kim, Jeongyeup Paek
+         Venue: IEEE Access | Vol=9 Iss=None Pages=142506-142527 | Cites=147
+
+[FOUND] ashjaei2021 | doi=10.1016/j.sysarc.2021.102137
+    BIB: Ashjaei, M.; Lo Bello, L.; Daneshtalab, M.; Patti, G.; Saponara, S.; Mubeen, S. Time-Sensitive Networking in automotive embedded systems: State of the art and research opportunities. J. Syst. Archit. 2021, 117, 102137. https://doi.org/10.1016/j.sysarc.2021.102137.
+    OA : [2021] Time-Sensitive Networking in automotive embedded systems: State of the art and research opportunities
+         Authors (6): Mohammad Ashjaei, Lucia Lo Bello, Masoud Daneshtalab, Gaetano Patti, Sergio Saponara, Saad Mubeen
+         Venue: Journal of Systems Architecture | Vol=117 Iss=None Pages=102137-102137 | Cites=200
+
+[FOUND] vlk2020 | doi=10.1109/tcomm.2020.3014105
+    BIB: Vlk, M.; Hanzálek, Z.; Brejchová, K.; Tang, S.; Bhattacharjee, S.; Fu, S. Enhancing schedulability and throughput of time-triggered traffic in IEEE 802.1Qbv Time-Sensitive Networks. IEEE Trans. Commun. 2020, 68, 7023–7038. https://doi.org/10.1109/TCOMM.2020.3014105.
+    OA : [2020] Enhancing Schedulability and Throughput of Time-Triggered Traffic in IEEE 802.1Qbv Time-Sensitive Networks
+         Authors (6): Marek Vlk, Zdeněk Hanzálek, Kateřina Brejchová, Siyu Tang, Sushmit Bhattacharjee, Songwei Fu
+         Venue: IEEE Transactions on Communications | Vol=68 Iss=11 Pages=7023-7038 | Cites=112
+
+[FOUND] arestova2023 | doi=10.1109/access.2023.3324957
+    BIB: Arestova, A.; Hielscher, K.-S.; German, R. Optimization of bandwidth utilization and gate control list configuration in 802.1Qbv networks. IEEE Access 2023, 11, 117899–117914. https://doi.org/10.1109/ACCESS.2023.3324957.
+    OA : [2023] Optimization of Bandwidth Utilization and Gate Control List Configuration in 802.1Qbv Networks
+         Authors (3): Anna Arestova, Kai-Steffen Hielscher, Reinhard German
+         Venue: IEEE Access | Vol=11 Iss=None Pages=115076-115090 | Cites=13
+
+[!!! NOT FOUND IN OPENALEX !!!] stuber2023 | doi=10.1109/comst.2023.3298127
+    BIB: Stüber, T.; Osswald, L.; Lindner, S.; Menth, M. A survey of scheduling algorithms for IEEE 802.1Qbv Time-Sensitive Networking. IEEE Commun. Surveys Tuts. 2023, 25, 2708–2744. https://doi.org/10.1109/COMST.2023.3298127.
+
+[FOUND] kim2021iecon | doi=10.1109/iecon48115.2021.9589998
+    BIB: Kim, H.-J.; Lee, K.-C.; Lee, S. A genetic algorithm based scheduling method for automotive Ethernet. In Proceedings of the 47th Annual Conference of the IEEE Industrial Electronics Society (IECON), Toronto, ON, Canada, 13–16 October 2021; pp. 1–6. https://doi.org/10.1109/IECON48115.2021.9589998.
+    OA : [2021] A Genetic Algorithm based Scheduling Method for Automotive Ethernet
+         Authors (3): Hyeong-Jun Kim, Kyoung Chang Lee, Suk Lee
+         Venue: Annual Conference of the IEEE Industrial Electronics Society (IECON) | Vol=None Iss=None Pages=1-5 | Cites=18
+
+[FOUND] wang2023tpds | doi=10.1109/tpds.2023.3287633
+    BIB: Wang, X.; Xing, H.; Song, F.; Luo, S.; Dai, P.; Zhao, B. On jointly optimizing partial offloading and SFC mapping: A cooperative dual-agent deep reinforcement learning approach. IEEE Trans. Parallel Distrib. Syst. 2023, 34, 2479–2497. https://doi.org/10.1109/TPDS.2023.3287633.
+    OA : [2023] On Jointly Optimizing Partial Offloading and SFC Mapping: A Cooperative Dual-Agent Deep Reinforcement Learning Approach
+         Authors (6): Xinhan Wang, Huanlai Xing, Fuhong Song, Shouxi Luo, Penglin Dai, Bowen Zhao
+         Venue: IEEE Transactions on Parallel and Distributed Systems | Vol=34 Iss=8 Pages=2479-2497 | Cites=32
+
+[FOUND] lei2020 | doi=10.1109/comst.2020.2988367
+    BIB: Lei, L.; Tan, Y.; Zheng, K.; Liu, S.; Zhang, K.; Shen, X. Deep reinforcement learning for autonomous Internet of Things: Model, applications and challenges. IEEE Commun. Surveys Tuts. 2020, 22, 1722–1760. https://doi.org/10.1109/COMST.2020.2988367.
+    OA : [2020] Deep Reinforcement Learning for Autonomous Internet of Things: Model, Applications and Challenges
+         Authors (6): Lei Lei, Yue Tan, Kan Zheng, Shiwen Liu, Kuan Zhang, Xuemin Shen
+         Venue: IEEE Communications Surveys & Tutorials | Vol=22 Iss=3 Pages=1722-1760 | Cites=363
+
+[FOUND] cheng2022 | doi=10.1109/access.2022.3210248
+    BIB: Cheng, W.; Liu, X.; Wang, X.; Nie, G. Task offloading and resource allocation for industrial Internet of Things: A double-dueling deep Q-network approach. IEEE Access 2022, 10, 103111–103120. https://doi.org/10.1109/ACCESS.2022.3210248.
+    OA : [2022] Task Offloading and Resource Allocation for Industrial Internet of Things: A Double-Dueling Deep Q-Network Approach
+         Authors (4): Weijun Cheng, Xiaoshi Liu, Xiaoting Wang, Gaofeng Nie
+         Venue: IEEE Access | Vol=10 Iss=None Pages=103111-103120 | Cites=46
+
+[!!! NOT FOUND IN OPENALEX !!!] chen2021tpds | doi=10.1109/tpds.2020.3039130
+    BIB: Chen, X.; Jiao, L.; Li, W.; Fu, X. Multi-hop multi-task partial computation offloading in collaborative edge computing. IEEE Trans. Parallel Distrib. Syst. 2021, 32, 1133–1145. https://doi.org/10.1109/TPDS.2020.3039130.
+
+[!!! NOT FOUND IN OPENALEX !!!] ye2020 | doi=10.1109/comst.2020.3010310
+    BIB: Ye, H.; Li, G.Y.; Juang, B.-H. Deep reinforcement learning based resource allocation in wireless networks. IEEE Commun. Surveys Tuts. 2020, 22, 3062–3089. https://doi.org/10.1109/COMST.2020.3010310.
+
+[FOUND] xu2024 | doi=10.1109/tvt.2024.3387567
+    BIB: Xu, C.; Zhang, P.; Yu, H.; Li, Y. D3QN-based multi-priority computation offloading for time-sensitive and interference-limited industrial wireless networks. IEEE Trans. Veh. Technol. 2024, 73, 13682–13695. https://doi.org/10.1109/TVT.2024.3387567.
+    OA : [2024] D3QN-Based Multi-Priority Computation Offloading for Time-Sensitive and Interference-Limited Industrial Wireless Networks
+         Authors (4): Chi Xu, Peifeng Zhang, Haibin Yu, Yonghui Li
+         Venue: IEEE Transactions on Vehicular Technology | Vol=73 Iss=9 Pages=13682-13693 | Cites=39
+
+[FOUND] rfc3393 | doi=10.17487/rfc3393
+    BIB: Demichelis, C.; Chimento, P. IP Packet Delay Variation Metric for IP Performance Metrics (IPPM); RFC 3393; Internet Engineering Task Force (IETF): Fremont, CA, USA, 2002. https://doi.org/10.17487/RFC3393.
+    OA : [2002] IP Packet Delay Variation Metric for IP Performance Metrics (IPPM)
+         Authors (2): C. Demichelis, P.F. Chimento
+         Venue:  | Vol=None Iss=None Pages= | Cites=532
+
+[NO-DOI] schulman2017: Schulman, J.; Wolski, F.; Dhariwal, P.; Radford, A.; Klimov, O. Proximal policy optimization algorithms. arXiv 2017, arXiv:1707.06347.
+[NO-DOI] huang2022: Huang, S.; Dossa, R.F.J.; Raffin, A.; Kanervisto, A.; Wang, W. The 37 implementation details of proximal policy optimization. In Proceedings of the ICLR Blog Track, Online, 25–29 April 2022.
+[NO-DOI] ieee8021as: IEEE Std 802.1AS-2020; IEEE Standard for Local and Metropolitan Area Networks—Timing and Synchronization for Time-Sensitive Applications. IEEE: Piscataway, NJ, USA, 2020.
+[FOUND] zanbouri2025 | doi=10.1109/comst.2024.3486618
+    BIB: Zanbouri, K.; Noor-A-Rahim, M.; John, J.; Sreenan, C.J.; Poor, H.V.; Pesch, D. A comprehensive survey of wireless Time-Sensitive Networking (TSN): Architecture, technologies, applications, and open issues. IEEE Commun. Surveys Tuts. 2025, 27, 2129–2165. https://doi.org/10.1109/COMST.2024.3486618.
+    OA : [2024] A Comprehensive Survey of Wireless Time-Sensitive Networking (TSN): Architecture, Technologies, Applications, and Open Issues
+         Authors (6): Kouros Zanbouri, Md. Noor‐A‐Rahim, Jobish John, Cormac J. Sreenan, H. Vincent Poor, Dirk Pesch
+         Venue: IEEE Communications Surveys & Tutorials | Vol=27 Iss=4 Pages=2129-2155 | Cites=128
+
+[FOUND] li2025 | doi=10.1109/jiot.2025.3621568
+    BIB: Li, Y.; Huang, A.; Xiao, Y.; Ge, X.; Shi, G.; Saad, W. Distributed network slicing for time-sensitive edge learning in edge computing-supported IoT networks. IEEE Internet Things J. 2025, 12, 53593–53608. https://doi.org/10.1109/JIOT.2025.3621568.
+    OA : [2025] Distributed Network Slicing for Time-Sensitive Edge Learning in Edge Computing-Supported IoT Networks
+         Authors (6): Yingyu Li, Anqi Huang, Yong Liang Xiao, Xiaohu Ge, Guangming Shi, Walid Saad
+         Venue: IEEE Internet of Things Journal | Vol=12 Iss=24 Pages=53593-53609 | Cites=1
+
+[FOUND] wang2022tpds | doi=10.1109/tpds.2021.3129618
+    BIB: Wang, X.; Ning, Z.; Guo, L.; Guo, S.; Gao, X.; Wang, G. Online learning for distributed computation offloading in wireless powered mobile edge computing networks. IEEE Trans. Parallel Distrib. Syst. 2022, 33, 1841–1855. https://doi.org/10.1109/TPDS.2021.3129618.
+    OA : [2021] Online Learning for Distributed Computation Offloading in Wireless Powered Mobile Edge Computing Networks
+         Authors (6): Xiaojie Wang, Zhaolong Ning, Lei Guo, Song Guo, Xinbo Gao, Guoyin Wang
+         Venue: IEEE Transactions on Parallel and Distributed Systems | Vol=33 Iss=8 Pages=1841-1855 | Cites=85
+
+[!!! NOT FOUND IN OPENALEX !!!] panda2023 | doi=10.1109/jiot.2022.3225219
+    BIB: Panda, S.; Lin, M.; Zhou, T. Energy efficient computation offloading with DVFS using deep reinforcement learning for time-critical IoT applications in edge computing. IEEE Internet Things J. 2023, 10, 6611–6621. https://doi.org/10.1109/JIOT.2022.3225219.
+
+[FOUND] bi2021 | doi=10.1109/jiot.2020.3024223
+    BIB: Bi, J.; Yuan, H.; Duanmu, S.; Zhou, M.; Abusorrah, A. Energy-optimized partial computation offloading in mobile-edge computing with genetic simulated-annealing-based particle swarm optimization. IEEE Internet Things J. 2021, 8, 3774–3785. https://doi.org/10.1109/JIOT.2020.3024223.
+    OA : [2020] Energy-Optimized Partial Computation Offloading in Mobile-Edge Computing With Genetic Simulated-Annealing-Based Particle Swarm Optimization
+         Authors (5): Jing Bi, Haitao Yuan, Shuaifei Duanmu, MengChu Zhou, Abdullah M. Abusorrah
+         Venue: IEEE Internet of Things Journal | Vol=8 Iss=5 Pages=3774-3785 | Cites=396
+
+[FOUND] liao2020 | doi=10.1109/jiot.2019.2963371
+    BIB: Liao, H.; Zhou, Z.; Zhao, X.; Zhang, L.; Mumtaz, S.; Jolfaei, A.; Ahmed, S.H.; Bashir, A.K. Learning-based context-aware resource allocation for edge-computing-empowered industrial IoT. IEEE Internet Things J. 2020, 7, 4260–4277. https://doi.org/10.1109/JIOT.2019.2963371.
+    OA : [2019] Learning-Based Context-Aware Resource Allocation for Edge-Computing-Empowered Industrial IoT
+         Authors (8): Haijun Liao, Zhenyu Zhou, Xiongwen Zhao, Lei Zhang, Shahid Mumtaz, Alireza Jolfaei ...
+         Venue: IEEE Internet of Things Journal | Vol=7 Iss=5 Pages=4260-4277 | Cites=306
+
+[FOUND] song2026 | doi=10.3390/s26154969
+    BIB: Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC-assisted vehicular networks. Sensors 2026, 26, 4969. https://doi.org/10.3390/s26154969.
+    OA : [2026] Hierarchical Model Selection and Control for Latency-Energy Optimization in MEC-Assisted Vehicular Networks
+         Authors (4): Inseok Song, Seungwoo Kang, Seyha Ros, Seokhoon Kim
+         Venue: Sensors | Vol=26 Iss=15 Pages=4969-None | Cites=0
+
+[FOUND] mnih2015 | doi=10.1038/nature14236
+    BIB: Mnih, V.; Kavukcuoglu, K.; Silver, D.; Rusu, A.A.; Veness, J.; Bellemare, M.G.; Graves, A.; Riedmiller, M.; Fidjeland, A.K.; Ostrovski, G.; et al. Human-level control through deep reinforcement learning. Nature 2015, 518, 529–533. https://doi.org/10.1038/nature14236.
+    OA : [2015] Human-level control through deep reinforcement learning
+         Authors (19): Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Andrei A. Rusu, Joel Veness, Marc G. Bellemare ...
+         Venue: Nature | Vol=518 Iss=7540 Pages=529-533 | Cites=41264
+
+[FOUND] vanhasselt2016 | doi=10.1609/aaai.v30i1.10295
+    BIB: van Hasselt, H.; Guez, A.; Silver, D. Deep reinforcement learning with double Q-learning. In Proceedings of the 30th AAAI Conference on Artificial Intelligence (AAAI), Phoenix, AZ, USA, 12–17 February 2016; pp. 2094–2100. https://doi.org/10.1609/aaai.v30i1.10295.
+    OA : [2016] Deep Reinforcement Learning with Double Q-Learning
+         Authors (3): Hado P. van Hasselt, Arthur Guez, David Silver
+         Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Vol=30 Iss=1 Pages=2094-2100 | Cites=10089
+
+[NO-DOI] wang2016dueling: Wang, Z.; Schaul, T.; Hessel, M.; van Hasselt, H.; Lanctot, M.; de Freitas, N. Dueling network architectures for deep reinforcement learning. In Proceedings of the 33rd International Conference on Machine Learning (ICML), New York, NY, USA, 20–22 June 2016; PMLR Vol. 48, pp. 1995–2003.
+[FOUND] roberty2024 | doi=10.1109/noms59830.2024.10575623
+    BIB: Roberty, A.; Besnard, Q.; Ben Hadj Said, S.; Ridouard, F.; Bauer, H.; Geniet, A. Configuring the IEEE 802.1Q Time-Aware Shaper with deep reinforcement learning. In Proceedings of the IEEE/IFIP Network Operations and Management Symposium (NOMS), Seoul, Korea, 6–10 May 2024; pp. 1–7. https://doi.org/10.1109/NOMS59830.2024.10575623.
+    OA : [2024] Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning
+         Authors (6): Adrien Roberty, Quentin Besnard, Siwar Ben Hadj Said, Frédéric Ridouard, Henri Bauer, Annie Choquet‐Geniet
+         Venue: IEEE/IFIP Network Operations and Management Symposium (NOMS) | Vol=None Iss=None Pages=1-7 | Cites=12
+
+[FOUND] iv2026 | doi=10.1007/s10922-026-10086-x
+    BIB: Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw. Syst. Manage. 2026, 34, 103. https://doi.org/10.1007/s10922-026-10086-x.
+    OA : [2026] Adaptive Computation Offloading Decision Optimization in MEC-Assisted FL
+         Authors (4): Taikuong Iv, Seyha Ros, Sreyleak Sam, Seokhoon Kim
+         Venue: Journal of Network and Systems Management | Vol=34 Iss=4 Pages=103-None | Cites=1
+
+[FOUND] riel2026 | doi=10.3390/electronics15184083
+    BIB: Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware O-RAN network slicing. Electronics 2026, 15, 4083. https://doi.org/10.3390/electronics15184083.
+    OA : [2026] A Multi-Timescale Control Framework for Energy and SLA-Aware O-RAN Network Slicing
+         Authors (6): Sovanndoeur Riel, Seyha Ros, Taikuong Iv, Inseok Song, Seungwoo Kang, Seokhoon Kim
+         Venue: Electronics | Vol=15 Iss=18 Pages=4083-None | Cites=1
+
+[FOUND] sam2025 | doi=10.3390/sym17101700
+    BIB: Sam, S.; Iv, T.; Mom, R.; Kang, S.; Song, I.; Ros, S.; Riel, S.; Kim, S. DRL-based adaptive time threshold client selection FL. Symmetry 2025, 17, 1700. https://doi.org/10.3390/sym17101700.
+    OA : [2025] DRL-Based Adaptive Time Threshold Client Selection FL
+         Authors (8): Sreyleak Sam, Taikuong Iv, Rothny Mom, Seungwoo Kang, Inseok Song, Seyha Ros ...
+         Venue: Symmetry | Vol=17 Iss=10 Pages=1700-None | Cites=2
+
+[NO-DOI] iec60802: IEC/IEEE 60802; Time-Sensitive Networking Profile for Industrial Automation (Draft/Joint Project Standard). IEEE/IEC Joint Project: Piscataway, NJ, USA, 2024.
+[NO-DOI] gpp22104: 3GPP TS 22.104; Service Requirements for Cyber-Physical Control Applications in Vertical Domains (Release 18). 3rd Generation Partnership Project (3GPP): Sophia Antipolis, France, 2023.
+Summary missing DOIs: ['serror2021', 'stuber2023', 'chen2021tpds', 'ye2020', 'panda2023']

@@ -1,0 +1,14 @@
+The search for ""10.1109/NOMS59830.2024.10575623" Roberty authors Choquet-Geniet" returned the following summary:
+The publication matching the DOI **10.1109/NOMS59830.2024.10575623** that features **Adrien Roberty**, **Annie Choquet-Geniet** (often cited as *Annie Geniet*), and other co-authors is[1]:
+
+* **Title:** *Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning*[2]
+* **Authors:** Adrien Roberty, Quentin Besnard, Siwar Ben Hadj Said, Frédéric Ridouard, Henri Bauer, and Annie Geniet (Choquet-Geniet)[2]
+* **Conference:** *NOMS 2024 - 2024 IEEE Network Operations and Management Symposium*[1]
+* **Pages:** 1–7[1]
+* **DOI:** [10.1109/NOMS59830.2024.10575623](https://doi.org/10.1109/NOMS59830.2024.10575623)[1]
+
+Sources:
+[1] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6BzKJ8Uhj9VGgHDq0V508PeSftDByTOalA6-_zn2FjP1KhHRkcpkGzVLfEypSOBftX6ijZVfnFXpqTwqMt5XeRo_yrvP2vkyrSkrkjXtbQyelO4aQevPYd9PyFU8OptVKDdDVYX4If_kACt_RgMDv880=)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3clWD1yA3jJV2VSMVOSgzET4GoCkP2jcqMVaZxxBIlx4BA685kLxRxzAY1ERLWAo83vLxIlW19FJTU7Rda_P2kX1AW9MExAAoxPDA4luxSm19K0ATCK8jnzIBFLDvMQNgWt9CzmC-XFIc22vkIiS5vT12co74c6ZH6a184LXEK-mG7k9cV79CNEehn562NwJIyp0Q_1h2iFOIoD4RAMjRV9L9NYhBojzMZbh-8kd8b0A2Dl2cXro=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

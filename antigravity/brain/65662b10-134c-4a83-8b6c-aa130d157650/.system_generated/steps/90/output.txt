@@ -1,0 +1,11 @@
+Task: 65662b10-134c-4a83-8b6c-aa130d157650/task-88
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/65662b10-134c-4a83-8b6c-aa130d157650/.system_generated/tasks/task-88.log
+Log output:
+./dataset_manager/app.py:64:        "MDV Dataset Manager v4.1.1 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+./dataset_manager/app.py:80:    version="4.1.1",
+./dataset_manager/static/index.html:26:            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.1.1</span>
+./data_collector/README.md:1:# MDV Data Collector & Dataset Manager v4.1.1 (단일 코드베이스 듀얼 실행·배포)
+./data_collector/README.md:20:- **자동 하드웨어 인식(하이브리드)**: Hikrobot 산업용 카메라(GenTL 메인) 또는 USB/UVC 웹캠이 인식된 환경에서만 헤더 `v4.1.1` 옆 **`🎥 Data Collector`** 버튼이 활성화됩니다.
+
+Last progress: 30s ago

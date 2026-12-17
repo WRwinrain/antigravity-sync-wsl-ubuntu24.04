@@ -1,0 +1,163 @@
+
+==================== Q1: TSN + offloading (total=13) ====================
+1. [2022] Enabling Deterministic Tasks with Multi-Access Edge Computing in 5G Networks
+   Authors: Guoyu Peng, Shuo Wang, Yudong Huang, Tao Huang | Venue: IEEE Communications Magazine | Cites: 32
+   DOI: https://doi.org/10.1109/mcom.001.2101073 | OpenAlex: https://openalex.org/W4285194509
+   Abs: Deterministic executions of computation-intensive and delay-sensitive tasks are vital for realizing Industry 4.0. Multi-access edge computing (MEC) enables critical tasks to be offloaded to the network edge for quickly responding and processing tasks locally. However, during workload peaks at the resource-limited edge, the best effort IP forwarding in the typical network archit
+2. [2025] Toward Effective Communication Management in Cooperative Robotic-Enabled Healthcare Systems: Open Challenges and Future Research Directions
+   Authors: Muhammad Adil, Muhammad Khurram Khan, Aitizaz Ali, Hussein Abulkasim | Venue: IEEE Internet of Things Journal | Cites: 15
+   DOI: https://doi.org/10.1109/jiot.2025.3631333 | OpenAlex: https://openalex.org/W4416078073
+   Abs: Cooperative robotic healthcare systems (CRHS) are advanced technologies that enhance medical services by allowing robots to collaborate with healthcare professionals, making clinical practices safer and more efficient. However, for these systems to work efficiently, they need fast and reliable communication and computation, all while managing the limited resources and energy av
+3. [2024] Determinacy-Oriented Task Offloading Scheduling Against DoS Attack for TSN-Based Edge Computing Architecture
+   Authors: Xin Li, Yingxiu Chen, Meihan Lin, Yonghui Liang | Venue: IEEE Transactions on Industrial Informatics | Cites: 14
+   DOI: https://doi.org/10.1109/tii.2024.3359449 | OpenAlex: https://openalex.org/W4391853622
+   Abs: The increasing scale of industrial production is leading to a greater demand for communication and computing capabilities, thereby increasing the likelihood of resource competition and conflict. This can cause stochastic overall task latency (including communication and computing latency), resulting in the occurrence of overdue tasks. To guarantee deterministic delays, the inte
+4. [2025] Time-Triggered Task Offloading Scheduling in TSN-Based Edge Computing Power Networks
+   Authors: Hongrui Nie, Yang Wu, Weifeng Zhu, Jinzuo Zhong | Venue: IEEE Access | Cites: 10
+   DOI: https://doi.org/10.1109/access.2025.3568848 | OpenAlex: https://openalex.org/W4410294624
+   Abs: Computing power networks (CPN), connecting distributed computing resources over networks, have been proposed as potential next-generation novel network systems to enable optimal resource allocation among multiple computing nodes. Computing power scheduling is crucial in addressing the conflict between computing power supply and demand, where the deterministic scheduling problem
+5. [2022] Joint Resource Scheduling for AMR Navigation Over Wireless Edge Networks
+   Authors: Mark Eisen, Susruth Sudhakaran, Vincent Mageshkumar, Amit Baxi | Venue: IEEE Open Journal of Vehicular Technology | Cites: 9
+   DOI: https://doi.org/10.1109/ojvt.2022.3218460 | OpenAlex: https://openalex.org/W4313467183
+   Abs: The future of autonomous systems will rely on the usage of wireless time-sensitive networks to connect mobile cyberphysical systems, such as Autonomous Mobile Robots (AMRs), to Edge compute platforms to offload computationally intensive workloads necessary to complete tasks. In the case of AMRs, due to their mobility, the offloading of expensive processes such as localization a
+6. [2022] Multitask Offloading Strategy for Edge Computing in Time-Sensitive Networking
+   Authors: Junhua Chen, Chenggen Pu, Ping Wang, Xueda Huang | Venue: Mobile Information Systems | Cites: 5
+   DOI: https://doi.org/10.1155/2022/1750192 | OpenAlex: https://openalex.org/W4313365261
+   Abs: Edge computing is a creative computing paradigm that enhances the computing capacity of the edge device close to the data source. As the key technology of edge computing, task offloading, which can improve the response speed and the stability of the network system, has attracted much attention and has been applied in many network scenarios. However, few studies have considered 
+7. [2022] MECaNIC: SmartNIC to Assist URLLC Processing in Multi-Access Edge Computing Platforms
+   Authors: Taejune Park, Myoungsung You, Jian Cui, Youngjin Jin | Venue: IEEE International Conference on Network Protocols (ICNP) | Cites: 4
+   DOI: https://doi.org/10.1109/icnp55882.2022.9940263 | OpenAlex: https://openalex.org/W4309229947
+   Abs: Multi-access edge computing (MEC) providing server capabilities at near end-users is introduced to enable Ultra Reliable Low Latency Communication (URLLC) for mission-critical and time-sensitive networked services. However, the current MEC simply shortens the physical travel distance of traffic but does not include any architectural approach for supporting URLLC. As a result, M
+8. [2021] MADDPG-based Task Offloading and Resource Management for Edge System
+   Authors: Haojie Lin, Wenjing Hou, Hong Wen, Wenxin Lei | Venue: The 2nd International Conference on Computing and Data Science | Cites: 4
+   DOI: https://doi.org/10.1145/3448734.3450782 | OpenAlex: https://openalex.org/W3162856090
+   Abs: With the development of the Internet of Things, the number of smart devices connected to the 6th generation wireless mobile network (6G) has increased dramatically, which will produce a variety of real-time application scenarios. Edge computing is close to terminal equipment, which can improve user experience and reduce network costs. However, due to the coexistence of multi-di
+9. [2026] Fairness-Aware Deterministic Joint Offloading and Scheduling for Industrial Edge Computing
+   Authors: Yingfei Yao, Nan Zhou, Shunchun Yao, Xiaojun Liang | Venue: IEEE Transactions on Industrial Informatics | Cites: 2
+   DOI: https://doi.org/10.1109/tii.2026.3654608 | OpenAlex: https://openalex.org/W7128802286
+   Abs: Industrial edge computing in time-sensitive, heterogeneous environments faces significant challenges in delivering deterministic, low-latency, and fair task offloading under mixed-criticality traffic. Existing solutions struggle with unpredictable delays, resource contention, and the joint optimization of offloading and scheduling. In this work, we propose a task queue mapping 
+10. [2021] Guest Editorial Special Issue on Time-Sensitive Networks for Unmanned Aircraft Systems
+   Authors: Hwangnam Kim, Yong Wun Jung, Honghai Zhang | Venue: Sensors | Cites: 2
+   DOI: https://doi.org/10.3390/s21186132 | OpenAlex: https://openalex.org/W3200102360
+   Abs: In this special issue, we explored swarming, network management, routing for multipath, communications, service applications, detection and identification, computation offloading, and cellular network-based control in time-sensitive networks of unmanned aircraft systems.
+11. [2025] Semantic-Driven Task-Traffic Co-scheduling for TSN with Generalization Ability: A Heterogeneous Graph Neural Network-Based Method
+   Authors: Zhihao Yang, Lei Xu, Shouliang Wang, Kankan Wu | Venue: Lecture notes in computer science | Cites: 1
+   DOI: https://doi.org/10.1007/978-3-032-10466-3_20 | OpenAlex: https://openalex.org/W4416234744
+12. [2025] Research on the Integration of Telematics and Industrial Internet of Things in Smart Electric Vehicle Manufacturing
+   Authors: Genxiang Li | Venue: International Conference on Mechanical Automation and Engineering Applications (ICMAEA) | Cites: 0
+   DOI: https://doi.org/10.1109/icmaea64564.2025.11725366 | OpenAlex: https://openalex.org/W7222644101
+   Abs: This study proposes a hierarchical edge-fog-cloud architecture that integrates the Industrial Internet of Things (IIoT) and in-vehicle information systems to address key issues in the manufacturing of Smart Electric Vehicles (SEVs), such as deterministic communication, reduced latency, and resource optimization. The architecture uses adaptive task offloading mechanisms, dynamic
+13. [2025] Distributed Deep Reinforcement Learning Based Deterministic Task Offloading in End-Edge-Cloud Collaborative Computing Networks
+   Authors: Yingfei Yao, Shunchun Yao, Nan Zhou, Xiaojun Liang | Venue: Communications in computer and information science | Cites: 0
+   DOI: https://doi.org/10.1007/978-981-96-4503-9_7 | OpenAlex: https://openalex.org/W4410076822
+
+==================== Q2: 802.1Qbv/GCL + RL (total=13) ====================
+1. [2026] Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network
+   Authors: Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss | Venue: Conference on Local Computer Networks | Cites: 0
+   DOI: https://doi.org/10.1109/lcn67947.2026.11660780 | OpenAlex: https://openalex.org/W7211905492
+   Abs: Time-Sensitive Networking (TSN) enables bounded-latency and low-jitter communication for safety-critical applications by enforcing strict deterministic transmission schedules. Under IEEE 802.1Qbv, this determinism is realized through Gate Control Lists (GCLs) that dictate egress gate states over a periodic cycle. However, computing multi-hop schedules is NP-hard. While Deep Rei
+2. [2026] Learning-Assisted Configuration for Deterministic Communications in Time-Sensitive Networks
+   Authors: Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss | Venue: HAL | Cites: 0
+   DOI: None | OpenAlex: https://openalex.org/W7224982582
+   Abs: Future cyber-physical applications increasingly require deterministic communication services with bounded latency and predictable behavior. Time-Sensitive Networking (TSN), and IEEE 802.1Qbv, provides mechanisms to enforce deterministic transmissions through cyclic Gate Control Lists (GCLs). However, synthesizing GCLs is a combinatorial scheduling problem whose computational co
+3. [2026] Semantic-Aware Time-Sensitive Networking Scheduling with Constrained Safe Reinforcement Learning
+   Authors: Hu Haichao | Venue: Zenodo (CERN European Organization for Nuclear Research) | Cites: 0
+   DOI: https://doi.org/10.5281/zenodo.22089384 | OpenAlex: https://openalex.org/W7204198126
+   Abs: Time-Sensitive Networking (TSN) provides deterministic communication guarantees for industrial automation through mechanisms such as IEEE 802.1Qbv time-aware shaping and frame preemption. However, existing TSN scheduling methods optimize exclusively for network-layer metrics—throughput,jitter, end-to-end latency—ignoring the task-level semantics of industrial agents. In a multi
+4. [2026] DPQ‐TAS: A Deep Reinforcement Learning Approach for Dynamic Queue Management and Routing in TSN
+   Authors: P W Cheng, Lanting Pang, Ying Du, Xiaoyu Du | Venue: Concurrency and Computation Practice and Experience | Cites: 0
+   DOI: https://doi.org/10.1002/cpe.70840 | OpenAlex: https://openalex.org/W7168098753
+   Abs: Time‐Sensitive Networking (TSN), specifically the IEEE 802.1Qbv Time‐Aware Shaper (TAS), provides deterministic latency for critical traffic. However, its static queue‐mapping policy can lead to suboptimal performance; a high‐priority frame assigned to a blocked queue may experience excessive delays, violating its deadlines despite having sufficient time‐to‐live. To overcome th
+5. [2026] Protocol Prior Guided Reinforcement Learning for Resilient Time-Sensitive Networking Routing
+   Authors: Chao Wang, Chongwu Dong, Mu Yu, Wushao Wen | Venue: International Joint Conference on Neural Networks (IJCNN) | Cites: 0
+   DOI: https://doi.org/10.1109/ijcnn69854.2026.11729707 | OpenAlex: https://openalex.org/W7222948437
+   Abs: Time-Sensitive Networking (TSN) provides deterministic communication, yet the same determinism introduces failure modes that can mislead learning-based routing. When a persistent Gate Control List (GCL) misconfiguration occurs at a port, multiple flows that traverse the faulty port exhibit synchronized delay spikes, so a model-free reinforcement learning (RL) agent can confuse 
+6. [2026] An Ensemble Deep Reinforcement Learning-Based Asynchronous Scheduling Mechanism for 5G-TSN
+   Authors: Junjian Zhang, S.Y. Long, Qing Zhang, Linfeng Luo | Venue: IEEE Open Journal of the Communications Society | Cites: 0
+   DOI: https://doi.org/10.1109/ojcoms.2026.3659198 | OpenAlex: https://openalex.org/W7126080486
+   Abs: Integrating Time-Sensitive Networking (TSN) with 5G enables Industrial IoT (IIoT) systems to achieve low latency and high reliability. However, deterministic cross-domain scheduling remains challenging due to strict synchronization demands and wireless channel variations. This paper proposes an asynchronous scheduling mechanism that consists of Ensemble Deep Reinforcement Learn
+7. [2025] A 5G-TSN joint resource scheduling algorithm based on optimized deep reinforcement learning model for industrial networks
+   Authors: Zhang Yang, Lei Sun, Zhangchao Ma, Jianquan Wang | Venue: Ad Hoc Networks | Cites: 20
+   DOI: https://doi.org/10.1016/j.adhoc.2025.103783 | OpenAlex: https://openalex.org/W4406833323
+   Abs: As the Industrial Internet of Things (IIoT) evolves, the rapid growth of connected devices in industrial networks generates massive amounts of data. These transmissions impose stringent requirements on network communications, including reliable bounded latency and high throughput . To address these challenges, the integration of the fifth-generation (5G) mobile cellular network
+8. [2025] Dynamic Traffic Scheduling for Deterministic Networking in Microservice-Based Industrial IoT Cloud Applications
+   Authors: Amir Hoseein Ghorab | Venue: Carleton University's Institutional Repository (MacOdrum Library, Carleton University) | Cites: 0
+   DOI: https://doi.org/10.22215/etd/2025-16798 | OpenAlex: https://openalex.org/W7124828873
+   Abs: With the continuous advancements in industry, the integration of Time-Sensitive Networking (TSN) standards, such as IEEE~802.1Qbv traffic scheduling, with cloud computing has become essential for achieving bounded low-latency communication between industrial machines and their controller software hosted in edge clouds. However, ensuring such bounded low-latency communication be
+9. [2024] Digi-Infrastructure: Digital Twin-Enabled Traffic Shaping with Low-Latency for 6G Smart Cities
+   Authors: Yagmur Yigit, Hamed Ahmadi, Gökhan Yurdakul, Berk Canberk | Venue: IEEE Communications Standards Magazine | Cites: 35
+   DOI: https://doi.org/10.1109/mcomstd.0002.2300027 | OpenAlex: https://openalex.org/W4402263596
+   Abs: Digital twin (DT)-based smart cities are anticipated to achieve seamless integration between physical and digital objects to satisfy an enormous number of users across all domains. Therefore, the infrastructure of 6G smart cities has become an important topic. Many types and data priorities exist in 6G smart cities; therefore, data traffic management is challenging. Current sol
+10. [2024] Towards Distributed Flow Scheduling in IEEE 802.1Qbv Time-Sensitive Networks
+   Authors: Miao Guo, Shibo He, Chaojie Gu, Xiuzhen Guo | Venue: ACM Transactions on Sensor Networks | Cites: 18
+   DOI: https://doi.org/10.1145/3676848 | OpenAlex: https://openalex.org/W4400323631
+   Abs: Flow scheduling plays a pivotal role in enabling Time-Sensitive Networking (TSN) applications. Current flow scheduling mainly adopts a centralized scheme, posing challenges in adapting to dynamic network conditions and scaling up for larger networks. To address these challenges, we first thoroughly analyze the flow scheduling problem and find the inherent locality nature of tim
+11. [2024] The Time-Sensitive Networking Scheduling Algorithm Based on Q-learning
+   Authors: Jiayi Zhao, Jing Cheng | Venue: International Journal of Advanced Network Monitoring and Controls | Cites: 3
+   DOI: https://doi.org/10.2478/ijanmc-2024-0008 | OpenAlex: https://openalex.org/W4393284926
+   Abs: Time-Sensitive Networking (TSN) occupies a vital position in modern communication domains, with the 802.1Qbv standard being an important network technology designed to meet real-time requirements. This standard requires network traffic to be transmitted within strict time windows, presenting challenges in network planning, necessitating efficient resource allocation and schedul
+12. [2023] Reinforcement Learning for Time-Aware Shaping (IEEE 802.1Qbv) in Time-Sensitive Networks
+   Authors: Adrien Roberty, Siwar Ben Hadj Said, Frédéric Ridouard, Henri Bauer | Venue: IEEE International Conference on Emerging Technologies and Factory Automation (ETFA) | Cites: 6
+   DOI: https://doi.org/10.1109/etfa54631.2023.10275566 | OpenAlex: https://openalex.org/W4387567433
+   Abs: Industry 4.0 involves the networking of production equipment. This can be achieved thanks to the Time-Sensitive Networking (TSN) set of network standards. However, this new paradigm brings new challenges because TSN features optimization relies on the dynamic characteristics of the underlying communication network (e.g., network topology, routing strategy, critical flows requir
+13. [2023] Deep Reinforcement Learning-Based Joint Scheduling of 5G and TSN in Industrial Networks
+   Authors: Yuan Zhu, Lei Sun, Qu Wang, Rong Huang | Venue: Electronics | Cites: 22
+   DOI: https://doi.org/10.3390/electronics12122686 | OpenAlex: https://openalex.org/W4380991477
+   Abs: 5th-Generation (5G) and Time-Sensitive Networking (TSN) are regarded as competitive new technologies for future industrial networks; 5G-TSN collaboration transmission has drawn more attention because it can provide a guarantee of low-latency, ultra-reliable and deterministic transmission for time-critical automation applications. However, the methodologies of resource schedulin
+
+==================== Q3: TSN + D3QN/dueling/masking/shield (total=8) ====================
+1. [2026] Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network
+   Authors: Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss | Venue: Conference on Local Computer Networks | Cites: 0
+   DOI: https://doi.org/10.1109/lcn67947.2026.11660780 | OpenAlex: https://openalex.org/W7211905492
+   Abs: Time-Sensitive Networking (TSN) enables bounded-latency and low-jitter communication for safety-critical applications by enforcing strict deterministic transmission schedules. Under IEEE 802.1Qbv, this determinism is realized through Gate Control Lists (GCLs) that dictate egress gate states over a periodic cycle. However, computing multi-hop schedules is NP-hard. While Deep Rei
+2. [2026] Learning-Assisted Configuration for Deterministic Communications in Time-Sensitive Networks
+   Authors: Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss | Venue: HAL | Cites: 0
+   DOI: None | OpenAlex: https://openalex.org/W7224982582
+   Abs: Future cyber-physical applications increasingly require deterministic communication services with bounded latency and predictable behavior. Time-Sensitive Networking (TSN), and IEEE 802.1Qbv, provides mechanisms to enforce deterministic transmissions through cyclic Gate Control Lists (GCLs). However, synthesizing GCLs is a combinatorial scheduling problem whose computational co
+3. [2026] Semantic-Aware Time-Sensitive Networking Scheduling with Constrained Safe Reinforcement Learning
+   Authors: Hu Haichao | Venue: Zenodo (CERN European Organization for Nuclear Research) | Cites: 0
+   DOI: https://doi.org/10.5281/zenodo.22089384 | OpenAlex: https://openalex.org/W7204198126
+   Abs: Time-Sensitive Networking (TSN) provides deterministic communication guarantees for industrial automation through mechanisms such as IEEE 802.1Qbv time-aware shaping and frame preemption. However, existing TSN scheduling methods optimize exclusively for network-layer metrics—throughput,jitter, end-to-end latency—ignoring the task-level semantics of industrial agents. In a multi
+4. [2025] Industrial Deterministic Computation and Networking Resource Scheduling via Deep Reinforcement Learning
+   Authors: Bosong Huang, Weiting Zhang, Ruibin Guo, Nian Tang | Venue: Chinese Journal of Electronics | Cites: 6
+   DOI: https://doi.org/10.23919/cje.2024.00.014 | OpenAlex: https://openalex.org/W4413977885
+   Abs: In this paper, a dueling double deep Q network (D3QN)-based resource scheduling algorithm is proposed for industrial Internet of things (IoT) to achieve the flexible adaptation of network resources. In the considered network scenario, the time-sensitive networking (TSN)-fifth generation (TSN-5G) network architecture, primarily composed of TSN switches and 5G base stations, is d
+5. [2025] Joint Routing and Scheduling in Time-Sensitive Networks Based on Dueling DQN
+   Authors: Yiqin Lu, Mingrui Li, Jiancheng Qin, Jiarui Chen | Venue: International Conference on Neural Networks, Information and Communication Engineering (NNICE) | Cites: 0
+   DOI: https://doi.org/10.1109/nnice64954.2025.11063708 | OpenAlex: https://openalex.org/W4412446060
+   Abs: In order to meet the requirements of industrial Internet applications for network performance and reliability, the traffic scheduling in Time-Sensitive Networks (TSN) is particularly important. Although joint routing and scheduling has better schedulability than scheduling based on fixed routing, it requires enormous runtime. To improve the efficiency of solving the scheduling 
+6. [2024] Redundant Path Optimization in Smart Ship Software-Defined Networking and Time-Sensitive Networking Networks: An Improved Double-Dueling-Deep-Q-Networks-Based Approach
+   Authors: Yanli Xu, Songtao He, Zirui Zhou, Jingxin Xu | Venue: Journal of Marine Science and Engineering | Cites: 4
+   DOI: https://doi.org/10.3390/jmse12122214 | OpenAlex: https://openalex.org/W4404913388
+   Abs: Traditional network architectures in smart ship communication systems struggle to efficiently manage the integration of heterogeneous sensor data. Additionally, conventional end-to-end transmission algorithms that rely on single-metric and single-path selection are inadequate in fulfilling the high reliability and real-time transmission requirements essential for high-priority 
+7. [2024] Learning-Based Deterministic Scheduling for TSN and 5G Integrated Networks
+   Authors: Ruibin Guo, Dong Yang, Weiting Zhang, Qingyu Cai | Venue: International Conference on Communications | Cites: 12
+   DOI: https://doi.org/10.1109/icc51166.2024.10623103 | OpenAlex: https://openalex.org/W4402158843
+   Abs: Integration of the fifth-generation mobile communication technology (5G) into time-sensitive networking (TSN) was first proposed in the 3GPP Release 16. However, this conceptual proposal lacks of detailed designs to guarantee bounded latency and high reliability of this integration. In this paper, we study a deterministic scheduling problem for TSN-5G integrated networks in ind
+8. [2024] Graph Attention Residual Network Based Routing and Fault-Tolerant Scheduling Mechanism for Data Flow in Power Communication Network
+   Authors: Zhihong Lin, Zeng Zeng, Y. Yu, Yinlin Ren | Venue: Computers, Materials & Continua | Cites: 8
+   DOI: https://doi.org/10.32604/cmc.2024.055802 | OpenAlex: https://openalex.org/W4403157023
+   Abs: For permanent faults (PF) in the power communication network (PCN), such as link interruptions, the time-sensitive networking (TSN) relied on by PCN, typically employs spatial redundancy fault-tolerance methods to keep service stability and reliability, which often limits TSN scheduling performance in fault-free ideal states. So this paper proposes a graph attention residual ne
+
+==================== Q4: TSN/802.1Qbv + EEE/802.3az/DVFS (total=1) ====================
+1. [2019] Energy Consumption of In-Vehicle Communication in Electric Vehicles : A comparison between CAN, Ethernet and EEE
+   Authors: Kimberley French | Venue: DiVA (Linkoping University) | Cites: 3
+   DOI: None | OpenAlex: https://openalex.org/W2955040222
+   Abs: As a step towards decreasing the greenhouse gas emissions caused by the transport sector, electrical vehicles (EVs) have become more and more popular. Two major problem areas the EV industry is currently facing are range limitations, i.e. being restricted by the capacity of the battery, as well as a demand for higher bandwidth as the in-vehicle communication increases. In this 
+
+==================== Q5: 802.1Qbv/GCL + offloading/MEC/edge (total=2) ====================
+1. [2024] Optimizing Deterministic Computing-Network Integration with TSN and Edge Computing Using MOGWO
+   Authors: Renhe Yan, Shihui Duan, Tao Fu | Venue: International Symposium on Semiconductor and Electronic Technology (ISSET) | Cites: 1
+   DOI: https://doi.org/10.1109/isset62871.2024.10779862 | OpenAlex: https://openalex.org/W4405306365
+   Abs: This paper investigates the integration of Time-Sensitive Networking (TSN) and deterministic edge computing to meet the stringent requirements for low latency, high reliability, and deterministic communication in industrial control networks. We propose a novel solution that utilizes the Multi-Objective Grey Wolf Optimizer (MOGWO) algorithm to optimize network and computing reso
+2. [2022] SUB - MICROSECOND 5G SYNC FOR RELIABLE FACTORY ROBOT CONTROL
+   Authors: Bhaskara Raju Rallabandi | Venue: American Journal of Management and IOT Medical Computing | Cites: 22
+   DOI: https://doi.org/10.64751/ajmimc.2022.v1.n1.pp34-39 | OpenAlex: https://openalex.org/W4417120946
+   Abs: Sub-microsecond 5G synchronization enables reliable wireless control for factory robots, replacing wired connections with deterministic URLLC performance. By achieving Pulse Per Second (PPS) errors below 1 microsecond using PTP over 5G, networks align clocks across PLCs, collaborative robots, and AGVs, ensuring precise timing for motion control cycles under 1 ms. Deterministic 
+
+==================== arXiv Q1: TSN/Qbv/GCL + offloading (count=1) ====================
+1. [2018-11-13] Ultra-dense LEO: Integrating Terrestrial-Satellite Networks into 5G and Beyond for Data Offloading
+   Authors: Boya Di, Hongliang Zhang, Lingyang Song, Yonghui Li | ID: 1811.05101v1 | DOI: None | JRef: None
+   Abs: In this paper, we propose a terrestrial-satellite network (TSN) architecture to integrate the ultra-dense low earth orbit (LEO) networks and the terrestrial networks to achieve efficient data offloading. In TSN, each ground user can access the network over C-band via a macro cell, a traditional small cell, or a LEO-backhauled small cell (LSC). Each LSC is then scheduled to uplo
+
+==================== arXiv Q2: 802.1Qbv/GCL/TAS + RL (count=0) ====================

@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+error: No solution found when resolving script dependencies
+  cause: Because polite-http was not found in the package registry and you
+         require polite-http>=0.1.4, we can conclude that your requirements
+         are unsatisfiable.
+
+hint: An index (https://pypi.org/simple) returned a 403 Forbidden error. Check that the index URL is correct and the credentials are valid.

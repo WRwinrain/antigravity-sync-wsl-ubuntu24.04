@@ -1,0 +1,330 @@
+Command exited with code 0.
+
+Command output:
+commit babc6fc3e1881c2beaf0399da369616302ffcd74 (HEAD -> main, origin/main)
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Wed Dec 16 17:18:24 2026 +0900
+
+    ui 개선 업데이트
+
+ data_collector/README.md                       |   4 +-
+ dataset_manager/app.py                         |   4 +-
+ dataset_manager/routers/dataset_collector.py   | 187 ++++++++++++++++
+ dataset_manager/routers/scenarios.py           |   3 +
+ dataset_manager/schemas/collector_models.py    |  10 +
+ dataset_manager/static/index.html              | 215 ++++++++++--------
+ dataset_manager/static/js/collector_core.js    |  19 +-
+ dataset_manager/static/js/collector_dataset.js | 298 +++++++++++++++++++------
+ dataset_manager/static/js/explorer.js          |  41 +++-
+ dataset_manager/static/js/i18n.js              |  34 +++
+ 10 files changed, 637 insertions(+), 178 deletions(-)
+commit babc6fc3e1881c2beaf0399da369616302ffcd74 (HEAD -> main, origin/main)
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Wed Dec 16 17:18:24 2026 +0900
+
+    ui 개선 업데이트
+
+diff --git a/dataset_manager/app.py b/dataset_manager/app.py
+index dd01405..e1a0159 100644
+--- a/dataset_manager/app.py
++++ b/dataset_manager/app.py
+@@ -61,7 +61,7 @@ async def lifespan(_app: FastAPI):
+     hw = init_hardware_context(app_dir=CURRENT_DIR)
+     caps = hw.get_capabilities(refresh=False)
+     logger.info(
+-        "MDV Dataset Manager v4.1.0 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
++        "MDV Dataset Manager v4.1.1 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+         caps.get("collector_enabled"),
+         caps.get("capability_mode"),
+         caps.get("default_entry"),
+@@ -77,7 +77,7 @@ async def lifespan(_app: FastAPI):
+ 
+ app = FastAPI(
+     title="MDV Dataset Manager & Data Collector",
+-    version="4.1.0",
++    version="4.1.1",
+     description="Monocular Distance Vision Dataset, Camera & Sensor Calibration Manager + Integrated Data Collector",
+     lifespan=lifespan,
+ )
+diff --git a/dataset_manager/static/index.html b/dataset_manager/static/index.html
+index 4ec42a8..643b24b 100644
+--- a/dataset_manager/static/index.html
++++ b/dataset_manager/static/index.html
+@@ -23,7 +23,7 @@
+     <header class="h-14 bg-gray-800 border-b border-gray-700 flex items-center justify-between px-4 z-10 shrink-0">
+         <div class="flex items-center space-x-2.5 min-w-0">
+             <span class="text-lg font-bold tracking-wider text-blue-400 shrink-0">MDV Dataset Manager<span id="hdrCollectorSuffix" class="hidden text-teal-300" data-i18n="dc_header_suffix">: Data Collector</span></span>
+-            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.1.0</span>
++            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.1.1</span>
+ 
+             <!-- 기본 Dataset Manager 화면에서만 조건부(카메라 인식 시) 표시되는 Data Collector 바로가기 -->
+             <button type="button" id="btnEnterDataCollector" onclick="enterDataCollectorMode()"
+@@ -137,8 +137,8 @@
+                 <input type="text" id="explorerSearchInput" oninput="onExplorerSearchInput(this.value)"
+                        placeholder="🔍 검색..." data-i18n-placeholder="placeholder_explorer_search"
+                        class="w-full bg-gray-900 border border-gray-700 focus:border-blue-500 focus:outline-none rounded px-2.5 py-1 text-xs text-white">
+-                <div class="flex flex-col space-y-1.5">
+-                    <button onclick="triggerFileUploadInput()"
++                <div id="explorerScenarioActionBtns" class="hidden flex flex-col space-y-1.5">
++                    <button type="button" id="btnExplorerUploadImages" onclick="triggerFileUploadInput()"
+                             class="w-full bg-gray-700 hover:bg-gray-600 border border-gray-600 text-gray-200 text-xs py-1.5 rounded transition font-medium" data-i18n="btn_upload_files">
+                         📤 이미지 업로드
+                     </button>
+@@ -511,29 +511,40 @@
+                                     data-i18n-title="dc_shortcuts_title" title="단축키 안내">
+                                 ?
+                             </button>
+-                            <button type="button" onclick="closeDatasetInlineCapture()"
+-                                    class="bg-gray-700 hover:bg-gray-600 border border-gray-500 text-white text-xs px-3 py-1 rounded font-semibold transition"
+-                                    data-i18n="dc_btn_exit_ds_capture">
+-                                ✓ 수집 종료
+-                            </button>
+                         </div>
+                     </div>
+                     <div id="dsCapViewportBox" class="flex-1 bg-black relative flex items-center justify-center overflow-hidden p-2 border-2 border-transparent transition-colors">
+-                        <img id="dsCapStreamImg" alt="Dataset Collection Live Stream" draggable="false"
+-                             class="max-w-full max-h-full object-contain rounded border border-gray-800 shadow-2xl select-none cursor-zoom-in">
+-                        <!-- (4.2 B안) 선택된 센서 개별 수집 대상 이미지 우상단 PiP 미니 프리뷰 -->
+-                        <div id="dsCapTargetPip" class="hidden absolute top-3 right-3 z-10 w-56 bg-gray-950/92 border border-teal-500/80 rounded-lg shadow-2xl overflow-hidden backdrop-blur-sm">
+-                            <div class="px-2 py-1 bg-teal-950/90 border-b border-teal-800/80 flex items-center justify-between text-[10px]">
+-                                <span class="font-bold text-teal-200 truncate" id="dsCapTargetPipTitle">🖼️ -</span>
++                        <!-- 선택된 데이터셋 이미지 메인 미리보기 (이미지 선택 시 중앙 전체 표시) -->
++                        <div id="dsCapSelectedMainWrap" class="hidden w-full h-full relative flex items-center justify-center">
++                            <img id="dsCapSelectedMainImg" onclick="openSelectedTargetImageZoomModal()" alt="Selected Dataset Image Preview"
++                                 class="max-w-full max-h-full object-contain rounded border-2 border-teal-500/70 shadow-2xl cursor-zoom-in select-none">
++                            <div class="absolute top-2.5 left-2.5 z-10 bg-gray-950/90 border border-teal-500/80 rounded-lg px-2.5 py-1.5 shadow-xl backdrop-blur-sm flex items-center space-x-2 text-[11px]">
++                                <span id="dsCapSelectedMainTitle" class="font-mono font-bold text-teal-200">🖼️ -</span>
++                                <span id="dsCapSelectedMainMeta" class="font-mono text-[10px] text-gray-300">-</span>
++                                <button type="button" onclick="jumpToTargetImageGtEditor()"
++                                        class="bg-blue-700 hover:bg-blue-600 text-white text-[10px] px-2 py-0.5 rounded font-semibold transition"
++                                        data-i18n="dc_ds_cap_btn_open_gt">
++                                    📐 GT 편집
++                                </button>
++                                <button type="button" onclick="clearDatasetCaptureTargetImage()"
++                                        class="bg-rose-900/90 hover:bg-rose-700 text-rose-100 text-[10px] px-2 py-0.5 rounded font-semibold transition"
++                                        data-i18n="dc_ds_cap_btn_cancel_target">
++                                    ✕ 선택 취소
++                                </button>
++                            </div>
++                        </div>
++                        <!-- 실시간 카메라 MJPEG 컨테이너 (미선택: 중앙 전체 / 이미지 선택: 하단 플로팅 PiP, 정합 오버레이 유지) -->
++                        <div id="dsCapLiveCamWrap" class="w-full h-full flex items-center justify-center">
++                            <div id="dsCapLiveCamPipHeader" class="hidden px-2 py-1 bg-emerald-950/95 border-b border-emerald-700/80 flex items-center justify-between text-[10px] shrink-0">
++                                <span class="font-bold text-emerald-200 truncate" data-i18n="dc_ds_cap_live_pip_title">📷 실시간 카메라</span>
+                                 <div class="flex items-center space-x-1 shrink-0 ml-1">
+-                                    <button type="button" onclick="toggleDsCapTargetPipCollapse()" class="text-teal-200 hover:text-white px-1 rounded bg-teal-900/70" data-i18n-title="dc_ds_cap_pip_toggle" title="접기/펼치기">▾</button>
+-                                    <button type="button" onclick="clearDatasetCaptureTargetImage()" class="text-rose-300 hover:text-white px-1 rounded bg-rose-950/80" data-i18n-title="dc_ds_cap_btn_cancel_target" title="선택 취소">✕</button>
++                                    <button type="button" onclick="toggleDsCapLivePipSide()" class="text-emerald-200 hover:text-white px-1 rounded bg-emerald-900/80" data-i18n-title="dc_ds_cap_live_pip_flip" title="좌/우 하단 위치 전환">⇄</button>
++                                    <button type="button" onclick="toggleDsCapLivePipCollapse()" class="text-emerald-200 hover:text-white px-1 rounded bg-emerald-900/80" data-i18n-title="dc_ds_cap_pip_toggle" title="접기/펼치기">▾</button>
+                                 </div>
+                             </div>
+-                            <div id="dsCapTargetPipBody" class="p-1.5 space-y-1">
+-                                <img id="dsCapTargetPipImg" onclick="openSelectedTargetImageZoomModal()" alt="Selected Target Image PiP"
+-                                     class="w-full h-32 object-contain bg-black rounded border border-gray-800 cursor-zoom-in">
+-                                <div id="dsCapTargetPipMeta" class="text-[9px] font-mono text-gray-300 flex items-center justify-between px-0.5"></div>
++                            <div id="dsCapLiveCamBody" class="w-full h-full flex items-center justify-center overflow-hidden">
++                                <img id="dsCapStreamImg" alt="Dataset Collection Live Stream" draggable="false"
++                                     class="max-w-full max-h-full object-contain rounded border border-gray-800 shadow-2xl select-none cursor-zoom-in">
+                             </div>
+                         </div>
+                         <div id="dsCapFocusHintBar" class="hidden pointer-events-none absolute top-3 left-1/2 -translate-x-1/2 bg-cyan-950/90 border border-cyan-500/80 text-cyan-100 px-3 py-1 rounded-full text-[11px] font-mono shadow-lg flex items-center space-x-2">
+@@ -1876,18 +1887,20 @@
+                     <!-- 저장 옵션 -->
+                     <div class="bg-gray-900/80 border border-gray-700 rounded-lg p-3 space-y-2">
+                         <div class="font-bold text-gray-200 border-b border-gray-800 pb-1" data-i18n="dc_ds_cap_opt_title">⚙️ 저장 옵션</div>
+-                        <div class="flex items-center space-x-2">
+-                            <label class="text-[11px] text-gray-400 shrink-0" data-i18n="dc_raw_img_ext">이미지 확장자</label>
+-                            <select id="dsCapPhotoExt" class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white font-mono">
+-                                <option value="bmp" selected>.bmp</option>
+-                                <option value="png">.png</option>
+-                                <option value="jpg">.jpg</option>
+-                            </select>
++                        <div id="dsCapImageOptWrap" class="space-y-2">
++                            <div class="flex items-center space-x-2">
++                                <label class="text-[11px] text-gray-400 shrink-0" data-i18n="dc_raw_img_ext">이미지 확장자</label>
++                                <select id="dsCapPhotoExt" class="flex-1 bg-gray-950 border border-gray-700 rounded px-2 py-1 text-[11px] text-white font-mono">
++                                    <option value="bmp" selected>.bmp</option>
++                                    <option value="png">.png</option>
++                                    <option value="jpg">.jpg</option>
++                                </select>
++                            </div>
++                            <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
++                                <input type="checkbox" id="dsCapApplyUndistortChk" class="w-3.5 h-3.5 accent-indigo-500">
++                                <span data-i18n="dc_ds_cap_undistort">저장 시 왜곡 보정 적용</span>
++                            </label>
+                         </div>
+-                        <label class="flex items-center space-x-1.5 cursor-pointer text-[11px] text-gray-300">
+-                            <input type="checkbox" id="dsCapApplyUndistortChk" class="w-3.5 h-3.5 accent-indigo-500">
+-                            <span data-i18n="dc_ds_cap_undistort">저장 시 왜곡 보정 적용</span>
+-                        </label>
+                         <label id="dsCapSaveTxtWrap" class="hidden flex items-center space-x-1.5 cursor-pointer text-[11px] text-teal-200">
+                             <input type="checkbox" id="dsCapAlsoSaveTxtChk" checked class="w-3.5 h-3.5 accent-teal-500">
+                             <span data-i18n="dc_ds_cap_save_txt">센서 원본 .txt 파일 함께 저장</span>
+@@ -1898,67 +1911,91 @@
+                         </label>
+                     </div>
+ 
+-                    <!-- 사진 전용 수집 영역 (센서 캘리브레이션 비활성 시) -->
+-                    <div id="dsCapPhotoOnlyBox" class="bg-gray-900/80 border border-emerald-700/80 rounded-lg p-3 space-y-2.5">
+-                        <button type="button" id="btnDsCapPhotoOnly" onclick="captureDatasetCameraOnly()"
+-                                class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 rounded-lg font-bold shadow-lg transition"
+-                                data-i18n="dc_ds_cap_btn_photo">
+-                            📸 사진 촬영 (Space)
+-                        </button>
+-                    </div>
+-
+-                    <!-- 다중 센서 통합 수집 영역 (센서 캘리브레이션 활성 + 물리 센서 가용 시) -->
+-                    <div id="dsCapMultiSensorBox" class="hidden space-y-3.5">
+-                        <!-- 1) 전체 동시 수집 -->
+-                        <div class="bg-gray-900/80 border border-emerald-700/80 rounded-lg p-3 space-y-2.5">
+-                            <div class="font-bold text-emerald-300 border-b border-gray-800 pb-1" data-i18n="dc_ds_cap_sync_section">📸 전체 동시 수집</div>
+-                            <div id="dsCapSyncSlotsCheckboxes" class="space-y-1 bg-gray-950 border border-gray-800 rounded p-2 text-[11px]"></div>
+-                            <button type="button" id="btnDsCapSyncAll" onclick="captureDatasetSyncAll()"
++                    <!-- ========================================================= -->
++                    <!-- [상태 A] 이미지 미선택 상태: 새 이미지 / 이미지+센서 수집 -->
++                    <!-- ========================================================= -->
++                    <div id="dsCapUnselectedPanel" class="space-y-3.5">
++                        <!-- 사진 전용 수집 영역 (센서 캘리브레이션 비활성 시) -->
++                        <div id="dsCapPhotoOnlyBox" class="bg-gray-900/80 border border-emerald-700/80 rounded-lg p-3 space-y-2.5">
++                            <button type="button" id="btnDsCapPhotoOnly" onclick="captureDatasetCameraOnly()"
+                                     class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 rounded-lg font-bold shadow-lg transition"
+-                                    data-i18n="dc_ds_cap_btn_all">
+-                                📸 모두 동시 수집 (Space)
++                                    data-i18n="dc_ds_cap_btn_photo">
++                                📸 사진 촬영 (Space)
+                             </button>
+                         </div>
+ 
+-                        <!-- 2) 카메라 / 센서별 개별 수집 -->
+-                        <div class="bg-gray-900/80 border border-teal-700/80 rounded-lg p-3 space-y-2.5">
+-                            <div class="font-bold text-teal-300 border-b border-gray-800 pb-1" data-i18n="dc_ds_cap_indiv_section">🎛️ 카메라 / 센서별 개별 수집</div>
+-                            <button type="button" id="btnDsCapCamOnly" onclick="captureDatasetCameraOnly()"
+-                                    class="w-full bg-blue-700 hover:bg-blue-600 text-white py-1.5 rounded font-semibold transition"
+-                                    data-i18n="dc_ds_cap_btn_cam_only">
+-                                📷 카메라만 개별 수집 (새 이미지 추가)
+-                            </button>
+-                            <div class="bg-gray-950 border border-gray-800 rounded p-2 space-y-2">
+-                                <div class="flex items-center justify-between text-[10px] gap-1">
+-                                    <span class="text-gray-400 truncate" data-i18n="dc_ds_cap_target_img_label">센서 개별 수집 대상 이미지:</span>
+-                                    <div class="flex items-center space-x-1.5 shrink-0">
+-                                        <button type="button" id="btnDsCapClearTargetImg" onclick="clearDatasetCaptureTargetImage()"
+-                                                class="hidden text-rose-300 hover:text-rose-200 font-semibold" data-i18n="dc_ds_cap_btn_cancel_target">
+-                                            ✕ 선택 취소
+-                                        </button>
+-                                        <button type="button" onclick="openSelectTargetImageModal(null)"
+-                                                class="text-teal-300 hover:text-teal-200 underline font-semibold" data-i18n="dc_ds_cap_btn_pick_target">
+-                                            대상 선택
+-                                        </button>
+-                                    </div>
++                        <!-- 다중 센서 통합 수집 영역 (센서 캘리브레이션 활성 + 물리 센서 가용 시) -->
++                        <div id="dsCapMultiSensorBox" class="hidden space-y-3">
++                            <!-- 1) 이미지만 촬영 + 모든 센서·이미지 동시 수집 -->
++                            <div class="bg-gray-900/80 border border-emerald-700/80 rounded-lg p-3 space-y-2">
++                                <div class="font-bold text-emerald-300 border-b border-gray-800 pb-1" data-i18n="dc_ds_cap_new_section">📸 새 데이터 수집</div>
++                                <button type="button" id="btnDsCapCamOnly" onclick="captureDatasetCameraOnly()"
++                                        class="w-full bg-blue-700 hover:bg-blue-600 text-white py-2 rounded-lg font-semibold transition shadow"
++                                        data-i18n="dc_ds_cap_btn_cam_only_short">
++                                    📷 이미지만 촬영
++                                </button>
++                                <button type="button" id="btnDsCapSyncAll" onclick="captureDatasetSyncAll(true)"
++                                        class="w-full bg-emerald-600 hover:bg-emerald-500 text-white py-2.5 rounded-lg font-bold shadow-lg transition"
++                                        data-i18n="dc_ds_cap_btn_all_sensors_img">
++                                    📸 모든 센서 + 이미지 동시 수집 (Space)
++                                </button>
++                            </div>
++
++                            <!-- 2) 체크박스 선택 센서 + 이미지 동시 수집 -->
++                            <div class="bg-gray-900/80 border border-teal-700/80 rounded-lg p-3 space-y-2">
++                                <div class="font-bold text-teal-300 border-b border-gray-800 pb-1" data-i18n="dc_ds_cap_sel_sensors_section">☑️ 선택 센서 + 이미지 동시 수집</div>
++                                <div id="dsCapSyncSlotsCheckboxes" class="space-y-1 bg-gray-950 border border-gray-800 rounded p-2 text-[11px]"></div>
++                                <button type="button" id="btnDsCapSyncSelected" onclick="captureDatasetSyncSelected()"
++                                        class="w-full bg-teal-600 hover:bg-teal-500 disabled:opacity-40 disabled:cursor-not-allowed text-white py-2 rounded-lg font-bold shadow transition"
++                                        data-i18n="dc_ds_cap_btn_sel_sensors_img">
++                                    ☑️ 선택 센서 + 이미지 동시 수집
++                                </button>
++                            </div>
++                        </div>
++                    </div>
++
++                    <!-- ========================================================= -->
++                    <!-- [상태 B] 이미지 선택 상태: 선택 이미지 센서 추가/갱신 수집 -->
++                    <!-- ========================================================= -->
++                    <div id="dsCapSelectedPanel" class="hidden space-y-3">
++                        <div class="bg-gray-900/80 border border-teal-600/80 rounded-lg p-3 space-y-2.5">
++                            <div class="flex items-center justify-between border-b border-gray-800 pb-1.5">
++                                <span class="font-bold text-teal-300" data-i18n="dc_ds_cap_target_section">📡 선택 이미지 센서 추가 수집</span>
++                                <button type="button" onclick="clearDatasetCaptureTargetImage()"
++                                        class="text-[10px] text-rose-300 hover:text-rose-200 font-semibold" data-i18n="dc_ds_cap_btn_cancel_target">
++                                    ✕ 선택 취소
++                                </button>
++                            </div>
++                            <div class="bg-gray-950 border border-gray-800 rounded px-2.5 py-2 flex items-center justify-between gap-2">
++                                <div class="min-w-0">
++                                    <div id="dsCapTargetImgLabel" class="font-mono text-[11px] font-bold text-teal-200 truncate">🖼️ -</div>
++                                    <div id="dsCapTargetPreviewBadge" class="font-mono text-[10px] text-gray-400">-</div>
+                                 </div>
+-                                <div id="dsCapTargetImgLabel" class="font-mono text-[11px] text-amber-300 truncate" data-i18n="dc_ds_cap_target_img_none">
+-                                    미선택 (클릭 시 팝업 선택)
+-                                </div>
+-                                <!-- 선택된 대상 이미지 인라인 썸네일 미리보기 + GT 바로가기 -->
+-                                <div id="dsCapTargetPreviewWrap" class="hidden space-y-1.5 pt-1 border-t border-gray-800">
+-                                    <img id="dsCapTargetPreviewImg" onclick="openSelectedTargetImageZoomModal()" alt="Selected Target Preview"
+-                                         class="w-full h-32 object-contain bg-black rounded border border-teal-800/70 cursor-zoom-in">
+-                                    <div class="flex items-center justify-between text-[10px]">
+-                                        <span id="dsCapTargetPreviewBadge" class="font-mono text-teal-300">-</span>
+-                                        <button type="button" onclick="jumpToTargetImageGtEditor()"
+-                                                class="bg-blue-700 hover:bg-blue-600 text-white px-2 py-0.5 rounded font-semibold transition" data-i18n="dc_ds_cap_btn_open_gt">
+-                                            📐 GT 편집
+-                                        </button>
+-                                    </div>
++                                <button type="button" onclick="jumpToTargetImageGtEditor()"
++                                        class="bg-blue-700 hover:bg-blue-600 text-white text-[10px] px-2.5 py-1 rounded font-semibold shrink-0 transition"
++                                        data-i18n="dc_ds_cap_btn_open_gt">
++                                    📐 GT 편집
++                                </button>
++                            </div>
++
++                            <!-- 센서 캘리브레이션 활성 시: 모든 센서 동시 수집 + 개별 센서 수집 -->
++                            <div id="dsCapSelectedSensorActions" class="space-y-2.5">
++                                <button type="button" id="btnDsCapTargetAllSensors" onclick="captureDatasetAllSensorsForTarget()"
++                                        class="w-full bg-emerald-600 hover:bg-emerald-500 disabled:opacity-40 disabled:cursor-not-allowed text-white py-2.5 rounded-lg font-bold shadow-lg transition"
++                                        data-i18n="dc_ds_cap_btn_all_sensors_only">
++                                    📡 모든 센서 데이터 동시 수집
++                                </button>
++                                <div class="space-y-1.5 pt-1 border-t border-gray-800">
++                                    <div class="text-[11px] font-semibold text-teal-200" data-i18n="dc_ds_cap_indiv_sensors_title">🎛️ 센서별 개별 수집</div>
++                                    <div id="dsCapIndivSensorButtons" class="space-y-1.5"></div>
+                                 </div>
+                             </div>
+-                            <div id="dsCapIndivSensorButtons" class="space-y-1.5"></div>
++
++                            <!-- 센서 캘리브레이션 비활성 시 안내 -->
++                            <div id="dsCapSelectedPhotoOnlyNotice" class="hidden text-[11px] text-gray-400 bg-gray-950 border border-gray-800 rounded p-2.5 leading-relaxed"
++                                 data-i18n="dc_ds_cap_selected_no_sensor">
++                                이 시나리오는 센서 캘리브레이션이 비활성(또는 카메라 전용 모드)이어서 센서 추가 수집을 사용할 수 없습니다. [📐 GT 편집] 또는 이미지 더블클릭으로 GT 편집 화면으로 이동하세요.
++                            </div>
+                         </div>
+                     </div>
+ 
+@@ -2503,17 +2540,17 @@
+     </div>
+ 
+     <!-- 모듈형 프론트엔드 스크립트 로드 (캐시 방지 쿼리 적용) -->
+-    <script src="/static/js/i18n.js?v=6.3"></script>
++    <script src="/static/js/i18n.js?v=6.4"></script>
+     <script src="/static/js/state.js?v=6.0"></script>
+     <script src="/static/js/api.js?v=4.5"></script>
+     <script src="/static/js/canvas.js?v=4.4"></script>
+-    <script src="/static/js/explorer.js?v=6.3"></script>
++    <script src="/static/js/explorer.js?v=6.4"></script>
+     <script src="/static/js/calibration.js?v=6.0"></script>
+     <script src="/static/js/sensor_calibration.js?v=6.0"></script>
+     <script src="/static/js/measurements.js?v=5.7"></script>
+-    <script src="/static/js/collector_core.js?v=1.3"></script>
++    <script src="/static/js/collector_core.js?v=1.4"></script>
+     <script src="/static/js/collector_viewer.js?v=1.3"></script>
+-    <script src="/static/js/collector_dataset.js?v=1.3"></script>
++    <script src="/static/js/collector_dataset.js?v=1.4"></script>
+     <script src="/static/js/main.js?v=6.3"></script>
+ </body>
+ </html>

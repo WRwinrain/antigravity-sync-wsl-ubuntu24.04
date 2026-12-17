@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/python3
+/bin/python3
+ls: '/home/winrain/miniconda3/envs/unidepth/bin/python3.10'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+PIL
+__pycache__
+_yaml
+annotated_doc
+annotated_doc-0.0.6.dist-info
+annotated_types
+annotated_types-0.8.0.dist-info
+anyio
+anyio-4.16.0.dist-info
+charset_normalizer
+charset_normalizer-3.5.3.dist-info
+click
+click-8.5.1.dist-info
+contourpy
+contourpy-1.3.2.dist-info
+cv2
+cycler
+cycler-0.12.1.dist-info
+dateutil
+dotenv
+et_xmlfile
+et_xmlfile-2.0.0.dist-info
+exceptiongroup
+exceptiongroup-1.3.2.dist-info
+fastapi
+fastapi-0.162.5.dist-info
+fontTools
+fonttools-4.65.0.dist-info
+h11
+h11-0.16.0.dist-info
