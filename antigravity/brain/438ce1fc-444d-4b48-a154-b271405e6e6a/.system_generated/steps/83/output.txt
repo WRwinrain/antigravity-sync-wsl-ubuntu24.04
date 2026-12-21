@@ -1,0 +1,16 @@
+Command was terminated by signal or canceled.
+
+Command output:
+OpenCV version: 5.1.0
+NumPy version: 2.2.6
+
+=== 1. ABLATION ON T2_D0.3_CA_S2 (5x5) ===
+[T2_D0.3_CA_S2] orig (AT+NORM+FAST, exp=1.12)              | boards=[0, 3, 0, 2, 2, 3, 4, 3] sum= 17 bad= 3 | rms=5.1854, fx=7249.3, fy=7195.2, cx=1180.6, cy=1141.5, k3=3414.482
+[T2_D0.3_CA_S2] no FAST_CHECK (AT+NORM)                    | boards=[0, 3, 0, 2, 2, 3, 4, 3] sum= 17 bad= 3 | rms=5.1854, fx=7249.3, fy=7195.2, cx=1180.6, cy=1141.5, k3=3414.482
+[T2_D0.3_CA_S2] AT only (no NORM, no FAST)                 | boards=[0, 3, 0, 2, 2, 3, 4, 3] sum= 17 bad= 3 | rms=5.1854, fx=7249.3, fy=7195.2, cx=1180.6, cy=1141.5, k3=3414.482
+[T2_D0.3_CA_S2] AT+NORM+FILTER_QUADS                       | boards=[0, 3, 0, 2, 2, 3, 4, 3] sum= 17 bad= 3 | rms=5.1854, fx=7249.3, fy=7195.2, cx=1180.6, cy=1141.5, k3=3414.482
+[T2_D0.3_CA_S2] orig + downscale=0.5                       | boards=[2, 4, 1, 1, 2, 6, 6, 2] sum= 24 bad= 2 | rms=3.7134, fx=3477.1, fy=3600.3, cx=1151.7, cy=617.8, k3=-1.749
+[T2_D0.3_CA_S2] orig + downscale=0.25                      | boards=[4, 6, 9, 5, 5, 9, 7, 7] sum= 52 bad= 4 | rms=3.4499, fx=4180.2, fy=4222.6, cx=1424.8, cy=657.8, k3=-1.908
+[T2_D0.3_CA_S2] orig + exp=1.55 + white_fill               | boards=[0, 3, 0, 2, 2, 6, 4, 1] sum= 18 bad= 0 | rms=3.5248, fx=4163.4, fy=4305.9, cx=1143.1, cy=1140.6, k3=177.371
+[T2_D0.3_CA_S2] orig + 3x3 ROIs                            | boards=[9, 9, 6, 5, 4, 8, 8, 9] sum= 58 bad= 8 | rms=5.3145, fx=5229.7, fy=5312.7, cx=1201.8, cy=720.1, k3=-63.159
+[T2_D0.3_CA_S2] SB (NORM) + exp=1.55                       | boards=[7, 3, 6, 6, 5, 8, 7, 8] sum= 50 bad= 9 | rms=21.8493, fx=9479.0, fy=6249.9, cx=2202.8, cy=2149.6, k3=-6944.222

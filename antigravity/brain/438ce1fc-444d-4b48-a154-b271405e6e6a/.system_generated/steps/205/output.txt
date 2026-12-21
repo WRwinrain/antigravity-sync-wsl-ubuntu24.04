@@ -1,0 +1,67 @@
+Command exited with code 0.
+
+Command output:
+# vscode settings.json 제외
+.vscode/settings.json
+
+# 가상환경
+.venv/
+venv/
+venvs/*
+!venvs/.gitkeep
+
+# 환경변수
+.env
+.env.*
+!.env.example
+
+# python 바이트 코드 및 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS 숨김파일
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# 데이터셋 및 결과 폴더
+test_dataset/*
+!test_dataset/.gitkeep
+
+test_result/*
+!test_result/.gitkeep
+
+report_chart_data/*
+!report_chart_data/.gitkeep
+
+# 사전학습 모델(checkpoint) 폴더
+checkpoint/*
+!checkpoint/*/
+checkpoint/*/*
+!checkpoint/*/README.md
+!checkpoint/*/.gitkeep
+
+# 백업 폴더
+backup/*
+!backup/.gitkeep M checkerboard/app.py
+ M data_collector/README.md
+ M data_collector/app.py
+ M data_collector/build_standalone.py
+ M dataset_manager/app.py
+ M dataset_manager/compat/mdv_bridge.py
+ M dataset_manager/requirements.txt
+ M dataset_manager/routers/calibration.py
+ M dataset_manager/schemas/models.py
+ M dataset_manager/services/calibration_service.py
+ M dataset_manager/services/hardware_context.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/collector_core.js
+ M dataset_manager/static/js/collector_dataset.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+?? dataset_manager/README.md
+?? dataset_manager/build_standalone.py

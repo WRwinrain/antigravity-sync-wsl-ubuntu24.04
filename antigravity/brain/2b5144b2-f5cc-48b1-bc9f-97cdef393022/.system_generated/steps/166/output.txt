@@ -1,0 +1,14 @@
+Duration: 18m16s
+Command exited with code 0.
+
+Command output:
+[Wave2:AblSeed 123] start | loading Wave1 default checkpoints...
+  [Seed 123 def] DQN (Flat 70)                    102.2s | R= -5.66, T2M=11.95%
+  [Seed 123 def] DDQN (Flat 70)                    97.4s | R=-11.10, T2M=24.38%
+  [Seed 123 def] GCL-D3QN (+Global Ctx, 19-dim)   115.6s | R= -4.05, T2M=11.38%
+  [Seed 123 def] GCL-D3QN (w/o Coop Reward)       113.1s | R= -3.20, T2M=11.51%
+  [Seed 123 def] GCL-D3QN (w/o Shielded Mask)     112.7s | R= -3.45, T2M=11.93%
+  [Seed 123 cng] GCL-D3QN (+Global Ctx, 19-dim)   102.0s | R=-16.92, T2M=44.05%
+  [Seed 123 cng] GCL-D3QN (w/o Coop Reward)        96.4s | R=-19.72, T2M=49.74%
+  [Seed 123 cng] GCL-D3QN (w/o Shielded Mask)      90.9s | R=-17.28, T2M=44.84%
+[Wave2:AblSeed 123] DONE in 1069.3s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/abl_seed_123.json

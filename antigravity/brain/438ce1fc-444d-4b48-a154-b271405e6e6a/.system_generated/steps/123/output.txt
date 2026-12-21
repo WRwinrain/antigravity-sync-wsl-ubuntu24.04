@@ -1,0 +1,105 @@
+Duration: 2m32s
+Command exited with code 0.
+
+Command output:
+CPUs: 40
+
+--- Isolated boards in T2_D0.3_CA_S2/001. Image_20260828221301819.bmp (5x5) ---
+  TL   [   0: 760,   0: 660]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  TC   [ 770:1640,   0: 670]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  TR   [1660:2448,   0: 660]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  ML   [   0: 770, 670:1380]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MC   [ 780:1650, 660:1390]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MR   [1670:2448, 650:1380]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BL   [   0: 780,1370:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BC   [ 790:1660,1380:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BR   [1680:2448,1360:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+
+--- Isolated boards in T2_D0.5_CA_S2/008. Image_20260828205835017.bmp (12x8) ---
+  TL   [   0: 825,   0: 620]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  TC   [ 825:1640,   0: 620]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  TR   [1635:2448,   0: 620]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  ML   [   0: 825, 680:1350]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MC   [ 825:1660, 680:1350]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MR   [1660:2448, 680:1350]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BL   [   0: 810,1420:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BC   [ 805:1630,1440:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BR   [1630:2448,1450:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+
+--- Isolated boards in T2_D0.5_CA_S2/014. Image_20260828210607346.bmp (12x8) ---
+  TL   [   0: 810, 100: 770]: orig=0 nofast=0 noAT=0 pad=0 0.5x=0 0.25x=0 SB0.5x=0
+  TC   [ 800:1635, 100: 760]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  TR   [1625:2448,  50: 720]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  ML   [   0: 820, 830:1420]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MC   [ 820:1640, 830:1410]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  MR   [1640:2448, 770:1380]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BL   [   0: 835,1490:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BC   [ 830:1600,1480:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+  BR   [1590:2448,1460:2048]: orig=1 nofast=1 noAT=1 pad=1 0.5x=1 0.25x=1 SB0.5x=1
+
+=== TRACE REPRESENTATIVE IMAGES (orig) ===
+
+--- Trace T2_D0.5_CA_S2/008. Image_20260828205835017.bmp (found=5) ---
+  R0_center#1: OK c=(1246,1032) span=780 dup=False
+  R1_TL#1: OK c=(408,300) span=802 dup=False
+  R2_TR: FAIL
+  R3_BL#1: OK c=(384,1761) span=789 dup=False
+  R4_BR: FAIL
+  R5_TC: FAIL
+  R6_BC: FAIL
+  R7_ML#1: OK c=(405,1025) span=809 dup=False
+  R8_MR#1: OK c=(2067,1012) span=774 dup=False
+  R9_FULL: FAIL
+
+--- Trace T2_D0.5_CA_S2/014. Image_20260828210607346.bmp (found=6) ---
+  R0_center#1: OK c=(1233,1120) span=754 dup=False
+  R1_TL: FAIL
+  R2_TR: FAIL
+  R3_BL#1: OK c=(424,1133) span=767 dup=False
+  R3_BL#2: OK c=(457,1758) span=723 dup=False
+  R4_BR#1: OK c=(2026,1080) span=753 dup=False
+  R4_BR#2: OK c=(1951,1738) span=694 dup=False
+  R5_TC: FAIL
+  R6_BC#1: OK c=(1210,1742) span=692 dup=False
+  R7_ML: FAIL
+  R8_MR: FAIL
+  R9_FULL: FAIL
+
+--- Trace T2_D0.3_CA_S2/001. Image_20260828221301819.bmp (found=0) ---
+  R0_center: FAIL
+  R1_TL: FAIL
+  R2_TR: FAIL
+  R3_BL: FAIL
+  R4_BR: FAIL
+  R5_TC: FAIL
+  R6_BC: FAIL
+  R7_ML: FAIL
+  R8_MR: FAIL
+  R9_FULL: FAIL
+
+--- Trace T2_D0.3_CA_S2/002. Image_20260828221506384.bmp (found=3) ---
+  R0_center#1: OK c=(1080,1026) span=606 dup=False
+  R1_TL#1: OK c=(1057,300) span=628 dup=False
+  R2_TR: FAIL
+  R3_BL#1: OK c=(1089,1740) span=611 dup=False
+  R4_BR: FAIL
+  R5_TC: FAIL
+  R6_BC: FAIL
+  R7_ML: FAIL
+  R8_MR: FAIL
+  R9_FULL: FAIL
+
+=== PARALLEL ABLATION: T2_D0.5_CA_S2 (12x8) ===
+[T2_D0.5_CA_S2] orig (exp=1.12)                      (28.1s) | n= 59 [5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] | rms=0.4740 (med=0.401, max=1.13@003) fx=3593.3 fy=3618.2 cx=1198.6 cy=987.2 k3=1.25
+[T2_D0.5_CA_S2] no FAST_CHECK                        (26.0s) | n= 59 [5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] | rms=0.4740 (med=0.401, max=1.13@003) fx=3593.3 fy=3618.2 cx=1198.6 cy=987.2 k3=1.25
+[T2_D0.5_CA_S2] orig + exp=1.35 + white              (26.4s) | n= 59 [5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] | rms=0.4740 (med=0.401, max=1.13@003) fx=3593.3 fy=3618.2 cx=1198.6 cy=987.2 k3=1.25
+[T2_D0.5_CA_S2] orig(0.5x) + exp=1.35 + white        (10.2s) | n= 62 [5, 3, 3, 2, 2, 5, 5, 7, 6, 5, 3, 3, 7, 6] | rms=0.4661 (med=0.384, max=1.13@003) fx=3594.1 fy=3619.0 cx=1201.3 cy=987.8 k3=1.16
+[T2_D0.5_CA_S2] orig + 3x3 + exp=1.35 + white        (17.7s) | n= 66 [5, 3, 3, 2, 2, 5, 5, 8, 6, 5, 3, 3, 9, 7] | rms=0.4614 (med=0.377, max=1.14@003) fx=3602.8 fy=3626.8 cx=1204.7 cy=986.1 k3=1.00
+[T2_D0.5_CA_S2] SB(0.5x) + orig ROIs + exp=1.35      ( 8.5s) | n= 49 [5, 3, 3, 2, 2, 5, 5, 4, 2, 4, 4, 2, 4, 4] | rms=0.4891 (med=0.408, max=1.14@003) fx=3601.5 fy=3625.4 cx=1200.9 cy=985.6 k3=1.10
+[T2_D0.5_CA_S2] SB(0.5x) + 3x3 ROIs + exp=1.35       ( 7.9s) | n= 64 [5, 3, 3, 2, 2, 5, 5, 9, 6, 6, 1, 1, 9, 7] | rms=0.4631 (med=0.377, max=1.14@003) fx=3598.4 fy=3622.1 cx=1203.6 cy=985.9 k3=0.79
+
+=== PARALLEL ABLATION: T2_D0.3_CA_S2 (5x5) ===
+[T2_D0.3_CA_S2] orig(0.5x) + 3x3 + exp=1.55 + white  ( 1.6s) | n= 57 [7, 8, 7, 5, 4, 9, 9, 8] | rms=4.4618 (med=1.066, max=15.41@003) fx=4955.6 fy=4979.3 cx=617.5 cy=959.4 k3=9.23
+[T2_D0.3_CA_S2] orig(0.25x) + 3x3 + exp=1.55 + white ( 0.8s) | n= 60 [8, 8, 8, 5, 4, 9, 9, 9] | rms=3.2172 (med=0.735, max=15.91@003) fx=4230.3 fy=4252.6 cx=1037.0 cy=701.9 k3=-5.09
+[T2_D0.3_CA_S2] SB(0.5x) + 3x3 + exp=1.55 + white    ( 3.1s) | n= 61 [9, 7, 7, 6, 5, 9, 9, 9] | rms=3.5056 (med=1.528, max=23.46@003) fx=3956.2 fy=4091.5 cx=1198.0 cy=935.1 k3=60.12
+[T2_D0.3_CA_S2] SB(0.25x) + 3x3 + exp=1.55 + white   ( 2.1s) | n= 59 [9, 7, 8, 4, 4, 9, 9, 9] | rms=0.4765 (med=0.468, max=0.74@006) fx=3537.2 fy=3552.3 cx=1192.3 cy=997.7 k3=2.13

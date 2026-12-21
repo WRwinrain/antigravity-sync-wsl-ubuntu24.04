@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+execute_all.py:178:    depth_mode = str(m_spec.get("depth_mode", "metric")).strip().lower()
+execute_all.py:183:    if depth_mode == "relative":
+execute_all.py:190:    if depth_mode == "relative":
+execute_all.py:749:    calibrators: Optional[str] = None,
+execute_all.py:778:    if calibrators:
+execute_all.py:779:        worker_args.extend(["--calibrators", str(calibrators)])
+execute_all.py:810:    calibrators: Optional[str] = None,
+execute_all.py:860:        if "depth_mode" in m_spec:
+execute_all.py:861:            cfg_entry["depth_mode"] = m_spec["depth_mode"]
+execute_all.py:927:        calibrators=calibrators,
+execute_all.py:1001:        "--calibrators",
+execute_all.py:1055:                calibrators=args.calibrators,
+execute_all.py:1194:            calibrators=args.calibrators,
+MDV/analysis.py:45:      - _rel: depth_mode == "relative"일 때 모델명 뒤에 부착
+MDV/analysis.py:50:    depth_mode = str(cfg.get("depth_mode", "metric")).strip().lower()
+MDV/analysis.py:55:    if depth_mode == "relative":
+MDV/analysis.py:70:    depth_mode: str = "metric",
+MDV/analysis.py:72:    """알고리즘 클래스(및 모델명)의 기능 제약사항과 실행 설정(depth_mode, est_K, est_pts)이 호환되는지 검사합니다."""
+MDV/analysis.py:73:    depth_mode = str(depth_mode or "metric").strip().lower()
+MDV/analysis.py:74:    if depth_mode not in ("metric", "relative"):
+MDV/analysis.py:76:            f"[Skip] {tag}: 지원하지 않는 depth_mode입니다: '{depth_mode}' "
+MDV/analysis.py:84:                model_name, est_K=est_K, est_pts=est_pts, depth_mode=depth_mode
+MDV/analysis.py:91:    supports_relative = getattr(model_cls, "SUPPORTS_RELATIVE_DEPTH", False)
+MDV/analysis.py:96:    if depth_mode == "metric" and not supports_metric:
+MDV/analysis.py:99:            "지원하지 않습니다. depth_mode='relative' 로 설정해주세요."
+MDV/analysis.py:103:    if depth_mode == "relative" and not supports_relative:
+MDV/analysis.py:106:            "지원하지 않습니다. depth_mode='metric' 로 설정해주세요."
+MDV/analysis.py:110:    if depth_mode == "relative" and est_pts:
+MDV/analysis.py:112:            f"[Skip] {tag}: 상대 깊이 모드(depth_mode='relative')에서는 "
+MDV/analysis.py:126:        and depth_mode == "metric"
+MDV/analysis.py:511:            "depth_mode": cmeta.get("depth_mode", getattr(output, "depth_type", "metric")),
+MDV/analysis.py:514:            "calibrator_id": cmeta.get("calibrator_id", "none"),
+MDV/analysis.py:600:        if run.get("depth_mode") == "relative":
+MDV/analysis.py:644:def _resolve_calibrator_ids(
+MDV/analysis.py:645:    calibrators_cfg: Optional[Union[str, Sequence[str]]],
+MDV/analysis.py:648:    """요청된 calibrators 설정을 현재 모델 출력 depth_type에 맞는 보정기 ID 리스트로 해석합니다."""
+MDV/analysis.py:649:    if calibrators_cfg is None:
+MDV/analysis.py:651:    raw_list = _normalize_str_list(calibrators_cfg, default=("none",))
+MDV/analysis.py:682:        if calib_res.calibrator_id == "inv_affine":
+MDV/analysis.py:687:            eq_lbl = f"{calib_res.calibrator_id}: Z={calib_res.scale_s:.3f}*D{calib_res.shift_t:+.3f}m"
+MDV/analysis.py:692:        ax.set_title(f"{calib_res.sensor_id} | {calib_res.calibrator_id} (RMSE={rmse_cm:.2f} cm)")
+MDV/analysis.py:765:            "calibrator_id": meta.get("calibrator_id", "none"),
+MDV/analysis.py:812:    calibrators: Optional[Union[str, Sequence[str]]] = None,
+MDV/analysis.py:819:            - 선택 키: "depth_mode" ("metric" 기본 | "relative"),
+MDV/analysis.py:863:            depth_mode = str(cfg.get("depth_mode", "metric")).strip().lower()
+MDV/analysis.py:875:            cfg_calibrators_raw = cfg.get("calibrators", calibrators)
+MDV/analysis.py:883:                cfg_calibrators_raw is not None
+MDV/analysis.py:884:                and _normalize_str_list(cfg_calibrators_raw, ("none",)) != ["none"]
+MDV/analysis.py:894:                depth_mode=depth_mode,
+MDV/analysis.py:900:                f"[Run Config] {initial_tag} | Model: {model_name} (depth_mode={depth_mode},"
+MDV/analysis.py:902:                f" extract={cfg_extract_modes}, calibrators={cfg_calibrators_raw or ['none']},"
+MDV/analysis.py:990:                        depth_mode == "metric"
+MDV/analysis.py:1002:                    # 추론 수행 (depth_mode 및 est_K 설정에 따른 분기 + OOM 안전 가드)
+MDV/analysis.py:1006:                        if depth_mode == "relative":
+MDV/analysis.py:1007:                            output = estimator.predict_relative_safe(
+MDV/analysis.py:1027:                    if depth_mode == "relative":
+MDV/analysis.py:1064:                                    "depth_mode": depth_mode,
+MDV/analysis.py:1067:                                    "calibrator_id": "none",
+MDV/analysis.py:1089:                            cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
+MDV/analysis.py:1107:                                        "depth_mode": depth_mode,

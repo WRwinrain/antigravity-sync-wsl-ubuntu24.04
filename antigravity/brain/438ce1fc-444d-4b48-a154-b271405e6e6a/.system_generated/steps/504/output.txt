@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+./README.md
+./checkpoint/metadepth/README.md
+./checkpoint/nddepth/README.md
+./checkpoint/patchrefinerv2/README.md
+./data_collector/README.md
+./dataset_manager/README.md
+./module_guide_algorithm.md
+./module_guide_sensor.md
+./note.md
+./test/data_collection/README.md
+./version.md

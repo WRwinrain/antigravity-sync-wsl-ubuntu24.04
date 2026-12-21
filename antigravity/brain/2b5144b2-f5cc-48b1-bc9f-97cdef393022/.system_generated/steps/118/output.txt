@@ -1,0 +1,10 @@
+Duration: 19s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-9s2e67mo because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+CNC-Only (No RL)      : R=-6.017, mean_inf=2.336, p99_inf=2.883, max_inf=2.910
+GCL-PPO (SOTA PG)     : R=-10.432, mean_inf=2.645, p99_inf=3.532, max_inf=4.919
+GCL-D3QN (Proposed)   : R=-71.408, mean_inf=2.455, p99_inf=2.631, max_inf=2.645
+SMOKE TEST PASSED 100%!

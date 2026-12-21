@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[OK] Generated v4 Korean MDPI Sensors manuscript: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+     EN Abstract: 192 words | Citations: 54/54 sequential (ACS rich) | Tables: 10 + Alg 1 (B&W-safe) | OMML Eqs: 17 | Full-width Figs: 7

@@ -1,0 +1,28 @@
+Duration: 1h3m59s
+Command exited with code 0.
+
+Command output:
+=== Launching wave1: 11 jobs, max_workers=8 ===
+[START] scen_strict_deadline_h1
+[START] scen_default_h0
+[START] scen_default_h1
+[START] scen_heavy_vision_h1
+[START] scen_congested_edge_h0
+[START] scen_strict_deadline_h0
+[START] milp
+[START] scen_heavy_vision_h0
+[OK] milp (555.3s) -> log=milp.log
+[START] scen_congested_edge_h1
+[OK] scen_strict_deadline_h1 (2146.8s) -> log=scen_strict_deadline_h1.log
+[START] scen_large_scale_h0
+[OK] scen_strict_deadline_h0 (2215.6s) -> log=scen_strict_deadline_h0.log
+[START] scen_large_scale_h1
+[OK] scen_congested_edge_h0 (2259.8s) -> log=scen_congested_edge_h0.log
+[OK] scen_default_h0 (2345.3s) -> log=scen_default_h0.log
+[OK] scen_default_h1 (2347.5s) -> log=scen_default_h1.log
+[OK] scen_heavy_vision_h1 (2377.0s) -> log=scen_heavy_vision_h1.log
+[OK] scen_heavy_vision_h0 (2377.6s) -> log=scen_heavy_vision_h0.log
+[OK] scen_congested_edge_h1 (2014.9s) -> log=scen_congested_edge_h1.log
+[OK] scen_large_scale_h0 (1581.9s) -> log=scen_large_scale_h0.log
+[OK] scen_large_scale_h1 (1539.2s) -> log=scen_large_scale_h1.log
+=== wave1 finished in 3754.8s | failed=[] ===

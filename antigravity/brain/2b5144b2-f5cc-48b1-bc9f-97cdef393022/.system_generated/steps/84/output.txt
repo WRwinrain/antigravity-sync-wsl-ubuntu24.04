@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+fig1_system_architecture_gcl.png
+fig1_system_architecture_gcl_gray.png
+fig2_default_multimetric.png
+fig2_default_multimetric_gray.png
+fig3_cross_scenario_performance.png
+fig3_cross_scenario_performance_gray.png
+fig4_training_convergence.png
+fig4_training_convergence_gray.png
+fig5_ablation_and_sensitivity.png
+fig5_ablation_and_sensitivity_gray.png
+fig6_s4_minlp_oracle.png
+fig6_s4_minlp_oracle_gray.png
+fig7_s6_robustness.png
+fig7_s6_robustness_gray.png

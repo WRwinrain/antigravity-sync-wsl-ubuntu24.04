@@ -1,0 +1,5 @@
+Command exited with code 1.
+
+Command output:
+bash: 줄 1: venvs/base/bin/python: 그런 파일이나 디렉터리가 없습니다
+/home/winrain/.local/bin/uv

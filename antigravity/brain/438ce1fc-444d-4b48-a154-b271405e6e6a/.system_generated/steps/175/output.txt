@@ -1,0 +1,10 @@
+Task: 438ce1fc-444d-4b48-a154-b271405e6e6a/task-170
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/.system_generated/tasks/task-170.log
+Log output:
+01_1DToF_sample  (13x9) | 34.3s | sum=35 [5, 5, 5, 5, 5, 5, 5] (rej=0) | rms=0.2610 max=0.36@007 | fx=3532.0 fy=3531.6 cx=1238.2 cy=1061.5 k3=+0.04 | pose={'front': 5, 'yaw_tilt': 10, 'pitch_tilt': 10, 'roll_dist': 10}
+T2_D0.3_CA_S2    (5x5) |  5.5s | sum=54 [9, 6, 7, 4, 3, 9, 7, 9] (rej=36) | rms=0.4687 max=0.74@006 | fx=3547.3 fy=3561.5 cx=1180.5 cy=1006.1 k3=+2.70 | pose={'front': 18, 'yaw_tilt': 13, 'pitch_tilt': 16, 'roll_dist': 7}
+T2_D0.5_CA_S2    (12x8) | 21.4s | sum=67 [5, 3, 3, 2, 2, 5, 4, 9, 6, 6, 2, 3, 9, 8] (rej=18) | rms=0.4556 max=1.15@003 | fx=3594.9 fy=3618.7 cx=1203.7 cy=988.0 k3=+0.91 | pose={'front': 14, 'yaw_tilt': 18, 'pitch_tilt': 26, 'roll_dist': 9}
+T2_D0.7_CA_S2    (12x8) | 18.4s | sum=46 [9, 6, 7, 4, 4, 9, 7] (rej=2) | rms=0.3102 max=0.67@002 | fx=3571.7 fy=3594.0 cx=1160.6 cy=980.6 k3=-0.65 | pose={'front': 9, 'yaw_tilt': 13, 'pitch_tilt': 16, 'roll_dist': 8}
+
+Last progress: 2s ago

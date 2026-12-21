@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+=== FINAL V4 AUDIT PASSED 100% ===
+{
+  "en_v4": {
+    "file": "TSN_GCL_D3QN_Sensors_Draft_en_v4.docx",
+    "size_kb": 4184.5,
+    "words_approx": 10611,
+    "omml_equations": 17,
+    "tables_total": 30,
+    "table8_data_rows": 16,
+    "references": 54,
+    "refs_with_italic": 54,
+    "refs_with_bold_year": 40,
+    "v4_figures_verified": 7,
+    "figure_widths_in": [
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75
+    ],
+    "table_shadings": [
+      "E5E7EB",
+      "EAEAEA"
+    ]
+  },
+  "kr_v4": {
+    "file": "TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx",
+    "size_kb": 4168.0,
+    "words_approx": 9790,
+    "omml_equations": 17,
+    "tables_total": 29,
+    "table8_data_rows": 16,
+    "references": 54,
+    "refs_with_italic": 54,
+    "refs_with_bold_year": 40,
+    "v4_figures_verified": 7,
+    "figure_widths_in": [
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75,
+      6.75
+    ],
+    "table_shadings": [
+      "E5E7EB",
+      "EAEAEA"
+    ]
+  }
+}
+/usr/bin/pdftoppm

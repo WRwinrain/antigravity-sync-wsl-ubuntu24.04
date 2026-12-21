@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+data_collector/compat/vendored_mdv/:
+합계 44
+drwxrwxrwx 4 winrain winrain  4096 12월 15 17:21 .
+drwxrwxrwx 4 winrain winrain  4096 12월 16 12:41 ..
+-rw-r--r-- 1 winrain winrain    72 12월 15 17:14 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월 15 17:21 __pycache__
+-rw-r--r-- 1 winrain winrain 21762 12월 15 17:13 io.py
+drwxr-xr-x 4 winrain winrain  4096 12월 15 17:21 sensors
+
+data_collector/compat/vendored_mdv/sensors/:
+합계 84
+drwxr-xr-x 4 winrain winrain  4096 12월 15 17:21 .
+drwxrwxrwx 4 winrain winrain  4096 12월 15 17:21 ..
+-rw-r--r-- 1 winrain winrain   729 12월 15 17:13 __init__.py
+drwxrwxrwx 2 winrain winrain  4096 12월 15 17:21 __pycache__
+-rw-r--r-- 1 winrain winrain  6090 12월 15 17:13 base.py
+-rw-r--r-- 1 winrain winrain  1456 12월 15 17:13 presets.json
+-rw-r--r-- 1 winrain winrain  4507 12월 15 17:13 registry.py
+drwxr-xr-x 2 winrain winrain  4096 12월 15 17:13 samples
+-rw-r--r-- 1 winrain winrain  5654 12월 15 17:13 tof_1d.py
+-rw-r--r-- 1 winrain winrain 32959 12월 15 17:13 tof_zone.py

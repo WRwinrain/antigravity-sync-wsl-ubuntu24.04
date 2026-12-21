@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+usage: execute_all.py [-h] [-d DEPTH_MODE] [-a ALGORITHMS] [-m MODELS]
+                      [-s SCENARIOS] [-i SAVE_IMAGES] [--venvs-dir VENVS_DIR]
+                      [--dataset-dir DATASET_DIR] [--output-dir OUTPUT_DIR]
+                      [--depth-extract-mode {median,foreground}]
+                      [--fg-percentile FG_PERCENTILE]
+                      [--depth-extract-modes DEPTH_EXTRACT_MODES]
+                      [--calibrators CALIBRATORS]
+
+MDV 알고리즘(1~8) 통합 선택/순차 실행 파이프라인 (uv / venv / Conda 자동 인식)
+
+options:
+  -h, --help            show this help message and exit
+  -d DEPTH_MODE, --depth-mode DEPTH_MODE
+                        실행할 깊이 추정 모드 (1/metric: 절대 깊이만, 2/relative: 상대
+                        깊이+센서보정만, 3/all: 전체). 미지정 시 실행 화면에서 입력
+  -a ALGORITHMS, --algorithms ALGORITHMS
+                        실행할 알고리즘 번호 (예: '1,2,3' 또는 '1-3,8' 또는 'all'). 미지정 시 실행
+                        화면에서 입력
+  -m MODELS, --models MODELS
+                        실행할 세부 모델 번호 (예: '1,2,3', '1-4', '1:1-4;4:1,7', 또는
+                        'all'). 미지정 시 실행 화면에서 입력
+  -s SCENARIOS, --scenarios SCENARIOS
+                        실행할 시나리오 번호 또는 폴더명 (예: '1,2,3' 또는 '1-5,10' 또는 'all').
+                        미지정 시 실행 화면에서 입력
+  -i SAVE_IMAGES, --save-images SAVE_IMAGES
+                        이미지별 추가 저장 항목 (0/n: 저장 안 함, 1: depth_result.png, 2:
+                        dist_result.png, 3: intrinsics_estimated.txt, 4:
+                        depth_*.npy, 복수/범위 예: '1,2', '1,4', '1-4', 'all',
+                        'depth,npy'). 미지정 시 실행 화면에서 입력
+  --venvs-dir VENVS_DIR
+                        프로젝트 내 uv/venv 가상환경 폴더 경로 (기본값: venvs)
+  --dataset-dir DATASET_DIR
+                        시나리오 데이터셋 루트 폴더 (기본값: test_dataset)
+  --output-dir OUTPUT_DIR
+                        추론 결과 저장 루트 폴더 (기본값: test_result)
+  --depth-extract-mode {median,foreground}
+                        측정점 국소 패치 깊이 추출 방식 (기본값: median | foreground=모서리 배경번짐
+                        완화 전경우선)
+  --fg-percentile FG_PERCENTILE
+                        depth-extract-mode=foreground일 때 사용할 하위 백분위수 (기본값:
+                        20.0)
+  --depth-extract-modes DEPTH_EXTRACT_MODES
+                        복수 깊이 추출 방식 동시 비교 (예: 'median,foreground'). 지정 시 다중 조건
+                        비교 모드 활성화
+  --calibrators CALIBRATORS
+                        센서 보정 전략 지정 (예: 'auto',
+                        'none,scale,ransac_local_scale', 'inv_affine'). 미지정 시
+                        미보정

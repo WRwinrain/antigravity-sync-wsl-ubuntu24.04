@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v3.py", line 1461, in <module>
+    build_english_document_v3()
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v3.py", line 1453, in build_english_document_v3
+    assert seen_order == list(range(1, n_cited + 1)), f"Citation order violation! First 15: {seen_order[:15]} len={len(seen_order)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Citation order violation! First 15: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] len=57

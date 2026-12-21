@@ -1,0 +1,15 @@
+Duration: 23s
+Command exited with code 0.
+
+Command output:
+Total=62, rms=1.3595
+  err=  9.91px | 001 B#1 c=(1206,441) | herr=0.1284 adj=1.319
+  err=  0.74px | 003 B#7 c=(382,1748) | herr=0.0076 adj=1.044
+  err=  0.73px | 007 B#1 c=(301,374) | herr=0.0069 adj=1.028
+  err=  0.71px | 006 B#3 c=(1940,553) | herr=0.0162 adj=1.037
+  err=  0.66px | 007 B#7 c=(2179,374) | herr=0.0120 adj=1.025
+  err=  0.66px | 003 B#8 c=(1920,348) | herr=0.0152 adj=1.047
+  err=  0.66px | 007 B#9 c=(1235,394) | herr=0.0060 adj=1.029
+  err=  0.65px | 003 B#6 c=(1926,973) | herr=0.0131 adj=1.064
+  err=  0.63px | 001 B#3 c=(2116,1011) | herr=0.0092 adj=1.019
+  err=  0.63px | 002 B#2 c=(305,1044) | herr=0.0117 adj=1.050

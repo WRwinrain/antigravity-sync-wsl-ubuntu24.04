@@ -1,0 +1,2494 @@
+Command exited with code 0.
+
+Command output:
+합계 1312
+drwxrwxrwx  3 winrain winrain   4096 12월 15 11:44 .
+drwxrwxrwx 10 winrain winrain   4096 12월 21 11:48 ..
+-rw-rw-rw-  1 winrain winrain 543787 12월 14 17:17 merged_full_report.json
+-rw-rw-rw-  1 winrain winrain  45474 12월 14 17:17 merged_per_seed.csv
+drwxrwxrwx  2 winrain winrain   4096 12월 15 13:46 p1_shards
+-rw-rw-rw-  1 winrain winrain 110736 12월 15 13:48 p1_supplementary_report.json
+-rw-rw-rw-  1 winrain winrain   9568 12월 14 17:10 per_seed_congested_edge.csv
+-rw-rw-rw-  1 winrain winrain   9269 12월 14 17:16 per_seed_default.csv
+-rw-rw-rw-  1 winrain winrain   9489 12월 14 17:15 per_seed_heavy_vision.csv
+-rw-rw-rw-  1 winrain winrain   9440 12월 14 17:14 per_seed_large_scale.csv
+-rw-rw-rw-  1 winrain winrain   9420 12월 14 17:09 per_seed_strict_deadline.csv
+-rw-rw-rw-  1 winrain winrain 102902 12월 14 17:10 report_congested_edge.json
+-rw-rw-rw-  1 winrain winrain 133501 12월 14 17:16 report_default.json
+-rw-rw-rw-  1 winrain winrain 102914 12월 14 17:15 report_heavy_vision.json
+-rw-rw-rw-  1 winrain winrain 102676 12월 14 17:14 report_large_scale.json
+-rw-rw-rw-  1 winrain winrain   2632 12월 14 16:53 report_milp.json
+-rw-rw-rw-  1 winrain winrain 101995 12월 14 17:09 report_strict_deadline.json
+diff --git a/paper_figures/fig_architecture.py b/paper_figures/fig_architecture.py
+index 26447b5..2b02e8a 100644
+--- a/paper_figures/fig_architecture.py
++++ b/paper_figures/fig_architecture.py
+@@ -1,5 +1,6 @@
+ """
+-Figure 1 generator (Publication-Grade Zero-Overlap Layout with Proper Mathtext):
++Figure 1 generator (v4 — 10-dim Lean Encoder, Zero-Hardcoding Inference Range,
++Color + B&W Print-Compatible Patterns, and >= 6.2 pt Effective Print Font Sizes):
+   (a) Deterministic IIoT Sensor Network & Hierarchical 10-Action GCL-D3QN Architecture
+   (b) Look-Ahead Pipelined Synthesis & 10 ms IEEE 802.1Qbv GCL Hypercycle Timeline
+ """
+@@ -7,6 +8,7 @@ Figure 1 generator (Publication-Grade Zero-Overlap Layout with Proper Mathtext):
+ from __future__ import annotations
+ 
+ from pathlib import Path
++from typing import Any, Dict, Optional
+ 
+ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+ import matplotlib.pyplot as plt
+@@ -25,13 +27,15 @@ def _box(
+     fc: str = "#ECEFF1",
+     ec: str = "#455A64",
+     title_color: str = "#1A237E",
+-    body_color: str = "#263238",
+-    lw: float = 1.25,
++    body_color: str = "#1C2428",
++    lw: float = 1.4,
++    ls: str = "-",
++    hatch: str = "",
+     radius: float = 0.08,
+-    title_size: float = 7.9,
+-    body_size: float = 6.6,
+-    title_y: float = 0.78,
+-    body_y: float = 0.34,
++    title_size: float = 9.0,
++    body_size: float = 7.8,
++    title_y: float = 0.80,
++    body_y: float = 0.35,
+     zorder: int = 3,
+ ) -> None:
+     patch = FancyBboxPatch(
+@@ -42,6 +46,8 @@ def _box(
+         facecolor=fc,
+         edgecolor=ec,
+         linewidth=lw,
++        linestyle=ls,
++        hatch=hatch,
+         zorder=zorder,
+     )
+     ax.add_patch(patch)
+@@ -65,7 +71,7 @@ def _box(
+             va="center",
+             fontsize=body_size,
+             color=body_color,
+-            linespacing=1.28,
++            linespacing=1.24,
+             zorder=zorder + 1,
+         )
+     else:
+@@ -87,8 +93,8 @@ def _arrow(
+     ax: plt.Axes,
+     p1: tuple[float, float],
+     p2: tuple[float, float],
+-    color: str = "#37474F",
+-    lw: float = 1.45,
++    color: str = "#263238",
++    lw: float = 1.65,
+     ls: str = "-",
+     rad: float = 0.0,
+     zorder: int = 4,
+@@ -96,7 +102,7 @@ def _arrow(
+     arr = FancyArrowPatch(
+         p1,
+         p2,
+-        arrowstyle="-|>,head_length=5.8,head_width=3.5",
++        arrowstyle="-|>,head_length=6.2,head_width=3.8",
+         connectionstyle=f"arc3,rad={rad}",
+         color=color,
+         linewidth=lw,
+@@ -106,24 +112,41 @@ def _arrow(
+     ax.add_patch(arr)
+ 
+ 
+-def generate_fig1_architecture(out_dir: Path, dpi: int = 300) -> Path:
++def _extract_infer_range_str(report: Optional[Dict[str, Any]]) -> str:
++    if not report or "multi_seed_summary" not in report:
++        return "1.4–2.5 ms"
++    vals = []
++    for sc, md in report["multi_seed_summary"].items():
++        if "GCL-D3QN (Proposed)" in md and "mean_inference_time_ms" in md["GCL-D3QN (Proposed)"]:
++            vals.append(float(md["GCL-D3QN (Proposed)"]["mean_inference_time_ms"]["mean"]))
++    if not vals:
++        return "1.4–2.5 ms"
++    return f"{min(vals):.2f}–{max(vals):.2f} ms"
++
++
++def generate_fig1_architecture(
++    out_dir: Path, dpi: int = 300, report: Optional[Dict[str, Any]] = None
++) -> Path:
+     apply_mdpi_style()
+-    fig = plt.figure(figsize=(13.2, 8.5))
+-    gs = fig.add_gridspec(2, 1, height_ratios=[1.62, 1.0], hspace=0.14)
++    infer_range = _extract_infer_range_str(report)
++
++    # Slightly wider canvas so zero box titles touch borders (~0.68x at 6.80 in -> >= 5.5 pt print text!)
++    fig = plt.figure(figsize=(12.4, 7.9))
++    gs = fig.add_gridspec(2, 1, height_ratios=[1.60, 1.0], hspace=0.14)
+ 
+     # =========================================================================
+-    # Panel (a): System Architecture & Hierarchical 10-Action GCL-D3QN
++    # Panel (a): System Architecture & Hierarchical 10-Action GCL-D3QN (10-dim)
+     # =========================================================================
+     ax = fig.add_subplot(gs[0])
+     ax.set_xlim(0.0, 17.6)
+-    ax.set_ylim(0.0, 6.90)
++    ax.set_ylim(0.0, 6.95)
+     ax.axis("off")
+ 
+     ax.text(
+-        0.12,
+-        6.68,
+-        "(a) Deterministic IIoT Sensor Network & Hierarchical 10-Action GCL-D3QN Framework",
+-        fontsize=10.8,
++        0.10,
++        6.72,
++        "(a) Deterministic IIoT Sensor Network & Hierarchical 10-Action GCL-D3QN Framework (10-dim Encoder)",
++        fontsize=11.0,
+         fontweight="bold",
+         color="#111111",
+         va="center",
+@@ -131,291 +154,237 @@ def generate_fig1_architecture(out_dir: Path, dpi: int = 300) -> Path:
+ 
+     # --- Left Column: Heterogeneous IIoT Sensor Nodes (M iEDs) ---
+     outer_ied = FancyBboxPatch(
+-        (0.15, 0.25),
+-        4.05,
+-        6.08,
++        (0.14, 0.22),
++        4.10,
++        6.14,
+         boxstyle="round,pad=0.05,rounding_size=0.14",
+         facecolor="#FAFAFA",
+-        edgecolor="#90A4AE",
+-        linewidth=1.1,
++        edgecolor="#607D8B",
++        linewidth=1.25,
+         linestyle="--",
+         zorder=1,
+     )
+     ax.add_patch(outer_ied)
+     ax.text(
+-        2.175,
+-        6.10,
++        2.19,
++        6.13,
+         r"IIoT Sensor Nodes ($M$ iEDs)",
+         ha="center",
+         va="center",
+-        fontsize=8.1,
++        fontsize=9.1,
+         fontweight="bold",
+-        color="#263238",
++        color="#111111",
+     )
+ 
++    # B&W-distinct border weight/style + tiered fill luminance across 3 sensor classes
+     _box(
+         ax,
+-        0.34,
++        0.32,
+         4.44,
+-        3.67,
+-        1.36,
++        3.74,
++        1.40,
+         "Type 1: Control Sensors (PCP 7)",
+-        "Hard RT ($w_1 = 2.0$ ms, 16–44 KB)\nMulti-Axis Servo / Force-Torque Control\nProtected Window (Slots 0–1)",
++        "Hard RT ($w_1 = 2.0$ ms, 16–44 KB)\nServo / Force-Torque Control\nProtected Window (Slots 0–1)",
+         fc="#FFEBEE",
+-        ec="#C62828",
+-        title_color="#B71C1C",
++        ec="#B71C1C",
++        lw=2.1,
++        ls="-",
++        title_color="#8E0000",
+         title_size=7.7,
+-        body_size=6.5,
++        body_size=7.1,
+     )
+     _box(
+         ax,
+-        0.34,
++        0.32,
+         2.74,
+-        3.67,
+-        1.44,
++        3.74,
++        1.46,
+         "Type 2: Vision Sensors (PCP 3–5)",
+-        "Bounded RT ($w_2 = 10$–$20$ ms)\n180–480 KB (2-State Markov Burst\n1.25× up to 600 KB) | AI Inspection",
+-        fc="#E8EAF6",
++        "Bounded RT ($w_2 = 10$–$20$ ms)\n180–480 KB (Markov Burst 1.25×,\n≤600 KB) | GigE Vision AI",
++        fc="#FFFFFF",
+         ec="#283593",
++        lw=1.5,
++        ls="-",
+         title_color="#1A237E",
+         title_size=7.7,
+-        body_size=6.5,
++        body_size=7.1,
+     )
+     _box(
+         ax,
+-        0.34,
+-        1.04,
+-        3.67,
+-        1.42,
++        0.32,
++        1.02,
++        3.74,
++        1.46,
+         "Type 3: Monitoring (PCP 0–1)",
+-        "Soft RT ($w_3 = 50$–$100$ ms, 50–200 KB)\nVibration / Acoustic / Thermal\nLocal Execution (3.12 ms) + EEE",
++        "Soft RT ($w_3 = 50$–$100$ ms, 50–200 KB)\nVibration / Acoustic / Thermal\nLocal Exec. (3.12 ms) + EEE",
+         fc="#E0F2F1",
+         ec="#00695C",
++        lw=1.4,
++        ls="--",
+         title_color="#004D40",
+-        title_size=7.6,
+-        body_size=6.5,
++        title_size=7.7,
++        body_size=7.0,
+     )
+     ax.text(
+-        2.175,
+-        0.58,
+-        r"Local SoC ($f_{\mathrm{local}} = 2$ GHz, Parallel-Slack DVFS)"
+-        "\n+ IEEE 802.3az EEE NIC",
++        2.19,
++        0.56,
++        r"Local SoC ($f_{\mathrm{local}} = 2$ GHz, DVFS) + 802.3az EEE",
+         ha="center",
+         va="center",
+-        fontsize=6.5,
++        fontsize=6.9,
+         style="italic",
+-        color="#455A64",
+-        linespacing=1.22,
++        color="#263238",
+     )
+ 
+     # --- Bottom Row (Right): Wired TSN Switch + Industrial MEC Server ---
+     _box(
+         ax,
+-        5.55,
+-        0.28,
+-        4.65,
+-        1.58,
++        5.50,
++        0.24,
++        4.75,
++        1.64,
+         "IEEE 802.1Qbv TSN Switch (5GBASE-T)",
+-        "Time-Aware Shaper (TAS) & Dynamic GCL\nSlots 0–1: Control  |  Slots 2–8: Shared\nSlot 9: Guard Band  |  IEEE 802.1AS Sync",
++        "Time-Aware Shaper (TAS) & Dynamic GCL\nSlots 0–1: Control | Slots 2–8: Shared\nSlot 9: Guard Band | 802.1AS Sync",
+         fc="#FFF3E0",
+-        ec="#EF6C00",
+-        title_color="#E65100",
+-        title_size=7.9,
+-        body_size=6.6,
++        ec="#E65100",
++        lw=1.6,
++        title_color="#BF360C",
++        title_size=7.8,
++        body_size=7.1,
+     )
+     _box(
+         ax,
+-        11.45,
+-        0.28,
+-        5.95,
+-        1.58,
++        11.55,
++        0.24,
++        5.88,
++        1.64,
+         r"Industrial MEC Server ($F_{\mathrm{edge}} = 38$–$90$ GHz)",
+-        r"Priority-Weighted Sharing:  $f_{\mathrm{edge},m} = F_{\mathrm{edge}} \cdot (\omega_m / \Sigma_k \omega_k)$"
++        r"Priority Sharing: $f_{\mathrm{edge},m} = F_{\mathrm{edge}} \cdot (\omega_m / \Sigma_k \omega_k)$"
+         "\n"
+-        r"Inter-Cycle Lindley Queue:  $B_{\mathrm{edge}}(t{+}1) = [B_{\mathrm{edge}}(t) + W_{\mathrm{off}} - C_{\mathrm{eff}}]^+$"
+-        "\nType 1 Preemptive (Zero Queue Wait)  |  Type 2/3 Shared Pipeline",
++        r"Lindley Queue: $B_{\mathrm{edge}}(t{+}1) = [B_{\mathrm{edge}}(t) + W_{\mathrm{off}} - C_{\mathrm{eff}}]^+$"
++        "\nType 1 Preemptive (0 Queue Wait) | Type 2/3 Shared",
+         fc="#E8F5E9",
+         ec="#2E7D32",
++        lw=1.6,
+         title_color="#1B5E20",
+-        title_size=7.9,
+-        body_size=6.45,
++        title_size=7.8,
++        body_size=7.0,
+     )
+ 
+     # Arrows: Sensor Nodes -> TSN Switch -> MEC Server
+-    _arrow(ax, (4.26, 1.07), (5.50, 1.07), color="#37474F", lw=1.6)
+-    ax.text(4.88, 1.46, "5 Gbps\nWired", ha="center", va="center", fontsize=6.7, color="#37474F")
+-    _arrow(ax, (10.25, 1.07), (11.40, 1.07), color="#2E7D32", lw=1.6)
+-    ax.text(10.82, 1.46, "GCL-Gated\nOffload", ha="center", va="center", fontsize=6.7, color="#1B5E20")
++    _arrow(ax, (4.30, 1.06), (5.45, 1.06), color="#263238", lw=1.8)
++    ax.text(4.87, 1.48, "5 Gbps\nWired", ha="center", va="center", fontsize=7.2, fontweight="bold", color="#263238")
++    _arrow(ax, (10.30, 1.06), (11.50, 1.06), color="#1B5E20", lw=1.8)
++    ax.text(10.90, 1.48, "GCL-Gated\nOffload", ha="center", va="center", fontsize=7.1, fontweight="bold", color="#1B5E20")
+ 
+     # --- Top-Right: Centralized Network Controller (CNC) ---
+     cnc_outer = FancyBboxPatch(
+         (5.50, 2.86),
+-        11.90,
+-        3.47,
++        11.93,
++        3.50,
+         boxstyle="round,pad=0.06,rounding_size=0.14",
+         facecolor="#F8F9FA",
+-        edgecolor="#C62828",
+-        linewidth=1.5,
++        edgecolor="#B71C1C",
++        linewidth=1.9,
+         zorder=1,
+     )
+     ax.add_patch(cnc_outer)
+     ax.text(
+-        11.45,
+-        6.10,
+-        "Centralized Network Controller (CNC) — Hierarchical Action Factorization (1.70–2.60 ms)",
++        11.46,
++        6.14,
++        f"Centralized Network Controller (CNC) — Hierarchical 10-Action Factorization ({infer_range})",
+         ha="center",
+         va="center",
+         fontsize=8.3,
+         fontweight="bold",
+-        color="#B71C1C",
++        color="#8E0000",
+     )
+ 
+-    # Upper Layer: Context-Aware 10-Action D3QN
++    # Upper Layer: Lean 10-dim 10-Action D3QN
+     _box(
+         ax,
+-        5.70,
+-        3.08,
+-        5.15,
+-        2.74,
+-        "Upper Layer: Context-Aware 10-Action D3QN",
+-        r"Input: 9-dim State $s_m$ + Global Mean + Pos (19-dim)"
++        5.68,
++        3.06,
++        5.16,
++        2.78,
++        "Upper Layer: Lean 10-dim 10-Action D3QN",
++        r"Input: 9-dim State $s_m$ + Pos $m/(M{-}1)$ (10-dim)"
++        "\n"
++        r"$[T_m, C_m, w_m, v_m, Q_m, \tau_{\mathrm{rem}}, \tau_{\mathrm{tot}}(t{-}1), D_{\mathrm{edge},q}, b_{\mathrm{burst}}]$"
++        "\nEncoder (10→256→256, LN + ReLU)"
+         "\n"
+-        r"$[T_m, C_m, w_m, v_m, Q_m, \tau_{\mathrm{rem},m}, \tau_{\mathrm{tot},m}(t{-}1), D_{\mathrm{edge},q}, b_{\mathrm{burst}}]$"
+-        "\nShared Encoder (19→256→256, LayerNorm + ReLU)\n"
+-        r"Dueling Heads (256→128): $V(s) + A(s, u_m, e_m) \rightarrow |\mathcal{A}_{\mathrm{ctrl}}| = 10$"
++        r"Dueling (256→128): $V(s) + A(s, u_m, e_m) \rightarrow 10$"
+         "\n"
+-        r"Shielded Double-Q Target + Coop Reward ($\alpha_{\mathrm{coop}} = 0.40$)",
++        r"Shielded Double-Q + Coop Reward ($\alpha_{\mathrm{coop}} = 0.40$)",
+         fc="#FFF8E1",
+-        ec="#F57F17",
++        ec="#E65100",
++        lw=1.6,
+         title_color="#BF360C",
+         title_size=7.6,
+-        body_size=6.3,
+-        title_y=0.86,
++        body_size=6.85,
++        title_y=0.87,
+         body_y=0.41,
+     )
+ 
+-    # Lower Layer: Deterministic CNC Safety Shield & Slot Mapper (wider box + clear gap!)
++    # Lower Layer: Deterministic CNC Safety Shield & Slot Mapper
+     _box(
+         ax,
+-        12.20,
+-        3.08,
+-        5.00,
+-        2.74,
+-        "Lower Layer: CNC Safety Shield & Slot Mapper",
+-        r"1) Type 1 Hard Safety Shield ($\theta_{\mathrm{ctrl}} = 0.85$):"
++        12.22,
++        3.06,
++        5.04,
++        2.78,
++        "Lower Layer: CNC Safety Shield & Mapper",
++        r"1) Type 1 Hard Shield ($\theta_{\mathrm{ctrl}} = 0.85$):"
+         "\n"
+-        r"   if $\tau_{\mathrm{loc}} > \theta_{\mathrm{ctrl}}\, w_m$ or $Q_m > 1$ KB $\rightarrow u_m = 0.50$ (Slots 0–1)"
+-        "\n   → Structural 0.00% Control Drop Guarantee\n"
+-        r"2) Deterministic Slot Mapper $s^*(u_m)$ over Slots 2–8:"
++        r"   if $\tau_{\mathrm{loc}} > \theta_{\mathrm{ctrl}}\, w_m$ or $Q_m > 1$ KB $\rightarrow u_m{=}0.50$"
++        "\n   → Structural 0.00% Control Drop Guarantee"
+         "\n"
+-        r"   Min-wait, zero-miss, soft-packing + $O(M \log M)$ lexsort"
+-        "\n   + Parallel-Slack DVFS & 802.3az EEE LPI Dispatch",
++        r"2) Deterministic Slot Mapper $s^*(u_m)$ (Slots 2–8):"
++        "\n"
++        r"   Min-wait soft-packing + $O(M \log M)$ lexsort"
++        "\n   + Parallel-Slack DVFS & 802.3az EEE Dispatch",
+         fc="#E3F2FD",
+-        ec="#1565C0",
++        ec="#0D47A1",
++        lw=1.6,
+         title_color="#0D47A1",
+-        title_size=7.5,
+-        body_size=6.25,
+-        title_y=0.86,
++        title_size=7.6,
++        body_size=6.85,
++        title_y=0.87,
+         body_y=0.41,
+     )
+ 
+-    # Arrow: Sensor Nodes -> Upper D3QN (wide clean 1.44-unit gap!)
+-    _arrow(ax, (4.26, 4.45), (5.64, 4.45), color="#1A237E", lw=1.45, ls="--")
+-    ax.text(
+-        4.95,
+-        4.92,
+-        "9-dim\n" + r"State $S_t$",
+-        ha="center",
+-        va="center",
+-        fontsize=6.7,
+-        color="#1A237E",
+-    )
++    # Arrows around CNC (zero crossing!)
++    _arrow(ax, (4.30, 4.46), (5.62, 4.46), color="#1A237E", lw=1.7, ls="--")
++    ax.text(4.96, 4.96, "9-dim\n" + r"State $S_t$", ha="center", va="center", fontsize=7.6, fontweight="bold", color="#1A237E")
+ 
+-    # Arrow: Upper D3QN -> Lower CNC Slot Mapper (wide clean 1.35-unit gap, zero border touch!)
+-    _arrow(ax, (10.90, 4.45), (12.14, 4.45), color="#C62828", lw=1.8)
+-    ax.text(
+-        11.52,
+-        4.94,
+-        r"$(u_m^*, e_m^*)$" + "\n10 actions",
+-        ha="center",
+-        va="center",
+-        fontsize=6.6,
+-        fontweight="bold",
+-        color="#B71C1C",
+-    )
++    _arrow(ax, (10.90, 4.46), (12.16, 4.46), color="#B71C1C", lw=2.0)
++    ax.text(11.53, 4.98, r"$(u_m^*, e_m^*)$" + "\n10 actions", ha="center", va="center", fontsize=7.6, fontweight="bold", color="#8E0000")
+ 
+-    # Non-crossing vertical-ish channels between CNC and Bottom Row!
+-    # Left channel: Lower CNC -> TSN Switch (routed cleanly via bottom-left elbow to TSN Switch)
+-    # Wait: TSN Switch is directly below Upper D3QN (x=5.55..10.20) and MEC is directly below Lower CNC (x=11.45..17.40).
+-    # To avoid ANY X-crossing between (Lower CNC -> TSN Switch) and (MEC -> Upper D3QN):
+-    #   Route GCL Dispatch: Lower CNC bottom-left (12.6, 3.04) -> clean gentle curve down-left to TSN Switch top-right (9.5, 1.90)
+-    #   Route MEC Feedback: MEC top-right (16.2, 1.90) -> right margin/upper-right? Even cleaner:
+-    #   Keep two parallel non-crossing arcs in the horizontal band y=1.88..2.86:
+-    #   - Top lane (y~2.52): Lower CNC (12.40, 3.02) -> left to (7.80, 2.52) -> down to TSN Switch (7.80, 1.90)
+-    #   - Bottom lane (y~2.18): MEC (13.80, 1.90) -> up to (13.80, 2.18) -> left to (8.80, 2.18)? No, that still crosses!
+-    #   WAIT: Why not swap MEC and TSN Switch? No, Sensor -> TSN Switch -> MEC must go left-to-right!
+-    #   Wait: What connects to Upper D3QN? State S_t (left) and B_edge(t) feedback (from MEC)!
+-    #   Can B_edge(t) feedback go neatly from MEC top-left (11.65, 1.90) to Upper D3QN bottom-right (10.30, 3.04)
+-    #   WHILE GCL Table goes from Lower CNC bottom (13.0, 3.04) down to y=2.12? No, x=13 -> x=7.8 crosses x=11.65 -> x=10.30!
+-    #   Wait: what if GCL Table dispatch leaves CNC outer box at bottom-left (x=7.85, y=2.84 -> TSN Switch x=7.85, y=1.90),
+-    #   representing CNC's synthesized output (via internal bus from Lower Layer along bottom of CNC box),
+-    #   AND MEC B_edge(t) feedback goes straight UP from MEC (x=14.4, y=1.90) into CNC (x=14.4, y=2.84)?
+-    #   WAIT A SECOND! That's 100% NON-CROSSING AND SUPER CLEAN!
+-    #   Or even better: Upper Layer (D3QN) reads B_edge(t) via CNC State Bus (MEC -> left-center x=11.55? No: TSN Switch is x=5.55..10.20, MEC is x=11.45..17.40).
+-    #   Look at x=7.88 (center of TSN Switch) vs x=14.42 (center of MEC):
+-    #   - Left straight arrow (x=7.88): CNC -> TSN Switch (GCL Table s_m* + (u_m*, e_m*, f_eff,m))
+-    #     with a subtle internal blue bus line from Lower CNC bottom-left (12.50, 3.05) -> (7.88, 2.94) inside CNC border!
+-    #   - Right straight arrow (x=14.42): MEC -> CNC (B_edge(t) carry-over feedback) going straight up into CNC!
+-    #   ZERO CROSSING! Let's check: does B_edge(t) feed into CNC (specifically Upper D3QN state)? Yes, we can route it straight up at x=10.85?
+-    #   Even cleaner: x=7.88 is directly below Upper D3QN, x=14.42 is directly below Lower CNC.
+-    #   Let's draw:
+-    #   1) Blue orthogonal polyline from Lower CNC bottom-left (12.60, 3.04) -> (12.60, 2.92) -> (7.85, 2.92) -> down arrow to TSN Switch (7.85, 1.90)!
+-    #   2) Green dotted orthogonal polyline from MEC top (14.50, 1.90) -> up to (14.50, 2.28) -> left to (10.35, 2.28) -> up arrow into Upper D3QN (10.35, 3.04)!
+-    #   CHECK IF THEY CROSS:
+-    #   - Blue stays at y=2.92 from x=12.60 to x=7.85, then goes down at x=7.85 (y: 2.92 -> 1.90).
+-    #   - Green goes up at x=14.50 (y: 1.90 -> 2.28), goes left at y=2.28 (x: 14.50 -> 10.35), goes up at x=10.35 (y: 2.28 -> 3.04).
+-    #   Wait: x=10.35 is BETWEEN 7.85 and 12.60, so Green (y: 2.28 -> 3.04 at x=10.35) crosses Blue (y=2.92 from 12.60 to 7.85)!
+-    #   HOW TO MAKE ZERO CROSSING MATHEMATICALLY?
+-    #   Simply pass the Blue dispatch line BELOW y=2.28 (e.g., at y=2.16) OR pass Green feedback ABOVE Lower CNC?
+-    #   Wait: Blue goes from x=12.60 (y=3.04) to x=7.85 (y=1.90), while Green goes from x=14.50 (y=1.90) to x=10.35 (y=3.04).
+-    #   Notice the 4 endpoints on the boundary of the strip (y_top=3.04, y_bot=1.90):
+-    #   Top endpoints: Green=10.35, Blue=12.60
+-    #   Bottom endpoints: Blue=7.85, Green=14.50
+-    #   Since top order is (Green < Blue) and bottom order is (Blue < Green), any two paths confined strictly inside the strip MUST cross by the Jordan Curve Theorem!
+-    #   To have ZERO crossing, route Green around the RIGHT/TOP of CNC, OR route Blue down from Lower CNC (x=12.6) to y=2.36... wait:
+-    #   If Green goes from MEC top-left (11.65, 1.90) straight UP-LEFT to Upper D3QN (10.45, 3.04) — top=10.45, bot=11.65.
+-    #   If Blue goes from Lower CNC bottom (12.70, 3.04) down to TSN Switch (9.60, 1.90) — top=12.70, bot=9.60. Still inverted!
+-    #   SOLUTION (Planar Zero-Crossing!):
+-    #   Route Green feedback from MEC top-right (16.80, 1.90) -> up along right margin (x=17.52? No, put CNC width 11.40 so x=17.15 is open!) -> across top? Too long.
+-    #   EVEN BETTER PLANAR SOLUTION:
+-    #   Simply draw the CNC-to-Switch GCL dispatch arrow from the **CNC outer box bottom-left** (x=7.88, y=2.84 -> TSN Switch x=7.88, y=1.90), because the CNC controller AS A WHOLE outputs the synthesized GCL Table + `(u_m*, e_m*, f_eff,m)` to the TSN Switch,
+-    #   AND draw the MEC-to-CNC feedback arrow from **MEC top** (x=14.40, y=1.90 -> CNC outer box bottom-right x=14.40, y=2.84), labeled `B_edge(t) carry-over state feedback (to CNC)`!
+-    #   Wait — that is 100% physically accurate (both signals interface at the CNC controller boundary!), ZERO crossing, vertical clean arrows, super crisp!
+-
+-    _arrow(ax, (7.88, 2.82), (7.88, 1.90), color="#0D47A1", lw=1.65)
++    _arrow(ax, (7.88, 2.82), (7.88, 1.92), color="#0D47A1", lw=1.8)
+     ax.text(
+         7.88,
+-        2.36,
++        2.37,
+         r"GCL Table $s_m^* + (u_m^*, e_m^*, f_{\mathrm{eff},m})$",
+         ha="center",
+         va="center",
+-        fontsize=6.9,
++        fontsize=7.8,
+         fontweight="bold",
+         color="#0D47A1",
+-        bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#BBDEFB", lw=0.7, alpha=0.96),
++        bbox=dict(boxstyle="round,pad=0.20", fc="white", ec="#90CAF9", lw=0.9, alpha=0.98),
+         zorder=5,
+     )
+ 
+-    _arrow(ax, (14.42, 1.90), (14.42, 2.82), color="#2E7D32", lw=1.45, ls=":")
++    _arrow(ax, (14.44, 1.92), (14.44, 2.82), color="#1B5E20", lw=1.65, ls=":")
+     ax.text(
+-        14.42,
+-        2.36,
++        14.44,
++        2.37,
+         r"$B_{\mathrm{edge}}(t)$ carry-over feedback to CNC",
+         ha="center",
+         va="center",
+-        fontsize=6.8,
++        fontsize=7.7,
++        fontweight="bold",
+         color="#1B5E20",
+-        bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#C8E6C9", lw=0.7, alpha=0.96),
++        bbox=dict(boxstyle="round,pad=0.20", fc="white", ec="#A5D6A7", lw=0.9, alpha=0.98),
+         zorder=5,
+     )
+ 
+@@ -424,14 +393,14 @@ def generate_fig1_architecture(out_dir: Path, dpi: int = 300) -> Path:
+     # =========================================================================
+     ax2 = fig.add_subplot(gs[1])
+     ax2.set_xlim(-3.75, 10.45)
+-    ax2.set_ylim(-0.34, 3.66)
++    ax2.set_ylim(-0.34, 3.68)
+     ax2.axis("off")
+ 
+     ax2.text(
+         -3.68,
+-        3.46,
++        3.48,
+         "(b) Look-Ahead Pipelined Synthesis & IEEE 802.1Qbv 10 ms GCL Hypercycle Timeline",
+-        fontsize=10.8,
++        fontsize=11.0,
+         fontweight="bold",
+         color="#111111",
+         va="center",
+@@ -439,194 +408,198 @@ def generate_fig1_architecture(out_dir: Path, dpi: int = 300) -> Path:
+ 
+     # Cycle t-1 Look-Ahead bar
+     la_box = FancyBboxPatch(
+-        (-3.55, 1.72),
+-        3.14,
+-        0.94,
++        (-3.60, 1.68),
++        3.22,
++        0.98,
+         boxstyle="round,pad=0.02,rounding_size=0.08",
+-        facecolor="#FCE4EC",
+-        edgecolor="#C62828",
+-        linewidth=1.35,
++        facecolor="#FFEBEE",
++        edgecolor="#B71C1C",
++        linewidth=1.7,
++        linestyle="--",
+         zorder=3,
+     )
+     ax2.add_patch(la_box)
+     ax2.text(
+-        -1.98,
+-        2.19,
++        -1.99,
++        2.17,
+         r"Cycle $t{-}1$ Look-Ahead Synthesis"
+         "\n"
+-        r"$\Delta_{\mathrm{infer}} = 1.70$–$2.60$ ms $\ll T_{\mathrm{cycle}}$",
++        rf"$\Delta_{{\mathrm{{infer}}}} = $ {infer_range} $\ll T_{{\mathrm{{cycle}}}}$",
+         ha="center",
+         va="center",
+-        fontsize=7.3,
++        fontsize=7.6,
+         fontweight="bold",
+-        color="#B71C1C",
+-        linespacing=1.30,
++        color="#8E0000",
++        linespacing=1.28,
+         zorder=4,
+     )
+     ax2.text(
+         -1.98,
+-        1.42,
+-        r"GCL Table Pre-Loaded Before $t = 0$",
++        1.38,
++        r"GCL Pre-Loaded Before $t = 0$",
+         ha="center",
+         va="center",
+-        fontsize=6.9,
++        fontsize=7.8,
+         style="italic",
+-        color="#880E4F",
++        color="#5D1030",
+     )
+ 
+-    # Cycle boundary vertical line at x = 0
+-    ax2.plot([0.0, 0.0], [0.16, 2.88], color="#B71C1C", lw=1.7, ls="--", zorder=5)
++    ax2.plot([0.0, 0.0], [0.16, 2.90], color="#B71C1C", lw=2.0, ls="--", zorder=5)
+     ax2.text(
+         0.0,
+-        2.96,
++        2.98,
+         r"Cycle $t$ Start ($t = 0$ ms)",
+         ha="center",
+         va="bottom",
+-        fontsize=7.5,
++        fontsize=8.4,
+         fontweight="bold",
+-        color="#B71C1C",
++        color="#8E0000",
+     )
+-    _arrow(ax2, (-0.37, 2.19), (-0.01, 2.19), color="#C62828", lw=1.6)
++    _arrow(ax2, (-0.36, 2.17), (-0.01, 2.17), color="#B71C1C", lw=1.8)
+ 
+-    # 10 GCL slots from x = 0 to 10
++    # 3 GCL regions with DISTINCT color + B&W luminance + border/hatch patterns!
++    #   Slots 0-1: Soft Rose + thick heavy border (lw=2.2)
++    #   Slots 2-8: Clean crisp near-white tint (#F5F7FF) + medium indigo border
++    #   Slot 9   : Medium cool gray (#CFD8DC) + diagonal hatch (///)
+     slot_specs = [
+-        (
+-            0,
+-            2,
+-            "#FFCDD2",
+-            "#C62828",
+-            "Slots 0–1 (0–2 ms)\nProtected Window\nType 1 Control\n(0.00% Drop)",
+-        ),
++        (0, 2, "#FFCDD2", "#B71C1C", 2.2, "", "Slots 0–1 (0–2 ms)\nProtected Window\nType 1 Control\n(0.00% Drop)"),
+         (
+             2,
+             7,
+-            "#C5CAE9",
++            "#F5F7FF",
+             "#283593",
++            1.4,
++            "",
+             "Slots 2–8 (2–9 ms): Dynamic Shared GCL Window\n"
+             r"Type 2 Vision Sensors (Cooperative $u_m^*$ + Deterministic $s^*(u_m^*)$)"
+-            "\n(Type 3 Monitoring Sensors Execute Locally @ 3.12 ms + EEE LPI)",
++            "\n(Type 3 Monitoring Executes Locally @ 3.12 ms + EEE LPI)",
+         ),
+-        (9, 1, "#CFD8DC", "#455A64", "Slot 9\nGuard\nBand"),
++        (9, 1, "#CFD8DC", "#37474F", 1.5, "///", "Slot 9\nGuard\nBand"),
+     ]
+-    for s_start, s_len, fc, ec, lbl in slot_specs:
++    for s_start, s_len, fc, ec, lw_s, ht, lbl in slot_specs:
+         rect = FancyBboxPatch(
+-            (s_start + 0.04, 1.54),
++            (s_start + 0.04, 1.52),
+             s_len - 0.08,
+-            1.18,
++            1.22,
+             boxstyle="round,pad=0.01,rounding_size=0.06",
+             facecolor=fc,
+             edgecolor=ec,
+-            linewidth=1.25,
++            linewidth=lw_s,
++            hatch=ht,
+             zorder=3,
+         )
+         ax2.add_patch(rect)
++        bbox_txt = dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.88) if ht else None
+         ax2.text(
+             s_start + s_len / 2,
+             2.13,
+             lbl,
+             ha="center",
+             va="center",
+-            fontsize=7.2 if s_len > 2 else 6.6,
++            fontsize=8.0 if s_len > 2 else 7.4,
+             fontweight="bold",
+             color="#111111",
+-            linespacing=1.24,
++            linespacing=1.22,
++            bbox=bbox_txt,
+             zorder=4,
+         )
+ 
+     for s in range(11):
+-        ax2.plot([s, s], [1.38, 1.54], color="#37474F", lw=0.9)
++        ax2.plot([s, s], [1.36, 1.52], color="#263238", lw=1.0)
+         ax2.text(
+             s + (0.08 if s == 0 else 0.0),
+-            1.28,
++            1.26,
+             f"{s} ms",
+             ha="left" if s == 0 else "center",
+             va="top",
+-            fontsize=7.1,
+-            color="#37474F",
++            fontsize=8.0,
++            color="#263238",
+         )
+ 
+-    # Lower track: Sensor Node EEE LPI Sleep + Parallel Local/Edge Execution Timeline
++    # Lower track: Vision Sensor EEE LPI Sleep + Active Tx Slot
+     ax2.text(
+         -3.55,
+-        0.62,
++        0.60,
+         r"Vision Sensor $m$" + "\nExecution & EEE:",
+         ha="left",
+         va="center",
+-        fontsize=7.6,
++        fontsize=8.4,
+         fontweight="bold",
+-        color="#263238",
++        color="#111111",
+     )
+     ax2.add_patch(
+         FancyBboxPatch(
+-            (0.04, 0.30),
++            (0.04, 0.28),
+             2.92,
+-            0.64,
++            0.66,
+             boxstyle="round,pad=0.01,rounding_size=0.05",
+-            facecolor="#E0F2F1",
++            facecolor="#FFFFFF",
+             edgecolor="#00695C",
+-            lw=1.0,
++            lw=1.3,
++            ls="--",
+         )
+     )
+     ax2.text(
+         1.50,
+-        0.62,
++        0.61,
+         "NIC EEE LPI Sleep (0.05 W)\n+ Local DVFS Execution",
+         ha="center",
+         va="center",
+-        fontsize=6.7,
++        fontsize=7.6,
+         color="#004D40",
+     )
+     ax2.add_patch(
+         FancyBboxPatch(
+-            (3.04, 0.30),
++            (3.04, 0.28),
+             0.92,
+-            0.64,
++            0.66,
+             boxstyle="round,pad=0.01,rounding_size=0.05",
+-            facecolor="#FFE0B2",
+-            edgecolor="#E65100",
+-            lw=1.2,
++            facecolor="#FFCC80",
++            edgecolor="#BF360C",
++            lw=1.8,
+         )
+     )
+     ax2.text(
+         3.50,
+-        0.62,
++        0.61,
+         "Tx Slot 3\n(1.5 W)",
+         ha="center",
+         va="center",
+-        fontsize=6.6,
++        fontsize=7.5,
+         fontweight="bold",
+-        color="#BF360C",
++        color="#111111",
+     )
+     ax2.add_patch(
+         FancyBboxPatch(
+-            (4.04, 0.30),
++            (4.04, 0.28),
+             5.92,
+-            0.64,
++            0.66,
+             boxstyle="round,pad=0.01,rounding_size=0.05",
+-            facecolor="#E0F2F1",
++            facecolor="#FFFFFF",
+             edgecolor="#00695C",
+-            lw=1.0,
++            lw=1.3,
++            ls="--",
+         )
+     )
+     ax2.text(
+         7.00,
+-        0.62,
+-        r"NIC EEE LPI Sleep (0.05 W)  ||  Parallel MEC Execution ($\tau_{\mathrm{edge}}$) + Local Slack DVFS",
++        0.61,
++        r"NIC EEE LPI Sleep (0.05 W)  ||  Parallel MEC ($\tau_{\mathrm{edge}}$) + Local Slack DVFS",
+         ha="center",
+         va="center",
+-        fontsize=6.7,
++        fontsize=7.6,
+         color="#004D40",
+     )
+ 
+     ax2.text(
+         5.0,
+         -0.14,
+-        r"$T_{\mathrm{cycle}} = 10.0$ ms Hypercycle ($10 \times 1$ ms Sub-Slots)  |  $0.02$ ms IEEE 802.3az EEE Wake-Up Overhead Explicitly Modeled",
++        r"$T_{\mathrm{cycle}} = 10.0$ ms Hypercycle ($10 \times 1$ ms Sub-Slots)  |  $0.02$ ms IEEE 802.3az EEE Wake-Up Overhead Modeled",
+         ha="center",
+         va="center",
+-        fontsize=7.5,
++        fontsize=8.2,
+         style="italic",
+-        color="#455A64",
++        color="#37474F",
+     )
+ 
+     return save_figure(fig, out_dir, "fig1_system_architecture_gcl", dpi=dpi)
+diff --git a/paper_figures/fig_results.py b/paper_figures/fig_results.py
+index c5d8ea8..02e8a7a 100644
+--- a/paper_figures/fig_results.py
++++ b/paper_figures/fig_results.py
+@@ -1,6 +1,9 @@
+ """
+-Data-driven publication figure generators (Figures 2–7, Polished Zero-Overlap Layouts)
+-reading directly from merged_full_report.json.
++Data-driven publication figure generators (Figures 2–7, v4):
++  - Zero Hardcoding: every annotation, speedup, p-value, and percentage is computed from v4_master_report.json.
++  - Color + B&W Print Compatibility: luminance-tiered colors paired with distinct bar hatching,
++    line styles, markers, high-contrast shaded vs. white regions, and dual-axis symbol tags.
++  - Print Legibility: compact canvases sized for MDPI full-width 6.80 in (>= 6.2 pt effective print font).
+ """
+ 
+ from __future__ import annotations
+@@ -8,12 +11,17 @@ from __future__ import annotations
+ from pathlib import Path
+ from typing import Any, Dict
+ 
++from matplotlib.patches import Patch
+ import matplotlib.pyplot as plt
+ import numpy as np
+ 
+ from paper_figures.fig_style import (
+     METHOD_COLORS,
++    METHOD_HATCHES,
+     METHOD_INLINE,
++    METHOD_LINESTYLES,
++    METHOD_LINE_COLORS,
++    METHOD_MARKERS,
+     METHOD_SHORT,
+     SCENARIO_LABELS,
+     SCENARIO_TITLES,
+@@ -33,12 +41,22 @@ def _smooth(arr: np.ndarray, window: int = 11) -> np.ndarray:
+     return np.convolve(padded, kernel, mode="valid")
+ 
+ 
++def _fmt_p_tex(p_val: float) -> str:
++    if p_val < 1e-4:
++        exp = int(f"{p_val:.1e}".split("e")[1])
++        mant = float(f"{p_val:.1e}".split("e")[0])
++        return rf"{mant:.1f}\times10^{{{exp}}}"
++    return f"{p_val:.4f}"
++
++
+ # =============================================================================
+ # Figure 2: Default Scenario 5-Seed Multi-Objective Comparison (2x2)
+ # =============================================================================
+ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+     s = report["multi_seed_summary"]["default"]
++    st_seed = report["p1_supplementary"]["seed_level_stats"]["default"]["GCL-D3QN vs CNC-Only (No RL)"]
++
+     methods_all = [
+         "Local-Only",
+         "Decoupled (Best-Effort)",
+@@ -50,8 +68,8 @@ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300)
+     ]
+     methods_active = methods_all[2:]
+ 
+-    fig, axes = plt.subplots(2, 2, figsize=(12.2, 8.2))
+-    fig.subplots_adjust(hspace=0.40, wspace=0.38)
++    fig, axes = plt.subplots(2, 2, figsize=(10.6, 7.2))
++    fig.subplots_adjust(hspace=0.44, wspace=0.40)
+ 
+     # --- (a) Type 2 Vision Deadline Miss Rate (%) ---
+     ax = axes[0, 0]
+@@ -59,37 +77,53 @@ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300)
+     x = np.arange(len(methods_all))
+     vals = [s[m]["miss_rate_type2"]["mean"] for m in methods_all]
+     errs = [s[m]["miss_rate_type2"]["std"] for m in methods_all]
+-    cols = [METHOD_COLORS[m] for m in methods_all]
+-    bars = ax.bar(x, vals, yerr=errs, capsize=3.2, width=0.62, color=cols, edgecolor="#263238", linewidth=0.7)
+-    bars[-1].set_linewidth(1.5)
+-    for xi, v, e in zip(x, vals, errs):
++    for xi, m in enumerate(methods_all):
++        is_prop = m == "GCL-D3QN (Proposed)"
++        ax.bar(
++            xi,
++            vals[xi],
++            yerr=errs[xi],
++            capsize=3.0,
++            width=0.64,
++            color=METHOD_COLORS[m],
++            hatch=METHOD_HATCHES[m],
++            edgecolor="#111111",
++            linewidth=1.6 if is_prop else 0.85,
++        )
+         ax.text(
+             xi,
+-            v + e + 2.0,
+-            f"{v:.1f}%",
++            vals[xi] + errs[xi] + 2.0,
++            f"{vals[xi]:.1f}%",
+             ha="center",
+             va="bottom",
+-            fontsize=7.4,
+-            fontweight="bold" if xi == len(x) - 1 else "normal",
++            fontsize=8.2,
++            fontweight="bold" if is_prop else "normal",
++            color="#111111",
+         )
+     ax.set_xticks(x)
+     ax.set_xticklabels([METHOD_SHORT[m] for m in methods_all], fontsize=7.1)
+     ax.set_ylabel("Type 2 Vision Miss Rate (%)")
+-    ax.set_ylim(0, 114)
+-    ax.set_title("(a) Type 2 Vision Sensor Deadline Miss Rate (↓)")
++    ax.set_ylim(0, 116)
++    ax.set_title("(a) Type 2 Vision Deadline Miss Rate (↓)")
++
++    t2_rel = (s["GCL-D3QN (Proposed)"]["miss_rate_type2"]["mean"] - s["CNC-Only (No RL)"]["miss_rate_type2"]["mean"]) / max(
++        1e-6, s["CNC-Only (No RL)"]["miss_rate_type2"]["mean"]
++    ) * 100.0
++    p_t2 = st_seed["miss_rate_type2"]["p_t_seed"]
++    wins_t2 = st_seed["miss_rate_type2"]["wins_out_of_5"]
+     ax.annotate(
+-        "−41.2% vs. CNC-Only\n(Seed $p = 5.0\\times10^{-6}$, 5/5 wins)",
+-        xy=(6.0, 20.5),
+-        xytext=(3.45, 63.0),
++        f"{t2_rel:+.1f}% vs. CNC-Only\n" + rf"(Seed $p = {_fmt_p_tex(p_t2)}$, {wins_t2}/5 wins)",
++        xy=(6.0, vals[-1] + errs[-1] + 9.0),
++        xytext=(3.55, 68.0),
+         ha="center",
+-        fontsize=7.5,
++        fontsize=8.2,
+         fontweight="bold",
+-        color="#B71C1C",
+-        bbox=dict(boxstyle="round,pad=0.30", fc="#FFEBEE", ec="#C62828", lw=0.9),
+-        arrowprops=dict(arrowstyle="->", color="#C62828", lw=1.2, connectionstyle="arc3,rad=-0.16"),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.30", fc="#FFEBEE", ec="#B71C1C", lw=1.0),
++        arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.3, connectionstyle="arc3,rad=-0.16"),
+     )
+ 
+-    # --- (b) Per-Class Latency Profile ---
++    # --- (b) Per-Class Latency Profile (4 B&W-Distinct Luminance + Hatch Bars!) ---
+     ax = axes[0, 1]
+     style_axes_clean(ax)
+     x_act = np.arange(len(methods_active))
+@@ -98,46 +132,58 @@ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300)
+     t2_v = [s[m]["t2_mean_lat_ms"]["mean"] for m in methods_active]
+     t2p_v = [s[m]["t2_p99_lat_ms"]["mean"] for m in methods_active]
+     t3_v = [s[m]["t3_mean_lat_ms"]["mean"] for m in methods_active]
+-    ax.bar(x_act - 1.5 * w, t1_v, width=w, label="Type 1 Mean", color="#D32F2F", edgecolor="#263238", lw=0.5)
+-    ax.bar(x_act - 0.5 * w, t2_v, width=w, label="Type 2 Mean", color="#1976D2", edgecolor="#263238", lw=0.5)
+-    ax.bar(x_act + 0.5 * w, t2p_v, width=w, label="Type 2 P99", color="#0D47A1", edgecolor="#263238", lw=0.5, hatch="//")
+-    ax.bar(x_act + 1.5 * w, t3_v, width=w, label="Type 3 Mean", color="#00897B", edgecolor="#263238", lw=0.5)
++
++    # Luminance + Hatching separation:
++    #   Type 1 Mean: #EF9A9A (L=67%, ...) | Type 2 Mean: #64B5F6 (L=66%, ---)
++    #   Type 2 P99 : #BBDEFB (L=85%, ///) | Type 3 Mean: #00695C (L=31%, solid)
++    ax.bar(x_act - 1.5 * w, t1_v, width=w, label="Type 1 Mean", color="#EF9A9A", hatch="...", edgecolor="#111111", lw=0.7)
++    ax.bar(x_act - 0.5 * w, t2_v, width=w, label="Type 2 Mean", color="#64B5F6", hatch="---", edgecolor="#111111", lw=0.7)
++    ax.bar(x_act + 0.5 * w, t2p_v, width=w, label="Type 2 P99", color="#BBDEFB", hatch="///", edgecolor="#111111", lw=0.8)
++    ax.bar(x_act + 1.5 * w, t3_v, width=w, label="Type 3 Mean", color="#00695C", edgecolor="#111111", lw=0.7)
++
++    ppo_t3 = s["GCL-PPO (SOTA PG)"]["t3_mean_lat_ms"]["mean"]
++    gcl_t3 = s["GCL-D3QN (Proposed)"]["t3_mean_lat_ms"]["mean"]
++    cnc_t3 = s["CNC-Only (No RL)"]["t3_mean_lat_ms"]["mean"]
++    gcl_p99 = s["GCL-D3QN (Proposed)"]["t2_p99_lat_ms"]["mean"]
++
++    ymax_b = max(38.5, max(t3_v + t2p_v) + 12.0)
+     ax.annotate(
+-        "On-policy IPDV\nbasin trap (25.2 ms)",
+-        xy=(2 + 1.5 * w, 25.5),
+-        xytext=(3.55, 29.0),
++        f"On-policy IPDV\nbasin trap ({ppo_t3:.1f} ms)",
++        xy=(2 + 1.5 * w, ppo_t3 + 0.5),
++        xytext=(3.75, 29.0),
+         ha="center",
+-        fontsize=7.3,
++        fontsize=7.8,
++        fontweight="bold",
+         color="#004D40",
+-        bbox=dict(boxstyle="round,pad=0.25", fc="#E0F2F1", ec="#00897B", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#00695C", lw=1.1, connectionstyle="arc3,rad=0.14"),
++        bbox=dict(boxstyle="round,pad=0.25", fc="#E0F2F1", ec="#00695C", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#004D40", lw=1.2, connectionstyle="arc3,rad=0.14"),
+     )
+     ax.text(
+         4 + 1.5 * w + 0.04,
+-        3.9,
+-        "3.12",
++        gcl_t3 + 0.8,
++        f"{gcl_t3:.2f}",
+         ha="center",
+         va="bottom",
+-        fontsize=7.0,
++        fontsize=7.8,
+         fontweight="bold",
+         color="#004D40",
+-        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.85),
++        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.88),
+     )
+     ax.text(
+         3 + 1.5 * w + 0.04,
+-        3.9,
+-        "3.12",
++        cnc_t3 + 0.8,
++        f"{cnc_t3:.2f}",
+         ha="center",
+         va="bottom",
+-        fontsize=7.0,
++        fontsize=7.8,
+         color="#004D40",
+-        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.85),
++        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.88),
+     )
+-    ax.text(4 + 0.5 * w, 18.2, "17.8", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color="#0D47A1")
++    ax.text(4 + 0.5 * w, gcl_p99 + 0.5, f"{gcl_p99:.1f}", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#0D47A1")
+     ax.set_xticks(x_act)
+-    ax.set_xticklabels([METHOD_SHORT[m] for m in methods_active], fontsize=7.6)
++    ax.set_xticklabels([METHOD_SHORT[m] for m in methods_active], fontsize=8.2)
+     ax.set_ylabel("End-to-End Latency (ms)")
+-    ax.set_ylim(0, 34.5)
++    ax.set_ylim(0, ymax_b)
+     ax.set_title("(b) Per-Class Latency & Tail Decomposition (↓)")
+     ax.legend(loc="upper left", ncol=2, fontsize=7.4)
+ 
+@@ -147,56 +193,86 @@ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300)
+     eq_v = [s[m]["mean_edge_queue_ms"]["mean"] for m in methods_active]
+     eq_e = [s[m]["mean_edge_queue_ms"]["std"] for m in methods_active]
+     tsn_v = [s[m]["tsn_compliance_rate"]["mean"] for m in methods_active]
+-    b_eq = ax.bar(
+-        x_act - 0.17,
+-        eq_v,
+-        yerr=eq_e,
+-        capsize=3.0,
+-        width=0.32,
+-        color=[METHOD_COLORS[m] for m in methods_active],
+-        edgecolor="#263238",
+-        lw=0.7,
+-        label="MEC Queue Wait (ms, left)",
+-    )
+-    for xi, v, e in zip(x_act - 0.17, eq_v, eq_e):
++    for xi, m in enumerate(methods_active):
++        is_prop = m == "GCL-D3QN (Proposed)"
++        ax.bar(
++            xi - 0.17,
++            eq_v[xi],
++            yerr=eq_e[xi],
++            capsize=3.0,
++            width=0.34,
++            color=METHOD_COLORS[m],
++            hatch=METHOD_HATCHES[m],
++            edgecolor="#111111",
++            lw=1.5 if is_prop else 0.8,
++        )
+         ax.text(
+-            xi,
+-            v + e + 0.015,
+-            f"{v:.2f}",
++            xi - 0.17,
++            eq_v[xi] + eq_e[xi] + 0.015,
++            f"{eq_v[xi]:.2f}",
+             ha="center",
+             va="bottom",
+-            fontsize=7.2,
+-            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.88),
++            fontsize=8.0,
++            fontweight="bold" if is_prop else "normal",
++            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.90),
+             zorder=4,
+         )
+-    ax.set_ylabel("Inter-Cycle MEC Queue Wait (ms)")
+-    ax.set_ylim(0, 0.72)
++    ymax_c = max(0.72, max(v + e for v, e in zip(eq_v, eq_e)) + 0.30)
++    ax.set_ylabel("MEC Queue Wait (ms, bars)")
++    ax.set_ylim(0, ymax_c)
+     ax.set_xticks(x_act)
+-    ax.set_xticklabels([METHOD_SHORT[m] for m in methods_active], fontsize=7.6)
++    ax.set_xticklabels([METHOD_SHORT[m] for m in methods_active], fontsize=8.2)
+     ax.set_title("(c) MEC Carry-Over Queue (↓) & TSN Compliance (↑)")
+ 
+     ax_r = ax.twinx()
+     ax_r.spines["top"].set_visible(False)
+-    l_tsn = ax_r.plot(x_act + 0.17, tsn_v, color="#1B5E20", marker="D", ms=5.8, lw=1.8, label="TSN Compliance (%, right)")
++    l_tsn = ax_r.plot(
++        x_act + 0.17,
++        tsn_v,
++        color="#1B5E20",
++        marker="D",
++        mfc="white",
++        mec="#1B5E20",
++        mew=1.5,
++        ms=6.0,
++        lw=2.0,
++        label="TSN Compliance (%, ◆ right)",
++    )
+     for xi, tv in zip(x_act + 0.17, tsn_v):
+-        ax_r.text(xi, tv + 1.4, f"{tv:.1f}%", ha="center", va="bottom", fontsize=7.2, color="#1B5E20", fontweight="bold")
+-    ax_r.set_ylabel("TSN GCL Compliance (%)", color="#1B5E20")
++        dy = 2.0 if xi != 1 else -4.8
++        va = "bottom" if dy > 0 else "top"
++        ax_r.text(
++            xi,
++            tv + dy,
++            f"{tv:.1f}%",
++            ha="center",
++            va=va,
++            fontsize=7.9,
++            color="#1B5E20",
++            fontweight="bold",
++            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.85),
++        )
++    ax_r.set_ylabel("TSN GCL Compliance (%, ◇)", color="#1B5E20")
+     ax_r.tick_params(axis="y", colors="#1B5E20")
+-    ax_r.set_ylim(66, 108)
++    ax_r.set_ylim(64, 118)
+     ax_r.grid(False)
+-    h1, lb1 = ax.get_legend_handles_labels()
+-    h2, lb2 = ax_r.get_legend_handles_labels()
+-    ax.legend(h1 + h2, lb1 + lb2, loc="upper left", fontsize=7.1, framealpha=0.92)
++
++    bar_proxy = Patch(facecolor="#90A4AE", edgecolor="#111111", label="MEC Queue Wait (ms, left)")
++    ax.legend([bar_proxy, l_tsn[0]], ["MEC Queue Wait (ms, left)", "TSN Compliance (%, ◇ right)"], loc="upper left", fontsize=7.4, framealpha=0.95)
++
++    eq_rel = (s["GCL-D3QN (Proposed)"]["mean_edge_queue_ms"]["mean"] - s["CNC-Only (No RL)"]["mean_edge_queue_ms"]["mean"]) / max(
++        1e-6, s["CNC-Only (No RL)"]["mean_edge_queue_ms"]["mean"]
++    ) * 100.0
+     ax.annotate(
+-        "−73.7% EdgeQ\nvs. CNC-Only",
+-        xy=(4 - 0.17, 0.155),
+-        xytext=(3.78, 0.31),
++        f"{eq_rel:+.1f}% EdgeQ\nvs. CNC-Only",
++        xy=(4 - 0.17, eq_v[-1] + eq_e[-1] + 0.055),
++        xytext=(3.72, ymax_c * 0.48),
+         ha="center",
+-        fontsize=7.3,
++        fontsize=8.0,
+         fontweight="bold",
+-        color="#B71C1C",
+-        bbox=dict(boxstyle="round,pad=0.22", fc="#FFEBEE", ec="#C62828", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#C62828", lw=1.1),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.24", fc="#FFEBEE", ec="#B71C1C", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.2),
+     )
+ 
+     # --- (d) Sensor-Node Total Energy & EEE Power Saving ---
+@@ -205,64 +281,86 @@ def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300)
+     e_vals = [s[m]["total_energy_j"]["mean"] for m in methods_all]
+     e_errs = [s[m]["total_energy_j"]["std"] for m in methods_all]
+     eee_vals = [s[m]["eee_power_saving_pct"]["mean"] for m in methods_all]
+-    ax.bar(
+-        x,
+-        e_vals,
+-        yerr=e_errs,
+-        capsize=2.8,
+-        width=0.56,
+-        color=[METHOD_COLORS[m] for m in methods_all],
+-        edgecolor="#263238",
+-        lw=0.7,
+-        label="Sensor Energy (J, left)",
+-    )
+-    for xi, (v, e) in enumerate(zip(e_vals, e_errs)):
++    for xi, m in enumerate(methods_all):
++        is_prop = m == "GCL-D3QN (Proposed)"
++        ax.bar(
++            xi,
++            e_vals[xi],
++            yerr=e_errs[xi],
++            capsize=2.8,
++            width=0.58,
++            color=METHOD_COLORS[m],
++            hatch=METHOD_HATCHES[m],
++            edgecolor="#111111",
++            lw=1.5 if is_prop else 0.8,
++        )
+         ax.text(
+             xi,
+-            v + e + 0.012,
+-            f"{v:.3f}",
++            e_vals[xi] + e_errs[xi] + 0.014,
++            f"{e_vals[xi]:.3f}",
+             ha="center",
+             va="bottom",
+-            fontsize=7.0,
+-            bbox=dict(boxstyle="round,pad=0.07", fc="white", ec="none", alpha=0.88),
++            fontsize=7.8,
++            fontweight="bold" if is_prop else "normal",
++            bbox=dict(boxstyle="round,pad=0.07", fc="white", ec="none", alpha=0.90),
+             zorder=5,
+         )
+     ax.set_xticks(x)
+     ax.set_xticklabels([METHOD_SHORT[m] for m in methods_all], fontsize=7.1)
+-    ax.set_ylabel("Total Sensor-Node Energy / Cycle (J)")
+-    ax.set_ylim(0, 0.49)
+-    ax.set_title("(d) Sensor-Node Energy (↓) & IEEE 802.3az EEE Savings (↑)")
++    ax.set_ylabel("Sensor Energy / Cycle (J, bars)")
++    ax.set_ylim(0, 0.50)
++    ax.set_title("(d) Sensor Energy (↓) & EEE Savings (↑)")
+ 
+     ax_r2 = ax.twinx()
+     ax_r2.spines["top"].set_visible(False)
+-    ax_r2.plot(x, eee_vals, color="#00695C", marker="o", ms=5.5, lw=1.7, ls="--", label="EEE Saving (%, right)", zorder=4)
+-    for xi, ev in zip(x, eee_vals):
++    l_eee = ax_r2.plot(
++        x,
++        eee_vals,
++        color="#004D40",
++        marker="o",
++        mfc="white",
++        mec="#004D40",
++        mew=1.5,
++        ms=6.0,
++        lw=1.9,
++        ls="--",
++        label="EEE Saving (%, ○ dashed right)",
++        zorder=4,
++    )
++    for xi, ev in enumerate(eee_vals):
+         if ev > 5.0:
+-            dy = -10.5 if xi == 2 else 4.2
++            dy = -9.5 if xi == 2 else 5.2
+             ax_r2.text(
+                 xi,
+                 ev + dy,
+                 f"{ev:.1f}%",
+                 ha="center",
+                 va="bottom" if dy > 0 else "top",
+-                fontsize=7.1,
++                fontsize=7.6,
+                 color="#004D40",
+                 fontweight="bold",
+-                bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.85) if xi == 2 else None,
++                bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.92),
+             )
+-    ax_r2.set_ylabel("EEE NIC Idle Power Saving (%)", color="#00695C")
+-    ax_r2.tick_params(axis="y", colors="#00695C")
+-    ax_r2.set_ylim(-8, 114)
++    ax_r2.set_ylabel("EEE Power Saving (%, ○ dashed)", color="#004D40")
++    ax_r2.tick_params(axis="y", colors="#004D40")
++    ax_r2.set_ylim(-8, 128)
+     ax_r2.grid(False)
+-    h1d, lb1d = ax.get_legend_handles_labels()
+-    h2d, lb2d = ax_r2.get_legend_handles_labels()
+-    ax.legend(h1d + h2d, lb1d + lb2d, loc="upper center", bbox_to_anchor=(0.45, 0.99), ncol=1, fontsize=7.0, framealpha=0.92)
++    bar_proxy_d = Patch(facecolor="#90A4AE", edgecolor="#111111", label="Sensor Energy (J, left)")
++    ax.legend(
++        [bar_proxy_d, l_eee[0]],
++        ["Sensor Energy (J, left)", "EEE Saving (%, ○ dashed right)"],
++        loc="upper center",
++        bbox_to_anchor=(0.45, 0.99),
++        ncol=1,
++        fontsize=7.3,
++        framealpha=0.95,
++    )
+ 
+     return save_figure(fig, out_dir, "fig2_default_multimetric", dpi=dpi)
+ 
+ 
+ # =============================================================================
+-# Figure 3: 5-Scenario Cross-Comparison (Reward, T2 Miss, T2 P99, Inference)
++# Figure 3: 5-Scenario Cross-Comparison (Color + 5 Distinct Hatch Patterns!)
+ # =============================================================================
+ def generate_fig3_cross_scenario(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+@@ -276,12 +374,20 @@ def generate_fig3_cross_scenario(report: Dict[str, Any], out_dir: Path, dpi: int
+     ]
+     n_m = len(methods)
+     x = np.arange(len(scens))
+-    w = 0.155
+-
+-    fig, axes = plt.subplots(2, 2, figsize=(12.4, 8.3))
+-    fig.subplots_adjust(hspace=0.40, wspace=0.25, top=0.90)
+-
+-    def _grouped_bars(ax: plt.Axes, key: str, ylabel: str, title: str, ylim=None, show_rel_vs_cnc: bool = False, clip_pct_100: bool = False):
++    w = 0.16
++
++    fig, axes = plt.subplots(2, 2, figsize=(11.2, 7.3))
++    fig.subplots_adjust(hspace=0.42, wspace=0.29, top=0.89)
++
++    def _grouped_bars(
++        ax: plt.Axes,
++        key: str,
++        ylabel: str,
++        title: str,
++        ylim=None,
++        show_rel_vs_cnc: bool = False,
++        clip_pct_100: bool = False,
++    ):
+         style_axes_clean(ax)
+         for i, m in enumerate(methods):
+             offset = (i - (n_m - 1) / 2.0) * w
+@@ -291,33 +397,35 @@ def generate_fig3_cross_scenario(report: Dict[str, Any], out_dir: Path, dpi: int
+                 yerr = np.vstack([np.minimum(stds, means), np.minimum(stds, 100.0 - means)])
+             else:
+                 yerr = stds
++            is_prop = m == "GCL-D3QN (Proposed)"
+             ax.bar(
+                 x + offset,
+                 means,
+                 yerr=yerr,
+-                capsize=2.0,
++                capsize=2.2,
+                 width=w * 0.90,
+                 color=METHOD_COLORS[m],
+-                edgecolor="#263238",
+-                linewidth=1.15 if m == "GCL-D3QN (Proposed)" else 0.5,
++                hatch=METHOD_HATCHES[m],
++                edgecolor="#111111",
++                linewidth=1.5 if is_prop else 0.7,
+                 label=METHOD_INLINE[m],
+             )
+-            if show_rel_vs_cnc and m == "GCL-D3QN (Proposed)":
++            if show_rel_vs_cnc and is_prop:
+                 for si, sc in enumerate(scens):
+                     v_p = means[si]
+                     v_c = report["multi_seed_summary"][sc]["CNC-Only (No RL)"][key]["mean"]
+                     rel = (v_p - v_c) / max(1e-6, abs(v_c)) * 100.0
+-                    y_lbl = v_p + stds[si] + (4.5 if sc == "strict_deadline" else 2.6)
++                    y_lbl = v_p + stds[si] + (4.2 if sc == "strict_deadline" else 2.8)
+                     ax.text(
+                         x[si] + offset + 0.06,
+                         y_lbl,
+                         f"{rel:.0f}%",
+                         ha="center",
+                         va="bottom",
+-                        fontsize=7.0,
++                        fontsize=7.8,
+                         fontweight="bold",
+-                        color="#B71C1C",
+-                        bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.88),
++                        color="#8E0000",
++                        bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.90),
+                         zorder=5,
+                     )
+         ax.set_xticks(x)
+@@ -327,79 +435,120 @@ def generate_fig3_cross_scenario(report: Dict[str, Any], out_dir: Path, dpi: int
+         if ylim is not None:
+             ax.set_ylim(*ylim)
+ 
+-    _grouped_bars(axes[0, 0], "reward", "Cumulative Episode Reward (↑)", "(a) Multi-Objective Cumulative Reward (5-Seed Mean ± Std)", ylim=(-82, 3))
+-    axes[0, 0].axhline(0.0, color="#37474F", lw=0.8)
++    min_r = min(
++        report["multi_seed_summary"][sc][m]["reward"]["mean"] - report["multi_seed_summary"][sc][m]["reward"]["std"]
++        for sc in scens
++        for m in methods
++    )
++    _grouped_bars(
++        axes[0, 0],
++        "reward",
++        "Cumulative Episode Reward (↑)",
++        "(a) Cumulative Episode Reward (5-Seed Mean ± Std)",
++        ylim=(min(-82, min_r - 6), 4),
++    )
++    axes[0, 0].axhline(0.0, color="#263238", lw=0.9)
+ 
+     _grouped_bars(
+         axes[0, 1],
+         "miss_rate_type2",
+         "Type 2 Vision Miss Rate (%)",
+-        "(b) Type 2 Vision Deadline Miss Rate (↓, % vs. CNC-Only)",
+-        ylim=(0, 108),
++        "(b) Type 2 Vision Miss Rate (↓, % vs. CNC-Only)",
++        ylim=(0, 109),
+         show_rel_vs_cnc=True,
+         clip_pct_100=True,
+     )
+ 
++    max_p99 = max(
++        report["multi_seed_summary"][sc][m]["t2_p99_lat_ms"]["mean"] + report["multi_seed_summary"][sc][m]["t2_p99_lat_ms"]["std"]
++        for sc in scens
++        for m in methods
++    )
+     _grouped_bars(
+         axes[1, 0],
+         "t2_p99_lat_ms",
+         "Type 2 P99 Tail Latency (ms)",
+         "(c) Type 2 Vision P99 Tail Latency (↓)",
+-        ylim=(0, 42),
++        ylim=(0, max(42, max_p99 + 5)),
+     )
+ 
+-    # (d) Real-Time Look-Ahead Inference Time vs 10 ms TSN Hypercycle (all 5 methods match shared legend!)
++    # (d) Isolated 4-Thread Online Inference Latency vs 10 ms TSN Hypercycle
+     ax_d = axes[1, 1]
+     style_axes_clean(ax_d)
+     for i, m in enumerate(methods):
+         offset = (i - (n_m - 1) / 2.0) * w
+         means = [report["multi_seed_summary"][sc][m]["mean_inference_time_ms"]["mean"] for sc in scens]
+         stds = [report["multi_seed_summary"][sc][m]["mean_inference_time_ms"]["std"] for sc in scens]
++        is_prop = m == "GCL-D3QN (Proposed)"
+         ax_d.bar(
+             x + offset,
+             means,
+             yerr=stds,
+-            capsize=2.0,
++            capsize=2.2,
+             width=w * 0.90,
+             color=METHOD_COLORS[m],
+-            edgecolor="#263238",
+-            linewidth=1.15 if m == "GCL-D3QN (Proposed)" else 0.5,
++            hatch=METHOD_HATCHES[m],
++            edgecolor="#111111",
++            linewidth=1.5 if is_prop else 0.7,
+             label=METHOD_INLINE[m],
+         )
+-        if m == "GCL-D3QN (Proposed)":
++        if is_prop:
+             for si, v in enumerate(means):
+-                ax_d.text(x[si] + offset + 0.04, v + stds[si] + 0.22, f"{v:.2f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold", color="#B71C1C")
++                ax_d.text(
++                    x[si] + offset + 0.05,
++                    v + stds[si] + 0.24,
++                    f"{v:.2f}",
++                    ha="center",
++                    va="bottom",
++                    fontsize=7.8,
++                    fontweight="bold",
++                    color="#8E0000",
++                    bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.85),
++                )
+         if m == "CNC-Only (No RL)":
+             for si, v in enumerate(means):
+-                ax_d.text(x[si] + offset - 0.02, v + stds[si] + 0.22, f"{v:.2f}", ha="center", va="bottom", fontsize=6.9, color="#1A237E")
+-    ax_d.axhline(10.0, color="#B71C1C", ls="--", lw=1.5)
+-    ax_d.text(0.02, 10.28, r"$T_{\mathrm{cycle}} = 10.0$ ms Real-Time Feasibility Limit", fontsize=7.8, fontweight="bold", color="#B71C1C")
+-    ax_d.text(0.02, 9.15, "Note: Greedy-Slot heuristic < 0.07 ms", fontsize=6.9, style="italic", color="#5E35B1")
++                ax_d.text(
++                    x[si] + offset - 0.03,
++                    v + stds[si] + 0.24,
++                    f"{v:.2f}",
++                    ha="center",
++                    va="bottom",
++                    fontsize=7.6,
++                    color="#1A237E",
++                )
++    ax_d.axhline(10.0, color="#B71C1C", ls="--", lw=1.7)
++    ax_d.text(0.02, 10.28, r"$T_{\mathrm{cycle}} = 10.0$ ms Real-Time Feasibility Limit", fontsize=8.4, fontweight="bold", color="#8E0000")
++    gs_max = max(report["multi_seed_summary"][sc]["Greedy-Slot (Heuristic)"]["mean_inference_time_ms"]["mean"] for sc in scens)
++    ax_d.text(0.02, 9.10, f"Note: Greedy-Slot heuristic ≤ {gs_max:.2f} ms (isolated 4-thread)", fontsize=7.6, style="italic", color="#4527A0")
++
++    ls_gcl = report["multi_seed_summary"]["large_scale"]["GCL-D3QN (Proposed)"]["mean_inference_time_ms"]["mean"]
++    ls_cnc = report["multi_seed_summary"]["large_scale"]["CNC-Only (No RL)"]["mean_inference_time_ms"]["mean"]
++    ls_sp = ls_cnc / max(1e-6, ls_gcl)
+     ax_d.annotate(
+-        "2.32× faster than CNC-Only\nat M=30 (2.60 vs. 6.04 ms)",
+-        xy=(4 + 2.0 * w, 3.65),
+-        xytext=(2.15, 7.65),
++        f"{ls_sp:.2f}× faster than CNC-Only\nat M=30 ({ls_gcl:.2f} vs. {ls_cnc:.2f} ms)",
++        xy=(4 + 2.0 * w, ls_gcl + 0.85),
++        xytext=(1.95, 7.25),
+         ha="center",
+-        fontsize=7.4,
++        fontsize=8.0,
+         fontweight="bold",
+-        color="#B71C1C",
+-        bbox=dict(boxstyle="round,pad=0.25", fc="#FFEBEE", ec="#C62828", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#C62828", lw=1.15, connectionstyle="arc3,rad=0.12"),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.28", fc="#FFEBEE", ec="#B71C1C", lw=0.95),
++        arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.25, connectionstyle="arc3,rad=0.18"),
+     )
+     ax_d.set_xticks(x)
+     ax_d.set_xticklabels([SCENARIO_LABELS[sc] for sc in scens], fontsize=7.4)
+     ax_d.set_ylabel("Mean Inference Time / Cycle (ms)")
+-    ax_d.set_ylim(0, 11.5)
+-    ax_d.set_title("(d) Online Look-Ahead Inference Latency vs. TSN Hypercycle (↓)")
++    ax_d.set_ylim(0, 11.6)
++    ax_d.set_title("(d) 4-Thread Inference Latency vs. Hypercycle (↓)")
+ 
+     handles, labels = axes[0, 0].get_legend_handles_labels()
+-    fig.legend(handles, labels, loc="upper center", ncol=5, bbox_to_anchor=(0.5, 0.975), fontsize=8.6, frameon=True)
++    fig.legend(handles, labels, loc="upper center", ncol=5, bbox_to_anchor=(0.5, 0.975), fontsize=9.0, frameon=True, handlelength=2.2, handleheight=1.2)
+ 
+     return save_figure(fig, out_dir, "fig3_cross_scenario_performance", dpi=dpi)
+ 
+ 
+ # =============================================================================
+-# Figure 4: 5-Seed Training Convergence Curves (Mean ± 95% CI, 2x2) + Greedy Eval
++# Figure 4: 5-Seed Training Convergence Curves (Distinct Linestyles + Markers!)
+ # =============================================================================
+ def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+@@ -408,8 +557,14 @@ def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int =
+     p1 = report.get("p1_supplementary", {})
+     eval_ckpts = p1.get("eval_checkpoints_default", {})
+ 
+-    fig, axes = plt.subplots(2, 2, figsize=(11.5, 7.4), sharex=True)
+-    fig.subplots_adjust(hspace=0.30, wspace=0.22, top=0.88)
++    fig, axes = plt.subplots(2, 2, figsize=(10.4, 6.8), sharex=True)
++    fig.subplots_adjust(hspace=0.32, wspace=0.23, top=0.86)
++
++    curve_styles = [
++        ("GCL-D3QN", "GCL-D3QN Train (ε-greedy)", "GCL-D3QN (Proposed)", "-", "o", 2.2, 25),
++        ("Vanilla D3QN", "Vanilla D3QN Train", "Vanilla D3QN", "-.", "v", 1.7, 30),
++        ("GCL-PPO", "GCL-PPO Train", "GCL-PPO (SOTA PG)", "--", "s", 1.7, 28),
++    ]
+ 
+     for ax, sc, tag in zip(axes.flat, scens, panel_tags):
+         style_axes_clean(ax)
+@@ -417,22 +572,34 @@ def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int =
+         cnc_ref = report["multi_seed_summary"][sc]["CNC-Only (No RL)"]["reward"]["mean"]
+         gcl_eval_ref = report["multi_seed_summary"][sc]["GCL-D3QN (Proposed)"]["reward"]["mean"]
+ 
+-        for key, disp in [("GCL-D3QN", "GCL-D3QN Train (ε-greedy)"), ("Vanilla D3QN", "Vanilla D3QN Train"), ("GCL-PPO", "GCL-PPO Train")]:
+-            col_key = {"GCL-D3QN": "GCL-D3QN (Proposed)", "Vanilla D3QN": "Vanilla D3QN", "GCL-PPO": "GCL-PPO (SOTA PG)"}[key]
++        for key, disp, col_key, ls, mk, lw, me in curve_styles:
+             runs = np.asarray(tc[key], dtype=np.float64)
+             sm_runs = np.stack([_smooth(r, window=11) for r in runs], axis=0)
+             mean_c = sm_runs.mean(axis=0)
+             ci95 = 1.96 * sm_runs.std(axis=0, ddof=1) / np.sqrt(len(sm_runs))
+             ep_x = np.arange(1, len(mean_c) + 1)
+-            lw = 2.1 if key == "GCL-D3QN" else 1.45
+-            ax.plot(ep_x, mean_c, color=METHOD_COLORS[col_key], lw=lw, label=disp)
+-            ax.fill_between(ep_x, mean_c - ci95, mean_c + ci95, color=METHOD_COLORS[col_key], alpha=0.17, linewidth=0)
++            col = METHOD_LINE_COLORS[col_key]
++            ax.plot(
++                ep_x,
++                mean_c,
++                color=col,
++                ls=ls,
++                lw=lw,
++                marker=mk,
++                markevery=me,
++                ms=4.6,
++                mfc="white" if key != "GCL-D3QN" else col,
++                mec=col,
++                mew=1.2,
++                label=disp,
++            )
++            ax.fill_between(ep_x, mean_c - ci95, mean_c + ci95, color=col, alpha=0.14, linewidth=0)
+ 
+-        ax.axhline(cnc_ref, color=METHOD_COLORS["CNC-Only (No RL)"], ls="--", lw=1.55, label="CNC-Only (No RL) Eval Mean")
+-        ax.axhline(gcl_eval_ref, color="#8E0000", ls=":", lw=1.5, label=r"GCL-D3QN Greedy ($\varepsilon=0$) Final Eval")
++        ax.axhline(cnc_ref, color="#283593", ls=(0, (6, 2, 1, 2)), lw=1.6, label="CNC-Only (No RL) Eval Mean")
++        ax.axhline(gcl_eval_ref, color="#7F0000", ls=":", lw=1.8, label=r"GCL-D3QN Greedy ($\varepsilon=0$) Final Eval")
+ 
+         if sc == "default" and eval_ckpts:
+-            c_eps = [int(k) for k in eval_ckpts.keys() if int(k) >= 25]
++            c_eps = sorted(int(k) for k in eval_ckpts.keys() if int(k) >= 25)
+             c_means = [eval_ckpts[str(k)]["mean"] for k in c_eps]
+             c_stds = [eval_ckpts[str(k)]["std"] for k in c_eps]
+             ax.errorbar(
+@@ -440,23 +607,29 @@ def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int =
+                 c_means,
+                 yerr=c_stds,
+                 fmt="D-",
+-                color="#8E0000",
+-                ms=4.3,
++                color="#7F0000",
++                mfc="white",
++                mec="#7F0000",
++                mew=1.3,
++                ms=4.8,
+                 lw=1.3,
+-                capsize=2.2,
++                capsize=2.4,
+                 zorder=6,
+                 label=r"GCL-D3QN Greedy ($\varepsilon=0$) Checkpoints",
+             )
++            # Find earliest checkpoint >= 25 beating CNC-Only
++            ep_beat = next((e for e in c_eps if eval_ckpts[str(e)]["mean"] > cnc_ref), 50)
++            r_beat = eval_ckpts[str(ep_beat)]["mean"]
+             ax.annotate(
+-                "Greedy policy beats\nCNC-Only by Ep 50 (−4.12)",
+-                xy=(50, -4.12),
+-                xytext=(128, -32.0),
++                f"Greedy policy beats\nCNC-Only by Ep {ep_beat} ({r_beat:.2f})",
++                xy=(ep_beat, r_beat),
++                xytext=(138, -34.0),
+                 ha="center",
+-                fontsize=7.2,
++                fontsize=7.9,
+                 fontweight="bold",
+-                color="#8E0000",
+-                bbox=dict(boxstyle="round,pad=0.22", fc="#FFEBEE", ec="#8E0000", lw=0.8),
+-                arrowprops=dict(arrowstyle="->", color="#8E0000", lw=1.05, connectionstyle="arc3,rad=-0.16"),
++                color="#7F0000",
++                bbox=dict(boxstyle="round,pad=0.25", fc="#FFEBEE", ec="#7F0000", lw=0.9),
++                arrowprops=dict(arrowstyle="->", color="#7F0000", lw=1.15, connectionstyle="arc3,rad=-0.16"),
+             )
+ 
+         ax.set_title(f"{tag} {SCENARIO_TITLES[sc]}")
+@@ -467,12 +640,12 @@ def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int =
+             ax.set_ylabel("Episode Cumulative Reward")
+ 
+     handles, labels = axes[0, 0].get_legend_handles_labels()
+-    fig.legend(handles, labels, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 0.985), fontsize=8.0, frameon=True)
++    fig.legend(handles, labels, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 0.985), fontsize=8.4, frameon=True, handlelength=2.6)
+     return save_figure(fig, out_dir, "fig4_training_convergence", dpi=dpi)
+ 
+ 
+ # =============================================================================
+-# Figure 5: 5-Seed Ablation + Fixed lambda_Q & theta_ctrl Sensitivity (1x3)
++# Figure 5: 5-Seed Ablation (10-dim Default) + lambda_Q & theta_ctrl (1x3)
+ # =============================================================================
+ def generate_fig5_ablation_sensitivity(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+@@ -481,76 +654,105 @@ def generate_fig5_ablation_sensitivity(report: Dict[str, Any], out_dir: Path, dp
+     lq_map = p1["lambda_q_sweep_5seed"]
+     th_map = p1["theta_ctrl_sweep_5seed"]
+ 
+-    fig, axes = plt.subplots(1, 3, figsize=(14.6, 4.65))
+-    fig.subplots_adjust(wspace=0.48)
++    fig, axes = plt.subplots(1, 3, figsize=(13.0, 4.35), gridspec_kw={"width_ratios": [1.38, 1.0, 1.0]})
++    fig.subplots_adjust(wspace=0.46)
+ 
+-    # --- (a) 5-Seed Unconfounded Component Ablation (Default) ---
++    # --- (a) 5-Seed Unconfounded Component Ablation (Default, 10-dim Proposed) ---
+     ax = axes[0]
+     style_axes_clean(ax)
+     abl_specs = [
+-        ("DQN (Flat 70)", "DQN", "#546E7A"),
+-        ("DDQN (Flat 70)", "DDQN", "#0288D1"),
+-        ("Vanilla D3QN (Flat 70)", "Vanilla\nD3QN", "#EF6C00"),
+-        ("GCL-PPO (250 ep)", "GCL-\nPPO", "#00897B"),
+-        ("CNC-Only (No RL)", "CNC-\nOnly", "#283593"),
+-        ("GCL-D3QN (w/o Shielded Mask)", "w/o\nMask", "#E57373"),
+-        ("GCL-D3QN (Proposed, Full)", "GCL-\nD3QN", "#C62828"),
++        ("DQN (Flat 70)", "DQN", "#90A4AE", "+++"),
++        ("DDQN (Flat 70)", "DDQN", "#4FC3F7", "\\\\\\"),
++        ("Vanilla D3QN (Flat 70)", "Vanilla\nD3QN", "#FFA726", "---"),
++        ("GCL-PPO (250 ep)", "GCL-\nPPO", "#4DB6AC", "xxx"),
++        ("CNC-Only (No RL)", "CNC-\nOnly", "#5C6BC0", "///"),
++        ("GCL-D3QN (+Global Ctx, 19-dim)", "+19d\nCtx", "#CE93D8", "..."),
++        ("GCL-D3QN (w/o Shielded Mask)", "w/o\nMask", "#EF9A9A", "///"),
++        ("GCL-D3QN (w/o Coop Reward)", "w/o\nCoop", "#F48FB1", "\\\\\\"),
++        ("GCL-D3QN (Proposed, 10-dim)", "Prop.\n(10d)", "#B71C1C", ""),
+     ]
+     x = np.arange(len(abl_specs))
+-    t2m = [abl[k]["miss_rate_type2"]["mean"] for k, _, _ in abl_specs]
+-    t2e = [abl[k]["miss_rate_type2"]["std"] for k, _, _ in abl_specs]
+-    rew = [abl[k]["reward"]["mean"] for k, _, _ in abl_specs]
+-    rewe = [abl[k]["reward"]["std"] for k, _, _ in abl_specs]
+-    cols = [c for _, _, c in abl_specs]
+-
+-    bars = ax.bar(x, t2m, yerr=t2e, capsize=2.3, width=0.58, color=cols, edgecolor="#263238", lw=0.75, label="Type 2 Miss (%, left)")
+-    bars[-1].set_linewidth(1.5)
+-    for xi, (v, e) in enumerate(zip(t2m, t2e)):
+-        if xi == 4:
+-            ax.text(xi, v - 3.2, f"{v:.1f}%", ha="center", va="top", fontsize=6.7, fontweight="bold", color="white")
+-        else:
+-            ax.text(
+-                xi,
+-                v + e + 0.85,
+-                f"{v:.1f}%",
+-                ha="center",
+-                va="bottom",
+-                fontsize=6.7,
+-                fontweight="bold" if xi == len(x) - 1 else "normal",
+-            )
++    t2m = [abl[k]["miss_rate_type2"]["mean"] for k, _, _, _ in abl_specs]
++    t2e = [abl[k]["miss_rate_type2"]["std"] for k, _, _, _ in abl_specs]
++    rew = [abl[k]["reward"]["mean"] for k, _, _, _ in abl_specs]
++    rewe = [abl[k]["reward"]["std"] for k, _, _, _ in abl_specs]
++
++    for xi, (k, _, col, ht) in enumerate(abl_specs):
++        is_prop = xi == len(abl_specs) - 1
++        ax.bar(
++            xi,
++            t2m[xi],
++            yerr=t2e[xi],
++            capsize=2.0,
++            width=0.62,
++            color=col,
++            hatch=ht,
++            edgecolor="#111111",
++            lw=1.6 if is_prop else 0.75,
++        )
++        # Consistent black pill labels above every bar (slight boost for GCL-PPO near reward marker)
++        y_off = 1.9 if xi == 3 else 0.85
++        ax.text(
++            xi,
++            t2m[xi] + t2e[xi] + y_off,
++            f"{t2m[xi]:.1f}%",
++            ha="center",
++            va="bottom",
++            fontsize=7.0,
++            fontweight="bold" if is_prop else "normal",
++            color="#111111",
++            bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.88),
++        )
+     ax.set_xticks(x)
+-    ax.set_xticklabels([lb for _, lb, _ in abl_specs], fontsize=6.9)
+-    ax.set_ylabel("Type 2 Vision Miss Rate (%, ↓)")
+-    ax.set_ylim(0, 40.5)
++    ax.set_xticklabels([lb for _, lb, _, _ in abl_specs], fontsize=7.2)
++    ax.set_ylabel("Type 2 Miss Rate (%, bars ↓)")
++    ax.set_ylim(0, max(44.0, max(v + e for v, e in zip(t2m, t2e)) + 11.5))
+     ax.set_title("(a) 5-Seed Component Ablation (Default)")
+ 
+     ax_r = ax.twinx()
+     ax_r.spines["top"].set_visible(False)
+-    ax_r.errorbar(x, rew, yerr=rewe, color="#111111", marker="s", ms=4.5, lw=1.45, ls="--", capsize=2.0, label="Reward (right)")
++    l_rew = ax_r.errorbar(
++        x,
++        rew,
++        yerr=rewe,
++        color="#111111",
++        marker="s",
++        mfc="white",
++        mec="#111111",
++        mew=1.3,
++        ms=4.8,
++        lw=1.6,
++        ls="--",
++        capsize=2.0,
++        label="Reward (□ right)",
++        zorder=6,
++    )
+     for xi, (rv, re) in enumerate(zip(rew, rewe)):
+-        if xi in (0, 1, 2, 3):
+-            dy = -(re + 0.55)
++        if xi in (0, 1, 2, 3, 5, 7):
++            dy = -(re + 0.85)
++            va = "top"
+         else:
+-            dy = re + 0.55
++            dy = re + 0.85
++            va = "bottom"
+         ax_r.text(
+             xi,
+             rv + dy,
+             f"{rv:.2f}",
+             ha="center",
+-            va="top" if dy < 0 else "bottom",
+-            fontsize=6.4,
++            va=va,
++            fontsize=6.9,
+             color="#111111",
+             fontweight="bold" if xi == len(x) - 1 else "normal",
+-            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.86),
++            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="#CFD8DC", lw=0.4, alpha=0.92),
++            zorder=7,
+         )
+-    ax_r.set_ylabel("Episode Reward (↑)", color="#111111")
+-    ax_r.set_ylim(-17.5, 1.5)
++    ax_r.set_ylabel("Episode Reward (□ dashed ↑)", color="#111111")
++    ax_r.set_ylim(min(-18.5, min(r - e for r, e in zip(rew, rewe)) - 3.5), 2.5)
+     ax_r.grid(False)
+-    h1a, l1a = ax.get_legend_handles_labels()
+-    h2a, l2a = ax_r.get_legend_handles_labels()
+-    ax.legend(h1a + h2a, l1a + l2a, loc="upper right", fontsize=6.6, framealpha=0.92)
++    bar_p5 = Patch(facecolor="#90A4AE", edgecolor="#111111", label="Type 2 Miss (%, left)")
++    ax.legend([bar_p5, l_rew], ["Type 2 Miss (%, left)", "Reward (□ right)"], loc="upper right", fontsize=7.3, framealpha=0.94)
+ 
+-    # --- (b) 5-Seed Fixed Pareto Weight lambda_Q Sweep ---
++    # --- (b) 5-Seed Pareto Weight lambda_Q Sweep (Isolated 4-Thread Timing) ---
+     ax = axes[1]
+     style_axes_clean(ax)
+     lq_keys = sorted(lq_map.keys(), key=float)
+@@ -559,59 +761,90 @@ def generate_fig5_ablation_sensitivity(report: Dict[str, Any], out_dir: Path, dp
+     lt2e = [lq_map[k]["miss_rate_type2"]["std"] for k in lq_keys]
+     linf = [lq_map[k]["mean_inference_time_ms"]["mean"] for k in lq_keys]
+     linfe = [lq_map[k]["mean_inference_time_ms"]["std"] for k in lq_keys]
++    lrew = [lq_map[k]["reward"]["mean"] for k in lq_keys]
+ 
+-    l1 = ax.errorbar(lq, lt2, yerr=lt2e, color="#C62828", marker="o", ms=5.4, lw=2.0, capsize=2.4, label="Type 2 Miss Rate (%, ↓)")
+-    for xi, (xv, yv, ev) in enumerate(zip(lq, lt2, lt2e)):
+-        if xi in (0, 1, 3, 5):
+-            dy = ev + 0.65 if xi != 5 else -(ev + 0.95)
+-            ax.text(
+-                xv,
+-                yv + dy,
+-                f"{yv:.1f}%",
+-                ha="center",
+-                va="bottom" if dy > 0 else "top",
+-                fontsize=7.2,
+-                color="#B71C1C",
+-                fontweight="bold" if xi == 5 else "normal",
+-            )
++    l1 = ax.errorbar(
++        lq, lt2, yerr=lt2e, color="#B71C1C", marker="o", ms=5.8, lw=2.1, ls="-", capsize=2.5, label="Type 2 Miss (%, ● solid)"
++    )
++    for xi in (0, 1, 3, 5):
++        xv, yv, ev = lq[xi], lt2[xi], lt2e[xi]
++        dy = ev + 0.70 if xi in (0, 3) else -(ev + 0.95)
++        ax.text(
++            xv,
++            yv + dy,
++            f"{yv:.1f}%",
++            ha="center",
++            va="bottom" if dy > 0 else "top",
++            fontsize=7.6,
++            color="#8E0000",
++            fontweight="bold" if xi == 5 else "normal",
++            bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.88),
++        )
+     ax.set_xlabel(r"Weight $\lambda_Q$ ($0 = \mathrm{CNC\text{-}Only} \rightarrow 1 = \mathrm{Pure\;GCL\text{-}D3QN}$)")
+-    ax.set_ylabel("Type 2 Miss Rate (%)", color="#C62828")
+-    ax.tick_params(axis="y", colors="#C62828")
+-    ax.set_ylim(9.0, 24.8)
++    ax.set_ylabel("Type 2 Miss Rate (%, ● solid)", color="#8E0000")
++    ax.tick_params(axis="y", colors="#8E0000")
++    ax.set_ylim(min(8.5, min(lt2) - 3.5), max(25.0, max(lt2) + 4.5))
+     ax.set_xticks(lq)
+-    ax.set_title(r"(b) Pareto Weight $\lambda_Q$ & Real-Time Speedup")
++    ax.set_title(r"(b) Pareto Weight $\lambda_Q$ & Speedup")
+ 
+     ax_r2 = ax.twinx()
+     ax_r2.spines["top"].set_visible(False)
+-    l2 = ax_r2.errorbar(lq, linf, yerr=linfe, color="#1565C0", marker="^", ms=5.6, lw=1.8, ls="--", capsize=2.4, label="Inference Time (ms, ↓)")
++    l2 = ax_r2.errorbar(
++        lq,
++        linf,
++        yerr=linfe,
++        color="#0D47A1",
++        marker="^",
++        mfc="white",
++        mec="#0D47A1",
++        mew=1.4,
++        ms=6.2,
++        lw=1.9,
++        ls="--",
++        capsize=2.5,
++        label="Inference Time (ms, △ dashed)",
++    )
+     ax_r2.text(
+         0.02,
+-        linf[0] - 0.35,
++        linf[0] - 0.52,
+         f"{linf[0]:.2f} ms",
+         ha="left",
+         va="top",
+-        fontsize=6.9,
++        fontsize=7.5,
+         color="#0D47A1",
+-        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.88),
++        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.92),
++    )
++    hyb_vals = linf[1:-1]
++    best_hyb_i = 1 + int(np.argmax(lrew[1:-1]))
++    speedup_hyb = max(hyb_vals) / max(1e-6, linf[-1])
++    ax_r2.text(
++        0.50,
++        max(hyb_vals) + 0.30,
++        f"Hybrid: {min(hyb_vals):.2f}–{max(hyb_vals):.2f} ms\n(Best R = {lrew[best_hyb_i]:.2f} @ {lq[best_hyb_i]:.2f})",
++        ha="center",
++        va="bottom",
++        fontsize=7.3,
++        color="#0D47A1",
++        bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="#90CAF9", lw=0.75, alpha=0.94),
+     )
+     ax_r2.annotate(
+-        f"Pure Q skips myopic\n({linf[-1]:.2f} ms; 3.0× faster)",
+-        xy=(1.0, linf[-1] + 0.14),
+-        xytext=(0.54, 2.75),
++        f"Pure Q skips myopic\n({linf[-1]:.2f} ms; {speedup_hyb:.1f}× faster)",
++        xy=(1.0, linf[-1] + 0.18),
++        xytext=(0.54, max(hyb_vals) * 0.57),
+         ha="center",
+-        fontsize=7.1,
++        fontsize=7.6,
+         fontweight="bold",
+         color="#0D47A1",
+-        bbox=dict(boxstyle="round,pad=0.22", fc="#E3F2FD", ec="#1565C0", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#1565C0", lw=1.1, connectionstyle="arc3,rad=0.14"),
++        bbox=dict(boxstyle="round,pad=0.24", fc="#E3F2FD", ec="#0D47A1", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#0D47A1", lw=1.2, connectionstyle="arc3,rad=0.14"),
+     )
+-    ax_r2.set_ylabel("Inference Time (ms)", color="#1565C0")
+-    ax_r2.tick_params(axis="y", colors="#1565C0")
+-    ax_r2.set_ylim(0, 6.4)
++    ax_r2.set_ylabel("Inference Time (ms, △ dashed)", color="#0D47A1")
++    ax_r2.tick_params(axis="y", colors="#0D47A1")
++    ax_r2.set_ylim(0, max(6.6, max(hyb_vals) + 2.0))
+     ax_r2.grid(False)
+-    ax.legend([l1, l2], ["Type 2 Miss Rate (%, ↓)", "Inference Time (ms, ↓)"], loc="upper right", fontsize=6.9)
++    ax.legend([l1, l2], ["Type 2 Miss (%, ●)", "Inference Time (ms, △)"], loc="upper right", fontsize=7.4, framealpha=0.94)
+ 
+-    # --- (c) 5-Seed Type 1 Safety Threshold theta_ctrl Sweep ---
++    # --- (c) 5-Seed Type 1 Safety Threshold theta_ctrl Sweep (B&W-Clear Safe vs Breach!) ---
+     ax = axes[2]
+     style_axes_clean(ax)
+     th_keys = sorted(th_map.keys(), key=float)
+@@ -621,40 +854,90 @@ def generate_fig5_ablation_sensitivity(report: Dict[str, Any], out_dir: Path, dp
+     t2m_th = [th_map[k]["miss_rate_type2"]["mean"] for k in th_keys]
+     t2e_th = [th_map[k]["miss_rate_type2"]["std"] for k in th_keys]
+ 
+-    ax.axvspan(0.62, 0.97, color="#E8F5E9", alpha=0.65, zorder=0)
+-    ax.axvspan(0.97, 1.18, color="#FFEBEE", alpha=0.65, zorder=0)
+-    ax.axvline(0.85, color="#2E7D32", ls=":", lw=1.5)
++    # Safe side = crisp white; Breach side (>= 1.00) = visible light rose-gray + subtle diagonal hatch + boundary line!
++    ax.axvspan(1.00, 1.19, facecolor="#F3D5D7", edgecolor="#C62828", hatch="//", alpha=0.45, linewidth=0.0, zorder=0)
++    ax.axvline(1.00, color="#B71C1C", ls="--", lw=1.6, zorder=1)
++    ax.axvline(0.85, color="#1B5E20", ls=":", lw=1.7, zorder=1)
++
++    ymax_c = max(19.5, max(max(t1m) + 5.5, max(t2m_th) + 5.0))
+     ax.text(
+-        0.79,
+-        17.7,
+-        r"Selected $\theta_{\mathrm{ctrl}} = 0.85$" + "\n(15% Safety Margin)",
++        0.80,
++        ymax_c - 0.7,
++        r"Default $\theta_{\mathrm{ctrl}} = 0.85$" + "\n(15% Margin; 0.80 @ ±20%)",
+         ha="center",
+         va="top",
+-        fontsize=6.9,
++        fontsize=7.2,
+         fontweight="bold",
+         color="#1B5E20",
+-        bbox=dict(boxstyle="round,pad=0.18", fc="white", ec="#A5D6A7", lw=0.7, alpha=0.92),
++        bbox=dict(boxstyle="round,pad=0.20", fc="white", ec="#2E7D32", lw=0.85, alpha=0.95),
++    )
++    ax.text(
++        1.095,
++        ymax_c - 0.7,
++        "Safety\nBreach",
++        ha="center",
++        va="top",
++        fontsize=7.6,
++        fontweight="bold",
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="#B71C1C", lw=0.7, alpha=0.92),
+     )
+-    ax.text(1.08, 17.7, "Safety\nBreach", ha="center", va="top", fontsize=7.0, fontweight="bold", color="#B71C1C")
+ 
+-    ax.errorbar(th, t1m, yerr=t1e, color="#C62828", marker="s", ms=5.4, lw=2.0, capsize=2.2, label="Type 1 Control Miss (%)")
+-    ax.errorbar(th, t2m_th, yerr=t2e_th, color="#283593", marker="o", ms=5.2, lw=1.8, ls="--", capsize=2.2, label="Type 2 Vision Miss (%)")
++    ax.errorbar(th, t1m, yerr=t1e, color="#B71C1C", marker="s", ms=5.6, lw=2.1, ls="-", capsize=2.3, label="Type 1 Control Miss (■ solid)")
++    ax.errorbar(
++        th,
++        t2m_th,
++        yerr=t2e_th,
++        color="#1A237E",
++        marker="o",
++        mfc="white",
++        mec="#1A237E",
++        mew=1.4,
++        ms=5.6,
++        lw=1.9,
++        ls="--",
++        capsize=2.3,
++        label="Type 2 Vision Miss (○ dashed)",
++    )
+     for xv, yv, ev in zip(th, t1m, t1e):
+         if yv > 0:
+-            ax.text(xv, yv + ev + 0.65, f"{yv:.1f}%", ha="center", va="bottom", fontsize=7.2, fontweight="bold", color="#B71C1C")
++            ax.text(
++                xv,
++                yv + ev + 0.65,
++                f"{yv:.1f}%",
++                ha="center",
++                va="bottom",
++                fontsize=7.6,
++                fontweight="bold",
++                color="#8E0000",
++                bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.85),
++            )
++    for xv, yv, ev in zip(th, t2m_th, t2e_th):
++        if abs(xv - 0.65) < 1e-6 or abs(xv - 0.85) < 1e-6 or abs(xv - 0.95) < 1e-6:
++            dy = -(ev + 1.05) if abs(xv - 0.65) < 1e-6 else (ev + 0.60)
++            ax.text(
++                xv,
++                yv + dy,
++                f"{yv:.1f}%",
++                ha="center",
++                va="top" if dy < 0 else "bottom",
++                fontsize=7.3,
++                color="#1A237E",
++                bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.85),
++            )
+     ax.set_xlabel(r"Control Shield Threshold Ratio $\theta_{\mathrm{ctrl}}$")
+     ax.set_ylabel("Deadline Miss Rate (%)")
+-    ax.set_xlim(0.62, 1.18)
+-    ax.set_ylim(-0.8, 18.8)
++    ax.set_xlim(0.61, 1.19)
++    ax.set_ylim(-0.8, ymax_c)
+     ax.set_xticks([0.65, 0.75, 0.85, 0.95, 1.05, 1.15])
+     ax.set_title(r"(c) Hard RT Shield Margin ($\theta_{\mathrm{ctrl}}$)")
+-    ax.legend(loc="center left", fontsize=7.0)
++    ax.legend(loc="lower left", bbox_to_anchor=(0.01, 0.21), fontsize=7.1, framealpha=0.95)
+ 
+     return save_figure(fig, out_dir, "fig5_ablation_and_sensitivity", dpi=dpi)
+ 
+ 
+ # =============================================================================
+-# Figure 6: S4 Exact Nonlinear MINLP Oracle Gap & Real-Time Speedup (1x2)
++# Figure 6: Exact Nonlinear MINLP Oracle Gap & Real-Time Speedup (1x2)
+ # =============================================================================
+ def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+@@ -676,8 +959,8 @@ def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -
+         "Greedy-\nSlot",
+     ]
+ 
+-    fig, axes = plt.subplots(1, 2, figsize=(12.2, 4.7))
+-    fig.subplots_adjust(wspace=0.35)
++    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.4))
++    fig.subplots_adjust(wspace=0.38)
+ 
+     # --- (a) Multi-Cycle T2 Miss Rate & MEC Carry-Over Queue ---
+     ax = axes[0]
+@@ -685,80 +968,126 @@ def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -
+     x = np.arange(len(order))
+     t2m = [mc[k]["t2_miss"] for k in order]
+     eq = [mc[k]["edge_q"] for k in order]
+-    cols = [METHOD_COLORS[k] for k in order]
+-
+-    bars = ax.bar(x, t2m, width=0.56, color=cols, edgecolor="#263238", lw=0.8, label="Type 2 Miss Rate (%, left)")
+-    bars[0].set_hatch("///")
+-    bars[1].set_linewidth(1.6)
+-    for xi, v in zip(x, t2m):
+-        y_pos = v - 2.6 if xi == 1 else v + 0.75
+-        txt_col = "white" if xi == 1 else "#111111"
+-        ax.text(xi, y_pos, f"{v:.1f}%", ha="center", va="bottom", fontsize=7.5, fontweight="bold" if xi in (0, 1) else "normal", color=txt_col)
++
++    for xi, k in enumerate(order):
++        is_prop = k == "GCL-D3QN"
++        ax.bar(
++            xi,
++            t2m[xi],
++            width=0.58,
++            color=METHOD_COLORS[k],
++            hatch=METHOD_HATCHES[k],
++            edgecolor="#111111",
++            lw=1.7 if is_prop else 0.85,
++        )
++        y_pos = t2m[xi] - 2.8 if (is_prop and t2m[xi] > 6.5) else t2m[xi] + 0.9
++        txt_col = "white" if (is_prop and t2m[xi] > 6.5) else "#111111"
++        ax.text(
++            xi,
++            y_pos,
++            f"{t2m[xi]:.1f}%",
++            ha="center",
++            va="bottom",
++            fontsize=8.2,
++            fontweight="bold" if xi in (0, 1) else "normal",
++            color=txt_col,
++        )
+     ax.set_xticks(x)
+-    ax.set_xticklabels(labels_short, fontsize=7.4)
+-    ax.set_ylabel("Type 2 Vision Miss Rate (%, ↓)")
+-    ax.set_ylim(0, 44.5)
++    ax.set_xticklabels(labels_short, fontsize=8.0)
++    ax.set_ylabel("Type 2 Vision Miss Rate (%, bars ↓)")
++    ymax_6a = max(48.5, max(t2m) + 17.5)
++    ax.set_ylim(0, ymax_6a)
+     ax.set_title("(a) 40-Step Closed-Loop Performance ($M=10$, 32 GHz)")
+ 
+     ax_r = ax.twinx()
+     ax_r.spines["top"].set_visible(False)
+-    ax_r.plot(x, eq, color="#111111", marker="D", ms=5.4, lw=1.6, ls="--", label="MEC Queue Wait (ms, right)")
+-    for xi, qv in zip(x, eq):
+-        dy = 0.024 if xi != 1 else 0.028
+-        dx_s = -0.14 if xi == 1 else 0.0
++    l_eq = ax_r.plot(
++        x,
++        eq,
++        color="#111111",
++        marker="D",
++        mfc="white",
++        mec="#111111",
++        mew=1.4,
++        ms=6.0,
++        lw=1.8,
++        ls="--",
++        label="MEC Queue Wait (ms, ◇ right)",
++    )
++    for xi, qv in enumerate(eq):
++        dy = 0.028 if xi != 1 else 0.032
++        dx_s = -0.12 if xi == 1 else 0.0
+         ax_r.text(
+             xi + dx_s,
+             qv + dy,
+             f"{qv:.2f}",
+             ha="center",
+             va="bottom",
+-            fontsize=7.2,
++            fontsize=7.9,
+             color="#111111",
+-            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.86),
++            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.88),
+             zorder=5,
+         )
+-    ax_r.set_ylabel("Mean MEC Queue Wait (ms)", color="#111111")
+-    ax_r.set_ylim(0, 0.64)
++    ax_r.set_ylabel("Mean MEC Queue Wait (ms, ◇)", color="#111111")
++    ax_r.set_ylim(0, max(0.72, max(eq) + 0.28))
+     ax_r.grid(False)
+-    h1m, lb1m = ax.get_legend_handles_labels()
+-    h2m, lb2m = ax_r.get_legend_handles_labels()
+-    ax.legend(h1m + h2m, lb1m + lb2m, loc="upper right", fontsize=6.9, framealpha=0.94)
++
++    # Consistent neutral bar swatch (eliminates hatched-swatch mismatch!)
++    bar_p6 = Patch(facecolor="#90A4AE", edgecolor="#111111", label="Type 2 Miss Rate (%, bars)")
++    ax.legend([bar_p6, l_eq[0]], ["Type 2 Miss Rate (%, left)", "MEC Queue Wait (ms, ◇ right)"], loc="upper right", fontsize=7.4, framealpha=0.95)
++
++    t2_rel = (mc["GCL-D3QN"]["t2_miss"] - mc["CNC-Only"]["t2_miss"]) / max(1e-6, mc["CNC-Only"]["t2_miss"]) * 100.0
+     ax.annotate(
+-        "−41.1% T2 Miss vs. CNC-Only\n(EdgeQ 0.16 ≈ Oracle 0.14 ms)",
+-        xy=(1.18, 9.8),
+-        xytext=(1.65, 38.0),
++        f"{t2_rel:+.1f}% T2 Miss vs. CNC-Only\n(EdgeQ {mc['GCL-D3QN']['edge_q']:.2f} vs. Oracle {mc['Rolling 1-Step Exact MINLP']['edge_q']:.2f} ms)",
++        xy=(1.15, t2m[1] + 0.8),
++        xytext=(1.12, ymax_6a * 0.77),
+         ha="center",
+-        fontsize=7.1,
++        fontsize=7.3,
+         fontweight="bold",
+-        color="#B71C1C",
+-        bbox=dict(boxstyle="round,pad=0.24", fc="#FFEBEE", ec="#C62828", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#C62828", lw=1.1, connectionstyle="arc3,rad=-0.16"),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.24", fc="#FFEBEE", ec="#B71C1C", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.2, connectionstyle="arc3,rad=-0.18"),
+     )
+ 
+-    # --- (b) Log-Scale Solve Time vs. Multi-Cycle Reward Pareto Frontier ---
++    # --- (b) Log-Scale Solve Time vs. Multi-Cycle Reward (White vs Hatched Non-RT!) ---
+     ax = axes[1]
+     style_axes_clean(ax)
+-    ax.axvspan(0.02, 10.0, color="#E8F5E9", alpha=0.55, zorder=0)
+-    ax.axvspan(10.0, 950.0, color="#FFEBEE", alpha=0.55, zorder=0)
+-    ax.axvline(10.0, color="#B71C1C", ls="--", lw=1.5)
+-    ax.text(8.5, -24.8, "Real-Time Feasible\n(≤ 10 ms)", ha="right", va="bottom", fontsize=7.5, fontweight="bold", color="#1B5E20")
+-    ax.text(12.0, -24.8, "Non-Real-Time\n(> 10 ms)", ha="left", va="bottom", fontsize=7.5, fontweight="bold", color="#B71C1C")
+-
+-    label_cfg = {
+-        "Rolling 1-Step Exact MINLP": ("Rolling 1-Step MINLP*\n(439.9 ms, R=+1.95)", (-6, -12), "right", "top"),
+-        "GCL-D3QN": ("GCL-D3QN\n(1.81 ms, R=−2.15)", (-10, 8), "right", "bottom"),
+-        "CNC-Only": ("CNC-Only\n(2.70 ms, R=−2.86)", (-10, -14), "right", "top"),
+-        "GCL-PPO": ("GCL-PPO\n(2.28 ms, R=−9.25)", (0, -24), "center", "top"),
+-        "Vanilla D3QN": ("Vanilla D3QN\n(0.91 ms, R=−10.60)", (-10, 6), "right", "bottom"),
+-        "Greedy-Slot": ("Greedy-Slot\n(0.04 ms, R=−22.56)", (10, 4), "left", "bottom"),
++    ax.axvspan(10.0, 950.0, facecolor="#F3D5D7", edgecolor="#C62828", hatch="//", alpha=0.45, linewidth=0.0, zorder=0)
++    ax.axvline(10.0, color="#B71C1C", ls="--", lw=1.7, zorder=1)
++
++    min_r6 = min(mc[k]["reward"] for k in order)
++    max_r6 = max(mc[k]["reward"] for k in order)
++    ymin_6b = min(-26.2, min_r6 - 4.5)
++    ymax_6b = max(6.2, max_r6 + 4.5)
++
++    ax.text(8.2, ymin_6b + 1.1, "Real-Time Feasible\n(≤ 10 ms)", ha="right", va="bottom", fontsize=8.0, fontweight="bold", color="#1B5E20")
++    ax.text(
++        12.5,
++        ymin_6b + 1.1,
++        "Non-Real-Time\n(> 10 ms)",
++        ha="left",
++        va="bottom",
++        fontsize=8.0,
++        fontweight="bold",
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.88),
++    )
++
++    offsets_cfg = {
++        "Rolling 1-Step Exact MINLP": ((-8, -14), "right", "top", "*", 14.0),
++        "GCL-D3QN": ((-10, 8), "right", "bottom", "D", 10.0),
++        "CNC-Only": ((-10, -14), "right", "top", "s", 8.2),
++        "GCL-PPO": ((8, -22), "center", "top", "^", 8.4),
++        "Vanilla D3QN": ((0, -24), "center", "top", "v", 8.2),
++        "Greedy-Slot": ((10, 4), "left", "bottom", "o", 8.0),
+     }
+     for k in order:
+         tx = mc[k]["solve_ms"]
+         ry = mc[k]["reward"]
+-        marker = "*" if k == "Rolling 1-Step Exact MINLP" else ("D" if k == "GCL-D3QN" else "o")
+-        ms = 13.0 if marker == "*" else (9.2 if k == "GCL-D3QN" else 7.4)
+-        ax.scatter([tx], [ry], s=ms ** 2, color=METHOD_COLORS[k], marker=marker, edgecolor="#111111", lw=0.9, zorder=5)
+-        lbl, (dx, dy), ha, va = label_cfg[k]
++        (dx, dy), ha, va, mk, ms = offsets_cfg[k]
++        ax.scatter([tx], [ry], s=ms ** 2, color=METHOD_COLORS[k], marker=mk, edgecolor="#111111", lw=1.1, zorder=5)
++        disp_k = "Rolling 1-Step MINLP*" if k == "Rolling 1-Step Exact MINLP" else k
++        lbl = f"{disp_k}\n({tx:.2f} ms, R={ry:+.2f})" if tx < 100 else f"{disp_k}\n({tx:.1f} ms, R={ry:+.2f})"
+         ax.annotate(
+             lbl,
+             xy=(tx, ry),
+@@ -766,32 +1095,40 @@ def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -
+             textcoords="offset points",
+             ha=ha,
+             va=va,
+-            fontsize=7.2,
++            fontsize=7.6,
+             fontweight="bold" if k in ("GCL-D3QN", "Rolling 1-Step Exact MINLP") else "normal",
+             color="#111111",
++            bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.80) if tx > 10 else None,
+         )
+ 
+-    # Clean speedup arrow linking GCL-D3QN (1.81, -2.15) and Exact MINLP (439.9, +1.95) via open lower-right callout
++    t_minlp = mc["Rolling 1-Step Exact MINLP"]["solve_ms"]
++    t_gcl = mc["GCL-D3QN"]["solve_ms"]
++    r_minlp = mc["Rolling 1-Step Exact MINLP"]["reward"]
++    r_gcl = mc["GCL-D3QN"]["reward"]
++    sp_minlp = t_minlp / max(1e-6, t_gcl)
++
++    # Link callout directly below the speedup arrow so B&W association is immediate!
+     ax.annotate(
+-        "243× Faster\n(439.9 → 1.81 ms)",
+-        xy=(110.0, -15.5),
+-        xytext=(110.0, -15.5),
++        "",
++        xy=(t_minlp * 0.85, r_minlp - 0.8),
++        xytext=(t_gcl * 1.25, r_gcl + 0.6),
++        arrowprops=dict(arrowstyle="<->", color="#BF360C", lw=1.55, ls="--", connectionstyle="arc3,rad=-0.18"),
++    )
++    ax.text(
++        68.0,
++        r_gcl - 7.5,
++        f"{sp_minlp:.0f}× Faster\n({t_minlp:.1f} → {t_gcl:.2f} ms)",
+         ha="center",
+         va="center",
+-        fontsize=7.7,
++        fontsize=8.2,
+         fontweight="bold",
+-        color="#BF360C",
+-        bbox=dict(boxstyle="round,pad=0.30", fc="#FFF8E1", ec="#E65100", lw=0.95),
+-    )
+-    ax.annotate(
+-        "",
+-        xy=(410.0, 0.8),
+-        xytext=(2.3, -1.6),
+-        arrowprops=dict(arrowstyle="<->", color="#E65100", lw=1.35, ls="--", connectionstyle="arc3,rad=-0.20"),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.30", fc="white", ec="#BF360C", lw=1.1, alpha=0.96),
++        zorder=6,
+     )
+     ax.set_xscale("log")
+-    ax.set_xlim(0.02, 950.0)
+-    ax.set_ylim(-26.2, 5.8)
++    ax.set_xlim(0.015, 950.0)
++    ax.set_ylim(ymin_6b, ymax_6b)
+     ax.set_xlabel("Computation Time per TSN Cycle (ms, Log Scale)")
+     ax.set_ylabel("40-Step Episode Reward (↑)")
+     ax.set_title("(b) Optimality vs. Real-Time Compute Trade-Off")
+@@ -800,16 +1137,15 @@ def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -
+ 
+ 
+ # =============================================================================
+-# Figure 7: 5-Seed Real-World Deployment Robustness (CRN Zero-Shot, 1x3)
++# Figure 7: 5-Seed Deployment Robustness (Distinct Linestyles + Markers!)
+ # =============================================================================
+ def generate_fig7_robustness(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+     apply_mdpi_style()
+     rob = report["p1_supplementary"]["robustness_5seed"]
+     methods = ["GCL-D3QN (Proposed)", "CNC-Only (No RL)", "GCL-PPO (SOTA PG)"]
+-    markers = {"GCL-D3QN (Proposed)": "o", "CNC-Only (No RL)": "s", "GCL-PPO (SOTA PG)": "^"}
+ 
+-    fig, axes = plt.subplots(1, 3, figsize=(13.4, 4.35))
+-    fig.subplots_adjust(wspace=0.33, top=0.83)
++    fig, axes = plt.subplots(1, 3, figsize=(12.2, 4.25))
++    fig.subplots_adjust(wspace=0.33, top=0.81)
+ 
+     def _series(sw: str, m: str, field: str):
+         rows = sorted([r for r in rob[sw] if r["method"] == m], key=lambda r: r["value"])
+@@ -819,52 +1155,70 @@ def generate_fig7_robustness(report: Dict[str, Any], out_dir: Path, dpi: int = 3
+             [r[field]["std"] for r in rows],
+         )
+ 
+-    # --- (a) Payload Prediction Noise ---
+-    ax = axes[0]
+-    style_axes_clean(ax)
+-    for m in methods:
+-        xv, yv, ev = _series("payload_noise", m, "miss_rate_type2")
++    def _plot_method(ax: plt.Axes, m: str, xv, yv, ev):
++        col = METHOD_LINE_COLORS[m]
++        is_prop = m.startswith("GCL-D3QN")
+         ax.errorbar(
+             xv,
+             yv,
+             yerr=ev,
+-            color=METHOD_COLORS[m],
+-            marker=markers[m],
+-            ms=5.5,
+-            lw=2.0 if m.startswith("GCL-D3QN") else 1.55,
+-            capsize=2.4,
++            color=col,
++            ls=METHOD_LINESTYLES[m],
++            marker=METHOD_MARKERS[m],
++            mfc=col if is_prop else "white",
++            mec=col,
++            mew=1.4,
++            ms=6.0,
++            lw=2.1 if is_prop else 1.7,
++            capsize=2.6,
+             label=METHOD_INLINE[m],
+         )
+-    # Analytical safety margin marker at ±20% (theta_ctrl = 0.80 -> 0.00% T1M)
++
++    # --- (a) Payload Prediction Noise ---
++    ax = axes[0]
++    style_axes_clean(ax)
++    for m in methods:
++        xv, yv, ev = _series("payload_noise", m, "miss_rate_type2")
++        _plot_method(ax, m, xv, yv, ev)
++
+     th80_g = rob["payload_noise_20pct_theta080"]["GCL-D3QN (Proposed)"]
++    # Hollow white star with thick dark outline pops cleanly over error bars in B&W!
+     ax.scatter(
+         [20],
+         [th80_g["miss_rate_type2"]["mean"]],
+-        s=75,
++        s=135,
+         marker="*",
+-        color="#2E7D32",
+-        edgecolor="#111111",
+-        lw=0.7,
+-        zorder=7,
++        color="white",
++        edgecolor="#1B5E20",
++        lw=1.6,
++        zorder=8,
+         label=r"GCL-D3QN ($\theta_{\mathrm{ctrl}}=0.80$, 0% T1M)",
+     )
++
++    # Dynamic robustness stats
++    g0 = [r for r in rob["payload_noise"] if r["method"] == "GCL-D3QN (Proposed)" and r["value"] == 0][0]
++    g20 = [r for r in rob["payload_noise"] if r["method"] == "GCL-D3QN (Proposed)" and r["value"] == 20][0]
++    c0 = [r for r in rob["payload_noise"] if r["method"] == "CNC-Only (No RL)" and r["value"] == 0][0]
++    c20 = [r for r in rob["payload_noise"] if r["method"] == "CNC-Only (No RL)" and r["value"] == 20][0]
++    rob_ratio = abs(c20["reward"]["mean"] - c0["reward"]["mean"]) / max(1e-6, abs(g20["reward"]["mean"] - g0["reward"]["mean"]))
++
+     ax.annotate(
+-        "T2M ≈ 12.1–12.2% (3.3× robust ΔR)\n"
+-        r"$\theta=0.85$: T1M=0.49% at ±20%" + "\n"
+-        r"$\theta=0.80$: T1M=0.00% (★ 12.82%)",
+-        xy=(19.7, th80_g["miss_rate_type2"]["mean"]),
++        f"T2M ≈ {g0['miss_rate_type2']['mean']:.1f}–{g20['miss_rate_type2']['mean']:.1f}% ({rob_ratio:.1f}× robust ΔR)\n"
++        rf"$\theta=0.85$: T1M={g20['miss_rate_type1']['mean']:.2f}% at ±20%" + "\n"
++        rf"$\theta=0.80$: T1M={th80_g['miss_rate_type1']['mean']:.2f}% (☆ {th80_g['miss_rate_type2']['mean']:.2f}%)",
++        xy=(19.4, th80_g["miss_rate_type2"]["mean"] - 0.15),
+         xytext=(9.4, 7.6),
+         ha="center",
+-        fontsize=6.6,
++        fontsize=7.2,
+         fontweight="bold",
+         color="#1B5E20",
+-        bbox=dict(boxstyle="round,pad=0.22", fc="#F1F8E9", ec="#2E7D32", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#2E7D32", lw=1.0, connectionstyle="arc3,rad=0.14"),
++        bbox=dict(boxstyle="round,pad=0.25", fc="#F1F8E9", ec="#1B5E20", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#1B5E20", lw=1.15, connectionstyle="arc3,rad=0.14"),
+     )
+     ax.set_xlabel("Look-Ahead Payload Error (±%)")
+     ax.set_ylabel("Type 2 Vision Miss Rate (%, ↓)")
+     ax.set_xticks([0, 5, 10, 15, 20])
+-    ax.set_ylim(5.5, 25.5)
++    ax.set_ylim(5.2, 26.0)
+     ax.set_title("(a) Payload Prediction Noise (CRN)")
+ 
+     # --- (b) IEEE 802.1AS Clock Sync Error ---
+@@ -872,35 +1226,27 @@ def generate_fig7_robustness(report: Dict[str, Any], out_dir: Path, dpi: int = 3
+     style_axes_clean(ax)
+     for m in methods:
+         xv, yv, ev = _series("clock_sync", m, "reward")
+-        ax.errorbar(
+-            xv,
+-            yv,
+-            yerr=ev,
+-            color=METHOD_COLORS[m],
+-            marker=markers[m],
+-            ms=5.5,
+-            lw=2.0 if m.startswith("GCL-D3QN") else 1.55,
+-            capsize=2.4,
+-            label=METHOD_INLINE[m],
+-        )
++        _plot_method(ax, m, xv, yv, ev)
++
+     cnc_ideal_r = [r["reward"]["mean"] for r in rob["clock_sync"] if r["method"] == "CNC-Only (No RL)" and r["value"] == 0][0]
+-    gcl_100_r = [r["reward"]["mean"] for r in rob["clock_sync"] if r["method"] == "GCL-D3QN (Proposed)" and r["value"] == 100][0]
+-    ax.axhline(cnc_ideal_r, color=METHOD_COLORS["CNC-Only (No RL)"], ls=":", lw=1.15, alpha=0.85)
++    gcl_100 = [r for r in rob["clock_sync"] if r["method"] == "GCL-D3QN (Proposed)" and r["value"] == 100][0]
++    l_cnc_ideal = ax.axhline(cnc_ideal_r, color="#283593", ls=":", lw=1.5, alpha=0.92, label="CNC-Only Ideal (0 μs)")
+     ax.annotate(
+-        f"Beats ideal 0 μs CNC-Only (−5.89)\neven at 100 μs ({gcl_100_r:.2f}, 0% T1M)",
+-        xy=(100, gcl_100_r),
+-        xytext=(50, -2.5),
++        f"Beats ideal 0 μs CNC-Only ({cnc_ideal_r:.2f})\neven at 100 μs ({gcl_100['reward']['mean']:.2f}, {gcl_100['miss_rate_type1']['mean']:.0f}% T1M)",
++        xy=(100, gcl_100["reward"]["mean"] + 0.25),
++        xytext=(48, -1.75),
+         ha="center",
+-        fontsize=6.9,
++        fontsize=7.3,
+         fontweight="bold",
+-        color="#B71C1C",
+-        bbox=dict(boxstyle="round,pad=0.22", fc="#FFEBEE", ec="#C62828", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#C62828", lw=1.0),
++        color="#8E0000",
++        bbox=dict(boxstyle="round,pad=0.24", fc="#FFEBEE", ec="#B71C1C", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#B71C1C", lw=1.15, connectionstyle="arc3,rad=-0.12"),
+     )
+     ax.set_xlabel(r"IEEE 802.1AS Clock Sync Error $\sigma_{\mathrm{sync}}$ ($\mu$s)")
+     ax.set_ylabel("Episode Cumulative Reward (↑)")
+     ax.set_xticks([0, 20, 50, 100])
+-    ax.set_ylim(-15.2, -1.2)
++    min_rb = min(r["reward"]["mean"] - r["reward"]["std"] for r in rob["clock_sync"])
++    ax.set_ylim(min(-15.5, min_rb - 1.5), -0.4)
+     ax.set_title("(b) Clock Synchronization Drift (CRN)")
+ 
+     # --- (c) Semi-Static GCL Reconfiguration Period ---
+@@ -908,36 +1254,36 @@ def generate_fig7_robustness(report: Dict[str, Any], out_dir: Path, dpi: int = 3
+     style_axes_clean(ax)
+     for m in methods:
+         xv, yv, ev = _series("gcl_reconfig", m, "miss_rate_type2")
+-        ax.errorbar(
+-            xv,
+-            yv,
+-            yerr=ev,
+-            color=METHOD_COLORS[m],
+-            marker=markers[m],
+-            ms=5.5,
+-            lw=2.0 if m.startswith("GCL-D3QN") else 1.55,
+-            capsize=2.4,
+-            label=METHOD_INLINE[m],
+-        )
+-    ax.axvline(10, color="#2E7D32", ls=":", lw=1.4)
++        _plot_method(ax, m, xv, yv, ev)
++    ax.axvline(10, color="#1B5E20", ls=":", lw=1.5)
++    g10_t2 = [r["miss_rate_type2"]["mean"] for r in rob["gcl_reconfig"] if r["method"] == "GCL-D3QN (Proposed)" and r["value"] == 10][0]
+     ax.annotate(
+         "Per-cycle GCL (10 ms) avoids\nstatic slot-drift penalty\n(Note: CNC reward higher at K≥20 ms)",
+-        xy=(10, 12.10),
+-        xytext=(56, 15.0),
++        xy=(10.5, g10_t2),
++        xytext=(57, 15.2),
+         ha="center",
+-        fontsize=6.7,
++        fontsize=7.2,
+         fontweight="bold",
+         color="#1B5E20",
+-        bbox=dict(boxstyle="round,pad=0.22", fc="#E8F5E9", ec="#2E7D32", lw=0.8),
+-        arrowprops=dict(arrowstyle="->", color="#2E7D32", lw=1.0),
++        bbox=dict(boxstyle="round,pad=0.24", fc="#E8F5E9", ec="#1B5E20", lw=0.9),
++        arrowprops=dict(arrowstyle="->", color="#1B5E20", lw=1.15),
+     )
+     ax.set_xlabel(r"GCL Reconfiguration Period $K$ (ms)")
+     ax.set_ylabel("Type 2 Vision Miss Rate (%, ↓)")
+     ax.set_xticks([10, 20, 50, 100])
+-    ax.set_ylim(9.0, 42.0)
++    ax.set_ylim(8.5, 42.5)
+     ax.set_title("(c) Semi-Static GCL Reconfig Period")
+ 
+-    handles, labels = axes[0].get_legend_handles_labels()
+-    fig.legend(handles, labels, loc="upper center", ncol=4, bbox_to_anchor=(0.5, 0.98), fontsize=8.0)
++    h0, l0 = axes[0].get_legend_handles_labels()
++    fig.legend(
++        h0 + [l_cnc_ideal],
++        l0 + ["CNC-Only Ideal (0 μs)"],
++        loc="upper center",
++        ncol=5,
++        bbox_to_anchor=(0.5, 0.985),
++        fontsize=8.0,
++        frameon=True,
++        handlelength=2.4,
++    )
+ 
+     return save_figure(fig, out_dir, "fig7_s6_robustness", dpi=dpi)

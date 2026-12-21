@@ -1,0 +1,15 @@
+Duration: 40s
+Command exited with code 0.
+
+Command output:
+[Skip] Marigold_v1-1: 'MarigoldEstimator' 모델은 절대 깊이(Metric Depth) 추론을 지원하지 않습니다. depth_mode='relative' 로 설정해주세요.
+[OK] validate_model_config & _resolve_calibrator_ids verified
+/home/winrain/miniconda3/envs/metric3d/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/winrain/miniconda3/envs/metric3d/lib/python3.10/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+[OK] Built local Metric3D architecture: metric3d_vit_small (mono/configs/HourglassDecoder/vit.raft5.small.py)
+[OK] Built local Metric3D architecture: metric3d_vit_large (mono/configs/HourglassDecoder/vit.raft5.large.py)
+[OK] Built local Metric3D architecture: metric3d_vit_giant2 (mono/configs/HourglassDecoder/vit.raft5.giant2.py)
+[OK] Built local Metric3D architecture: metric3d_convnext_large (mono/configs/HourglassDecoder/convlarge.0.3_150.py)
+[OK] Built local Metric3D architecture: metric3d_convnext_tiny (mono/configs/HourglassDecoder/convtiny.0.3_150.py)

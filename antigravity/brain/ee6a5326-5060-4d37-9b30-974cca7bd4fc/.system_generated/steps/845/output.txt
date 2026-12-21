@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+V420_STATIC_AUDIT_PASS: ko=en=711, html_i18n=370, 0 missing DOM/handlers/toasts

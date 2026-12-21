@@ -1,0 +1,153 @@
+Command exited with code 0.
+
+Command output:
+=== metric3d mono/model/backbones/__init__.py ===
+from .ConvNeXt import convnext_xlarge
+from .ConvNeXt import convnext_small
+from .ConvNeXt import convnext_base
+from .ConvNeXt import convnext_large
+from .ConvNeXt import convnext_tiny
+from .ViT_DINO import vit_large
+from .ViT_DINO_reg import vit_small_reg, vit_large_reg, vit_giant2_reg
+
+__all__ = [
+    'convnext_xlarge', 'convnext_small', 'convnext_base', 'convnext_large', 'convnext_tiny', 'vit_small_reg', 'vit_large_reg', 'vit_giant2_reg'
+]
+=== metric3d mono/model/decode_heads/__init__.py ===
+from .HourGlassDecoder import HourglassDecoder
+from .RAFTDepthNormalDPTDecoder5 import RAFTDepthNormalDPT5
+
+__all__=['HourglassDecoder', 'RAFTDepthNormalDPT5']
+=== metric3d HourglassDecoder configs _base_ ===
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_large.py:1:#_base_ = ['./_model_base_.py',]
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_tiny.py:1:#_base_ = ['./_model_base_.py',]
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py:2:_base_ = ['../backbones/convnext_tiny.py',]
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large.dpt_raft.py:2:_base_ = ['../backbones/dino_vit_large.py']
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py:2:_base_ = ['../backbones/dino_vit_small_reg.py']
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py:2:_base_ = ['../backbones/dino_vit_giant2_reg.py']
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py:2:_base_ = ['../backbones/dino_vit_large_reg.py']
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py:2:_base_ = ['../backbones/convnext_large.py',]
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py:2:       '../_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py:2:       '../_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py:2:       '../_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py:2:       '../_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py:2:       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py:2:       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py:4:       '../_base_/default_runtime.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py:1:_base_=[
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py:2:       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py:3:       '../_base_/datasets/_data_base_.py',
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py:4:       '../_base_/default_runtime.py',
+=== metric3d mono/model imports of mmcv/mmengine/mono.utils ===
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:1004:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:1006:        from mmengine import Config
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:1446:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:1448:        from mmengine import Config    
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:1294:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:1296:        from mmengine import Config    
+=== scripts list ===
+requires/:
+합계 40
+drwxr-xr-x  2 winrain winrain 4096 11월 30 17:36 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain 1094 11월 30 17:36 0.requirements_common.txt
+-rw-r--r--  1 winrain winrain  227 11월 25 16:48 1.requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  150 11월 25 16:55 2.requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  187 11월 30 17:24 3.requirements_zoedepth.txt
+-rw-r--r--  1 winrain winrain  252 11월 30 17:24 4.requirements_depthanything.txt
+-rw-r--r--  1 winrain winrain  108 11월 30 17:24 5.requirements_nddepth.txt
+-rw-r--r--  1 winrain winrain  212 11월 25 16:55 6_requirements_patchrefinerv2.txt
+-rw-r--r--  1 winrain winrain   55 11월 30 17:24 7.requirements_metadepth.txt
+
+scripts/:
+합계 48
+drwxrwxrwx  3 winrain winrain 4096 12월  2 13:21 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain 3339 12월  3 11:21 1.run_unidepth.py
+-rw-r--r--  1 winrain winrain 3086 12월  3 11:21 2.run_metric3d.py
+-rw-r--r--  1 winrain winrain 2238 12월  3 11:21 3.run_zoedepth.py
+-rw-r--r--  1 winrain winrain 5200 12월  3 11:21 4.run_depth_anything.py
+-rw-r--r--  1 winrain winrain 2686 12월  3 11:21 5.run_nddepth.py
+-rw-r--r--  1 winrain winrain 4918 12월  3 11:21 6.run_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain 2592 12월  3 11:21 7.run_metadepth.py
+drwxrwxrwx  2 winrain winrain 4096 12월  3 11:35 __pycache__
+=== export_chart_datasets refs ===
+export_chart_datasets.py:1463:    _save(c6_detail, "chart6_track_abcd_unidepth_da3_detail.csv", index=True)
+MDV/__init__.py:8:# depth_algo/ 하위의 원본 알고리즘 패키지(unidepth, zoedepth, depth_anything_3, metadepth 등)를
+MDV/estimators/patchrefinerv2.py:34:ALGORITHM_DIR = get_algo_dir("patchrefinerv2")
+MDV/estimators/patchrefinerv2.py:36:CHECKPOINT_DIR = get_checkpoint_dir("patchrefinerv2")
+MDV/estimators/patchrefinerv2.py:38:    "u4k": UPSTREAM / "configs" / "patchrefinerv2_u4k.yaml",
+MDV/estimators/patchrefinerv2.py:39:    "cityscapes": UPSTREAM / "configs" / "patchrefinerv2_cityscapes.yaml",
+MDV/estimators/patchrefinerv2.py:41:LOGGER = logging.getLogger("patchrefinerv2.mdv")
+MDV/estimators/patchrefinerv2.py:228:    for name in ("estimator", "zoedepth.models", "midas"):
+MDV/estimators/patchrefinerv2.py:244:    spec = importlib.util.spec_from_file_location("mdv_patchrefiner_midas_hub", hub_file)
+MDV/estimators/patchrefinerv2.py:340:        {"name": "patchrefinerv2_auto", "variant": "auto", "config_path": None},
+MDV/estimators/patchrefinerv2.py:341:        {"name": "patchrefinerv2_u4k", "variant": "u4k", "config_path": CONFIGS["u4k"]},
+MDV/estimators/patchrefinerv2.py:342:        {"name": "patchrefinerv2_cityscapes", "variant": "cityscapes", "config_path": CONFIGS["cityscapes"]},
+MDV/estimators/patchrefinerv2.py:345:    def __init__(self, model_name="patchrefinerv2_auto", device=None, checkpoint_path=None,
+MDV/estimators/patchrefinerv2.py:364:        self.model_name = "patchrefinerv2_" + self.checkpoint.variant
+MDV/estimators/unidepth.py:7:from unidepth.models import UniDepthV2#, UniDepthV1
+MDV/estimators/unidepth.py:8:from unidepth.utils.camera import Pinhole
+MDV/estimators/unidepth.py:18:        #{"version": "v1", "name": "unidepth-v1-vits14", "hub_id": "lpiccinelli/unidepth-v1-vits14", "cls": UniDepthV1},
+MDV/estimators/unidepth.py:19:        #{"version": "v1", "name": "unidepth-v1-vitb14", "hub_id": "lpiccinelli/unidepth-v1-vitb14", "cls": UniDepthV1},
+MDV/estimators/unidepth.py:20:        {"version": "v2", "name": "unidepth-v2-vits14", "hub_id": "lpiccinelli/unidepth-v2-vits14", "cls": UniDepthV2},
+MDV/estimators/unidepth.py:21:        {"version": "v2", "name": "unidepth-v2-vitb14", "hub_id": "lpiccinelli/unidepth-v2-vitb14", "cls": UniDepthV2},
+MDV/estimators/unidepth.py:22:        {"version": "v2", "name": "unidepth-v2-vitl14", "hub_id": "lpiccinelli/unidepth-v2-vitl14", "cls": UniDepthV2},
+MDV/estimators/metadepth.py:27:_METADEPTH_SOURCE_DIR = get_algo_dir("metadepth")
+MDV/estimators/metadepth.py:28:_CHECKPOINT_DIR = get_checkpoint_dir("metadepth")
+MDV/estimators/metadepth.py:38:    ``depth_algo/metadepth/`` directory. Weights are read only from checkpoint_path,
+MDV/estimators/metadepth.py:39:    MDV_METADEPTH_CHECKPOINT, or the default ``checkpoint/metadepth/`` path
+MDV/estimators/metadepth.py:184:                from metadepth.da2 import HyDenDepthAnything
+MDV/estimators/metadepth.py:226:            from metadepth.mogev2 import HyDenMoGe, MODEL_CONFIGS
+MDV/estimators/__init__.py:20:    from .depth_anything import DepthAnythingV2Estimator, DepthAnythingV3Estimator
+MDV/estimators/__init__.py:21:    from .metadepth import MetaDepthEstimator
+MDV/estimators/__init__.py:22:    from .metric3d import Metric3DEstimator
+MDV/estimators/__init__.py:23:    from .nddepth import NDDepthEstimator
+MDV/estimators/__init__.py:24:    from .patchrefinerv2 import PatchRefinerV2Estimator
+MDV/estimators/__init__.py:25:    from .unidepth import UnidepthEstimator
+MDV/estimators/__init__.py:26:    from .zoedepth import ZoeDepthEstimator
+MDV/estimators/__init__.py:40:    "UnidepthEstimator": (".unidepth", "UnidepthEstimator"),
+MDV/estimators/__init__.py:41:    "Metric3DEstimator": (".metric3d", "Metric3DEstimator"),
+MDV/estimators/__init__.py:42:    "ZoeDepthEstimator": (".zoedepth", "ZoeDepthEstimator"),
+MDV/estimators/__init__.py:43:    "DepthAnythingV2Estimator": (".depth_anything", "DepthAnythingV2Estimator"),
+MDV/estimators/__init__.py:44:    "DepthAnythingV3Estimator": (".depth_anything", "DepthAnythingV3Estimator"),
+MDV/estimators/__init__.py:45:    "NDDepthEstimator": (".nddepth", "NDDepthEstimator"),
+MDV/estimators/__init__.py:46:    "PatchRefinerV2Estimator": (".patchrefinerv2", "PatchRefinerV2Estimator"),
+MDV/estimators/__init__.py:47:    "MetaDepthEstimator": (".metadepth", "MetaDepthEstimator"),
+MDV/estimators/depth_anything.py:324:    """Depth Anything V3 (depth_anything_3 공식 API 백엔드) 래퍼 클래스.
+MDV/estimators/depth_anything.py:350:        from depth_anything_3.api import DepthAnything3
+MDV/estimators/nddepth.py:3:프로젝트 루트의 `nddepth/` 폴더에 들어있는 공식 구현(NewCRFDepth)을 MDV 표준
+MDV/estimators/nddepth.py:8:`nddepth/<variant>/networks/NewCRFDepth.py` 는 패키지가 아니라 단독 스크립트
+MDV/estimators/nddepth.py:15:  1. `nddepth/<variant>` 를 일시적으로 sys.path 에 추가하고,
+MDV/estimators/nddepth.py:20:(원본 `nddepth/` 트리의 소스 코드는 전혀 수정하지 않습니다.)
+MDV/estimators/nddepth.py:23:구현을 그대로 사용합니다. 자세한 내용은 requires/4_requirements_nddepth.txt 참고.
+MDV/estimators/nddepth.py:53:_NDDEPTH_ROOT = get_algo_dir("nddepth")
+MDV/estimators/nddepth.py:54:_CHECKPOINT_DIR = get_checkpoint_dir("nddepth")
+MDV/estimators/nddepth.py:196:  nddepth_kittiofficial/networks/checkpoint.py 가 모듈 상단에서 import 하지만,
+MDV/estimators/nddepth.py:389:    - nddepth_kittiofficial: `networks/checkpoint.py` 가 모듈 상단에서 import 하는
+MDV/estimators/nddepth.py:395:  if variant != "nddepth_kittiofficial":
+MDV/estimators/nddepth.py:411:  원본 `nddepth/<variant>/utils.py` 의 `DN_to_depth` 와 수식·형상이 동일합니다.
+MDV/estimators/nddepth.py:502:      "MDV.nddepth 가 주입한 추론 전용 utils stub "
+MDV/estimators/nddepth.py:503:      "(원본 nddepth/utils.py 의 학습 전용 의존성 회피)"
+MDV/estimators/nddepth.py:511:  원본 `nddepth_kittiofficial/networks/swin_transformer_v2.py` 는
+MDV/estimators/nddepth.py:556:  """`nddepth/<variant>/networks/NewCRFDepth.py` 의 NewCRFDepth 클래스를 로드합니다.
+MDV/estimators/nddepth.py:578:        f"프로젝트의 depth_algo/nddepth/{variant}/networks/NewCRFDepth.py 가 있는지 "

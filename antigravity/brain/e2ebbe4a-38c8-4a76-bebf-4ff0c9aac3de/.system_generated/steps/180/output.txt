@@ -1,0 +1,17 @@
+Task: e2ebbe4a-38c8-4a76-bebf-4ff0c9aac3de/task-175
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/e2ebbe4a-38c8-4a76-bebf-4ff0c9aac3de/.system_generated/tasks/task-175.log
+Log output:
+=== Launching wave1: 11 jobs, max_workers=8 ===
+[START] scen_strict_deadline_h1
+[START] scen_default_h0
+[START] scen_default_h1
+[START] scen_heavy_vision_h1
+[START] scen_congested_edge_h0
+[START] scen_strict_deadline_h0
+[START] milp
+[START] scen_heavy_vision_h0
+[OK] milp (555.3s) -> log=milp.log
+[START] scen_congested_edge_h1
+
+Last progress: 11m13s ago

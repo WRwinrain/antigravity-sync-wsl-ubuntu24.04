@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+=== PAGE-BUDGET FOOTPRINT COMPARISON (v4 vs v5) ===
+[EN] v4: body_words=8948 (chars=58771), total_words=10611, tbl_rows=155, fig_h_sum=26.80in (n=7)
+[EN] v5: body_words=8380 (chars=55650), total_words=10043, tbl_rows=162, fig_h_sum=24.60in (n=7)
+[EN] delta: body_words=-568 (-6.3%), chars=-3121 (-5.3%), fig_h=-2.20in, tbl_rows=+7
+[KR] v4: body_words=8126 (chars=42224), total_words=9790, tbl_rows=155, fig_h_sum=26.80in (n=7)
+[KR] v5: body_words=6260 (chars=34150), total_words=7924, tbl_rows=162, fig_h_sum=24.60in (n=7)
+[KR] delta: body_words=-1866 (-23.0%), chars=-8074 (-19.1%), fig_h=-2.20in, tbl_rows=+7
+
+=== STALE v4 STRING CHECK ===
+  EN v5: stale_hits=['lean 10-dim', 'K\\s*≥\\s*20\\s*ms']
+  KR v5: stale_hits=['K\\s*≥\\s*20\\s*ms']
+
+=== EMBEDDED FIGURE HASH CHECK vs paper_figures/out_v5 ===
+  EN v5 (11 imgs): ['UNKNOWN(c1b6f66430ba)', 'fig6_s4_minlp_oracle.png', 'fig7_s6_robustness.png', 'UNKNOWN(c50dfcc90626)', 'UNKNOWN(19f0c1368989)', 'UNKNOWN(f39d779e7e1c)', 'fig1_system_architecture_gcl.png', 'fig2_default_multimetric.png', 'fig3_cross_scenario_performance.png', 'fig4_training_convergence.png', 'fig5_ablation_and_sensitivity.png']
+  KR v5 (7 imgs): ['fig1_system_architecture_gcl.png', 'fig2_default_multimetric.png', 'fig3_cross_scenario_performance.png', 'fig4_training_convergence.png', 'fig5_ablation_and_sensitivity.png', 'fig6_s4_minlp_oracle.png', 'fig7_s6_robustness.png']
+
+=== FIRST-USE ACRONYM CHECK (EN v5 main body, after Abstract/Keywords) ===
+  Potentially unexpanded acronyms: ['CNN', 'MTU', 'PDV', 'ISN', 'WSN']
+
+=== EN vs KR KEY NUMBER SYNC CHECK ===
+  49/50        | EN=True  | KR=True 
+  42/50        | EN=True  | KR=True 
+  47/50        | EN=True  | KR=True 
+  136,966      | EN=True  | KR=True 
+  0.15         | EN=True  | KR=True 
+  0.00195      | EN=True  | KR=True 
+  1.62–2.24    | EN=True  | KR=True 
+  81.9–90.7    | EN=True  | KR=True 
+  22.2–44.0    | EN=True  | KR=True 
+  240          | EN=True  | KR=True 
+  1.86         | EN=True  | KR=True 
+  K ≥ 50 ms    | EN=True  | KR=True 
+  6.16         | EN=True  | KR=True 
+  3.48         | EN=True  | KR=True 
+
+=== MANDATORY LAB REFS CHECK (44, 48, 49, 52) ===
+  Song   | EN=True | KR=True
+  Iv     | EN=True | KR=True
+  Sam    | EN=True | KR=True
+  Riel   | EN=True | KR=True

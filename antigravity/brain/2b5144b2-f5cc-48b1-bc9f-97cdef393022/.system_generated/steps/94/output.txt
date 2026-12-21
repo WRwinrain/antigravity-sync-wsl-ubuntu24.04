@@ -1,0 +1,56 @@
+Duration: 9s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-ij8cbk6s because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+=== 1. COMPARE 19-dim (Full) vs 10-dim (w/o Global Context) ACROSS ALL METRICS ===
+
+--- default ---
+  reward                  : 19-dim= -3.9353±0.2828 | 10-dim= -3.5828±0.2827
+  miss_rate_type2         : 19-dim= 12.0979±1.1187 | 10-dim= 11.9646±0.7686
+  t2_mean_lat_ms          : 19-dim= 11.2176±0.1009 | 10-dim= 11.2318±0.0749
+  t2_p99_lat_ms           : 19-dim= 17.7475±0.1891 | 10-dim= 17.7374±0.1234
+  t2_ipdv_ms              : 19-dim=  2.1245±0.0500 | 10-dim=  2.0989±0.0566
+  mean_edge_queue_ms      : 19-dim=  0.1009±0.0146 | 10-dim=  0.1003±0.0118
+  total_energy_j          : 19-dim=  0.0818±0.0094 | 10-dim=  0.0820±0.0066
+  eee_power_saving_pct    : 19-dim= 84.5016±6.2938 | 10-dim= 88.5945±0.2107
+  tsn_compliance_rate     : 19-dim= 98.6509±0.1079 | 10-dim= 98.6829±0.1341
+  mean_inference_time_ms  : 19-dim=  1.9747±0.1430 | 10-dim=  1.8136±0.0910
+
+--- congested_edge ---
+  reward                  : 19-dim=-18.9349±2.3988 | 10-dim=-19.1964±2.0558
+  miss_rate_type2         : 19-dim= 47.9792±4.6291 | 10-dim= 47.7750±4.3993
+  t2_mean_lat_ms          : 19-dim= 14.8845±0.5384 | 10-dim= 14.8438±0.4620
+  t2_p99_lat_ms           : 19-dim= 23.4806±1.5248 | 10-dim= 23.1972±0.7597
+  t2_ipdv_ms              : 19-dim=  2.3533±0.0697 | 10-dim=  2.4080±0.0442
+  mean_edge_queue_ms      : 19-dim=  2.0334±0.4664 | 10-dim=  1.9364±0.4387
+  total_energy_j          : 19-dim=  0.1028±0.0037 | 10-dim=  0.1121±0.0100
+  eee_power_saving_pct    : 19-dim= 79.3758±5.6081 | 10-dim= 70.8303±12.3652
+  tsn_compliance_rate     : 19-dim= 98.8241±0.1167 | 10-dim= 98.8145±0.0869
+  mean_inference_time_ms  : 19-dim=  1.8171±0.0364 | 10-dim=  1.7747±0.2237
+
+=== 2. CHECK INTERNAL CONSISTENCY: merged_full_report vs p1_supplementary ===
+  default Full R : merged= {'mean': -3.935298, 'std': 0.282812} vs p1= {'mean': -3.9353, 'std': 0.28281}
+  default Full T2M: merged= {'mean': 12.097917, 'std': 1.118752} vs p1= {'mean': 12.09792, 'std': 1.11875}
+  default Full Inf: merged= {'mean': 1.964398, 'std': 0.18229} vs p1= {'mean': 1.97473, 'std': 0.14304}
+
+=== 3. CHECK SHARD RUNTIMES (to estimate full re-run cost) ===
+  ppo_ext_congested_edge.json   : 1499.8 s
+  ppo_ext_default.json          : 1502.2 s
+  seed_100.json                 : 1030.7 s
+  seed_123.json                 : 1027.1 s
+  seed_2024.json                : 1029.8 s
+  seed_42.json                  : 1063.8 s
+  seed_7.json                   : 1016.7 s
+
+=== 4. CHECK WHY 0.245 / 0.811 HAPPENED (seed order in merged_per_seed.csv vs SEEDS) ===
+  CSV seed order: [42, 100, 2024, 7, 123]
+  SEEDS order   : [42, 100, 2024, 7, 123]
+  GCL-D3QN (w/o Shielded Mask)  : unpaired p(df=8)=0.4765
+  GCL-D3QN (w/o Global Context) : unpaired p(df=8)=0.8578
+
+=== 5. CHECK PARAMETER COUNT 19-dim vs 10-dim ===
+  19-dim params: 139,147 | 10-dim params: 136,843 | diff: 2,304 (1.66%)
+  CUDA available: True | CPU count: 40
+  GPU: NVIDIA GeForce RTX 3060

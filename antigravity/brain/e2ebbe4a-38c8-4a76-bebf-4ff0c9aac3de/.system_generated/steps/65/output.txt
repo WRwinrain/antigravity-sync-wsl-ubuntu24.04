@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v4.docx ===
+  word/media/image1.png     -> NO MATCH IN out_v4! (c5add424)
+  word/media/image10.png    -> paper_figures/out_v4/fig6_s4_minlp_oracle.png
+  word/media/image11.png    -> paper_figures/out_v4/fig7_s6_robustness.png
+  word/media/image2.png     -> NO MATCH IN out_v4! (58aa65c4)
+  word/media/image3.png     -> NO MATCH IN out_v4! (c80d2d5d)
+  word/media/image4.png     -> NO MATCH IN out_v4! (08da80a9)
+  word/media/image5.png     -> paper_figures/out_v4/fig1_system_architecture_gcl.png
+  word/media/image6.png     -> paper_figures/out_v4/fig2_default_multimetric.png
+  word/media/image7.png     -> paper_figures/out_v4/fig3_cross_scenario_performance.png
+  word/media/image8.png     -> paper_figures/out_v4/fig4_training_convergence.png
+  word/media/image9.png     -> paper_figures/out_v4/fig5_ablation_and_sensitivity.png
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx ===
+  word/media/image1.png     -> paper_figures/out_v4/fig1_system_architecture_gcl.png
+  word/media/image2.png     -> paper_figures/out_v4/fig2_default_multimetric.png
+  word/media/image3.png     -> paper_figures/out_v4/fig3_cross_scenario_performance.png
+  word/media/image4.png     -> paper_figures/out_v4/fig4_training_convergence.png
+  word/media/image5.png     -> paper_figures/out_v4/fig5_ablation_and_sensitivity.png
+  word/media/image6.png     -> paper_figures/out_v4/fig6_s4_minlp_oracle.png
+  word/media/image7.png     -> paper_figures/out_v4/fig7_s6_robustness.png

@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/data_collector/README.md starting at line 29 (+5/-2 lines).

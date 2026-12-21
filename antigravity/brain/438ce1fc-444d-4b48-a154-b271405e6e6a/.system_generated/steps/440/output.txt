@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py
+depth_algo/metric3d/mono/configs/__init__.py
+depth_algo/metric3d/mono/configs/_base_/datasets/_data_base_.py
+depth_algo/metric3d/mono/configs/_base_/default_runtime.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_large.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_tiny.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_giant2_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_large_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_small_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py
+depth_algo/metric3d/mono/model/__init__.py
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py
+depth_algo/metric3d/mono/model/backbones/__init__.py
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py
+depth_algo/metric3d/mono/model/decode_heads/__init__.py
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py
+depth_algo/metric3d/mono/model/model_pipelines/__init__.py
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py
+depth_algo/metric3d/mono/model/monodepth_model.py
+depth_algo/metric3d/mono/utils/__init__.py
+depth_algo/metric3d/mono/utils/comm.py

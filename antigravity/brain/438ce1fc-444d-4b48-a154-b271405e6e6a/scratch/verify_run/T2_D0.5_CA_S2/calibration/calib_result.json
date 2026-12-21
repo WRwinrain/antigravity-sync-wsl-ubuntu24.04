@@ -1,0 +1,269 @@
+{
+    "status": "success",
+    "rms": 0.4548,
+    "image_size": {
+        "width": 2448,
+        "height": 2048
+    },
+    "camera_intrinsics": {
+        "fx": 3600.44,
+        "fy": 3623.58,
+        "cx": 1204.5,
+        "cy": 993.54,
+        "image_size": {
+            "width": 2448,
+            "height": 2048
+        },
+        "K_matrix": [
+            [
+                3600.44,
+                0.0,
+                1204.5
+            ],
+            [
+                0.0,
+                3623.58,
+                993.54
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ]
+    },
+    "distortion": [
+        -0.050285,
+        0.291417,
+        -0.002155,
+        0.000228,
+        0.0
+    ],
+    "distortion_model": "auto_fix_k3",
+    "distortion_model_mode": "auto",
+    "coverage_score": 100.0,
+    "coverage_grid": [
+        [
+            259,
+            371,
+            283,
+            316,
+            254
+        ],
+        [
+            163,
+            245,
+            244,
+            316,
+            222
+        ],
+        [
+            167,
+            337,
+            757,
+            377,
+            206
+        ],
+        [
+            169,
+            178,
+            207,
+            227,
+            191
+        ],
+        [
+            286,
+            263,
+            237,
+            294,
+            247
+        ]
+    ],
+    "pose_distribution": {
+        "front": 14,
+        "yaw_tilt": 18,
+        "pitch_tilt": 27,
+        "roll_dist": 12
+    },
+    "sanity_check": {
+        "aspect_ratio": {
+            "diff_pct": 0.643,
+            "status": "PASS",
+            "desc": "fx vs fy 종횡비 일치도 (1% 이내 권장)"
+        },
+        "principal_point_shift": {
+            "cx_diff_px": 19.5,
+            "cx_diff_pct": 0.8,
+            "cy_diff_px": 30.46,
+            "cy_diff_pct": 1.49,
+            "status": "PASS",
+            "desc": "센서 물리적 중심 대비 주점 편차 (3% 이내 권장)"
+        },
+        "distortion_k3": {
+            "k3_value": 0.0,
+            "status": "PASS",
+            "k3_fixed": true,
+            "model": "auto_fix_k3",
+            "requested_mode": "auto",
+            "unfixed_k3_value": 0.826574,
+            "rms_delta_px": 0.00076,
+            "desc": "고차 왜곡 과적합 방지를 위해 k3=0(CALIB_FIX_K3) 자동 적용 (비고정 시 k3=0.826574, ΔRMS=+0.0008px)"
+        }
+    },
+    "files": [
+        {
+            "filename": "001. Image_20260828203217588.bmp",
+            "display_name": "001. Image_20260828203217588.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.3983,
+            "is_outlier": false,
+            "board_count": 5
+        },
+        {
+            "filename": "002. Image_20260828203358022.bmp",
+            "display_name": "002. Image_20260828203358022.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.3982,
+            "is_outlier": false,
+            "board_count": 3
+        },
+        {
+            "filename": "003. Image_20260828203553526.bmp",
+            "display_name": "003. Image_20260828203553526.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.8267,
+            "is_outlier": false,
+            "board_count": 3
+        },
+        {
+            "filename": "004. Image_20260828203951920.bmp",
+            "display_name": "004. Image_20260828203951920.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.4198,
+            "is_outlier": false,
+            "board_count": 2
+        },
+        {
+            "filename": "005. Image_20260828204055624.bmp",
+            "display_name": "005. Image_20260828204055624.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.5083,
+            "is_outlier": false,
+            "board_count": 2
+        },
+        {
+            "filename": "006. Image_20260828204343129.bmp",
+            "display_name": "006. Image_20260828204343129.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.4114,
+            "is_outlier": false,
+            "board_count": 5
+        },
+        {
+            "filename": "007. Image_20260828204731301.bmp",
+            "display_name": "007. Image_20260828204731301.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.4609,
+            "is_outlier": false,
+            "board_count": 5
+        },
+        {
+            "filename": "008. Image_20260828205835017.bmp",
+            "display_name": "008. Image_20260828205835017.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.3166,
+            "is_outlier": false,
+            "board_count": 9
+        },
+        {
+            "filename": "009. Image_20260828205932326.bmp",
+            "display_name": "009. Image_20260828205932326.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.5004,
+            "is_outlier": false,
+            "board_count": 6
+        },
+        {
+            "filename": "010. Image_20260828210006650.bmp",
+            "display_name": "010. Image_20260828210006650.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.5062,
+            "is_outlier": false,
+            "board_count": 6
+        },
+        {
+            "filename": "011. Image_20260828210128038.bmp",
+            "display_name": "011. Image_20260828210128038.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.4293,
+            "is_outlier": false,
+            "board_count": 4
+        },
+        {
+            "filename": "012. Image_20260828210202625.bmp",
+            "display_name": "012. Image_20260828210202625.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.3634,
+            "is_outlier": false,
+            "board_count": 4
+        },
+        {
+            "filename": "013. Image_20260828210436411.bmp",
+            "display_name": "013. Image_20260828210436411.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.3215,
+            "is_outlier": false,
+            "board_count": 9
+        },
+        {
+            "filename": "014. Image_20260828210607346.bmp",
+            "display_name": "014. Image_20260828210607346.bmp",
+            "group_id": "default",
+            "group_name": "Group 1",
+            "pattern_spec": "12×8 (8mm)",
+            "valid": true,
+            "error_px": 0.4017,
+            "is_outlier": false,
+            "board_count": 8
+        }
+    ]
+}

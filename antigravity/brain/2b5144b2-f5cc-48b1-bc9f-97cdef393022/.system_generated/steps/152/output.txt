@@ -1,0 +1,11 @@
+Duration: 30m37s
+Command exited with code 0.
+
+Command output:
+[Wave2:PPO-Ext congested_edge] start | ep=1000 | 10-dim
+  [PPO-Ext congested_edge | Seed   42 | 384.1s] R=-46.42, T2M=80.76%, T3=35.32ms
+  [PPO-Ext congested_edge | Seed  100 | 359.0s] R=-35.82, T2M=62.74%, T3=32.60ms
+  [PPO-Ext congested_edge | Seed 2024 | 353.3s] R=-39.57, T2M=69.65%, T3=33.32ms
+  [PPO-Ext congested_edge | Seed    7 | 358.9s] R=-36.58, T2M=61.52%, T3=31.95ms
+  [PPO-Ext congested_edge | Seed  123 | 336.2s] R=-97.40, T2M=99.43%, T3=54.46ms
+[Wave2:PPO-Ext congested_edge] DONE in 1791.4s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/ppo_ext_congested_edge.json

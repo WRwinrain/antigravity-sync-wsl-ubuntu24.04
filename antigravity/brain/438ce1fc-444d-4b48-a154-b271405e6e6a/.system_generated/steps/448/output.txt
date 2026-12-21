@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/marigold/__init__.py
+depth_algo/marigold/marigold_depth_pipeline.py
+depth_algo/marigold/util/batchsize.py
+depth_algo/marigold/util/ensemble.py
+depth_algo/marigold/util/image_util.py

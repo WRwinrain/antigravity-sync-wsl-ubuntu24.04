@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+default         vs CNC-Only (No RL)  | R_diff= +1.95 p=0.000139 | T2M= -8.47 p=0.0000050 | Lat=-1.30 p=0.0000011 | P99=-0.85 p=0.000064 | EQ=-0.28 p=0.0000045 | E=+0.0096 p=0.0831
+default         vs GCL-PPO (SOTA PG) | R_diff= +7.66 p=0.000266 | T2M= -3.09 p=0.0083128 | Lat=-0.33 p=0.0061657 | P99=-0.60 p=0.020002 | EQ=-0.15 p=0.0462009 | E=+0.0100 p=0.1296
+default         vs Vanilla D3QN      | R_diff= +4.54 p=0.002951 | T2M= -8.07 p=0.0165593 | Lat=-1.02 p=0.0109243 | P99=+0.34 p=0.302784 | EQ=+0.03 p=0.0129962 | E=-0.0107 p=0.0312
+heavy_vision    vs CNC-Only (No RL)  | R_diff= +6.62 p=0.000033 | T2M=-15.01 p=0.0000082 | Lat=-1.51 p=0.0000056 | P99=-1.21 p=0.000900 | EQ=-0.86 p=0.0000385 | E=+0.0129 p=0.0132
+heavy_vision    vs GCL-PPO (SOTA PG) | R_diff=+23.44 p=0.013388 | T2M=-26.11 p=0.0049710 | Lat=-3.06 p=0.0295503 | P99=-6.94 p=0.046744 | EQ=-2.47 p=0.0319955 | E=+0.0043 p=0.7178
+heavy_vision    vs Vanilla D3QN      | R_diff= +7.92 p=0.000864 | T2M=-10.79 p=0.0056651 | Lat=-0.95 p=0.0053234 | P99=-1.17 p=0.036690 | EQ=+0.07 p=0.2519606 | E=-0.0125 p=0.0786
+strict_deadline vs CNC-Only (No RL)  | R_diff= +0.76 p=0.002672 | T2M= -6.03 p=0.0000270 | Lat=-0.68 p=0.0000155 | P99=-0.17 p=0.297656 | EQ=-0.00 p=0.5220560 | E=+0.0072 p=0.0074
+strict_deadline vs GCL-PPO (SOTA PG) | R_diff= +6.81 p=0.031284 | T2M= -7.71 p=0.3082542 | Lat=-0.55 p=0.2974126 | P99=-0.68 p=0.325557 | EQ=-0.05 p=0.3734355 | E=+0.0134 p=0.0854
+strict_deadline vs Vanilla D3QN      | R_diff=+11.29 p=0.001779 | T2M=-31.26 p=0.0021893 | Lat=-2.40 p=0.0025207 | P99=-2.91 p=0.012693 | EQ=+0.00 p=0.6101611 | E=-0.0088 p=0.0140
+congested_edge  vs CNC-Only (No RL)  | R_diff= +4.16 p=0.010934 | T2M=-13.12 p=0.0016312 | Lat=-1.28 p=0.0032883 | P99=+0.24 p=0.729961 | EQ=-1.08 p=0.0046270 | E=+0.0074 p=0.0237
+congested_edge  vs GCL-PPO (SOTA PG) | R_diff=+38.30 p=0.018030 | T2M=-30.58 p=0.0413430 | Lat=-6.46 p=0.0704405 | P99=-7.55 p=0.041464 | EQ=-4.92 p=0.1435870 | E=-0.0061 p=0.7765
+congested_edge  vs Vanilla D3QN      | R_diff= +6.20 p=0.009185 | T2M= -9.24 p=0.0252908 | Lat=-1.03 p=0.0272654 | P99=-0.21 p=0.799569 | EQ=+0.92 p=0.0098311 | E=-0.0116 p=0.0142
+large_scale     vs CNC-Only (No RL)  | R_diff= +2.09 p=0.005238 | T2M= -7.90 p=0.0013371 | Lat=-0.98 p=0.0002393 | P99=-0.60 p=0.000269 | EQ=-0.25 p=0.0001453 | E=+0.0003 p=0.9649
+large_scale     vs GCL-PPO (SOTA PG) | R_diff=+16.61 p=0.007118 | T2M=-17.57 p=0.0586265 | Lat=-1.62 p=0.0525487 | P99=-3.33 p=0.007613 | EQ=-1.07 p=0.0678932 | E=+0.0169 p=0.3395
+large_scale     vs Vanilla D3QN      | R_diff= +7.46 p=0.005729 | T2M=-17.64 p=0.0060761 | Lat=-1.65 p=0.0060154 | P99=-1.83 p=0.019610 | EQ=+0.06 p=0.0633074 | E=-0.0277 p=0.0281
+--- sensors-template.docx tables ---
+  tpl tbl 0: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2410', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind=None jc=None
+  tpl tbl 1: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '7857', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None
+  tpl tbl 2: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '0', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'auto'} Ind=None jc={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val': 'center'}
+  tpl tbl 3: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10465', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind=None jc={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val': 'center'}
+  tpl tbl 4: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '7859', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None
+  tpl tbl 5: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10467', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind=None jc={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val': 'center'}
+  tpl tbl 6: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '7857', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None
+  tpl tbl 7: W={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '7857', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} Ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None

@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v3.docx ===
+  Total refs: 54
+  First ref: Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge comput
+  Last ref : 3GPP TS 22.104; Service Requirements for Cyber-Physical Control Applic
+  Eq mentions: ['Equation (1)', 'Equation (2)', 'Equation (3)', 'Equations (4)–(5)', 'Equation (5)', 'Equation (6)', 'Equation (7)', 'Equation (8)', 'Equation (9)', 'Equations (10)–(13)', 'Equations (3)–(5)', 'Equation (14)', 'Equation (15)', 'Equation (5)', 'Equation (15)', 'Equation (16)', 'Eq. (16)', 'Equation (5)', 'Equation (3)', 'Equation (15)']
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx ===
+  Total refs: 54
+  First ref: 1. Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge com
+  Last ref : 54. 3GPP TS 22.104; Service Requirements for Cyber-Physical Control Ap
+  Eq mentions: ['식 (1)', '식 (2)', '식 (3)', '식 (4)–(5)', '식 (5)', '식 (6)', '식 (7)', '식 (8)', '식 (9)', '식 (10)–(13)', '식 (3)–(5)', '식 (14)', '식 (15)', '식 (5)', '식 (15)', '식 (16)', '식 (16)', '식 (5)', '식 (3)', '식 (15)']
+
+[VERIFIED] EN v3 and KR v3 have 100% IDENTICAL 54-entry reference ordering!
+-rw-rw-rw- 1 winrain winrain 3.7M 12월 17 11:10 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw- 1 winrain winrain 3.8M 12월 21 10:54 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw- 1 winrain winrain 3.7M 12월 17 11:10 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw- 1 winrain winrain 3.7M 12월 21 10:58 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw- 1 winrain winrain  61K 12월 21 10:50 /home/winrain/projects/mynetsim/paper_figures/out/fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 509K 12월 21 10:50 /home/winrain/projects/mynetsim/paper_figures/out/fig5_ablation_and_sensitivity.png

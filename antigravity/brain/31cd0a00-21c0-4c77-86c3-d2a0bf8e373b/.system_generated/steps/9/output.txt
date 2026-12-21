@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_figures:
+합계 100
+drwxr-xr-x  4 winrain winrain  4096 12월 14 17:31 .
+drwxr-xr-x 16 winrain winrain  4096 12월 21 10:34 ..
+-rw-r--r--  1 winrain winrain  2270 12월 14 17:31 README.md
+-rw-r--r--  1 winrain winrain    85 12월 14 17:31 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 15 11:46 __pycache__
+-rw-r--r--  1 winrain winrain 21345 12월 15 10:59 fig_architecture.py
+-rw-r--r--  1 winrain winrain 38987 12월 15 11:46 fig_results.py
+-rw-r--r--  1 winrain winrain  4491 12월 14 17:35 fig_style.py
+-rw-r--r--  1 winrain winrain  2913 12월 15 11:46 generate_all_figures.py
+drwxrwxrwx  2 winrain winrain  4096 12월 14 17:32 out
+
+/home/winrain/projects/mynetsim/paper_scripts:
+합계 284
+drwxr-xr-x  3 winrain winrain   4096 12월 15 13:42 .
+drwxr-xr-x 16 winrain winrain   4096 12월 21 10:34 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 17 11:10 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  10935 12월 15 13:43 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  19407 12월 17 11:07 references_registry.py

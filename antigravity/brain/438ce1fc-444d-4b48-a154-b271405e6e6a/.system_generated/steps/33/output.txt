@@ -1,0 +1,54 @@
+Command exited with code 0.
+
+Command output:
+=== T2_D0.3_CA_S2 ===
+  config: 5x5, sq=8.0mm
+  cache pat: 5x5, entries=8
+  rms=5.1854, fx=7249.32, fy=7195.2, cx=1180.62, cy=1141.53
+  dist=[5.581167, -224.111173, -0.247523, 0.077159, 3414.462728]
+  files(8): boards=[0, 3, 0, 2, 2, 3, 4, 3] (sum=17), errs=[None, 2.3202, None, 1.5831, 5.6987, 4.9784, 1.6486, 7.2239]
+=== T2_D0.5_CA_S2 ===
+  config: 12x8, sq=8.0mm
+  cache pat: 12x8, entries=14
+  rms=0.474, fx=3593.34, fy=3618.25, cx=1198.58, cy=987.22
+  dist=[-0.007866, -0.098727, -0.002559, -2.9e-05, 1.247597]
+  files(14): boards=[5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] (sum=59), errs=[0.384, 0.3965, 0.8268, 0.4088, 0.4969, 0.4076, 0.4603, 0.3128, 0.4997, 0.5268, 0.435, 0.361, 0.3234, 0.4429]
+=== T2_D0.7_CA_S2 ===
+  config: 12x8, sq=8.0mm
+  cache pat: 12x8, entries=7
+  rms=0.3085, fx=3574.61, fy=3597.05, cx=1162.12, cy=979.0
+  dist=[-0.083372, 0.530555, -0.003446, -0.003569, -0.693838]
+  files(7): boards=[9, 6, 7, 4, 4, 9, 8] (sum=47), errs=[0.2365, 0.4113, 0.3302, 0.2264, 0.2502, 0.2869, 0.2681]
+=== T2_D1.0_CA_S2 ===
+  config: 12x8, sq=12.0mm
+  cache pat: 12x8, entries=7
+  rms=0.2273, fx=3607.29, fy=3584.22, cx=1230.57, cy=1000.74
+  dist=[-0.046096, 0.291468, -0.001865, 0.001692, 0.106098]
+  files(7): boards=[9, 6, 7, 5, 4, 9, 9] (sum=49), errs=[0.2018, 0.2738, 0.2294, 0.1984, 0.2296, 0.2127, 0.219]
+=== T2_D1.5_CA_S2 ===
+  config: 13x8, sq=20.0mm
+  cache pat: 13x8, entries=7
+  rms=0.1536, fx=3535.1, fy=3556.19, cx=1200.13, cy=1010.45
+  dist=[-0.043154, 0.264016, -0.001931, -0.000433, 0.074953]
+  files(7): boards=[9, 9, 9, 9, 9, 9, 9] (sum=63), errs=[0.145, 0.146, 0.1551, 0.1528, 0.1613, 0.1365, 0.1439]
+=== T2_D2.0_CA_S2 ===
+  config: 13x8, sq=20.0mm
+  cache pat: 13x8, entries=7
+  rms=0.1536, fx=3535.1, fy=3556.19, cx=1200.13, cy=1010.45
+  dist=[-0.043154, 0.264016, -0.001931, -0.000433, 0.074953]
+  files(7): boards=[9, 9, 9, 9, 9, 9, 9] (sum=63), errs=[0.145, 0.146, 0.1551, 0.1528, 0.1613, 0.1365, 0.1439]
+=== T2_D2.5_CA_S2 ===
+  config: 13x8, sq=20.0mm
+  cache pat: 13x8, entries=7
+  rms=0.1536, fx=3535.1, fy=3556.19, cx=1200.13, cy=1010.45
+  dist=[-0.043154, 0.264016, -0.001931, -0.000433, 0.074953]
+  files(7): boards=[9, 9, 9, 9, 9, 9, 9] (sum=63), errs=[0.145, 0.146, 0.1551, 0.1528, 0.1613, 0.1365, 0.1439]
+=== T2_D3.0_CA_S2 ===
+  config: 13x8, sq=20.0mm
+  cache pat: 13x8, entries=7
+  rms=0.1536, fx=3535.1, fy=3556.19, cx=1200.13, cy=1010.45
+  dist=[-0.043154, 0.264016, -0.001931, -0.000433, 0.074953]
+  files(7): boards=[9, 9, 9, 9, 9, 9, 9] (sum=63), errs=[0.145, 0.146, 0.1551, 0.1528, 0.1613, 0.1365, 0.1439]
+Rendered 8 images for T2_D0.3_CA_S2 -> /home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/scratch/calib_vis/T2_D0.3_CA_S2
+Rendered 14 images for T2_D0.5_CA_S2 -> /home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/scratch/calib_vis/T2_D0.5_CA_S2
+Rendered 2 images for T2_D0.7_CA_S2 -> /home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/scratch/calib_vis/T2_D0.7_CA_S2

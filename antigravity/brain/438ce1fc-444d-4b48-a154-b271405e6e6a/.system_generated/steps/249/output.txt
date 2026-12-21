@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+grep: dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc: 바이너리 파일 일치함
+grep: dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc: 바이너리 파일 일치함
+dataset_manager/routers/scenarios.py:116:            sc_chk = r_data.get("sanity_check") or {}
+dataset_manager/routers/scenarios.py:120:                (sc_chk.get("distortion_k3") or {}).get("status"),
+grep: dataset_manager/services/__pycache__/calibration_service.cpython-312.pyc: 바이너리 파일 일치함
+grep: dataset_manager/services/__pycache__/calibration_service.cpython-310.pyc: 바이너리 파일 일치함
+dataset_manager/services/calibration_service.py:1062:      else ("WARN" if abs(k3_val) <= 1.5 else "OVERFITTED")
+dataset_manager/services/calibration_service.py:1065:  sanity_check_report = {
+dataset_manager/services/calibration_service.py:1079:      "distortion_k3": {
+dataset_manager/services/calibration_service.py:1102:      "sanity_check": sanity_check_report,
+dataset_manager/static/js/calibration.js:482:    const sc = info.sanity_check;
+dataset_manager/static/js/calibration.js:498:        const k3Val = sc.distortion_k3.k3_value;
+dataset_manager/static/js/calibration.js:499:        const k3Status = sc.distortion_k3.status;

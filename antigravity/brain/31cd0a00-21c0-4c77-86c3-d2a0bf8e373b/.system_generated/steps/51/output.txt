@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+합계 1312
+drwxrwxrwx 3 winrain winrain   4096 12월 15 11:44 .
+drwxrwxrwx 9 winrain winrain   4096 12월 14 16:46 ..
+-rw-rw-rw- 1 winrain winrain 543787 12월 14 17:17 merged_full_report.json
+-rw-rw-rw- 1 winrain winrain  45474 12월 14 17:17 merged_per_seed.csv
+drwxrwxrwx 2 winrain winrain   4096 12월 15 13:46 p1_shards
+-rw-rw-rw- 1 winrain winrain 110736 12월 15 13:48 p1_supplementary_report.json
+-rw-rw-rw- 1 winrain winrain   9568 12월 14 17:10 per_seed_congested_edge.csv
+-rw-rw-rw- 1 winrain winrain   9269 12월 14 17:16 per_seed_default.csv
+-rw-rw-rw- 1 winrain winrain   9489 12월 14 17:15 per_seed_heavy_vision.csv
+-rw-rw-rw- 1 winrain winrain   9440 12월 14 17:14 per_seed_large_scale.csv
+-rw-rw-rw- 1 winrain winrain   9420 12월 14 17:09 per_seed_strict_deadline.csv
+-rw-rw-rw- 1 winrain winrain 102902 12월 14 17:10 report_congested_edge.json
+-rw-rw-rw- 1 winrain winrain 133501 12월 14 17:16 report_default.json
+-rw-rw-rw- 1 winrain winrain 102914 12월 14 17:15 report_heavy_vision.json
+-rw-rw-rw- 1 winrain winrain 102676 12월 14 17:14 report_large_scale.json
+-rw-rw-rw- 1 winrain winrain   2632 12월 14 16:53 report_milp.json
+-rw-rw-rw- 1 winrain winrain 101995 12월 14 17:09 report_strict_deadline.json
+37:        default=DEFAULT_DATA_JSON.parent / "p1_supplementary_report.json",
+38:        help="Optional path to p1_supplementary_report.json",
+53:        report["p1_supplementary"] = json.loads(args.p1_data.read_text(encoding="utf-8"))

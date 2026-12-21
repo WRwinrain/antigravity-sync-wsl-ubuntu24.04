@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+report_congested_edge.json  : elapsed_sec=1453.02
+report_default.json         : elapsed_sec=1844.88
+report_heavy_vision.json    : elapsed_sec=1733.07
+report_large_scale.json     : elapsed_sec=1696.07
+report_milp.json            : elapsed_sec=462.23
+report_strict_deadline.json : elapsed_sec=1425.99

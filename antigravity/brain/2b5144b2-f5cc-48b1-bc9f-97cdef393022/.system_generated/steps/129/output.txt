@@ -1,0 +1,6 @@
+Duration: 7m14s
+Command exited with code 0.
+
+Command output:
+[Wave1:MINLP] start | M=10, 32 GHz, 10-dim | ep=250
+[Wave1:MINLP] DONE in 420.0s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/milp.json

@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 7
+    print(f"num_seeds={B[\"num_seeds\"]}, total_runs={B[\"total_runs\"]}")
+                          ^
+SyntaxError: unexpected character after line continuation character

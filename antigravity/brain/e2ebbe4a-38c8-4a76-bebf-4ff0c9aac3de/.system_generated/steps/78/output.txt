@@ -1,0 +1,200 @@
+Command exited with code 0.
+
+Command output:
+diff --git a/agents/cnc_coordinator.py b/agents/cnc_coordinator.py
+index 69e00e0..654cd5c 100644
+--- a/agents/cnc_coordinator.py
++++ b/agents/cnc_coordinator.py
+@@ -143,7 +143,7 @@ class CNCSafetyCoordinator:
+         eff_start = np.where(missed_m, slot_cursor_ms, np.maximum(slot_cursor_ms, open_arr_m))
+         overflow_ms = np.maximum(0.0, (eff_start + pkt_tx_m) - self._slot_close_1d)
+         intra_wait = np.maximum(0.0, slot_cursor_ms - open_arr_m)
+-        tot_wait = base_wait_m + intra_wait + overflow_ms * 1.5
++        tot_wait = base_wait_m + intra_wait + overflow_ms * float(self.cfg.overflow_penalty_factor)
+         is_compliant = (~missed_m) & (overflow_ms <= 1e-4)
+         is_collided = (slot_counts > 0)[None, :]
+ 
+diff --git a/agents/d3qn_agent.py b/agents/d3qn_agent.py
+index 961dc40..46a813b 100644
+--- a/agents/d3qn_agent.py
++++ b/agents/d3qn_agent.py
+@@ -43,7 +43,7 @@ class D3QNAgent:
+         variant_name: str = "GCL-D3QN",
+         lambda_q: Optional[float] = None,
+         coop_reward_alpha: float = 0.40,
+-        use_global_context: bool = True,
++        use_global_context: Optional[bool] = None,
+         use_shield_mask: bool = True,
+     ):
+         self.cfg = config
+@@ -51,7 +51,9 @@ class D3QNAgent:
+         self.use_double = use_double
+         self.use_dueling = use_dueling
+         self.use_gcl_coord = use_gcl_coord
+-        self.use_global_context = use_global_context
++        self.use_global_context = (
++            bool(config.use_global_context) if use_global_context is None else bool(use_global_context)
++        )
+         self.use_shield_mask = use_shield_mask
+         self.variant_name = variant_name
+         self.lambda_q = float(config.q_guidance_weight if lambda_q is None else lambda_q)
+@@ -71,14 +73,14 @@ class D3QNAgent:
+             state_dim_per_device=9,
+             dueling=use_dueling,
+             num_actions=self.num_actions,
+-            use_global_context=use_global_context,
++            use_global_context=self.use_global_context,
+         ).to(self.device)
+         self.target_net = DuelingQNetwork(
+             self.M,
+             state_dim_per_device=9,
+             dueling=use_dueling,
+             num_actions=self.num_actions,
+-            use_global_context=use_global_context,
++            use_global_context=self.use_global_context,
+         ).to(self.device)
+         self.target_net.load_state_dict(self.est_net.state_dict())
+         self.target_net.eval()
+@@ -89,7 +91,7 @@ class D3QNAgent:
+             state_dim_per_device=9,
+             dueling=use_dueling,
+             num_actions=self.num_actions,
+-            use_global_context=use_global_context,
++            use_global_context=self.use_global_context,
+         ).to("cpu")
+         self.cpu_infer_net.eval()
+         self._cpu_synced = False
+diff --git a/agents/networks.py b/agents/networks.py
+index 350b060..a40f89c 100644
+--- a/agents/networks.py
++++ b/agents/networks.py
+@@ -26,7 +26,7 @@ class DuelingQNetwork(nn.Module):
+         hidden_dim: int = 256,
+         dueling: bool = True,
+         num_actions: int = 70,
+-        use_global_context: bool = True,
++        use_global_context: bool = False,
+     ):
+         super().__init__()
+         self.num_devices = num_devices
+@@ -104,12 +104,14 @@ class ContextActorCriticNetwork(nn.Module):
+         state_dim_per_device: int = 9,
+         hidden_dim: int = 256,
+         num_actions: int = 10,
++        use_global_context: bool = False,
+     ):
+         super().__init__()
+         self.num_devices = num_devices
+         self.state_dim = state_dim_per_device
+         self.num_actions = num_actions
+-        input_dim = state_dim_per_device * 2 + 1
++        self.use_global_context = use_global_context
++        input_dim = (state_dim_per_device * 2 + 1) if use_global_context else (state_dim_per_device + 1)
+ 
+         denom = max(1, num_devices - 1)
+         dev_pos = (
+@@ -148,9 +150,12 @@ class ContextActorCriticNetwork(nn.Module):
+ 
+     def forward(self, state: torch.Tensor) -> Tuple[torch.Tensor, torch.Tensor]:
+         batch_size = state.size(0)
+-        global_ctx = state.mean(dim=1, keepdim=True).expand(-1, self.num_devices, -1)
+         dev_pos = self._dev_pos.expand(batch_size, -1, -1)
+-        x = torch.cat([state, global_ctx, dev_pos], dim=-1)
++        if self.use_global_context:
++            global_ctx = state.mean(dim=1, keepdim=True).expand(-1, self.num_devices, -1)
++            x = torch.cat([state, global_ctx, dev_pos], dim=-1)
++        else:
++            x = torch.cat([state, dev_pos], dim=-1)
+         logits = self.actor_head(self.actor_encoder(x))
+         values = self.critic_head(self.critic_encoder(x)).squeeze(-1)
+         return logits, values
+diff --git a/agents/ppo_agent.py b/agents/ppo_agent.py
+index 987eb56..0838d48 100644
+--- a/agents/ppo_agent.py
++++ b/agents/ppo_agent.py
+@@ -38,9 +38,13 @@ class GCLPPOAgent:
+         critic_lr: float = 5e-4,
+         anneal_lr: bool = False,
+         normalize_returns: bool = False,
++        use_global_context: Optional[bool] = None,
+     ):
+         self.cfg = config
+         self.M = config.num_devices
++        self.use_global_context = (
++            bool(config.use_global_context) if use_global_context is None else bool(use_global_context)
++        )
+         self.clip_eps = clip_eps
+         self.gae_lambda = gae_lambda
+         self.ppo_epochs = ppo_epochs
+@@ -64,7 +68,10 @@ class GCLPPOAgent:
+         self.rng = np.random.default_rng(config.seed + 999)
+ 
+         self.net = ContextActorCriticNetwork(
+-            self.M, state_dim_per_device=9, num_actions=self.num_actions
++            self.M,
++            state_dim_per_device=9,
++            num_actions=self.num_actions,
++            use_global_context=self.use_global_context,
+         ).to(self.device)
+         # 표준 CleanRL PPO 관례: 초기 정책 엔트로피를 균등 분포 근방으로 유지
+         with torch.no_grad():
+@@ -74,7 +81,10 @@ class GCLPPOAgent:
+                 last_actor.bias.zero_()
+ 
+         self.cpu_net = ContextActorCriticNetwork(
+-            self.M, state_dim_per_device=9, num_actions=self.num_actions
++            self.M,
++            state_dim_per_device=9,
++            num_actions=self.num_actions,
++            use_global_context=self.use_global_context,
+         ).to("cpu")
+         self.cpu_net.eval()
+         self._cpu_synced = False
+diff --git a/config.py b/config.py
+index 5dd230b..f9f0d09 100644
+--- a/config.py
++++ b/config.py
+@@ -148,6 +148,8 @@ class SystemConfig:
+     payload_obs_noise_pct: float = 0.0  # Look-Ahead 페이로드 예측 오차 (±%, 예: 0.10 = ±10%)
+     clock_sync_error_ms: float = 0.0    # IEEE 802.1AS 시각 동기화 오차 표준편차 (ms)
+     gcl_reconfig_interval: int = 1      # GCL 슬롯 테이블 재구성 주기 (사이클 단위, 1=10ms)
++    overflow_penalty_factor: float = 1.5  # MTU 분할 슬롯 오버플로우 대리 지연 계수 (기본 1.5)
++    use_global_context: bool = False    # 기본 10-dim 경량 인코더 (True 시 19-dim 전역 평균 결합 Ablation)
+ 
+     # 11. 결과 저장 루트 폴더
+     output_root: str = "results"
+diff --git a/envs/tsn_switch.py b/envs/tsn_switch.py
+index 7127108..2405efb 100644
+--- a/envs/tsn_switch.py
++++ b/envs/tsn_switch.py
+@@ -212,7 +212,7 @@ class TSNSwitchGCL:
+                 else:
+                     per_device_slot_compliant[d] = 0
+ 
+-                cycle_rollover_wait = slot_overflow_ms * 1.5
++                cycle_rollover_wait = slot_overflow_ms * float(self.cfg.overflow_penalty_factor)
+                 total_wait_ms = base_gate_wait + intra_slot_queue_wait + cycle_rollover_wait
+                 slot_cursor_ms = effective_tx_start + pkt_tx_ms
+ 
+diff --git a/utils/runner.py b/utils/runner.py
+index 4cafb27..4808e4e 100644
+--- a/utils/runner.py
++++ b/utils/runner.py
+@@ -432,6 +432,8 @@ def evaluate_all_methods(
+ 
+         mean_slots_all = np.mean(np.stack(slot_util_list, axis=0), axis=0)
+         mean_infer_ms = float(np.mean(inference_times_ms)) if inference_times_ms else 0.0
++        p99_infer_ms = float(np.percentile(inference_times_ms, 99)) if inference_times_ms else 0.0
++        max_infer_ms = float(np.max(inference_times_ms)) if inference_times_ms else 0.0
+ 
+         method_summary: Dict[str, Any] = {
+             "short_label": policy.short_label,
+@@ -440,6 +442,8 @@ def evaluate_all_methods(
+             "reward_std": float(np.std(ep_rewards, ddof=1)) if len(ep_rewards) > 1 else 0.0,
+             "overall_latency_ms": float(np.mean(accum["mean_latency_ms"])),
+             "mean_inference_time_ms": mean_infer_ms,
++            "p99_inference_time_ms": p99_infer_ms,
++            "max_inference_time_ms": max_infer_ms,
+             "shared_slot_util_pct": mean_slots_all,
+             # [S2] 전체 분포 기반 표준 네트워킹 지표
+             "true_overall_p99_ms": ov_p99_true,

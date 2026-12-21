@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-r13vxq97 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+venv libs ok: 1.2.0 3.11.2
+합계 88
+drwxr-xr-x 2 winrain winrain 4096 11월  2 14:18 .
+drwxr-xr-x 6 winrain winrain 4096 11월  2 14:17 ..
+-rw-r--r-- 1 winrain winrain 9033 11월  2 13:59 Activate.ps1
+-rw-r--r-- 1 winrain winrain 2064 11월  2 13:59 activate
+-rw-r--r-- 1 winrain winrain  935 11월  2 13:59 activate.csh
+-rw-r--r-- 1 winrain winrain 2210 11월  2 13:59 activate.fish
+-rwxr-xr-x 1 winrain winrain  196 11월  2 14:18 f2py
+-rwxr-xr-x 1 winrain winrain  197 11월  2 14:18 fonttools
+-rwxr-xr-x 1 winrain winrain  185 11월  2 14:18 isympy
+-rwxr-xr-x 1 winrain winrain  196 11월  2 14:18 numpy-config
+-rwxr-xr-x 1 winrain winrain  253 11월  2 14:03 pip
+-rwxr-xr-x 1 winrain winrain  253 11월  2 14:03 pip3
+-rwxr-xr-x 1 winrain winrain  253 11월  2 14:03 pip3.12
+-rwxr-xr-x 1 winrain winrain  201 11월  2 14:17 proton
+-rwxr-xr-x 1 winrain winrain  201 11월  2 14:17 proton-viewer
+-rwxr-xr-x 1 winrain winrain  194 11월  2 14:18 pyftmerge
+-rwxr-xr-x 1 winrain winrain  195 11월  2 14:18 pyftsubset
+lrwxrwxrwx 1 winrain winrain   15 11월  2 13:59 python -> /usr/bin/python
+lrwxrwxrwx 1 winrain winrain    6 11월  2 13:59 python3 -> python
+lrwxrwxrwx 1 winrain winrain    6 11월  2 13:59 python3.12 -> python
+-rwxr-xr-x 1 winrain winrain  221 11월  2 14:18 torchfrtrace
+-rwxr-xr-x 1 winrain winrain  200 11월  2 14:18 torchrun
+-rwxr-xr-x 1 winrain winrain  192 11월  2 14:18 ttx

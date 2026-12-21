@@ -1,0 +1,1 @@
+Applied 3 edits (3 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/compat/mdv_bridge.py (+137/-22 lines).

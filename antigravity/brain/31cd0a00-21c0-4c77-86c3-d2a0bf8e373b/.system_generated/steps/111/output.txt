@@ -1,0 +1,74 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v3.docx ===
+app.xml: {'Template': 'sensors-template.dot', 'TotalTime': '0', 'Pages': '7', 'Words': '2485', 'Characters': '14167', 'Application': 'Microsoft Office Word', 'DocSecurity': '0', 'Lines': '118', 'Paragraphs': '33', 'ScaleCrop': 'false', 'HeadingPairs': None, 'TitlesOfParts': None, 'Company': None, 'LinksUpToDate': 'false', 'CharactersWithSpaces': '16619', 'SharedDoc': 'false', 'HyperlinksChanged': 'false', 'AppVersion': '16.0000'}
+Total words: 10098, chars: 67760, paras: 166, tables: 29, images: 7, eq_display: 0, eq_all: 0
+
+--- Section Breakdown ---
+  FRONT_MATTER                                                                     | words=  294 | paras=  8 | tbl=1(1r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 1. Introduction                                                 | words=  567 | paras=  8 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 2. Related Work                                                 | words=    3 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 2.1. IEEE 802.1Qbv TSN Scheduling and Deterministic TSN-MEC Co- | words=  170 | paras=  3 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 2.2. MEC Partial Offloading, Industry 5.0 Edge Intelligence, an | words=  136 | paras=  3 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 2.3. Deep Reinforcement Learning, Action Factorization, and Saf | words=  411 | paras=  5 | tbl=1(10r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 3. System Model and Problem Formulation                         | words=    6 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look | words=  257 | paras=  5 | tbl=0(0r) | img=1(9.0cm) | eq=0
+  [MDPI22heading2] 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Marko | words=  238 | paras=  3 | tbl=1(4r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 3.3. TSN GCL Latency, Lindley MEC Queue, Parallel-Slack DVFS, a | words=  522 | paras=  4 | tbl=7(7r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model         | words=  153 | paras=  2 | tbl=2(2r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 3.5. Multi-Objective Optimization Problem Formulation           | words=  272 | paras=  3 | tbl=4(4r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 4. Proposed Method: Hierarchical 10-Action GCL-D3QN             | words=    6 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 4.1. Nine-Dimensional Augmented-State MDP and Hierarchical Acti | words=  204 | paras=  2 | tbl=1(1r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 4.2. Dueling Double DQN Architecture and Shielded Double-Q Bell | words=  250 | paras=  3 | tbl=1(1r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 4.3. Deterministic CNC Safety Shield, Soft-Packing Slot Mapper, | words=  507 | paras=  2 | tbl=2(3r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 5. Experimental Evaluation                                      | words=    3 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 5.1. Simulation Setup, Two-Level Statistical Protocol, and Base | words=  571 | paras=  5 | tbl=2(14r) | img=0(0.0cm) | eq=0
+  [MDPI22heading2] 5.2. Default Scenario Five-Seed Multi-Objective Comparison      | words=  438 | paras=  6 | tbl=1(8r) | img=1(8.7cm) | eq=0
+  [MDPI22heading2] 5.3. Cross-Scenario Generalization and Two-Level Statistical Si | words=  967 | paras=  8 | tbl=2(37r) | img=1(9.2cm) | eq=0
+  [MDPI22heading2] 5.4. Convergence, Five-Seed Unconfounded Ablation, Extended GCL | words=  817 | paras= 10 | tbl=1(16r) | img=2(15.4cm) | eq=0
+  [MDPI22heading2] 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and C | words=  357 | paras=  6 | tbl=1(7r) | img=1(6.1cm) | eq=0
+  [MDPI22heading2] 5.6. Five-Seed Zero-Shot Robustness Under Deployment Non-Ideali | words=  550 | paras=  6 | tbl=1(10r) | img=1(6.7cm) | eq=0
+  [MDPI21heading1] 6. Discussion                                                   | words=  342 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] 7. Conclusions                                                  | words=  233 | paras=  8 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] Abbreviations                                                   | words=  161 | paras=  2 | tbl=1(17r) | img=0(0.0cm) | eq=0
+  [MDPI21heading1] References                                                      | words= 1663 | paras= 56 | tbl=0(0r) | img=0(0.0cm) | eq=0
+
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx ===
+app.xml: {'Template': 'Normal.dotm', 'TotalTime': '0', 'Pages': '1', 'Words': '0', 'Characters': '0', 'Application': 'Microsoft Macintosh Word', 'DocSecurity': '0', 'Lines': '0', 'Paragraphs': '0', 'ScaleCrop': 'false', 'HeadingPairs': '\n    ', 'TitlesOfParts': '\n    ', 'Manager': None, 'Company': None, 'LinksUpToDate': 'false', 'CharactersWithSpaces': '0', 'SharedDoc': 'false', 'HyperlinkBase': None, 'HyperlinksChanged': 'false', 'AppVersion': '14.0000'}
+Total words: 9108, chars: 52191, paras: 186, tables: 12, images: 7, eq_display: 0, eq_all: 0
+
+--- Section Breakdown ---
+  FRONT_MATTER                                                                     | words=   51 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] Abstract                                                              | words=  398 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] 1. 서론 (Introduction)                                                  | words=  417 | paras=  8 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] 2. 관련 연구 (Related Work)                                               | words=    5 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 2.1. IEEE 802.1Qbv TSN 스케줄링 및 결정론적 TSN-MEC 공동 설계                      | words=  115 | paras=  3 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 2.2. MEC 부분 오프로딩, 인더스트리 5.0 엣지 지능 및 DVFS·EEE 최적화                      | words=  104 | paras=  3 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 2.3. TSN-IIoT에서의 심층 강화학습, 행동 분해 및 안전 제약 제어                            | words=  325 | paras=  5 | tbl=1(10r) | img=0(0.0cm) | eq=0
+  [Heading1] 3. 시스템 모델 및 다목적 최적화 문제 정의 (System Model & Problem Formulation)        | words=   13 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 3.1. 유선 결정론적 IIoT 토폴로지, GCL 구조 및 선행 추론 타임라인                           | words=  206 | paras=  5 | tbl=0(0r) | img=1(10.0cm) | eq=0
+  [Heading2] 3.2. 이종 센서 트래픽 물리 근거 및 2-상태 마르코프 버스트 모델                               | words=  207 | paras=  4 | tbl=1(4r) | img=0(0.0cm) | eq=0
+  [Heading2] 3.3. TSN GCL 지연, Lindley MEC 이월 큐, 병렬 슬랙 DVFS 및 RFC 3393 IPDV         | words=  464 | paras= 11 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 3.4. 센서 노드 DVFS 및 IEEE 802.3az EEE 에너지 모델                             | words=  150 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 3.5. 다목적 최적화 문제 정식화 (Problem Formulation)                             | words=  263 | paras=  7 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] 4. 제안 기법: 계층적 10-행동 분해 기반 GCL-D3QN (Proposed Method)                  | words=   10 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 4.1. 9차원 확장 상태 MDP 및 계층적 10-행동 공간 분해                                  | words=  180 | paras=  3 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 4.2. Dueling Double DQN 아키텍처 및 Shielded Double-Q Bellman 타깃           | words=  202 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 4.3. CNC 안전 쉴드, 소프트 패킹 슬롯 매퍼 및 파레토 보간 (Algorithm 1)                   | words=  489 | paras=  4 | tbl=1(2r) | img=0(0.0cm) | eq=0
+  [Heading1] 5. 실험 환경 및 다목적 성능 평가 (Experimental Evaluation)                        | words=    9 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading2] 5.1. 시뮬레이션 설정, 2단계 통계 프로토콜 및 비교 기법                                    | words=  506 | paras=  7 | tbl=2(14r) | img=0(0.0cm) | eq=0
+  [Heading2] 5.2. 기본 시나리오(default) 5-시드 다목적 성능 비교                                  | words=  365 | paras=  6 | tbl=1(8r) | img=1(9.9cm) | eq=0
+  [Heading2] 5.3. 5종 IIoT 시나리오 교차 비교 및 2단계 통계 검정                                   | words=  863 | paras=  8 | tbl=2(37r) | img=1(10.5cm) | eq=0
+  [Heading2] 5.4. 5-시드 수렴성, 비교란 Ablation, 확장 GCL-PPO 및 민감도 분석                      | words=  645 | paras= 10 | tbl=1(16r) | img=2(16.6cm) | eq=0
+  [Heading2] 5.5. 소규모 제약 비선형 MINLP Oracle 대조 및 계산 복잡도 평가                           | words=  299 | paras=  6 | tbl=1(7r) | img=1(6.9cm) | eq=0
+  [Heading2] 5.6. 실제 IIoT 배포 비이상성에 대한 5-시드 강건성 분석 (CRN Zero-Shot)                  | words=  470 | paras=  6 | tbl=1(10r) | img=1(6.7cm) | eq=0
+  [Heading1] 6. 토의 (Discussion)                                                    | words=  296 | paras=  4 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] 7. 결론 (Conclusions)                                                   | words=  113 | paras=  2 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] Back Matter                                                           | words=   55 | paras=  2 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [] Funding: This research received no external funding. [연구비 지원 과제 정보 최종 기입 예정]  | words=   14 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [] Institutional Review Board Statement: Not applicable.                         | words=    6 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [] Informed Consent Statement: Not applicable.                                   | words=   35 | paras=  2 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [] Conflicts of Interest: The authors declare no conflicts of interest.          | words=   10 | paras=  1 | tbl=0(0r) | img=0(0.0cm) | eq=0
+  [Heading1] Abbreviations                                                         | words=  159 | paras=  2 | tbl=1(18r) | img=0(0.0cm) | eq=0
+  [Heading1] References                                                            | words= 1664 | paras= 55 | tbl=0(0r) | img=0(0.0cm) | eq=0

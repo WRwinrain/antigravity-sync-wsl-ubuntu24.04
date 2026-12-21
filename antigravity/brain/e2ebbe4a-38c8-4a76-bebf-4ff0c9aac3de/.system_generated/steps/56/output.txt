@@ -1,0 +1,12 @@
+Duration: 33s
+Command exited with code 0.
+
+Command output:
+DuelingQNetwork(10-act, gc=False): 136,843 params
+DuelingQNetwork(10-act, gc=True): 139,147 params
+ContextActorCriticNetwork(10-act, 10-dim): 206,475 params
+default         : T1 raw cap share mean=0.75% max=1.55% | T1 f_edge share (via rho=48) mean=14.9% max=40.8%
+strict_deadline : T1 raw cap share mean=1.46% max=2.87% | T1 f_edge share (via rho=48) mean=30.4% max=59.9%
+congested_edge  : T1 raw cap share mean=0.99% max=2.04% | T1 f_edge share (via rho=48) mean=16.9% max=38.4%
+heavy_vision    : T1 raw cap share mean=0.48% max=1.03% | T1 f_edge share (via rho=48) mean=9.3% max=23.7%
+large_scale     : T1 raw cap share mean=0.81% max=1.60% | T1 f_edge share (via rho=48) mean=15.8% max=30.4%

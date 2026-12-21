@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/wc_mec_congested_edge.log <==
+  [WC-MEC congested_edge | s=   7 | 318.8s] GCL R=-20.81 T2M=44.49% | CNC1 R=-24.43 T2M=53.97% | CNC2 R=-22.54 T2M=49.08% | PPO R=-34.18 T3= 6.1ms
+  [WC-MEC congested_edge | s= 123 | 322.8s] GCL R=-21.53 T2M=45.77% | CNC1 R=-25.40 T2M=55.33% | CNC2 R=-23.52 T2M=50.91% | PPO R=-21.30 T3= 3.2ms
+[Wave2:WC-MEC congested_edge] DONE in 1529.7s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v5_13dim_5act_10seed/shards/wc_mec_congested_edge.json
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/wc_mec_default.log <==
+  [WC-MEC default | s=   7 | 320.1s] GCL R= -4.62 T2M=12.79% | CNC1 R= -5.67 T2M=18.31% | CNC2 R= -4.48 T2M=14.32% | PPO R= -4.79 T3= 3.1ms
+  [WC-MEC default | s= 123 | 324.9s] GCL R= -4.30 T2M=12.38% | CNC1 R= -5.97 T2M=19.23% | CNC2 R= -4.70 T2M=14.93% | PPO R= -5.73 T3= 2.9ms
+[Wave2:WC-MEC default] DONE in 1552.1s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v5_13dim_5act_10seed/shards/wc_mec_default.json
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/ppo_ext_congested_edge.log <==
+[Wave2:PPO-Ext congested_edge] start | ep=1000 + T3-fixed diag | 5 seeds
+  [PPO-Ext congested_edge | s=  42 | 602.4s] 1000ep R=-37.10 T2M=68.62% T3=33.35ms | T3-Fixed R=-83.70 T2M=99.02%
+  [PPO-Ext congested_edge | s= 100 | 633.3s] 1000ep R=-35.30 T2M=61.57% T3=32.44ms | T3-Fixed R=-83.10 T2M=99.11%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/ppo_ext_default.log <==
+[Wave2:PPO-Ext default] start | ep=1000 + T3-fixed diag | 5 seeds
+  [PPO-Ext default | s=  42 | 567.5s] 1000ep R=-11.04 T2M=15.46% T3=24.69ms | T3-Fixed R= -4.25 T2M=13.92%
+  [PPO-Ext default | s= 100 | 612.9s] 1000ep R=-10.12 T2M=12.67% T3=24.45ms | T3-Fixed R= -4.93 T2M=16.94%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_100.log <==
+  [Seed  100 cng] GCL-D3QN (w/o Class Ctx, 10-dim) 140.6s | R=-16.47, T2M=43.47%, EEE=89.0%
+  [Seed  100 cng] GCL-D3QN (w/o Det. EEE, 10-act)  176.3s | R=-15.09, T2M=38.45%, EEE=65.2%
+  [Seed  100 cng] GCL-D3QN (w/o Shielded Mask)     172.2s | R=-13.73, T2M=36.80%, EEE=89.0%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_123.log <==
+[Wave2:AblSeed 123] start | 13d/5a/a=0.15
+  [Seed  123 def] DQN (Flat 70)                    135.3s | R= -7.94, T2M=17.50%, EEE=75.2%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_2024.log <==
+  [Seed 2024 cng] GCL-D3QN (w/o Class Ctx, 10-dim) 132.5s | R=-22.51, T2M=57.05%, EEE=88.9%
+  [Seed 2024 cng] GCL-D3QN (w/o Det. EEE, 10-act)  183.4s | R=-19.68, T2M=49.49%, EEE=66.4%
+  [Seed 2024 cng] GCL-D3QN (w/o Shielded Mask)     171.9s | R=-20.04, T2M=52.50%, EEE=88.9%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_2025.log <==
+[Wave2:AblSeed 2025] start | 13d/5a/a=0.15
+  [Seed 2025 def] DQN (Flat 70)                    150.9s | R=-11.83, T2M=27.28%, EEE=68.4%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_42.log <==
+  [Seed   42 cng] GCL-D3QN (w/o Class Ctx, 10-dim) 131.3s | R=-18.06, T2M=46.32%, EEE=89.1%
+  [Seed   42 cng] GCL-D3QN (w/o Det. EEE, 10-act)  181.9s | R=-16.71, T2M=43.27%, EEE=81.5%
+  [Seed   42 cng] GCL-D3QN (w/o Shielded Mask)     171.3s | R=-17.41, T2M=45.54%, EEE=89.0%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/abl_seed_7.log <==
+  [Seed    7 cng] GCL-D3QN (w/o Class Ctx, 10-dim) 131.3s | R=-20.02, T2M=50.32%, EEE=89.1%
+  [Seed    7 cng] GCL-D3QN (w/o Det. EEE, 10-act)  182.9s | R=-18.79, T2M=47.10%, EEE=82.6%
+  [Seed    7 cng] GCL-D3QN (w/o Shielded Mask)     170.7s | R=-18.67, T2M=46.94%, EEE=89.1%

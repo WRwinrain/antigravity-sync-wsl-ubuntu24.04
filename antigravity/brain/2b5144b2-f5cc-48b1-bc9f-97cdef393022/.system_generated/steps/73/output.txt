@@ -1,0 +1,107 @@
+Command exited with code 0.
+
+Command output:
+=== FRONT MATTER (first 12 paragraphs) ===
+P00 [MDPI_1.1_article_type]: Article
+P01 [MDPI_1.2_title]: TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks
+P02 [MDPI_1.3_authornames]: Firstname1 Lastname1 1 and Firstname2 Lastname2 1,*
+P03 [MDPI_1.6_affiliation]: 1	Department of [Department Name], [University Name], [City Postal Code], Republic of Korea; author1@email.ac.kr (F.L.1)
+P04 [MDPI_1.6_affiliation]: *	Correspondence: corresponding@email.ac.kr
+P05 [MDPI_1.7_abstract]: Abstract: Modern Industrial Internet of Things (IIoT) networks concurrently transport closed-loop hard real-time control sensor, bursty high
+P06 [MDPI_1.8_keywords]: Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision sensors; cross-layer
+P07 [MDPI_1.9_line]: 
+P08 [MDPI_2.1_heading1]: 1. Introduction
+P09 [MDPI_3.1_text]: In Industry 4.0 and 5.0 Industrial Internet of Things (IIoT) deployments, three distinct sensor classes share a common wired deterministic b
+P10 [MDPI_3.1_text]: Existing single-layer, offline, or myopic schemes fail to satisfy these coupled objectives jointly. First, local-only execution on 2.0 GHz s
+P11 [MDPI_3.1_text]: To resolve these bottlenecks, we propose GCL-D3QN, a TSN GCL-aware Dueling Double Deep Q-Network with hierarchical action factorization. Our
+
+=== SECTIONS & HEADINGS ===
+P008 [MDPI_2.1_heading1]: 1. Introduction
+P016 [MDPI_2.1_heading1]: 2. Related Work
+P017 [MDPI_2.2_heading2]: 2.1. IEEE 802.1Qbv TSN Scheduling and Deterministic TSN-MEC Co-Design
+P020 [MDPI_2.2_heading2]: 2.2. MEC Partial Offloading, Industry 5.0 Edge Intelligence, and DVFS/EEE Control
+P023 [MDPI_2.2_heading2]: 2.3. Deep Reinforcement Learning, Action Factorization, and Safety-Constrained Control
+P028 [MDPI_2.1_heading1]: 3. System Model and Problem Formulation
+P029 [MDPI_2.2_heading2]: 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look-Ahead Pipeline
+P034 [MDPI_2.2_heading2]: 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Markovian Vision Bursts
+P037 [MDPI_2.2_heading2]: 3.3. TSN GCL Latency, Lindley MEC Queue, Parallel-Slack DVFS, and RFC 3393 IPDV
+P041 [MDPI_2.2_heading2]: 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model
+P043 [MDPI_2.2_heading2]: 3.5. Multi-Objective Optimization Problem Formulation
+P046 [MDPI_2.1_heading1]: 4. Proposed Method: Hierarchical 10-Action GCL-D3QN
+P047 [MDPI_2.2_heading2]: 4.1. Nine-Dimensional Augmented-State MDP and Hierarchical Action Factorization
+P049 [MDPI_2.2_heading2]: 4.2. Dueling Double DQN Architecture and Shielded Double-Q Bellman Target
+P052 [MDPI_2.2_heading2]: 4.3. Deterministic CNC Safety Shield, Soft-Packing Slot Mapper, and Pareto Interpolation
+P054 [MDPI_2.1_heading1]: 5. Experimental Evaluation
+P055 [MDPI_2.2_heading2]: 5.1. Simulation Setup, Two-Level Statistical Protocol, and Baselines
+P060 [MDPI_2.2_heading2]: 5.2. Default Scenario Five-Seed Multi-Objective Comparison
+P066 [MDPI_2.2_heading2]: 5.3. Cross-Scenario Generalization and Two-Level Statistical Significance
+P074 [MDPI_2.2_heading2]: 5.4. Convergence, Five-Seed Unconfounded Ablation, Extended GCL-PPO, and Sensitivity
+P084 [MDPI_2.2_heading2]: 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and Complexity Analysis
+P090 [MDPI_2.2_heading2]: 5.6. Five-Seed Zero-Shot Robustness Under Deployment Non-Idealities (CRN)
+P096 [MDPI_2.1_heading1]: 6. Discussion
+P100 [MDPI_2.1_heading1]: 7. Conclusions
+P108 [MDPI_2.1_heading1]: Abbreviations
+P110 [MDPI_2.1_heading1]: References
+
+=== CHECK EQUATIONS (1x2 tables) ===
+Eq  1: τtx,m = (um · Tm + 0.10 · Qm) / Rlink ,    DGCL,wait,m = Dbase,m + Dintra,m + 1.5 · Om  ||  (1)
+Eq  2: Qm(t+1) = min(5000, 0.5 · Qm(t) + 0.2 · Tm)  if τtot,m > wm,   else  0.2 · Qm(t)  ||  (2)
+Eq  3: Bedge(t+1) = clip( max(0, Bedge(t) + Σm ∉ T1 um Wm − ηedge Fedge Tcycle), 0, 1.5 Fedge Tcycle )  ||  (3)
+Eq  4: ωm = um · Wm · ρm ,    fedge,m = Fedge · (ωm / Σk ωk)  ||  (4)
+Eq  5: τedge,m = I(m ∉ T1)·(Bedge(t)/Fedge) + (um Wm)/fedge,m = I(m ∉ T1)·(Bedge(t)/Fedge) + (Σk ωk)/(  ||  (5)
+Eq  6: feff,m = clip( ((1 − um) Wm) / max(0.2, min(τoff,m, 0.96 wm)), 0.45 flocal, flocal )   (if 0 <   ||  (6)
+Eq  7: τtot,m = max( τlocal,eff,m + τstall,m,  I(um > 0)·(τnet,m + τedge,m) ) + 0.02 · I(em = 1, um >   ||  (7)
+Eq  8: Elocal,m = (κ · feff,m³ · τlocal,eff,m + Plocal · τstall,m) / 1000 ,    Etx,m = Ptx · τtx,m / 1  ||  (8)
+Eq  9: Ewait,m = (Psleep·Tinact,m)/1000 [em=1, comp∧¬coll];  (Pidle·Twq,m + Psleep·Tpure,m)/1000 [em=1  ||  (9)
+Eq 10: (P1)  minπ  E [ Σt=1T γt−1 Σm=1M ( τtot,m + α Etot,m + wjit IPDVm + Φmiss,m − Ψtsn,m − Ψeee,m −  ||  (10)
+Eq 11: Φmiss,m = vm · (0.5 + (τtot,m − wm) / max(1, wm)) · I(τtot,m > wm)  ||  (11)
+Eq 12: Ψtsn,m = I(um > 0) · [ ccomp · I(compm) − cviol · I(¬compm) − ccoll · I(collm) ]   (ccomp=6, cv  ||  (12)
+Eq 13: Ψeee,m = weee · max(0, 1 − Ewait,m/Ewait,m(0)) · I(em=1, τtot,m ≤ wm) ,   Ψidle,m = β · max(0,   ||  (13)
+Eq 14: rmcoop(t) = (1 − αcoop) · rm(t) + αcoop · (1/M) Σk=1M rk(t)   (αcoop = 0.40)  ||  (14)
+Eq 15: yt,m = rmcoop(t) + γ · Qtarget(st+1,m, c*; θ⁻),   c* = argmaxc Qest(st+1,m, c; θ)  [c ∈ Asafe(s  ||  (15)
+Eq 16: SlotCost(s) = DGCL,wait(s) + 20.0 · I(missgate,s) + (4.0 + 3.0 · Os) · I(Os > 10⁻⁴) + 1.8 · ns  ||  (16)
+
+=== CHECK REFERENCES FORMATTING (first 5) ===
+  Ref: [('Wu, Y.; Dai, H.-N.; Wang,', None, None)]
+  Ref: [('Serror, M.; Hack, S.; Hen', None, None)]
+  Ref: [('Wang, X.; Han, Y.; Leung,', None, None)]
+  Ref: [('Mali, B.; Hazra, A.; Mazu', None, None)]
+  Ref: [('Liu, J.; Du, Y.; Yang, K.', None, None)]
+
+=== CHECK COLOR-DEPENDENT PHRASES IN TEXT ===
+  [crimson]: ['eedy evaluation means (dotted crimson). In (a), greedy (ε = 0) chec']
+  [green]: [' = 25, Φmiss ≥ 0.5 vm) reward green TSN adherence without overrid']
+  [dotted]: ['inal greedy evaluation means (dotted crimson). In (a), greedy (ε =']
+
+=== CHECK ABBREVIATIONS CONSISTENCY ===
+Listed abbreviations: ['3GPP', 'ISN', 'BE', 'LPI', 'CNC', 'MAC', 'CNN', 'MDP', 'CRN', 'MEC', 'D3QN', 'MINLP', 'DDQN', 'MTU', 'DQN', 'NIC', 'DRL', 'PCP', 'DVFS', 'PDV', 'EEE', 'PG', 'FIFO', 'PoE', 'GCL', 'PPO', 'gPTP', 'ROI', 'iED', 'SMT', 'IIoT', 'TAS', 'ILP / IPDV', 'TSN / WSN']
+  Unlisted acronym in body: AI (count=2)
+  Unlisted acronym in body: ADMM (count=1)
+  Unlisted acronym in body: CI (count=4)
+  Unlisted acronym in body: CMOS (count=1)
+  Unlisted acronym in body: CPU (count=4)
+  Unlisted acronym in body: DAG (count=1)
+  Unlisted acronym in body: DoS (count=1)
+  Unlisted acronym in body: GNN (count=1)
+  Unlisted acronym in body: IEEE (count=28)
+  Unlisted acronym in body: IEC (count=1)
+  Unlisted acronym in body: IETF (count=2)
+  Unlisted acronym in body: MADDPG (count=1)
+  Unlisted acronym in body: MAPPO (count=1)
+  Unlisted acronym in body: MOGWO (count=1)
+  Unlisted acronym in body: O-RAN (count=1)
+  Unlisted acronym in body: PLC (count=1)
+  Unlisted acronym in body: ReLU (count=1)
+  Unlisted acronym in body: RLS (count=1)
+  Unlisted acronym in body: RT (count=2)
+  Unlisted acronym in body: SAC (count=1)
+  Unlisted acronym in body: SDN (count=1)
+  Unlisted acronym in body: SLA (count=1)
+  Unlisted acronym in body: SoC (count=1)
+  Unlisted acronym in body: SOTA (count=1)
+  Unlisted acronym in body: URLLC (count=1)
+  Listed acronym check WSN: count=0
+  Listed acronym check MAC: count=0
+  Listed acronym check FIFO: count=2
+  Listed acronym check SMT: count=1
+  Listed acronym check ILP: count=1

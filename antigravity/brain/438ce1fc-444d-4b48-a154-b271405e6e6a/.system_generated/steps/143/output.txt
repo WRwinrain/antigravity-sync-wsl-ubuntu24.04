@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+합계 696
+drwxr-xr-x 2 winrain winrain   4096 12월 21 12:04 .
+drwxr-xr-x 7 winrain winrain   4096 12월 21 12:03 ..
+-rw-r--r-- 1 winrain winrain 201312 12월 21 12:04 worst_SB_0.25x_006_B3.jpg
+-rw-r--r-- 1 winrain winrain 267902 12월 21 12:04 worst_SB_0.5x_005_B4.jpg
+-rw-r--r-- 1 winrain winrain 228427 12월 21 12:03 worst_orig_0.5x_003_B1.jpg

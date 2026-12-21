@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v4.docx -> lines: 381 chars: 80331
+TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx -> lines: 379 chars: 60943

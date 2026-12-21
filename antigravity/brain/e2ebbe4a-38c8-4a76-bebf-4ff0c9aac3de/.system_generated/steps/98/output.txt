@@ -1,0 +1,18 @@
+Duration: 6s
+Command exited with code 0.
+
+Command output:
+CUDA: True NVIDIA GeForce RTX 3060
+abl_seed_100.json elapsed_sec: 1047.6
+abl_seed_123.json elapsed_sec: 1069.31
+abl_seed_2024.json elapsed_sec: 1038.79
+abl_seed_42.json elapsed_sec: 1040.39
+abl_seed_7.json elapsed_sec: 1052.72
+milp.json elapsed_sec: 419.99
+ppo_ext_congested_edge.json elapsed_sec: 1791.4
+ppo_ext_default.json elapsed_sec: 1800.94
+scenario_congested_edge.json elapsed_sec: 1572.04
+scenario_default.json elapsed_sec: 1636.42
+scenario_heavy_vision.json elapsed_sec: 1765.94
+scenario_large_scale.json elapsed_sec: 1849.53
+scenario_strict_deadline.json elapsed_sec: 1508.95

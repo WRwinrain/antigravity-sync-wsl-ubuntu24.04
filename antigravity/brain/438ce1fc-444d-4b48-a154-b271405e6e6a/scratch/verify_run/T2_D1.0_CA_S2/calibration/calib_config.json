@@ -1,0 +1,17 @@
+{
+    "pattern_w": 12,
+    "pattern_h": 8,
+    "square_size_mm": 12.0,
+    "is_set": true,
+    "active_group_id": "default",
+    "groups": [
+        {
+            "group_id": "default",
+            "name": "Group 1",
+            "pattern_w": 12,
+            "pattern_h": 8,
+            "square_size_mm": 12.0,
+            "is_set": true
+        }
+    ]
+}

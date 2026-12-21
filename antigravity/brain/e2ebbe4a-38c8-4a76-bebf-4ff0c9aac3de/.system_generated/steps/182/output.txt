@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/milp.log <==
+[Wave1:MINLP] start | M=10, 32 GHz, 13d/5a/a=0.15 | ep=250
+[Wave1:MINLP] DONE in 544.9s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v5_13dim_5act_10seed/shards/milp.json
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_congested_edge_h0.log <==
+  [congested_edge :h0 | s=  42 | 464.1s] GCL R=-16.64 T2M=43.33% EEE=89.0% | CNC1 R=-23.16 | CNC2 R=-21.94 | PPO R=-73.85 T3=45.1ms | Van trT1M=1.75%
+  [congested_edge :h0 | s= 100 | 440.5s] GCL R=-13.81 T2M=37.52% EEE=89.0% | CNC1 R=-22.86 | CNC2 R=-21.66 | PPO R=-60.89 T3=38.9ms | Van trT1M=1.47%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_congested_edge_h1.log <==
+[Wave1:congested_edge:h1] start | 13d/5a/a=0.15 | seeds=[2025, 314, 999, 512, 77]
+  [congested_edge :h1 | s=2025 | 430.2s] GCL R=-15.99 T2M=42.65% EEE=89.0% | CNC1 R=-23.69 | CNC2 R=-22.59 | PPO R=-64.24 T3=41.3ms | Van trT1M=1.53%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_default_h0.log <==
+  [default        :h0 | s=  42 | 482.2s] GCL R= -3.67 T2M=12.65% EEE=89.1% | CNC1 R= -6.23 | CNC2 R= -4.56 | PPO R=-11.18 T3=25.3ms | Van trT1M=1.73%
+  [default        :h0 | s= 100 | 468.4s] GCL R= -2.66 T2M= 9.85% EEE=89.0% | CNC1 R= -5.68 | CNC2 R= -3.67 | PPO R=-10.74 T3=25.3ms | Van trT1M=1.47%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_default_h1.log <==
+  [default        :h1 | s=2025 | 471.9s] GCL R= -2.87 T2M=10.56% EEE=89.0% | CNC1 R= -6.16 | CNC2 R= -4.09 | PPO R=-10.64 T3=25.1ms | Van trT1M=1.53%
+  [default        :h1 | s= 314 | 469.7s] GCL R= -2.91 T2M=10.57% EEE=89.0% | CNC1 R= -5.67 | CNC2 R= -3.87 | PPO R= -9.80 T3=24.6ms | Van trT1M=1.67%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_heavy_vision_h0.log <==
+  [heavy_vision   :h0 | s=  42 | 495.5s] GCL R=-14.69 T2M=23.54% EEE=82.0% | CNC1 R=-22.12 | CNC2 R=-19.26 | PPO R=-33.90 T3=29.3ms | Van trT1M=1.59%
+  [heavy_vision   :h0 | s= 100 | 473.5s] GCL R=-14.03 T2M=22.29% EEE=82.1% | CNC1 R=-21.22 | CNC2 R=-18.47 | PPO R=-62.09 T3=34.9ms | Van trT1M=1.61%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_heavy_vision_h1.log <==
+  [heavy_vision   :h1 | s=2025 | 486.7s] GCL R=-16.22 T2M=26.41% EEE=82.0% | CNC1 R=-22.65 | CNC2 R=-20.01 | PPO R=-49.48 T3=32.9ms | Van trT1M=1.54%
+  [heavy_vision   :h1 | s= 314 | 476.3s] GCL R=-13.84 T2M=21.90% EEE=82.0% | CNC1 R=-21.47 | CNC2 R=-18.76 | PPO R=-38.23 T3=30.5ms | Van trT1M=1.60%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_strict_deadline_h0.log <==
+  [strict_deadline:h0 | s=  42 | 474.2s] GCL R= -1.64 T2M=21.26% EEE=90.7% | CNC1 R= -3.07 | CNC2 R= -2.12 | PPO R= -6.90 T3=23.3ms | Van trT1M=1.60%
+  [strict_deadline:h0 | s= 100 | 444.0s] GCL R= -1.80 T2M=21.69% EEE=90.6% | CNC1 R= -3.25 | CNC2 R= -2.17 | PPO R= -6.86 T3=23.2ms | Van trT1M=1.50%
+
+==> result_scenarios/20261221_v5_13dim_5act_10seed/logs/scen_strict_deadline_h1.log <==
+  [strict_deadline:h1 | s=2025 | 452.4s] GCL R= -2.35 T2M=23.38% EEE=90.7% | CNC1 R= -2.98 | CNC2 R= -1.88 | PPO R= -6.58 T3=23.2ms | Van trT1M=1.51%
+  [strict_deadline:h1 | s= 314 | 427.3s] GCL R= -2.05 T2M=22.40% EEE=90.7% | CNC1 R= -3.02 | CNC2 R= -1.94 | PPO R= -7.06 T3=23.6ms | Van trT1M=1.58%

@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/version.md starting at line 1 (+34/-1 lines).

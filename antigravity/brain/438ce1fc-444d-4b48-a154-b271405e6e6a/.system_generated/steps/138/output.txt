@@ -1,0 +1,76 @@
+Duration: 29s
+Command exited with code 0.
+
+Command output:
+=== EXP 1A: D0.3/001 R0_center (489..1958, 409..1638) ===
+  raw R0_center (60%x60%): False
+  R0_center with neighbors masked out (same crop size!): True
+  R0_center mask_left_col   : False
+  R0_center mask_right_col  : False
+  R0_center mask_top_row    : False
+  R0_center mask_bot_row    : False
+  R0_center mask_L+R        : False
+  R0_center mask_T+B        : True
+  R0_center GaussianBlur(3): False
+  R0_center GaussianBlur(5): False
+  R0_center GaussianBlur(7): False
+  R0_center GaussianBlur(11): False
+  R0_center flags=0 (no flags)        : False
+  R0_center flags=NORMALIZE_IMAGE     : False
+  R0_center flags=ADAPTIVE_THRESH     : False
+  R0_center flags=ADAPTIVE+FILTER     : False
+
+=== EXP 1B: D0.5/008 R2_TR (x=42%..100%, y=0..58%) & R5_TC (x=20%..80%, y=0..58%) & R4_BR ===
+  raw R2_TR [1028:2448, 0:1187]: False
+  R2_TR only TR               : True c=(2037,292)
+  R2_TR only MR               : False 
+  R2_TR TR + TC(part)         : False 
+  R2_TR TR + MR(part)         : True c=(2037,292)
+  R2_TR TR + MC(part)         : True c=(2037,292)
+  R2_TR TR+TC+MR (no MC)      : False 
+  R2_TR ALL in R2 (no mask)   : False 
+
+  raw R5_TC [489:1958, 0:1187]: False
+  R5_TC only TC               : True
+  R5_TC TC + TL(part)         : True
+  R5_TC TC + TR(part)         : False
+  R5_TC TC + TL + TR          : False
+  R5_TC TC + MC(part)         : True
+
+  D0.5/014 raw R5_TC [489:1958, 0:1187]: False
+  D0.5/014 R5_TC only TC           : True
+  D0.5/014 R5_TC TC + TL(part)     : True
+  D0.5/014 R5_TC TC + TR(part)     : False
+  D0.5/014 R5_TC TC + TL + TR      : False
+
+=== EXP 2: CHECKING D0.3 FALSE/SHIFTED DETECTIONS ===
+
+[orig_0.5x] total=57, rms=4.4618, fx=4955.6, fy=4979.3
+  err= 15.41px  003 B#1 center=(410,378)
+  err= 13.52px  002 B#8 center=(2006,1691)
+  err= 12.95px  005 B#3 center=(2050,1673)
+  err= 12.37px  004 B#3 center=(2064,1074)
+  err= 10.93px  004 B#1 center=(1808,422)
+  err= 10.31px  002 B#3 center=(1935,349)
+  err=  9.62px  001 B#3 center=(2063,448)
+  err=  2.81px  007 B#1 center=(267,431)
+
+[SB_0.5x] total=61, rms=6.8092, fx=2100.9, fy=2129.9
+  err= 32.10px  005 B#4 center=(417,688)
+  err= 18.88px  003 B#1 center=(1203,507)
+  err= 11.89px  002 B#3 center=(264,1044)
+  err= 11.39px  004 B#5 center=(271,1363)
+  err=  7.74px  002 B#7 center=(1124,1778)
+  err=  7.27px  004 B#1 center=(1071,1066)
+  err=  6.75px  008 B#5 center=(1160,1120)
+  err=  6.72px  007 B#1 center=(267,431)
+
+[SB_0.25x] total=59, rms=0.4765, fx=3537.2, fy=3552.3
+  err=  0.74px  006 B#3 center=(1952,579)
+  err=  0.66px  003 B#2 center=(1971,392)
+  err=  0.62px  003 B#6 center=(348,1817)
+  err=  0.62px  007 B#7 center=(445,1809)
+  err=  0.62px  002 B#6 center=(376,1727)
+  err=  0.60px  007 B#3 center=(2232,422)
+  err=  0.59px  003 B#5 center=(1926,1055)
+  err=  0.58px  006 B#9 center=(2054,1694)

@@ -1,0 +1,1 @@
+Applied 7 edits (8 replacements) in /home/winrain/projects/MonoDistVision/dataset_manager/static/js/calibration.js (+116/-4 lines).

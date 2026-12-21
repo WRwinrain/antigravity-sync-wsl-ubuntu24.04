@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+[OK] py_compile passed for all 16 files
+[OK] metric3d slimmed comm.get_func works
+[OK] Calibrator depth_type matching verified
+Traceback (most recent call last):
+  File "<stdin>", line 69, in <module>
+TypeError: SensorObservation.__init__() missing 3 required positional arguments: 'confidences', 'total_elements', and 'valid_elements'

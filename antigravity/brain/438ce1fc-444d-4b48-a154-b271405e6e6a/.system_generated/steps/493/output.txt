@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+depthanything  metadepth  metric3d  nddepth  patchrefiner  unidepth  zoedepth

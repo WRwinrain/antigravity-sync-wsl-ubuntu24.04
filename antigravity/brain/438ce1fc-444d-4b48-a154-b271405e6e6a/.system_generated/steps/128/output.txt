@@ -1,0 +1,34 @@
+Task: 438ce1fc-444d-4b48-a154-b271405e6e6a/task-123
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/.system_generated/tasks/task-123.log
+Log output:
+<truncated 57 lines>
+race T2_D0.3_CA_S2/001. Image_20260828221301819.bmp (found=0) ---
+  R0_center: FAIL
+  R1_TL: FAIL
+  R2_TR: FAIL
+  R3_BL: FAIL
+  R4_BR: FAIL
+  R5_TC: FAIL
+  R6_BC: FAIL
+  R7_ML: FAIL
+  R8_MR: FAIL
+  R9_FULL: FAIL
+
+--- Trace T2_D0.3_CA_S2/002. Image_20260828221506384.bmp (found=3) ---
+  R0_center#1: OK c=(1080,1026) span=606 dup=False
+  R1_TL#1: OK c=(1057,300) span=628 dup=False
+  R2_TR: FAIL
+  R3_BL#1: OK c=(1089,1740) span=611 dup=False
+  R4_BR: FAIL
+  R5_TC: FAIL
+  R6_BC: FAIL
+  R7_ML: FAIL
+  R8_MR: FAIL
+  R9_FULL: FAIL
+
+=== PARALLEL ABLATION: T2_D0.5_CA_S2 (12x8) ===
+[T2_D0.5_CA_S2] orig (exp=1.12)                      (28.1s) | n= 59 [5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] | rms=0.4740 (med=0.401, max=1.13@003) fx=3593.3 fy=3618.2 cx=1198.6 cy=987.2 k3=1.25
+[T2_D0.5_CA_S2] no FAST_CHECK                        (26.0s) | n= 59 [5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] | rms=0.4740 (med=0.401, max=1.13@003) fx=3593.3 fy=3618.2 cx=1198.6 cy=987.2 k3=1.25
+
+Last progress: 11s ago

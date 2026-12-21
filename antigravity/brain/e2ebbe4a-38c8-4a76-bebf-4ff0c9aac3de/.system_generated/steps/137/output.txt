@@ -1,0 +1,89 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v3.docx <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><Template>sensors-template.dot</Template><TotalTime>0</TotalTime><Pages>7</Pages><Words>2485</Words><Characters>14167</Characters><Application>Microsoft Office Word</Application><DocSecurity>0</DocSecurity><Lines>118</Lines><Paragraphs>33</Paragraphs><ScaleCrop>false</ScaleCrop><HeadingPairs><vt:vector size="2" baseType="variant"><vt:variant><vt:lpstr>Title</vt:lpstr></vt:variant><vt:variant><vt:i4>1</vt:i4></vt:variant></vt:vector></HeadingPairs><TitlesOfParts><vt:vector size="1" baseType="lpstr"><vt:lpstr>Type of the Paper (Article</vt:lpstr></vt:vector></TitlesOfParts><Company></Company><LinksUpToDate>false</LinksUpToDate><CharactersWithSpaces>16619</CharactersWithSpaces><SharedDoc>false</SharedDoc><HyperlinksChanged>false</HyperlinksChanged><AppVersion>16.0000</AppVersion></Properties>
+TSN_GCL_D3QN_Sensors_Draft_en_v4.docx <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><Template>sensors-template.dot</Template><TotalTime>0</TotalTime><Pages>7</Pages><Words>2485</Words><Characters>14167</Characters><Application>Microsoft Office Word</Application><DocSecurity>0</DocSecurity><Lines>118</Lines><Paragraphs>33</Paragraphs><ScaleCrop>false</ScaleCrop><HeadingPairs><vt:vector size="2" baseType="variant"><vt:variant><vt:lpstr>Title</vt:lpstr></vt:variant><vt:variant><vt:i4>1</vt:i4></vt:variant></vt:vector></HeadingPairs><TitlesOfParts><vt:vector size="1" baseType="lpstr"><vt:lpstr>Type of the Paper (Article</vt:lpstr></vt:vector></TitlesOfParts><Company></Company><LinksUpToDate>false</LinksUpToDate><CharactersWithSpaces>16619</CharactersWithSpaces><SharedDoc>false</SharedDoc><HyperlinksChanged>false</HyperlinksChanged><AppVersion>16.0000</AppVersion></Properties>
+TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx <?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
+  <Template>Normal.dotm</Template>
+  <TotalTime>0</TotalTime>
+  <Pages>1</Pages>
+  <Words>0</Words>
+  <Characters>0</Characters>
+  <Application>Microsoft Macintosh Word</Application>
+  <DocSecurity>0</DocSecurity>
+  <Lines>0</Lines>
+  <Paragraphs>0</Paragraphs>
+  <ScaleCrop>false</ScaleCrop>
+  <HeadingPairs>
+    <vt:vector size="2" baseType="variant">
+      <vt:variant>
+        <vt:lpstr>Title</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>1</vt:i4>
+      </vt:variant>
+    </vt:vector>
+  </HeadingPairs>
+  <TitlesOfParts>
+    <vt:vector size="1" baseType="lpstr">
+      <vt:lpstr/>
+    </vt:vector>
+  </TitlesOfParts>
+  <Manager/>
+  <Company/>
+  <LinksUpToDate>false</LinksUpToDate>
+  <CharactersWithSpaces>0</CharactersWithSpaces>
+  <SharedDoc>false</SharedDoc>
+  <HyperlinkBase/>
+  <HyperlinksChanged>false</HyperlinksChanged>
+  <AppVersion>14.0000</AppVersion>
+</Properties>
+
+"""
+Official English MDPI Sensors (Section: Sensor Networks) Manuscript Builder — Version 4 (v4).
+Peer-Review-Hardened, Zero-Hardcoding, Lean 10-dim Encoder, B&W-Print-Safe Edition:
+  - Reads 100% of metrics, ranges, p-values, CIs, speedups, and ablations dynamically from
+    `result_scenarios/20261221_v4_10dim_full/v4_master_report.json` via `v4_metrics_helper.py`.
+  - Clones `sensors-template.docx` directly—preserving official MDPI headers/footers, line numbering,
+    Palatino Linotype typography, sidebar, and Disclaimer.
+  - 7 full-width (6.75 in) Color + B&W-compatible figures (`paper_figures/out_v4/`).
+  - 10 full-width Portrait B&W-safe MDPI tables (#E5E7EB headers, #EAEAEA highlight + pure #000000 bold).
+  - Algorithm 1 + 17 genuine native Microsoft Word OMML (<m:oMath>) equations (incl. Eq. 14 P1 <-> R_ep bridge).
+  - Strictly sequential [1]..[54] citations formatted in genuine MDPI ACS rich text (italic journals, bold years).
+Output: TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+from typing import Sequence
+
+from docx import Document
+from docx.enum.table import WD_ALIGN_VERTICAL, WD_TABLE_ALIGNMENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement, parse_xml
+from docx.oxml.ns import nsdecls, qn
+from docx.shared import Inches, Pt, RGBColor
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from paper_scripts.docx_math_fmt import LITERAL_IDENTIFIERS, append_formatted_runs
+from paper_scripts.omml_eq import append_omml_to_paragraph, build_paper_equations_omml
+from paper_scripts.references_registry import BIB_DB, CitationManager, append_mdpi_acs_reference_runs
+from paper_scripts.v4_metrics_helper import (
+    FIG_DIR_V4,
+    STRESSED_SCENARIOS,
+    fmt_p_clean,
+    fmt_p_sci,
+    load_v4_bundle,
+)
+
+TEMPLATE_DOCX = ROOT / "sensors-template.docx"
+OUT_DOCX = ROOT / "TSN_GCL_D3QN_Sensors_Draft_en_v4.docx"

@@ -1,0 +1,145 @@
+Command exited with code 0.
+
+Command output:
+=== 1. MAIN SCENARIOS: v3 (19-dim) vs v4 (10-dim) for GCL-D3QN ===
+default          | v3(19d): R= -3.94±0.28, T2M=12.10%, P99=17.75, E=0.0818, EEE= 84.5%
+                 | v4(10d): R= -3.58±0.28, T2M=11.96%, P99=17.74, E=0.0820, EEE= 88.6%
+heavy_vision     | v3(19d): R=-14.85±0.56, T2M=23.47%, P99=19.48, E=0.1456, EEE= 79.3%
+                 | v4(10d): R=-15.69±1.10, T2M=24.53%, P99=20.09, E=0.1528, EEE= 75.4%
+strict_deadline  | v3(19d): R= -2.34±0.35, T2M=22.88%, P99=15.86, E=0.0641, EEE= 89.0%
+                 | v4(10d): R= -2.38±0.35, T2M=22.99%, P99=16.03, E=0.0641, EEE= 89.1%
+congested_edge   | v3(19d): R=-18.93±2.40, T2M=47.98%, P99=23.48, E=0.1028, EEE= 79.4%
+                 | v4(10d): R=-19.20±2.06, T2M=47.77%, P99=23.20, E=0.1121, EEE= 70.8%
+large_scale      | v3(19d): R= -8.58±0.82, T2M=21.00%, P99=18.49, E=0.1624, EEE= 82.9%
+                 | v4(10d): R= -7.59±0.70, T2M=18.59%, P99=18.24, E=0.1809, EEE= 82.5%
+
+=== 2. V3 ABLATION (p1_supplementary_report.json) ===
+v3p key: ablation_5seed_default
+  Vanilla D3QN (Flat 70)            : R= -8.47±1.76, T2M=20.17%, P99=17.41, EdgeQ=0.08
+  CNC-Only (No RL)                  : R= -5.89±0.32, T2M=20.57%, P99=18.60, EdgeQ=0.38
+  GCL-PPO (250 ep)                  : R=-11.59±1.55, T2M=15.19%, P99=18.35, EdgeQ=0.25
+  DQN (Flat 70)                     : R=-10.47±0.87, T2M=24.71%, P99=18.09, EdgeQ=0.06
+  DDQN (Flat 70)                    : R=-12.51±2.67, T2M=28.44%, P99=18.85, EdgeQ=0.13
+  GCL-D3QN (w/o Global Context)     : R= -3.58±0.28, T2M=11.96%, P99=17.74, EdgeQ=0.10
+  GCL-D3QN (w/o Coop Reward)        : R= -3.36±0.77, T2M=11.59%, P99=17.59, EdgeQ=0.10
+  GCL-D3QN (w/o Shielded Mask)      : R= -4.21±0.74, T2M=12.55%, P99=17.83, EdgeQ=0.11
+  GCL-D3QN (Proposed, Full)         : R= -3.94±0.28, T2M=12.10%, P99=17.75, EdgeQ=0.10
+v3p key: ablation_5seed_congested_edge
+  CNC-Only (No RL)                  : R=-23.09±0.54, T2M=61.10%, P99=23.24, EdgeQ=3.12
+  GCL-D3QN (Proposed, Full)         : R=-18.93±2.40, T2M=47.98%, P99=23.48, EdgeQ=2.03
+  GCL-D3QN (w/o Coop Reward)        : R=-22.68±6.00, T2M=52.81%, P99=25.42, EdgeQ=2.70
+  GCL-D3QN (w/o Global Context)     : R=-19.20±2.06, T2M=47.77%, P99=23.20, EdgeQ=1.94
+  GCL-D3QN (w/o Shielded Mask)      : R=-18.01±1.41, T2M=45.98%, P99=22.62, EdgeQ=1.82
+
+=== 3. V3 vs V4 MILP ===
+v3 MILP multi_cycle: {
+  "Rolling 1-Step Exact MINLP": {
+    "reward": 1.9453,
+    "t1_miss": 0.0,
+    "t2_miss": 5.3,
+    "t2_ipdv": 0.9665,
+    "edge_q": 0.1421,
+    "solve_ms": 439.8695
+  },
+  "Greedy-Slot": {
+    "reward": -22.5624,
+    "t1_miss": 44.0,
+    "t2_miss": 22.6,
+    "t2_ipdv": 3.3888,
+    "edge_q": 0.1365,
+    "solve_ms": 0.036
+  },
+  "Vanilla D3QN": {
+    "reward": -10.6019,
+    "t1_miss": 0.0,
+    "t2_miss": 28.7,
+    "t2_ipdv": 2.0899,
+    "edge_q": 0.2756,
+    "solve_ms": 0.9075
+  },
+  "GCL-PPO": {
+    "reward": -9.2539,
+    "t1_miss": 0.0,
+    "t2_miss": 12.6,
+    "t2_ipdv": 1.9859,
+    "edge_q": 0.3284,
+    "solve_ms": 2.28
+  },
+  "CNC-Only": {
+    "reward": -2.8596,
+    "t1_miss": 0.0,
+    "t2_miss": 16.8,
+    "t2_ipdv": 1.6068,
+    "edge_q": 0.4366,
+    "solve_ms": 2.7043
+  },
+  "GCL-D3QN": {
+    "reward": -2.1475,
+    "t1_miss": 0.0,
+    "t2_miss": 9.9,
+    "t2_ipdv": 1.928,
+    "edge_q": 0.1603,
+    "solve_ms": 1.8085
+  }
+}
+v3 MILP single_cycle: {
+  "Exact MINLP Oracle": {
+    "mean_step_reward": 0.16564,
+    "cost_gap_pct": 0.0,
+    "mean_solve_ms": 448.897
+  },
+  "Greedy-Slot": {
+    "mean_step_reward": -0.34225,
+    "reward_gap_abs": 0.50789,
+    "cost_gap_pct": 60.872,
+    "mean_solve_ms": 0.041,
+    "t1_miss_pct": 45.0,
+    "t2_miss_pct": 22.0
+  },
+  "Vanilla D3QN": {
+    "mean_step_reward": -0.02939,
+    "reward_gap_abs": 0.19503,
+    "cost_gap_pct": 23.375,
+    "mean_solve_ms": 1.228,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 18.25
+  },
+  "GCL-PPO": {
+    "mean_step_reward": 0.04123,
+    "reward_gap_abs": 0.12442,
+    "cost_gap_pct": 14.912,
+    "mean_solve_ms": 2.433,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 7.25
+  },
+  "CNC-Only": {
+    "mean_step_reward": 0.13485,
+    "reward_gap_abs": 0.03079,
+    "cost_gap_pct": 3.691,
+    "mean_solve_ms": 2.554,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 6.0
+  },
+  "GCL-D3QN": {
+    "mean_step_reward": 0.05278,
+    "reward_gap_abs": 0.11286,
+    "cost_gap_pct": 13.527,
+    "mean_solve_ms": 1.931,
+    "t1_miss_pct": 0.0,
+    "t2_miss_pct": 15.25
+  }
+}
+
+=== 4. V3 ROBUSTNESS gcl_reconfig ===
+  K= 10 CNC-Only (No RL)      : R= -5.89, T2M=20.57%
+  K= 10 GCL-D3QN (Proposed)   : R= -3.94, T2M=12.10%
+  K= 10 GCL-PPO (SOTA PG)     : R=-11.59, T2M=15.19%
+  K= 20 CNC-Only (No RL)      : R=-12.22, T2M=28.79%
+  K= 20 GCL-D3QN (Proposed)   : R=-12.59, T2M=24.02%
+  K= 20 GCL-PPO (SOTA PG)     : R=-22.32, T2M=27.35%
+  K= 50 CNC-Only (No RL)      : R=-14.99, T2M=33.45%
+  K= 50 GCL-D3QN (Proposed)   : R=-15.98, T2M=31.09%
+  K= 50 GCL-PPO (SOTA PG)     : R=-26.35, T2M=34.87%
+  K=100 CNC-Only (No RL)      : R=-15.76, T2M=34.59%
+  K=100 GCL-D3QN (Proposed)   : R=-17.07, T2M=33.08%
+  K=100 GCL-PPO (SOTA PG)     : R=-27.63, T2M=36.95%

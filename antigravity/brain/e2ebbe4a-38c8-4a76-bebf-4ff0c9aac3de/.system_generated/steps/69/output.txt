@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+CNN   : pped frames processed by lightweight defect-inspection CNNs (32–108 Mcycles), where 600 KB fit
+ROI   : 0–480 KB nominal, ≤600 KB in burst) models GigE Vision ROI-cropped frames processed by lightw
+SoC   : jointly. First, local-only execution on 2.0 GHz sensor SoCs causes 99.8% vision deadline misse
+PLC   : : (1) Type 1 (16–44 KB, w1 = 2.0 ms) models cell-level PLC gateway blocks aggregating multi-a
+MTU   : . Because large vision payloads segment across 1,500 B MTUs, 1.5·Om serves as an analytical sp
+PCP   : Traffic Class | Industrial Sensor Application (PCP Queue) | Mix | Payload Tm (KB) | C
+NIC   : z EEE and 802.3bz 2.5G/5GBASE-T) [6] saves substantial NIC idle power via LPI sleep. Prior in
+CMOS  : ergy is Etot,m = Elocal,m + Etx,m + Ewait,m, combining CMOS cubic-power DVFS local/stall energ
+ILP   : ,14,17]. Foundational GCL synthesizers rely on offline ILP/SMT [15,16] or genetic metaheurist
+SMT   : 17]. Foundational GCL synthesizers rely on offline ILP/SMT [15,16] or genetic metaheuristics 
+GA    : Offline TSN ILP/SMT & GA [15,16,18] | ○ (Static/GA) | × | ○ / △ (Offline) | × | × (Hu
+RTOS  :  ms on default and 3.56 ms on M = 30), though rare non-RTOS Python garbage-collection spikes o
+GNN   : d indices, models train per M (permutation-equivariant GNN scale transfer is left to Section 
+WCET  : , all reported inference latencies (Mean, P99, and Max WCET across Tables 5–6 and Figures 3d, 
+PDV   : = |τtot,m(t) − τtot,m(t−1)| (t ≥ 2), alongside P99 and PDV (P99 − P50).
+gPTP  : and 802.1Qcc CNC) [12], synchronized via IEEE 802.1AS (gPTP) [35], enforces deterministic tran
+TAS   : [MDPI31text] IEEE 802.1Q-2022 (integrating 802.1Qbv TAS, 802.1Qbu frame preemption, and 80
+URLLC : nforces zero ultra-reliable low-latency communication (URLLC) service-level agreement (SLA) vio
+SLA   : latency communication (URLLC) service-level agreement (SLA) violations alongside energy savin
+DAG   : ches; Nie et al. [21] proposed directed acyclic graph (DAG)-based time-triggered co-schedulin
+GAE   : rst | penter=0.20, pstay=0.65, 1.25× | PPO lr / clip / GAE λ | Actor 3×10⁻⁴, Critic 5×10⁻⁴ / 
+KL    : ee) | 140, 10, 8, 18 (scale 0.01) | PPO update / ent / KL | Every 4 ep (4 epochs, mb=32) / c
+ReLU  : nal input to a shared encoder (10→256→256, LayerNorm + ReLU, 136,843 parameters) and Dueling v
+FIFO  : computing (MEC) offloading (Decoupled) [10,11] suffers FIFO contention from vision bursts, cau
+BE    : MEC Partial Offload & DVFS [26,41–43] | × (Wireless/BE) | ○ (Partial/Multi-Task) | × | △ 
+PG    : 0-dim D3QN without CNC coordinator), (5) GCL-PPO (SOTA PG) (identical 10-dim encoder, 10-act

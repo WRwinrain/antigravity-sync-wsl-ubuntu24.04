@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+=== 1. CROSS-EVALUATION ON T2_D0.3_CA_S2 (62 boards) ===
+  D0.3 own 5-param (k3=+2.64) : rms = 0.4764 px
+  D0.3 own FIX_K3  (k3= 0.00) : rms = 0.4814 px
+  D0.3 using D0.5 (K, D)      : rms = 0.5249 px
+  D0.3 using D1.5 (K, D)      : rms = 0.5363 px
+  D0.3 using ZERO distortion  : rms = 0.5398 px
+  D1.5 using D0.3 (K, D 5p)   : rms = 0.2757 px
+  D1.5 using D0.3 (K, D FIXK3): rms = 0.2709 px
+  D1.5 using D0.5 (K, D)      : rms = 0.1650 px
+
+=== 2. LEAVE-ONE-IMAGE-OUT ON T2_D0.3_CA_S2 ===
+  drop 001 (n=53): 5p rms=0.4832 fx=3540.1 k1=-0.022 k2=-0.535 k3=+2.585 | FIX_K3 rms=0.4880 k1=-0.098 k2=+0.256
+  drop 002 (n=55): 5p rms=0.4717 fx=3556.2 k1=-0.022 k2=-0.506 k3=+2.457 | FIX_K3 rms=0.4758 k1=-0.095 k2=+0.242
+  drop 003 (n=54): 5p rms=0.4653 fx=3538.4 k1=-0.007 k2=-0.634 k3=+2.761 | FIX_K3 rms=0.4713 k1=-0.091 k2=+0.222
+  drop 004 (n=56): 5p rms=0.4834 fx=3537.2 k1=-0.023 k2=-0.508 k3=+2.435 | FIX_K3 rms=0.4875 k1=-0.097 k2=+0.251
+  drop 005 (n=57): 5p rms=0.4809 fx=3538.1 k1=-0.029 k2=-0.443 k3=+2.248 | FIX_K3 rms=0.4846 k1=-0.098 k2=+0.257
+  drop 006 (n=53): 5p rms=0.4700 fx=3539.9 k1=+0.007 k2=-0.788 k3=+3.247 | FIX_K3 rms=0.4775 k1=-0.094 k2=+0.222
+  drop 007 (n=53): 5p rms=0.4730 fx=3539.6 k1=-0.017 k2=-0.594 k3=+2.701 | FIX_K3 rms=0.4776 k1=-0.099 k2=+0.240
+  drop 008 (n=53): 5p rms=0.4810 fx=3542.9 k1=-0.014 k2=-0.613 k3=+2.832 | FIX_K3 rms=0.4866 k1=-0.097 k2=+0.252
+
+=== 3. PER-BOARD HOMOGRAPHY RESIDUAL (FLATNESS / CORNER NOISE FLOOR, INDEPENDENT OF K/D!) ===
+  T2_D0.3_CA_S2  : raw_homog_rms mean=0.4245px (p90=0.5600) | undist_homog_rms mean=0.4417px (p90=0.5912)
+  T2_D0.5_CA_S2  : raw_homog_rms mean=0.3804px (p90=0.5720) | undist_homog_rms mean=0.3686px (p90=0.5547)
+  T2_D0.7_CA_S2  : raw_homog_rms mean=0.2685px (p90=0.3726) | undist_homog_rms mean=0.2590px (p90=0.3765)
+  T2_D1.0_CA_S2  : raw_homog_rms mean=0.2201px (p90=0.2968) | undist_homog_rms mean=0.2048px (p90=0.2589)
+  T2_D1.5_CA_S2  : raw_homog_rms mean=0.1456px (p90=0.2238) | undist_homog_rms mean=0.1306px (p90=0.1772)
+
+=== 4. D0.3 ESTIMATED BOARD Z DISTANCES (mm) ===
+  min=231.4mm, med=271.0mm, max=338.6mm (span=107.2mm)
+  D0.3 #001: n=9, Z=[268..275]mm, err_mean=0.428px, err_max=0.544px
+  D0.3 #002: n=7, Z=[231..289]mm, err_mean=0.501px, err_max=0.625px
+  D0.3 #003: n=8, Z=[237..299]mm, err_mean=0.537px, err_max=0.663px
+  D0.3 #004: n=6, Z=[265..279]mm, err_mean=0.397px, err_max=0.510px
+  D0.3 #005: n=5, Z=[265..266]mm, err_mean=0.417px, err_max=0.480px
+  D0.3 #006: n=9, Z=[294..339]mm, err_mean=0.497px, err_max=0.745px
+  D0.3 #007: n=9, Z=[253..286]mm, err_mean=0.487px, err_max=0.627px
+  D0.3 #008: n=9, Z=[264..279]mm, err_mean=0.442px, err_max=0.544px

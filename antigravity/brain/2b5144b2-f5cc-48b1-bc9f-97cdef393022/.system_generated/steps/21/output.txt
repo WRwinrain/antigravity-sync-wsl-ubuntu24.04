@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v3.docx ===
+Paragraphs: 166, Tables: 29, Body words: 7858, Table words: 2448
+Media: [('word/media/image1.png', 28657), ('word/media/image10.png', 417293), ('word/media/image11.png', 399411), ('word/media/image2.png', 2606), ('word/media/image3.png', 3184), ('word/media/image4.png', 2032), ('word/media/image5.png', 839108), ('word/media/image6.png', 618834), ('word/media/image7.png', 499221), ('word/media/image8.png', 786057), ('word/media/image9.png', 520662)]
+  Tbl 2: 10x6, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Literature Category / Study', 'Wired 802.1Qbv GCL', 'Partial Offload & MEC Queue', 'Hard Shield & Slot Mapper', 'Parallel DVFS & 802.3az EEE', 'Real-Time (≤10 ms)']
+  Tbl 3: 4x8, shd={'F2F4F8', 'FAFAFA'}, hdr=['Traffic Class', 'Industrial Sensor Application ', 'Mix', 'Payload Tm (KB)', 'Cm (Mcyc/KB)', 'Deadline wm (ms)']
+  Tbl 20: 2x1, shd={'F2F4F8', 'FAFAFA'}, hdr=['Algorithm 1. Hierarchical 10-A']
+  Tbl 21: 6x6, shd={'F2F4F8', 'FAFAFA'}, hdr=['Scenario', 'Nodes (M)', 'MEC Fedge', 'Traffic Mix (T1/T2/T3)', 'Type 2 Deadline', 'Primary Evaluation Focus']
+  Tbl 22: 8x4, shd={'F2F4F8', 'FAFAFA'}, hdr=['System / Physical Parameter', 'Setting', 'DRL Training Parameter', 'Setting']
+  Tbl 23: 8x12, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat', 'T2P99']
+  Tbl 24: 21x12, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Scenario', 'Method', 'Reward ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Tbl 25: 16x8, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Scenario', 'Comparison', 'Reward Δ [95% CI]', 'pseed / pep,Holm', 'T2 Miss Δ (pseed)', 'T2 P99 Δ (pseed)']
+  Tbl 26: 16x9, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Scenario', 'Model Variant', '|Am|', 'Reward ↑', 'T2 Miss ↓', 'T2P99']
+  Tbl 27: 7x8, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Method', '1-Step R', '40-Step R ↑', 'T1M%', 'T2M% ↓', 'EdgeQ (ms)']
+  Tbl 28: 10x6, shd={'F2F4F8', 'FDF2F2', 'FAFAFA'}, hdr=['Deployment Condition / Perturb', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)', 'GCL T1M%', 'GCL TSN%']
+  Tbl 29: 17x4, shd=set(), hdr=['3GPP', '3rd Generation Partnership Pro', 'ISN', 'Industrial Sensor Network']
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx ===
+Paragraphs: 186, Tables: 12, Body words: 7221, Table words: 2075
+Media: [('word/media/image1.png', 839108), ('word/media/image2.png', 618834), ('word/media/image3.png', 499221), ('word/media/image4.png', 786057), ('word/media/image5.png', 520662), ('word/media/image6.png', 417293), ('word/media/image7.png', 399411)]
+  Tbl 1: 10x6, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['선행 연구 / 범주', '유선 802.1Qbv GCL', '부분 오프로딩·MEC 큐', '경성 쉴드·슬롯 매퍼', '병렬 DVFS & 802.3az EEE', '실시간성 (≤10 ms)']
+  Tbl 2: 4x8, shd={'1B365D', 'F6F8FA', 'FFFFFF'}, hdr=['트래픽 클래스', '센서 노드 유형 및 물리 응용 (PCP 큐)', '비율', '페이로드 Tm (KB)', 'Cm (Mcyc/KB)', '마감 wm (ms)']
+  Tbl 3: 2x1, shd={'1B365D', 'F8F9FA'}, hdr=['Algorithm 1. 계층적 10-행동 GCL-D3Q']
+  Tbl 4: 6x6, shd={'1B365D', 'F6F8FA', 'FFFFFF'}, hdr=['시나리오명', '노드 (M)', 'MEC Fedge', '트래픽 비율 (T1/T2/T3)', 'Type 2 마감', '핵심 검증 목적']
+  Tbl 5: 8x4, shd={'1B365D', 'F6F8FA', 'FFFFFF'}, hdr=['시스템 / 물리 파라미터', '설정값', 'DRL 학습 파라미터', '설정값']
+  Tbl 6: 8x12, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['기법', '보상 ↑', 'T1M%', 'T2M% ↓', 'T2Lat', 'T2P99']
+  Tbl 7: 21x12, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['시나리오', '기법', '보상 ↑', 'T1M%', 'T2M% ↓', 'T2Lat']
+  Tbl 8: 16x8, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['시나리오', '비교 대조', 'Reward Δ [95% CI]', 'pseed / pep,Holm', 'T2 Miss Δ (pseed)', 'T2 P99 Δ (pseed)']
+  Tbl 9: 16x9, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['시나리오', '변형 모델', '|Am|', '보상 ↑', 'T2 Miss ↓', 'T2 P99']
+  Tbl 10: 7x8, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['기법', '1-Step R', '40-Step R ↑', 'T1M%', 'T2M% ↓', 'EdgeQ (ms)']
+  Tbl 11: 10x6, shd={'1B365D', 'F6F8FA', 'FFFFFF', 'FDF2F2'}, hdr=['배포 조건 / 비이상성 요인', 'GCL-D3QN (R / T2M%)', 'CNC-Only (R / T2M%)', 'GCL-PPO (R / T2M%)', 'GCL T1M%', 'GCL TSN%']
+  Tbl 12: 18x4, shd={'1B365D', 'F6F8FA', 'FFFFFF'}, hdr=['Abbreviation', 'Full Term', 'Abbreviation', 'Full Term']

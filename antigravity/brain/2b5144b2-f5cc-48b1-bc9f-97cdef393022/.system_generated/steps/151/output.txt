@@ -1,0 +1,11 @@
+Duration: 30m46s
+Command exited with code 0.
+
+Command output:
+[Wave2:PPO-Ext default] start | ep=1000 | 10-dim
+  [PPO-Ext default | Seed   42 | 382.2s] R=-10.47, T2M=14.79%, T3=24.75ms
+  [PPO-Ext default | Seed  100 | 361.7s] R= -9.92, T2M=12.71%, T3=24.67ms
+  [PPO-Ext default | Seed 2024 | 353.8s] R=-11.66, T2M=16.31%, T3=25.83ms
+  [PPO-Ext default | Seed    7 | 364.2s] R=-10.46, T2M=13.33%, T3=24.58ms
+  [PPO-Ext default | Seed  123 | 339.0s] R=-10.63, T2M=14.56%, T3=25.04ms
+[Wave2:PPO-Ext default] DONE in 1800.9s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/ppo_ext_default.json

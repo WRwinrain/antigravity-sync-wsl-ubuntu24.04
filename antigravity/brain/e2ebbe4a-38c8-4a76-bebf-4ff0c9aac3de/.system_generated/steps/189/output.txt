@@ -1,0 +1,34 @@
+Duration: 1h5m40s
+Command exited with code 0.
+
+Command output:
+=== Launching wave2: 14 jobs, max_workers=8 ===
+[START] wc_mec_default
+[START] wc_mec_congested_edge
+[START] ppo_ext_default
+[START] abl_seed_42
+[START] ppo_ext_congested_edge
+[START] abl_seed_100
+[START] abl_seed_7
+[START] abl_seed_2024
+[OK] wc_mec_congested_edge (1533.5s) -> log=wc_mec_congested_edge.log
+[START] abl_seed_123
+[OK] wc_mec_default (1555.8s) -> log=wc_mec_default.log
+[START] abl_seed_2025
+[OK] abl_seed_7 (2094.0s) -> log=abl_seed_7.log
+[START] abl_seed_314
+[OK] abl_seed_42 (2095.4s) -> log=abl_seed_42.log
+[START] abl_seed_999
+[OK] abl_seed_2024 (2096.0s) -> log=abl_seed_2024.log
+[START] abl_seed_512
+[OK] abl_seed_100 (2120.0s) -> log=abl_seed_100.log
+[START] abl_seed_77
+[OK] ppo_ext_default (2947.1s) -> log=ppo_ext_default.log
+[OK] ppo_ext_congested_edge (2997.8s) -> log=ppo_ext_congested_edge.log
+[OK] abl_seed_123 (1930.3s) -> log=abl_seed_123.log
+[OK] abl_seed_2025 (1966.5s) -> log=abl_seed_2025.log
+[OK] abl_seed_999 (1769.4s) -> log=abl_seed_999.log
+[OK] abl_seed_314 (1772.0s) -> log=abl_seed_314.log
+[OK] abl_seed_77 (1753.5s) -> log=abl_seed_77.log
+[OK] abl_seed_512 (1786.3s) -> log=abl_seed_512.log
+=== wave2 finished in 3882.3s | failed=[] ===

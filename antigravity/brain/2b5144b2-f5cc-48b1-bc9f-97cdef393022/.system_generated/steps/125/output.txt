@@ -1,0 +1,11 @@
+Duration: 30m10s
+Command exited with code 0.
+
+Command output:
+[Wave1:heavy_vision] start | 10-dim | ep=250 | eval=30 | cuda=True
+  [heavy_vision    | Seed   42 | 311.2s] GCL R=-17.37 T2M=26.85% EEE=71.5% | CNC R=-22.12 T2M=39.59% | PPO R=-60.07 T3=34.5ms | Van R=-25.21
+  [heavy_vision    | Seed  100 | 344.9s] GCL R=-15.05 T2M=23.86% EEE=78.4% | CNC R=-21.22 T2M=38.31% | PPO R=-58.67 T3=33.9ms | Van R=-24.62
+  [heavy_vision    | Seed 2024 | 365.2s] GCL R=-15.11 T2M=23.68% EEE=75.4% | CNC R=-21.95 T2M=38.73% | PPO R=-35.35 T3=29.9ms | Van R=-21.46
+  [heavy_vision    | Seed    7 | 365.6s] GCL R=-16.23 T2M=25.85% EEE=80.6% | CNC R=-21.24 T2M=38.30% | PPO R=-30.07 T3=28.5ms | Van R=-23.13
+  [heavy_vision    | Seed  123 | 378.9s] GCL R=-14.68 T2M=22.45% EEE=71.3% | CNC R=-20.84 T2M=37.46% | PPO R=-39.54 T3=30.4ms | Van R=-22.39
+[Wave1:heavy_vision] DONE in 1766.0s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/scenario_heavy_vision.json

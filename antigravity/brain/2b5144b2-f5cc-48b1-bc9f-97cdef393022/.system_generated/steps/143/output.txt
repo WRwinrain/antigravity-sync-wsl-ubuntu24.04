@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+[OK] All 54/54 MDPI ACS references parsed & verified!
+  wu2021      : [('Wu, Y.; Dai, H.-N.; Wang, H. ', False, False), ('Convergence of blockchain and edge computing for secure and scalable IIoT critical infrastructures in Industry 4.0. IEEE Internet Things J.', False, True), (' ', False, False), ('2021', True, False), (', ', False, False), ('8', False, True), (', 2300–2317. https://doi.org/10.1109/JIOT.2020.3025916.', False, False)]
+  ieee8023    : [('IEEE Std 802.3-2022; ', False, False), ('IEEE Standard for Ethernet (Incorporating IEEE 802.3az EEE and IEEE 802.3bz 2.5G/5GBASE-T)', False, True), ('. IEEE: Piscataway, NJ, USA, 2022.', False, False)]
+  kim2021iecon: [('Kim, H.-J.; Lee, K.-C.; Lee, S. A genetic algorithm based scheduling method for automotive Ethernet. In ', False, False), ('Proceedings of the 47th Annual Conference of the IEEE Industrial Electronics Society (IECON)', False, True), (', Toronto, ON, Canada, 13–16 October 2021; pp. 1–5. https://doi.org/10.1109/IECON48115.2021.9589998.', False, False)]
+  schulman2017: [('Schulman, J.; Wolski, F.; Dhariwal, P.; Radford, A.; Klimov, O. Proximal policy optimization algorithms. ', False, False), ('arXiv', False, True), (' ', False, False), ('2017', True, False), (', arXiv:1707.06347.', False, False)]
+  rfc3393     : [('Demichelis, C.; Chimento, P. ', False, False), ('IP Packet Delay Variation Metric for IP Performance Metrics (IPPM)', False, True), ('; RFC 3393; Internet Engineering Task Force (IETF): Fremont, CA, USA, 2002. https://doi.org/10.17487/RFC3393.', False, False)]
+  iec60802    : [('IEC/IEEE 60802:2026; ', False, False), ('Time-Sensitive Networking Profile for Industrial Automation', False, True), ('. IEC/IEEE Joint International Standard: Piscataway, NJ, USA, 2026.', False, False)]
+  gpp22104    : [('3GPP TS 22.104; ', False, False), ('Service Requirements for Cyber-Physical Control Applications in Vertical Domains (Release 18)', False, True), ('. 3rd Generation Partnership Project (3GPP): Sophia Antipolis, France, 2023.', False, False)]
+[OK] All 17/17 native Word OMML equations validated!

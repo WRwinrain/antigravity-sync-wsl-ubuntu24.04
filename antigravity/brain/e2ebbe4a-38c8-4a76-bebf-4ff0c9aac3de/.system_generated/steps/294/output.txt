@@ -1,0 +1,98 @@
+Command exited with code 0.
+
+Command output:
+=== HEADLINE STATS ===
+num_seeds=10, total_runs=50
+vs CNC-Only: R_ep wins=49/50 (max p_t=0.0007529, max p_t_holm=0.002259, max p_W=0.0039)
+vs CNC-Only: T2M  wins=49/50 (max p_t=4.516e-05, max p_t_holm=0.000271, max p_W=0.0039)
+vs CNC-2Pass: R_ep wins=42/50, T2M wins=47/50 (max p_t=0.001148, max p_W=0.0039)
+T2M rel vs CNC-Only: 22.2%–44.0% | vs CNC-2Pass: 9.3%–26.6%
+EEE%: GCL 81.9%–90.7% vs CNC 81.6%–90.6%
+Energy vs CNC: +2.2%–20.5% | IPDV diff: +0.20–+0.41 ms
+Inference mean: 1.62–2.24 ms | P99: 2.08–2.83 ms
+Max WCETs: {'default': 3.02294, 'heavy_vision': 6.1586, 'strict_deadline': 3.47699, 'congested_edge': 2.6211, 'large_scale': 3.48028}
+Train T1M%: Vanilla 1.54–1.56% vs GCL max 0.0000%
+ep_beat=50, rob_ratio=1.86x, k_rev=50, minlp_sp_40=239.6x
+
+=== ABLATION DEFAULT (n=10) ===
+  Vanilla D3QN (Flat 70)             | R=-11.70±1.77 | T2M=28.16% | P99=18.94 | EEE=75.9% | p=3.645e-07, pW=0.0020, w=10/10
+  GCL-PPO (250 ep)                   | R=-10.71±0.52 | T2M=14.65% | P99=18.20 | EEE=85.1% | p=6.948e-10, pW=0.0020, w=10/10
+  CNC-Only (No RL)                   | R= -5.91±0.34 | T2M=20.69% | P99=18.62 | EEE=89.1% | p=1.188e-05, pW=0.0020, w=10/10
+  CNC-2Pass (Iter. BR)               | R= -4.10±0.34 | T2M=15.77% | P99=18.13 | EEE=89.0% | p=0.02474, pW=0.0840, w=9/10
+  GCL-D3QN (Proposed, 13d/5a)        | R= -3.36±0.92 | T2M=11.58% | P99=17.82 | EEE=89.0% | PROP
+  DQN (Flat 70)                      | R=-12.26±4.07 | T2M=27.49% | P99=19.34 | EEE=69.9% | p=0.0001527, pW=0.0020, w=10/10
+  DDQN (Flat 70)                     | R=-12.64±3.20 | T2M=29.88% | P99=18.67 | EEE=73.2% | p=1.834e-05, pW=0.0020, w=10/10
+  GCL-D3QN (+Global Mean, 19-dim)    | R= -3.15±0.27 | T2M=11.04% | P99=17.54 | EEE=89.0% | p=0.4237, pW=1.0000, w=5/10
+  GCL-D3QN (w/o Class Ctx, 10-dim)   | R= -3.28±0.51 | T2M=11.27% | P99=17.63 | EEE=89.0% | p=0.7589, pW=0.4316, w=7/10
+  GCL-D3QN (w/o Det. EEE, 10-act)    | R= -3.36±0.28 | T2M=11.52% | P99=17.60 | EEE=86.6% | p=0.9832, pW=0.1602, w=8/10
+  GCL-D3QN (w/o Shielded Mask)       | R= -3.24±0.40 | T2M=11.36% | P99=17.60 | EEE=89.0% | p=0.5943, pW=0.1934, w=8/10
+  GCL-D3QN (w/o Coop, α=0)           | R= -3.10±0.39 | T2M=11.10% | P99=17.53 | EEE=89.0% | p=0.3609, pW=0.4922, w=4/10
+
+=== ABLATION CONGESTED_EDGE (n=10) ===
+  CNC-Only (No RL)                   | R=-23.26±0.63 | T2M=61.50% | P99=23.30 | EEE=88.9% | p=0.0002952, pW=0.0020, w=10/10
+  CNC-2Pass (Iter. BR)               | R=-22.07±0.72 | T2M=58.33% | P99=23.36 | EEE=88.9% | p=0.001526, pW=0.0039, w=9/10
+  GCL-PPO (250 ep)                   | R=-65.63±23.87 | T2M=85.71% | P99=33.59 | EEE=84.7% | p=0.0002515, pW=0.0020, w=10/10
+  GCL-D3QN (Proposed, 13d/5a)        | R=-17.77±3.25 | T2M=46.39% | P99=22.76 | EEE=89.0% | PROP
+  GCL-D3QN (+Global Mean, 19-dim)    | R=-18.08±2.56 | T2M=46.73% | P99=22.92 | EEE=89.0% | p=0.5627, pW=0.4922, w=6/10
+  GCL-D3QN (w/o Class Ctx, 10-dim)   | R=-18.34±1.97 | T2M=47.37% | P99=23.02 | EEE=89.0% | p=0.4544, pW=0.3223, w=7/10
+  GCL-D3QN (w/o Det. EEE, 10-act)    | R=-18.96±2.69 | T2M=47.88% | P99=22.95 | EEE=75.5% | p=0.2395, pW=0.1602, w=8/10
+  GCL-D3QN (w/o Shielded Mask)       | R=-18.74±3.40 | T2M=48.23% | P99=22.95 | EEE=89.0% | p=0.1898, pW=0.1602, w=7/10
+  GCL-D3QN (w/o Coop, α=0)           | R=-19.29±3.60 | T2M=49.45% | P99=23.29 | EEE=89.0% | p=0.2373, pW=0.2754, w=7/10
+
+=== PPO EXTENDED & T3-FIXED ===
+  default       : 1000ep R=-10.71±0.38 T2M=14.53% T3=24.94ms | T3-Fix R= -4.17±0.49 T2M=13.78% T3= 3.12ms
+  congested_edge: 1000ep R=-46.24±15.63 T2M=74.48% T3=35.70ms | T3-Fix R=-63.25±27.57 T2M=86.52% T3= 3.12ms
+
+=== ROBUSTNESS gcl_reconfig ===
+  K= 10ms: GCL R= -3.36 T2M=11.58% TSN=98.7% | CNC R= -5.91 T2M=20.69% TSN=98.8%
+  K= 20ms: GCL R=-11.66 T2M=23.10% TSN=87.5% | CNC R=-12.27 T2M=28.89% TSN=88.6%
+  K= 50ms: GCL R=-15.06 T2M=29.94% TSN=80.9% | CNC R=-15.06 T2M=33.64% TSN=82.5%
+  K=100ms: GCL R=-16.16 T2M=31.95% TSN=78.5% | CNC R=-15.80 T2M=34.78% TSN=80.5%
+
+=== LAMBDA_Q SWEEP ===
+  lq=0.00: R= -5.91±0.34 T2M=20.69% inf= 2.40ms
+  lq=0.20: R= -3.25±0.54 T2M=12.28% inf= 4.78ms
+  lq=0.40: R= -3.02±0.40 T2M=11.32% inf= 4.77ms
+  lq=0.60: R= -3.07±0.45 T2M=11.12% inf= 4.73ms
+  lq=0.80: R= -3.18±0.63 T2M=11.19% inf= 4.74ms
+  lq=1.00: R= -3.36±0.92 T2M=11.58% inf= 1.68ms
+
+=== THETA_CTRL SWEEP ===
+  th=0.65: R= -4.02 T1M= 0.00% T2M=13.82%
+  th=0.75: R= -3.69 T1M= 0.00% T2M=12.73%
+  th=0.80: R= -3.54 T1M= 0.00% T2M=12.20%
+  th=0.85: R= -3.36 T1M= 0.00% T2M=11.58%
+  th=0.95: R= -3.00 T1M= 0.00% T2M=10.30%
+  th=1.05: R= -3.61 T1M= 5.44% T2M= 9.50%
+  th=1.15: R= -4.90 T1M=13.36% T2M= 9.23%
+
+=== CHECKPOINTS (default) ===
+  ep=1: -46.39±34.72
+  ep=25: -8.12±7.42
+  ep=50: -4.43±1.60
+  ep=75: -3.90±0.89
+  ep=100: -3.53±0.68
+  ep=125: -4.06±1.83
+  ep=150: -3.84±1.74
+  ep=175: -3.86±1.59
+  ep=200: -3.31±0.45
+  ep=225: -3.44±0.50
+  ep=250: -3.51±1.24
+
+=== WC-MEC SUMMARY ===
+  [default]
+    GCL-D3QN (Proposed)   : R= -4.41±0.53 T2M=12.36% T3=2.85ms
+    CNC-Only (No RL)      : R= -6.06±0.39 T2M=19.23% T3=2.98ms
+    CNC-2Pass (Iter. BR)  : R= -4.79±0.38 T2M=15.03% T3=2.96ms
+    GCL-PPO (SOTA PG)     : R= -5.36±1.23 T2M=11.84% T3=2.98ms
+    GCL-D3QN vs CNC-Only (No RL)      : R p=0.001917, T2M p=0.0001884
+    GCL-D3QN vs CNC-2Pass (Iter. BR)  : R p=0.09268, T2M p=0.001853
+    GCL-D3QN vs GCL-PPO (SOTA PG)     : R p=0.05942, T2M p=0.5708
+  [congested_edge]
+    GCL-D3QN (Proposed)   : R=-21.43±0.44 T2M=45.81% T3=3.06ms
+    CNC-Only (No RL)      : R=-25.22±0.63 T2M=55.01% T3=3.81ms
+    CNC-2Pass (Iter. BR)  : R=-23.40±0.64 T2M=50.57% T3=3.70ms
+    GCL-PPO (SOTA PG)     : R=-27.97±4.67 T2M=52.12% T3=4.74ms
+    GCL-D3QN vs CNC-Only (No RL)      : R p=2.892e-06, T2M p=3.133e-07
+    GCL-D3QN vs CNC-2Pass (Iter. BR)  : R p=3.94e-05, T2M p=8.384e-06
+    GCL-D3QN vs GCL-PPO (SOTA PG)     : R p=0.04044, T2M p=0.1402

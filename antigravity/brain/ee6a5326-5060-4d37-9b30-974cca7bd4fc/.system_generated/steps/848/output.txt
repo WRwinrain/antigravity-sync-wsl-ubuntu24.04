@@ -1,0 +1,33 @@
+Command exited with code 1.
+
+Command output:
+=== [1/5] Checking default pure Dataset Manager mode & CLI flags ===
+  OK: DM_DEFAULT_PURE_OK 4.2.0
+=== [2/5] Checking data_collector/app.py launcher defaults ===
+  OK: DC_LAUNCHER_OK 4.2.0 collector
+=== [3/5] Running HTTP E2E for Calibration Compute + Finish Modal Flow ===
+2026-12-21 11:28:32,637 [INFO] dataset_manager: MDV Dataset Manager v4.2.0 시작 (collector_enabled=True, mode=mock, entry=dataset_manager, mock=True, vendored_mdv=False)
+2026-12-21 11:28:32,872 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+  OK: compute(sync=False/True) & batch-undistort verified (RMS=1.0273px)
+=== [4/5] Building & verifying pure dataset_manager standalone bundle ===
+2026-12-21 11:28:34,056 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...
+Traceback (most recent call last):
+  File "/tmp/test_v420_e2e.py", line 270, in <module>
+    assert sub_pure.returncode == 0, f"Pure DM standalone check failed:\n{sub_pure.stdout}\n{sub_pure.stderr}"
+AssertionError: Pure DM standalone check failed:
+
+Traceback (most recent call last):
+  File "/tmp/mdv_v420_e2e_tn91_e2u/dm_standalone/compat/mdv_bridge.py", line 21, in <module>
+    from MDV.io import (
+ModuleNotFoundError: No module named 'MDV'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/tmp/mdv_v420_e2e_tn91_e2u/dm_standalone/compat/mdv_bridge.py", line 36, in <module>
+    from compat.vendored_mdv.io import (  # type: ignore
+  File "/tmp/mdv_v420_e2e_tn91_e2u/dm_standalone/compat/vendored_mdv/io.py", line 6, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+

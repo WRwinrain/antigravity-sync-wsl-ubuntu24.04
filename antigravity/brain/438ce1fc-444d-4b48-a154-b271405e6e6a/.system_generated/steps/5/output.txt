@@ -1,0 +1,117 @@
+Command exited with code 0.
+
+Command output:
+합계 48
+drwxr-xr-x 12 winrain winrain 4096 12월 21 11:29 .
+drwxr-xr-x 19 winrain winrain 4096 12월 16 17:17 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  7 winrain winrain 4096 12월 11 17:33 01_1DToF_sample
+drwxr-xr-x  7 winrain winrain 4096 12월 11 17:33 02_8x8ToF_sample
+drwxr-xr-x  6 winrain winrain 4096 12월 18 10:23 T2_D0.3_CA_S2
+drwxr-xr-x  6 winrain winrain 4096 12월 18 10:23 T2_D0.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 18 10:23 T2_D0.7_CA_S2
+drwxr-xr-x 13 winrain winrain 4096 12월 18 10:23 T2_D1.0_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 18 10:23 T2_D1.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 18 10:22 T2_D2.0_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 18 10:23 T2_D2.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 18 10:22 T2_D3.0_CA_S2
+dataset_manager/app.py
+dataset_manager/build_standalone.py
+dataset_manager/requirements.txt
+dataset_manager/compat/mdv_bridge.py
+dataset_manager/compat/__init__.py
+dataset_manager/README.md
+dataset_manager/routers/raw_collector.py
+dataset_manager/routers/system.py
+dataset_manager/routers/images.py
+dataset_manager/routers/scenarios.py
+dataset_manager/routers/__init__.py
+dataset_manager/routers/dataset_collector.py
+dataset_manager/routers/calibration.py
+dataset_manager/routers/hardware_sensors.py
+dataset_manager/routers/sensor_calibration.py
+dataset_manager/routers/hardware_camera.py
+dataset_manager/schemas/models.py
+dataset_manager/schemas/__init__.py
+dataset_manager/schemas/collector_models.py
+dataset_manager/services/raw_storage_service.py
+dataset_manager/services/calibration_service.py
+dataset_manager/services/image_service.py
+dataset_manager/services/__init__.py
+dataset_manager/services/live_overlay_service.py
+dataset_manager/services/storage_service.py
+dataset_manager/services/sensor_service.py
+dataset_manager/services/hardware_context.py
+dataset_manager/static/css/style.css
+dataset_manager/static/js/sensor_calibration.js
+dataset_manager/static/js/state.js
+dataset_manager/static/js/measurements.js
+dataset_manager/static/js/explorer.js
+dataset_manager/static/js/i18n.js
+dataset_manager/static/js/canvas.js
+dataset_manager/static/js/api.js
+dataset_manager/static/js/collector_core.js
+dataset_manager/static/js/main.js
+dataset_manager/static/js/collector_viewer.js
+dataset_manager/static/js/calibration.js
+dataset_manager/static/js/collector_dataset.js
+dataset_manager/static/index.html
+checkerboard/app.py
+checkerboard/requirements.txt
+MDV/dist.py
+MDV/io.py
+MDV/__init__.py
+MDV/hardware/tof_1d_driver.py
+MDV/hardware/tof_8x8_driver.py
+MDV/hardware/camera_driver.py
+MDV/hardware/sensor_hub.py
+MDV/hardware/__init__.py
+MDV/hardware/types.py
+MDV/hardware/video_sensor_recorder.py
+MDV/hardware/capability_detector.py
+MDV/hardware/sync_capture.py
+MDV/hardware/i2c_scanner.py
+MDV/calibrators/base.py
+MDV/calibrators/__init__.py
+MDV/calibrators/linear.py
+MDV/calibrators/registry.py
+MDV/calibrators/inverse.py
+MDV/visualize.py
+MDV/util.py
+MDV/sensors/samples/.gitkeep
+MDV/sensors/base.py
+MDV/sensors/tof_1d.py
+MDV/sensors/tof_zone.py
+MDV/sensors/presets.json
+MDV/sensors/__init__.py
+MDV/sensors/registry.py
+MDV/estimators/patchrefinerv2.py
+MDV/estimators/base.py
+MDV/estimators/unidepth.py
+MDV/estimators/metadepth.py
+MDV/estimators/__init__.py
+MDV/estimators/depth_anything.py
+MDV/estimators/nddepth.py
+MDV/estimators/metric3d.py
+MDV/estimators/zoedepth.py
+MDV/analysis.py
+MDV/env.py
+scripts/6.run_patchrefinerv2.py
+scripts/2.run_metric3d.py
+scripts/3.run_zoedepth.py
+scripts/4.run_depth_anything.py
+scripts/5.run_nddepth.py
+scripts/7.run_metadepth.py
+scripts/1.run_unidepth.py
+./dataset_manager/routers/dataset_collector.py:179:    found, _ = cv2.findChessboardCorners(gray_chk, (pw, ph), flags)
+./dataset_manager/routers/dataset_collector.py:181:        found, _ = cv2.findChessboardCorners(gray_chk, (ph, pw), flags)
+./dataset_manager/services/calibration_service.py:15:CORNERS_CACHE_FILENAME = "calib_corners_cache.json"
+./dataset_manager/services/calibration_service.py:208:  ret, corners = cv2.findChessboardCorners(work_crop, pattern_h, flags)
+./dataset_manager/services/calibration_service.py:216:    ret, corners = cv2.findChessboardCorners(work_crop, pattern_v, flags)
+./dataset_manager/services/calibration_service.py:459:  cv2.findChessboardCorners는 대칭 보드의 시작 코너(0번)를 좌상단(roll≈0°) 또는
+./dataset_manager/services/live_overlay_service.py:470:                found, corners = cv2.findChessboardCorners(gray, (pw, ph), flags)
+./dataset_manager/services/live_overlay_service.py:472:                    found, corners = cv2.findChessboardCorners(gray, (ph, pw), flags)
+./backup/dataset_manager_v3.5/services/calibration_service.py:15:CORNERS_CACHE_FILENAME = "calib_corners_cache.json"
+./backup/dataset_manager_v3.5/services/calibration_service.py:208:  ret, corners = cv2.findChessboardCorners(work_crop, pattern_h, flags)
+./backup/dataset_manager_v3.5/services/calibration_service.py:216:    ret, corners = cv2.findChessboardCorners(work_crop, pattern_v, flags)
+./checkerboard/app.py:512:                            <p class="text-xs text-gray-500 mt-1">OpenCV <code class="bg-blue-100 px-1 rounded">findChessboardCorners</code> 기준 내부 교차점 개수입니다.</p>

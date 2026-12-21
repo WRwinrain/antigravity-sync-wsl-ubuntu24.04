@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Top keys: ['version', 'timestamp', 'encoder_dim', 'use_global_context_default', 'seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'milp_optimality_gap', 'training_curves', 'p1_supplementary']
+
+--- ISOLATED TIMING (mean / p99 / max) ---
+
+--- SCENARIO SUMMARIES (key metrics) ---
+
+--- SEED STATS (ablation) ---
+KEY: milp_optimality_gap

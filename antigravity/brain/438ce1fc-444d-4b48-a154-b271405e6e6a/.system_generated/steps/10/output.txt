@@ -1,0 +1,123 @@
+Command exited with code 0.
+
+Command output:
+=== test_dataset/T2_D0.3_CA_S2 ===
+합계 117568
+drwxr-xr-x 2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 6 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:13 '001. Image_20260828221301819.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:15 '002. Image_20260828221506384.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:17 '003. Image_20260828221748310.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:19 '004. Image_20260828221912019.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:20 '005. Image_20260828222047787.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:22 '006. Image_20260828222232510.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:24 '007. Image_20260828222421634.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 13:35 '008. Image_20260828223515504.bmp'
+-rw-r--r-- 1 winrain winrain      350  8월 28 13:35  calib_config.json
+-rw-r--r-- 1 winrain winrain    10811  8월 28 13:35  calib_corners_cache.json
+-rw-r--r-- 1 winrain winrain     5174  8월 28 13:35  calib_result.json
+=== test_dataset/T2_D0.5_CA_S2 ===
+합계 205840
+drwxr-xr-x 2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 6 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:32 '001. Image_20260828203217588.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:33 '002. Image_20260828203358022.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:35 '003. Image_20260828203553526.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:39 '004. Image_20260828203951920.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:40 '005. Image_20260828204055624.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:43 '006. Image_20260828204343129.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:47 '007. Image_20260828204731301.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:58 '008. Image_20260828205835017.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 11:59 '009. Image_20260828205932326.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 12:00 '010. Image_20260828210006650.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 12:01 '011. Image_20260828210128038.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 12:02 '012. Image_20260828210202625.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 12:04 '013. Image_20260828210436411.bmp'
+-rw-r--r-- 1 winrain winrain 15040566  8월 28 12:06 '014. Image_20260828210607346.bmp'
+-rw-r--r-- 1 winrain winrain      352  8월 28 12:15  calib_config.json
+-rw-r--r-- 1 winrain winrain   131301  8월 28 12:18  calib_corners_cache.json
+-rw-r--r-- 1 winrain winrain     7494  8월 28 12:18  calib_result.json
+=== test_dataset/T2_D0.7_CA_S2 ===
+합계 102968
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 15 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:36 '001. Image_20260828193611805.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:43 '002. Image_20260828194306619.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:45 '003. Image_20260828194521210.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:48 '004. Image_20260828194811401.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:50 '005. Image_20260828195039764.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:53 '006. Image_20260828195329538.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 10:57 '007. Image_20260828195755867.bmp'
+-rw-r--r--  1 winrain winrain      352  8월 28 10:58  calib_config.json
+-rw-r--r--  1 winrain winrain   104466  8월 28 11:00  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4820  8월 28 11:00  calib_result.json
+=== test_dataset/T2_D1.0_CA_S2 ===
+합계 102972
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 13 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:20 '001. Image_20260828182004454.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:33 '003. Image_20260828183310120.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:34 '004. Image_20260828183444117.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:38 '005. Image_20260828183803000.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:39 '006. Image_20260828183954645.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:42 '007. Image_20260828184255240.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 09:54 '008. Image_20260828185429458.bmp'
+-rw-r--r--  1 winrain winrain      354  8월 28 09:10  calib_config.json
+-rw-r--r--  1 winrain winrain   108908  8월 28 09:58  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4828  8월 28 09:58  calib_result.json
+=== test_dataset/T2_D1.5_CA_S2 ===
+합계 103012
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 15 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:12 '001. Image_20260828161229792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:15 '002. Image_20260828161509792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:18 '003. Image_20260828161822563.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:23 '004. Image_20260828162306849.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:26 '005. Image_20260828162638810.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:29 '006. Image_20260828162927295.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:31 '007. Image_20260828163129328.bmp'
+-rw-r--r--  1 winrain winrain      354  8월 28 07:31  calib_config.json
+-rw-r--r--  1 winrain winrain   151292  8월 28 07:34  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4835  8월 28 07:34  calib_result.json
+=== test_dataset/T2_D2.0_CA_S2 ===
+합계 103012
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:22  .
+drwxr-xr-x 15 winrain winrain     4096 12월 18 10:22  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:12 '001. Image_20260828161229792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:15 '002. Image_20260828161509792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:18 '003. Image_20260828161822563.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:23 '004. Image_20260828162306849.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:26 '005. Image_20260828162638810.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:29 '006. Image_20260828162927295.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:31 '007. Image_20260828163129328.bmp'
+-rw-r--r--  1 winrain winrain      354  8월 28 07:31  calib_config.json
+-rw-r--r--  1 winrain winrain   151292  8월 28 07:34  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4835  8월 28 07:34  calib_result.json
+=== test_dataset/T2_D2.5_CA_S2 ===
+합계 103012
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:23  .
+drwxr-xr-x 15 winrain winrain     4096 12월 18 10:23  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:12 '001. Image_20260828161229792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:15 '002. Image_20260828161509792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:18 '003. Image_20260828161822563.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:23 '004. Image_20260828162306849.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:26 '005. Image_20260828162638810.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:29 '006. Image_20260828162927295.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:31 '007. Image_20260828163129328.bmp'
+-rw-r--r--  1 winrain winrain      354  8월 28 07:31  calib_config.json
+-rw-r--r--  1 winrain winrain   151292  8월 28 07:34  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4835  8월 28 07:34  calib_result.json
+=== test_dataset/T2_D3.0_CA_S2 ===
+합계 103012
+drwxr-xr-x  2 winrain winrain     4096 12월 18 10:22  .
+drwxr-xr-x 15 winrain winrain     4096 12월 18 10:22  ..
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:12 '001. Image_20260828161229792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:15 '002. Image_20260828161509792.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:18 '003. Image_20260828161822563.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:23 '004. Image_20260828162306849.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:26 '005. Image_20260828162638810.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:29 '006. Image_20260828162927295.bmp'
+-rw-r--r--  1 winrain winrain 15040566  8월 28 07:31 '007. Image_20260828163129328.bmp'
+-rw-r--r--  1 winrain winrain      354  8월 28 07:31  calib_config.json
+-rw-r--r--  1 winrain winrain   151292  8월 28 07:34  calib_corners_cache.json
+-rw-r--r--  1 winrain winrain     4835  8월 28 07:34  calib_result.json

@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/app.py:2:"""MDV Dataset Manager & Integrated Data Collector (v4.2.0).
+dataset_manager/app.py:77:            "MDV Dataset Manager v4.2.0 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+dataset_manager/app.py:91:            "MDV Dataset Manager v4.2.0 시작 (순수 Dataset Manager 모드, standalone=%s, vendored_mdv=%s)",
+dataset_manager/app.py:100:    version="4.2.0",
+dataset_manager/build_standalone.py:63:# MDV Dataset Manager v4.2.0 (Standalone — Pure Dataset & Calibration Manager)
+dataset_manager/build_standalone.py:74:# MDV Dataset Manager + Data Collector v4.2.0 (Standalone Bundle)
+dataset_manager/build_standalone.py:95:STANDALONE_README_PURE = """# MDV Dataset Manager v4.2.0 (Standalone · Pure)
+dataset_manager/build_standalone.py:115:STANDALONE_README_WITH_COLLECTOR = """# MDV Dataset Manager + Data Collector v4.2.0 (Standalone)
+dataset_manager/build_standalone.py:123:# 기본 실행 (Dataset Manager로 시작, 카메라 감지 시 헤더 v4.2.0 옆 [🎥 Data Collector] 자동 활성화)
+dataset_manager/build_standalone.py:136:- 기본 진입 화면은 **MDV Dataset Manager**이며, 카메라(Hikrobot GenTL 메인 또는 USB/UVC 웹캠)가 인식되면 상단 `v4.2.0` 옆 **`🎥 Data Collector`** 버튼이 자동으로 활성화됩니다.
+dataset_manager/requirements.txt:2:# MDV Dataset Manager & Integrated Data Collector (v4.2.0)
+dataset_manager/README.md:1:# MDV Dataset Manager v4.2.0 (단일 코드베이스 · 순수 데이터셋 관리 & 선택적 Collector 연동)
+dataset_manager/README.md:26:  - `--enable-collector` (또는 `--mock`, `--force-collector`) 지정 시 카메라(Hikrobot GenTL 메인 또는 USB/UVC 웹캠)가 인식되면 상단 `v4.2.0` 옆 **`🎥 Data Collector`** 버튼이 활성화됩니다.
+dataset_manager/README.md:46:- `--include-collector` 번들은 실행 시 **Dataset Manager 화면으로 시작**하되, 카메라가 감지되면 별도 플래그 없이도 상단 `v4.2.0` 옆 **`🎥 Data Collector`** 버튼이 자동 활성화됩니다(`--disable-collector`로 비활성화 가능).
+dataset_manager/static/js/calibration.js:409:        const data = await API.postJSON('/api/calibration/compute', {
+dataset_manager/static/js/collector_dataset.js:569:            const compRes = await API.postJSON('/api/calibration/compute', {
+dataset_manager/static/index.html:26:            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.2.0</span>
+data_collector/README.md:1:# MDV Data Collector & Dataset Manager v4.2.0 (단일 코드베이스 듀얼 실행·배포)
+data_collector/README.md:25:  - `data_collector/app.py` 및 Data Collector 단독 번들 실행 시 카메라(Hikrobot GenTL 메인 또는 USB/UVC 웹캠)가 인식되면 헤더 `v4.2.0` 옆 **`🎥 Data Collector`** 기능과 함께 **처음부터 Data Collector 실시간 뷰어 화면으로 자동 진입**합니다.
+data_collector/README.md:51:1. **기본 접속 (`/`)**: `dataset_manager` 실행 시 순수 `MDV Dataset Manager` 화면(`--enable-collector` 시 `v4.2.0` 옆 조건부 `🎥 Data Collector` 바로가기), `data_collector` 실행 시 `Data Collector` 실시간 뷰어 바로 진입.
+
+    <!-- 선택된 대상 이미지 확대 미리보기 모달 -->
+    <div id="dcImageZoomModal" onclick="if(event.target === this) closeModal('dcImageZoomModal')"
+         class="fixed inset-0 bg-black/90 flex items-center justify-center hidden z-[105] p-6">
+        <div class="bg-gray-900 border border-teal-500/80 rounded-xl max-w-[90vw] max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+            <div class="px-4 py-2 bg-gray-950 border-b border-gray-800 flex items-center justify-between text-xs">
+                <span id="dcImageZoomTitle" class="font-mono font-bold text-teal-200 truncate">-</span>
+                <button type="button" onclick="closeModal('dcImageZoomModal')" class="text-gray-400 hover:text-white px-2">✕</button>
+            </div>
+            <div class="p-3 bg-black flex items-center justify-center overflow-auto">
+                <img id="dcImageZoomImg" alt="Zoomed Target Image" class="max-w-[84vw] max-h-[78vh] object-contain rounded">
+            </div>
+        </div>
+    </div>
+
+    <!-- 모듈형 프론트엔드 스크립트 로드 (캐시 방지 쿼리 적용) -->
+    <script src="/static/js/i18n.js?v=6.5"></script>
+    <script src="/static/js/state.js?v=6.0"></script>
+    <script src="/static/js/api.js?v=4.5"></script>
+    <script src="/static/js/canvas.js?v=4.4"></script>
+    <script src="/static/js/explorer.js?v=6.4"></script>
+    <script src="/static/js/calibration.js?v=6.0"></script>
+    <script src="/static/js/sensor_calibration.js?v=6.0"></script>
+    <script src="/static/js/measurements.js?v=5.7"></script>
+    <script src="/static/js/collector_core.js?v=1.5"></script>
+    <script src="/static/js/collector_viewer.js?v=1.3"></script>
+    <script src="/static/js/collector_dataset.js?v=1.5"></script>
+    <script src="/static/js/main.js?v=6.4"></script>
+</body>
+</html>

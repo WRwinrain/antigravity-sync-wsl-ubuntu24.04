@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/i18n.js:159:        sc_k3_label: "고차 왜곡 수렴성 (k3):",
+dataset_manager/static/js/i18n.js:894:        sc_k3_label: "High-Order Stability (k3):",
+dataset_manager/static/js/main.js:43:    ['inlinePatW', 'inlinePatH', 'inlineSqSize'].forEach(id => {
+dataset_manager/static/js/calibration.js:6:    const inlineS = document.getElementById('inlineSqSize');
+dataset_manager/static/js/calibration.js:26:    const inlineS = document.getElementById('inlineSqSize');
+dataset_manager/static/js/calibration.js:66:    const btnRecompute = document.getElementById('btnManualCalibCompute');
+dataset_manager/static/js/calibration.js:84:    ['inlinePatW', 'inlinePatH', 'inlineSqSize'].forEach(id => {
+dataset_manager/static/js/calibration.js:389:            document.getElementById('calibResultStats').classList.add('hidden');
+dataset_manager/static/js/calibration.js:419:            document.getElementById('calibResultStats').classList.add('hidden');
+dataset_manager/static/js/calibration.js:471:    document.getElementById('calibResultStats').classList.remove('hidden');
+dataset_manager/static/js/calibration.js:497:        const elK3 = document.getElementById('sc_k3');
+dataset_manager/static/index.html:927:                            <button id="btnManualCalibCompute" onclick="runManualCalibrationCompute()" class="w-full bg-blue-600 hover:bg-blue-500 text-white text-xs py-2 rounded font-semibold shadow transition" data-i18n="btn_manual_compute">
+dataset_manager/static/index.html:950:                        <div id="calibResultStats" class="bg-gray-900/60 p-3 rounded border border-gray-700 space-y-2.5 hidden">
+dataset_manager/static/index.html:979:                                    <span class="text-gray-400" data-i18n="sc_k3_label">고차 왜곡 수렴성 (k3):</span>
+dataset_manager/static/index.html:980:                                    <span id="sc_k3" class="font-mono font-bold">-</span>
+dataset_manager/static/index.html:1040:                                        <input type="number" step="0.1" id="inlineSqSize" value="20.0"

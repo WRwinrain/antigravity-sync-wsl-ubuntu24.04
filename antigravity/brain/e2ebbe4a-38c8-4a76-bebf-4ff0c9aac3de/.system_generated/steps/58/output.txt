@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+=== SEED-LEVEL STATS (GCL-D3QN vs CNC-Only / GCL-PPO / Vanilla D3QN) ===
+[default]
+  GCL-D3QN vs CNC-Only (No RL)  : Rep Δ=+2.31 p=3.184e-05 (holm=0.0001592) wins=5/5 | T2M Δ=-8.60 p=6.175e-06 (holm=4.322e-05) wins=5/5 | E Δ=+0.0098 p=0.03666
+  GCL-D3QN vs GCL-PPO (SOTA PG) : Rep Δ=+9.17 p=0.000416 (holm=0.003328) wins=5/5 | T2M Δ=-5.15 p=0.02097 (holm=0.1048) wins=5/5 | E Δ=+0.0043 p=0.5945
+  GCL-D3QN vs Vanilla D3QN      : Rep Δ=+6.77 p=0.0051 (holm=0.0357) wins=5/5 | T2M Δ=-13.01 p=0.02016 (holm=0.09725) wins=5/5 | E Δ=-0.0079 p=0.03307
+[heavy_vision]
+  GCL-D3QN vs CNC-Only (No RL)  : Rep Δ=+5.78 p=0.0001232 (holm=0.000616) wins=5/5 | T2M Δ=-13.94 p=1.547e-05 (holm=0.0001237) wins=5/5 | E Δ=+0.0201 p=0.0121
+  GCL-D3QN vs GCL-PPO (SOTA PG) : Rep Δ=+29.05 p=0.008495 (holm=0.06796) wins=5/5 | T2M Δ=-33.34 p=0.008505 (holm=0.06796) wins=5/5 | E Δ=+0.0145 p=0.3106
+  GCL-D3QN vs Vanilla D3QN      : Rep Δ=+7.67 p=0.0001491 (holm=0.001193) wins=5/5 | T2M Δ=-11.64 p=0.0004021 (holm=0.002253) wins=5/5 | E Δ=-0.0036 p=0.4401
+[strict_deadline]
+  GCL-D3QN vs CNC-Only (No RL)  : Rep Δ=+0.72 p=0.01032 (holm=0.05162) wins=5/5 | T2M Δ=-5.93 p=0.0001763 (holm=0.001058) wins=5/5 | E Δ=+0.0071 p=0.01093
+  GCL-D3QN vs GCL-PPO (SOTA PG) : Rep Δ=+6.74 p=0.03858 (holm=0.3086) wins=5/5 | T2M Δ=-7.46 p=0.3374 (holm=1) wins=4/5 | E Δ=+0.0130 p=0.1134
+  GCL-D3QN vs Vanilla D3QN      : Rep Δ=+12.19 p=0.02209 (holm=0.1546) wins=5/5 | T2M Δ=-34.48 p=0.03407 (holm=0.1853) wins=4/5 | E Δ=-0.0097 p=0.03089
+[congested_edge]
+  GCL-D3QN vs CNC-Only (No RL)  : Rep Δ=+3.89 p=0.008328 (holm=0.03331) wins=5/5 | T2M Δ=-13.32 p=0.001456 (holm=0.01019) wins=5/5 | E Δ=+0.0167 p=0.01876
+  GCL-D3QN vs GCL-PPO (SOTA PG) : Rep Δ=+43.79 p=0.006146 (holm=0.04717) wins=5/5 | T2M Δ=-37.53 p=0.005896 (holm=0.04717) wins=5/5 | E Δ=+0.0241 p=0.09724
+  GCL-D3QN vs Vanilla D3QN      : Rep Δ=+6.64 p=0.006178 (holm=0.04942) wins=5/5 | T2M Δ=-9.25 p=0.03775 (holm=0.1887) wins=5/5 | E Δ=-0.0037 p=0.5554
+[large_scale]
+  GCL-D3QN vs CNC-Only (No RL)  : Rep Δ=+3.07 p=5.265e-07 (holm=3.686e-06) wins=5/5 | T2M Δ=-10.31 p=1.069e-08 (holm=8.55e-08) wins=5/5 | E Δ=+0.0188 p=0.003141
+  GCL-D3QN vs GCL-PPO (SOTA PG) : Rep Δ=+26.53 p=0.06757 (holm=0.3379) wins=5/5 | T2M Δ=-28.00 p=0.08889 (holm=0.3379) wins=5/5 | E Δ=+0.0452 p=0.01793
+  GCL-D3QN vs Vanilla D3QN      : Rep Δ=+7.88 p=3.585e-05 (holm=0.0002868) wins=5/5 | T2M Δ=-17.02 p=0.0004028 (holm=0.002417) wins=5/5 | E Δ=-0.0125 p=0.1172
+
+=== LAMBDA_Q SWEEP ===
+  lq=0.00: R=-5.89±0.32, T2M=20.57%, inf=2.53±0.06
+  lq=0.20: R=-3.23±0.35, T2M=11.90%, inf=4.70±0.06
+  lq=0.40: R=-3.34±0.37, T2M=11.69%, inf=4.70±0.10
+  lq=0.60: R=-3.45±0.38, T2M=11.72%, inf=4.69±0.08
+  lq=0.80: R=-3.52±0.33, T2M=11.87%, inf=4.67±0.07
+  lq=1.00: R=-3.58±0.28, T2M=11.96%, inf=1.48±0.01
+
+=== THETA_CTRL SWEEP ===
+  th=0.65: R=-4.19, T1M=0.00%, T2M=14.19%
+  th=0.75: R=-3.91, T1M=0.00%, T2M=13.18%
+  th=0.80: R=-3.76, T1M=0.00%, T2M=12.60%
+  th=0.85: R=-3.58, T1M=0.00%, T2M=11.96%
+  th=0.95: R=-3.20, T1M=0.00%, T2M=10.60%
+  th=1.05: R=-3.75, T1M=5.34%, T2M=9.72%
+  th=1.15: R=-5.08, T1M=13.41%, T2M=9.51%
+
+=== ROBUSTNESS ===
+  [payload_noise]
+    val=  0 CNC-Only (No RL)      : R=-5.89, T1M=0.00%, T2M=20.57%, TSN=98.8%
+    val=  0 GCL-D3QN (Proposed)   : R=-3.58, T1M=0.00%, T2M=11.96%, TSN=98.7%
+    val=  0 GCL-PPO (SOTA PG)     : R=-12.75, T1M=0.00%, T2M=17.11%, TSN=98.8%
+    val= 10 CNC-Only (No RL)      : R=-6.69, T1M=0.00%, T2M=22.11%, TSN=97.7%
+    val= 10 GCL-D3QN (Proposed)   : R=-3.86, T1M=0.00%, T2M=12.14%, TSN=97.7%
+    val= 10 GCL-PPO (SOTA PG)     : R=-13.09, T1M=0.00%, T2M=17.23%, TSN=97.6%
+    val= 20 CNC-Only (No RL)      : R=-7.65, T1M=0.49%, T2M=23.27%, TSN=96.6%
+    val= 20 GCL-D3QN (Proposed)   : R=-4.22, T1M=0.49%, T2M=12.25%, TSN=96.9%
+    val= 20 GCL-PPO (SOTA PG)     : R=-13.47, T1M=0.49%, T2M=17.35%, TSN=96.5%
+  [clock_sync]
+    val=  0 CNC-Only (No RL)      : R=-5.89, T1M=0.00%, T2M=20.57%, TSN=98.8%
+    val=  0 GCL-D3QN (Proposed)   : R=-3.58, T1M=0.00%, T2M=11.96%, TSN=98.7%
+    val=  0 GCL-PPO (SOTA PG)     : R=-12.75, T1M=0.00%, T2M=17.11%, TSN=98.8%
+    val= 20 CNC-Only (No RL)      : R=-6.09, T1M=0.00%, T2M=20.85%, TSN=98.6%
+    val= 20 GCL-D3QN (Proposed)   : R=-3.74, T1M=0.00%, T2M=12.13%, TSN=98.5%
+    val= 20 GCL-PPO (SOTA PG)     : R=-12.99, T1M=0.00%, T2M=17.30%, TSN=98.4%
+    val= 50 CNC-Only (No RL)      : R=-6.36, T1M=0.00%, T2M=21.13%, TSN=98.3%
+    val= 50 GCL-D3QN (Proposed)   : R=-4.03, T1M=0.00%, T2M=12.45%, TSN=98.1%
+    val= 50 GCL-PPO (SOTA PG)     : R=-13.36, T1M=0.00%, T2M=17.62%, TSN=97.9%
+    val=100 CNC-Only (No RL)      : R=-6.90, T1M=0.00%, T2M=21.69%, TSN=97.6%
+    val=100 GCL-D3QN (Proposed)   : R=-4.51, T1M=0.00%, T2M=13.00%, TSN=97.5%
+    val=100 GCL-PPO (SOTA PG)     : R=-13.93, T1M=0.00%, T2M=18.15%, TSN=97.1%
+  [gcl_reconfig]
+    val= 10 CNC-Only (No RL)      : R=-5.89, T1M=0.00%, T2M=20.57%, TSN=98.8%
+    val= 10 GCL-D3QN (Proposed)   : R=-3.58, T1M=0.00%, T2M=11.96%, TSN=98.7%
+    val= 10 GCL-PPO (SOTA PG)     : R=-12.75, T1M=0.00%, T2M=17.11%, TSN=98.8%
+    val= 20 CNC-Only (No RL)      : R=-12.22, T1M=0.00%, T2M=28.79%, TSN=88.7%
+    val= 20 GCL-D3QN (Proposed)   : R=-12.05, T1M=0.00%, T2M=23.58%, TSN=87.5%
+    val= 20 GCL-PPO (SOTA PG)     : R=-23.54, T1M=0.00%, T2M=29.70%, TSN=86.7%
+    val= 50 CNC-Only (No RL)      : R=-14.99, T1M=0.00%, T2M=33.45%, TSN=82.5%
+    val= 50 GCL-D3QN (Proposed)   : R=-15.44, T1M=0.00%, T2M=30.52%, TSN=80.9%
+    val= 50 GCL-PPO (SOTA PG)     : R=-27.68, T1M=0.00%, T2M=37.35%, TSN=79.4%
+    val=100 CNC-Only (No RL)      : R=-15.76, T1M=0.00%, T2M=34.59%, TSN=80.6%
+    val=100 GCL-D3QN (Proposed)   : R=-16.51, T1M=0.00%, T2M=32.41%, TSN=78.7%
+    val=100 GCL-PPO (SOTA PG)     : R=-29.05, T1M=0.00%, T2M=39.68%, TSN=76.9%
+  [theta=0.80 @ ±20%]
+    GCL-PPO (SOTA PG)     : R=-13.65, T1M=0.00%, T2M=18.31%, TSN=96.5%
+    CNC-Only (No RL)      : R=-7.82, T1M=0.00%, T2M=24.14%, TSN=96.6%
+    GCL-D3QN (Proposed)   : R=-4.32, T1M=0.00%, T2M=12.86%, TSN=97.0%

@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+=== v3 seed_level_stats strict_deadline & large_scale ===
+v3 [strict_deadline] GCL-D3QN vs CNC-Only (No RL)  : Rep p=0.002672 (holm=0.010689898869895267), T2M p=2.701e-05
+v3 [strict_deadline] GCL-D3QN vs GCL-PPO (SOTA PG) : Rep p=0.03128 (holm=0.21898841983393905), T2M p=0.3083
+v3 [strict_deadline] GCL-D3QN vs Vanilla D3QN      : Rep p=0.001779 (holm=0.012450924146392013), T2M p=0.002189
+v3 [large_scale    ] GCL-D3QN vs CNC-Only (No RL)  : Rep p=0.005238 (holm=0.010476252720076245), T2M p=0.001337
+v3 [large_scale    ] GCL-D3QN vs GCL-PPO (SOTA PG) : Rep p=0.007118 (holm=0.04982466471410836), T2M p=0.05863
+v3 [large_scale    ] GCL-D3QN vs Vanilla D3QN      : Rep p=0.005729 (holm=0.0401023601934825), T2M p=0.006076
+
+=== v3 vs v4 default energy p_seed vs CNC-Only ===
+v3 default E vs CNC: {'mean_prop': 0.081835, 'mean_base': 0.072187, 'diff': 0.009649, 'ci95_lo': -0.002009, 'ci95_hi': 0.021306, 't_stat': 2.298, 'p_t_seed': 0.08312016711682095, 'p_w_seed': 0.125, 'cohens_d_seed': 1.0277, 'wins_out_of_5': 1, 'p_t_seed_holm': 0.08312016711682095}
+v4 default E vs CNC: {'mean_prop': 0.081985, 'mean_base': 0.072187, 'diff': 0.009799, 'ci95_lo': 0.000988, 'ci95_hi': 0.01861, 't_stat': 3.0877, 'p_t_seed': 0.0366553153278233, 'p_w_seed': 0.125, 'cohens_d_seed': 1.3809, 'wins_out_of_5': 1, 'p_t_seed_holm': 0.0366553153278233}
+v3 large_scale E vs CNC: {'mean_prop': 0.162391, 'mean_base': 0.162117, 'diff': 0.000274, 'ci95_lo': -0.015968, 'ci95_hi': 0.016515, 't_stat': 0.0468, 'p_t_seed': 0.9649119500934682, 'p_w_seed': 1.0, 'cohens_d_seed': 0.0209, 'wins_out_of_5': 2, 'p_t_seed_holm': 0.9649119500934682}
+v4 large_scale E vs CNC: {'mean_prop': 0.180893, 'mean_base': 0.162117, 'diff': 0.018776, 'ci95_lo': 0.010573, 'ci95_hi': 0.026978, 't_stat': 6.3553, 'p_t_seed': 0.0031413223177623557, 'p_w_seed': 0.0625, 'cohens_d_seed': 2.8422, 'wins_out_of_5': 0, 'p_t_seed_holm': 0.006282644635524711}

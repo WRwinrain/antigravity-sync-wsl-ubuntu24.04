@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v2.docx: prose=7765w, tables+eq=2860w (eq_tbls=21, other_tbls=15), refs=1663w, TOTAL=12288w
+TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx: prose=8269w, tables+eq=2520w (eq_tbls=0, other_tbls=14), refs=1664w, TOTAL=12453w

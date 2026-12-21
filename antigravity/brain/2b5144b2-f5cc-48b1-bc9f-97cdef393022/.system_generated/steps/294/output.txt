@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/2b5144b2-f5cc-48b1-bc9f-97cdef393022/scratch/audit_v4_manuscripts.py", line 185, in <module>
+    main()
+  File "/home/winrain/.gemini/antigravity/brain/2b5144b2-f5cc-48b1-bc9f-97cdef393022/scratch/audit_v4_manuscripts.py", line 173, in main
+    res_en = audit_docx(EN_DOCX, "EN_v4", fig_hashes, master)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/.gemini/antigravity/brain/2b5144b2-f5cc-48b1-bc9f-97cdef393022/scratch/audit_v4_manuscripts.py", line 114, in audit_docx
+    timing = master["isolated_timing_4thread"]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'isolated_timing_4thread'

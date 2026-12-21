@@ -1,0 +1,289 @@
+Command exited with code 0.
+
+Command output:
+=== Metric3D HourglassDecoder configs ===
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+model = dict(
+    backbone=dict(
+        pretrained=False,
+    )
+)
+
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        img_size=(512, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.3, 150),
+    crop_size = (544, 1216),
+) 
+
+batchsize_per_gpu = 2
+thread_per_gpu = 4
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+model = dict(
+    backbone=dict(
+        pretrained=False,
+    )
+)
+
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        img_size=(512, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.3, 150),
+    crop_size = (544, 1216),
+) 
+
+batchsize_per_gpu = 2
+thread_per_gpu = 4
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+model = dict(
+    backbone=dict(
+        pretrained=False,
+    )
+)
+
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        img_size=(512, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.3, 150),
+    crop_size = (512, 1088),
+) 
+
+batchsize_per_gpu = 2
+thread_per_gpu = 4
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+model = dict(
+    backbone=dict(
+        pretrained=False,
+    )
+)
+
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        img_size=(512, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.3, 150),
+    crop_size = (480, 1216),
+) 
+
+batchsize_per_gpu = 2
+thread_per_gpu = 4
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+import numpy as np
+model=dict(
+    decode_head=dict(
+        type='RAFTDepthNormalDPT5',
+        iters=8,
+        n_downsample=2,
+        detach=False,
+    )
+)
+
+
+max_value = 200
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        # img_size=(540, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.1, max_value),
+    crop_size = (616, 1064),  # %28 = 0
+     clip_depth_range=(0.1, 200),
+    vit_size=(616,1064)
+) 
+
+batchsize_per_gpu = 1
+thread_per_gpu = 1
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+import numpy as np
+model=dict(
+    decode_head=dict(
+        type='RAFTDepthNormalDPT5',
+        iters=8,
+        n_downsample=2,
+        detach=False,
+    )
+)
+
+
+max_value = 200
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        # img_size=(540, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.1, max_value),
+    crop_size = (616, 1064),  # %28 = 0
+     clip_depth_range=(0.1, 200),
+    vit_size=(616,1064)
+) 
+
+batchsize_per_gpu = 1
+thread_per_gpu = 1
+
+==> depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py <==
+_base_=[
+       '../_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py',
+       '../_base_/datasets/_data_base_.py',
+       '../_base_/default_runtime.py',
+       ]
+
+import numpy as np
+model=dict(
+    decode_head=dict(
+        type='RAFTDepthNormalDPT5',
+        iters=4,
+        n_downsample=2,
+        detach=False,
+    )
+)
+
+
+max_value = 200
+# configs of the canonical space
+data_basic=dict(
+    canonical_space = dict(
+        # img_size=(540, 960),
+        focal_length=1000.0,
+    ),
+    depth_range=(0, 1),
+    depth_normalize=(0.1, max_value),
+    crop_size = (616, 1064),  # %28 = 0
+     clip_depth_range=(0.1, 200),
+    vit_size=(616,1064)
+) 
+
+batchsize_per_gpu = 1
+thread_per_gpu = 1
+=== Metric3D mono/model imports ===
+depth_algo/metric3d/mono/model/__init__.py:1:from .monodepth_model import DepthModel
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:1:import torch
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:3:import torch.nn.functional as F
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:4:from timm.models.layers import trunc_normal_, DropPath
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:5:from timm.models.registry import register_model
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:11:from functools import partial
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:12:import math
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:13:import logging
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:14:from typing import Sequence, Tuple, Union, Callable, Optional, Dict, Any, List
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:16:import torch
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:17:import torch.nn as nn
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:18:from torch import Tensor
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:19:import torch.utils.checkpoint
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:20:from torch.nn.init import trunc_normal_
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:11:from functools import partial
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:12:import math
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:13:import logging
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:14:from typing import Sequence, Tuple, Union, Callable, Optional, Dict, Any, List
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:16:import torch
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:17:import torch.nn as nn
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:18:from torch import Tensor
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:19:import torch.utils.checkpoint
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:20:from torch.nn.init import trunc_normal_
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:21:import torch.nn.init
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:22:import torch.nn.functional as F
+depth_algo/metric3d/mono/model/backbones/__init__.py:1:from .ConvNeXt import convnext_xlarge
+depth_algo/metric3d/mono/model/backbones/__init__.py:2:from .ConvNeXt import convnext_small
+depth_algo/metric3d/mono/model/backbones/__init__.py:3:from .ConvNeXt import convnext_base
+depth_algo/metric3d/mono/model/backbones/__init__.py:4:from .ConvNeXt import convnext_large
+depth_algo/metric3d/mono/model/backbones/__init__.py:5:from .ConvNeXt import convnext_tiny
+depth_algo/metric3d/mono/model/backbones/__init__.py:6:from .ViT_DINO import vit_large
+depth_algo/metric3d/mono/model/backbones/__init__.py:7:from .ViT_DINO_reg import vit_small_reg, vit_large_reg, vit_giant2_reg
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:1:import torch
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:3:import numpy as np
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:4:import math
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:5:import torch.nn.functional as F
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:1:import torch
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:3:import numpy as np
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:4:import math
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:5:import torch.nn.functional as F
+depth_algo/metric3d/mono/model/decode_heads/__init__.py:1:from .HourGlassDecoder import HourglassDecoder
+depth_algo/metric3d/mono/model/decode_heads/__init__.py:2:from .RAFTDepthNormalDPTDecoder5 import RAFTDepthNormalDPT5
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py:1:import torch
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/model_pipelines/__init__.py:2:from .dense_pipeline import DensePredModel
+depth_algo/metric3d/mono/model/model_pipelines/__init__.py:3:from .__base_model__ import BaseDepthModel
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py:1:import torch
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/monodepth_model.py:1:import torch
+depth_algo/metric3d/mono/model/monodepth_model.py:2:import torch.nn as nn
+depth_algo/metric3d/mono/model/monodepth_model.py:3:from .model_pipelines.__base_model__ import BaseDepthModel
+=== Metric3D mono/configs/_base_ ===
+depth_algo/metric3d/mono/configs/_base_/_data_base_.py
+depth_algo/metric3d/mono/configs/_base_/datasets/_data_base_.py
+depth_algo/metric3d/mono/configs/_base_/default_runtime.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_large.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_tiny.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_giant2_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_large.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_large_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_small_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py

@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v2.docx      | words=12288 (prose=7765, tbl=2860, ref=1663) | tbls=14(161r) | eq=21 | img=7 | land=2 | est~27.9pg
+   refs check -> Tables: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] | Figs: [1, 2, 3, 4, 5, 6, 7] | Eqs mentioned: [1, 4, 5, 6, 7, 8, 9, 10, 11, 14, 19, 20, 21]
+TSN_GCL_D3QN_Sensors_Draft_en_v3.docx      | words=10083 (prose=5985, tbl=2435, ref=1663) | tbls=12(124r) | eq=16 | img=7 | land=0 | est~21.5pg
+   refs check -> Tables: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] | Figs: [1, 2, 3, 4, 5, 6, 7] | Eqs mentioned: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 16]
+   ==> EN reduction ratio: 0.771 -> if v2=32.0p in Word, v3 ≈ 24.7 pages!
+
+TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx      | words=12453 (prose=8269, tbl=2520, ref=1664) | tbls=13(161r) | eq= 0 | img=7 | land=2 | est~24.8pg
+   refs check -> Tables: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] | Figs: [1, 2, 3, 4, 5, 6, 7] | Eqs mentioned: [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21]
+TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx      | words= 9079 (prose=5353, tbl=2062, ref=1664) | tbls=11(124r) | eq= 0 | img=7 | land=0 | est~19.3pg
+   refs check -> Tables: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] | Figs: [1, 2, 3, 4, 5, 6, 7] | Eqs mentioned: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 16]
+   ==> KR reduction ratio: 0.778 -> if v2=32.0p in Word, v3 ≈ 24.9 pages!

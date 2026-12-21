@@ -1,0 +1,38 @@
+Command exited with code 1.
+
+Command output:
+합계 9108
+drwxr-xr-x 16 winrain winrain    4096 12월 21 10:34  .
+dr-xr-xr-x  3 winrain winrain      60 12월 21 10:35  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 17 17:29  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  2 winrain winrain    4096 12월 17 10:54  .licenses
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-rw-rw-  1 winrain winrain 1242925 12월  8 11:09  GCL_D3QN_Paper_Introduction.pptx
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10  TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10  TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 14 16:11  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   10213 12월 14 16:10  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 15 10:56  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  4 winrain winrain    4096 12월 14 17:31  paper_figures
+drwxr-xr-x  3 winrain winrain    4096 12월 15 13:42  paper_scripts
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx  9 winrain winrain    4096 12월 14 16:46  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+-rw-r--r--  1 winrain winrain   81272 12월  8 16:28  sensors-template.docx
+-rw-r--r--  1 winrain winrain   81691 12월  8 16:23  sensors-template.dot
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'docx'
+/usr/bin/pdftotext
+/usr/bin/pdfinfo

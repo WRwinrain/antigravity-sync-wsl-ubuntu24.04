@@ -1,0 +1,122 @@
+Command exited with code 0.
+
+Command output:
+=== metric3d mono/model mmcv/mmengine/mono.utils ===
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:1004:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:1006:        from mmengine import Config
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py:3:from mono.utils.comm import get_func
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:1446:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py:1448:        from mmengine import Config    
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:1294:        from mmcv.utils import Config
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:1296:        from mmengine import Config    
+=== metric3d configs/_base_ files ===
+depth_algo/metric3d/mono/configs/HourglassDecoder/convlarge.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/convtiny.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_kitti_convlarge.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/test_nyu_convlarge.0.3_150.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.giant2.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.large.py
+depth_algo/metric3d/mono/configs/HourglassDecoder/vit.raft5.small.py
+depth_algo/metric3d/mono/configs/__init__.py
+depth_algo/metric3d/mono/configs/_base_/_data_base_.py
+depth_algo/metric3d/mono/configs/_base_/datasets/_data_base_.py
+depth_algo/metric3d/mono/configs/_base_/default_runtime.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_large.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/convnext_tiny.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_giant2_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_large.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_large_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/backbones/dino_vit_small_reg.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_large.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/convnext_tiny.hourglassdecoder.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_giant2_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_large_reg.dpt_raft.py
+depth_algo/metric3d/mono/configs/_base_/models/encoder_decoder/dino_vit_small_reg.dpt_raft.py
+=== metric3d mono/model files ===
+depth_algo/metric3d/mono/model/__init__.py
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py
+depth_algo/metric3d/mono/model/backbones/ViT_DINO.py
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py
+depth_algo/metric3d/mono/model/backbones/__init__.py
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py
+depth_algo/metric3d/mono/model/decode_heads/__init__.py
+depth_algo/metric3d/mono/model/model_pipelines/__base_model__.py
+depth_algo/metric3d/mono/model/model_pipelines/__init__.py
+depth_algo/metric3d/mono/model/model_pipelines/dense_pipeline.py
+depth_algo/metric3d/mono/model/monodepth_model.py
+=== metric3d mono/utils files ===
+depth_algo/metric3d/mono/utils/__init__.py
+depth_algo/metric3d/mono/utils/avg_meter.py
+depth_algo/metric3d/mono/utils/comm.py
+depth_algo/metric3d/mono/utils/custom_data.py
+depth_algo/metric3d/mono/utils/do_test.py
+depth_algo/metric3d/mono/utils/logger.py
+depth_algo/metric3d/mono/utils/mldb.py
+depth_algo/metric3d/mono/utils/pcd_filter.py
+depth_algo/metric3d/mono/utils/running.py
+depth_algo/metric3d/mono/utils/transform.py
+depth_algo/metric3d/mono/utils/unproj_pcd.py
+depth_algo/metric3d/mono/utils/visualization.py
+=== metric3d top-level ===
+합계 112
+drwxr-xr-x 10 winrain winrain  4096 12월 21 16:18 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+-rw-r--r--  1 winrain winrain    59 12월 21 16:18 .gitignore
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:18 .idea
+-rw-r--r--  1 winrain winrain  1306 12월 21 16:18 LICENSE
+-rw-r--r--  1 winrain winrain 24738 12월 21 16:18 README.md
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:18 data
+drwxr-xr-x  2 winrain winrain  4096 12월 21 16:18 data_info
+-rw-r--r--  1 winrain winrain  8535 12월 21 16:18 hubconf.py
+drwxr-xr-x  4 winrain winrain  4096 12월 21 16:18 media
+drwxr-xr-x  6 winrain winrain  4096 12월 21 16:18 mono
+drwxr-xr-x  2 winrain winrain  4096 12월 21 16:18 onnx
+-rw-r--r--  1 winrain winrain   138 12월 21 16:18 requirements_v1.txt
+-rw-r--r--  1 winrain winrain   187 12월 21 16:18 requirements_v2.txt
+-rw-r--r--  1 winrain winrain   601 12월 21 16:18 test.sh
+-rw-r--r--  1 winrain winrain   274 12월 21 16:18 test_kitti.sh
+-rw-r--r--  1 winrain winrain   260 12월 21 16:18 test_nyu.sh
+-rw-r--r--  1 winrain winrain   214 12월 21 16:18 test_vit.sh
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:18 training
+drwxr-xr-x  2 winrain winrain  4096 12월 21 16:18 weight
+=== marigold top-level ===
+depth_algo/marigold/:
+합계 104
+drwxr-xr-x  9 winrain winrain  4096 12월 21 16:30 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 .github
+-rw-r--r--  1 winrain winrain   240 12월 21 16:29 .gitignore
+-rw-r--r--  1 winrain winrain   692 12월 21 16:29 CONTRIBUTING.md
+-rw-r--r--  1 winrain winrain 10977 12월 21 16:29 LICENSE-MODEL.txt
+-rw-r--r--  1 winrain winrain 10173 12월 21 16:29 LICENSE.txt
+-rw-r--r--  1 winrain winrain 23699 12월 21 16:29 README.md
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 config
+drwxr-xr-x 19 winrain winrain  4096 12월 21 16:29 data_split
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 doc
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 marigold
+-rw-r--r--  1 winrain winrain    68 12월 21 16:29 requirements++.txt
+-rw-r--r--  1 winrain winrain    38 12월 21 16:29 requirements+.txt
+-rw-r--r--  1 winrain winrain   107 12월 21 16:29 requirements.txt
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 script
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 src
+
+depth_algo/marigold/marigold/:
+합계 84
+drwxr-xr-x 3 winrain winrain  4096 12월 21 16:29 .
+drwxr-xr-x 9 winrain winrain  4096 12월 21 16:30 ..
+-rw-r--r-- 1 winrain winrain  1806 12월 21 16:29 __init__.py
+-rw-r--r-- 1 winrain winrain 21437 12월 21 16:29 marigold_depth_pipeline.py
+-rw-r--r-- 1 winrain winrain 23135 12월 21 16:29 marigold_iid_pipeline.py
+-rw-r--r-- 1 winrain winrain 19233 12월 21 16:29 marigold_normals_pipeline.py
+drwxr-xr-x 2 winrain winrain  4096 12월 21 16:29 util
+
+depth_algo/marigold/marigold/util/:
+합계 32
+drwxr-xr-x 2 winrain winrain  4096 12월 21 16:29 .
+drwxr-xr-x 3 winrain winrain  4096 12월 21 16:29 ..
+-rw-r--r-- 1 winrain winrain  3874 12월 21 16:29 batchsize.py
+-rw-r--r-- 1 winrain winrain 11442 12월 21 16:29 ensemble.py
+-rw-r--r-- 1 winrain winrain  5111 12월 21 16:29 image_util.py

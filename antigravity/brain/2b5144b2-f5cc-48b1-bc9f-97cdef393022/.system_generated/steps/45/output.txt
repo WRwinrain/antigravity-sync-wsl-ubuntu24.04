@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+=== CHECK 5.2 GCL-D3QN vs GCL-PPO ===
+{'mean_prop': -3.935298, 'mean_base': -11.594505, 'diff': 7.659207, 'ci95_lo': 5.903603, 'ci95_hi': 9.414811, 't_stat': 12.1128, 'p_t_seed': 0.0002664931037449149, 'p_w_seed': 0.0625, 'cohens_d_seed': 5.417, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.0018654517262144043}
+{'mean_prop': 12.097917, 'mean_base': 15.185417, 'diff': -3.0875, 'ci95_lo': -4.853372, 'ci95_hi': -1.321628, 't_stat': -4.8544, 'p_t_seed': 0.008312811292847031, 'p_w_seed': 0.0625, 'cohens_d_seed': -2.171, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.04156405646423515}
+=== CHECK 5.2 GCL-D3QN vs Vanilla D3QN (P99) ===
+{'mean_prop': 17.747513, 'mean_base': 17.411665, 'diff': 0.335848, 'ci95_lo': -0.453247, 'ci95_hi': 1.124943, 't_stat': 1.1817, 'p_t_seed': 0.30278359932603593, 'p_w_seed': 0.625, 'cohens_d_seed': 0.5285, 'wins_out_of_5': 2, 'p_t_seed_holm': 0.30278359932603593}
+=== CHECK congested_edge ep stats ===
+Traceback (most recent call last):
+  File "<string>", line 13, in <module>
+KeyError: 't2_p99_lat_ms'

@@ -1,0 +1,11 @@
+Duration: 27m58s
+Command exited with code 0.
+
+Command output:
+[Wave1:default] start | 10-dim | ep=250 | eval=30 | cuda=True
+  [default         | Seed   42 | 299.0s] GCL R= -4.00 T2M=13.20% EEE=88.7% | CNC R= -6.23 T2M=21.43% | PPO R=-12.66 T3=25.9ms | Van R= -9.42
+  [default         | Seed  100 | 319.7s] GCL R= -3.25 T2M=11.09% EEE=88.6% | CNC R= -5.68 T2M=20.22% | PPO R=-15.12 T3=27.2ms | Van R= -7.46
+  [default         | Seed 2024 | 359.1s] GCL R= -3.66 T2M=11.98% EEE=88.2% | CNC R= -6.23 T2M=21.23% | PPO R=-13.94 T3=25.2ms | Van R= -8.68
+  [default         | Seed    7 | 338.7s] GCL R= -3.60 T2M=11.70% EEE=88.6% | CNC R= -5.52 T2M=19.48% | PPO R=-10.96 T3=25.1ms | Van R=-12.15
+  [default         | Seed  123 | 319.6s] GCL R= -3.41 T2M=11.85% EEE=88.8% | CNC R= -5.78 T2M=20.49% | PPO R=-11.05 T3=25.2ms | Van R=-14.05
+[Wave1:default] DONE in 1636.4s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/scenario_default.json

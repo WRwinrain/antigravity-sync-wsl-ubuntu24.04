@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Version (4.2.1), Syntax & Schema Check: PASSED ===
+=== 2. UI & KO/EN i18n Parity Check (15 keys): PASSED ===
+
+=== 3. ALL 10 DATASETS WITH NEW NESTED-MODEL 'auto' ===
+  [01_1DToF_sample ] model=auto_fix_k3 | rms=0.2610 | fx=3532.8 fy=3532.3 | k1=-0.0635 k2=+0.3461 k3=+0.0000 | unfixed_k3=+0.0356 Δrms=+0.00000px | PASS
+  [02_8x8ToF_sample] model=auto_fix_k3 | rms=0.2610 | fx=3532.8 fy=3532.3 | k1=-0.0635 k2=+0.3461 k3=+0.0000 | unfixed_k3=+0.0356 Δrms=+0.00000px | PASS
+  [T2_D0.3_CA_S2   ] model=auto_fix_k3 | rms=0.4814 | fx=3524.4 fy=3539.5 | k1=-0.0958 k2=+0.2430 k3=+0.0000 | unfixed_k3=+2.6367 Δrms=+0.00498px | PASS
+  [T2_D0.5_CA_S2   ] model=auto_fix_k3 | rms=0.4548 | fx=3600.4 fy=3623.6 | k1=-0.0503 k2=+0.2914 k3=+0.0000 | unfixed_k3=+0.8266 Δrms=+0.00076px | PASS
+  [T2_D0.7_CA_S2   ] model=auto_fix_k3 | rms=0.3102 | fx=3576.5 fy=3599.3 | k1=-0.0594 k2=+0.3012 k3=+0.0000 | unfixed_k3=-0.6837 Δrms=+0.00060px | PASS
+  [T2_D1.0_CA_S2   ] model=auto_fix_k3 | rms=0.2285 | fx=3605.7 fy=3582.6 | k1=-0.0498 k2=+0.3252 k3=+0.0000 | unfixed_k3=+0.0996 Δrms=+0.00002px | PASS
+  [T2_D1.5_CA_S2   ] model=auto_fix_k3 | rms=0.1546 | fx=3534.4 fy=3555.4 | k1=-0.0453 k2=+0.2862 k3=+0.0000 | unfixed_k3=+0.0797 Δrms=+0.00001px | PASS
+  [T2_D2.0_CA_S2   ] model=auto_fix_k3 | rms=0.1546 | fx=3534.4 fy=3555.4 | k1=-0.0453 k2=+0.2862 k3=+0.0000 | unfixed_k3=+0.0797 Δrms=+0.00001px | PASS
+  [T2_D2.5_CA_S2   ] model=auto_fix_k3 | rms=0.1546 | fx=3534.4 fy=3555.4 | k1=-0.0453 k2=+0.2862 k3=+0.0000 | unfixed_k3=+0.0797 Δrms=+0.00001px | PASS
+  [T2_D3.0_CA_S2   ] model=auto_fix_k3 | rms=0.1546 | fx=3534.4 fy=3555.4 | k1=-0.0453 k2=+0.2862 k3=+0.0000 | unfixed_k3=+0.0797 Δrms=+0.00001px | PASS
+
+=== 4. CONFIG PERSISTENCE & MODE OVERRIDES ===
+  Config persistence & None-inheritance: PASSED!
+
+=== 5. SYNTHETIC WIDE-ANGLE LENS (115° FOV, k3=-1.20) GUARD ===
+  5p rms=0.1630 (k3=-1.196) | 4p rms=1.5773 (Δ=+1.4143, rel=+867.4%) -> selected=auto_5param
+  Wide-angle auto_5param selection: PASSED!

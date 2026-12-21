@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[OK] Generated v3 English MDPI Sensors manuscript: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+     Abstract: 189 words | Citations: 54/54 strictly sequential | Tables: 10 + Alg 1 | Eqs: 16 | Landscape breaks: 0

@@ -1,0 +1,65 @@
+Command exited with code 2.
+
+Command output:
+합계 25052
+drwxr-xr-x 16 winrain winrain    4096 12월 21 13:17  .
+dr-xr-xr-x  3 winrain winrain      60 12월 21 13:20  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 17 17:29  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  2 winrain winrain    4096 12월 17 10:54  .licenses
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-rw-rw-  1 winrain winrain 1242925 12월  8 11:09  GCL_D3QN_Paper_Introduction.pptx
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10  TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3892001 12월 21 11:22  TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw-  1 winrain winrain 4284951 12월 21 13:13  TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10  TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw-  1 winrain winrain 3873991 12월 21 11:22  TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw-  1 winrain winrain 4268025 12월 21 13:17  TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 21 11:47  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   10446 12월 21 11:45  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 21 11:47  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  5 winrain winrain    4096 12월 21 13:00  paper_figures
+drwxr-xr-x  3 winrain winrain    4096 12월 21 13:16  paper_scripts
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx 10 winrain winrain    4096 12월 21 11:48  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+-rw-r--r--  1 winrain winrain   81272 12월  8 16:28  sensors-template.docx
+-rw-r--r--  1 winrain winrain   81691 12월  8 16:23  sensors-template.dot
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'
+ls: 'env/'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+paper_figures/out_v4/:
+합계 4988
+drwxrwxrwx 2 winrain winrain   4096 12월 21 13:01 .
+drwxr-xr-x 5 winrain winrain   4096 12월 21 13:00 ..
+-rw-rw-rw- 1 winrain winrain  85542 12월 21 13:05 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 856970 12월 21 13:05 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain 110077 12월 21 13:05 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 698830 12월 21 13:05 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  89742 12월 21 13:05 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 648803 12월 21 13:05 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 118900 12월 21 13:00 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 699614 12월 21 13:00 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  92732 12월 21 13:05 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 607600 12월 21 13:05 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  78251 12월 21 13:11 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 481865 12월 21 13:11 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  53812 12월 21 13:05 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 449545 12월 21 13:05 fig7_s6_robustness.png
+
+result_scenarios/20261221_v4_10dim_full/:
+합계 796
+drwxrwxrwx  4 winrain winrain   4096 12월 21 13:00 .
+drwxrwxrwx 10 winrain winrain   4096 12월 21 11:48 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 21 12:19 checkpoints
+-rw-rw-rw-  1 winrain winrain  48657 12월 21 13:00 merged_per_seed.csv
+drwxrwxrwx  2 winrain winrain   4096 12월 21 12:34 shards
+-rw-rw-rw-  1 winrain winrain 746483 12월 21 13:00 v4_master_report.json

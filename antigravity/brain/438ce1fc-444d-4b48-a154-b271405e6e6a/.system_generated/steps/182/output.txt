@@ -1,0 +1,14 @@
+Duration: 59s
+Command exited with code 0.
+
+Command output:
+SB rotation invariance check on 90-deg rotated 12x8: (12,8)=True shape=(96, 2), (8,12)=True shape=(96, 2)
+01_1DToF_sample  (13x9) |  9.4s | sum=35 [5, 5, 5, 5, 5, 5, 5] (rej=4) | rms=0.2610 max=0.36@007 | fx=3532.0 fy=3531.6 cx=1238.2 cy=1061.5 k3=+0.04
+    sample rejections: ['001:CL@750:step_jump=2.05', '001:CL@1200:step_jump=1.38', '002:CL@750:step_jump=3.46', '002:CL@1200:step_jump=1.44']
+T2_D0.3_CA_S2    (5x5) |  5.6s | sum=62 [9, 7, 8, 6, 5, 9, 9, 9] (rej=11) | rms=1.3595 max=9.91@001 | fx=3631.7 fy=3652.5 cx=1171.3 cy=912.4 k3=-1.31
+    sample rejections: ['001:CL@750:step_jump=1.36', '002:CL@750:step_jump=1.32', '003:SB@550:step_jump=1.74', '004:CL@750:step_jump=1.39', '005:CL@750:step_jump=1.41', '005:SB@850:step_jump=2.01']
+T2_D0.5_CA_S2    (12x8) | 13.7s | sum=71 [5, 3, 3, 2, 2, 5, 5, 9, 6, 6, 4, 4, 9, 8] (rej=0) | rms=0.4540 max=1.15@003 | fx=3600.5 fy=3623.7 cx=1203.7 cy=991.1 k3=+0.83
+T2_D0.7_CA_S2    (12x8) | 13.9s | sum=47 [9, 6, 7, 4, 4, 9, 8] (rej=0) | rms=0.3095 max=0.67@002 | fx=3572.8 fy=3595.2 cx=1162.1 cy=980.4 k3=-0.68
+T2_D1.0_CA_S2    (12x8) | 10.8s | sum=49 [9, 6, 7, 5, 4, 9, 9] (rej=0) | rms=0.2285 max=0.41@003 | fx=3606.6 fy=3583.6 cx=1230.3 cy=1000.4 k3=+0.10
+T2_D1.5_CA_S2    (13x8) |  3.8s | sum=63 [9, 9, 9, 9, 9, 9, 9] (rej=4) | rms=0.1546 max=0.27@007 | fx=3534.8 fy=3555.9 cx=1200.3 cy=1010.8 k3=+0.08
+    sample rejections: ['002:CL@750:step_jump=1.86', '003:CL@750:homog_err=0.251', '004:CL@750:homog_err=0.293', '005:CL@750:step_jump=2.51']

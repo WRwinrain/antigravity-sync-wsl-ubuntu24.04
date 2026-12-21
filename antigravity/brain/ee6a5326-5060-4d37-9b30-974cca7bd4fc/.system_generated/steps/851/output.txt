@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+=== [1/5] Checking default pure Dataset Manager mode & CLI flags ===
+  OK: DM_DEFAULT_PURE_OK 4.2.0
+=== [2/5] Checking data_collector/app.py launcher defaults ===
+  OK: DC_LAUNCHER_OK 4.2.0 collector
+=== [3/5] Running HTTP E2E for Calibration Compute + Finish Modal Flow ===
+2026-12-21 11:28:43,944 [INFO] dataset_manager: MDV Dataset Manager v4.2.0 시작 (collector_enabled=True, mode=mock, entry=dataset_manager, mock=True, vendored_mdv=False)
+2026-12-21 11:28:44,161 [INFO] MDV.hardware.camera_driver: [Camera] MOCK 모드 연결 완료 (genicam)
+  OK: compute(sync=False/True) & batch-undistort verified (RMS=1.0273px)
+=== [4/5] Building & verifying pure dataset_manager standalone bundle ===
+  OK: PURE_DM_STANDALONE_OK 4.2.0
+=== [5/5] Building & verifying integrated data_collector standalone bundle ===
+  OK: FULL_DC_STANDALONE_OK 4.2.0 collector
+
+ALL_V420_E2E_AND_STANDALONE_CHECKS_PASSED!
+2026-12-21 11:28:46,766 [INFO] dataset_manager: MDV Dataset Manager 종료 — 하드웨어 연결 정리 중...

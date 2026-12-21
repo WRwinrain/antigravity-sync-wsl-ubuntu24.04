@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+합계 40
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+drwxr-xr-x  6 winrain winrain 4096 11월 25 14:22 depth_anything_3
+drwxr-xr-x  9 winrain winrain 4096 12월 21 16:30 marigold
+drwxr-xr-x  6 winrain winrain 4096 11월 24 20:43 metadepth
+drwxr-xr-x 10 winrain winrain 4096 12월 21 16:18 metric3d
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 nddepth
+drwxr-xr-x  4 winrain winrain 4096 11월 24 19:44 patchrefinerv2
+drwxr-xr-x  6 winrain winrain 4096 11월 24 14:17 unidepth
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 zoedepth
+합계 48
+drwxrwxrwx  3 winrain winrain 4096 12월  2 13:21 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain 3339 12월  3 11:21 1.run_unidepth.py
+-rw-r--r--  1 winrain winrain 3086 12월  3 11:21 2.run_metric3d.py
+-rw-r--r--  1 winrain winrain 2238 12월  3 11:21 3.run_zoedepth.py
+-rw-r--r--  1 winrain winrain 5200 12월  3 11:21 4.run_depth_anything.py
+-rw-r--r--  1 winrain winrain 2686 12월  3 11:21 5.run_nddepth.py
+-rw-r--r--  1 winrain winrain 4918 12월  3 11:21 6.run_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain 2592 12월  3 11:21 7.run_metadepth.py
+drwxrwxrwx  2 winrain winrain 4096 12월  3 11:35 __pycache__
+합계 40
+drwxr-xr-x  2 winrain winrain 4096 11월 30 17:36 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain 1094 11월 30 17:36 0.requirements_common.txt
+-rw-r--r--  1 winrain winrain  227 11월 25 16:48 1.requirements_unidepth.txt
+-rw-r--r--  1 winrain winrain  150 11월 25 16:55 2.requirements_metric3dv2.txt
+-rw-r--r--  1 winrain winrain  187 11월 30 17:24 3.requirements_zoedepth.txt
+-rw-r--r--  1 winrain winrain  252 11월 30 17:24 4.requirements_depthanything.txt
+-rw-r--r--  1 winrain winrain  108 11월 30 17:24 5.requirements_nddepth.txt
+-rw-r--r--  1 winrain winrain  212 11월 25 16:55 6_requirements_patchrefinerv2.txt
+-rw-r--r--  1 winrain winrain   55 11월 30 17:24 7.requirements_metadepth.txt
+합계 20
+drwxrwxrwx  5 winrain winrain 4096 12월  1 11:43 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+drwxrwxrwx  2 winrain winrain 4096 12월  1 11:43 metadepth
+drwxrwxrwx  2 winrain winrain 4096 12월  1 11:43 nddepth
+drwxrwxrwx  2 winrain winrain 4096 12월  1 11:43 patchrefinerv2

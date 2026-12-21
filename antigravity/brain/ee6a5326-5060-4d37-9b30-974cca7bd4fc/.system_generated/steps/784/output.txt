@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/app.py:2:"""MDV Dataset Manager & Integrated Data Collector (v4.1.2).
+dataset_manager/app.py:64:        "MDV Dataset Manager v4.1.2 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+dataset_manager/app.py:80:    version="4.1.2",
+dataset_manager/static/index.html:26:            <span class="text-xs text-emerald-400 bg-emerald-950/80 border border-emerald-800 px-2 py-0.5 rounded font-mono shrink-0">v4.1.2</span>
+data_collector/README.md:1:# MDV Data Collector & Dataset Manager v4.1.2 (단일 코드베이스 듀얼 실행·배포)
+data_collector/README.md:20:- **자동 하드웨어 인식(하이브리드)**: Hikrobot 산업용 카메라(GenTL 메인) 또는 USB/UVC 웹캠이 인식된 환경에서만 헤더 `v4.1.2` 옆 **`🎥 Data Collector`** 버튼이 활성화됩니다.
+data_collector/README.md:40:1. **기본 접속 (`/`)**: `dataset_manager` 실행 시 기존 `MDV Dataset Manager` 화면 (`v4.1.2` 옆 조건부 `🎥 Data Collector` 바로가기), `data_collector` 실행 시 `Data Collector` 실시간 뷰어 바로 진입.

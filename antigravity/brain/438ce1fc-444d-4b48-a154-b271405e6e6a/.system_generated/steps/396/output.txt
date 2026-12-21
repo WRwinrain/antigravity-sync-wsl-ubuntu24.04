@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+grep: scripts/__pycache__/1.run_unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/5.run_nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/7.run_metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/6.run_patchrefinerv2.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/3.run_zoedepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/4.run_depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts/__pycache__/2.run_metric3d.cpython-312.pyc: 바이너리 파일 일치함
+scripts/6.run_patchrefinerv2.py:13:from MDV.analysis import run_benchmark
+scripts/6.run_patchrefinerv2.py:109:    run_benchmark(
+scripts/2.run_metric3d.py:12:from MDV.analysis import run_benchmark
+scripts/2.run_metric3d.py:44:    run_benchmark(
+scripts/3.run_zoedepth.py:12:from MDV.analysis import run_benchmark
+scripts/3.run_zoedepth.py:38:    run_benchmark(
+scripts/4.run_depth_anything.py:12:from MDV.analysis import run_benchmark
+scripts/4.run_depth_anything.py:62:    run_benchmark(
+scripts/5.run_nddepth.py:12:from MDV.analysis import run_benchmark
+scripts/5.run_nddepth.py:45:    run_benchmark(
+scripts/7.run_metadepth.py:12:from MDV.analysis import run_benchmark
+scripts/7.run_metadepth.py:43:    run_benchmark(
+scripts/1.run_unidepth.py:12:from MDV.analysis import run_benchmark
+scripts/1.run_unidepth.py:48:    run_benchmark(
+execute_all.py:26:#   각 알고리즘의 가상환경에서 MDV.analysis.run_benchmark를 직접 구동합니다.
+execute_all.py:749:    calibrators: Optional[str] = None,
+execute_all.py:778:    if calibrators:
+execute_all.py:779:        worker_args.extend(["--calibrators", str(calibrators)])
+execute_all.py:810:    calibrators: Optional[str] = None,
+execute_all.py:813:    알고리즘별 main 파일을 참조하지 않고 Estimator 클래스를 동적 로드하여 run_benchmark를 직접 실행합니다.
+execute_all.py:838:    from MDV.analysis import run_benchmark
+execute_all.py:913:    run_benchmark(
+execute_all.py:927:        calibrators=calibrators,
+execute_all.py:1001:        "--calibrators",
+execute_all.py:1055:                calibrators=args.calibrators,
+execute_all.py:1194:            calibrators=args.calibrators,
+MDV/analysis.py:645:    calibrators_cfg: Optional[Union[str, Sequence[str]]],
+MDV/analysis.py:648:    """요청된 calibrators 설정을 현재 모델 출력 depth_type에 맞는 보정기 ID 리스트로 해석합니다."""
+MDV/analysis.py:649:    if calibrators_cfg is None:
+MDV/analysis.py:651:    raw_list = _normalize_str_list(calibrators_cfg, default=("none",))
+MDV/analysis.py:796:def run_benchmark(
+MDV/analysis.py:812:    calibrators: Optional[Union[str, Sequence[str]]] = None,
+MDV/analysis.py:875:            cfg_calibrators_raw = cfg.get("calibrators", calibrators)
+MDV/analysis.py:883:                cfg_calibrators_raw is not None
+MDV/analysis.py:884:                and _normalize_str_list(cfg_calibrators_raw, ("none",)) != ["none"]
+MDV/analysis.py:902:                f" extract={cfg_extract_modes}, calibrators={cfg_calibrators_raw or ['none']},"
+MDV/analysis.py:1089:                            cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
+MDV/analysis.py:1144:                                from .calibrators import get_calibrator
+MDV/analysis.py:1307:                                "calibrators": cfg_calibrators_raw,

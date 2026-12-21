@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Syntax & Schema Check: PASSED ===
+
+=== 2. ALL 10 DATASETS WITH distortion_model='auto' ===
+  [01_1DToF_sample ] model=standard_5param | rms=0.2610 | fx=3532.0 fy=3531.6 | k1=-0.0624 k2=+0.3352 k3=+0.0356 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [02_8x8ToF_sample] model=standard_5param | rms=0.2610 | fx=3532.0 fy=3531.6 | k1=-0.0624 k2=+0.3352 k3=+0.0356 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D0.3_CA_S2   ] model=auto_fix_k3     | rms=0.4814 | fx=3524.4 fy=3539.5 | k1=-0.0958 k2=+0.2430 k3=+0.0000 | k3_status=PASS fixed=True (raw_k3=2.636665, Δrms=0.00498)
+  [T2_D0.5_CA_S2   ] model=auto_fix_k3     | rms=0.4548 | fx=3600.4 fy=3623.6 | k1=-0.0503 k2=+0.2914 k3=+0.0000 | k3_status=PASS fixed=True (raw_k3=0.826574, Δrms=0.00076)
+  [T2_D0.7_CA_S2   ] model=standard_5param | rms=0.3096 | fx=3572.9 fy=3595.3 | k1=-0.0836 k2=+0.5278 k3=-0.6837 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D1.0_CA_S2   ] model=standard_5param | rms=0.2285 | fx=3606.6 fy=3583.6 | k1=-0.0465 k2=+0.2933 k3=+0.0996 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D1.5_CA_S2   ] model=standard_5param | rms=0.1546 | fx=3534.8 fy=3555.8 | k1=-0.0428 k2=+0.2612 k3=+0.0797 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D2.0_CA_S2   ] model=standard_5param | rms=0.1546 | fx=3534.8 fy=3555.8 | k1=-0.0428 k2=+0.2612 k3=+0.0797 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D2.5_CA_S2   ] model=standard_5param | rms=0.1546 | fx=3534.8 fy=3555.8 | k1=-0.0428 k2=+0.2612 k3=+0.0797 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+  [T2_D3.0_CA_S2   ] model=standard_5param | rms=0.1546 | fx=3534.8 fy=3555.8 | k1=-0.0428 k2=+0.2612 k3=+0.0797 | k3_status=PASS fixed=False (raw_k3=None, Δrms=None)
+
+=== 3. EXPLICIT MODE OVERRIDES ON T2_D0.3_CA_S2 ===
+  auto       : model=auto_fix_k3, rms=0.4814, k2=+0.2430, k3=0.0, status=PASS
+  fix_k3     : model=fix_k3, rms=0.4814, k2=+0.2430, k3=0.0, status=PASS
+  full_5param: model=standard_5param, rms=0.4764, k2=-0.5725, k3=2.636665, status=OVERFITTED
+
+=== 4. SYNTHETIC WIDE-ANGLE LENS GUARD TEST (115° FOV, true k3=-1.2) ===
+  boards=14 | 5p rms=0.1630 (k3=-1.196) | FIX_K3 rms=1.5773 (Δrms=+1.4143, rel=+867.4%) | auto_fix_triggered=False
+  Wide-angle lens guard PASSED (true k3 preserved)!

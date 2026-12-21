@@ -1,0 +1,47 @@
+Command exited with code 0.
+
+Command output:
+1) Default energy savings vs Local-Only & Vanilla D3QN:
+  vs Local: 78.91% (paper: 78.9%)
+  vs Vanilla: 11.59% (paper: 11.7%)
+  vs CNC: +13.37% (paper: +13.3%)
+
+2) Cross-scenario % changes vs CNC-Only:
+  default        : T2M -8.47%p (-41.2%), EdgeQ -73.7%, Energy +13.4%, Inf 1.96 vs 3.04 (1.55x), IPDV +0.29
+  heavy_vision   : T2M -15.01%p (-39.0%), EdgeQ -60.9%, Energy +9.8%, Inf 2.40 vs 4.30 (1.79x), IPDV +0.31
+  strict_deadline: T2M -6.03%p (-20.9%), EdgeQ -46.5%, Energy +12.6%, Inf 1.70 vs 2.36 (1.39x), IPDV +0.38
+  congested_edge : T2M -13.12%p (-21.5%), EdgeQ -34.8%, Energy +7.8%, Inf 1.82 vs 3.15 (1.73x), IPDV +0.46
+  large_scale    : T2M -7.90%p (-27.3%), EdgeQ -61.5%, Energy +0.2%, Inf 2.60 vs 6.04 (2.33x), IPDV +0.35
+
+3) Check Vanilla D3QN TSN compliance range across 5 scenarios:
+  Vanilla D3QN TSN%: {'default': 84.7, 'heavy_vision': 70.0, 'strict_deadline': 90.3, 'congested_edge': 86.4, 'large_scale': 73.6}
+  (Paper Sec 1 says: 70.0–86.4%)
+
+4) Check CNC-Only T2M range across 5 scenarios:
+  CNC-Only T2M%: {'default': 20.57, 'heavy_vision': 38.48, 'strict_deadline': 28.92, 'congested_edge': 61.1, 'large_scale': 28.9}
+  (Paper Sec 1 says: 20.6–61.1%)
+
+5) Check Local-Only range across 4 stressed scenarios (Table 6 note):
+  heavy_vision   : LO T1M=43.5, T2M=99.8, R=-152.4, E=0.62 | BE T1M=100.0, T2M=96.54, TSN=11.6, R=-335.6
+  strict_deadline: LO T1M=43.7, T2M=100.0, R=-114.3, E=0.32 | BE T1M=100.0, T2M=8.80, TSN=39.9, R=-192.4
+  congested_edge : LO T1M=44.6, T2M=99.8, R=-120.1, E=0.39 | BE T1M=100.0, T2M=97.75, TSN=26.5, R=-412.1
+  large_scale    : LO T1M=44.0, T2M=99.8, R=-114.1, E=0.75 | BE T1M=100.0, T2M=93.50, TSN=12.8, R=-353.2
+
+6) Check Table 7 (all 15 rows) p-values and CIs vs JSON:
+  default GCL vs CNC reward p_seed: 0.00013926342098491683
+  default GCL vs CNC T2Lat p_seed: 1.1102907044676403e-06
+  default GCL vs CNC T2P99 p_seed: 6.373112104155856e-05
+  default GCL vs CNC EdgeQ p_seed: 4.549324442874862e-06
+
+7) Check MINLP 1-step shifted-cost gap calculation:
+  Oracle=0.1656, CNC=0.1348, GCL=0.0528
+  CNC shifted gap (ro-rc)/(1-ro) = 3.69% (paper: 3.69%)
+  GCL shifted gap (ro-rg)/(1-ro) = 13.53% (paper: 13.53%)
+  Check MINLP JSON gap fields: {'Exact MINLP Oracle': {'mean_step_reward': 0.16564, 'cost_gap_pct': 0.0}, 'Greedy-Slot': {'mean_step_reward': -0.34225, 'reward_gap_abs': 0.50789, 'cost_gap_pct': 60.872}, 'Vanilla D3QN': {'mean_step_reward': -0.02939, 'reward_gap_abs': 0.19503, 'cost_gap_pct': 23.375}, 'GCL-PPO': {'mean_step_reward': 0.04123, 'reward_gap_abs': 0.12442, 'cost_gap_pct': 14.912}, 'CNC-Only': {'mean_step_reward': 0.13485, 'reward_gap_abs': 0.03079, 'cost_gap_pct': 3.691}, 'GCL-D3QN': {'mean_step_reward': 0.05278, 'reward_gap_abs': 0.11286, 'cost_gap_pct': 13.527}}
+
+8) Check eval_checkpoints_default Ep 50:
+  Ep 50: {'mean': -4.1168, 'std': 0.5659}
+
+9) Check Table 8 text vs JSON for ablation p-values:
+  Paper Sec 5.4 says: w/o Shielded Mask ties Full on congested_edge (p_seed = 0.245)
+  Paper Sec 5.4 says: w/o Global Context ties Full on congested_edge (p_seed = 0.811)

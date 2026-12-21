@@ -1,0 +1,65 @@
+Command exited with code 0.
+
+Command output:
+=== Page Budget Estimate: TSN_GCL_D3QN_Sensors_Draft_en_v2.docx ===
+  Front Matter                                               | ~0.77 pg | TBL(1r,97pt)
+  1. Introduction                                            | ~1.54 pg | 
+  2. Related Work                                            | ~0.04 pg | 
+    2.1. IEEE 802.1Qbv TSN Scheduling and Deterministic TSN- | ~0.63 pg | 
+    2.2. MEC Partial Offloading, Industry 5.0 Edge Intellige | ~0.52 pg | 
+    2.3. Deep Reinforcement Learning, Action Factorization,  | ~1.26 pg | TBL(10r,201pt)
+  3. System Model and Problem Formulation                    | ~0.04 pg | 
+    3.1. Wired Deterministic IIoT Topology, GCL Structure, a | ~1.05 pg | IMG(276pt)
+    3.2. Heterogeneous Sensor Traffic Grounding and Two-Stat | ~0.70 pg | TBL(4r,178pt)
+    3.3. TSN GCL Latency, Inter-Cycle Lindley MEC Queue, Par | ~1.32 pg | EQx10
+    3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model  | ~0.40 pg | EQx3
+    3.5. Multi-Objective Optimization Problem Formulation    | ~0.44 pg | EQx5
+  4. Proposed Method: Hierarchical 10-Action GCL-D3QN        | ~0.04 pg | 
+    4.1. Nine-Dimensional Augmented-State MDP and Hierarchic | ~0.53 pg | EQx1
+    4.2. Context-Aware D3QN Architecture and Shielded Double | ~0.55 pg | EQx1
+    4.3. Deterministic CNC Safety Shield, Soft-Packing Slot  | ~0.79 pg | ALG(250pt), EQx1
+  5. Experimental Evaluation                                 | ~0.04 pg | 
+    5.1. Simulation Setup, Two-Level Statistical Protocol, a | ~1.01 pg | TBL(6r,127pt), TBL(8r,164pt)
+    5.2. Default Scenario Five-Seed Multi-Objective Comparis | ~1.42 pg | TBL(8r,164pt), IMG(282pt)
+    5.3. Cross-Scenario Generalization and Two-Level Statist | ~3.32 pg | SECT_BREAK(landscape/portrait), TBL(36r,682pt), SECT_BREAK(landscape/portrait), TBL(16r,312pt), IMG(299pt)
+    5.4. Convergence, Five-Seed Unconfounded Ablation, Exten | ~3.37 pg | IMG(307pt), TBL(16r,312pt), TBL(7r,146pt), TBL(8r,264pt), IMG(167pt)
+    5.5. Small-Scale Restricted Exact MINLP Oracle Compariso | ~1.20 pg | TBL(7r,146pt), IMG(196pt)
+    5.6. Five-Seed Zero-Shot Robustness Under Deployment Non | ~1.55 pg | TBL(12r,238pt), IMG(176pt)
+  6. Discussion                                              | ~1.27 pg | 
+  7. Conclusions                                             | ~0.63 pg | 
+  Abbreviations                                              | ~0.65 pg | TBL(22r,423pt)
+  References                                                 | ~3.69 pg | 
+  TOTAL ESTIMATED PAGES: ~28.8 pg
+
+=== Page Budget Estimate: TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx ===
+  Front Matter                                               | ~0.15 pg | 
+  Abstract                                                   | ~0.95 pg | 
+  1. 서론 (Introduction)                                       | ~1.14 pg | 
+  2. 관련 연구 (Related Work)                                    | ~0.04 pg | 
+    2.1. IEEE 802.1Qbv TSN 스케줄링 및 결정론적 TSN-MEC 공동 설계         | ~0.40 pg | 
+    2.2. MEC 부분 오프로딩, 인더스트리 5.0 엣지 지능 및 DVFS·EEE 에너지 최적화     | ~0.34 pg | 
+    2.3. TSN-IIoT에서의 심층 강화학습, 행동 분해 및 안전 제약 제어               | ~0.95 pg | TBL(10r,201pt)
+  3. 시스템 모델 및 다목적 최적화 문제 정의 (System Model & Problem Formulat | ~0.04 pg | 
+    3.1. 유선 결정론적 IIoT 네트워크 토폴로지, GCL 구조 및 선행 추론 타임라인         | ~1.00 pg | IMG(325pt)
+    3.2. 이종 IIoT 센서 트래픽, 산업 센서 물리 근거 및 2-상태 마르코프 버스트 모델      | ~0.53 pg | TBL(4r,102pt)
+    3.3. TSN GCL 지연, 사이클 간 MEC 이월 큐, 병렬 슬랙 DVFS 및 표준 RFC 339 | ~1.20 pg | 
+    3.4. 센서 노드 DVFS 및 IEEE 802.3az EEE 에너지 모델                | ~0.39 pg | 
+    3.5. 다목적 최적화 문제 정식화 (Problem Formulation)                | ~0.49 pg | 
+  4. 제안 기법: 계층적 10-행동 분해 기반 GCL-D3QN (Proposed Method)       | ~0.04 pg | 
+    4.1. 9차원 확장 상태 MDP 및 계층적 10-행동 공간 분해                     | ~0.48 pg | 
+    4.2. 전역 문맥 결합 D3QN 및 Shielded Double-Q Bellman 타깃        | ~0.49 pg | 
+    4.3. CNC 안전 쉴드, 결정론적 TSN 슬롯 매퍼 및 파레토 보간 (Algorithm 1)    | ~0.78 pg | ALG(250pt)
+  5. 실험 환경 및 다목적 성능 평가 (Experimental Evaluation)             | ~0.04 pg | 
+    5.1. 시뮬레이션 설정, 시드·에피소드 2단계 통계 프로토콜 및 비교 기법               | ~0.94 pg | TBL(6r,127pt), TBL(8r,164pt)
+    5.2. 기본 시나리오(default) 5-시드 다목적 성능 비교                     | ~1.45 pg | TBL(8r,164pt), IMG(332pt)
+    5.3. 5종 IIoT 네트워크 시나리오 교차 비교 및 시드·에피소드 통계 검정             | ~3.52 pg | SECT_BREAK(landscape/portrait), TBL(36r,682pt), SECT_BREAK(landscape/portrait), TBL(16r,312pt), IMG(352pt)
+    5.4. 5-시드 학습 수렴성, 비교란 Ablation, 확장 GCL-PPO 공정 검증 및 민감도 분 | ~3.14 pg | IMG(362pt), TBL(16r,312pt), TBL(7r,146pt), TBL(8r,164pt), IMG(195pt)
+    5.5. 소규모 제약 비선형 MINLP Oracle 대조 및 계산 복잡도 평가              | ~1.19 pg | TBL(7r,146pt), IMG(230pt)
+    5.6. 실제 IIoT 배포 비이상성에 대한 5-시드 강건성 민감도 분석 (CRN Zero-Shot) | ~1.50 pg | TBL(12r,238pt), IMG(205pt)
+  6. 토의 (Discussion)                                         | ~1.12 pg | 
+  7. 결론 (Conclusions)                                        | ~0.31 pg | 
+  Back Matter                                                | ~0.37 pg | 
+  Abbreviations                                              | ~0.69 pg | TBL(23r,442pt)
+  References                                                 | ~4.63 pg | 
+  TOTAL ESTIMATED PAGES: ~28.3 pg
+

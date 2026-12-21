@@ -1,0 +1,41 @@
+Command exited with code 0.
+
+Command output:
+=== FIGURE DIMENSIONS & EFFECTIVE PRINT SCALE ===
+fig1_system_architecture_gcl.png      : 3141x2035px (10.47x6.78 in @300dpi) -> doc 5.45 in => scale=0.521x, eff_dpi=576
+fig2_default_multimetric.png          : 3211x2129px (10.70x7.10 in @300dpi) -> doc 5.15 in => scale=0.481x, eff_dpi=623
+fig3_cross_scenario_performance.png   : 3271x2312px (10.90x7.71 in @300dpi) -> doc 5.15 in => scale=0.472x, eff_dpi=635
+fig4_training_convergence.png         : 2913x2118px (9.71x7.06 in @300dpi) -> doc 5.10 in => scale=0.525x, eff_dpi=571
+fig5_ablation_and_sensitivity.png     : 3787x1304px (12.62x4.35 in @300dpi) -> doc 6.80 in => scale=0.539x, eff_dpi=557
+fig6_s4_minlp_oracle.png              : 3037x1344px (10.12x4.48 in @300dpi) -> doc 5.45 in => scale=0.538x, eff_dpi=557
+fig7_s6_robustness.png                : 3366x1314px (11.22x4.38 in @300dpi) -> doc 6.80 in => scale=0.606x, eff_dpi=495
+
+=== GRAYSCALE LUMINANCE TABLE (0=Black, 255=White) ===
+  CNC-Only (Deep Indigo)           #283593: BT.601= 59.8 (23.5%), Rec.709= 57.0 (22.4%)
+  Fig2b Type2P99 (#0D47A1)         #0D47A1: BT.601= 63.9 (25.1%), Rec.709= 65.2 (25.6%)
+  Tbl Crimson Text (#B71C1C)       #B71C1C: BT.601= 74.3 (29.2%), Rec.709= 61.0 (23.9%)
+  GCL-D3QN (Crimson)               #C62828: BT.601= 87.2 (34.2%), Rec.709= 73.6 (28.9%)
+  MINLP Oracle (Forest Green)      #2E7D32: BT.601= 92.8 (36.4%), Rec.709=102.8 (40.3%)
+  Fig2b Type3 (#00897B)            #00897B: BT.601= 94.4 (37.0%), Rec.709=106.9 (41.9%)
+  GCL-PPO (Teal)                   #00897B: BT.601= 94.4 (37.0%), Rec.709=106.9 (41.9%)
+  Fig2b Type1 (#D32F2F)            #D32F2F: BT.601= 96.0 (37.7%), Rec.709= 81.9 (32.1%)
+  Fig2b Type2Mean (#1976D2)        #1976D2: BT.601=100.7 (39.5%), Rec.709=104.9 (41.1%)
+  DQN (Blue Gray)                  #546E7A: BT.601=103.6 (40.6%), Rec.709=105.3 (41.3%)
+  DDQN (Sky Blue)                  #0288D1: BT.601=104.3 (40.9%), Rec.709=112.8 (44.2%)
+  Greedy-Slot (Muted Purple)       #7E57C2: BT.601=110.9 (43.5%), Rec.709=103.0 (40.4%)
+  Fig5 w/o Ctx (#AB47BC)           #AB47BC: BT.601=114.2 (44.8%), Rec.709=100.7 (39.5%)
+  Decoupled (Brown Gray)           #8D6E63: BT.601=118.0 (46.3%), Rec.709=115.8 (45.4%)
+  Vanilla D3QN (Deep Amber)        #EF6C00: BT.601=134.9 (52.9%), Rec.709=128.1 (50.2%)
+  Local-Only (Cool Gray)           #78909C: BT.601=138.2 (54.2%), Rec.709=139.8 (54.8%)
+  Fig5 w/o Coop (#F06292)          #F06292: BT.601=145.9 (57.2%), Rec.709=131.7 (51.6%)
+  Fig5 w/o Mask (#E57373)          #E57373: BT.601=149.1 (58.5%), Rec.709=139.2 (54.6%)
+  Fig1 T2 Box (#E8EAF6)            #E8EAF6: BT.601=234.8 (92.1%), Rec.709=234.4 (91.9%)
+  Fig1 T3 Box (#E0F2F1)            #E0F2F1: BT.601=236.5 (92.7%), Rec.709=238.1 (93.4%)
+  Fig1 MEC (#E8F5E9)               #E8F5E9: BT.601=239.7 (94.0%), Rec.709=241.4 (94.7%)
+  Fig5c/6b Safe Span (#E8F5E9)     #E8F5E9: BT.601=239.7 (94.0%), Rec.709=241.4 (94.7%)
+  Fig1 T1 Box (#FFEBEE)            #FFEBEE: BT.601=241.3 (94.6%), Rec.709=239.5 (93.9%)
+  Fig5c/6b Breach Span (#FFEBEE)   #FFEBEE: BT.601=241.3 (94.6%), Rec.709=239.5 (93.9%)
+  Tbl Header EN (#F2F4F8)          #F2F4F8: BT.601=243.9 (95.6%), Rec.709=243.9 (95.6%)
+  Fig1 Switch (#FFF3E0)            #FFF3E0: BT.601=244.4 (95.9%), Rec.709=244.2 (95.8%)
+  Tbl Highlight (#FDF2F2)          #FDF2F2: BT.601=245.3 (96.2%), Rec.709=244.3 (95.8%)
+  Tbl Zebra (#FAFAFA)              #FAFAFA: BT.601=250.0 (98.0%), Rec.709=250.0 (98.0%)

@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== WC-MEC default (n=5 retrained) ===
+  GCL-D3QN (Proposed)   : R= -4.41±0.53 | T2M=12.36±0.99% | P99=18.83 | T3=2.85ms | EQ=0.16 | EEE= 88.3%
+  CNC-2Pass (Iter. BR)  : R= -4.79±0.38 | T2M=15.03±0.80% | P99=19.46 | T3=2.96ms | EQ=0.23 | EEE= 87.7%
+  CNC-Only (No RL)      : R= -6.06±0.39 | T2M=19.23±0.82% | P99=19.64 | T3=2.98ms | EQ=0.28 | EEE= 87.7%
+  GCL-PPO (SOTA PG)     : R= -5.36±1.23 | T2M=11.84±1.92% | P99=18.52 | T3=2.98ms | EQ=0.13 | EEE= 88.6%
+    GCL-D3QN vs CNC-Only (No RL)    : Rep d=+1.65 p=0.001917 (5/5) | T2M d=-6.87%p p=0.0001884 (5/5)
+    GCL-D3QN vs CNC-2Pass (Iter. BR): Rep d=+0.38 p=0.09268 (4/5) | T2M d=-2.67%p p=0.001853 (5/5)
+    GCL-D3QN vs GCL-PPO (SOTA PG)   : Rep d=+0.95 p=0.05942 (5/5) | T2M d=+0.52%p p=0.5708 (3/5)
+=== WC-MEC congested_edge (n=5 retrained) ===
+  GCL-D3QN (Proposed)   : R=-21.43±0.44 | T2M=45.81±0.93% | P99=25.18 | T3=3.06ms | EQ=2.31 | EEE= 88.6%
+  CNC-2Pass (Iter. BR)  : R=-23.40±0.64 | T2M=50.57±1.11% | P99=25.44 | T3=3.70ms | EQ=3.12 | EEE= 88.1%
+  CNC-Only (No RL)      : R=-25.22±0.63 | T2M=55.01±0.83% | P99=25.73 | T3=3.81ms | EQ=3.52 | EEE= 88.1%
+  GCL-PPO (SOTA PG)     : R=-27.97±4.67 | T2M=52.12±7.29% | P99=26.32 | T3=4.74ms | EQ=2.37 | EEE= 87.2%
+    GCL-D3QN vs CNC-Only (No RL)    : Rep d=+3.79 p=2.892e-06 (5/5) | T2M d=-9.19%p p=3.133e-07 (5/5)
+    GCL-D3QN vs CNC-2Pass (Iter. BR): Rep d=+1.97 p=3.94e-05 (5/5) | T2M d=-4.76%p p=8.384e-06 (5/5)
+    GCL-D3QN vs GCL-PPO (SOTA PG)   : Rep d=+6.55 p=0.04044 (4/5) | T2M d=-6.31%p p=0.1402 (4/5)

@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[OK] Generated v5 English MDPI Sensors manuscript: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+     Abstract: 183 words | Citations: 54/54 sequential | Tables: 10 + Alg 1 | OMML Eqs: 17 | Full-width Figs: 7
+[OK] Generated v5 Korean MDPI Sensors manuscript: /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+     EN Abstract: 183 words | Citations: 54/54 sequential | Tables: 10 + Alg 1 | OMML Eqs: 17 | Full-width Figs: 7

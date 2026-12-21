@@ -1,0 +1,42 @@
+Command exited with code 1.
+
+Command output:
+-rw-rw-rw- 1 winrain winrain 3878767 2026-12-17 11:10:38.305587670 +0900 TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw- 1 winrain winrain 3892001 2026-12-21 11:22:15.965965606 +0900 TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw- 1 winrain winrain 3867437 2026-12-17 11:10:08.064359155 +0900 TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw- 1 winrain winrain 3873991 2026-12-21 11:22:18.158768554 +0900 TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-r--r-- 1 winrain winrain   81272 2026-12-08 16:28:37.346428500 +0900 sensors-template.docx
+
+paper_figures/out/:
+합계 4504
+drwxrwxrwx 2 winrain winrain   4096 2026-12-14 17:32:31.526278600 +0900 .
+drwxr-xr-x 4 winrain winrain   4096 2026-12-14 17:31:56.381390538 +0900 ..
+-rw-rw-rw- 1 winrain winrain  88595 2026-12-15 11:00:15.569212144 +0900 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 839108 2026-12-15 10:59:46.105283432 +0900 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain  58366 2026-12-15 11:01:55.451628901 +0900 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 618834 2026-12-15 11:01:54.751629159 +0900 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  61470 2026-12-15 11:01:45.694477052 +0900 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 499221 2026-12-15 11:01:16.636344544 +0900 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 117638 2026-12-15 11:46:21.783646518 +0900 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 786057 2026-12-15 11:46:49.868181677 +0900 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  61865 2026-12-21 10:50:36.099127695 +0900 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 520662 2026-12-21 10:50:35.277136680 +0900 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  52691 2026-12-15 11:01:56.891628366 +0900 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 417293 2026-12-15 11:01:56.441628534 +0900 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  53372 2026-12-15 13:48:29.038268360 +0900 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 399411 2026-12-15 13:48:28.488268564 +0900 fig7_s6_robustness.png
+
+paper_scripts/:
+합계 476
+drwxr-xr-x  3 winrain winrain   4096 2026-12-21 10:58:11.020232640 +0900 .
+drwxr-xr-x 16 winrain winrain   4096 2026-12-21 11:08:58.406417260 +0900 ..
+drwxrwxrwx  2 winrain winrain   4096 2026-12-17 11:10:36.145587642 +0900 __pycache__
+-rw-r--r--  1 winrain winrain 127424 2026-12-17 11:09:29.764303959 +0900 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 2026-12-17 11:09:29.744303958 +0900 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 2026-12-21 11:22:04.013234721 +0900 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain  94305 2026-12-21 11:21:25.434450107 +0900 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain  10935 2026-12-15 13:43:26.577533279 +0900 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  19407 2026-12-17 11:07:08.605341573 +0900 references_registry.py
+/usr/bin/pdftoppm
+/usr/bin/gs
+/usr/bin/python3

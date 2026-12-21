@@ -1,0 +1,19 @@
+Duration: 17s
+Command exited with code 0.
+
+Command output:
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[OK] fig1 -> paper_figures/out_v4/fig1_system_architecture_gcl.png (+ .pdf)
+[OK] fig2 -> paper_figures/out_v4/fig2_default_multimetric.png (+ .pdf)
+[OK] fig3 -> paper_figures/out_v4/fig3_cross_scenario_performance.png (+ .pdf)
+[OK] fig4 -> paper_figures/out_v4/fig4_training_convergence.png (+ .pdf)
+[OK] fig5 -> paper_figures/out_v4/fig5_ablation_and_sensitivity.png (+ .pdf)
+[OK] fig6 -> paper_figures/out_v4/fig6_s4_minlp_oracle.png (+ .pdf)
+[OK] fig7 -> paper_figures/out_v4/fig7_s6_robustness.png (+ .pdf)
+fig1_system_architecture_gcl.png      : 2791x1815px (9.30x6.05 in) -> @6.80in scale=0.731x
+fig2_default_multimetric.png          : 2899x1895px (9.66x6.32 in) -> @6.80in scale=0.704x
+fig3_cross_scenario_performance.png   : 3031x2046px (10.10x6.82 in) -> @6.80in scale=0.673x
+fig4_training_convergence.png         : 2660x1954px (8.87x6.51 in) -> @6.80in scale=0.767x
+fig5_ablation_and_sensitivity.png     : 3288x1254px (10.96x4.18 in) -> @6.80in scale=0.620x
+fig6_s4_minlp_oracle.png              : 2852x1270px (9.51x4.23 in) -> @6.80in scale=0.715x
+fig7_s6_robustness.png                : 3153x1288px (10.51x4.29 in) -> @6.80in scale=0.647x

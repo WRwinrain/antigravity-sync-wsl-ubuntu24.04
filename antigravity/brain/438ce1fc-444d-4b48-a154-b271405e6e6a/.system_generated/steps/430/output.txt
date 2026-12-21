@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+MDV/estimators/base.py:37:VALID_RELATIVE_DEPTH_TYPES: Tuple[str, ...] = (
+MDV/estimators/base.py:44:    *VALID_RELATIVE_DEPTH_TYPES,
+MDV/estimators/base.py:237:    SUPPORTS_METRIC_DEPTH: bool = True    # 절대 깊이(Metric Depth, m) 추론 지원 여부
+MDV/estimators/base.py:238:    SUPPORTS_RELATIVE_DEPTH: bool = False # 상대 깊이(Relative Depth) 추론 지원 여부
+MDV/estimators/base.py:239:    RELATIVE_DEPTH_TYPE: Optional[str] = None  # "relative_depth" | "relative_inverse_depth" | "canonical_depth" | None
+grep: MDV/estimators/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/depth_anything.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metric3d.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/metadepth.cpython-312.pyc: 바이너리 파일 일치함
+MDV/estimators/metadepth.py:51:    SUPPORTS_METRIC_DEPTH = True
+MDV/estimators/metadepth.py:52:    SUPPORTS_RELATIVE_DEPTH = True  # 모델별 세부 지원 여부는 validate_config()에서 검증
+MDV/estimators/metadepth.py:53:    RELATIVE_DEPTH_TYPE = None
+MDV/estimators/metadepth.py:150:        self.SUPPORTS_METRIC_DEPTH = self.config["depth_type"] == "metric"
+MDV/estimators/metadepth.py:151:        self.SUPPORTS_RELATIVE_DEPTH = not self.SUPPORTS_METRIC_DEPTH
+MDV/estimators/metadepth.py:152:        self.RELATIVE_DEPTH_TYPE = (
+MDV/estimators/metadepth.py:153:            None if self.SUPPORTS_METRIC_DEPTH else self.config["depth_type"]
+MDV/estimators/metadepth.py:277:        if not self.SUPPORTS_METRIC_DEPTH:
+MDV/estimators/metadepth.py:379:        if not self.SUPPORTS_RELATIVE_DEPTH:
+MDV/estimators/depth_anything.py:109:    SUPPORTS_METRIC_DEPTH = True
+MDV/estimators/depth_anything.py:110:    SUPPORTS_RELATIVE_DEPTH = True  # 모델별 세부 지원 여부는 validate_config()에서 검증
+MDV/estimators/depth_anything.py:111:    RELATIVE_DEPTH_TYPE = None
+MDV/estimators/depth_anything.py:150:        self.SUPPORTS_METRIC_DEPTH = bool(self.spec.supports_metric)
+MDV/estimators/depth_anything.py:151:        self.SUPPORTS_RELATIVE_DEPTH = bool(self.spec.supports_relative)
+MDV/estimators/depth_anything.py:152:        self.RELATIVE_DEPTH_TYPE = None if self.spec.supports_metric else self.spec.depth_type
+MDV/estimators/metric3d.py:26:    SUPPORTS_METRIC_DEPTH = True
+MDV/estimators/metric3d.py:27:    SUPPORTS_RELATIVE_DEPTH = True
+MDV/estimators/metric3d.py:28:    RELATIVE_DEPTH_TYPE = DEPTH_TYPE_CANONICAL

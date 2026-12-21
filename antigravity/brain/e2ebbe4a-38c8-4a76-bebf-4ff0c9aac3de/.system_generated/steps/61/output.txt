@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Abbreviations in list not found in body: ['CNN', 'iED', 'WSN', 'ISN']
+Acronyms in body not in Abbreviations table: ['ADORA', 'AI-', 'ATCS-FL', 'CNC-', 'CPU-', 'CUDA', 'D3QN-MPCOS', 'DGCL', 'DRAWING', 'DSDA-MO', 'EEE-', 'END', 'FA-DORS', 'FIGURE', 'GCL-', 'GCL-D3QN', 'GCL-PPO', 'H-RLS', 'HMSC', 'IEC', 'IEEE', 'IETF', 'INET', 'JCOS', 'MADDPG', 'MAPPO', 'MEC-', 'MH-DQN', 'MOGWO', 'MTU-', 'NP-', 'NVIDIA', 'ONNX', 'P50', 'P99', 'RAN', 'RDTOS', 'RFC', 'RLS', 'ROI-', 'RTX', 'SAC', 'SOTA', 'START', 'T1M', 'T2M', 'T2P99', 'TAS-DRL', 'TSN-5G', 'TSN-DRL', 'TSN-MEC', 'V2X']
+CHECK K=20ms in Table 10: GCL-D3QN=-12.05 vs CNC-Only=-12.22 -> GCL-D3QN is HIGHER at K=20ms, NOT CNC-Only!!

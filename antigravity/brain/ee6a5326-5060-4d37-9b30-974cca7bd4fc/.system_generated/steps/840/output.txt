@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/api.js:5:    const key = 'mdv_collector_client_id';
+dataset_manager/static/js/api.js:22:function getCollectorHeaders(extra = {}) {
+dataset_manager/static/js/api.js:32:            headers: getCollectorHeaders(),
+dataset_manager/static/js/api.js:42:            headers: getCollectorHeaders({ 'Content-Type': 'application/json' }),
+dataset_manager/static/js/api.js:53:            headers: getCollectorHeaders(),
+dataset_manager/static/js/explorer.js:242:            if (typeof dcState !== 'undefined' && dcState.dsCapTargetImgId) {
+dataset_manager/static/js/explorer.js:243:                const deletedTarget = imgItems.some(it => it.img_id === dcState.dsCapTargetImgId);
+dataset_manager/static/js/explorer.js:244:                if (deletedTarget) dcState.dsCapTargetImgId = null;
+dataset_manager/static/js/explorer.js:484:            const isCapTarget = isCapMode && (typeof dcState !== 'undefined' && dcState.dsCapTargetImgId === img.img_id);
+dataset_manager/static/js/main.js:6:    if (typeof initCollectorCore === 'function') initCollectorCore();
+dataset_manager/static/js/main.js:111:            if (state.appMode === 'collector_dataset' && state.activeCollectorSubView === 'calib_capture' && typeof captureCalibLivePhoto === 'function') {
+dataset_manager/static/js/main.js:116:            if (state.appMode === 'collector_dataset' && state.activeCollectorSubView === 'dataset_capture' && typeof triggerDatasetInlineMainCapture === 'function') {
+dataset_manager/static/js/main.js:188:            if (state.activeCollectorSubView === 'calib_capture' && typeof dcState !== 'undefined' && dcState.calibCapPreviewFile && typeof clearCalibCapPreviewImage === 'function') {
+dataset_manager/static/js/state.js:36:    appMode: 'dataset_manager',   // 'dataset_manager' | 'collector_viewer' | 'collector_dataset'

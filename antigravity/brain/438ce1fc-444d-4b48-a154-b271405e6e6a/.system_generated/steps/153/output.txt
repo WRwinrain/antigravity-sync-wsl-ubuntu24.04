@@ -1,0 +1,63 @@
+Duration: 12s
+Command exited with code 0.
+
+Command output:
+=== 1. D0.5/008 R4_BR & R6_BC NEIGHBOR ABLATION ===
+raw R4_BR [1028:2448,860:2048]: False
+  R4_BR only BR         : True
+  R4_BR BR + BC(part)   : False
+  R4_BR BR + MR(part)   : True
+  R4_BR BR + MC(part)   : True
+raw R6_BC [489:1958,860:2048]: False
+  R6_BC only BC         : True
+  R6_BC BC + BL(part)   : True
+  R6_BC BC + BR(part)   : False
+  R6_BC BC + BL + BR    : False
+  R6_BC BC + MC(part)   : True
+
+=== 2. EFFECT OF MASK EXPAND=1.12 LEAVING RESIDUAL OUTER SQUARES ===
+  after masking MC,TL,BL (exp=1.12): R2_TR=False, R4_BR=False, R5_TC=False, R6_BC=False
+  after masking MC,TL,BL (exp=1.35): R2_TR=False, R4_BR=False, R5_TC=False, R6_BC=False
+  after masking MC,TL,BL (exp=1.50): R2_TR=False, R4_BR=False, R5_TC=False, R6_BC=False
+
+=== 3. GAP WIDTH THRESHOLD TEST (synthetically widening gap between BC and BR in D0.5/008) ===
+  BC(part)+BR gap= 20px (0.33×sq): False
+  BC(part)+BR gap= 35px (0.58×sq): False
+  BC(part)+BR gap= 50px (0.83×sq): True
+  BC(part)+BR gap= 65px (1.08×sq): True
+  BC(part)+BR gap= 80px (1.33×sq): True
+  BC(part)+BR gap=100px (1.67×sq): True
+  BC(part)+BR gap=120px (2.00×sq): True
+  BC(part)+BR gap=150px (2.50×sq): True
+
+=== 4. GAP WIDTH THRESHOLD TEST (synthetically widening vert gap around MC in D0.3/001) ===
+  TC(part)+MC+BC(part) gap= 40px (0.38×sq): False
+  TC(part)+MC+BC(part) gap= 60px (0.57×sq): False
+  TC(part)+MC+BC(part) gap= 80px (0.76×sq): False
+  TC(part)+MC+BC(part) gap=100px (0.95×sq): False
+  TC(part)+MC+BC(part) gap=120px (1.14×sq): True
+  TC(part)+MC+BC(part) gap=150px (1.43×sq): True
+  TC(part)+MC+BC(part) gap=180px (1.71×sq): True
+  TC(part)+MC+BC(part) gap=220px (2.10×sq): True
+
+=== 5. BLACK OUTER BORDER LINE EFFECT ON D0.3/008 (WHERE CORNERS SNAPPED TO BORDER!) ===
+  D0.3 ALL 17 cached boards  : rms=5.1854, fx=7249.3, fy=7195.2, cx=1180.6, cy=1141.5, k3=3414.46
+  D0.3 CLEAN 13 cached boards: rms=0.5029, fx=3539.4, fy=3555.7, cx=1159.2, cy=958.4, k3=2.45
+    clean 002 B#1: err=0.399px
+    clean 002 B#2: err=0.561px
+    clean 002 B#3: err=0.504px
+    clean 004 B#1: err=0.520px
+    clean 004 B#2: err=0.494px
+    clean 005 B#2: err=0.312px
+    clean 006 B#1: err=0.516px
+    clean 006 B#2: err=0.536px
+    clean 007 B#1: err=0.529px
+    clean 007 B#2: err=0.591px
+    clean 007 B#3: err=0.569px
+    clean 007 B#4: err=0.406px
+    clean 008 B#1: err=0.525px
+
+=== 6. CHECKING BORDER LINE PIXEL INTENSITY & ADAPTIVE THRESHOLD CONNECTIVITY ===
+  D0.3/001 MC top border: min=59.1, max=124.3, profile=[124, 124, 124, 124, 123, 123, 124, 124, 124, 124, 123, 123, 123, 122, 122, 122, 120, 117]
+  D0.5/008 TC top border: min=36.6, max=130.5, profile=[108, 108, 108, 108, 109, 109, 111, 113, 121, 130, 114, 103, 75, 36, 50, 92, 106, 108]
+  D0.7/001 TC top border: min=55.9, max=114.2, profile=[111, 111, 111, 111, 111, 112, 112, 113, 112, 111, 108, 89, 55, 58, 93, 108, 110, 111]

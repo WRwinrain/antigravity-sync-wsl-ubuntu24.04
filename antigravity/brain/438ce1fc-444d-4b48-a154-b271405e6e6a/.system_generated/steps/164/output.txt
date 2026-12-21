@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+01_1DToF_sample    | link=None           | imgs= 7 | pat=13x9 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[5, 5, 4, 5, 5, 5, 5] sum=34 | rms=0.2589 | fx=3539.33 fy=3538.88 | pose={'front': 3, 'yaw_tilt': 9, 'pitch_tilt': 8, 'roll_dist': 14}
+02_8x8ToF_sample   | link=None           | imgs= 7 | pat=13x9 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[5, 5, 4, 5, 5, 5, 5] sum=34 | rms=0.2589 | fx=3539.33 fy=3538.88 | pose={'front': 3, 'yaw_tilt': 9, 'pitch_tilt': 8, 'roll_dist': 14}
+T2_D0.3_CA_S2      | link=None           | imgs= 8 | pat=5x5 (8.0mm) | size={'width': 2448, 'height': 2048} | boards=[0, 3, 0, 2, 2, 3, 4, 3] sum=17 | rms=5.1854 | fx=7249.32 fy=7195.2 | pose={'front': 0, 'yaw_tilt': 7, 'pitch_tilt': 1, 'roll_dist': 9}
+T2_D0.5_CA_S2      | link=None           | imgs=14 | pat=12x8 (8.0mm) | size={'width': 2448, 'height': 2048} | boards=[5, 3, 3, 2, 2, 5, 5, 5, 6, 5, 4, 3, 5, 6] sum=59 | rms=0.474 | fx=3593.34 fy=3618.25 | pose={'front': 10, 'yaw_tilt': 17, 'pitch_tilt': 21, 'roll_dist': 11}
+T2_D0.7_CA_S2      | link=None           | imgs= 7 | pat=12x8 (8.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 6, 7, 4, 4, 9, 8] sum=47 | rms=0.3085 | fx=3574.61 fy=3597.05 | pose={'front': 9, 'yaw_tilt': 13, 'pitch_tilt': 17, 'roll_dist': 8}
+T2_D1.0_CA_S2      | link=None           | imgs= 7 | pat=12x8 (12.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 6, 7, 5, 4, 9, 9] sum=49 | rms=0.2273 | fx=3607.29 fy=3584.22 | pose={'front': 9, 'yaw_tilt': 13, 'pitch_tilt': 18, 'roll_dist': 9}
+T2_D1.5_CA_S2      | link=None           | imgs= 7 | pat=13x8 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 9, 9, 9, 9, 9, 9] sum=63 | rms=0.1536 | fx=3535.1 fy=3556.19 | pose={'front': 3, 'yaw_tilt': 6, 'pitch_tilt': 6, 'roll_dist': 48}
+T2_D2.0_CA_S2      | link=None           | imgs= 7 | pat=13x8 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 9, 9, 9, 9, 9, 9] sum=63 | rms=0.1536 | fx=3535.1 fy=3556.19 | pose={'front': 3, 'yaw_tilt': 6, 'pitch_tilt': 6, 'roll_dist': 48}
+T2_D2.5_CA_S2      | link=None           | imgs= 7 | pat=13x8 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 9, 9, 9, 9, 9, 9] sum=63 | rms=0.1536 | fx=3535.1 fy=3556.19 | pose={'front': 3, 'yaw_tilt': 6, 'pitch_tilt': 6, 'roll_dist': 48}
+T2_D3.0_CA_S2      | link=None           | imgs= 7 | pat=13x8 (20.0mm) | size={'width': 2448, 'height': 2048} | boards=[9, 9, 9, 9, 9, 9, 9] sum=63 | rms=0.1536 | fx=3535.1 fy=3556.19 | pose={'front': 3, 'yaw_tilt': 6, 'pitch_tilt': 6, 'roll_dist': 48}

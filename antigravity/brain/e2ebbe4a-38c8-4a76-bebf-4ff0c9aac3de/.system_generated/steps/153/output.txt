@@ -1,0 +1,17 @@
+Duration: 1m3s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-38_6fd3r because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+v5 GCL-D3QN (13d, 5-act): 136966 params | mode= class_ctx n_act= 5 alpha= 0.15
+10-act ablation (13d, 10-act): 137611 params
+Vanilla D3QN (13d, 70-act): 145351 params
+GCL-PPO (13d, 5-act): 207366 params | n_act= 5
+  d3qn5 train_step OK, loss=1.1395
+  d3qn10 train_step OK, loss=1.1717
+  van70 train_step OK, loss=1.4228
+wc=False default        | 1-Pass R= -6.23 T2M=21.43% (2.49ms) | 2-Pass R= -4.56 T2M=17.11% (4.80ms)
+wc=False congested_edge | 1-Pass R=-23.16 T2M=61.04% (2.46ms) | 2-Pass R=-21.94 T2M=57.53% (4.61ms)
+wc=True  default        | 1-Pass R= -6.35 T2M=19.74% (2.53ms) | 2-Pass R= -5.26 T2M=16.11% (4.76ms)
+wc=True  congested_edge | 1-Pass R=-25.50 T2M=55.08% (2.41ms) | 2-Pass R=-23.68 T2M=50.31% (4.74ms)

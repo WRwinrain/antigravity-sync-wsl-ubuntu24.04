@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+=== merged_full_report keys === ['timestamp', 'seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'ablation_default', 'lambda_q_sweep', 'theta_ctrl_sweep', 'robustness_suite', 'milp_optimality_gap', 'training_curves']
+=== p1 keys === ['seeds', 'seed_level_stats', 'ablation_5seed_default', 'ablation_5seed_congested_edge', 'eval_checkpoints_default', 'lambda_q_sweep_5seed', 'theta_ctrl_sweep_5seed', 'robustness_5seed', 'ppo_extended_1000ep']
+=== p1 in merged? === False
+
+=== DEFAULT SUMMARY ===
+Local-Only                : R=-120.07±0.76, T1M=44.61, T2M=99.77±0.03, T2Lat=34.97, T2P99=55.85, IPDV=9.98, EQ=0.00, E=0.3880, EEE= 0.0, TSN=100.0, Inf=0.00
+Decoupled (Best-Effort)   : R=-318.78±4.74, T1M=100.00, T2M=86.20±1.50, T2Lat=22.94, T2P99=30.66, IPDV=1.62, EQ=11.47, E=0.1821, EEE= 0.0, TSN=26.7, Inf=0.01
+Greedy-Slot (Heuristic)   : R= -24.07±0.43, T1M=44.61, T2M=26.27±0.58, T2Lat=12.32, T2P99=19.32, IPDV=3.02, EQ=0.11, E=0.1327, EEE=24.0, TSN=81.3, Inf=0.04
+Vanilla D3QN              : R=  -8.47±1.76, T1M= 0.00, T2M=20.17±4.98, T2Lat=12.24, T2P99=17.41, IPDV=1.82, EQ=0.08, E=0.0926, EEE=77.5, TSN=84.7, Inf=0.91
+GCL-PPO (SOTA PG)         : R= -11.59±1.55, T1M= 0.00, T2M=15.19±2.24, T2Lat=11.55, T2P99=18.35, IPDV=2.14, EQ=0.25, E=0.0718, EEE=76.6, TSN=98.8, Inf=2.36
+CNC-Only (No RL)          : R=  -5.89±0.32, T1M= 0.00, T2M=20.57±0.79, T2Lat=12.51, T2P99=18.60, IPDV=1.83, EQ=0.38, E=0.0722, EEE=89.0, TSN=98.8, Inf=3.04
+GCL-D3QN (Proposed)       : R=  -3.94±0.28, T1M= 0.00, T2M=12.10±1.12, T2Lat=11.22, T2P99=17.75, IPDV=2.12, EQ=0.10, E=0.0818, EEE=84.5, TSN=98.7, Inf=1.96
+
+=== SEED-LEVEL STATS (GCL-D3QN vs CNC-Only) ===
+default {'reward': (1.9526, 0.000139, 0), 'miss_rate_type2': (-8.4708, 5e-06, 0), 't2_mean_lat_ms': (-1.2969, 1e-06, 0), 't2_p99_lat_ms': (-0.8482, 6.4e-05, 0), 't2_ipdv_ms': (0.294, 4e-05, 0), 'mean_edge_queue_ms': (-0.2825, 5e-06, 0), 'total_energy_j': (0.0096, 0.08312, 0)}
+heavy_vision {'reward': (6.622, 3.3e-05, 0), 'miss_rate_type2': (-15.0119, 8e-06, 0), 't2_mean_lat_ms': (-1.5093, 6e-06, 0), 't2_p99_lat_ms': (-1.2103, 0.0009, 0), 't2_ipdv_ms': (0.3078, 2.7e-05, 0), 'mean_edge_queue_ms': (-0.8589, 3.8e-05, 0), 'total_energy_j': (0.0129, 0.013184, 0)}
+strict_deadline {'reward': (0.7627, 0.002672, 0), 'miss_rate_type2': (-6.0333, 2.7e-05, 0), 't2_mean_lat_ms': (-0.685, 1.6e-05, 0), 't2_p99_lat_ms': (-0.1744, 0.297656, 0), 't2_ipdv_ms': (0.3812, 0.000136, 0), 'mean_edge_queue_ms': (-0.0009, 0.522056, 0), 'total_energy_j': (0.0072, 0.007402, 0)}
+congested_edge {'reward': (4.1552, 0.010934, 0), 'miss_rate_type2': (-13.1167, 0.001631, 0), 't2_mean_lat_ms': (-1.2768, 0.003288, 0), 't2_p99_lat_ms': (0.2449, 0.729961, 0), 't2_ipdv_ms': (0.4566, 1.6e-05, 0), 'mean_edge_queue_ms': (-1.0839, 0.004627, 0), 'total_energy_j': (0.0074, 0.02374, 0)}
+large_scale {'reward': (2.0919, 0.005238, 0), 'miss_rate_type2': (-7.8956, 0.001337, 0), 't2_mean_lat_ms': (-0.9833, 0.000239, 0), 't2_p99_lat_ms': (-0.5964, 0.000269, 0), 't2_ipdv_ms': (0.3481, 3.6e-05, 0), 'mean_edge_queue_ms': (-0.2457, 0.000145, 0), 'total_energy_j': (0.0003, 0.964912, 0)}

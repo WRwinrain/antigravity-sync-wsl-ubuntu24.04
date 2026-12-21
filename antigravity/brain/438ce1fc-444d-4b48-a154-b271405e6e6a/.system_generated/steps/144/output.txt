@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+=== D0.3/001 (sq ≈ 105px) ===
+  TC-MC (vert)    : gap =   59 px (0.56 × sq)  [650..708]
+  MC-BC (vert)    : gap =   54 px (0.51 × sq)  [1347..1400]
+  TL-ML (vert)    : gap =   98 px (0.93 × sq)  [632..729]
+  ML-BL (vert)    : gap =   24 px (0.23 × sq)  [1375..1398]
+  TR-MR (vert)    : gap =   66 px (0.63 × sq)  [631..696]
+  MR-BR (vert)    : gap =   67 px (0.64 × sq)  [1330..1396]
+  ML-MC (horiz)   : gap =  239 px (2.28 × sq)  [668..906]
+  MC-MR (horiz)   : gap =  271 px (2.58 × sq)  [1537..1807]
+=== D0.5/008 (sq ≈ 60px) ===
+  TL-TC (horiz)   : gap =   45 px (0.75 × sq)  [805..849]
+  TC-TR (horiz)   : gap =   21 px (0.35 × sq)  [1631..1651]
+  ML-MC (horiz)   : gap =   51 px (0.85 × sq)  [805..855]
+  MC-MR (horiz)   : gap =   52 px (0.87 × sq)  [1633..1684]
+  BL-BC (horiz)   : gap =   49 px (0.82 × sq)  [776..824]
+  BC-BR (horiz)   : gap =   49 px (0.82 × sq)  [1604..1652]
+  TC-MC (vert)    : gap =  179 px (2.98 × sq)  [582..760]
+  MC-BC (vert)    : gap =  190 px (3.17 × sq)  [1304..1493]
+=== D0.7/001 (sq ≈ 43px) ===
+  TL-TC (horiz)   : gap =  382 px (8.88 × sq)  [565..946]
+  TC-TR (horiz)   : gap =  356 px (8.28 × sq)  [1505..1860]
+  TC-MC (vert)    : gap =  410 px (9.53 × sq)  [405..814]

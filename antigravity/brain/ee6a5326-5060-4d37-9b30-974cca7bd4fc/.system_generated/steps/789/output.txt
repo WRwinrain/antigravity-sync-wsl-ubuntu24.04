@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+data_collector/compat/:
+합계 20
+drwxrwxrwx 4 winrain winrain 4096 12월 16 12:41 .
+drwxrwxrwx 4 winrain winrain 4096 12월 16 12:42 ..
+-rw-r--r-- 1 winrain winrain   65 12월 15 17:14 __init__.py
+drwxrwxrwx 2 winrain winrain 4096 12월 15 17:13 default_params
+drwxrwxrwx 4 winrain winrain 4096 12월 15 17:21 vendored_mdv
+
+dataset_manager/compat/:
+합계 24
+drwxr-xr-x 3 winrain winrain 4096 12월 16 12:42 .
+drwxr-xr-x 8 winrain winrain 4096 12월 16 13:51 ..
+-rw-r--r-- 1 winrain winrain   38 12월 16 12:30 __init__.py
+drwxrwxrwx 2 winrain winrain 4096 12월 16 16:38 __pycache__
+-rw-r--r-- 1 winrain winrain 5065 12월 16 16:27 mdv_bridge.py
+dataset_manager/static/js/measurements.js:94:        const data = await API.postJSON('/api/image/batch-undistort', {
+dataset_manager/static/js/measurements.js:143:        const data = await API.postJSON('/api/image/batch-apply-scenario-k', {

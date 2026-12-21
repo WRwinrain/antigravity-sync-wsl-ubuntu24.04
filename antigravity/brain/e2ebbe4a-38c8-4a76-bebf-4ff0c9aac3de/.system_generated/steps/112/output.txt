@@ -1,0 +1,16 @@
+Task: e2ebbe4a-38c8-4a76-bebf-4ff0c9aac3de/task-107
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/e2ebbe4a-38c8-4a76-bebf-4ff0c9aac3de/.system_generated/tasks/task-107.log
+Log output:
+<truncated 19 lines>
+ P99=19.41, E=0.1717, EEE= 64.0%, T3=3.14
+  [DONE 153.9s] 13d_10act_a00  | large_scale    s=  42 | R= -7.81, T2M=19.82%, P99=18.13, E=0.1704, EEE= 83.5%, T3=3.11
+  [DONE 155.1s] 13d_10act_a00  | large_scale    s= 100 | R= -9.64, T2M=22.87%, P99=19.30, E=0.1976, EEE= 75.9%, T3=3.15
+  [DONE 127.9s] 13d_5act_a15   | milp_m10   s=  42 | 1-step=+0.1385, 40-step R=-0.88, T2M= 8.70%, EdgeQ=0.10
+  [DONE 134.3s] 13d_5act_a15   | default        s=  42 | R= -3.67, T2M=12.65%, P99=17.90, E=0.0872, EEE= 89.1%, T3=3.14
+  [DONE 134.2s] 13d_5act_a15   | default        s= 100 | R= -2.66, T2M= 9.85%, P99=17.18, E=0.0916, EEE= 89.0%, T3=3.11
+  [DONE 151.3s] 13d_5act_a15   | heavy_vision   s=  42 | R=-14.69, T2M=23.54%, P99=19.36, E=0.1513, EEE= 82.0%, T3=3.14
+  [DONE 146.5s] 13d_5act_a15   | heavy_vision   s= 100 | R=-14.03, T2M=22.29%, P99=19.36, E=0.1519, EEE= 82.1%, T3=3.13
+  [DONE 145.1s] 13d_5act_a15   | congested_edge s=  42 | R=-16.64, T2M=43.33%, P99=23.22, E=0.1030, EEE= 89.0%, T3=3.14
+
+Last progress: 11s ago

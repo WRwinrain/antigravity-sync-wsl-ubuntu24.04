@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+합계 104
+drwxr-xr-x  9 winrain winrain  4096 12월 21 16:30 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 .github
+-rw-r--r--  1 winrain winrain   240 12월 21 16:29 .gitignore
+-rw-r--r--  1 winrain winrain   692 12월 21 16:29 CONTRIBUTING.md
+-rw-r--r--  1 winrain winrain 10977 12월 21 16:29 LICENSE-MODEL.txt
+-rw-r--r--  1 winrain winrain 10173 12월 21 16:29 LICENSE.txt
+-rw-r--r--  1 winrain winrain 23699 12월 21 16:29 README.md
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 config
+drwxr-xr-x 19 winrain winrain  4096 12월 21 16:29 data_split
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 doc
+drwxr-xr-x  3 winrain winrain  4096 12월 21 16:29 marigold
+-rw-r--r--  1 winrain winrain    68 12월 21 16:29 requirements++.txt
+-rw-r--r--  1 winrain winrain    38 12월 21 16:29 requirements+.txt
+-rw-r--r--  1 winrain winrain   107 12월 21 16:29 requirements.txt
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 script
+drwxr-xr-x  5 winrain winrain  4096 12월 21 16:29 src
+depth_algo/marigold/marigold/__init__.py
+depth_algo/marigold/marigold/marigold_depth_pipeline.py
+depth_algo/marigold/marigold/marigold_iid_pipeline.py
+depth_algo/marigold/marigold/marigold_normals_pipeline.py
+depth_algo/marigold/marigold/util/batchsize.py
+depth_algo/marigold/marigold/util/ensemble.py
+depth_algo/marigold/marigold/util/image_util.py
+accelerate>=0.22.0
+diffusers>=0.25.0
+matplotlib
+scipy
+torch==2.4.1
+torchvision==0.19.1
+transformers>=4.32.1omegaconf
+pandas
+tabulate
+torchmetrics

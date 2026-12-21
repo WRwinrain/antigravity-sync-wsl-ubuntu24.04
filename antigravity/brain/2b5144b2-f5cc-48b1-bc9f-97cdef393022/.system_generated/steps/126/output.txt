@@ -1,0 +1,11 @@
+Duration: 25m47s
+Command exited with code 0.
+
+Command output:
+[Wave1:strict_deadline] start | 10-dim | ep=250 | eval=30 | cuda=True
+  [strict_deadline | Seed   42 | 278.1s] GCL R= -2.23 T2M=22.49% EEE=88.0% | CNC R= -3.07 T2M=28.68% | PPO R= -6.96 T3=23.3ms | Van R=-18.20
+  [strict_deadline | Seed  100 | 282.4s] GCL R= -2.70 T2M=23.99% EEE=90.6% | CNC R= -3.25 T2M=29.40% | PPO R= -6.72 T3=23.0ms | Van R=-13.48
+  [strict_deadline | Seed 2024 | 323.8s] GCL R= -2.82 T2M=23.92% EEE=87.7% | CNC R= -3.20 T2M=29.21% | PPO R=-18.43 T3=28.7ms | Van R=-13.82
+  [strict_deadline | Seed    7 | 310.1s] GCL R= -2.12 T2M=22.06% EEE=89.2% | CNC R= -2.67 T2M=27.25% | PPO R= -6.68 T3=23.3ms | Van R=-23.87
+  [strict_deadline | Seed  123 | 314.5s] GCL R= -2.06 T2M=22.50% EEE=90.1% | CNC R= -3.34 T2M=30.04% | PPO R= -6.84 T3=23.2ms | Van R= -3.48
+[Wave1:strict_deadline] DONE in 1509.0s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/scenario_strict_deadline.json

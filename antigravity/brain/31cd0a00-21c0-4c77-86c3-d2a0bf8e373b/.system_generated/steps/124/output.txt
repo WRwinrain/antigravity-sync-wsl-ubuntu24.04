@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/mynetsim/envs/tsn_switch.py:30:    def compute_gcl_schedule(
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:48:        per_device_slot_compliant = np.ones(m_count, dtype=np.int32)
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:49:        per_device_slot_collided = np.zeros(m_count, dtype=np.int32)
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:52:        compliant_count = 0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:53:        collided_devices = 0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:72:                is_collided = channel_free_time_ms > t.arrival_offset_ms + 1e-4
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:73:                if is_collided:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:74:                    collided_devices += 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:75:                    per_device_slot_collided[idx] = 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:91:                    and not is_collided
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:93:                    compliant_count += 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:94:                    per_device_slot_compliant[idx] = 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:96:                    per_device_slot_compliant[idx] = 0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:111:            tsn_compliance_rate = (
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:112:                (compliant_count / offloading_count) * 100.0 if offloading_count > 0 else 100.0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:114:            slot_collision_rate = (
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:115:                (collided_devices / offloading_count) * 100.0 if offloading_count > 0 else 0.0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:119:                "tsn_compliance_rate": float(tsn_compliance_rate),
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:120:                "slot_collision_rate": float(slot_collision_rate),
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:124:                "per_device_slot_compliant": per_device_slot_compliant,
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:125:                "per_device_slot_collided": per_device_slot_collided,
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:162:                collided_devices += len(dev_list) - 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:164:                    per_device_slot_collided[d_c] = 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:210:                    compliant_count += 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:211:                    per_device_slot_compliant[d] = 1
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:213:                    per_device_slot_compliant[d] = 0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:230:        tsn_compliance_rate = (
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:231:            (compliant_count / offloading_count) * 100.0 if offloading_count > 0 else 100.0
+/ho/home/winrain/projects/mynetsim/envs/__pycache__/tsn_edge_env.cpython-312.pyc: 바이너리 파일 일치함me/winrain/projects/mynetsim/envs/tsn_switch.py:233:        slot_collision_rate = (
+
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:234:            (collided_devices / offloading_count) * 100.0 if offloading_count > 0 else 0.0
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:238:            "tsn_compliance_rate": float(tsn_compliance_rate),
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:239:            "slot_collision_rate": float(slot_collision_rate),
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:243:            "per_device_slot_compliant": per_device_slot_compliant,
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:244:            "per_device_slot_collided": per_device_slot_collided,
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/tsn_switch.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:130:        d_gcl_wait, tx_delay, tau_net, tsn_stats = self.tsn_switch.compute_gcl_schedule(
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:194:            is_compliant = int(tsn_stats["per_device_slot_compliant"][m])
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:195:            is_collided = int(
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:196:                tsn_stats.get("per_device_slot_collided", np.zeros(self.M, dtype=np.int32))[m]
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:217:            tau_local_comp_base = local_mcycles / self.cfg.f_local_ghz
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:223:                and tau_local_comp_base < offload_branch_ms
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:239:            tau_local_comp_eff = local_mcycles / f_eff_ghz
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:240:            tau_local = tau_local_comp_eff + local_backlog_stall_ms
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:243:            # CMOS 동적 에너지: E_local = kappa * f_eff^3 * (tau_local_comp_eff / 1000) == kappa * f_eff^2 * W_local / 1000
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:244:            e_local_comp = self.cfg.kappa * (f_eff_ghz ** 3) * (tau_local_comp_eff * 1e-3)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:245:            e_local_stall = self.cfg.p_local_comp_watt * (local_backlog_stall_ms * 1e-3)

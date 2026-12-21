@@ -1,0 +1,11 @@
+Duration: 31m36s
+Command exited with code 0.
+
+Command output:
+[Wave1:large_scale] start | 10-dim | ep=250 | eval=30 | cuda=True
+  [large_scale     | Seed   42 | 330.5s] GCL R= -7.15 T2M=17.44% EEE=81.6% | CNC R=-10.22 T2M=27.96% | PPO R=-20.90 T3=27.4ms | Van R=-15.67
+  [large_scale     | Seed  100 | 384.5s] GCL R= -8.11 T2M=19.67% EEE=82.2% | CNC R=-11.03 T2M=29.76% | PPO R=-77.12 T3=44.5ms | Van R=-15.11
+  [large_scale     | Seed 2024 | 383.9s] GCL R= -8.57 T2M=21.12% EEE=83.4% | CNC R=-11.60 T2M=31.43% | PPO R=-26.79 T3=29.2ms | Van R=-16.35
+  [large_scale     | Seed    7 | 378.0s] GCL R= -7.08 T2M=17.22% EEE=82.1% | CNC R=-10.18 T2M=27.54% | PPO R=-20.96 T3=27.7ms | Van R=-16.08
+  [large_scale     | Seed  123 | 372.5s] GCL R= -7.06 T2M=17.47% EEE=83.5% | CNC R=-10.31 T2M=27.80% | PPO R=-24.87 T3=29.0ms | Van R=-14.14
+[Wave1:large_scale] DONE in 1849.5s -> /home/winrain/projects/mynetsim/result_scenarios/20261221_v4_10dim_full/shards/scenario_large_scale.json

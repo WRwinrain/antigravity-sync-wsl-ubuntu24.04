@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+EN Abstract word count: 192
+EN Abstract text: Modern Industrial Internet of Things (IIoT) networks concurrently transport closed-loop hard real-time control sensor, bursty high-bandwidth vision sensor, and condition-monitoring telemetry traffic o ...
+EN Body word count (incl tables/abstract): 10143
+Refs: 54, Figs: 7, Tables: 10
+Unique cited: 57 Missing: set() Out of order: [(100, 54), (2024, 100), (123, 2024)]
+Abbr section lines: 32

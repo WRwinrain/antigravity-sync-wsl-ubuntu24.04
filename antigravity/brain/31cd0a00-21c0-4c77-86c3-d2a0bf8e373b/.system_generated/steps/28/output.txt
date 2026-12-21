@@ -1,0 +1,47 @@
+Command exited with code 0.
+
+Command output:
+합계 4472
+drwxrwxrwx 2 winrain winrain   4096 12월 14 17:32 .
+drwxr-xr-x 4 winrain winrain   4096 12월 14 17:31 ..
+-rw-rw-rw- 1 winrain winrain  88595 12월 15 11:00 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 839108 12월 15 10:59 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain  58366 12월 15 11:01 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 618834 12월 15 11:01 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  61470 12월 15 11:01 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 499221 12월 15 11:01 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 117638 12월 15 11:46 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 786057 12월 15 11:46 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  57018 12월 15 11:47 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 496972 12월 15 11:47 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  52691 12월 15 11:01 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 417293 12월 15 11:01 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  53372 12월 15 13:48 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 399411 12월 15 13:48 fig7_s6_robustness.png
+MDPI32textnoindent         | sz=-   | sp={} | ind={'firstLine': '0'}
+MDPI31text                 | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608', 'firstLine': '425'}
+MDPI33textspaceafter       | sz=-   | sp={'after': '240', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI35textbeforelist       | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608', 'firstLine': '425'}
+MDPI36textafterlist        | sz=-   | sp={'before': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI37itemize              | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI38bullet               | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI39equation             | sz=-   | sp={'before': '120', 'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '709'}
+MDPI3aequationnumber       | sz=-   | sp={'before': '120', 'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI41tablecaption         | sz=18  | sp={'before': '240', 'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI42tablebody            | sz=-   | sp={'line': '260', 'lineRule': 'atLeast'} | ind={}
+MDPI43tablefooter          | sz=18  | sp={'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI51figurecaption        | sz=18  | sp={'before': '120', 'after': '240', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI52figure               | sz=-   | sp={'before': '240', 'after': '120'} | ind={}
+MDPI23heading3             | sz=-   | sp={'before': '60', 'after': '60', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI21heading1             | sz=24  | sp={'before': '240', 'after': '60', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI22heading2             | sz=-   | sp={'before': '60', 'after': '60', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI81references           | sz=18  | sp={'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI41threelinetable       | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI34textspacebefore      | sz=-   | sp={'before': '240', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI82theorem              | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI83proof                | sz=-   | sp={'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI61citation             | sz=14  | sp={'before': '120', 'after': '120', 'line': '240', 'lineRule': 'atLeast'} | ind={'right': '113'}
+MDPI62backmatter           | sz=18  | sp={'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={'left': '2608'}
+MDPI63notes                | sz=18  | sp={'before': '240', 'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI411onetablecaption     | sz=18  | sp={'before': '240', 'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={}
+MDPI511onefigurecaption    | sz=18  | sp={'before': '240', 'after': '120', 'line': '280', 'lineRule': 'atLeast'} | ind={}

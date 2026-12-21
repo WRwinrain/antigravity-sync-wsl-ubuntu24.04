@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+ M MDV/analysis.py
+ M MDV/calibrators/base.py
+ M MDV/calibrators/inverse.py
+ M MDV/calibrators/linear.py
+ M MDV/estimators/__init__.py
+ M MDV/estimators/metric3d.py
+ M execute_all.py
+ M requires/2.requirements_metric3dv2.txt
+?? MDV/estimators/marigold.py
+?? depth_algo/marigold/
+?? depth_algo/metric3d/
+?? requires/8.requirements_marigold.txt
+?? scripts/8.run_marigold.py

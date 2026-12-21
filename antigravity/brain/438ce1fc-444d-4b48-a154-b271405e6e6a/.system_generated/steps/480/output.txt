@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+[OK] Marigold ransac_local_affine: s=2.0000, t=0.5000, inliers=8/10, d[0,0]=0.5000m
+[OK] Metric depth 0.0 invalid masking preserved
+[OK] execute_all.py depth-mode filtering and original index mapping verified
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:19 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  5 winrain winrain 4096 12월  2 11:07 base
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:20 marigold

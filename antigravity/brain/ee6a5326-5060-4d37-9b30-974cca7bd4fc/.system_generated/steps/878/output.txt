@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+  OK [1/2]: PURE_BUNDLE_OK
+  OK [2/2]: WITH_COLLECTOR_BUNDLE_OK dataset_manager disable_collector= False
+BOTH_DM_STANDALONE_MODES_PASSED!

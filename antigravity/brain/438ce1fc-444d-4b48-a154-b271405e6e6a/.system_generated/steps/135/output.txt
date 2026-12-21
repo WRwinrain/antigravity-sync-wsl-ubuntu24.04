@@ -1,0 +1,27 @@
+Command exited with code 1.
+
+Command output:
+=== EXP 1A: D0.3/001 R0_center (489..1958, 409..1638) ===
+  raw R0_center (60%x60%): False
+  R0_center with neighbors masked out (same crop size!): True
+  R0_center mask_left_col   : False
+  R0_center mask_right_col  : False
+  R0_center mask_top_row    : False
+  R0_center mask_bot_row    : False
+  R0_center mask_L+R        : False
+  R0_center mask_T+B        : True
+  R0_center GaussianBlur(3): False
+  R0_center GaussianBlur(5): False
+  R0_center GaussianBlur(7): False
+  R0_center GaussianBlur(11): False
+  R0_center flags=0 (no flags)        : False
+  R0_center flags=NORMALIZE_IMAGE     : False
+  R0_center flags=ADAPTIVE_THRESH     : False
+  R0_center flags=ADAPTIVE+FILTER     : False
+
+=== EXP 1B: D0.5/008 R2_TR (x=42%..100%, y=0..58%) & R5_TC (x=20%..80%, y=0..58%) & R4_BR ===
+  raw R2_TR [1028:2448, 0:1187]: False
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/438ce1fc-444d-4b48-a154-b271405e6e6a/scratch/diag_deep.py", line 88, in <module>
+    cstr = f"c=({c[:,0,0].mean()+x1:.0f},{c[:,0,1].mean()+y1:.0f})" if ok else ""
+IndexError: too many indices for array: array is 2-dimensional, but 3 were indexed

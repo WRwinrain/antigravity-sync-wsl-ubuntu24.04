@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:33:    insert_landscape_break_before,
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:109:    tbl = doc.add_table(rows=rows, cols=cols)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:236:        c_eq.width = Inches(5.35)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:237:        c_num.width = Inches(0.65)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:244:        p_eq.paragraph_format.left_indent = Inches(0)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:258:    def add_fig(img_path: Path, fig_label: str, caption: str, width_in: float = 5.40):
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:262:        p_img.add_run().add_picture(str(img_path), width=Inches(width_in))
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:266:    def add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:280:            p_cap.paragraph_format.left_indent = Inches(0)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:334:                p_n.paragraph_format.left_indent = Inches(0)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:551:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:599:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:626:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:857:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:872:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:962:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:976:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1009:    insert_landscape_break_before(doc, disclaimer_el, is_mdpi_template=True)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1037:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1066:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1076:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1095:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1147:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1184:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1217:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1226:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1278:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1288:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1360:    add_table(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:1370:    add_fig(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:167:    p.paragraph_format.left_indent = Inches(0.22)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:168:    p.paragraph_format.first_line_indent = Inches(-0.14)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:180:    p.paragraph_format.left_indent = Inches(0.24)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:183:    p.paragraph_format.tab_stops.add_tab_stop(Inches(6.50), WD_TAB_ALIGNMENT.RIGHT)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:188:def add_table_caption(doc: Document, cm: CitationManager, label: str, desc: str) -> None:
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:207:    tbl = doc.add_table(rows=1 + len(rows), cols=len(headers))
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:261:def add_figure(doc: Document, cm: CitationManager, img_path: Path, label: str, caption: str, width_in: float = 6.42) -> None:
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:267:    p_img.add_run().add_picture(str(img_path), width=Inches(width_in))
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:309:        sec.top_margin = Inches(0.78)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:310:        sec.bottom_margin = Inches(0.78)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:311:        sec.left_margin = Inches(0.82)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:312:        sec.right_margin = Inches(0.82)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:476:    add_table_caption(doc, cm, "표 1.", "주요 선행 연구와 제안 기법(GCL-D3QN)의 핵심 교차 계층 기능 비교")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:513:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:528:    add_table_caption(doc, cm, "표 2.", "IIoT 네트워크의 3종 이종 센서 트래픽 클래스 및 마르코프 버스트 명세")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:649:    alg_tbl = doc.add_table(rows=2, cols=1)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:705:    add_table_caption(doc, cm, "표 3.", "5종 IIoT 네트워크 평가 시나리오 프리셋 명세 (각 시나리오 5개 독립 시드 × 30 평가 에피소드)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:721:    add_table_caption(doc, cm, "표 4.", "시스템 물리 파라미터 및 DRL(GCL-D3QN / GCL-PPO) 전체 학습 하이퍼파라미터")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:759:    add_table_caption(doc, cm, "표 5.", "기본 시나리오(default, M=15, 50 GHz) 7종 비교 기법 5-시드 통합 성능 (Mean ± Std, n = 5 independent seeds)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:809:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:835:    sec_land.top_margin = Inches(0.62)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:836:    sec_land.bottom_margin = Inches(0.62)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:837:    sec_land.left_margin = Inches(0.62)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:838:    sec_land.right_margin = Inches(0.62)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:840:    add_table_caption(doc, cm, "표 6.", "5종 IIoT 네트워크 시나리오별 7종 비교 기법 다목적 교차 비교 (5-Seed Mean)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:883:    sec_port.top_margin = Inches(0.78)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:884:    sec_port.bottom_margin = Inches(0.78)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:885:    sec_port.left_margin = Inches(0.82)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:886:    sec_port.right_margin = Inches(0.82)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:888:    add_table_caption(doc, cm, "표 7.", "GCL-D3QN 대 주요 3종 비교군 쌍체 통계 검정 (1차: 독립 시드 n=5, df=4; 보조: 조건부 에피소드 n=150 Holm 보정)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:915:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:931:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:946:    add_table_caption(doc, cm, "표 8.", "5-시드 비교란(Unconfounded) 모듈별 Ablation 및 4배 예산(1,000 ep) 튜닝 GCL-PPO 공정 검증 (Mean ± Std, n = 5 seeds)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:981:    add_table_caption(doc, cm, "표 9.", "5-시드 파레토 보간 가중치 λ_Q 민감도 분석 (default, 4-스레드 단일 프로세스 클린 측정, Mean ± Std)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1007:    add_table_caption(doc, cm, "표 10.", "5-시드 Type 1 제어 센서 안전 임계 비율 θ_ctrl 민감도 분석 (default, GCL-D3QN, Mean)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1039:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1063:    add_table_caption(doc, cm, "표 11.", "소규모 제약 비선형 MINLP Oracle 대조 (M=10, 32 GHz; 80 단일 스냅샷 & 40-Step 폐루프 다중 사이클)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1092:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1119:    add_table_caption(doc, cm, "표 12.", "5-시드 실제 IIoT 배포 비이상성 강건성 민감도 분석 (default, CRN Zero-Shot, 대표 강도 요약 Mean)")
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1162:    add_figure(
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1262:        p_r.paragraph_format.left_indent = Inches(0.24)
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:1263:        p_r.paragraph_format.first_line_indent = Inches(-0.24)

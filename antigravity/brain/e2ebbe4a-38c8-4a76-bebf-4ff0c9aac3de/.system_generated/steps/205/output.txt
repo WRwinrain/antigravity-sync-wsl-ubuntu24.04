@@ -1,0 +1,6 @@
+Duration: 54m33s
+Command exited with code 0.
+
+Command output:
+[START] finalize
+[OK] finalize (3212.1s) -> log=finalize.log

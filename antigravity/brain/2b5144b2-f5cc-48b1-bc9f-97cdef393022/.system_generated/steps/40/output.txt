@@ -1,0 +1,62 @@
+Command exited with code 0.
+
+Command output:
+=== ABLATION DEFAULT (5-seed) ===
+  Vanilla D3QN (Flat 70)            : R=  -8.47±1.76, T2M=20.17±4.98, T2P99=17.41, T3= 3.12, EQ=0.08, TSN= 84.7
+  CNC-Only (No RL)                  : R=  -5.89±0.32, T2M=20.57±0.79, T2P99=18.60, T3= 3.12, EQ=0.38, TSN= 98.8
+  GCL-PPO (250 ep)                  : R= -11.59±1.55, T2M=15.19±2.24, T2P99=18.35, T3=25.24, EQ=0.25, TSN= 98.8
+  DQN (Flat 70)                     : R= -10.47±0.87, T2M=24.71±2.06, T2P99=18.09, T3= 3.12, EQ=0.06, TSN= 82.9
+  DDQN (Flat 70)                    : R= -12.51±2.67, T2M=28.44±3.96, T2P99=18.85, T3= 3.12, EQ=0.13, TSN= 82.4
+  GCL-D3QN (w/o Global Context)     : R=  -3.58±0.28, T2M=11.96±0.77, T2P99=17.74, T3= 3.12, EQ=0.10, TSN= 98.7
+  GCL-D3QN (w/o Coop Reward)        : R=  -3.36±0.77, T2M=11.59±1.86, T2P99=17.59, T3= 3.12, EQ=0.10, TSN= 98.7
+  GCL-D3QN (w/o Shielded Mask)      : R=  -4.21±0.74, T2M=12.55±1.00, T2P99=17.83, T3= 3.12, EQ=0.11, TSN= 98.7
+  GCL-D3QN (Proposed, Full)         : R=  -3.94±0.28, T2M=12.10±1.12, T2P99=17.75, T3= 3.12, EQ=0.10, TSN= 98.7
+
+=== ABLATION CONGESTED (5-seed) ===
+  CNC-Only (No RL)                  : R= -23.09±0.54, T2M=61.10±1.09, T2P99=23.24, T3= 3.12, EQ=3.12, TSN= 98.9
+  GCL-D3QN (Proposed, Full)         : R= -18.93±2.40, T2M=47.98±4.63, T2P99=23.48, T3= 3.12, EQ=2.03, TSN= 98.8
+  GCL-D3QN (w/o Coop Reward)        : R= -22.68±6.00, T2M=52.81±7.54, T2P99=25.42, T3= 3.12, EQ=2.70, TSN= 98.8
+  GCL-D3QN (w/o Global Context)     : R= -19.20±2.06, T2M=47.77±4.40, T2P99=23.20, T3= 3.12, EQ=1.94, TSN= 98.8
+  GCL-D3QN (w/o Shielded Mask)      : R= -18.01±1.41, T2M=45.98±3.25, T2P99=22.62, T3= 3.12, EQ=1.82, TSN= 98.8
+
+=== PPO EXTENDED 1000ep ===
+  default        : R= -10.63±0.67, T2M=14.43±1.44, T3=24.99
+  congested_edge : R= -47.92±15.27, T2M=75.17±14.82, T3=35.02
+
+=== LAMBDA_Q SWEEP ===
+  lq=0.00: R= -5.89±0.32, T2M=20.57, Inf=2.47±0.06
+  lq=0.20: R= -3.61±0.48, T2M=12.48, Inf=4.61±0.11
+  lq=0.40: R= -3.78±0.33, T2M=11.98, Inf=4.58±0.05
+  lq=0.60: R= -3.86±0.30, T2M=12.02, Inf=4.56±0.05
+  lq=0.80: R= -3.90±0.30, T2M=12.05, Inf=4.59±0.07
+  lq=1.00: R= -3.94±0.28, T2M=12.10, Inf=1.51±0.02
+
+=== THETA_CTRL SWEEP ===
+  th=0.65: R= -4.57, T1M= 0.00, T2M=14.48
+  th=0.75: R= -4.27, T1M= 0.00, T2M=13.38
+  th=0.80: R= -4.11, T1M= 0.00, T2M=12.78
+  th=0.85: R= -3.94, T1M= 0.00, T2M=12.10
+  th=0.95: R= -3.56, T1M= 0.00, T2M=10.71
+  th=1.05: R= -4.11, T1M= 5.34, T2M= 9.81
+  th=1.15: R= -5.44, T1M=13.41, T2M= 9.62
+
+=== MINLP ===
+  1-step: {'Exact MINLP Oracle': (0.1656, 448.9), 'Greedy-Slot': (-0.3422, 0.04), 'Vanilla D3QN': (-0.0294, 1.23), 'GCL-PPO': (0.0412, 2.43), 'CNC-Only': (0.1348, 2.55), 'GCL-D3QN': (0.0528, 1.93)}
+  40-step: {'Rolling 1-Step Exact MINLP': (1.95, 5.3, 0.14, 439.87), 'Greedy-Slot': (-22.56, 22.6, 0.14, 0.04), 'Vanilla D3QN': (-10.6, 28.7, 0.28, 0.91), 'GCL-PPO': (-9.25, 12.6, 0.33, 2.28), 'CNC-Only': (-2.86, 16.8, 0.44, 2.7), 'GCL-D3QN': (-2.15, 9.9, 0.16, 1.81)}
+
+=== CHECK SEED-LEVEL vs TEXT ===
+default T2M: {'mean_prop': 12.097917, 'mean_base': 20.56875, 'diff': -8.470833, 'ci95_lo': -9.183167, 'ci95_hi': -7.7585, 't_stat': -33.0166, 'p_t_seed': 5.0184899556232e-06, 'p_w_seed': 0.0625, 'cohens_d_seed': -14.7655, 'wins_out_of_5': 5, 'p_t_seed_holm': 2.7295946657249174e-05}
+default R: {'mean_prop': -3.935298, 'mean_base': -5.887944, 'diff': 1.952646, 'ci95_lo': 1.573291, 'ci95_hi': 2.332, 't_stat': 14.2912, 'p_t_seed': 0.00013926342098491683, 'p_w_seed': 0.0625, 'cohens_d_seed': 6.3912, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.00027852684196983367}
+default EQ: {'mean_prop': 0.100875, 'mean_base': 0.383331, 'diff': -0.282456, 'ci95_lo': -0.305631, 'ci95_hi': -0.259281, 't_stat': -33.8392, 'p_t_seed': 4.549324442874862e-06, 'p_w_seed': 0.0625, 'cohens_d_seed': -15.1333, 'wins_out_of_5': 5, 'p_t_seed_holm': 2.7295946657249174e-05}
+heavy_vision T2M: {'mean_prop': 23.466667, 'mean_base': 38.478572, 'diff': -15.011905, 'ci95_lo': -16.438637, 'ci95_hi': -13.585172, 't_stat': -29.2134, 'p_t_seed': 8.174035805353354e-06, 'p_w_seed': 0.0625, 'cohens_d_seed': -13.0646, 'wins_out_of_5': 5, 'p_t_seed_holm': 4.9044214832120125e-05}
+heavy_vision R: {'mean_prop': -14.851865, 'mean_base': -21.473885, 'diff': 6.622019, 'ci95_lo': 5.725765, 'ci95_hi': 7.518274, 't_stat': 20.5139, 'p_t_seed': 3.3351105078484576e-05, 'p_w_seed': 0.0625, 'cohens_d_seed': 9.1741, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.0001352147470674521}
+heavy_vision EQ: {'mean_prop': 0.551528, 'mean_base': 1.41043, 'diff': -0.858902, 'ci95_lo': -0.979403, 'ci95_hi': -0.7384, 't_stat': -19.7898, 'p_t_seed': 3.846205205569427e-05, 'p_w_seed': 0.0625, 'cohens_d_seed': -8.8502, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.0001352147470674521}
+strict_deadline T2M: {'mean_prop': 22.883334, 'mean_base': 28.916668, 'diff': -6.033334, 'ci95_lo': -6.807705, 'ci95_hi': -5.258962, 't_stat': -21.632, 'p_t_seed': 2.7014691798883535e-05, 'p_w_seed': 0.0625, 'cohens_d_seed': -9.6741, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.0001620881507933012}
+strict_deadline R: {'mean_prop': -2.343637, 'mean_base': -3.106358, 'diff': 0.762721, 'ci95_lo': 0.443717, 'ci95_hi': 1.081724, 't_stat': 6.6383, 'p_t_seed': 0.0026724747174738167, 'p_w_seed': 0.0625, 'cohens_d_seed': 2.9688, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.010689898869895267}
+strict_deadline EQ: {'mean_prop': 0.000998, 'mean_base': 0.001864, 'diff': -0.000867, 'ci95_lo': -0.0043, 'ci95_hi': 0.002567, 't_stat': -0.7008, 'p_t_seed': 0.5220559914469636, 'p_w_seed': 0.625, 'cohens_d_seed': -0.3134, 'wins_out_of_5': 4, 'p_t_seed_holm': 0.5953113472694997}
+congested_edge T2M: {'mean_prop': 47.979167, 'mean_base': 61.095833, 'diff': -13.116667, 'ci95_lo': -17.926406, 'ci95_hi': -8.306928, 't_stat': -7.5717, 'p_t_seed': 0.001631172263715394, 'p_w_seed': 0.0625, 'cohens_d_seed': -3.3861, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.009787033582292364}
+congested_edge R: {'mean_prop': -18.93493, 'mean_base': -23.090136, 'diff': 4.155207, 'ci95_lo': 1.583888, 'ci95_hi': 6.726525, 't_stat': 4.4867, 'p_t_seed': 0.010933565151852231, 'p_w_seed': 0.0625, 'cohens_d_seed': 2.0065, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.032800695455556694}
+congested_edge EQ: {'mean_prop': 2.033445, 'mean_base': 3.117342, 'diff': -1.083898, 'ci95_lo': -1.610153, 'ci95_hi': -0.557643, 't_stat': -5.7185, 'p_t_seed': 0.004626976941778362, 'p_w_seed': 0.0625, 'cohens_d_seed': -2.5574, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.01850790776711345}
+large_scale T2M: {'mean_prop': 21.002223, 'mean_base': 28.897779, 'diff': -7.895556, 'ci95_lo': -10.642934, 'ci95_hi': -5.148179, 't_stat': -7.9791, 'p_t_seed': 0.001337138256208312, 'p_w_seed': 0.0625, 'cohens_d_seed': -3.5684, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.004011414768624936}
+large_scale R: {'mean_prop': -8.575828, 'mean_base': -10.667738, 'diff': 2.091909, 'ci95_lo': 1.040868, 'ci95_hi': 3.142951, 't_stat': 5.526, 'p_t_seed': 0.005238126360038123, 'p_w_seed': 0.0625, 'cohens_d_seed': 2.4713, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.010476252720076245}
+large_scale EQ: {'mean_prop': 0.153916, 'mean_base': 0.399624, 'diff': -0.245708, 'ci95_lo': -0.293957, 'ci95_hi': -0.197458, 't_stat': -14.1389, 'p_t_seed': 0.00014525778575175582, 'p_w_seed': 0.0625, 'cohens_d_seed': -6.3231, 'wins_out_of_5': 5, 'p_t_seed_holm': 0.0008715467145105349}

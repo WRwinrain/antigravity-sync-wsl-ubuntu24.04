@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== PER-SCENARIO WINS (n=10) ===
+  default         vs CNC-Only (No RL)    : R_ep=10/10 (pt=1.188e-05, pW=0.0020) | T2M=10/10 (pt=1.789e-07, pW=0.0020)
+  default         vs CNC-2Pass (Iter. BR): R_ep= 9/10 (pt=0.02474, pW=0.0840) | T2M= 9/10 (pt=4.472e-05, pW=0.0039)
+  default         vs GCL-PPO (SOTA PG)   : R_ep=10/10 (pt=6.948e-10, pW=0.0020) | T2M= 9/10 (pt=0.0003554, pW=0.0039)
+  heavy_vision    vs CNC-Only (No RL)    : R_ep=10/10 (pt=1.108e-06, pW=0.0020) | T2M=10/10 (pt=2.453e-07, pW=0.0020)
+  heavy_vision    vs CNC-2Pass (Iter. BR): R_ep= 9/10 (pt=0.0001092, pW=0.0039) | T2M= 9/10 (pt=1.46e-05, pW=0.0039)
+  heavy_vision    vs GCL-PPO (SOTA PG)   : R_ep=10/10 (pt=0.0003982, pW=0.0020) | T2M=10/10 (pt=0.000147, pW=0.0020)
+  strict_deadline vs CNC-Only (No RL)    : R_ep=10/10 (pt=5.963e-07, pW=0.0020) | T2M=10/10 (pt=3.965e-09, pW=0.0020)
+  strict_deadline vs CNC-2Pass (Iter. BR): R_ep= 6/10 (pt=0.6714, pW=0.6250) | T2M=10/10 (pt=6.199e-05, pW=0.0020)
+  strict_deadline vs GCL-PPO (SOTA PG)   : R_ep=10/10 (pt=0.0004362, pW=0.0020) | T2M= 9/10 (pt=0.2028, pW=0.0059)
+  congested_edge  vs CNC-Only (No RL)    : R_ep=10/10 (pt=0.0002952, pW=0.0020) | T2M=10/10 (pt=4.516e-05, pW=0.0020)
+  congested_edge  vs CNC-2Pass (Iter. BR): R_ep= 9/10 (pt=0.001526, pW=0.0039) | T2M=10/10 (pt=0.0002509, pW=0.0020)
+  congested_edge  vs GCL-PPO (SOTA PG)   : R_ep=10/10 (pt=0.0002515, pW=0.0020) | T2M= 9/10 (pt=0.0003076, pW=0.0039)
+  large_scale     vs CNC-Only (No RL)    : R_ep= 9/10 (pt=0.0007529, pW=0.0039) | T2M= 9/10 (pt=2.57e-05, pW=0.0039)
+  large_scale     vs CNC-2Pass (Iter. BR): R_ep= 9/10 (pt=0.04928, pW=0.0840) | T2M= 9/10 (pt=0.001148, pW=0.0039)
+  large_scale     vs GCL-PPO (SOTA PG)   : R_ep=10/10 (pt=0.01448, pW=0.0020) | T2M= 9/10 (pt=0.03292, pW=0.0039)

@@ -1,0 +1,71 @@
+Command exited with code 0.
+
+Command output:
+ D TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx
+ D TSN_GCL_D3QN_Sensors_Draft_v2.docx
+ D TSN_GCL_D3QN_Sensors_EN_Submission.docx
+ M agents/cnc_coordinator.py
+ M agents/d3qn_agent.py
+ M agents/networks.py
+ M agents/ppo_agent.py
+ M config.py
+ M envs/tsn_switch.py
+ M paper_figures/fig_architecture.py
+ M paper_figures/fig_results.py
+ M paper_figures/fig_style.py
+ M paper_figures/generate_all_figures.py
+ M paper_figures/out/fig5_ablation_and_sensitivity.pdf
+ M paper_figures/out/fig5_ablation_and_sensitivity.png
+ M paper_scripts/references_registry.py
+ M utils/runner.py
+?? TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+?? TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+?? TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+?? TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+?? TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+?? TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+?? experiments/run_v4_full_pipeline.py
+?? paper_figures/out_v4/
+?? paper_scripts/build_manuscript_en_v3.py
+?? paper_scripts/build_manuscript_en_v4.py
+?? paper_scripts/build_manuscript_kr_v3.py
+?? paper_scripts/build_manuscript_kr_v4.py
+?? paper_scripts/omml_eq.py
+?? paper_scripts/v4_metrics_helper.py
+?? result_scenarios/20261221_v4_10dim_full/
+19f5d91 (HEAD -> main, origin/main) 업데이트
+eff856f 업데이트 시뮬레이션 및 논문
+e1277d6 update simulation
+0f5bd20 update
+b8d3b05 시뮬레이션 업데이트 및 논문 초안 작성
+cd6a017 chore: remove backup folder from git
+542017a Initial commit
+36713f1 Initial commit
+paper_scripts/:
+합계 732
+drwxr-xr-x  3 winrain winrain   4096 12월 21 13:16 .
+drwxr-xr-x 16 winrain winrain   4096 12월 21 13:17 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 21 13:12 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 12월 21 11:22 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain 111074 12월 21 13:12 build_manuscript_en_v4.py
+-rw-r--r--  1 winrain winrain  94305 12월 21 11:21 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain 111070 12월 21 13:16 build_manuscript_kr_v4.py
+-rw-r--r--  1 winrain winrain  10935 12월 15 13:43 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  16094 12월 21 11:50 omml_eq.py
+-rw-r--r--  1 winrain winrain  23678 12월 21 11:53 references_registry.py
+-rw-r--r--  1 winrain winrain  10210 12월 21 13:07 v4_metrics_helper.py
+
+result_scenarios/:
+합계 40
+drwxrwxrwx 10 winrain winrain 4096 12월 21 11:48 .
+drwxr-xr-x 16 winrain winrain 4096 12월 21 13:17 ..
+drwxr-xr-x  3 winrain winrain 4096 11월 23 15:31 20261123_153120_scenario_comparison
+drwxrwxrwx  3 winrain winrain 4096 12월  7 14:00 20261207_140046_scenario_comparison
+drwxrwxrwx  3 winrain winrain 4096 12월  7 15:18 20261207_151833_scenario_comparison
+drwxrwxrwx  2 winrain winrain 4096 12월 14 16:22 20261214_factored_fast_check
+drwxrwxrwx  2 winrain winrain 4096 12월 14 16:05 20261214_fast_check
+drwxrwxrwx  3 winrain winrain 4096 12월 15 11:44 20261214_final_5seed_factored
+drwxrwxrwx  2 winrain winrain 4096 12월 14 15:47 20261214_s1_s6_multiseed
+drwxrwxrwx  4 winrain winrain 4096 12월 21 13:00 20261221_v4_10dim_full
