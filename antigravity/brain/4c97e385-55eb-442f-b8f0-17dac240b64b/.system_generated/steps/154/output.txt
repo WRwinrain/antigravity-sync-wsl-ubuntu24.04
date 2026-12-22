@@ -1,0 +1,94 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/README.md
+/home/winrain/projects/MonoDistVision/data_collector/README.md
+/home/winrain/projects/MonoDistVision/dataset_manager/README.md
+/home/winrain/projects/MonoDistVision/module_guide_algorithm.md
+/home/winrain/projects/MonoDistVision/module_guide_sensor.md
+/home/winrain/projects/MonoDistVision/note.md
+/home/winrain/projects/MonoDistVision/version.md
+=== Modified files & timestamps ===
+ M MDV/__init__.py
+ M MDV/analysis.py
+ M MDV/calibrators/__init__.py
+ M MDV/calibrators/inverse.py
+ M MDV/calibrators/linear.py
+ M MDV/calibrators/registry.py
+ M MDV/estimators/marigold.py
+ M MDV/estimators/metadepth.py
+ M MDV/estimators/metric3d.py
+ M MDV/estimators/nddepth.py
+ M MDV/estimators/unidepth.py
+ M MDV/io.py
+ M MDV/sensors/__init__.py
+ M MDV/sensors/registry.py
+ M MDV/sensors/tof_zone.py
+ M README.md
+ M dataset_manager/README.md
+ M dataset_manager/routers/images.py
+ M dataset_manager/routers/scenarios.py
+ M dataset_manager/services/image_service.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/canvas.js
+ M dataset_manager/static/js/explorer.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+ M dataset_manager/static/js/measurements.js
+ M dataset_manager/static/js/state.js
+ M execute_all.py
+ M export_chart_datasets.py
+ M module_guide_algorithm.md
+ M module_guide_sensor.md
+ M scripts/1.run_unidepth.py
+ M scripts/2.run_metric3d.py
+ M scripts/3.run_zoedepth.py
+ M scripts/4.run_depth_anything.py
+ M scripts/5.run_nddepth.py
+ M scripts/6.run_patchrefinerv2.py
+ M scripts/7.run_metadepth.py
+ M scripts/8.run_marigold.py
+ M version.md
+?? MDV/depth_eval.py
+?? MDV/sensors/sw_anchor.py
+?? dataset_manager/static/js/depth_gt.js
+2026-12-22 09:52:59.783895731 +0900 MDV/sensors/tof_zone.py
+2026-12-22 09:54:16.903861385 +0900 MDV/estimators/nddepth.py
+2026-12-22 09:54:16.923861301 +0900 MDV/estimators/marigold.py
+2026-12-22 09:55:01.273843446 +0900 MDV/calibrators/linear.py
+2026-12-22 09:55:01.283843446 +0900 MDV/calibrators/inverse.py
+2026-12-22 09:55:01.293843449 +0900 MDV/calibrators/registry.py
+2026-12-22 09:55:01.313843453 +0900 MDV/calibrators/__init__.py
+2026-12-22 13:40:49.877547664 +0900 MDV/sensors/registry.py
+2026-12-22 13:40:49.897547658 +0900 MDV/sensors/__init__.py
+2026-12-22 13:40:49.947547645 +0900 MDV/__init__.py
+2026-12-22 13:46:48.467382154 +0900 scripts/1.run_unidepth.py
+2026-12-22 13:46:48.477382150 +0900 scripts/2.run_metric3d.py
+2026-12-22 13:46:48.487382144 +0900 scripts/3.run_zoedepth.py
+2026-12-22 13:46:48.507382136 +0900 scripts/4.run_depth_anything.py
+2026-12-22 13:46:48.517382131 +0900 scripts/5.run_nddepth.py
+2026-12-22 13:46:48.527382127 +0900 scripts/6.run_patchrefinerv2.py
+2026-12-22 13:46:48.537382122 +0900 scripts/7.run_metadepth.py
+2026-12-22 13:46:48.547382117 +0900 scripts/8.run_marigold.py
+2026-12-22 13:48:23.367338355 +0900 dataset_manager/services/image_service.py
+2026-12-22 13:48:23.387338352 +0900 dataset_manager/routers/images.py
+2026-12-22 13:48:23.397338353 +0900 dataset_manager/routers/scenarios.py
+2026-12-22 13:51:12.257259543 +0900 dataset_manager/static/js/state.js
+2026-12-22 13:51:12.277259533 +0900 dataset_manager/static/js/canvas.js
+2026-12-22 13:51:12.297259523 +0900 dataset_manager/static/js/measurements.js
+2026-12-22 13:51:12.317259514 +0900 dataset_manager/static/js/explorer.js
+2026-12-22 13:51:12.367259490 +0900 dataset_manager/static/js/main.js
+2026-12-22 13:51:12.397259475 +0900 dataset_manager/static/index.html
+2026-12-22 13:51:12.417259465 +0900 dataset_manager/static/js/i18n.js
+2026-12-22 13:57:06.837095244 +0900 dataset_manager/README.md
+2026-12-22 13:57:06.867095229 +0900 module_guide_sensor.md
+2026-12-22 13:57:06.907095211 +0900 module_guide_algorithm.md
+2026-12-22 14:00:48.546992865 +0900 MDV/estimators/metric3d.py
+2026-12-22 15:10:23.615047070 +0900 README.md
+2026-12-22 15:10:23.645047050 +0900 version.md
+2026-12-22 17:12:25.171663010 +0900 MDV/io.py
+2026-12-22 17:17:50.891512677 +0900 export_chart_datasets.py
+2026-12-22 17:37:22.790959294 +0900 MDV/estimators/unidepth.py
+2026-12-22 17:43:22.130800573 +0900 MDV/estimators/metadepth.py
+2026-12-22 17:46:18.050722676 +0900 MDV/analysis.py
+2026-12-22 17:46:39.700713271 +0900 execute_all.py

@@ -1,0 +1,143 @@
+Command exited with code 0.
+
+Command output:
+=== Sample run_meta.json (1 metric, 1 rel) ===
+
+--- UniDepthV2_unidepth-v2-vitl14/run_meta.json ---
+{
+  "scenario": "T2_D3.0_CA_S2",
+  "model_tag": "UniDepthV2_unidepth-v2-vitl14",
+  "model_name": "unidepth-v2-vitl14",
+  "depth_mode": "metric",
+  "est_K": false,
+  "est_pts": false,
+  "calibrators": "auto",
+  "calib_sources": "all",
+  "eval_scope": "both",
+  "depth_extract_modes": [
+    "median",
+    "foreground"
+  ],
+  "fg_percentile": 20.0,
+  "conditions": [
+    "raw__none__median",
+    "raw__none__foreground",
+    "vl53l1x_1d__scale__median",
+    "vl53l1x_1d__scale__foreground",
+    "vl53l5cx_8x8__scale__median",
+    "vl53l5cx_8x8__scale__foreground",
+    "vl53l5cx_8x8__affine__median",
+    "vl53l5cx_8x8__affine__foreground",
+    "vl53l5cx_8x8__ransac_local_scale__median",
+    "vl53l5cx_8x8__ransac_local_scale__foreground",
+    "vl53l5cx_8x8__ransac_local_affine__median",
+    "vl53l5cx_8x8__ransac_local_affine__foreground",
+    "sw_anchor__scale__median",
+    "sw_anchor__scale__foreground"
+  ],
+  "depth_eval_count": 12
+}
+
+--- DepthAnythingV2_dav2-large_rel/run_meta.json ---
+{
+  "scenario": "T2_D3.0_CA_S2",
+  "model_tag": "DepthAnythingV2_dav2-large_rel",
+  "model_name": "dav2-large",
+  "depth_mode": "relative",
+  "est_K": false,
+  "est_pts": false,
+  "calibrators": "auto",
+  "calib_sources": "all",
+  "eval_scope": "both",
+  "depth_extract_modes": [
+    "median",
+    "foreground"
+  ],
+  "fg_percentile": 20.0,
+  "conditions": [
+    "vl53l1x_1d__inv_affine__median",
+    "vl53l1x_1d__inv_affine__foreground",
+    "vl53l5cx_8x8__inv_affine__median",
+    "vl53l5cx_8x8__inv_affine__foreground",
+    "vl53l5cx_8x8__ransac_local_inv_affine__median",
+    "vl53l5cx_8x8__ransac_local_inv_affine__foreground"
+  ],
+  "depth_eval_count": 0
+}
+
+--- Metric3D_V2_metric3d_vit_large_rel/run_meta.json ---
+{
+  "scenario": "T2_D3.0_CA_S2",
+  "model_tag": "Metric3D_V2_metric3d_vit_large_rel",
+  "model_name": "metric3d_vit_large",
+  "depth_mode": "relative",
+  "est_K": false,
+  "est_pts": false,
+  "calibrators": "auto",
+  "calib_sources": "all",
+  "eval_scope": "both",
+  "depth_extract_modes": [
+    "median",
+    "foreground"
+  ],
+  "fg_percentile": 20.0,
+  "conditions": [
+    "vl53l1x_1d__scale__median",
+    "vl53l1x_1d__scale__foreground",
+    "vl53l5cx_8x8__scale__median",
+    "vl53l5cx_8x8__scale__foreground",
+    "vl53l5cx_8x8__affine__median",
+    "vl53l5cx_8x8__affine__foreground",
+    "vl53l5cx_8x8__ransac_local_scale__median",
+    "vl53l5cx_8x8__ransac_local_scale__foreground",
+    "vl53l5cx_8x8__ransac_local_affine__median",
+    "vl53l5cx_8x8__ransac_local_affine__foreground",
+    "sw_anchor__scale__median",
+    "sw_anchor__scale__foreground"
+  ],
+  "depth_eval_count": 0
+}
+
+--- DepthAnythingV3_da3-large_rel_K/run_meta.json ---
+{
+  "scenario": "T2_D3.0_CA_S2",
+  "model_tag": "DepthAnythingV3_da3-large_rel_K",
+  "model_name": "da3-large",
+  "depth_mode": "relative",
+  "est_K": true,
+  "est_pts": false,
+  "calibrators": "auto",
+  "calib_sources": "all",
+  "eval_scope": "both",
+  "depth_extract_modes": [
+    "median",
+    "foreground"
+  ],
+  "fg_percentile": 20.0,
+  "conditions": [
+    "vl53l1x_1d__scale__median",
+    "vl53l1x_1d__scale__foreground",
+    "vl53l5cx_8x8__scale__median",
+    "vl53l5cx_8x8__scale__foreground",
+    "vl53l5cx_8x8__affine__median",
+    "vl53l5cx_8x8__affine__foreground",
+    "vl53l5cx_8x8__ransac_local_scale__median",
+    "vl53l5cx_8x8__ransac_local_scale__foreground",
+    "vl53l5cx_8x8__ransac_local_affine__median",
+    "vl53l5cx_8x8__ransac_local_affine__foreground"
+  ],
+  "depth_eval_count": 0
+}
+
+=== Check run_meta.json consistency across all 48 models ===
+  calib_sources: ['"all"']
+  calibrators: ['"auto"']
+  depth_eval_count: ['0', '12']
+  depth_extract_modes: ['["median", "foreground"]']
+  depth_mode: ['"metric"', '"relative"']
+  est_K: ['false', 'true']
+  est_pts: ['false', 'true']
+  eval_scope: ['"both"']
+  fg_percentile: ['20.0']
+  model_tag: 48 unique values
+  scenario: ['"T2_D3.0_CA_S2"']

@@ -1,0 +1,17 @@
+Duration: 10s
+Command exited with code 0.
+
+Command output:
+/usr/bin/python3
+lrwxrwxrwx 1 winrain winrain 53 12월  2 11:04 venvs/base/bin/python -> /home/winrain/miniconda3/envs/unidepth/bin/python3.10
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 venvs/base/bin/python3 -> python
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 venvs/base/bin/python3.10 -> python
+lrwxrwxrwx 1 winrain winrain 81 12월 21 17:19 venvs/marigold/bin/python -> /home/winrain/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/bin/python3.10
+lrwxrwxrwx 1 winrain winrain  6 12월 21 17:19 venvs/marigold/bin/python3 -> python
+lrwxrwxrwx 1 winrain winrain  6 12월 21 17:19 venvs/marigold/bin/python3.10 -> python
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'cv2'
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-uiea9vez because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+marigold py ok

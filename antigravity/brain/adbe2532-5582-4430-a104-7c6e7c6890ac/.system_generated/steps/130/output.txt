@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== VERIFYING TSN_GCL_D3QN_Sensors_Draft_en_v5.docx ===
+  [PASS] Zero v4/v5, zero -0.00, zero bracketed seeds, zero p_ep,Holm, all 5 updated figures embedded by MD5!
+  >> Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-time control, bursty high-bandwidth vision, and condition-monitoring sensor traff
+  >> GCL hypercycle / sub-slot | 10.0 ms / 1.0 ms (10 slots) | Seeds / training episodes | 10 {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77} / 250 ep
+  >> Reward weights (α,wjit,β,weee) | 140, 10, 8, 18 (scale 0.01) | PPO update / ent / KL | Every 4 episodes (4 epochs, minibatch = 32) / cent=0.02 / KL≤0.03
+  >> Scenario | Comparison | Rep Δ [95% CI] | Rep pt / pW | T2 Miss Δ (pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+  >> strict_deadline | vs. CNC-Only | +1.10 [+0.90,+1.31] | 6.0×10−7 / 0.0020 | -6.45 pp (4.0×10−9, 0.0020) | -0.25 (0.003) | 0.00 (0.061) | +0.0063 (<0.001)
+  >>  | vs. CNC-2Pass | +0.04 [-0.18,+0.27] | 0.6714 / 0.6250 | -2.32 pp (6.2×10−5, 0.0020) | 0.00 (0.974) | 0.00 (0.368) | +0.0043 (0.003)
+  >> Mechanisms behind cross-benchmark performance: Combining the zero-redundancy 13-dim class-aware context with 5-action deterministic EEE (14× reduction) and moderate coope
+  >> This paper presented GCL-D3QN, a 13-dimensional class-aware hierarchical 5-action TSN GCL-aware Dueling Double DQN framework jointly optimizing IEEE 802.1Qbv scheduling, 
+=== VERIFYING TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx ===
+  [PASS] Zero v4/v5, zero -0.00, zero bracketed seeds, zero p_ep,Holm, all 5 updated figures embedded by MD5!
+  >> [국문 요약] 현대 산업용 사물인터넷(IIoT) 네트워크에서는 폐루프 경성 실시간 제어(Type 1), 2-상태 마르코프 버스트를 동반하는 고속 비전 센서 AI 검사(Type 2), 설비 상태감시 멀티모달 센서(Type 3)가 단일 유선 결정론적 링크를 공유한다. 로컬 단독 처리는 비전 지연을 폭증시키고
+  >> Dedge,q(t)와 bburst(t)는 직전 사이클 거시 혼잡만 나타내며, 당해 사이클 동시 버스트 부하는 포착하지 못한다. 반면 단순 9차원 전체 평균 결합(19-dim)은 4개의 상수·중복 특징과 이종 클래스 마감(2, 15, 75 ms) 잡음을 유입한다. 본 논문은 무중복 3차원 클래스 인지 문맥
+  >> GCL 사이클 / 서브 슬롯 | 10.0 ms / 1.0 ms (10슬롯) | 독립 시드 / 에피소드 | 10 {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77} / 250 ep
+  >> 시나리오 | 비교 대조 | Rep Δ [95% CI] | Rep pt / pW | T2 Miss Δ (pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+  >> strict_deadline | vs. CNC-Only | +1.10 [+0.90,+1.31] | 6.0×10−7 / 0.0020 | -6.45%p (4.0×10−9, 0.0020) | -0.25 (0.003) | 0.00 (0.061) | +0.0063 (<0.001)
+  >>  | vs. CNC-2Pass | +0.04 [-0.18,+0.27] | 0.6714 / 0.6250 | -2.32%p (6.2×10−5, 0.0020) | 0.00 (0.974) | 0.00 (0.368) | +0.0043 (0.003)
+  >> 제안 구조의 성능 향상 메커니즘: 무중복 13-dim 클래스 인지 문맥과 5-행동 결정론적 EEE(14배 축소), 완화된 협력 보상(αcoop = 0.15)은 당해 사이클 비전 버스트 부분 관측성과 불필요한 EEE 탐색 잡음을 동시에 해소한다. 그 결과 사전치 오차를 제거한 CNC-2Pass 및 Work
+  >> 본 논문은 무중복 13-차원 클래스 인지 문맥과 계층적 5-행동 분해(14배 축소, 결정론적 IEEE 802.3az EEE)를 결합한 GCL-D3QN을 제안하였다. 5종 시나리오 × 10개 독립 시드에서 0.00% 제어 드랍을 유지하며, CNC-Only 대비 49/50 시드 승리 및 비전 미스 22.2–

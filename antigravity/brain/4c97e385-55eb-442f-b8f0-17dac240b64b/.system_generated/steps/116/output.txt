@@ -1,0 +1,96 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/__pycache__/modules.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/__pycache__/moge_v2.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:20:import torch.utils.checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:397:    def enable_gradient_checkpointing(self) -> None:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:398:        """Enable gradient checkpointing for memory efficiency."""
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:400:        def make_checkpoint_wrapper(module: nn.Module) -> nn.Module:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:407:                    return torch.utils.checkpoint.checkpoint(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:415:            self.resamplers[i] = make_checkpoint_wrapper(self.resamplers[i])
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:418:                self.res_blocks[i][j] = make_checkpoint_wrapper(self.res_blocks[i][j])
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:518:    def enable_gradient_checkpointing(self) -> None:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:519:        """Enable gradient checkpointing for memory efficiency."""
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:522:            def make_checkpoint_wrapper(module: nn.Module) -> nn.Module:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:529:                        return torch.utils.checkpoint.checkpoint(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/modules.py:536:            self.backbone.blocks[i] = make_checkpoint_wrapper(self.backbone.blocks[i])
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:265:        Load a MoGe model from a checkpoint file.
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:268:            pretrained_model_path: Path to .pth checkpoint file
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:297:        # Load checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:298:        checkpoint_path = str(pretrained_model_path)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:299:        logger.info(f"[MoGeModel] Loading checkpoint from: {checkpoint_path}")
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:300:        checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:302:        # Handle different checkpoint formats
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:303:        if isinstance(checkpoint, dict):
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:304:            if "model" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:305:                state_dict = checkpoint["model"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:306:            elif checkpoint and list(checkpoint.keys())[0].startswith("model."):
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:307:                state_dict = {k.replace("model.", ""): v for k, v in checkpoint.items()}
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:309:                state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:311:            state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:313:        missing, unexpected = model.load_state_dict(state_dict, strict=False)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/mogev2/moge_v2.py:322:                f"Use an OSS-converted checkpoint."
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:404:    load_pretrained: bool = False,
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:414:        load_pretrained: Whether to load pretrained weights
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:415:        pretrained_weights_path: Local path to .pth checkpoint file
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:424:        >>> model = build_cnn_encoder("large", load_pretrained=True,
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:425:        ...     pretrained_weights_path="/path/to/checkpoint.pth")
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:434:    if load_pretrained:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:437:                "load_pretrained=True but pretrained_weights_path is None. "
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:438:                "Please provide a local path to the checkpoint file."
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:442:        checkpoint = torch.load(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:446:        if isinstance(checkpoint, dict):
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:447:            if "student" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:448:                state_dict = checkpoint["student"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:449:            elif "model_state_dict" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:450:                state_dict = checkpoint["model_state_dict"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:451:            elif "model" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:452:                state_dict = checkpoint["model"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:453:            elif "state_dict" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:454:                state_dict = checkpoint["state_dict"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:455:            elif "ema_state" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:456:                state_dict = checkpoint["ema_state"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:461:                    for k, v in checkpoint.items()
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:465:                    state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:467:            state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:469:        # Map checkpoint keys to match architecture
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:471:        state_dict = _map_checkpoint_keys(state_dict, load_first_layer)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:473:        missing_keys, unexpected_keys = model.load_state_dict(state_dict, strict=False)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:475:            logger.warning(f"Missing keys when loading checkpoint: {missing_keys}")
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:478:                f"Unexpected keys when loading checkpoint: {unexpected_keys}"
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:488:def _map_checkpoint_keys(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:492:    Map checkpoint keys to match CNN encoder architecture.
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/encoder.py:494:    Handles key name differences between checkpoints
+grep: /home/winrain/projects/MonoDistVision/depth_algo/metadepth/cnn/__pycache__/encoder.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/__pycache__/dpt.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:16:    >>> model = DepthAnything(encoder="vitl", load_pretrain_path="/path/to/weights.pth")
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:28:import torch.utils.checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:514:        checkpoint = torch.load(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:518:        # Handle different checkpoint formats
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:519:        if isinstance(checkpoint, dict):
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:520:            if "model" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:521:                state_dict = checkpoint["model"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:522:            elif "state_dict" in checkpoint:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:523:                state_dict = checkpoint["state_dict"]
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:527:                    for k, v in checkpoint.items()
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:531:                    state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:533:            state_dict = checkpoint
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:535:        missing, unexpected = model.load_state_dict(state_dict, strict=False)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:544:                f"Use an OSS-converted checkpoint."
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:896:        load_pretrain_path: Optional[str] = None,
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:907:            load_pretrain_path: Path to pretrained weights
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:928:            pretrained_weights_path=load_pretrain_path,
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:979:        # Load decoder weights from checkpoint if available
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:980:        if load_pretrain_path:
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:981:            self._load_pretrained_heads(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:982:                load_pretrain_path, predict_depth, predict_surface_normal
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1016:            missing, unexpected = head.load_state_dict(head_state, strict=False)
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1023:                    f"Head '{prefix}' loaded 0 keys from checkpoint. "
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1027:    def _load_pretrained_heads(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1029:        load_pretrain_path: str,
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1033:        """Load decoder head weights from a full checkpoint."""
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1034:        checkpoint = torch.load(
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1035:            load_pretrain_path, map_location="cpu", weights_only=True
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1037:        if not isinstance(checkpoint, dict):
+/home/winrain/projects/MonoDistVision/depth_algo/metadepth/da2/dpt.py:1039:        state_dict = checkpoint.get("model", checkpoint.get("state_dict", checkpoint))

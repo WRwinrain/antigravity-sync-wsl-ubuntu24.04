@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/venvs/marigold/lib/python3.10/site-packages/diffusers/modular_pipelines/modular_pipeline.py:2816:                    "Pipelines loaded with `dtype=torch.float16` cannot run with `cpu` device. It"
+grep: /home/winrain/projects/MonoDistVision/venvs/marigold/lib/python3.10/site-packages/diffusers/pipelines/__pycache__/pipeline_utils.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/venvs/marigold/lib/python3.10/site-packages/diffusers/pipelines/pipeline_utils.py:592:                    "Pipelines loaded with `dtype=torch.float16` cannot run with `cpu` device. It"

@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.str` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+Traceback (most recent call last):
+  File "<stdin>", line 76, in <module>
+  File "/home/winrain/projects/MonoDistVision/export_chart_datasets.py", line 2605, in export_excel_workbook_with_charts
+    write_df_to_sheet(
+NameError: name 'write_df_to_sheet' is not defined

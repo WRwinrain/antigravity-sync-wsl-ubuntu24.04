@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+=== Dataset GT intrinsics ===
+camera_intrinsics: {'fx': 3534.36, 'fy': 3555.45, 'cx': 1200.2, 'cy': 1010.76, 'K_matrix': [[3534.36, 0, 1200.2], [0, 3555.45, 1010.76], [0, 0, 1]], 'source': 'scenario_calibrated', 'is_manual_override': False}
+raw_camera_intrinsics: {'fx': 3584.09, 'fy': 3606.2, 'cx': 1213.37, 'cy': 1037.94, 'K_matrix': [[3584.09, 0.0, 1213.37], [0.0, 3606.2, 1037.94], [0.0, 0.0, 1.0]], 'source': 'scenario_calibrated', 'is_manual_override': False}
+effective_camera_intrinsics: {'fx': 3546.4, 'fy': 3564.35, 'cx': 1199.93, 'cy': 1008.44, 'K_matrix': [[3546.4, 0.0, 1199.93], [0.0, 3564.35, 1008.44], [0.0, 0.0, 1.0]]}
+depth_gt: [{'point_id': 'depth_1', 'shape': 'box', 'box': [62, 65, 2379, 1195], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}]
+
+=== UniDepthV2_unidepth-v2-vitl14_K intrinsics_estimated.txt ===
+# Estimated Camera Intrinsics Matrix (3x3)
+2178.141357 0.000000 1233.100830
+0.000000 2250.902100 1048.085327
+0.000000 0.000000 1.000000
+
+=== DepthAnythingV3_da3nested-giant-large_K intrinsics_estimated.txt ===
+# Estimated Camera Intrinsics Matrix (3x3)
+1487.617676 0.000000 1224.000000
+0.000000 1516.772339 1024.000000
+0.000000 0.000000 1.000000
+
+=== DepthAnythingV3_da3-large_rel_K intrinsics_estimated.txt ===
+# Estimated Camera Intrinsics Matrix (3x3)
+1036.022339 0.000000 1224.000000
+0.000000 1089.614014 1024.000000
+0.000000 0.000000 1.000000
+
+=== MetaDepth_hyden_mogev2_metric_point_K_pts intrinsics_estimated.txt ===
+# Estimated Camera Intrinsics Matrix (3x3)
+1662.560669 0.000000 1224.000000
+0.000000 1390.900391 1024.000000
+0.000000 0.000000 1.000000

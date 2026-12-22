@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+Sample model dict: {'name': 'UniDepthV2', 'module': 'MDV.estimators.unidepth', 'cls_name': 'UnidepthEstimator', 'model_name': 'unidepth-v2-vits14', 'est_K': False, 'est_pts': False}
+
+=== Expected models from execute_all.TASKS ===
+
+[1] UniDepth V2 (12 entries)
+  [OK] UniDepthV2_unidepth-v2-vits14
+  [OK] UniDepthV2_unidepth-v2-vits14_K
+  [OK] UniDepthV2_unidepth-v2-vits14_pts
+  [OK] UniDepthV2_unidepth-v2-vits14_K_pts
+  [OK] UniDepthV2_unidepth-v2-vitb14
+  [OK] UniDepthV2_unidepth-v2-vitb14_K
+  [OK] UniDepthV2_unidepth-v2-vitb14_pts
+  [OK] UniDepthV2_unidepth-v2-vitb14_K_pts
+  [OK] UniDepthV2_unidepth-v2-vitl14
+  [OK] UniDepthV2_unidepth-v2-vitl14_K
+  [OK] UniDepthV2_unidepth-v2-vitl14_pts
+  [OK] UniDepthV2_unidepth-v2-vitl14_K_pts
+
+[2] Metric3D V2 (8 entries)
+  [OK] Metric3D_V2_metric3d_vit_small
+  [OK] Metric3D_V2_metric3d_vit_large
+  [OK] Metric3D_V2_metric3d_vit_giant2
+  [OK] Metric3D_V2_metric3d_convnext_large
+  [OK] Metric3D_V2_metric3d_vit_small_rel
+  [OK] Metric3D_V2_metric3d_vit_large_rel
+  [OK] Metric3D_V2_metric3d_vit_giant2_rel
+  [OK] Metric3D_V2_metric3d_convnext_large_rel
+
+[3] ZoeDepth (3 entries)
+  [OK] ZoeDepth_ZoeD_NK
+  [OK] ZoeDepth_ZoeD_N
+  [OK] ZoeDepth_ZoeD_K
+
+[4] Depth Anything (V2/V3) (17 entries)
+  [OK] DepthAnythingV2_dav2-metric-indoor-small
+  [OK] DepthAnythingV2_dav2-metric-indoor-base
+  [OK] DepthAnythingV2_dav2-metric-indoor-large
+  [OK] DepthAnythingV2_dav2-metric-outdoor-small
+  [OK] DepthAnythingV2_dav2-metric-outdoor-base
+  [OK] DepthAnythingV2_dav2-metric-outdoor-large
+  [OK] DepthAnythingV3_da3metric-large
+  [OK] DepthAnythingV3_da3nested-giant-large
+  [OK] DepthAnythingV3_da3nested-giant-large_K
+  [OK] DepthAnythingV2_dav2-small_rel
+  [OK] DepthAnythingV2_dav2-base_rel
+  [OK] DepthAnythingV2_dav2-large_rel
+  [OK] DepthAnythingV3_da3-small_rel_K
+  [OK] DepthAnythingV3_da3-base_rel_K
+  [OK] DepthAnythingV3_da3-large_rel_K
+  [OK] DepthAnythingV3_da3-giant_rel_K
+  [OK] DepthAnythingV3_da3mono-large_rel
+
+[5] NDDepth (3 entries)
+  [OK] NDDepth_NDDepth_N
+  [OK] NDDepth_NDDepth_K
+  [OK] NDDepth_NDDepth_KO
+
+[6] PatchRefinerV2 (2 entries)
+  [OK] PatchRefinerV2_patchrefinerv2_u4k
+  [OK] PatchRefinerV2_patchrefinerv2_cityscapes
+
+[7] MetaDepth (HyDen MoGeV2 / DA2) (2 entries)
+  [OK] MetaDepth_hyden_mogev2_metric_point_K_pts
+  [MISSING] MetaDepth_hyden_da2_reldepth_rel
+
+[8] Marigold (2 entries)
+  [OK] Marigold_marigold-depth-v1-1_rel
+  [OK] Marigold_marigold-depth-v1-0_rel
+
+Expected total: 49, Actual total: 48
+Missing (1): ['MetaDepth_hyden_da2_reldepth_rel']
+Extra (0): []

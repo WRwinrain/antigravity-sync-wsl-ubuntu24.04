@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+numpy OK
+torch MISSING: No module named 'torch'
+PIL OK
+cv2 MISSING: No module named 'cv2'
+pandas MISSING: No module named 'pandas'
+openpyxl MISSING: No module named 'openpyxl'

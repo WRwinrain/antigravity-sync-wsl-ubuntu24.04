@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+24:  8) chart8_inference_time_and_tradeoff  : 사전학습 모델별 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교
+497:        "inference_time_s",
+498:        "inference_time_ms",
+516:    # inference_time_ms / inference_time_s 상호 보완
+517:    if "inference_time_ms" not in df.columns and "inference_time_s" in df.columns:
+518:        df["inference_time_ms"] = df["inference_time_s"] * 1000.0
+519:    elif "inference_time_s" not in df.columns and "inference_time_ms" in df.columns:
+520:        df["inference_time_s"] = df["inference_time_ms"] / 1000.0
+1187:def build_chart8_inference_time_and_tradeoff(
+1190:    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 추론 시간 및 속도-정확도 Pareto Trade-off 비교)
+1192:      * 동일 이미지 내 다중 측정 타겟 중복을 제거한 이미지 단위 순수 추론 시간(ms, s, FPS) 집계
+1194:        속도(FPS/ms) 대비 정확도(MAPE) Pareto 최적 모델 도출 지원
+1195:    - Table 8-A: 사전학습 백본 모델별(backbone_model 단위) 추론 시간 및 정확도 비교 (메인 차트 연결)
+1196:    - Table 8-B: 전체 설정별(backbone_model × Track A~D) 세부 추론 시간 및 정확도 비교
+1198:    # 이미지 단위 추론 시간 중복 제거: (scenario, config_folder, image_name) 기준 첫 행
+1199:    has_time_col = "inference_time_ms" in df.columns
+1202:            df.dropna(subset=["inference_time_ms"])
+1209:    # 8-A: 사전학습 백본 모델(algorithm + backbone_model) 단위 요약 (Track 간 추론 시간 통합 및 대표 정확도 병기)
+1214:                "inference_time_ms"
+1243:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+1249:            "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
+1250:            "평균 추론 시간 (s)": round(mean_s, 3) if pd.notna(mean_s) else np.nan,
+1251:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+1252:            "추론 시간 중앙값 (ms)": round(med_ms, 2) if pd.notna(med_ms) else np.nan,
+1253:            "추론 시간 표준편차 (ms)": round(std_ms, 2) if pd.notna(std_ms) else np.nan,
+1254:            "최소 추론 시간 (ms)": round(min_ms, 2) if pd.notna(min_ms) else np.nan,
+1255:            "최대 추론 시간 (ms)": round(max_ms, 2) if pd.notna(max_ms) else np.nan,
+1265:            ["평균 추론 시간 (ms)", "Short Range MAPE (1.5~3.0m, %)"],
+1270:    # 8-B: 설정 폴더별 (backbone_model × Track 전체) 추론 시간 상세표
+1276:            img_time_df[img_time_df["config_folder"] == cfg]["inference_time_ms"].dropna()
+1285:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+1291:            "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
+1292:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+1302:            ["평균 추론 시간 (ms)", "Short Range MAPE (1.5~3.0m, %)"],
+1659:    c8_backbone: pd.DataFrame,
+1660:    c8_all_cfg: pd.DataFrame,
+1706:    # 8) 사전학습 모델별 추론 시간 및 속도-정확도 Trade-off 비교
+1707:    _save(c8_backbone, "chart8_inference_time_and_tradeoff.csv", index=True)
+1708:    _save(c8_all_cfg, "chart8_inference_time_all_tracks.csv", index=True)
+1748:    c8_backbone: pd.DataFrame,
+1749:    c8_all_cfg: pd.DataFrame,
+2296:    # Sheet 8: chart8_inference_time (사전학습 모델별 추론 시간 및 속도-정확도 Trade-off)
+2298:    ws8 = wb.create_sheet(title="chart8_inference_time")
+2302:        c8_backbone,
+2306:        section_title="8-A. 사전학습 모델별 평균 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교",
+2311:        c8_all_cfg,
+2315:        section_title="8-B. 전체 설정별(사전학습 모델 × Track A~D) 세부 추론 시간 및 정확도 일람",
+2320:    # 추론 시간이 존재하는 행까지만 차트 범위 지정
+2321:    valid_time_rows = int(c8_backbone["평균 추론 시간 (ms)"].notna().sum()) if not c8_backbone.empty else 0
+2328:        bar8_ms.title = "사전학습 모델별 1장당 평균 추론 시간 (ms, 낮을수록 빠름)"
+2329:        bar8_ms.x_axis.title = "평균 추론 시간 (ms)"
+2334:        # col 4: 평균 추론 시간 (ms)
+2342:        # 초당 처리 속도(FPS) 비교 차트
+2343:        bar8_fps = BarChart()
+2344:        bar8_fps.type = "col"
+2345:        bar8_fps.style = 11
+2346:        bar8_fps.title = "사전학습 모델별 초당 처리 속도 (FPS, 높을수록 빠름)"
+2347:        bar8_fps.y_axis.title = "FPS (Frames Per Second)"
+2348:        bar8_fps.x_axis.title = "Algorithm / Backbone Model"
+2349:        bar8_fps.width = 24
+2350:        bar8_fps.height = 13
+2352:        # col 6: 초당 처리 속도 (FPS)
+2353:        data_ref8_fps = Reference(ws8, min_col=6, max_col=6, min_row=h8a, max_row=r8_chart_end)
+2354:        bar8_fps.add_data(data_ref8_fps, titles_from_data=True)
+2355:        bar8_fps.set_categories(cats_ref8)
+2356:        bar8_fps.legend = None
+2357:        ws8.add_chart(bar8_fps, f"{get_column_letter(c8a_end + 2)}32")
+2566:        c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)
+2590:            c8_backbone=c8_backbone,
+2591:            c8_all_cfg=c8_all_cfg,
+2618:            c8_backbone=c8_backbone,
+2619:            c8_all_cfg=c8_all_cfg,

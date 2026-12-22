@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+STDOUT: unwrapped total keys: 881
+first 5: ['pretrained.cls_token', 'pretrained.pos_embed', 'pretrained.mask_token', 'pretrained.patch_embed.proj.weight', 'pretrained.patch_embed.proj.bias']
+any module. left?: False
+

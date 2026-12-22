@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+Found 13 multi-condition CSVs:
+  01_1DToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l1x_1d__scale__median/result_01_1DToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l1x_1d__scale__median.csv
+  02_8x8ToF_sample/DepthAnythingV2_dav2-large_rel_K/conditions/vl53l5cx_8x8__inv_affine__foreground/result_02_8x8ToF_sample_DepthAnythingV2_dav2-large_rel_K_vl53l5cx_8x8__inv_affine__foreground.csv
+  02_8x8ToF_sample/DepthAnythingV2_dav2-large_rel_K/conditions/vl53l5cx_8x8__inv_affine__median/result_02_8x8ToF_sample_DepthAnythingV2_dav2-large_rel_K_vl53l5cx_8x8__inv_affine__median.csv
+  02_8x8ToF_sample/DepthAnythingV2_dav2-large_rel_K/conditions/vl53l5cx_8x8__ransac_local_inv_affine__foreground/result_02_8x8ToF_sample_DepthAnythingV2_dav2-large_rel_K_vl53l5cx_8x8__ransac_local_inv_affine__foreground.csv
+  02_8x8ToF_sample/DepthAnythingV2_dav2-large_rel_K/conditions/vl53l5cx_8x8__ransac_local_inv_affine__median/result_02_8x8ToF_sample_DepthAnythingV2_dav2-large_rel_K_vl53l5cx_8x8__ransac_local_inv_affine__median.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__affine__foreground/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__affine__foreground.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__affine__median/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__affine__median.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_affine__foreground/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__ransac_local_affine__foreground.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__ransac_local_affine__median.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_scale__foreground/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__ransac_local_scale__foreground.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__ransac_local_scale__median.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__scale__foreground/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__scale__foreground.csv
+  02_8x8ToF_sample/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__scale__median/result_02_8x8ToF_sample_Marigold_marigold-depth-v1-1_rel_vl53l5cx_8x8__scale__median.csv
+[PASS] execute_all CLI & multi-condition CSV layout verified!
+ M MDV/__init__.py
+ M MDV/analysis.py
+ M MDV/calibrators/__init__.py
+ M MDV/calibrators/inverse.py
+ M MDV/calibrators/linear.py
+ M MDV/calibrators/registry.py
+ M MDV/estimators/marigold.py
+ M MDV/estimators/metadepth.py
+ M MDV/estimators/metric3d.py
+ M MDV/estimators/nddepth.py
+ M MDV/io.py
+ M MDV/sensors/tof_zone.py
+ M depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+ M execute_all.py
+ M export_chart_datasets.py
+ M scripts/1.run_unidepth.py
+ M scripts/2.run_metric3d.py
+ M scripts/3.run_zoedepth.py
+ M scripts/4.run_depth_anything.py
+ M scripts/5.run_nddepth.py
+ M scripts/6.run_patchrefinerv2.py
+ M scripts/7.run_metadepth.py
+ MDV/__init__.py                                    |  20 ++
+ MDV/analysis.py                                    | 385 ++++++++++++---------
+ MDV/calibrators/__init__.py                        |   3 +-
+ MDV/calibrators/inverse.py                         | 175 ++++++++--
+ MDV/calibrators/linear.py                          |  62 +++-
+ MDV/calibrators/registry.py                        |   3 +-
+ MDV/estimators/marigold.py                         |  38 +-
+ MDV/estimators/metadepth.py                        |   4 +-
+ MDV/estimators/metric3d.py                         | 120 +++++--
+ MDV/estimators/nddepth.py                          |  38 +-
+ MDV/io.py                                          |  10 +-
+ MDV/sensors/tof_zone.py                            |  27 +-
+ .../mono/model/decode_heads/HourGlassDecoder.py    |  23 +-
+ execute_all.py                                     | 104 +++++-
+ export_chart_datasets.py                           | 174 ++++++++--
+ scripts/1.run_unidepth.py                          |  10 +-
+ scripts/2.run_metric3d.py                          |  14 +-
+ scripts/3.run_zoedepth.py                          |  10 +-
+ scripts/4.run_depth_anything.py                    |  12 +-
+ scripts/5.run_nddepth.py                           |  10 +-
+ scripts/6.run_patchrefinerv2.py                    |  10 +-
+ scripts/7.run_metadepth.py                         |  12 +-
+ 22 files changed, 928 insertions(+), 336 deletions(-)

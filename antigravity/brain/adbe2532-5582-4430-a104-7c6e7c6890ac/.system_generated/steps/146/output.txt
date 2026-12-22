@@ -1,0 +1,29 @@
+The search for ""Safe Reinforcement Learning via Shielding" Alshiekh authors AAAI 2018 New Orleans February" returned the following summary:
+This refers to the well-known research paper titled **"Safe Reinforcement Learning via Shielding"**[1]. 
+
+### **Bibliographic Details**
+* **Authors:** Mohammed Alshiekh, Roderick Bloem, Rüdiger Ehlers, Bettina Könighofer, Scott Niekum, and Ufuk Topcu[1]
+* **Conference:** Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI-18)[2]
+* **Location:** New Orleans, Louisiana, USA[2]
+* **Dates:** February 2–7, 2018[2]
+* **Pages:** 2669–2678[2]
+* **DOI:** [10.1609/aaai.v32i1.11797](https://doi.org/10.1609/aaai.v32i1.11797)[1]
+
+---
+
+### **Abstract & Core Contribution**
+While reinforcement learning (RL) excels at discovering policies to maximize long-term rewards, standard RL algorithms do not inherently guarantee safety—either during the trial-and-error exploration phase or after execution[1][3]. 
+
+To bridge the gap between formal verification and machine learning, this paper introduces a framework to learn optimal policies while strictly enforcing properties expressed in temporal logic (such as safety specifications)[1][4]:
+
+1. **The Shield:** Given a temporal logic specification, the authors propose synthesizing a reactive system known as a **shield**[1]. 
+2. **Action Monitoring and Correction:** The shield sits between the learning agent and the environment[3]. It monitors actions chosen by the learner and overrides/corrects them *only* when a selected action would cause a specification violation[1].
+3. **Convergence Guarantees:** The paper details the theoretical requirements a shield must satisfy to ensure that the underlying reinforcement learning algorithm preserves its convergence guarantees[1].
+
+Sources:
+[1] [aaai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBN6y7KiYaVXvJZ9Vfk-bUmuJkKeZ6QvfuMQCOx6FvIYdjI27biCrSA-fzUkSJX0REgunmcVHp9LsW2TFrSTxspx9YJyWoxN3EQGM61GUK42zJViZmaKXLvDjKd4V0E8uH65J-awVzfx6I8Vs=)
+[2] [elsevierpure.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXIBEkXV0wc6usevfc2zhj3DJDmXic168EUjL4PdCzqxRiocYqLrzIMKmj-ORmUrw4S0saEGG9QYwboKZaYgR7PU7LFblo9GvtQpF6ESVVLpELx-cXJiu2ym2rjhyj9UxVBvAwYl5WtDV_fsOVQEg-d_koFbb4uiAP-lX8DH_uwTvUm_gh6-6axoAPGxDOYLQ=)
+[3] [alphaxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEVHOixp7Uy0rRjvNda-CjwjrlzSZvs5rcha4hVZzm9KE8cI1F6mezqsZVgfJymgtlPXOiOw1afCVv1VqLq1EdyznqjzfNNBq048FUnohPvkMV2OFGKBF7Hp1YRlw=)
+[4] [aaai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzOYhsqyz5i2PQVhFKCfyomldAtZogC2c1biNCRlontPrXAl8yqUR3-Eg3bKlnjo87BaxaoV8DV0QYZJXfwgGXTIRWkepHOzKE5ZHt1OUsVKEJuntqjcBsY6_yk91y09rc45SfbWJr-bJQkMM7McXFNZUt3g==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

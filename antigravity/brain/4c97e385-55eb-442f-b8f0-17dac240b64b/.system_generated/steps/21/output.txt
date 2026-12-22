@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+=== Expected models from execute_all.TASKS ===
+
+[1] UniDepth V2 (12 entries)
+Traceback (most recent call last):
+  File "<stdin>", line 15, in <module>
+KeyError: 'model'

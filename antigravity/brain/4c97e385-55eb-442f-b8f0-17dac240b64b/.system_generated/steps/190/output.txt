@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/module_guide_algorithm.md (+3/-2 lines).

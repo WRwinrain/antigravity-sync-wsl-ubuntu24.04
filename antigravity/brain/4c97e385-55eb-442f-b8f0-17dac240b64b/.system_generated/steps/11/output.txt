@@ -1,0 +1,207 @@
+Command exited with code 0.
+
+Command output:
+=== Dataset T2_D3.0_CA_S2 contents ===
+  [DIR] 001. Image_20260828175017013: ['001. Image_20260828175017013.bmp', '001. Image_20260828175017013.json', '001. Image_20260828175017013.raw_backup', '001. Image_20260828175017013_vl53l1x_1d.txt', '001. Image_20260828175017013_vl53l5cx_8x8.txt']
+  [DIR] 002. Image_20260828175854516: ['002. Image_20260828175854516.bmp', '002. Image_20260828175854516.json', '002. Image_20260828175854516.raw_backup', '002. Image_20260828175854516_vl53l1x_1d.txt', '002. Image_20260828175854516_vl53l5cx_8x8.txt']
+  [DIR] 003. Image_20260828175911728: ['003. Image_20260828175911728.bmp', '003. Image_20260828175911728.json', '003. Image_20260828175911728.raw_backup', '003. Image_20260828175911728_vl53l1x_1d.txt', '003. Image_20260828175911728_vl53l5cx_8x8.txt']
+  [DIR] 004. Image_20260828175924222: ['004. Image_20260828175924222.bmp', '004. Image_20260828175924222.json', '004. Image_20260828175924222.raw_backup', '004. Image_20260828175924222_vl53l1x_1d.txt', '004. Image_20260828175924222_vl53l5cx_8x8.txt']
+  [DIR] 005. Image_20260828175938751: ['005. Image_20260828175938751.bmp', '005. Image_20260828175938751.json', '005. Image_20260828175938751.raw_backup', '005. Image_20260828175938751_vl53l1x_1d.txt', '005. Image_20260828175938751_vl53l5cx_8x8.txt']
+  [DIR] 006. Image_20260828180002616: ['006. Image_20260828180002616.bmp', '006. Image_20260828180002616.json', '006. Image_20260828180002616.raw_backup', '006. Image_20260828180002616_vl53l1x_1d.txt', '006. Image_20260828180002616_vl53l5cx_8x8.txt']
+  [DIR] 007. Image_20260828180126475: ['007. Image_20260828180126475.bmp', '007. Image_20260828180126475.json', '007. Image_20260828180126475.raw_backup', '007. Image_20260828180126475_vl53l1x_1d.txt', '007. Image_20260828180126475_vl53l5cx_8x8.txt']
+  [DIR] 008. Image_20260828180141170: ['008. Image_20260828180141170.bmp', '008. Image_20260828180141170.json', '008. Image_20260828180141170.raw_backup', '008. Image_20260828180141170_vl53l1x_1d.txt', '008. Image_20260828180141170_vl53l5cx_8x8.txt']
+  [DIR] 009. Image_20260828180155380: ['009. Image_20260828180155380.bmp', '009. Image_20260828180155380.json', '009. Image_20260828180155380.raw_backup', '009. Image_20260828180155380_vl53l1x_1d.txt', '009. Image_20260828180155380_vl53l5cx_8x8.txt']
+  [DIR] 010. Image_20260828180207448: ['010. Image_20260828180207448.bmp', '010. Image_20260828180207448.json', '010. Image_20260828180207448.raw_backup', '010. Image_20260828180207448_vl53l1x_1d.txt', '010. Image_20260828180207448_vl53l5cx_8x8.txt']
+  [DIR] 011. Image_20260828180220579: ['011. Image_20260828180220579.bmp', '011. Image_20260828180220579.json', '011. Image_20260828180220579.raw_backup', '011. Image_20260828180220579_vl53l1x_1d.txt', '011. Image_20260828180220579_vl53l5cx_8x8.txt']
+  [DIR] 012. Image_20260828180247018: ['012. Image_20260828180247018.bmp', '012. Image_20260828180247018.json', '012. Image_20260828180247018.raw_backup', '012. Image_20260828180247018_vl53l1x_1d.txt', '012. Image_20260828180247018_vl53l5cx_8x8.txt']
+  [FILE] T2_D3.0_CA_S2.json
+  [DIR] calibration: ['001. Image_20260828161229792.bmp', '002. Image_20260828161509792.bmp', '003. Image_20260828161822563.bmp', '004. Image_20260828162306849.bmp', '005. Image_20260828162638810.bmp', '006. Image_20260828162927295.bmp', '007. Image_20260828163129328.bmp', 'calib_config.json', 'calib_corners_cache.json', 'calib_result.json']
+
+Sample JSON (001. Image_20260828175017013/001. Image_20260828175017013.json) keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'capture_sync_meta', 'sensors', 'raw_camera_intrinsics', 'effective_camera_intrinsics', 'depth_gt']
+  image_name: 001. Image_20260828175017013.bmp
+  raw_backup_file: 001. Image_20260828175017013.raw_backup
+  has_exif_k: False
+  is_undistorted: True
+  camera_intrinsics: dict len=7
+  distortion_applied: list len=5
+  shooting_angle: dict len=3
+  measurements: list len=6
+  capture_sync_meta: dict len=7
+  sensors: dict len=2
+  raw_camera_intrinsics: dict len=7
+  effective_camera_intrinsics: dict len=5
+  depth_gt: list len=1
+
+=== Auditing all model dirs in test_result/T2_D3.0_CA_S2 ===
+
+=== CSV headers seen ===
+  ('image_name', 'measurement_id', 'p1_z_m', 'p2_z_m', 'mean_z_m', 'estimated_m', 'ground_truth_m', 'error_m', 'error_rate_pct', 'inference_time_s', 'inference_time_ms', 'model_vram_mb', 'peak_vram_allocated_mb', 'peak_vram_reserved_mb', 'shooting_pitch_deg', 'shooting_yaw_deg', 'shooting_roll_deg', 'shooting_angle_tag', 'depth_mode', 'sensor_id', 'sensor_type', 'calibrator_id', 'depth_extract_mode', 'calib_scale_s', 'calib_shift_t', 'calib_inliers', 'calib_tof_rmse_m')
+
+=== Condition groups across 48 models ===
+
+Group (6 conditions, 3 models):
+  Conditions:
+    - vl53l1x_1d__inv_affine__foreground
+    - vl53l1x_1d__inv_affine__median
+    - vl53l5cx_8x8__inv_affine__foreground
+    - vl53l5cx_8x8__inv_affine__median
+    - vl53l5cx_8x8__ransac_local_inv_affine__foreground
+    - vl53l5cx_8x8__ransac_local_inv_affine__median
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+  Models:
+    * DepthAnythingV2_dav2-base_rel
+    * DepthAnythingV2_dav2-large_rel
+    * DepthAnythingV2_dav2-small_rel
+
+Group (10 conditions, 7 models):
+  Conditions:
+    - vl53l1x_1d__scale__foreground
+    - vl53l1x_1d__scale__median
+    - vl53l5cx_8x8__affine__foreground
+    - vl53l5cx_8x8__affine__median
+    - vl53l5cx_8x8__ransac_local_affine__foreground
+    - vl53l5cx_8x8__ransac_local_affine__median
+    - vl53l5cx_8x8__ransac_local_scale__foreground
+    - vl53l5cx_8x8__ransac_local_scale__median
+    - vl53l5cx_8x8__scale__foreground
+    - vl53l5cx_8x8__scale__median
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png', 'intrinsics_estimated.txt')
+  Models:
+    * DepthAnythingV3_da3-base_rel_K
+    * DepthAnythingV3_da3-giant_rel_K
+    * DepthAnythingV3_da3-large_rel_K
+    * DepthAnythingV3_da3-small_rel_K
+    * DepthAnythingV3_da3mono-large_rel [diff raw=('depth_raw.png',)]
+    * Marigold_marigold-depth-v1-0_rel [diff raw=('depth_raw.png',)]
+    * Marigold_marigold-depth-v1-1_rel [diff raw=('depth_raw.png',)]
+
+Group (12 conditions, 4 models):
+  Conditions:
+    - sw_anchor__scale__foreground
+    - sw_anchor__scale__median
+    - vl53l1x_1d__scale__foreground
+    - vl53l1x_1d__scale__median
+    - vl53l5cx_8x8__affine__foreground
+    - vl53l5cx_8x8__affine__median
+    - vl53l5cx_8x8__ransac_local_affine__foreground
+    - vl53l5cx_8x8__ransac_local_affine__median
+    - vl53l5cx_8x8__ransac_local_scale__foreground
+    - vl53l5cx_8x8__ransac_local_scale__median
+    - vl53l5cx_8x8__scale__foreground
+    - vl53l5cx_8x8__scale__median
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+  Models:
+    * Metric3D_V2_metric3d_convnext_large_rel
+    * Metric3D_V2_metric3d_vit_giant2_rel
+    * Metric3D_V2_metric3d_vit_large_rel
+    * Metric3D_V2_metric3d_vit_small_rel
+
+Group (14 conditions, 34 models):
+  Conditions:
+    - raw__none__foreground
+    - raw__none__median
+    - sw_anchor__scale__foreground
+    - sw_anchor__scale__median
+    - vl53l1x_1d__scale__foreground
+    - vl53l1x_1d__scale__median
+    - vl53l5cx_8x8__affine__foreground
+    - vl53l5cx_8x8__affine__median
+    - vl53l5cx_8x8__ransac_local_affine__foreground
+    - vl53l5cx_8x8__ransac_local_affine__median
+    - vl53l5cx_8x8__ransac_local_scale__foreground
+    - vl53l5cx_8x8__ransac_local_scale__median
+    - vl53l5cx_8x8__scale__foreground
+    - vl53l5cx_8x8__scale__median
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'depth_eval_T2_D3.0_CA_S2_<MODEL>.csv', 'depth_eval_summary_T2_D3.0_CA_S2_<MODEL>.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+  Models:
+    * DepthAnythingV2_dav2-metric-indoor-base
+    * DepthAnythingV2_dav2-metric-indoor-large
+    * DepthAnythingV2_dav2-metric-indoor-small
+    * DepthAnythingV2_dav2-metric-outdoor-base
+    * DepthAnythingV2_dav2-metric-outdoor-large
+    * DepthAnythingV2_dav2-metric-outdoor-small
+    * DepthAnythingV3_da3metric-large
+    * DepthAnythingV3_da3nested-giant-large
+    * DepthAnythingV3_da3nested-giant-large_K [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * MetaDepth_hyden_mogev2_metric_point_K_pts [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * Metric3D_V2_metric3d_convnext_large
+    * Metric3D_V2_metric3d_vit_giant2
+    * Metric3D_V2_metric3d_vit_large
+    * Metric3D_V2_metric3d_vit_small
+    * NDDepth_NDDepth_K
+    * NDDepth_NDDepth_KO
+    * NDDepth_NDDepth_N
+    * PatchRefinerV2_patchrefinerv2_cityscapes
+    * PatchRefinerV2_patchrefinerv2_u4k
+    * UniDepthV2_unidepth-v2-vitb14
+    * UniDepthV2_unidepth-v2-vitb14_K [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vitb14_K_pts [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vitb14_pts
+    * UniDepthV2_unidepth-v2-vitl14
+    * UniDepthV2_unidepth-v2-vitl14_K [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vitl14_K_pts [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vitl14_pts
+    * UniDepthV2_unidepth-v2-vits14
+    * UniDepthV2_unidepth-v2-vits14_K [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vits14_K_pts [diff raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    * UniDepthV2_unidepth-v2-vits14_pts
+    * ZoeDepth_ZoeD_K
+    * ZoeDepth_ZoeD_N
+    * ZoeDepth_ZoeD_NK
+
+=== Total structural/data issues found: 660 ===
+  ! DepthAnythingV2_dav2-base_rel: _shared_raw has 12 dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l1x_1d__inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l1x_1d__inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__ransac_local_inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__ransac_local_inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel: _shared_raw has 12 dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l1x_1d__inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l1x_1d__inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__ransac_local_inv_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__ransac_local_inv_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base: _shared_raw has 12 dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/raw__none__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/raw__none__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/sw_anchor__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/sw_anchor__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l1x_1d__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l1x_1d__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__ransac_local_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__ransac_local_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__ransac_local_scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__ransac_local_scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-base/vl53l5cx_8x8__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large: _shared_raw has 12 dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/raw__none__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/raw__none__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/sw_anchor__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/sw_anchor__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l1x_1d__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l1x_1d__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__ransac_local_affine__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__ransac_local_affine__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__ransac_local_scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__ransac_local_scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-large/vl53l5cx_8x8__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small: _shared_raw has 12 dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small/raw__none__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small/raw__none__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small/sw_anchor__scale__foreground: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small/sw_anchor__scale__median: has 12 img dirs, expected 13
+  ! DepthAnythingV2_dav2-metric-indoor-small/vl53l1x_1d__scale__foreground: has 12 img dirs, expected 13
+  ... and 610 more

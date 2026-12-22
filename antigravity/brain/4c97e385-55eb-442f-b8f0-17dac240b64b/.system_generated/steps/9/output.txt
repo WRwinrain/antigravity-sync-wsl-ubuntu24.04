@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 31
+    print(f"  {k}: type={type(val).__name__}, len={len(val) if hasattr(val, \"__len__\") else val}")
+                                                                             ^
+SyntaxError: unexpected character after line continuation character

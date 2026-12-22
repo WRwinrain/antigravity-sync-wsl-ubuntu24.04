@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+합계 3024896
+drwxrwxrwx 2 winrain winrain       4096 12월  1 11:43 .
+drwxrwxrwx 5 winrain winrain       4096 12월  1 11:43 ..
+-rw-r--r-- 1 winrain winrain        128 12월  1 11:49 README.md
+-rw-r--r-- 1 winrain winrain 1599238365  9월 30 16:57 hyden_da2_reldepth_vitl_fp32_f809396504.pth
+-rw-r--r-- 1 winrain winrain 1498228429 10월  5 06:35 hyden_mogev2_metric_point_vitl_fp32_f1066593896.pth
+
+=== UniDepthV2_unidepth-v2-vitl14 / raw__none__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.372281 p2z=2.376616 est=0.305172 gt=0.22 err%=38.7144 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.376616 p2z=2.368531 est=0.117301 gt=0.09 err%=30.3349 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.368531 p2z=2.363131 est=0.299678 gt=0.22 err%=36.2172 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.363131 p2z=2.372281 est=0.114954 gt=0.09 err%=27.727 s=1.0 t=0.0
+
+=== UniDepthV2_unidepth-v2-vitl14_pts / raw__none__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.358515 p2z=2.354085 est=0.181903 gt=0.22 err%=17.3169 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.354085 p2z=2.366166 est=0.071878 gt=0.09 err%=20.1353 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.366166 p2z=2.36179 est=0.179597 gt=0.22 err%=18.3652 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.36179 p2z=2.358515 est=0.072051 gt=0.09 err%=19.9434 s=1.0 t=0.0
+
+=== UniDepthV2_unidepth-v2-vitl14_pts / vl53l1x_1d__scale__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.873049 p2z=2.878298 est=0.369591 gt=0.22 err%=67.9957 s=1.211091 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.878298 p2z=2.868507 est=0.142063 gt=0.09 err%=57.8475 s=1.211091 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.868507 p2z=2.861966 est=0.362937 gt=0.22 err%=64.9714 s=1.211091 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.861966 p2z=2.873049 est=0.13922 gt=0.09 err%=54.689 s=1.211091 t=0.0
+
+=== DepthAnythingV3_da3nested-giant-large / vl53l1x_1d__scale__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.926795 p2z=2.883487 est=0.233942 gt=0.22 err%=6.3373 s=2.757537 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.883487 p2z=2.83612 est=0.097759 gt=0.09 err%=8.6216 s=2.757537 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.83612 p2z=2.873521 est=0.225733 gt=0.22 err%=2.606 s=2.757537 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.873521 p2z=2.926795 est=0.100039 gt=0.09 err%=11.1544 s=2.757537 t=0.0
+
+=== DepthAnythingV3_da3nested-giant-large_K / raw__none__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=1.061376 p2z=1.045671 est=0.199616 gt=0.22 err%=9.2655 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.045671 p2z=1.028494 est=0.07504 gt=0.09 err%=16.6224 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.028494 p2z=1.042057 est=0.193143 gt=0.22 err%=12.2078 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.042057 p2z=1.061376 est=0.074913 gt=0.09 err%=16.7628 s=1.0 t=0.0
+
+=== DepthAnythingV3_da3nested-giant-large_K / vl53l1x_1d__scale__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.926795 p2z=2.883487 est=0.55045 gt=0.22 err%=150.2047 s=2.757547 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.883487 p2z=2.83612 est=0.206926 gt=0.09 err%=129.9176 s=2.757547 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.83612 p2z=2.873521 est=0.532601 gt=0.22 err%=142.0912 s=2.757547 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.873521 p2z=2.926795 est=0.206578 gt=0.09 err%=129.5306 s=2.757547 t=0.0
+
+=== MetaDepth_hyden_mogev2_metric_point_K_pts / raw__none__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=1.206721 p2z=1.200716 est=0.196272 gt=0.22 err%=10.7856 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.200716 p2z=1.153308 est=0.097537 gt=0.09 err%=8.3747 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.153308 p2z=1.150532 est=0.185112 gt=0.22 err%=15.8583 s=1.0 t=0.0
+  001. Image_2026 m=낮은상자 p1z=1.150532 p2z=1.206721 est=0.100806 gt=0.09 err%=12.0066 s=1.0 t=0.0
+
+=== MetaDepth_hyden_mogev2_metric_point_K_pts / vl53l1x_1d__scale__foreground (first 4 rows) ===
+  001. Image_2026 m=낮은상자 p1z=2.895609 p2z=2.872133 est=0.487288 gt=0.22 err%=121.4947 s=2.382415 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.872133 p2z=2.755297 est=0.231949 gt=0.09 err%=157.7215 s=2.382415 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.755297 p2z=2.745938 est=0.456418 gt=0.22 err%=107.4627 s=2.382415 t=0.0
+  001. Image_2026 m=낮은상자 p1z=2.745938 p2z=2.895609 est=0.242091 gt=0.09 err%=168.9897 s=2.382415 t=0.0

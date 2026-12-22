@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+=== GCL-D3QN vs CNC-2Pass (all 5) ===
+default Rep diff: 0.74 p_t: 0.0247 p_w: 0.084 wins: 9 | T2M diff: -4.19 p_w: 0.0039 wins: 9
+heavy_vision Rep diff: 3.62 p_t: 0.0001 p_w: 0.0039 wins: 9 | T2M diff: -8.89 p_w: 0.0039 wins: 9
+strict_deadline Rep diff: 0.04 p_t: 0.6714 p_w: 0.625 wins: 6 | T2M diff: -2.32 p_w: 0.002 wins: 10
+congested_edge Rep diff: 4.3 p_t: 0.0015 p_w: 0.0039 wins: 9 | T2M diff: -11.95 p_w: 0.002 wins: 10
+large_scale Rep diff: 1.22 p_t: 0.0493 p_w: 0.084 wins: 9 | T2M diff: -5.44 p_w: 0.0039 wins: 9
+=== Files in base ===
+['checkpoints', 'logs', 'merged_per_seed.csv', 'shards', 'v5_master_report.json']
+=== Check default gcl_d3qn seed files ===
+  shards/abl_seed_100.json
+  shards/abl_seed_123.json
+  shards/abl_seed_2024.json
+  shards/abl_seed_2025.json
+  shards/abl_seed_314.json
+  shards/abl_seed_42.json
+  shards/abl_seed_512.json
+  shards/abl_seed_7.json
+  shards/abl_seed_77.json
+  shards/abl_seed_999.json
+K= 50 CNC-Only (No RL) rep=-15.0600, t2m=33.64
+K= 50 GCL-D3QN (Proposed) rep=-15.0636, t2m=29.94
+K= 50 GCL-PPO (SOTA PG) rep=-25.8445, t2m=34.61
+K= 100 CNC-Only (No RL) rep=-15.8010, t2m=34.78
+K= 100 GCL-D3QN (Proposed) rep=-16.1590, t2m=31.95
+K= 100 GCL-PPO (SOTA PG) rep=-27.2100, t2m=36.82

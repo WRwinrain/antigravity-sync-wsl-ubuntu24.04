@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/MDV/sensors/registry.py (+2/-0 lines).

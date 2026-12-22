@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+71:KNOWN_ALGORITHM_PREFIXES = [
+85:REPORT_7_ALGORITHMS = [
+134:def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+168:def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+187:    for prefix in KNOWN_ALGORITHM_PREFIXES:
+305:    """test_result/ 하위의 모든 result_*_result.csv를 재귀적으로 탐색하여 통합 DataFrame으로 병합·전처리합니다.
+312:    pattern = os.path.join(result_dir, "**", "result_*_result.csv")
+317:            f"'{result_dir}' 하위에서 'result_*_result.csv' 파일을 찾을 수 없습니다."
+346:        sc_meta = parse_scenario_name(scenario_name)
+347:        cfg_meta = parse_config_folder(config_folder)
+517:def build_chart1_algorithm_range_performance(
+561:    present_7 = [a for a in REPORT_7_ALGORITHMS if a in best_7_map] + [
+562:        a for a in best_7_map if a not in REPORT_7_ALGORITHMS
+629:def build_chart2_best_backbone_by_distance(
+647:    present_7 = [a for a in REPORT_7_ALGORITHMS if a in best_7_map] + [
+648:        a for a in best_7_map if a not in REPORT_7_ALGORITHMS
+710:def build_chart3_distance_overall_and_groups(
+810:def build_chart4_best_model_per_distance(
+888:def build_chart5_angle_pitch_yaw_heatmap(
+952:    present_7 = [a for a in REPORT_7_ALGORITHMS if a in best_7_map]
+970:def build_chart6_track_abcd_comparison(
+1045:def build_chart7_single_vs_multi_object(
+1059:    present_7 = [a for a in REPORT_7_ALGORITHMS if a in best_7_map] + [
+1060:        a for a in best_7_map if a not in REPORT_7_ALGORITHMS
+1122:def build_chart8_inference_time_and_tradeoff(
+1245:def build_chart9_vram_comparison(
+2196:def main() -> None:
+2229:    print(f"  - 7대 알고리즘  : {', '.join(REPORT_7_ALGORITHMS)}")

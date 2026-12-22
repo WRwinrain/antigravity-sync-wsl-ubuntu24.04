@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/metadepth/da2/:
+합계 56
+drwxr-xr-x 3 winrain winrain  4096 11월 24 20:43 .
+drwxr-xr-x 6 winrain winrain  4096 11월 24 20:43 ..
+-rw-r--r-- 1 winrain winrain   805 11월 12 13:33 __init__.py
+drwxr-xr-x 2 winrain winrain  4096 11월 24 20:43 __pycache__
+-rw-r--r-- 1 winrain winrain 39525 11월 12 13:33 dpt.py
+
+depth_algo/metadepth/mogev2/:
+합계 76
+drwxr-xr-x 3 winrain winrain  4096 11월 24 20:43 .
+drwxr-xr-x 6 winrain winrain  4096 11월 24 20:43 ..
+-rw-r--r-- 1 winrain winrain  1460 11월 12 13:33 __init__.py
+drwxr-xr-x 2 winrain winrain  4096 11월 24 20:43 __pycache__
+-rw-r--r-- 1 winrain winrain 19396 11월 12 13:33 modules.py
+-rw-r--r-- 1 winrain winrain 26403 11월 12 13:33 moge_v2.py
+-rw-r--r-- 1 winrain winrain  9279 11월 12 13:33 utils.py
+depth_algo/metadepth/da2/dpt.py:94:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:127:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:156:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:189:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:211:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:265:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:290:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:434:    def forward_features(self, x: torch.Tensor) -> Dict[str, torch.Tensor]:
+depth_algo/metadepth/da2/dpt.py:478:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:571:    def forward(self, x: torch.Tensor) -> torch.Tensor:
+depth_algo/metadepth/da2/dpt.py:603:    def forward(
+depth_algo/metadepth/da2/dpt.py:797:    def forward(
+depth_algo/metadepth/da2/dpt.py:1069:    def forward(
+depth_algo/depth_anything_3/api.py:100:    def forward(
+depth_algo/depth_anything_3/api.py:133:    def inference(
+depth_algo/unidepth/models/unidepthv2/unidepthv2.py:129:    def forward_train(self, inputs, image_metas):
+depth_algo/unidepth/models/unidepthv2/unidepthv2.py:134:    def forward_test(self, inputs, image_metas):
+depth_algo/unidepth/models/unidepthv2/unidepthv2.py:162:    def forward(self, inputs, image_metas):
+depth_algo/unidepth/models/unidepthv2/unidepthv2.py:241:    def infer(

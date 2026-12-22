@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+ README.md                 | 78 +++++++++++++++++++++++++++++------------------
+ module_guide_algorithm.md | 64 +++++++++++++++++++++-----------------
+ module_guide_sensor.md    | 38 ++++++++++++++---------
+ version.md                | 68 ++++++++++++++++++++++++++++++++++++++++-
+ 4 files changed, 176 insertions(+), 72 deletions(-)

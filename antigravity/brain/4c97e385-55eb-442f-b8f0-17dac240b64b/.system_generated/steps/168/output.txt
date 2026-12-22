@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/module_guide_sensor.md (+7/-0 lines).

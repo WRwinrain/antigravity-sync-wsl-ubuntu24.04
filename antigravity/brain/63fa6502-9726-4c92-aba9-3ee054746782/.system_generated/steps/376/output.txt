@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/sensor_calibration.js:1407:    const tabBtn = document.getElementById('btnMeasSensorTab');
+dataset_manager/static/js/state.js:256:function pushUndoState() {
+dataset_manager/static/js/state.js:265:function undoMeasurementEdit() {

@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+Style MDPI17abstract: has_numPr=False
+Style MDPI38bullet: has_numPr=True
+Style MDPI52figure: has_numPr=False
+Style MDPI81references: has_numPr=True
+
+=== ABBREVIATIONS AUDIT ===
+Listed in Abbreviations table: 61
+Unused in main body: ['CNN', 'ISN', 'WSN']
+Frequent uppercase tokens not in Abbreviations: [('RFC', 9), ('DGCL', 6), ('RF', 3), ('RM', 3), ('MH', 2), ('RAN', 2), ('RLS', 2)]
+
+=== CITATION AUDIT ===
+Unique cited: 62 (min=1, max=2025), Out of order: [(100, 54), (2024, 100), (123, 2024), (314, 2025), (999, 2025), (512, 2025), (77, 2025)]
+Figure refs: [1, 2, 3, 4, 5, 6, 7]
+Table refs: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+LEAKAGE "v4": 1 hits -> ['Table 8 and Figure 5a present our complete 10-seed unconfounded ablation on default and congested_edge alongside 4×-budg']
+LEAKAGE "v5": 1 hits -> ['Why v5 succeeds across all benchmarks and models: Combining the zero-redundancy 13-dim class-aware context with 5-action']
+LEAKAGE "draft": 1 hits -> ['Author Contributions: Conceptualization, F.L.1 and F.L.2; methodology, F.L.1; software, F.L.1; validation, F.L.1 and F.L']

@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+270:    dataset_dir: str = "test_dataset",
+272:    """test_dataset/ 하위의 각 이미지 메타 JSON에서 shooting_angle(pitch_deg, yaw_deg, roll_deg)을 로드하여
+337:    result_dir: str = "test_result",
+338:    dataset_dir: str = "test_dataset",
+340:    """test_result/ 하위의 단일 조건(result_*_result.csv) 및 다중 조건(conditions/<cond>/result_*.csv) CSV를
+449:            # 2순위: CSV에 각도가 누락된 경우 test_dataset/ 이미지 메타 JSON의 shooting_angle 참조
+1640:    dataset_dir: str = "test_dataset",
+1642:    """test_result/ 하위에서 순수(Raw) 깊이 정확도 평가 CSV(depth_eval_*.csv)를 모두 로드합니다."""
+2669:    parser.add_argument(
+2671:        default="test_result",
+2672:        help="알고리즘 평가 결과 루트 폴더 경로 (기본값: test_result)",
+2674:    parser.add_argument(
+2676:        default="test_dataset",
+2677:        help="데이터셋 루트 폴더 경로 (CSV에 각도 컬럼이 없을 때 이미지 메타 JSON의 shooting_angle 참조, 기본값: test_dataset)",
+2679:    parser.add_argument(
+2681:        default="report_chart_data",
+2682:        help="출력 데이터셋 저장 폴더 경로 (기본값: report_chart_data)",

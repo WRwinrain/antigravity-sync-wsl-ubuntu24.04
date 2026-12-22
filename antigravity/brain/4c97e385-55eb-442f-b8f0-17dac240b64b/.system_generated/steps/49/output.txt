@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+2026-12-22 17:13:13.281641408 +0900 /home/winrain/projects/MonoDistVision/MDV/analysis.py
+2026-12-22 15:10:23.575047094 +0900 /home/winrain/projects/MonoDistVision/execute_all.py
+2026-12-22 17:00:29.541994808 +0900 /home/winrain/projects/MonoDistVision/test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/comparison_summary.csv
+/home/winrain/projects/MonoDistVision/execute_all.py:161:            {"name": "MetaDepth", "module": "MDV.estimators.metadepth", "cls_name": "MetaDepthEstimator", "model_name": "hyden_da2_reldepth", "depth_mode": "relative", "rel_depth_type": "relative_inverse_depth", "est_K": False, "est_pts": False},
+/home/winrain/projects/MonoDistVision/scripts/7.run_metadepth.py:42:#   - 상대 깊이: checkpoint/metadepth/hyden_da2_reldepth_vitl_fp32_f809396504.pth
+/home/winrain/projects/MonoDistVision/scripts/7.run_metadepth.py:48:    # { "name": "MetaDepth", "cls": MetaDepthEstimator, "model_name": "hyden_da2_reldepth", "depth_mode": "relative", "est_K": False, "est_pts": False },

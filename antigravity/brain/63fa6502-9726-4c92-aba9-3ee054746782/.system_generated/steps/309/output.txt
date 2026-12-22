@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+합계 56
+drwxrwxrwx  3 winrain winrain 4096 12월 21 17:17 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+-rw-r--r--  1 winrain winrain 3733 12월 22 09:57 1.run_unidepth.py
+-rw-r--r--  1 winrain winrain 3530 12월 22 09:57 2.run_metric3d.py
+-rw-r--r--  1 winrain winrain 2632 12월 22 09:57 3.run_zoedepth.py
+-rw-r--r--  1 winrain winrain 5646 12월 22 09:57 4.run_depth_anything.py
+-rw-r--r--  1 winrain winrain 3080 12월 22 09:57 5.run_nddepth.py
+-rw-r--r--  1 winrain winrain 5312 12월 22 09:57 6.run_patchrefinerv2.py
+-rw-r--r--  1 winrain winrain 3046 12월 22 09:57 7.run_metadepth.py
+-rw-r--r--  1 winrain winrain 4597 12월 21 17:17 8.run_marigold.py
+drwxrwxrwx  2 winrain winrain 4096 12월 21 17:21 __pycache__

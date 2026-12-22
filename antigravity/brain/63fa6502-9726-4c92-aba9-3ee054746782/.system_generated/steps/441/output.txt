@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+diff --git a/depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py b/depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+index e084382..236ac38 100644
+--- a/depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
++++ b/depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+@@ -208,13 +208,14 @@ class HourglassDecoder(nn.Module):
+             nn.Conv2d(self.residual_channel, 1, 1, padding=0),
+         )
+     
+-    def get_bins(self, bins_num):
+-        depth_bins_vec = torch.linspace(math.log(self.min_val), math.log(self.max_val), bins_num, device='cuda')
++    def get_bins(self, bins_num, device=None):
++        target_device = device if device is not None else ('cuda' if torch.cuda.is_available() else 'cpu')
++        depth_bins_vec = torch.linspace(math.log(self.min_val), math.log(self.max_val), bins_num, device=target_device)
+         depth_bins_vec = torch.exp(depth_bins_vec)
+         return depth_bins_vec
+     
+-    def register_depth_expectation_anchor(self, bins_num, B):
+-        depth_bins_vec = self.get_bins(bins_num)
++    def register_depth_expectation_anchor(self, bins_num, B, device=None):
++        depth_bins_vec = self.get_bins(bins_num, device=device)
+         depth_bins_vec = depth_bins_vec.unsqueeze(0).repeat(B, 1)
+         self.register_buffer('depth_expectation_anchor', depth_bins_vec, persistent=False)
+ 
+@@ -225,16 +226,18 @@ class HourglassDecoder(nn.Module):
+         prob = self.depth_regressor_2(feature_map_d).softmax(dim=1)
+         B = prob.shape[0]
+         if "depth_expectation_anchor" not in self._buffers:
+-            self.register_depth_expectation_anchor(self.num_depth_regressor_anchor, B)
++            self.register_depth_expectation_anchor(self.num_depth_regressor_anchor, B, device=prob.device)
++        anchor = self.depth_expectation_anchor[:B, ...].to(device=prob.device, dtype=prob.dtype)
+         d = compute_depth_expectation(
+             prob,
+-            self.depth_expectation_anchor[:B, ...]
++            anchor
+         ).unsqueeze(1)
+         return d
+ 
+-    def create_mesh_grid(self, height, width, batch, device="cuda", set_buffer=True):
+-        y, x = torch.meshgrid([torch.arange(0, height, dtype=torch.float32, device=device),
+-                               torch.arange(0, width, dtype=torch.float32, device=device)], indexing='ij')
++    def create_mesh_grid(self, height, width, batch, device=None, set_buffer=True):
++        target_device = device if device is not None else ('cuda' if torch.cuda.is_available() else 'cpu')
++        y, x = torch.meshgrid([torch.arange(0, height, dtype=torch.float32, device=target_device),
++                               torch.arange(0, width, dtype=torch.float32, device=target_device)], indexing='ij')
+         meshgrid = torch.stack((x, y))
+         meshgrid = meshgrid.unsqueeze(0).repeat(batch, 1, 1, 1)
+         return meshgrid
+@@ -258,7 +261,7 @@ class HourglassDecoder(nn.Module):
+ 
+         B, _, H, W = depth_pred_2.shape
+ 
+-        meshgrid = self.create_mesh_grid(H, W, B)
++        meshgrid = self.create_mesh_grid(H, W, B, device=depth_pred_2.device)
+ 
+         depth_pred_mono = self.upsample(depth_pred_2, scale_factor=4) + 1e-1 * \
+             self.conv_up_2(

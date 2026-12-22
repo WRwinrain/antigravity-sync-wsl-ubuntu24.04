@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/scripts/8.run_marigold.py:17:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/8.run_marigold.py:97:    run_benchmark(
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/1.run_unidepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/8.run_marigold.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/5.run_nddepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/7.run_metadepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/6.run_patchrefinerv2.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/3.run_zoedepth.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/4.run_depth_anything.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/scripts/__pycache__/2.run_metric3d.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/scripts/6.run_patchrefinerv2.py:13:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/6.run_patchrefinerv2.py:119:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/2.run_metric3d.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/2.run_metric3d.py:54:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/3.run_zoedepth.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/3.run_zoedepth.py:48:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/4.run_depth_anything.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/4.run_depth_anything.py:72:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/5.run_nddepth.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/5.run_nddepth.py:55:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/7.run_metadepth.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/7.run_metadepth.py:53:    run_benchmark(
+/home/winrain/projects/MonoDistVision/scripts/1.run_unidepth.py:12:from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/scripts/1.run_unidepth.py:58:    run_benchmark(
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/__init__.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/__init__.cpython-39.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-39.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/__init__.cpython-310.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/MDV/__init__.py:22:        run_benchmark,
+/home/winrain/projects/MonoDistVision/MDV/__init__.py:171:    "run_benchmark": (".analysis", "run_benchmark"),
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1436:def run_benchmark(
+/home/winrain/projects/MonoDistVision/execute_all.py:26:#   각 알고리즘의 가상환경에서 MDV.analysis.run_benchmark를 직접 구동합니다.
+/home/winrain/projects/MonoDistVision/execute_all.py:1228:    알고리즘별 main 파일을 참조하지 않고 Estimator 클래스를 동적 로드하여 run_benchmark를 직접 실행합니다.
+/home/winrain/projects/MonoDistVision/execute_all.py:1253:    from MDV.analysis import run_benchmark
+/home/winrain/projects/MonoDistVision/execute_all.py:1332:    run_benchmark(

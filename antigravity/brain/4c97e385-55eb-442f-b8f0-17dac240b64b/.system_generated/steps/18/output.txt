@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+execute_all.TASKS: type=list, len=8
+  sample[0]: {'id': 1, 'name': 'UniDepth V2', 'conda_env': 'unidepth', 'env_aliases': ['unidepth', 'unidepthv2', '1_unidepth', '1.unidepth'], 'models': [{'name': 'UniDepthV2', 'module': 'MDV.estimators.unidepth', 
+execute_all._SAVE_OPTION_KEYWORD_MAP: type=dict, len=12
+  keys: ['depth', 'depth_vis', 'dist', 'dist_vis', 'k', 'est_k', 'intrinsics', 'npy', 'depth_npy', 'calib']

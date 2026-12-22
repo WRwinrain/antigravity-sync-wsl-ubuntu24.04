@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+=== Check ToF sensors & measurements sanity across all 12 images ===
+  001. Image_20260 | depth_gt=[(3, True, True)] | n_meas=6 range=(0.090~0.498m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  002. Image_20260 | depth_gt=[(3, True, True)] | n_meas=6 range=(0.180~0.498m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  003. Image_20260 | depth_gt=[(0.3, True, True)] | n_meas=4 range=(0.178~0.498m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  004. Image_20260 | depth_gt=[(3, True, True)] | n_meas=6 range=(0.125~0.498m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  005. Image_20260 | depth_gt=[(3, True, True)] | n_meas=6 range=(0.318~0.515m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  006. Image_20260 | depth_gt=[(3, True, True)] | n_meas=16 range=(0.090~0.498m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  007. Image_20260 | depth_gt=[(3, True, True)] | n_meas=5 range=(0.090~0.445m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  008. Image_20260 | depth_gt=[(3, True, True)] | n_meas=5 range=(0.180~0.445m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  009. Image_20260 | depth_gt=[(3, True, True)] | n_meas=3 range=(0.178~0.445m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  010. Image_20260 | depth_gt=[(3, True, True)] | n_meas=5 range=(0.125~0.445m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  011. Image_20260 | depth_gt=[(3, True, True)] | n_meas=5 range=(0.318~0.515m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)
+  012. Image_20260 | depth_gt=[(3, True, True)] | n_meas=15 range=(0.090~0.445m) | 1d_head=# 1D ToF Sensor Measurement (VL53L1X)

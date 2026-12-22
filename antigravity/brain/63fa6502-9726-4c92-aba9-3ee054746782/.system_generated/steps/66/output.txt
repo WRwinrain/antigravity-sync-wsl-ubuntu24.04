@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 21
+    print(f"      sensor_data keys: {list(v[\"sensor_data\"].keys())}, summary={v[\"sensor_data\"].get(\"summary\")}")
+                                             ^
+SyntaxError: unexpected character after line continuation character

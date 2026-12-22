@@ -1,0 +1,7 @@
+Duration: 5s
+Command exited with code 0.
+
+Command output:
+model name	: Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz
+40
+PyTorch: 2.15.0+cu132 CUDA: 13.2

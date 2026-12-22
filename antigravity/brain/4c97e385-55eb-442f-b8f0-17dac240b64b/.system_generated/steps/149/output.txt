@@ -1,0 +1,77 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-flbwlkjo because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[Device] Using device: cuda
+[Mode] 단일 시나리오 모드: 'T2_D0.3_CA_S2'
+
+######################################################################
+[Run Config] Mock_broken_v1 | Model: broken_v1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=['none'], calib_sources=all, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:False])
+######################################################################
+[Fail] 모델 로드 실패 (broken_v1): mock checkpoint load error
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+----------------------------------------------------------------------
+ [실패한 모델 (1건)]
+  ✖ [Mock_broken_v1] (broken_v1): mock checkpoint load error
+
+======================================================================
+[Failed] 정상 완료된 모델/시나리오가 없습니다. (모델 로드 실패=1건, 처리 이미지 0건=0건, 설정 스킵=0건)
+======================================================================
+[Device] Using device: cuda
+[Mode] 단일 시나리오 모드: 'T2_D0.3_CA_S2'
+
+######################################################################
+[Run Config] Mock_ok_v1 | Model: ok_v1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=['none'], calib_sources=all, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:False])
+######################################################################
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+    └── [완료] 보고서 저장: result_T2_D0.3_CA_S2_Mock_ok_v1_result.csv, summary_T2_D0.3_CA_S2_Mock_ok_v1.txt (유효=4건, 대체픽셀=0건, 스킵=0건)
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_Mock_ok_v1.csv, depth_eval_summary_T2_D0.3_CA_S2_Mock_ok_v1.txt (N=1건, AbsRel=900.00%, RMSE=270.00cm, δ1=0.0%)
+
+######################################################################
+[Run Config] Mock_broken_v1 | Model: broken_v1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=['none'], calib_sources=all, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:False])
+######################################################################
+[Fail] 모델 로드 실패 (broken_v1): mock checkpoint load error
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [Mock_ok_v1] 시나리오: T2_D0.3_CA_S2 | kernel=3px (auto)
+   - 측정 건수: 유효=4건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.6467m (1247.54%) | 순수추론: 0.0021s (2.1ms, 약 474.16 FPS) | 전체처리: 0.0987s (98.7ms, 약 10.13 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+   - 깊이 정확도(Raw): N=1건 | AbsRel=900.00% | RMSE=270.00cm | δ1=0.0%
+----------------------------------------------------------------------
+ [실패한 모델 (1건)]
+  ✖ [Mock_broken_v1] (broken_v1): mock checkpoint load error
+
+======================================================================
+[Partial] 일부 모델/시나리오에서 실패가 발생했습니다. (성공 실행=1건, 모델 로드 실패=1건, 처리 이미지 0건=0건)
+======================================================================
+[Device] Using device: cuda
+[Mode] 단일 시나리오 모드: 'T2_D0.3_CA_S2'
+
+######################################################################
+[Run Config] Mock_ok_v1 | Model: ok_v1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=['none'], calib_sources=all, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:False])
+######################################################################
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+    └── [완료] 보고서 저장: result_T2_D0.3_CA_S2_Mock_ok_v1_result.csv, summary_T2_D0.3_CA_S2_Mock_ok_v1.txt (유효=4건, 대체픽셀=0건, 스킵=0건)
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_Mock_ok_v1.csv, depth_eval_summary_T2_D0.3_CA_S2_Mock_ok_v1.txt (N=1건, AbsRel=900.00%, RMSE=270.00cm, δ1=0.0%)
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [Mock_ok_v1] 시나리오: T2_D0.3_CA_S2 | kernel=3px (auto)
+   - 측정 건수: 유효=4건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.6467m (1247.54%) | 순수추론: 0.0022s (2.2ms, 약 450.86 FPS) | 전체처리: 0.0323s (32.3ms, 약 30.93 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+   - 깊이 정확도(Raw): N=1건 | AbsRel=900.00% | RMSE=270.00cm | δ1=0.0%
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+ALL 3 STATUS CASES (failed / partial / success) PASSED!

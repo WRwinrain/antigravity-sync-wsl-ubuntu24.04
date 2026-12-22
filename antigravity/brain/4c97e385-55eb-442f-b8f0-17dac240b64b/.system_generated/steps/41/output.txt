@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+=== Check UniDepthV2 intrinsics returned even when est_K=False ===
+
+Model                                          |  N |  AbsRel% |  MAE(cm) | RMSE(cm) |  Bias(cm) |    d1%
+---------------------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+KeyError: 'abs_rel'

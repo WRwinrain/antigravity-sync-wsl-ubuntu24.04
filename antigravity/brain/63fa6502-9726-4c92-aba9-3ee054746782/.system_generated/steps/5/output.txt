@@ -1,0 +1,99 @@
+Command exited with code 0.
+
+Command output:
+합계 344
+drwxr-xr-x 19 winrain winrain   4096 12월 21 16:06 .
+dr-xr-xr-x  3 winrain winrain     60 12월 22 09:41 ..
+drwxr-xr-x  8 winrain winrain   4096 12월 21 17:28 .git
+-rw-r--r--  1 winrain winrain    648 12월 16 13:28 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+drwxr-xr-x  7 winrain winrain   4096 12월 16 12:28 MDV
+-rw-r--r--  1 winrain winrain  12223 12월 21 17:26 README.md
+drwxrwxrwx  2 winrain winrain   4096 12월 21 17:21 __pycache__
+drwxrwxrwx  3 winrain winrain   4096 12월 16 13:28 backup
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxrwxrwx  4 winrain winrain   4096 12월 16 12:42 data_collector
+drwxr-xr-x  8 winrain winrain   4096 12월 21 11:34 dataset_manager
+drwxrwxrwx 10 winrain winrain   4096 12월 21 16:29 depth_algo
+-rw-r--r--  1 winrain winrain  64158 12월 21 17:21 execute_all.py
+-rw-r--r--  1 winrain winrain 105846 12월  3 17:55 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  34949 12월 21 17:26 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  27989 12월 21 17:26 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 12월 21 17:22 requires
+drwxrwxrwx  3 winrain winrain   4096 12월 21 17:17 scripts
+drwxr-xr-x  4 winrain winrain   4096 12월 15 11:26 test
+drwxr-xr-x 12 winrain winrain   4096 12월 21 11:29 test_dataset
+drwxr-xr-x  2 winrain winrain   4096 12월  1 11:38 test_result
+drwxr-xr-x  4 winrain winrain   4096 12월 21 17:19 venvs
+-rw-r--r--  1 winrain winrain  18894 12월 21 17:26 version.md
+MDV/__init__.py
+MDV/analysis.py
+MDV/calibrators/__init__.py
+MDV/calibrators/base.py
+MDV/calibrators/inverse.py
+MDV/calibrators/linear.py
+MDV/calibrators/registry.py
+MDV/dist.py
+MDV/env.py
+MDV/estimators/__init__.py
+MDV/estimators/base.py
+MDV/estimators/depth_anything.py
+MDV/estimators/marigold.py
+MDV/estimators/metadepth.py
+MDV/estimators/metric3d.py
+MDV/estimators/nddepth.py
+MDV/estimators/patchrefinerv2.py
+MDV/estimators/unidepth.py
+MDV/estimators/zoedepth.py
+MDV/hardware/__init__.py
+MDV/hardware/camera_driver.py
+MDV/hardware/capability_detector.py
+MDV/hardware/i2c_scanner.py
+MDV/hardware/sensor_hub.py
+MDV/hardware/sync_capture.py
+MDV/hardware/tof_1d_driver.py
+MDV/hardware/tof_8x8_driver.py
+MDV/hardware/types.py
+MDV/hardware/video_sensor_recorder.py
+MDV/io.py
+MDV/sensors/__init__.py
+MDV/sensors/base.py
+MDV/sensors/presets.json
+MDV/sensors/registry.py
+MDV/sensors/samples/.gitkeep
+MDV/sensors/tof_1d.py
+MDV/sensors/tof_zone.py
+MDV/util.py
+MDV/visualize.py
+./MDV/__init__.py
+./MDV/analysis.py
+./MDV/dist.py
+./MDV/env.py
+./MDV/io.py
+./MDV/util.py
+./MDV/visualize.py
+./README.md
+./checkerboard/app.py
+./data_collector/README.md
+./data_collector/app.py
+./data_collector/build_standalone.py
+./dataset_manager/README.md
+./dataset_manager/app.py
+./dataset_manager/build_standalone.py
+./execute_all.py
+./export_chart_datasets.py
+./module_guide_algorithm.md
+./module_guide_sensor.md
+./note.md
+./scripts/1.run_unidepth.py
+./scripts/2.run_metric3d.py
+./scripts/3.run_zoedepth.py
+./scripts/4.run_depth_anything.py
+./scripts/5.run_nddepth.py
+./scripts/6.run_patchrefinerv2.py
+./scripts/7.run_metadepth.py
+./scripts/8.run_marigold.py
+./version.md

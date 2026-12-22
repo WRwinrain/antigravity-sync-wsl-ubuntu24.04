@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+cols: ['scenario', 'seed', 'method', 'reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'overall_latency_ms', 't1_mean_lat_ms']
+=== default ===
+  seed=   7: GCL rep= -2.983 t2m=10.52 | CNC rep= -5.522 | C2 rep= -3.930
+  seed=  42: GCL rep= -3.670 t2m=12.65 | CNC rep= -6.226 | C2 rep= -4.557
+  seed=  77: GCL rep= -3.600 t2m=12.30 | CNC rep= -6.317 | C2 rep= -4.397
+  seed= 100: GCL rep= -2.663 t2m= 9.85 | CNC rep= -5.684 | C2 rep= -3.669
+  seed= 123: GCL rep= -5.773 t2m=16.78 | CNC rep= -5.779 | C2 rep= -4.121
+  seed= 314: GCL rep= -2.914 t2m=10.57 | CNC rep= -5.673 | C2 rep= -3.868
+  seed= 512: GCL rep= -2.936 t2m=10.77 | CNC rep= -6.182 | C2 rep= -4.449
+  seed= 999: GCL rep= -2.765 t2m=10.06 | CNC rep= -5.378 | C2 rep= -3.588
+  seed=2024: GCL rep= -3.461 t2m=11.72 | CNC rep= -6.229 | C2 rep= -4.346
+  seed=2025: GCL rep= -2.872 t2m=10.56 | CNC rep= -6.157 | C2 rep= -4.090
+  All 10: mean_r=-3.36+-0.92, med_r=-2.96, med_t2=10.67
+  Excl 123 (9): mean_r=-3.10+-0.38, range=[-3.67, -2.66], mean_t2=11.00, med_r=-2.94
+=== large_scale ===
+  seed=   7: GCL rep= -7.265 t2m=17.78 | CNC rep=-10.183 | C2 rep= -8.691
+  seed=  42: GCL rep= -6.518 t2m=16.04 | CNC rep=-10.215 | C2 rep= -8.548
+  seed=  77: GCL rep= -7.371 t2m=17.89 | CNC rep=-10.431 | C2 rep= -8.936
+  seed= 100: GCL rep= -7.122 t2m=17.56 | CNC rep=-11.031 | C2 rep= -9.360
+  seed= 123: GCL rep=-12.401 t2m=28.93 | CNC rep=-10.310 | C2 rep= -8.887
+  seed= 314: GCL rep= -6.969 t2m=16.94 | CNC rep=-10.060 | C2 rep= -8.656
+  seed= 512: GCL rep= -6.948 t2m=16.59 | CNC rep=-10.178 | C2 rep= -8.719
+  seed= 999: GCL rep= -6.816 t2m=16.76 | CNC rep=-10.375 | C2 rep= -8.966
+  seed=2024: GCL rep= -8.805 t2m=21.76 | CNC rep=-11.599 | C2 rep=-10.010
+  seed=2025: GCL rep= -6.605 t2m=16.19 | CNC rep= -9.710 | C2 rep= -8.205
+  All 10: mean_r=-7.68+-1.78, med_r=-7.05, med_t2=17.25
+  Excl 123 (9): mean_r=-7.16+-0.68, range=[-8.80, -6.52], mean_t2=17.50, med_r=-6.97

@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:312:    high = high.to(device=device, dtype=torch.float32).div_(255.0)
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:323:    depth = prediction.detach().to(device="cpu", dtype=torch.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:382:            self.model = model.to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:320:            self.model = self.model.to(target_device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:333:                self.model = self.model.to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:539:                    self.model.to("cpu")
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:69:        rgb_tensor = torch.from_numpy(rgb_img).permute(2, 0, 1).to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:75:            camera = Pinhole(K=k_matrix.to(self.device))
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:218:            self.model = model.to(dtype=torch.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:263:        self.model = model.to(dtype=torch.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:303:        image = image.permute(2, 0, 1).unsqueeze(0).to(
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:326:            valid.to(torch.float32).unsqueeze(1), size=(64, 64), mode="nearest"
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:394:        image = image.permute(2, 0, 1).unsqueeze(0).to(
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:179:                self.model = self.model.to(device=target_device, dtype=torch.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:182:                self.model = self.model.to(target_device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:192:                self.model = self.model.to(device=self.device, dtype=torch.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:301:        inputs = self.processor(images=rgb_img, return_tensors="pt").to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:383:                    nested_self.da3_metric.to("cpu")
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:385:                    nested_self.da3.to(dev)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:400:                    nested_self.da3.to("cpu")
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:402:                    nested_self.da3_metric.to(dev)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:408:                    nested_self.da3_metric.to("cpu")
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:430:                net.da3_metric.to("cpu")
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:433:                    net.da3.to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:528:      min = min.to(input.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:530:      max = max.to(input.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:891:    image_tensor = image.unsqueeze(0).to(self.device)  # (1, 3, H, W)
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:911:    inv_k_tensor = torch.from_numpy(inv_k).unsqueeze(0).to(self.device)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:61:        anchor = self.depth_expectation_anchor[:bsz, ...].to(
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:304:            torch.from_numpy(pad_img).permute(2, 0, 1).unsqueeze(0).float().to(self.device)

@@ -1,0 +1,155 @@
+Command exited with code 0.
+
+Command output:
+Dataset images: 12
+Total distance GT measurements across 12 images: 82
+Total depth_gt entries across 12 images: 12
+
+Total model dirs in test_result/T2_D3.0_CA_S2: 48
+
+=== Condition Groups Summary ===
+
+[Group: 6 conditions, 3 models]
+  Conditions: ['vl53l1x_1d__inv_affine__foreground', 'vl53l1x_1d__inv_affine__median', 'vl53l5cx_8x8__inv_affine__foreground', 'vl53l5cx_8x8__inv_affine__median', 'vl53l5cx_8x8__ransac_local_inv_affine__foreground', 'vl53l5cx_8x8__ransac_local_inv_affine__median']
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+    - DepthAnythingV2_dav2-base_rel
+    - DepthAnythingV2_dav2-large_rel
+    - DepthAnythingV2_dav2-small_rel
+
+[Group: 10 conditions, 7 models]
+  Conditions: ['vl53l1x_1d__scale__foreground', 'vl53l1x_1d__scale__median', 'vl53l5cx_8x8__affine__foreground', 'vl53l5cx_8x8__affine__median', 'vl53l5cx_8x8__ransac_local_affine__foreground', 'vl53l5cx_8x8__ransac_local_affine__median', 'vl53l5cx_8x8__ransac_local_scale__foreground', 'vl53l5cx_8x8__ransac_local_scale__median', 'vl53l5cx_8x8__scale__foreground', 'vl53l5cx_8x8__scale__median']
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png', 'intrinsics_estimated.txt')
+    - DepthAnythingV3_da3-base_rel_K
+    - DepthAnythingV3_da3-giant_rel_K
+    - DepthAnythingV3_da3-large_rel_K
+    - DepthAnythingV3_da3-small_rel_K
+    - DepthAnythingV3_da3mono-large_rel  [DIFF: raw=('depth_raw.png',)]
+    - Marigold_marigold-depth-v1-0_rel  [DIFF: raw=('depth_raw.png',)]
+    - Marigold_marigold-depth-v1-1_rel  [DIFF: raw=('depth_raw.png',)]
+
+[Group: 12 conditions, 4 models]
+  Conditions: ['sw_anchor__scale__foreground', 'sw_anchor__scale__median', 'vl53l1x_1d__scale__foreground', 'vl53l1x_1d__scale__median', 'vl53l5cx_8x8__affine__foreground', 'vl53l5cx_8x8__affine__median', 'vl53l5cx_8x8__ransac_local_affine__foreground', 'vl53l5cx_8x8__ransac_local_affine__median', 'vl53l5cx_8x8__ransac_local_scale__foreground', 'vl53l5cx_8x8__ransac_local_scale__median', 'vl53l5cx_8x8__scale__foreground', 'vl53l5cx_8x8__scale__median']
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+    - Metric3D_V2_metric3d_convnext_large_rel
+    - Metric3D_V2_metric3d_vit_giant2_rel
+    - Metric3D_V2_metric3d_vit_large_rel
+    - Metric3D_V2_metric3d_vit_small_rel
+
+[Group: 14 conditions, 34 models]
+  Conditions: ['raw__none__foreground', 'raw__none__median', 'sw_anchor__scale__foreground', 'sw_anchor__scale__median', 'vl53l1x_1d__scale__foreground', 'vl53l1x_1d__scale__median', 'vl53l5cx_8x8__affine__foreground', 'vl53l5cx_8x8__affine__median', 'vl53l5cx_8x8__ransac_local_affine__foreground', 'vl53l5cx_8x8__ransac_local_affine__median', 'vl53l5cx_8x8__ransac_local_scale__foreground', 'vl53l5cx_8x8__ransac_local_scale__median', 'vl53l5cx_8x8__scale__foreground', 'vl53l5cx_8x8__scale__median']
+  Top-level files: ('comparison_summary.csv', 'comparison_summary.txt', 'depth_eval_T2_D3.0_CA_S2_<MODEL>.csv', 'depth_eval_summary_T2_D3.0_CA_S2_<MODEL>.txt', 'run_meta.json')
+  _shared_raw files: ('depth_raw.png',)
+    - DepthAnythingV2_dav2-metric-indoor-base
+    - DepthAnythingV2_dav2-metric-indoor-large
+    - DepthAnythingV2_dav2-metric-indoor-small
+    - DepthAnythingV2_dav2-metric-outdoor-base
+    - DepthAnythingV2_dav2-metric-outdoor-large
+    - DepthAnythingV2_dav2-metric-outdoor-small
+    - DepthAnythingV3_da3metric-large
+    - DepthAnythingV3_da3nested-giant-large
+    - DepthAnythingV3_da3nested-giant-large_K  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - MetaDepth_hyden_mogev2_metric_point_K_pts  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - Metric3D_V2_metric3d_convnext_large
+    - Metric3D_V2_metric3d_vit_giant2
+    - Metric3D_V2_metric3d_vit_large
+    - Metric3D_V2_metric3d_vit_small
+    - NDDepth_NDDepth_K
+    - NDDepth_NDDepth_KO
+    - NDDepth_NDDepth_N
+    - PatchRefinerV2_patchrefinerv2_cityscapes
+    - PatchRefinerV2_patchrefinerv2_u4k
+    - UniDepthV2_unidepth-v2-vitb14
+    - UniDepthV2_unidepth-v2-vitb14_K  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vitb14_K_pts  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vitb14_pts
+    - UniDepthV2_unidepth-v2-vitl14
+    - UniDepthV2_unidepth-v2-vitl14_K  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vitl14_K_pts  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vitl14_pts
+    - UniDepthV2_unidepth-v2-vits14
+    - UniDepthV2_unidepth-v2-vits14_K  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vits14_K_pts  [DIFF: raw=('depth_raw.png', 'intrinsics_estimated.txt')]
+    - UniDepthV2_unidepth-v2-vits14_pts
+    - ZoeDepth_ZoeD_K
+    - ZoeDepth_ZoeD_N
+    - ZoeDepth_ZoeD_NK
+
+=== Per-condition image folder contents ===
+  raw__none__foreground: [('dist_result.png',)]
+  raw__none__median: [('dist_result.png',)]
+  sw_anchor__scale__foreground: [('dist_result.png', 'sw_anchor_overlay.png')]
+  sw_anchor__scale__median: [('dist_result.png', 'sw_anchor_overlay.png')]
+  vl53l1x_1d__inv_affine__foreground: [('dist_result.png', 'tof_overlay.png')]
+  vl53l1x_1d__inv_affine__median: [('dist_result.png', 'tof_overlay.png')]
+  vl53l1x_1d__scale__foreground: [('dist_result.png', 'tof_overlay.png')]
+  vl53l1x_1d__scale__median: [('dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__affine__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__affine__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__inv_affine__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__inv_affine__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_affine__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_affine__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_inv_affine__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_inv_affine__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_scale__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__ransac_local_scale__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__scale__foreground: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+  vl53l5cx_8x8__scale__median: [('calib_fit.png', 'dist_result.png', 'tof_overlay.png')]
+
+=== CRITICAL ISSUES (0) ===
+
+=== WARNINGS (57) ===
+  [WARN] DepthAnythingV2_dav2-base_rel/vl53l1x_1d__inv_affine__median: very high mean error_rate_pct = 263.46%
+  [WARN] DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__inv_affine__median: very high mean error_rate_pct = 144.61%
+  [WARN] DepthAnythingV2_dav2-base_rel/vl53l5cx_8x8__ransac_local_inv_affine__median: very high mean error_rate_pct = 151.28%
+  [WARN] DepthAnythingV2_dav2-large_rel/vl53l1x_1d__inv_affine__foreground: very high mean error_rate_pct = 120.66%
+  [WARN] DepthAnythingV2_dav2-large_rel/vl53l1x_1d__inv_affine__median: very high mean error_rate_pct = 262.25%
+  [WARN] DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__inv_affine__median: very high mean error_rate_pct = 119.19%
+  [WARN] DepthAnythingV2_dav2-large_rel/vl53l5cx_8x8__ransac_local_inv_affine__median: very high mean error_rate_pct = 114.04%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-base/raw__none__foreground: very high mean error_rate_pct = 217.82%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-base/raw__none__median: very high mean error_rate_pct = 239.94%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-large/raw__none__foreground: very high mean error_rate_pct = 497.75%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-large/raw__none__median: very high mean error_rate_pct = 577.42%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-small/raw__none__foreground: very high mean error_rate_pct = 214.16%
+  [WARN] DepthAnythingV2_dav2-metric-outdoor-small/raw__none__median: very high mean error_rate_pct = 228.83%
+  [WARN] DepthAnythingV2_dav2-small_rel/vl53l1x_1d__inv_affine__foreground: very high mean error_rate_pct = 112.14%
+  [WARN] DepthAnythingV2_dav2-small_rel/vl53l1x_1d__inv_affine__median: very high mean error_rate_pct = 229.30%
+  [WARN] DepthAnythingV2_dav2-small_rel/vl53l5cx_8x8__inv_affine__median: very high mean error_rate_pct = 134.51%
+  [WARN] DepthAnythingV2_dav2-small_rel/vl53l5cx_8x8__ransac_local_inv_affine__median: very high mean error_rate_pct = 143.86%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l1x_1d__scale__foreground: very high mean error_rate_pct = 113.43%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l1x_1d__scale__median: very high mean error_rate_pct = 120.65%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__affine__foreground: very high mean error_rate_pct = 127.40%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__affine__median: very high mean error_rate_pct = 131.18%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__ransac_local_affine__foreground: very high mean error_rate_pct = 127.95%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__ransac_local_affine__median: very high mean error_rate_pct = 131.65%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__ransac_local_scale__foreground: very high mean error_rate_pct = 114.95%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__ransac_local_scale__median: very high mean error_rate_pct = 122.27%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__scale__foreground: very high mean error_rate_pct = 114.23%
+  [WARN] DepthAnythingV3_da3-base_rel_K/vl53l5cx_8x8__scale__median: very high mean error_rate_pct = 121.50%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l1x_1d__scale__foreground: very high mean error_rate_pct = 125.62%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l1x_1d__scale__median: very high mean error_rate_pct = 132.95%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__affine__foreground: very high mean error_rate_pct = 138.09%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__affine__median: very high mean error_rate_pct = 142.07%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__ransac_local_affine__foreground: very high mean error_rate_pct = 139.68%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__ransac_local_affine__median: very high mean error_rate_pct = 143.43%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__ransac_local_scale__foreground: very high mean error_rate_pct = 127.79%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__ransac_local_scale__median: very high mean error_rate_pct = 135.22%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__scale__foreground: very high mean error_rate_pct = 127.02%
+  [WARN] DepthAnythingV3_da3-large_rel_K/vl53l5cx_8x8__scale__median: very high mean error_rate_pct = 134.40%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l1x_1d__scale__foreground: very high mean error_rate_pct = 147.38%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l1x_1d__scale__median: very high mean error_rate_pct = 241.16%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l5cx_8x8__ransac_local_scale__foreground: very high mean error_rate_pct = 146.83%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l5cx_8x8__ransac_local_scale__median: very high mean error_rate_pct = 240.70%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l5cx_8x8__scale__foreground: very high mean error_rate_pct = 143.49%
+  [WARN] Marigold_marigold-depth-v1-0_rel/vl53l5cx_8x8__scale__median: very high mean error_rate_pct = 234.98%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l1x_1d__scale__foreground: very high mean error_rate_pct = 153.19%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l1x_1d__scale__median: very high mean error_rate_pct = 243.97%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l5cx_8x8__ransac_local_scale__foreground: very high mean error_rate_pct = 152.52%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l5cx_8x8__ransac_local_scale__median: very high mean error_rate_pct = 243.13%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l5cx_8x8__scale__foreground: very high mean error_rate_pct = 151.86%
+  [WARN] Marigold_marigold-depth-v1-1_rel/vl53l5cx_8x8__scale__median: very high mean error_rate_pct = 242.36%
+  [WARN] MetaDepth_hyden_mogev2_metric_point_K_pts/vl53l5cx_8x8__affine__median: very high mean error_rate_pct = 100.27%
+  ... and 7 more warnings

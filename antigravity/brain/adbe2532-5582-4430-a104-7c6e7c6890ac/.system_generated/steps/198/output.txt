@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 24
+    print("  SUM", m, "rep:", f"{v[\"reward\"][\"mean\"]:.2f}+-{v[\"reward\"][\"std\"]:.2f}", "t2m:", f"{v[\"miss_rate_type2\"][\"mean\"]:.2f}+-{v[\"miss_rate_type2\"][\"std\"]:.2f}", "p99:", f"{v[\"t2_p99_lat_ms\"][\"mean\"]:.2f}", "eq:", f"{v[\"mean_edge_queue_ms\"][\"mean\"]:.2f}", "t3:", f"{v[\"t3_mean_lat_ms\"][\"mean\"]:.2f}", "eee:", f"{v[\"eee_power_saving_pct\"][\"mean\"]:.1f}")
+                                    ^
+SyntaxError: unexpected character after line continuation character

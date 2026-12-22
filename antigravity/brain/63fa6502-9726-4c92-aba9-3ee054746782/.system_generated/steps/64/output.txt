@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+합계 40
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 .
+drwxr-xr-x 19 winrain winrain 4096 12월 21 16:06 ..
+drwxr-xr-x  6 winrain winrain 4096 11월 25 14:22 depth_anything_3
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:21 marigold
+drwxr-xr-x  6 winrain winrain 4096 11월 24 20:43 metadepth
+drwxr-xr-x  3 winrain winrain 4096 12월 21 17:16 metric3d
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 nddepth
+drwxr-xr-x  4 winrain winrain 4096 11월 24 19:44 patchrefinerv2
+drwxr-xr-x  6 winrain winrain 4096 11월 24 14:17 unidepth
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 zoedepth
+합계 32
+drwxr-xr-x  7 winrain winrain 4096 12월 11 17:33  .
+drwxr-xr-x 12 winrain winrain 4096 12월 21 11:29  ..
+drwxr-xr-x  2 winrain winrain 4096 12월 11 17:33 '001. Image_20260828160535698'
+drwxr-xr-x  2 winrain winrain 4096 12월 11 17:33 '002. Image_20260828160644358'
+drwxr-xr-x  2 winrain winrain 4096 12월 11 17:33 '003. Image_20260828160813612'
+drwxr-xr-x  2 winrain winrain 4096 12월 11 17:33 '004. Image_20260828160925872'
+-rw-r--r--  1 winrain winrain 2657 12월  3 14:56  01_1DToF_sample.json
+drwxr-xr-x  2 winrain winrain 4096 12월 11 17:33  calibration
+합계 48
+drwxr-xr-x  7 winrain winrain  4096 12월 11 17:33  .
+drwxr-xr-x 12 winrain winrain  4096 12월 21 11:29  ..
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33 '001. Image_20261202192350860'
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33 '002. Image_20261202192414753'
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33 '003. Image_20261202192438496'
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33 '004. Image_20261202192522257'
+-rw-r--r--  1 winrain winrain 17015 12월  3 14:55  02_8x8ToF_sample.json
+drwxr-xr-x  2 winrain winrain  4096 12월 11 17:33  calibration

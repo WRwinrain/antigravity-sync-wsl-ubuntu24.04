@@ -1,0 +1,42 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+========================================================================
+1. Python AST Syntax Check across all modified & project Python files
+========================================================================
+  [PASS] 20 Python files parsed cleanly.
+
+========================================================================
+2. MDV/depth_eval.py Unit Tests (box + point + metrics + Spearman + SiLog)
+========================================================================
+  [PASS] depth_eval metrics: AbsRel=6.67%, SiLog=2.19, Spearman=1.000
+
+========================================================================
+3. SWAnchorHandler + MDV/io.py + MDV/analysis.py Multi-Mode E2E Tests
+========================================================================
+[Device] Using device: cuda
+
+######################################################################
+[Run Config] DummyM_m1 | Model: m1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+[Fail] 모델 로드 실패 (m1): Can't instantiate abstract class DummyMetricEstimator with abstract method load_model
+
+######################################################################
+[Run Config] DummyC_c1_rel | Model: c1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+[Fail] 모델 로드 실패 (c1): Can't instantiate abstract class DummyCanonicalEstimator with abstract methods load_model, predict
+
+######################################################################
+[Run Config] DummyR_r1_rel | Model: r1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+[Fail] 모델 로드 실패 (r1): Can't instantiate abstract class DummyRelInvEstimator with abstract methods load_model, predict
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/63fa6502-9726-4c92-aba9-3ee054746782/scratch/verify_phase_b.py", line 224, in <module>
+    assert m_depth_csv.is_file(), "Missing depth_eval CSV for metric model"
+AssertionError: Missing depth_eval CSV for metric model

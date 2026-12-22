@@ -1,0 +1,25 @@
+Duration: 18s
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+[PASS] Syntax check passed for 48 files.
+[PASS] ToF z_cam_m & ndarray guard: raw=1.4740m, dz=-0.0228m -> obs.depths_m=1.4512m
+[PASS] Calibrators: scale(0-safe)=4.00, inv_affine=(a=2.000, b=0.100), ransac_local_inv_affine=(a=2.000, b=0.100, inliers=17/20, MAE=0.0001m)
+[PASS] MetaDepth hyden_da2_reldepth depth_type == relative_inverse_depth
+[PASS] Metric3D: shape=(1, 3, 616, 1064), norm_range=[-0.00,1.68], canonical=2.000, metric=2.125 (expected 2.126)
+[PASS] NDDepth dual-variant sequential import succeeded in same process.
+[PASS] Marigold CPU fallback converts pipeline to float32.
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.str` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/63fa6502-9726-4c92-aba9-3ee054746782/scratch/verify_fixes.py", line 346, in <module>
+    check_benchmark_and_chart_export()
+  File "/home/winrain/.gemini/antigravity/brain/63fa6502-9726-4c92-aba9-3ee054746782/scratch/verify_fixes.py", line 219, in check_benchmark_and_chart_export
+    import export_chart_datasets as ecd
+  File "/home/winrain/projects/MonoDistVision/export_chart_datasets.py", line 55, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'

@@ -1,0 +1,46 @@
+Command exited with code 0.
+
+Command output:
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:         62Gi       1.9Gi        60Gi       4.4Mi       622Mi        60Gi
+
+=== CNC-2Pass ACROSS ALL 5 SCENARIOS ===
+default         : Rep= -4.10±0.34 T1M=0.00 T2M=15.77±0.93 T2Lat=12.19 P99=18.13 IPDV=1.74 EdgeQ=0.23 E=0.0738 EEE=89.0 TSN=98.8 Inf=4.64(5.89) WCET=9.11 PDV=6.16
+heavy_vision    : Rep=-18.93±0.71 T1M=0.00 T2M=33.44±1.27 T2Lat=13.81 P99=20.30 IPDV=1.98 EdgeQ=1.12 E=0.1351 EEE=81.6 TSN=90.4 Inf=6.52(8.26) WCET=14.31 PDV=6.73
+strict_deadline : Rep= -2.07±0.26 T1M=0.00 T2M=24.88±0.96 T2Lat=11.06 P99=15.85 IPDV=1.58 EdgeQ=0.00 E=0.0591 EEE=90.6 TSN=99.6 Inf=3.73(4.97) WCET=10.17 PDV=4.98
+congested_edge  : Rep=-22.07±0.72 T1M=0.00 T2M=58.33±1.48 T2Lat=15.99 P99=23.36 IPDV=1.91 EdgeQ=2.97 E=0.0962 EEE=88.9 TSN=98.9 Inf=4.57(5.76) WCET=10.77 PDV=7.59
+large_scale     : Rep= -8.90±0.49 T1M=0.00 T2M=24.08±1.31 T2Lat=13.02 P99=18.64 IPDV=1.95 EdgeQ=0.22 E=0.1656 EEE=83.5 TSN=87.4 Inf=8.87(10.99) WCET=14.60 PDV=5.80
+
+=== CONGESTED_EDGE ABLATION ALL VARIANTS ===
+CNC-Only (No RL)                    : Rep=-23.26±0.63 T2M=61.50±1.20% P99=23.30 T3=3.12 EEE=88.9% TSN=98.9%
+CNC-2Pass (Iter. BR)                : Rep=-22.07±0.72 T2M=58.33±1.48% P99=23.36 T3=3.12 EEE=88.9% TSN=98.9%
+GCL-PPO (250 ep)                    : Rep=-65.63±23.87 T2M=85.71±16.13% P99=33.59 T3=42.21 EEE=84.7% TSN=98.1%
+GCL-D3QN (Proposed, 13d/5a)         : Rep=-17.77±3.25 T2M=46.39±6.89% P99=22.76 T3=3.12 EEE=89.0% TSN=98.8%
+GCL-D3QN (+Global Mean, 19-dim)     : Rep=-18.08±2.56 T2M=46.73±5.02% P99=22.92 T3=3.12 EEE=89.0% TSN=98.8%
+GCL-D3QN (w/o Class Ctx, 10-dim)    : Rep=-18.34±1.97 T2M=47.37±4.29% P99=23.02 T3=3.12 EEE=89.0% TSN=98.8%
+GCL-D3QN (w/o Det. EEE, 10-act)     : Rep=-18.96±2.69 T2M=47.88±5.77% P99=22.95 T3=3.12 EEE=75.5% TSN=98.8%
+GCL-D3QN (w/o Shielded Mask)        : Rep=-18.74±3.40 T2M=48.23±7.33% P99=22.95 T3=3.12 EEE=89.0% TSN=98.8%
+GCL-D3QN (w/o Coop, α=0)            : Rep=-19.29±3.60 T2M=49.45±7.14% P99=23.29 T3=3.12 EEE=89.0% TSN=98.8%
+
+=== ROBUSTNESS K=50 EXACT FLOATS ===
+K= 20 CNC-Only (No RL)      : Rep=-12.2738±0.2942, T2M=28.89%
+K= 20 GCL-D3QN (Proposed)   : Rep=-11.6648±0.9005, T2M=23.10%
+K= 20 GCL-PPO (SOTA PG)     : Rep=-21.6686±0.4365, T2M=26.94%
+K= 50 CNC-Only (No RL)      : Rep=-15.0600±0.2862, T2M=33.64%
+K= 50 GCL-D3QN (Proposed)   : Rep=-15.0636±0.8014, T2M=29.94%
+K= 50 GCL-PPO (SOTA PG)     : Rep=-25.8445±0.5417, T2M=34.61%
+K=100 CNC-Only (No RL)      : Rep=-15.8010±0.3188, T2M=34.78%
+K=100 GCL-D3QN (Proposed)   : Rep=-16.1590±0.9248, T2M=31.95%
+K=100 GCL-PPO (SOTA PG)     : Rep=-27.2100±0.5417, T2M=36.82%
+
+=== WC-MEC FULL METRICS ===
+[default]
+  GCL-PPO (SOTA PG)       : Rep= -5.36±1.23 T2M=11.84±1.92% P99=18.52 EdgeQ=0.13 T3=2.98 E=0.0797 EEE=88.6%
+  CNC-Only (No RL)        : Rep= -6.06±0.39 T2M=19.23±0.82% P99=19.64 EdgeQ=0.28 T3=2.98 E=0.0790 EEE=87.7%
+  CNC-2Pass (Iter. BR)    : Rep= -4.79±0.38 T2M=15.03±0.80% P99=19.46 EdgeQ=0.23 T3=2.96 E=0.0790 EEE=87.7%
+  GCL-D3QN (Proposed)     : Rep= -4.41±0.53 T2M=12.36±0.99% P99=18.83 EdgeQ=0.16 T3=2.85 E=0.0824 EEE=88.3%
+[congested_edge]
+  GCL-PPO (SOTA PG)       : Rep=-27.97±4.67 T2M=52.12±7.29% P99=26.32 EdgeQ=2.37 T3=4.74 E=0.0976 EEE=87.2%
+  CNC-Only (No RL)        : Rep=-25.22±0.63 T2M=55.01±0.83% P99=25.73 EdgeQ=3.52 T3=3.81 E=0.0965 EEE=88.1%
+  CNC-2Pass (Iter. BR)    : Rep=-23.40±0.64 T2M=50.57±1.11% P99=25.44 EdgeQ=3.12 T3=3.70 E=0.0971 EEE=88.1%
+  GCL-D3QN (Proposed)     : Rep=-21.43±0.44 T2M=45.81±0.93% P99=25.18 EdgeQ=2.31 T3=3.06 E=0.0984 EEE=88.6%

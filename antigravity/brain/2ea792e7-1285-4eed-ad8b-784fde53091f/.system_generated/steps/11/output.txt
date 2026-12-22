@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/requires/8.requirements_marigold.txt
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py
+/home/winrain/projects/MonoDistVision/depth_algo/marigold
+/home/winrain/projects/MonoDistVision/depth_algo/marigold/marigold_depth_pipeline.py
+/home/winrain/projects/MonoDistVision/scripts/8.run_marigold.py
+/home/winrain/projects/MonoDistVision/scripts/__pycache__/8.run_marigold.cpython-312.pyc
+/home/winrain/projects/MonoDistVision/test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel
+/home/winrain/projects/MonoDistVision/test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel

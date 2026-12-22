@@ -1,0 +1,112 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/metadepth files:
+  depth_algo/metadepth/__init__.py
+  depth_algo/metadepth/mogev2/__init__.py
+  depth_algo/metadepth/mogev2/modules.py
+  depth_algo/metadepth/mogev2/moge_v2.py
+  depth_algo/metadepth/mogev2/utils.py
+  depth_algo/metadepth/cnn/__init__.py
+  depth_algo/metadepth/cnn/encoder.py
+  depth_algo/metadepth/da2/__init__.py
+  depth_algo/metadepth/da2/dpt.py
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:16:from MDV.util import validate_intrinsics_matrix
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:85:    intrinsics: np.ndarray  # (3, 3) float32, 최종 반영된 카메라 K 행렬
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:100:    intrinsics: Optional[np.ndarray]
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:276:        intrinsics: Optional[np.ndarray] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:278:        require_intrinsics: bool = False,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:279:        forbid_intrinsics: bool = False,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:301:        if forbid_intrinsics and intrinsics is not None:
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:304:                "intrinsics=None (est_K=True)으로 호출해주세요."
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:306:        if require_intrinsics and intrinsics is None:
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:309:                "3x3 핀홀 카메라 파라미터(intrinsics)를 입력해주세요."
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:311:        return validate_intrinsics_matrix(intrinsics, check_bottom_row=check_k_bottom_row)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:373:        intrinsics: Optional[np.ndarray] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:396:                result = infer_fn(rgb_img, intrinsics=intrinsics, **kwargs)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:435:                result = infer_fn(rgb_img, intrinsics=intrinsics, **kwargs)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:474:            result = infer_fn(rgb_img, intrinsics=intrinsics, **kwargs)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:486:        intrinsics: Optional[np.ndarray] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:491:            self.predict, rgb_img, intrinsics=intrinsics, **kwargs
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:497:        intrinsics: Optional[np.ndarray] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:502:            self.predict_relative, rgb_img, intrinsics=intrinsics, **kwargs
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:506:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:570:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:576:            intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택 사항)
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:579:            AlgorithmOutput(depth, intrinsics, points)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:29:    scale_intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:30:    validate_intrinsics_matrix as _validate_k,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:39:    estimates_intrinsics: bool = False
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:81:def validate_intrinsics_matrix(value: Optional[np.ndarray]) -> Optional[np.ndarray]:
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:119:            "estimates_intrinsics": spec.estimates_intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:147:        self.SUPPORTS_EST_K = bool(self.spec.estimates_intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:148:        self.REQUIRES_GT_K = not bool(self.spec.estimates_intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:187:        if est_K and not spec.estimates_intrinsics:
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:215:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:222:        if intrinsics is None and not self.spec.estimates_intrinsics:
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:224:                f"[{self.model_name}] K 자체 추정을 지원하지 않으므로 입력 intrinsics가 필요합니다."
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:226:        return self._predict(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:229:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:234:        return self._predict(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:237:    def _predict(self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray]):
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:240:            intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:250:                depth=depth, intrinsics=k, depth_type=depth_type, points=None
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:260:            intrinsics=k,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:372:                intrinsics: Optional[torch.Tensor] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:390:                    intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:452:                "da3metric-large 모델은 미터 환산을 위한 입력 intrinsics(K_matrix)가 필요합니다."
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:461:                intrinsics=None if k is None else k[None].copy(),
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:469:            if k is None and self.spec.estimates_intrinsics:
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:470:                predicted_k = getattr(pred, "intrinsics", None)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:485:            scaled_k = scale_intrinsics(predicted_k_arr, (ph, pw), shape)
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:486:            k = validate_intrinsics_matrix(scaled_k)
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:200:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:211:        intrinsics: Optional[np.ndarray] = None,
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:221:        k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/marigold.py:260:            intrinsics=k_valid,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:61:            "estimates_intrinsics": True,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:72:            "estimates_intrinsics": False,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:116:        estimates_k = bool(cfg.get("estimates_intrinsics", False))
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:147:        self.SUPPORTS_EST_K = bool(self.config.get("estimates_intrinsics", False))
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:269:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:284:            intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:285:            forbid_intrinsics=True,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:334:        points, _, normalized_k, valid = self.model._recover_intrinsics(
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:349:            raise RuntimeError("MetaDepth returned invalid camera intrinsics.")
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:370:            intrinsics=k_pixel,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:376:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:385:            intrinsics,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metadepth.py:409:            intrinsics=k_valid,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:18:from MDV.util import resize_depth_map, scale_intrinsics
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:104:    - 절대 깊이(Metric Depth) 추론 시 실제 카메라 파라미터(intrinsics) 입력을 필수로 요구합니다.
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:349:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:358:            intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (★필수★)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:361:            AlgorithmOutput(depth=depth_final, intrinsics=intrinsics, points=None)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:364:            rgb_img, intrinsics, require_intrinsics=True
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:370:        k_scaled = scale_intrinsics(k_original, (h, w), (new_h, new_w))
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:377:            intrinsics=k_original,
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:382:        self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:388:        k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/metric3d.py:392:            intrinsics=k_valid,
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:630:    inv_K 를 직접 사용하므로 `predict(..., intrinsics=K)` 로 3x3 K 행렬을 반드시
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:640:      기하학적 일관성은 유지되며, 반환되는 `intrinsics` 는 원본 해상도 기준의
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:931:      self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:937:        intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (★필수★).
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:940:        AlgorithmOutput(depth=(H, W) float32 미터 단위, intrinsics=입력 K,
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:944:        rgb_img, intrinsics, require_intrinsics=True
+/home/winrain/projects/MonoDistVision/MDV/estimators/nddepth.py:974:        intrinsics=k_original,
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:394:    def predict(self, rgb_img, intrinsics=None):
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:396:            rgb_img, intrinsics, require_uint8=True, min_size=2
+/home/winrain/projects/MonoDistVision/MDV/estimators/patchrefinerv2.py:411:                return AlgorithmOutput(depth=depth, intrinsics=camera, points=None)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:55:        rgb_img: np.ndarray, intrinsics: np.ndarray = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:61:            intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택사항)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:64:            AlgorithmOutput(depth, points, intrinsics, confidence)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:66:        k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:93:        k_mat = predictions["intrinsics"].squeeze().detach().cpu().numpy().astype(np.float32)
+/home/winrain/projects/MonoDistVision/MDV/estimators/unidepth.py:100:            intrinsics = k_mat,
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:60:      self, rgb_img: np.ndarray, intrinsics: Optional[np.ndarray] = None
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:66:        intrinsics: (3, 3) NumPy 핀홀 카메라 파라미터 행렬 (선택사항, ZoeDepth는 내부 미사용)
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:69:        AlgorithmOutput(depth=depth_np, intrinsics=intrinsics, points=None)
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:71:    k_valid = self._validate_predict_inputs(rgb_img, intrinsics)
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:87:    # 3. 자체 지원하지 않는 points는 None, intrinsics는 입력값(있을 시) 또는 None 반환
+/home/winrain/projects/MonoDistVision/MDV/estimators/zoedepth.py:90:        intrinsics=k_valid,

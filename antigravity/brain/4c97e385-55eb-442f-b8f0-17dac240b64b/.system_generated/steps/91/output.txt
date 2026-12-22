@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+26:#   각 알고리즘의 가상환경에서 MDV.analysis.run_benchmark를 직접 구동합니다.
+185:# False: 실패한 알고리즘을 기록하고 다음 알고리즘을 계속 실행
+1228:    알고리즘별 main 파일을 참조하지 않고 Estimator 클래스를 동적 로드하여 run_benchmark를 직접 실행합니다.
+1253:    from MDV.analysis import run_benchmark
+1332:    run_benchmark(
+1646:    # 실행 설정 최종 요약 출력
+1744:            print(f"\n=== [{task_name}] 정상 완료 (소요 시간: {elapsed:.2f}초) ===")
+1767:                f"\n[오류 발생] {task_name} 실행 실패 (종료 코드: {e.returncode}, 소요 시간: {elapsed:.2f}초)",
+1774:                "status": f"실패 (code={e.returncode})",
+1778:                sys.exit(e.returncode or 1)
+1798:        "            [사용자 중단(Ctrl+C) - 진행 내역 최종 요약]"
+1800:        else "                [선택 알고리즘 순차 실행 최종 요약]"
+1806:            f"모델: {str(rec['models']):<7} | 상태: {str(rec['status']):<15} | "

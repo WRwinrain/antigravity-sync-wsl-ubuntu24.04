@@ -1,0 +1,66 @@
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+========================================================================
+1. Python AST Syntax Check across all modified & project Python files
+========================================================================
+  [PASS] 20 Python files parsed cleanly.
+
+========================================================================
+2. MDV/depth_eval.py Unit Tests (box + point + metrics + Spearman + SiLog)
+========================================================================
+  [PASS] depth_eval metrics: AbsRel=6.67%, SiLog=2.19, Spearman=1.000
+
+========================================================================
+3. SWAnchorHandler + MDV/io.py + MDV/analysis.py Multi-Mode E2E Tests
+========================================================================
+[Device] Using device: cuda
+
+######################################################################
+[Run Config] DummyM_m1 | Model: m1 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+
+ -> [Scenario] CamA_D2.0_sg 진행 중...
+    [Error] 001. test - 추론 실패: 'DummyMetricEstimator' object has no attribute 'model'
+    └── [완료] 다중 조건 보고서 저장: 0개 조건 -> comparison_summary.csv / .txt
+
+######################################################################
+[Run Config] DummyC_c1_rel | Model: c1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+
+ -> [Scenario] CamA_D2.0_sg 진행 중...
+    [Error] 001. test - 추론 실패: 'DummyCanonicalEstimator' object has no attribute 'model'
+    └── [완료] 다중 조건 보고서 저장: 0개 조건 -> comparison_summary.csv / .txt
+
+######################################################################
+[Run Config] DummyR_r1_rel | Model: r1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, calib_sources=sw_anchor, eval_scope=both, save=[depth:False, dist:False, K:False, npy:False, calib:True])
+######################################################################
+
+ -> [Scenario] CamA_D2.0_sg 진행 중...
+    [Error] 001. test - 추론 실패: 'DummyRelInvEstimator' object has no attribute 'model'
+    └── [완료] 다중 조건 보고서 저장: 0개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [DummyM_m1[none]] 시나리오: CamA_D2.0_sg | kernel=autopx
+   - 측정 건수: 유효=0건, 스킵=0건 (이미지 스킵=1건) | 유효 측정 없음
+     * [이미지 스킵] 001. test: 추론 실패: 'DummyMetricEstimator' object has no attribute 'model'
+▶ [DummyC_c1_rel[no_valid_calib]] 시나리오: CamA_D2.0_sg [상대 깊이 추론 전용: canonical_depth]
+   - 처리 이미지: 0장 (이미지 스킵=1건) | 거리 평가 스킵
+     * [이미지 스킵] 001. test: 추론 실패: 'DummyCanonicalEstimator' object has no attribute 'model'
+▶ [DummyR_r1_rel[no_valid_calib]] 시나리오: CamA_D2.0_sg [상대 깊이 추론 전용: relative_inverse_depth]
+   - 처리 이미지: 0장 (이미지 스킵=1건) | 거리 평가 스킵
+     * [이미지 스킵] 001. test: 추론 실패: 'DummyRelInvEstimator' object has no attribute 'model'
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+Traceback (most recent call last):
+  File "/home/winrain/.gemini/antigravity/brain/63fa6502-9726-4c92-aba9-3ee054746782/scratch/verify_phase_b.py", line 239, in <module>
+    assert m_depth_csv.is_file(), "Missing depth_eval CSV for metric model"
+AssertionError: Missing depth_eval CSV for metric model

@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:532:    def unload_model(self) -> None:
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:552:            self.unload_model()
+/home/winrain/projects/MonoDistVision/MDV/estimators/base.py:561:        self.unload_model()
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:199:    def unload_model(self) -> None:
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:201:        super().unload_model()
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:209:            self.unload_model()
+/home/winrain/projects/MonoDistVision/MDV/estimators/depth_anything.py:441:            self.unload_model()
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1554:                        if hasattr(estimator, "unload_model"):
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1555:                            estimator.unload_model()
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:2033:                if hasattr(estimator, "unload_model"):
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:2034:                    estimator.unload_model()

@@ -1,0 +1,265 @@
+Command exited with code 0.
+
+Command output:
++
++    out_depth_type = getattr(output, "depth_type", DEPTH_TYPE_METRIC)
++    cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
++    img_h, img_w = rgb_arr.shape[:2]
++    # 거리 역투영용 K (Track B/D 등 est_K=True 모델은 추정 K 우선, 그 외 실측 K)
++    active_k = output.intrinsics if output.intrinsics is not None else k_matrix
++    # 물리 ToF 센서 투영용 K (실제 카메라에 캘리브레이션된 GT k_matrix를 최우선 사용)
++    sensor_proj_k = k_matrix if k_matrix is not None else active_k
++    t_seg0 = time.perf_counter()
++    target_segments = _extract_target_segments(img_meta)
++    seg_extract_time_s = time.perf_counter() - t_seg0
++
++    # (A) 순수 미보정 조건 ("none", metric 출력일 때만)
++    if "none" in cal_ids and out_depth_type == DEPTH_TYPE_METRIC:
++        for ext_mode in cfg_extract_modes:
++            cond_id = f"raw__none__{ext_mode}"
++            c_meta = {
++                "depth_mode": depth_mode,
++                "sensor_id": "raw",
++                "sensor_type": "none",
++                "calibrator_id": "none",
++                "depth_extract_mode": ext_mode,
++                "calib_scale_s": 1.0,
+--
++    # (B) 센서/SW 보정 조건 (이미지 내 유효 보정 소스 × 보정기 × 추출모드)
++    sensor_cal_ids = [c for c in cal_ids if c != "none"]
++    if not (sensor_cal_ids and output.depth is not None):
++        return
++
++    if active_k is None:
++        print(
++            f"    [Warn] 카메라 내부 파라미터(K)가 없어 보정 거리 평가를 건너뜁니다 ({img_id})."
++        )
++        return
++
++    from .calibrators import get_calibrator
++    from .sensors import get_sensor_handler
++
++    t_bundles0 = time.perf_counter()
++    include_sw = cfg_calib_sources in ("all", "sw_anchor")
++    all_bundles = extract_all_sensors_from_meta(
++        img_meta,
++        sc_meta,
++        include_sw_anchor=include_sw,
++        sw_point_kernel_size=eff_kernel,
+--
++            continue
++
++        if not _is_sensor_compatible_with_depth_type(handler, s_type, out_depth_type):
++            continue
++
++        if s_type != "sw_anchor" and sensor_proj_k is None:
++            print(
++                f"    [Warn] 센서 '{s_id}' 투영용 K 행렬이 없어 건너뜁니다 ({img_id})."
++            )
++            continue
++
++        try:
++            proj = handler.project_to_image(
++                k_matrix=sensor_proj_k,
++                intrinsics=s_bundle["intrinsics"],
++                extrinsics=s_bundle["extrinsics"],
++                measurement=s_bundle["sensor_data"],
++                image_size=(img_w, img_h),
++            )
++            obs = handler.extract_calibration_observations(
++                projection=proj,
++                measurement=s_bundle["sensor_data"],
++                image_size=(img_w, img_h),
++                sensor_id=s_id,
++            )
++        except Exception as exc:
++            print(f"    [Warn] 보정 소스 '{s_id}' 투영/관측 추출 실패 ({img_id}): {exc}")
++            continue
++        sensor_proj_time_s = time.perf_counter() - t_proj0
+--
++
++                align_metrics = handler.evaluate_alignment(
++                    proj,
++                    s_bundle["sensor_data"],
++                    (img_w, img_h),
++                    sensor_proj_k,
++                    s_bundle["extrinsics"],
++                )
++                cached_ov_bgr = handler.render_overlay(
++                    cv2.cvtColor(rgb_arr, cv2.COLOR_RGB2BGR),
++                    proj,
++                    s_bundle["sensor_data"],
++                    align_metrics,
++                )
++            except Exception:
++                cached_ov_bgr = None
++
++        overlay_filename = (
++            "sw_anchor_overlay.png" if s_type == "sw_anchor" else "tof_overlay.png"
++        )
++
+--
++                seg_extract_time_s + sensor_extract_time_s + sensor_proj_time_s + cal_fit_time_s
++            )
++
++            cal_output = AlgorithmOutput(
++                depth=calib_res.depth_m,
++                intrinsics=active_k,
++                points=None,
++                depth_type=DEPTH_TYPE_METRIC,
++                inference_time_s=getattr(output, "inference_time_s", None),
++                model_vram_mb=getattr(output, "model_vram_mb", None),
++                peak_vram_allocated_mb=getattr(output, "peak_vram_allocated_mb", None),
++                peak_vram_reserved_mb=getattr(output, "peak_vram_reserved_mb", None),
++            )
++
++            calib_fit_saved_path: Optional[str] = None
++            for ext_mode in cfg_extract_modes:
++                cond_id = f"{s_id}__{cal_id}__{ext_mode}"
++                c_meta = {
++                    "depth_mode": depth_mode,
++                    "sensor_id": s_id,
++                    "sensor_type": s_type,
+--
++                c_res, c_sk, c_fb = evaluate_single_image(
++                    rgb_arr=rgb_arr,
++                    output=cal_output,
++                    img_meta=img_meta,
++                    img_id=img_id,
++                    k_matrix=active_k,
++                    est_K=False,
++                    est_pts=False,
++                    img_output_dir=cond_img_dir,
++                    kernel_size=eff_kernel,
++                    sc_name=sc_name,
++                    vis_mode=cfg_vis_mode,
++                    save_depth_vis=False,
++                    save_dist_vis=cfg_save_dist_vis,
++                    save_est_k=False,
++                    save_depth_npy=False,
++                    depth_extract_mode=ext_mode,
++                    fg_percentile=cfg_fg_percentile,
++                    condition_meta=c_meta,
++                    load_time_s=load_time_s,
++                    calib_time_s=cond_calib_time_s,
+--
+                             )
+-
+-                            out_depth_type = getattr(output, "depth_type", DEPTH_TYPE_METRIC)
+-                            cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
+-                            img_h, img_w = rgb_arr.shape[:2]
+-                            active_k = output.intrinsics if output.intrinsics is not None else k_matrix
+-
+-                            # 측정 타깃 선분 목록 (국소 가중 보정기용)
+-                            target_segments: List[Tuple[Tuple[float, float], Tuple[float, float]]] = []
+-                            for m in img_meta.get("measurements", []):
+-                                if m.get("point1") is not None and m.get("point2") is not None:
+-                                    target_segments.append((
+-                                        (float(m["point1"][0]), float(m["point1"][1])),
+-                                        (float(m["point2"][0]), float(m["point2"][1])),
+-                                    ))
+-
+-                            # (A) 순수 미보정 조건 ("none", metric 출력일 때만)
+-                            if "none" in cal_ids and out_depth_type == DEPTH_TYPE_METRIC:
+-                                for ext_mode in cfg_extract_modes:
+-                                    cond_id = f"raw__none__{ext_mode}"
+-                                    c_meta = {
+--
+-                                    cond_skipped[cond_id].extend(c_sk)
+-                                    cond_fallbacks[cond_id] += c_fb
+-
+-                            # (B) 센서 보정 조건 (이미지 내 1..N개 센서 × 보정기 × 추출모드)
+-                            sensor_cal_ids = [c for c in cal_ids if c != "none"]
+-                            if sensor_cal_ids and output.depth is not None and active_k is not None:
+-                                from .calibrators import get_calibrator
+-                                from .sensors import get_sensor_handler
+-
+-                                sensor_bundles = extract_all_sensors_from_meta(img_meta, sc_meta)
+-                                for s_bundle in sensor_bundles:
+-                                    s_id = s_bundle["sensor_id"]
+-                                    s_type = s_bundle["sensor_type"]
+-                                    try:
+-                                        handler = get_sensor_handler(s_type)
+-                                        proj = handler.project_to_image(
+-                                            k_matrix=active_k,
+-                                            intrinsics=s_bundle["intrinsics"],
+-                                            extrinsics=s_bundle["extrinsics"],
+-                                            measurement=s_bundle["sensor_data"],
+-                                            image_size=(img_w, img_h),
+-                                        )
+-                                        obs = handler.extract_calibration_observations(
+-                                            projection=proj,
+-                                            measurement=s_bundle["sensor_data"],
+-                                            image_size=(img_w, img_h),
+-                                            sensor_id=s_id,
+-                                        )
+-                                    except Exception as exc:
+-                                        print(f"    [Warn] 센서 '{s_id}' 투영/관측 추출 실패 ({img_id}): {exc}")
+-                                        continue
+-
+--
+-                                            print(f"    [Warn] 보정 실패 ({s_id}/{cal_id}, {img_id}): {exc}")
+-                                            continue
+-
+-                                        cal_output = AlgorithmOutput(
+-                                            depth=calib_res.depth_m,
+-                                            intrinsics=active_k,
+-                                            points=None,
+-                                            depth_type=DEPTH_TYPE_METRIC,
+-                                            inference_time_s=getattr(output, "inference_time_s", None),
+-                                            model_vram_mb=getattr(output, "model_vram_mb", None),
+-                                            peak_vram_allocated_mb=getattr(output, "peak_vram_allocated_mb", None),
+-                                            peak_vram_reserved_mb=getattr(output, "peak_vram_reserved_mb", None),
+-                                        )
+-
+-                                        for ext_mode in cfg_extract_modes:
+-                                            cond_id = f"{s_id}__{cal_id}__{ext_mode}"
+-                                            c_meta = {
+-                                                "depth_mode": depth_mode,
+-                                                "sensor_id": s_id,
+-                                                "sensor_type": s_type,
+-                                                "calibrator_id": cal_id,
+--
+-                                            c_res, c_sk, c_fb = evaluate_single_image(
+-                                                rgb_arr=rgb_arr,
+-                                                output=cal_output,
+-                                                img_meta=img_meta,
+-                                                img_id=img_id,
+-                                                k_matrix=active_k,
+-                                                est_K=False,
+-                                                est_pts=False,
+-                                                img_output_dir=cond_img_dir,
+-                                                kernel_size=eff_kernel,
+-                                                sc_name=sc_name,
+-                                                vis_mode=cfg_vis_mode,
+-                                                save_depth_vis=False,
+-                                                save_dist_vis=cfg_save_dist_vis,
+-                                                save_est_k=False,
+-                                                save_depth_npy=False,
+-                                                depth_extract_mode=ext_mode,
+-                                                fg_percentile=cfg_fg_percentile,
+-                                                condition_meta=c_meta,
+-                                            )
+-                                            cond_histories[cond_id].extend(c_res)
+--
+-
+-                                                    align_metrics = handler.evaluate_alignment(
+-                                                        proj,
+-                                                        s_bundle["sensor_data"],
+-                                                        (img_w, img_h),
+-                                                        active_k,
+-                                                        s_bundle["extrinsics"],
+-                                                    )
+-                                                    ov_bgr = handler.render_overlay(
+-                                                        cv2.cvtColor(rgb_arr, cv2.COLOR_RGB2BGR),
+-                                                        proj,
+-                                                        s_bundle["sensor_data"],
+-                                                        align_metrics,
+-                                                    )
+-                                                    cv2.imwrite(
+-                                                        os.path.join(cond_img_dir, "tof_overlay.png"),
+-                                                        ov_bgr,
+-                                                    )
+-                                                except Exception:
+-                                                    pass
+                     finally:

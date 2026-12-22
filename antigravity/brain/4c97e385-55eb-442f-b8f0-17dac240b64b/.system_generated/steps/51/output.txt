@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+m0: 낮은상자, gt=0.22m, p1=[1026, 1286], p2=[1306, 1281], dpix=280.04, fx=3546.4, fy=3564.35
+If Z=2.374m & GT fx=3546.4: expected dist = 0.1875 m
+Implied fx used by UniDepthV2 vitl14 (est_K=False, est_pts=False): 2178.53 (ratio to GT fx = 1.628)
+Implied fx used by UniDepthV2 vitl14_pts (est_K=False, est_pts=True): 3627.13 (ratio to GT fx = 0.978)

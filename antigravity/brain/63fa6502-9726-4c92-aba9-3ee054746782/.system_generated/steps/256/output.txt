@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+236:    const gtM = parseFloat(m.ground_truth_m) || (parseFloat(m.ground_truth_cm) ? parseFloat(m.ground_truth_cm) / 100.0 : 0);
+249:    return zEstM >= 1.0 ? `Z≈${zEstM.toFixed(2)}m` : `Z≈${(zEstM * 100).toFixed(1)}cm`;
+366:                    <input type="number" step="0.001" id="gt_m_${idx}" value="${m.ground_truth_m ?? ''}" 
+372:                    <label class="text-[10px] text-gray-400 block">${t('dist_cm')}</label>
+373:                    <input type="number" step="0.1" id="gt_cm_${idx}" value="${m.ground_truth_cm ?? ''}" 
+374:                           oninput="updateMeasurementDist(${idx}, 'cm', this.value)"
+498:        ground_truth_m: null,
+499:        ground_truth_cm: null,
+526:        m.ground_truth_m = null;
+527:        m.ground_truth_cm = null;
+529:        m.ground_truth_m = num;
+530:        m.ground_truth_cm = parseFloat((num * 100).toFixed(2));
+531:        const cmInput = document.getElementById(`gt_cm_${idx}`);
+532:        if (cmInput && document.activeElement !== cmInput) {
+533:            cmInput.value = m.ground_truth_cm;
+536:        m.ground_truth_cm = num;
+537:        m.ground_truth_m = parseFloat((num / 100).toFixed(4));
+540:            mInput.value = m.ground_truth_m;

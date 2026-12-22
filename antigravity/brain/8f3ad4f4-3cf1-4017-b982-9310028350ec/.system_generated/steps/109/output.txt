@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+[PASS] multi-condition raw: {'load_time_ms': 10.0, 'inference_time_ms': 40.0, 'calib_time_ms': 0.0, 'dist_calc_time_ms': 0.77, 'total_time_ms': 50.77}
+[PASS] multi-condition sw_scale: {'load_time_ms': 10.0, 'inference_time_ms': 40.0, 'calib_time_ms': 0.52, 'dist_calc_time_ms': 0.42, 'total_time_ms': 50.94}

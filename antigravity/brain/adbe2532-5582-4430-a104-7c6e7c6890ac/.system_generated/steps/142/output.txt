@@ -1,0 +1,13 @@
+The search for ""Scheduling Real-Time Communication in IEEE 802.1Qbv Time Sensitive Networks" Craciunas RTNS 2016 pages DOI" returned the following summary:
+Here are the publication details, page range, and DOI for the paper **"Scheduling Real-Time Communication in IEEE 802.1Qbv Time Sensitive Networks"**:
+
+* **Authors:** Silviu S. Craciunas, Ramon Serna Oliver, Martin Chmelík, and Wilfried Steiner[1]
+* **Conference:** Proceedings of the 24th International Conference on Real-Time Networks and Systems (RTNS '16)[2]
+* **Pages:** 183–192[2]
+* **DOI:** [10.1145/2997465.2997470](https://doi.org/10.1145/2997465.2997470)[1]
+
+Sources:
+[1] [semopenalex.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWof_OjOOM1F15X-u63ana5zf4WJOJiUbI12ilOvPo_ph2Uyo0fHIS13gDm5wKSXdpZvyrHRUsrHBZX-BNNhfiOZad6PBBXe1Bxnn7TpLQfke-YFh7DJPJG49V9vaU2adpHGvc5RUolzyAljP6fVzEUf_Gkb3B09J19ksa50sVTu7SNPileOinuleRUu8qXcvLf5EhM33KYlKg)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESMXQzpUE4PbtYLPMRidJ9X8E7ZF1GABRElNje_eaxmLW1FbdNH7m9oKWya_8SszfbjtOV2MzK6jo_6c9F1kgE01KRrnjkGudt1ru1xZcR216EEDFniN3rDu-6)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

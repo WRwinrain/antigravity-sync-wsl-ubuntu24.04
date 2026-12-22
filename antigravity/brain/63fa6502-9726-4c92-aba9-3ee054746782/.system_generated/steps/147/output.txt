@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+01_1DToF_sample     : imgs= 4, with_meas= 4 (total=  4), 1D= 4, 8x8= 0
+02_8x8ToF_sample    : imgs= 4, with_meas= 4 (total=  4), 1D= 0, 8x8= 4
+T2_D0.3_CA_S2       : imgs= 3, with_meas= 1 (total=  4), 1D= 3, 8x8= 3
+T2_D0.5_CA_S2       : imgs= 3, with_meas= 0 (total=  0), 1D= 3, 8x8= 3
+T2_D0.7_CA_S2       : imgs=12, with_meas= 0 (total=  0), 1D=12, 8x8=12
+T2_D1.0_CA_S2       : imgs=10, with_meas= 0 (total=  0), 1D=10, 8x8=10
+T2_D1.5_CA_S2       : imgs=12, with_meas= 0 (total=  0), 1D=12, 8x8=12
+T2_D2.0_CA_S2       : imgs=12, with_meas= 0 (total=  0), 1D=12, 8x8=12
+T2_D2.5_CA_S2       : imgs=12, with_meas= 0 (total=  0), 1D=12, 8x8=12
+T2_D3.0_CA_S2       : imgs=12, with_meas=12 (total= 82), 1D=12, 8x8=12

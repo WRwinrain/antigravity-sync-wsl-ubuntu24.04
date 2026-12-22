@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in /home/winrain/projects/MonoDistVision/depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py (+10/-13 lines).

@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+_resolve_eval_k all 4 assertions PASSED!

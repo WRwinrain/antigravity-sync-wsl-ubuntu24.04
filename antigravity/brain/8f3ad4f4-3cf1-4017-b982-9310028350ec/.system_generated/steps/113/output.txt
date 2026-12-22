@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+1922:    def write_dataframe_block(
+2040:    h1a, r1a_end, _, c1a_end = write_dataframe_block(
+2048:    h1b, r1b_end, _, _ = write_dataframe_block(
+2056:    write_dataframe_block(
+2090:    h2a, r2a_end, _, c2a_end = write_dataframe_block(
+2098:    h2b, r2b_end, _, _ = write_dataframe_block(
+2106:    write_dataframe_block(
+2140:    h3a, r3a_end, _, c3a_end = write_dataframe_block(
+2148:    write_dataframe_block(
+2202:    h4a, r4a_end, _, c4a_end = write_dataframe_block(
+2210:    write_dataframe_block(
+2252:        h5, r5_end, c5_start, c5_end = write_dataframe_block(
+2314:    h6a, r6a_end, _, c6a_end = write_dataframe_block(
+2322:    h6b, r6b_end, _, c6b_end = write_dataframe_block(
+2330:    h6c, r6c_end, _, _ = write_dataframe_block(
+2338:    write_dataframe_block(
+2387:    h7a, r7a_end, _, c7a_end = write_dataframe_block(
+2395:    write_dataframe_block(
+2428:    h8a, r8a_end, _, c8a_end = write_dataframe_block(
+2437:    write_dataframe_block(
+2532:    h9a, r9a_end, _, c9a_end = write_dataframe_block(
+2541:    write_dataframe_block(
+2605:        write_df_to_sheet(
+2621:        write_df_to_sheet(

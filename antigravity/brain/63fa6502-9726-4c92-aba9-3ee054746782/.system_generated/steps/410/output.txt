@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+depth_gt.js functions: 23 ['ensureDepthGtList', 'setDepthDefaultShape', 'updateDepthShapeToggleUI', 'addDepthGtRow', 'removeDepthGtRow', 'setActiveDepthPickIdx', 'changeDepthGtShape', 'updateDepthGtField', 'toggleDepthGtFlag', 'updateDepthGtValue', 'updateDepthGtBoxCoord', 'updateDepthGtPointCoord', 'updateDepthBoxSizeBadge', 'renderDepthGtTable', '_clampDepthCoord', 'handleDepthGtMouseDown', 'handleDepthGtMouseMove', 'handleDepthGtMouseUp', 'handleDepthGtClick', 'nudgeSelectedDepthGt', '_formatDepthOverlayLabel', 'renderDepthGtCanvasOverlay', 'renderDepthGtLoupeOverlay']
+FRONTEND_STATIC_CHECK_OK

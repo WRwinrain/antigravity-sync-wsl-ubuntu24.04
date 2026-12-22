@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+ MDV/__init__.py                           |   41 +
+ MDV/analysis.py                           | 1204 +++++++++++++++++++++--------
+ MDV/calibrators/__init__.py               |    3 +-
+ MDV/calibrators/inverse.py                |  175 ++++-
+ MDV/calibrators/linear.py                 |   62 +-
+ MDV/calibrators/registry.py               |    3 +-
+ MDV/estimators/marigold.py                |   38 +-
+ MDV/estimators/metadepth.py               |    4 +-
+ MDV/estimators/metric3d.py                |  181 ++++-
+ MDV/estimators/nddepth.py                 |   38 +-
+ MDV/io.py                                 |  172 ++++-
+ MDV/sensors/__init__.py                   |    2 +
+ MDV/sensors/registry.py                   |    2 +
+ MDV/sensors/tof_zone.py                   |   27 +-
+ README.md                                 |   56 +-
+ dataset_manager/README.md                 |    8 +-
+ dataset_manager/routers/images.py         |    5 +-
+ dataset_manager/routers/scenarios.py      |   26 +
+ dataset_manager/services/image_service.py |  176 +++++
+ dataset_manager/static/index.html         |   60 +-
+ dataset_manager/static/js/canvas.js       |  159 ++--
+ dataset_manager/static/js/explorer.js     |    4 +
+ dataset_manager/static/js/i18n.js         |   38 +-
+ dataset_manager/static/js/main.js         |   14 +-
+ dataset_manager/static/js/measurements.js |    4 +
+ dataset_manager/static/js/state.js        |   64 +-
+ execute_all.py                            |  471 +++++++++--
+ export_chart_datasets.py                  |  714 ++++++++++++++---
+ module_guide_algorithm.md                 |   38 +-
+ module_guide_sensor.md                    |   31 +-
+ scripts/1.run_unidepth.py                 |   17 +-
+ scripts/2.run_metric3d.py                 |   21 +-
+ scripts/3.run_zoedepth.py                 |   17 +-
+ scripts/4.run_depth_anything.py           |   19 +-
+ scripts/5.run_nddepth.py                  |   17 +-
+ scripts/6.run_patchrefinerv2.py           |   17 +-
+ scripts/7.run_metadepth.py                |   19 +-
+ scripts/8.run_marigold.py                 |    7 +
+ version.md                                |   46 +-
+ 39 files changed, 3232 insertions(+), 768 deletions(-)

@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+DepthAnythingV3_da3-small_rel_K              | fx_est=1625.3 | s=2.779 | est(K_est)=0.470m (113.55%) | est(K_gt)=0.215m ( 2.13%)
+DepthAnythingV3_da3-base_rel_K               | fx_est=1484.1 | s=3.246 | est(K_est)=0.554m (151.71%) | est(K_gt)=0.232m ( 5.34%)
+DepthAnythingV3_da3-large_rel_K              | fx_est=1036.0 | s=3.777 | est(K_est)=0.787m (257.87%) | est(K_gt)=0.230m ( 4.54%)
+DepthAnythingV3_da3-giant_rel_K              | fx_est=1487.6 | s=3.421 | est(K_est)=0.550m (150.20%) | est(K_gt)=0.231m ( 4.95%)
+DepthAnythingV3_da3nested-giant-large_K      | fx_est=1487.6 | s=2.758 | est(K_est)=0.550m (150.20%) | est(K_gt)=0.231m ( 4.95%)
+MetaDepth_hyden_mogev2_metric_point_K_pts    | fx_est=1662.6 | s=2.382 | est(K_est)=0.487m (121.49%) | est(K_gt)=0.228m ( 3.84%)
+UniDepthV2_unidepth-v2-vitl14_K              | fx_est=2178.1 | s=1.421 | est(K_est)=0.369m ( 67.83%) | est(K_gt)=0.227m ( 3.08%)

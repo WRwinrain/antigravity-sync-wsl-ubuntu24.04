@@ -1,0 +1,37 @@
+The search for ""Scheduling Real-Time Communication in IEEE 802.1Qbv Time Sensitive Networks" Craciunas RTNS 2016 Brest France October" returned the following summary:
+**"Scheduling Real-Time Communication in IEEE 802.1Qbv Time-Sensitive Networks"** is a foundational research paper in the field of deterministic Ethernet and Time-Sensitive Networking (TSN). 
+
+### Bibliographic Details
+* **Authors:** Silviu S. Craciunas, Ramón Serna Oliver, Martin Chmelík, and Wilfried Steiner (TTTech Computertechnik AG)[1]
+* **Conference:** 24th International Conference on Real-Time Networks and Systems (RTNS 2016)[1]
+* **Location:** Brest, France[1]
+* **Date:** October 19–21, 2016[2]
+* **Publisher:** ACM[1]
+* **DOI:** [10.1145/2997465.2997470](https://doi.org/10.1145/2997465.2997470)[2]
+
+---
+
+### Abstract & Core Contributions
+
+1. **Focus on IEEE 802.1Qbv (Time-Aware Shapers):** 
+   The paper targets the IEEE 802.1Qbv standard (now integrated into IEEE Std 802.1Q)[3][4], which introduces enhancements for scheduled traffic via *Time-Aware Shapers (TAS)*[1]. TAS uses gate-control lists to open and close transmission queues cyclically, enabling strict timing guarantees for critical traffic in multi-hop switched Ethernet networks[1].
+
+2. **Offline Schedule Synthesis:** 
+   The authors address the complex problem of computing fully deterministic, offline schedules (routing and scheduling) for critical real-time communication flows[1]. They formulate constraints to guarantee:
+   * Deterministic end-to-end latency[1]
+   * Low and bounded jitter[1]
+   * Meeting strict deadlines for safety-critical automotive and industrial applications[1]
+
+3. **Parameter Analysis and Optimization:** 
+   The paper identifies and analyzes key functional parameters affecting deterministic behavior under 802.1Qbv[1]. It proposes a generalized configuration framework, explores optimization directions, and evaluates trade-offs concerning computation time using synthetic network workloads[1].
+
+### Significance
+This paper is widely cited (surpassing 400+ citations)[2] as a primary reference for algorithm designers and researchers working on configuration models, Integer Linear Programming (ILP), or constraint-solving approaches for TSN scheduling.
+
+Sources:
+[1] [uni-salzburg.at](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpyQJ5y8-6yRbP3VekNQuI0awdvwGUr-oknW4BS4_tyN_wKL_jSYoTlO2CnC9LuBqgd8jcBS-gxp9MEbSpCGbgraM_FfXpaM5Q97mixDN2i_QOUo8MWAcNP9fjDAlBM9eEA_gmWcfwAWOVxClXEChswX3QTlTn1HQQAIWI2YzBhJs=)
+[2] [semopenalex.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0DEZtUyQbjfckEhXlJo4J5X3D2oX2yYIiu3S5AWuugcKkMYYRvVd7onT-6X5Zjxfa-U7jHi5uUauFdxsi_SZw_sBk932AskROa8fMdUDv4PSPF7ANLOBBh1IdbPg4qtFKo97oSJQLqzFBujNgXBYoLAS_yRDMSD9CZkxVq1S9dQxOnd5cagTnkl8j7Pl9aoEM1mXGtf9jBeg7)
+[3] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXKPo5avT2uIv5qme2olJ_7Ogj8TqU-bGHAbe18zxYU83MZ75jL_iO_sE7NIP6Rhqlsak6ezegF3Q56F03LfNIRn4vjF44wYevlzktx2sZWQ==)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqfGs55G4vuyyYx87nKbTPHBkUsbqR6ybbBBEz6O_PHYoD-NLvqg4wGbdM_b3shDl12gQOJmh6qkjYzWliyvvD7e2e0SfkJbFsV9dTe4czDrGevcttPVBTRUZUgk1Wr5kICmKxHfc-58x2If1C098Unhqoj-wcxgwd4eXlReEulEAuUSDCsc2aVJ84Nq1xgJ1NCqiFKAtAlpUGlndqj5MVsvtdMdRMGMx9dP0z)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

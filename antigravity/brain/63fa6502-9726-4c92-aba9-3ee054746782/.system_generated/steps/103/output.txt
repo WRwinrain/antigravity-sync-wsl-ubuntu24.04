@@ -1,0 +1,62 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:121:    def forward(self, x: torch.Tensor):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:159:    def forward(self, x):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:173:    def forward(self, x: Tensor) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:231:    def forward(self, x: Tensor) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:285:    def forward(self, x: Tensor) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:329:    def forward(self, x: Tensor) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:432:    def forward(self, x: Tensor, attn_bias=None) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:459:    def forward(self, x: Tensor, attn_bias=None) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:554:    def forward(self, x: Tensor, attn_bias=None) -> Tensor:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:684:    def forward_nested(self, x_list: List[Tensor]) -> List[Tensor]:
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:724:    def forward(self, x_or_x_list, attn_bias=None):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:746:    def forward(self, x, others=None):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:957:    def forward_features_list(self, x_list, masks_list):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:977:    def forward_features(self, x, masks=None):
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:1090:    def forward(self, *args, is_training=False, **kwargs):
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:29:    def forward(self, x):
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:99:    def forward_features(self, x):
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:107:    def forward(self, x):
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:129:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:81:    def forward(self, x: torch.Tensor):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:134:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:191:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:324:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:337:    def forward(self, h, cz, cr, cq, *x_list):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:384:    def forward(self, net, inp, corr=None, flow=None, iter08=True, iter16=True, iter32=True, update=True):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:416:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:469:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:532:    def forward(self, encoder_features):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:565:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:593:    def forward(self, x1, x2=None):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:619:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:672:    def forward(self, x):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:692:    def forward(self, ref_feature):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:727:    def forward(self, ref_feature):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:888:    def forward(self, vit_features, **kwargs):
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:169:        self.min_val = cfg.data_basic.depth_normalize[0]
+depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py:170:        self.max_val = cfg.data_basic.depth_normalize[1]
+grep: depth_algo/metric3d/mono/model/decode_heads/__pycache__/HourGlassDecoder.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/metric3d/mono/model/decode_heads/__pycache__/RAFTDepthNormalDPTDecoder5.cpython-310.pyc: 바이너리 파일 일치함
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:237:def norm_normalize(norm_out):
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:745:        self.min_val = cfg.data_basic.depth_normalize[0]
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:746:        self.max_val = cfg.data_basic.depth_normalize[1]
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:847:        return norm_normalize(torch.cat([normal_out, confidence], dim=1))
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:848:        #return norm_normalize(torch.cat([normal_out, confidence], dim=1).float())
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:945:            low_resolution_init = [self.clamp(depth_init[:,:1] * self.regress_scale + self.max_val), depth_init[:,1:2], norm_normalize(depth_init[:,2:].clone())]
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:949:            normal_outs = [norm_normalize(init_depth[:,2:].clone())]
+depth_algo/metric3d/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py:984:            normal_outs.append(norm_normalize(flow_up[:,2:].clone()))
+grep: depth_algo/metric3d/mono/model/backbones/__pycache__/ConvNeXt.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/metric3d/mono/model/backbones/__pycache__/ViT_DINO_reg.cpython-310.pyc: 바이너리 파일 일치함
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:50:        num_classes (int): Number of classes for classification head. Default: 1000
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:57:    def __init__(self, in_chans=3, num_classes=1000, 
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:119:    def __init__(self, normalized_shape, eps=1e-6, data_format="channels_last"):
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:121:        self.weight = nn.Parameter(torch.ones(normalized_shape))
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:122:        self.bias = nn.Parameter(torch.zeros(normalized_shape))
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:127:        self.normalized_shape = (normalized_shape, )
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:131:            return F.layer_norm(x, self.normalized_shape, self.weight, self.bias, self.eps)
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:133:            u = x.mean(1, keepdim=True)
+depth_algo/metric3d/mono/model/backbones/ConvNeXt.py:134:            s = (x - u).pow(2).mean(1, keepdim=True)
+depth_algo/metric3d/mono/model/backbones/ViT_DINO_reg.py:33:    nn.init.normal_(scale, mean=1, std=.02)

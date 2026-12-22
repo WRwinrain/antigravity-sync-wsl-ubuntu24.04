@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+=== Sample comparison_summary.csv header & rows (Metric3D vit_large) ===
+Header: ['condition_id', 'sensor_id', 'sensor_type', 'calibrator_id', 'depth_extract_mode', 'count', 'mean_error_m', 'mean_error_cm', 'mean_error_rate_pct', 'max_error_rate_pct', 'pass_lt5_count', 'pass_lt5_pct']
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+KeyError: 'condition'

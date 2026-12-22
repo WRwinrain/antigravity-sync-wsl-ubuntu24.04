@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+Eq (1): τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase,m + Dintra,m + 1.5·Om
+Eq (3): Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5FedgeTcycle
+Eq (4): ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)
+Eq (5): τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·BedgetFedge + kωkFedge·ρm   (um > 0)
+Eq (16): yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = argmaxc∈𝒜safest+1,m Qestxt+1,m, c; θ
+ M TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+ M TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+ M paper_figures/fig_results.py
+ M paper_figures/out_v5/fig2_default_multimetric.pdf
+ M paper_figures/out_v5/fig2_default_multimetric.png
+ M paper_figures/out_v5/fig3_cross_scenario_performance.pdf
+ M paper_figures/out_v5/fig3_cross_scenario_performance.png
+ M paper_figures/out_v5/fig5_ablation_and_sensitivity.pdf
+ M paper_figures/out_v5/fig5_ablation_and_sensitivity.png
+ M paper_figures/out_v5/fig6_s4_minlp_oracle.pdf
+ M paper_figures/out_v5/fig6_s4_minlp_oracle.png
+ M paper_figures/out_v5/fig7_s6_robustness.pdf
+ M paper_figures/out_v5/fig7_s6_robustness.png
+ M paper_scripts/build_manuscript_en_v5.py
+ M paper_scripts/build_manuscript_kr_v5.py
+ M paper_scripts/docx_math_fmt.py
+ M paper_scripts/omml_eq.py
+ M paper_scripts/references_registry.py
+ M paper_scripts/v5_metrics_helper.py

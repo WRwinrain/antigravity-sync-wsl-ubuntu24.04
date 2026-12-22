@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+All MDV, scripts, execute_all, export_chart_datasets syntax OK!
+grep: depth_algo/zoedepth/utils/__pycache__/config.cpython-39.pyc: 바이너리 파일 일치함
+grep: depth_algo/zoedepth/models/__pycache__/depth_model.cpython-39.pyc: 바이너리 파일 일치함
+depth_algo/zoedepth/utils/config.py:375:    check_choices("Model", model_name, ["zoedepth", "zoedepth_nk"])
+grep: depth_algo/zoedepth/models/depth_model.py:131:    def infer_pil(self, pil_img, pad_input: bool=True, with_flip_aug: bool=True, output_type: str="numpy", **kwargs) -> Union[np.ndarray, PIL.Image.Image, torch.Tensor]:
+depth_algo/zoedepth/models/zoedepth_nk/__pycache__/__init__.cpython-39.pyc: 바이너리 파일 일치함
+grep: depth_algo/zoedepth/models/zoedepth_nk/__pycache__/zoedepth_nk_v1.cpython-39.pyc: 바이너리 파일 일치함
+depth_algo/zoedepth/models/zoedepth_nk/__init__.py:25:from .zoedepth_nk_v1 import ZoeDepthNK
+depth_algo/zoedepth/models/zoedepth_nk/config_zoedepth_nk.json:36:        "trainer": "zoedepth_nk",

@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+grep: depth_algo/depth_anything_3/__pycache__/api.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/utils/__pycache__/gsply_helpers.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/utils/__pycache__/geometry.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/utils/__pycache__/pose_align.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/utils/__pycache__/camera_trj_helpers.cpython-310.pyc: 바이너리 파일 일치함
+depth_algo/depth_anything_3/utils/camera_trj_helpers.py:197:    # Left-matrix-multiply both sides by the inverse of lhs to find p.
+depth_algo/depth_anything_3/utils/camera_trj_helpers.py:280:    inverted = pivot_coordinate_frame.inverse() @ extrinsics[..., :3, :3]
+depth_algo/depth_anything_3/utils/pose_align.py:20:from depth_anything_3.utils.geometry import affine_inverse, affine_inverse_np
+depth_algo/depth_anything_3/utils/pose_align.py:38:    pose_est = affine_inverse(ext)
+depth_algo/depth_anything_3/utils/pose_align.py:47:    return affine_inverse(pose_new_align)[:, :3]
+depth_algo/depth_anything_3/utils/pose_align.py:65:# Dependencies: affine_inverse_np, PosePath3D (maintain consistency with your existing project)
+depth_algo/depth_anything_3/utils/pose_align.py:79:    pose_ref = affine_inverse_np(ext_ref)
+depth_algo/depth_anything_3/utils/pose_align.py:80:    pose_est = affine_inverse_np(ext_est)
+depth_algo/depth_anything_3/utils/pose_align.py:192:        ext_est_aligned = affine_inverse_np(pose_est_aligned)
+depth_algo/depth_anything_3/utils/pose_align.py:213:#     # Convert to camera poses (inverse extrinsics)
+depth_algo/depth_anything_3/utils/pose_align.py:214:#     pose_ref = affine_inverse_np(ext_ref)
+depth_algo/depth_anything_3/utils/pose_align.py:215:#     pose_est = affine_inverse_np(ext_est)
+depth_algo/depth_anything_3/utils/pose_align.py:222:#         return r, t, s, affine_inverse_np(np.stack(path_est.poses_se3))
+depth_algo/depth_anything_3/utils/pose_align.py:246:    pose_est = affine_inverse_np(ext_est)  # (...,4,4)
+depth_algo/depth_anything_3/utils/pose_align.py:261:    return affine_inverse_np(pose_a)
+depth_algo/depth_anything_3/utils/pose_align.py:264:def transform_points_sim3(points, rot, trans, scale, inverse=False):
+depth_algo/depth_anything_3/utils/pose_align.py:271:    inverse: Whether to do inverse transform (ref->est)
+depth_algo/depth_anything_3/utils/pose_align.py:274:    if not inverse:
+depth_algo/depth_anything_3/utils/pose_align.py:327:    ext_ref = affine_inverse_np(pose_ref)
+depth_algo/depth_anything_3/utils/pose_align.py:328:    ext_est = affine_inverse_np(pose_est)
+depth_algo/depth_anything_3/utils/pose_align.py:337:    # 6. Use GT Sim(3) inverse transform to est frame
+depth_algo/depth_anything_3/utils/pose_align.py:338:    points_est = transform_points_sim3(points_ref, rot_gt, trans_gt, scale_gt, inverse=True)
+depth_algo/depth_anything_3/utils/pose_align.py:340:    points_ref_recovered = transform_points_sim3(points_est, r_est, t_est, s_est, inverse=False)
+depth_algo/depth_anything_3/utils/geometry.py:55:def affine_inverse(A: torch.Tensor):
+depth_algo/depth_anything_3/utils/geometry.py:74:def affine_inverse_np(A: np.ndarray):
+depth_algo/depth_anything_3/utils/geometry.py:278:    # Apply the inverse intrinsics to the coordinates.
+depth_algo/depth_anything_3/utils/geometry.py:281:        intrinsics.float().inverse().to(intrinsics),
+depth_algo/depth_anything_3/utils/geometry.py:317:    intrinsics_inv = intrinsics.float().inverse().to(intrinsics)
+depth_algo/depth_anything_3/utils/geometry.py:355:def inverse_intrinsic_matrix(ixts):
+depth_algo/depth_anything_3/utils/geometry.py:357:    return torch.inverse(ixts)
+depth_algo/depth_anything_3/utils/geometry.py:373:    #     "b v i j , h w j -> b v h w i", intrinsics.inverse(), pixel_space_points
+depth_algo/depth_anything_3/utils/geometry.py:376:        "b v i j , h w j -> b v h w i", inverse_intrinsic_matrix(intrinsics), pixel_space_points
+depth_algo/depth_anything_3/utils/geometry.py:429:        "b u i j , b v h w j -> b v u h w i", c2w.inverse(), world_space_points
+depth_algo/depth_anything_3/utils/gsply_helpers.py:105:def inverse_sigmoid(x):
+depth_algo/depth_anything_3/utils/gsply_helpers.py:130:    gs_opacities = inverse_sigmoid(gaussians.opacities) if inv_opacity else gaussians.opacities
+depth_algo/depth_anything_3/model/da3.py:32:from depth_anything_3.utils.geometry import affine_inverse, as_homogeneous, map_pdf_to_opacity
+depth_algo/depth_anything_3/model/da3.py:192:            pred_extrinsic = affine_inverse(pred_extrinsic) # w2c -> c2w
+dgrep: epth_algo/depth_anything_3/model/da3.py:225:            output.extrinsics = affine_inverse(c2w)
+depth_algo/depth_anything_3/model/__pycache__/cam_enc.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/model/__pycache__/gs_adapter.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/model/__pycache__/da3.cpython-310.pyc: 바이너리 파일 일치함
+grep: depth_algo/depth_anything_3/model/utils/__pycache__/gs_renderer.cpython-310.pyc: 바이너리 파일 일치함
+depth_algo/depth_anything_3/model/utils/gs_renderer.py:31:from depth_anything_3.utils.geometry import affine_inverse, as_homogeneous, get_fov
+depth_algo/depth_anything_3/model/utils/gs_renderer.py:179:    cam2world = affine_inverse(as_homogeneous(extrinsics))
+depth_algo/depth_anything_3/model/utils/gs_renderer.py:312:    tgt_extr = affine_inverse(tgt_c2w)
+depth_algo/depth_anything_3/model/cam_enc.py:20:from depth_anything_3.utils.geometry import affine_inverse
+depth_algo/depth_anything_3/model/cam_enc.py:70:        c2ws = affine_inverse(ext)
+depth_algo/depth_anything_3/model/gs_adapter.py:22:from depth_anything_3.utils.geometry import affine_inverse, get_world_rays, sample_image_grid
+depth_algo/depth_anything_3/model/gs_adapter.py:76:        cam2worlds = affine_inverse(extrinsics)
+depth_algo/depth_anything_3/model/gs_adapter.py:178:            intrinsics[..., :2, :2].float().inverse().to(intrinsics),
+depth_algo/depth_anything_3/api.py:35:from depth_anything_3.utils.geometry import affine_inverse
+depth_algo/depth_anything_3/api.py:75:    def __init__(self, model_name: str = "da3-large", **kwargs):
+depth_algo/depth_anything_3/api.py:81:                    Examples: 'da3-giant', 'da3-large', 'da3metric-large', 'da3nested-giant-large'.
+depth_algo/depth_anything_3/api.py:331:        transform = affine_inverse(ex_t[:, :1])
+depth_algo/depth_anything_3/api.py:333:        c2ws = affine_inverse(ex_t_norm)
+depth_algo/metadepth/da2/dpt.py:781:            # DepthAnything decoder behavior (always non-negative inverse depth).

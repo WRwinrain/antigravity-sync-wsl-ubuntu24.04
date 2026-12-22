@@ -1,0 +1,85 @@
+Command exited with code 0.
+
+Command output:
+ M MDV/__init__.py
+ M MDV/analysis.py
+ M MDV/calibrators/__init__.py
+ M MDV/calibrators/inverse.py
+ M MDV/calibrators/linear.py
+ M MDV/calibrators/registry.py
+ M MDV/estimators/marigold.py
+ M MDV/estimators/metadepth.py
+ M MDV/estimators/metric3d.py
+ M MDV/estimators/nddepth.py
+ M MDV/io.py
+ M MDV/sensors/__init__.py
+ M MDV/sensors/registry.py
+ M MDV/sensors/tof_zone.py
+ M README.md
+ M dataset_manager/README.md
+ M dataset_manager/routers/images.py
+ M dataset_manager/routers/scenarios.py
+ M dataset_manager/services/image_service.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/canvas.js
+ M dataset_manager/static/js/explorer.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+ M dataset_manager/static/js/measurements.js
+ M dataset_manager/static/js/state.js
+ M execute_all.py
+ M export_chart_datasets.py
+ M module_guide_algorithm.md
+ M module_guide_sensor.md
+ M scripts/1.run_unidepth.py
+ M scripts/2.run_metric3d.py
+ M scripts/3.run_zoedepth.py
+ M scripts/4.run_depth_anything.py
+ M scripts/5.run_nddepth.py
+ M scripts/6.run_patchrefinerv2.py
+ M scripts/7.run_metadepth.py
+ M scripts/8.run_marigold.py
+ M version.md
+?? MDV/depth_eval.py
+?? MDV/sensors/sw_anchor.py
+?? dataset_manager/static/js/depth_gt.js
+
+Model                                          |  N | GT(m) | Pred(m) |  AbsRel% |  MAE(cm) |  Bias(cm)
+------------------------------------------------------------------------------------------------------
+DepthAnythingV2_dav2-metric-indoor-base        | 12 |  2.77 |   2.447 |   72.06% |    66.16 |    -32.82
+DepthAnythingV2_dav2-metric-indoor-large       | 12 |  2.77 |   2.318 |   72.93% |    77.17 |    -45.70
+DepthAnythingV2_dav2-metric-indoor-small       | 12 |  2.77 |   2.209 |   74.21% |    86.82 |    -56.64
+DepthAnythingV2_dav2-metric-outdoor-base       | 12 |  2.77 |   6.867 |  329.80% |   409.23 |   +409.23
+DepthAnythingV2_dav2-metric-outdoor-large      | 12 |  2.77 |  11.104 |  545.70% |   832.91 |   +832.91
+DepthAnythingV2_dav2-metric-outdoor-small      | 12 |  2.77 |   6.271 |  290.38% |   349.57 |   +349.57
+DepthAnythingV3_da3metric-large                | 12 |  2.77 |   3.180 |   78.61% |    54.48 |    +40.48
+DepthAnythingV3_da3nested-giant-large          | 12 |  2.77 |   1.775 |   66.40% |   118.05 |   -100.01
+DepthAnythingV3_da3nested-giant-large_K        | 12 |  2.77 |   1.775 |   66.40% |   118.05 |   -100.01
+MetaDepth_hyden_mogev2_metric_point_K_pts      | 12 |  2.77 |   1.455 |   72.75% |   147.69 |   -132.00
+Metric3D_V2_metric3d_convnext_large            | 12 |  2.77 |   3.140 |   77.99% |    40.01 |    +36.45
+Metric3D_V2_metric3d_vit_giant2                | 12 |  2.77 |   4.110 |  128.52% |   133.54 |   +133.54
+Metric3D_V2_metric3d_vit_large                 | 12 |  2.77 |   4.344 |  145.88% |   156.85 |   +156.85
+Metric3D_V2_metric3d_vit_small                 | 12 |  2.77 |   4.511 |  169.69% |   173.57 |   +173.57
+NDDepth_NDDepth_K                              | 12 |  2.77 |   8.001 |  360.32% |   522.59 |   +522.59
+NDDepth_NDDepth_KO                             | 12 |  2.77 |   7.411 |  328.44% |   463.57 |   +463.57
+NDDepth_NDDepth_N                              | 12 |  2.77 |   1.918 |   77.60% |   112.43 |    -85.68
+PatchRefinerV2_patchrefinerv2_cityscapes       | 12 |  2.77 |   8.318 |  400.31% |   554.25 |   +554.25
+PatchRefinerV2_patchrefinerv2_u4k              | 12 |  2.77 |   1.789 |   80.62% |   124.68 |    -98.64
+UniDepthV2_unidepth-v2-vitb14                  | 12 |  2.77 |   3.119 |   81.22% |    38.35 |    +34.45
+UniDepthV2_unidepth-v2-vitb14_K                | 12 |  2.77 |   2.580 |   74.28% |    56.48 |    -19.51
+UniDepthV2_unidepth-v2-vitb14_K_pts            | 12 |  2.77 |   2.580 |   74.28% |    56.48 |    -19.51
+UniDepthV2_unidepth-v2-vitb14_pts              | 12 |  2.77 |   3.119 |   81.22% |    38.35 |    +34.45
+UniDepthV2_unidepth-v2-vitl14                  | 12 |  2.77 |   2.888 |   68.63% |    40.59 |    +11.29
+UniDepthV2_unidepth-v2-vitl14_K                | 12 |  2.77 |   2.458 |   66.13% |    62.00 |    -31.69
+UniDepthV2_unidepth-v2-vitl14_K_pts            | 12 |  2.77 |   2.458 |   66.13% |    62.00 |    -31.69
+UniDepthV2_unidepth-v2-vitl14_pts              | 12 |  2.77 |   2.888 |   68.63% |    40.59 |    +11.29
+UniDepthV2_unidepth-v2-vits14                  | 12 |  2.77 |   2.310 |   81.53% |    82.55 |    -46.54
+UniDepthV2_unidepth-v2-vits14_K                | 12 |  2.77 |   2.005 |   82.53% |   108.04 |    -77.03
+UniDepthV2_unidepth-v2-vits14_K_pts            | 12 |  2.77 |   2.005 |   82.53% |   108.04 |    -77.03
+UniDepthV2_unidepth-v2-vits14_pts              | 12 |  2.77 |   2.310 |   81.53% |    82.55 |    -46.54
+ZoeDepth_ZoeD_K                                | 12 |  2.77 |   1.828 |   78.84% |   120.46 |    -94.67
+ZoeDepth_ZoeD_N                                | 12 |  2.77 |   2.100 |   79.09% |    98.41 |    -67.55
+ZoeDepth_ZoeD_NK                               | 12 |  2.77 |   2.012 |   80.82% |   106.50 |    -76.29
+
+=== Check if comparison_summary.csv has timing columns across models ===
+  Header (12 cols, 48 models): ('condition_id', 'sensor_id', 'sensor_type', 'calibrator_id', 'depth_extract_mode', 'count', 'mean_error_m', 'mean_error_cm', 'mean_error_rate_pct', 'max_error_rate_pct', 'pass_lt5_count', 'pass_lt5_pct')

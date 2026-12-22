@@ -1,0 +1,4 @@
+Command exited with code 127.
+
+Command output:
+bash: 줄 1: rg: 명령어를 찾을 수 없음

@@ -1,0 +1,12 @@
+The search for ""Time Limits in Reinforcement Learning" Pardo ICML 2018 PMLR pages" returned the following summary:
+The paper **"Time Limits in Reinforcement Learning"** by Fabio Pardo, Arash Tavakoli, Vitaly Levdik, and Petar Kormushev was published in the *Proceedings of the 35th International Conference on Machine Learning (ICML)*, held in Stockholm, Sweden, in 2018[1]. 
+
+Depending on the formatting/proceedings index style, it appears in **PMLR Volume 80** across the following page ranges:
+* **PMLR Proceedings version:** Pages **4045–4054**[1]
+* **Official PMLR Journal Reference index:** **PMLR 80: 4042–4051**[2]
+
+Sources:
+[1] [mlr.press](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFodciBd9-3cgJOQQl8IgxM6ks04DDLn9uyuYrLbnomGCml8BgBamf1j9vWPA5hGSMGboyGBHnQXe8AEj05ZC2Nxn1UDev-Lhb-jPxD4thVyvsWpBkFMjPukLjs3WJkVa9PeCgAaA==)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGECGuAE6SpZ0sdcCz-Up329tqSSihkVOP6ytYb0uJOaIFvOzbj0MWzh88A-qFYMjnnzkM2OF_n4MnH3jibrG5nAeo_igeXZmtjQXjcTshjzsCBuhYQ9w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

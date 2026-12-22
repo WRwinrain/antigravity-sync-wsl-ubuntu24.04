@@ -1,0 +1,68 @@
+Command exited with code 0.
+
+Command output:
+=== abl_ps congested_edge keys ===
+CNC-Only (No RL) rep p_t: 0.0003 wins: 10 p_w: 0.002
+CNC-2Pass (Iter. BR) rep p_t: 0.0015 wins: 9 p_w: 0.0039
+GCL-PPO (250 ep) rep p_t: 0.0003 wins: 10 p_w: 0.002
+GCL-D3QN (+Global Mean, 19-dim) rep p_t: 0.5627 wins: 6 p_w: 0.4922
+GCL-D3QN (w/o Class Ctx, 10-dim) rep p_t: 0.4544 wins: 7 p_w: 0.3223
+GCL-D3QN (w/o Det. EEE, 10-act) rep p_t: 0.2395 wins: 8 p_w: 0.1602
+GCL-D3QN (w/o Shielded Mask) rep p_t: 0.1898 wins: 7 p_w: 0.1602
+GCL-D3QN (w/o Coop, α=0) rep p_t: 0.2373 wins: 7 p_w: 0.2754
+=== abl_ps default keys ===
+Vanilla D3QN (Flat 70) rep p_t: 0.0 wins: 10 eee_wins: 10
+GCL-PPO (250 ep) rep p_t: 0.0 wins: 10 eee_wins: 10
+CNC-Only (No RL) rep p_t: 0.0 wins: 10 eee_wins: 3
+CNC-2Pass (Iter. BR) rep p_t: 0.0247 wins: 9 eee_wins: 6
+DQN (Flat 70) rep p_t: 0.0002 wins: 10 eee_wins: 10
+DDQN (Flat 70) rep p_t: 0.0 wins: 10 eee_wins: 10
+GCL-D3QN (+Global Mean, 19-dim) rep p_t: 0.4237 wins: 5 eee_wins: 6
+GCL-D3QN (w/o Class Ctx, 10-dim) rep p_t: 0.7589 wins: 7 eee_wins: 6
+GCL-D3QN (w/o Det. EEE, 10-act) rep p_t: 0.9832 wins: 8 eee_wins: 10
+GCL-D3QN (w/o Shielded Mask) rep p_t: 0.5943 wins: 8 eee_wins: 6
+GCL-D3QN (w/o Coop, α=0) rep p_t: 0.3609 wins: 4 eee_wins: 5
+=== CNC-2Pass timing ===
+default mean: 4.64 p99: 5.89 max_wcet: 9.11
+heavy_vision mean: 6.52 p99: 8.26 max_wcet: 14.31
+strict_deadline mean: 3.73 p99: 4.97 max_wcet: 10.17
+congested_edge mean: 4.57 p99: 5.76 max_wcet: 10.77
+large_scale mean: 8.87 p99: 10.99 max_wcet: 14.6
+=== lambda_q_sweep_10seed ===
+0.00 rep: -5.91 +- 0.34 t2m: 20.69 inf: 2.4
+0.20 rep: -3.25 +- 0.54 t2m: 12.28 inf: 4.78
+0.40 rep: -3.02 +- 0.4 t2m: 11.32 inf: 4.77
+0.60 rep: -3.07 +- 0.45 t2m: 11.12 inf: 4.73
+0.80 rep: -3.18 +- 0.63 t2m: 11.19 inf: 4.74
+1.00 rep: -3.36 +- 0.92 t2m: 11.58 inf: 1.68
+=== WC-MEC paired_stats ===
+-- default
+  GCL-D3QN vs CNC-Only (No RL) rep diff: 1.65 p_t: 0.0019 p_w: 0.0625 wins: 5 | t2m diff: -6.87 p_t: 0.0002 wins: 5
+  GCL-D3QN vs CNC-2Pass (Iter. BR) rep diff: 0.38 p_t: 0.0927 p_w: 0.125 wins: 4 | t2m diff: -2.67 p_t: 0.0019 wins: 5
+  GCL-D3QN vs GCL-PPO (SOTA PG) rep diff: 0.95 p_t: 0.0594 p_w: 0.0625 wins: 5 | t2m diff: 0.52 p_t: 0.5708 wins: 3
+  SUM GCL-PPO (SOTA PG): rep=-5.36+-1.23, t2m=11.84+-1.92, p99=18.52, eq=0.13, t3=2.98, eee=88.6
+  SUM CNC-Only (No RL): rep=-6.06+-0.39, t2m=19.23+-0.82, p99=19.64, eq=0.28, t3=2.98, eee=87.7
+  SUM CNC-2Pass (Iter. BR): rep=-4.79+-0.38, t2m=15.03+-0.80, p99=19.46, eq=0.23, t3=2.96, eee=87.7
+  SUM GCL-D3QN (Proposed): rep=-4.41+-0.53, t2m=12.36+-0.99, p99=18.83, eq=0.16, t3=2.85, eee=88.3
+-- congested_edge
+  GCL-D3QN vs CNC-Only (No RL) rep diff: 3.79 p_t: 0.0 p_w: 0.0625 wins: 5 | t2m diff: -9.19 p_t: 0.0 wins: 5
+  GCL-D3QN vs CNC-2Pass (Iter. BR) rep diff: 1.97 p_t: 0.0 p_w: 0.0625 wins: 5 | t2m diff: -4.76 p_t: 0.0 wins: 5
+  GCL-D3QN vs GCL-PPO (SOTA PG) rep diff: 6.55 p_t: 0.0404 p_w: 0.125 wins: 4 | t2m diff: -6.31 p_t: 0.1402 wins: 4
+  SUM GCL-PPO (SOTA PG): rep=-27.97+-4.67, t2m=52.12+-7.29, p99=26.32, eq=2.37, t3=4.74, eee=87.2
+  SUM CNC-Only (No RL): rep=-25.22+-0.63, t2m=55.01+-0.83, p99=25.73, eq=3.52, t3=3.81, eee=88.1
+  SUM CNC-2Pass (Iter. BR): rep=-23.40+-0.64, t2m=50.57+-1.11, p99=25.44, eq=3.12, t3=3.70, eee=88.1
+  SUM GCL-D3QN (Proposed): rep=-21.43+-0.44, t2m=45.81+-0.93, p99=25.18, eq=2.31, t3=3.06, eee=88.6
+=== Top keys === ['version', 'timestamp', 'encoder_mode', 'encoder_dim', 'num_ctrl_actions', 'deterministic_eee', 'coop_reward_alpha', 'seeds', 'num_seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'milp_optimality_gap', 'training_curves', 'p1_supplementary']
+sc default found? False
+sc large_scale found? False
+p1 key: seeds list
+p1 key: seed_level_stats dict
+p1 key: ablation_10seed_default dict
+p1 key: ablation_10seed_congested_edge dict
+p1 key: lambda_q_sweep_10seed dict
+p1 key: theta_ctrl_sweep_10seed dict
+p1 key: robustness_10seed dict
+p1 key: overflow_surrogate_sensitivity_10seed dict
+p1 key: work_conserving_mec_5seed dict
+mss keys: default ['reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'overall_latency_ms', 't1_mean_lat_ms', 't1_p99_lat_ms', 't1_ipdv_ms', 't2_mean_lat_ms', 't2_p99_lat_ms', 't2_pdv_ms', 't2_ipdv_ms', 't3_mean_lat_ms', 't3_p99_lat_ms', 't3_ipdv_ms', 'true_overall_p99_ms', 'true_overall_ipdv_ms', 'mean_edge_queue_ms', 'total_energy_j', 'device_energy_usage_pct', 'eee_power_saving_pct', 'tsn_compliance_rate', 'slot_collision_rate', 'mean_inference_time_ms', 'p99_inference_time_ms', 'max_inference_time_ms']
+mss keys: large_scale ['reward', 'deadline_miss_rate', 'miss_rate_type1', 'miss_rate_type2', 'miss_rate_type3', 'overall_latency_ms', 't1_mean_lat_ms', 't1_p99_lat_ms', 't1_ipdv_ms', 't2_mean_lat_ms', 't2_p99_lat_ms', 't2_pdv_ms', 't2_ipdv_ms', 't3_mean_lat_ms', 't3_p99_lat_ms', 't3_ipdv_ms', 'true_overall_p99_ms', 'true_overall_ipdv_ms', 'mean_edge_queue_ms', 'total_energy_j', 'device_energy_usage_pct', 'eee_power_saving_pct', 'tsn_compliance_rate', 'slot_collision_rate', 'mean_inference_time_ms', 'p99_inference_time_ms', 'max_inference_time_ms']

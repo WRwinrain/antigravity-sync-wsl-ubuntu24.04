@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+depth_eval header: ['image_name', 'point_id', 'shape', 'gt_z_m', 'pred_z_m', 'signed_err_m', 'abs_err_m', 'abs_rel_pct', 'signed_rel_pct', 'sq_rel', 'log_err', 'delta_ratio', 'roi_std_m', 'roi_iqr_m', 'valid_px', 'total_px', 'inference_time_s', 'inference_time_ms', 'model_vram_mb', 'peak_vram_allocated_mb', 'peak_vram_reserved_mb', 'shooting_pitch_deg', 'shooting_yaw_deg', 'shooting_roll_deg', 'shooting_angle_tag']
+sample row: {'image_name': '001. Image_20260828175017013', 'point_id': 'depth_1', 'shape': 'box', 'gt_z_m': '3.0', 'pred_z_m': '3.676215', 'signed_err_m': '0.676215', 'abs_err_m': '0.676215', 'abs_rel_pct': '22.5405', 'signed_rel_pct': '22.5405', 'sq_rel': '0.152422', 'log_err': '0.203271', 'delta_ratio': '1.225405', 'roi_std_m': '0.016092', 'roi_iqr_m': '0.020243', 'valid_px': '2618210', 'total_px': '2618210', 'inference_time_s': '1.278923', 'inference_time_ms': '1278.92', 'model_vram_mb': '1582.77', 'peak_vram_allocated_mb': '2413.8', 'peak_vram_reserved_mb': '2636.0', 'shooting_pitch_deg': '', 'shooting_yaw_deg': '', 'shooting_roll_deg': '', 'shooting_angle_tag': 'unknown'}
+
+Model                                          |  N | GT(m) | Pred(m) |  AbsRel% | RMSE(cm) |    d1%
+----------------------------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<stdin>", line 21, in <module>
+  File "<stdin>", line 21, in <genexpr>
+KeyError: 'gt_depth_m'

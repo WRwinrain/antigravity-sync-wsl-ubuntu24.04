@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+venvs: ['/home/winrain/projects/MonoDistVision/venvs/marigold/bin/python', '/home/winrain/projects/MonoDistVision/venvs/base/bin/python']
+OUT: top type: OrderedDict top keys: ['module.pretrained.cls_token', 'module.pretrained.pos_embed', 'module.pretrained.mask_token', 'module.pretrained.patch_embed.proj.weight', 'module.pretrained.patch_embed.proj.bias', 'module.pretrained.blocks.0.norm1.weight', 'module.pretrained.blocks.0.norm1.bias', 'module.pretrained.blocks.0.attn.qkv.weight', 'module.pretrained.blocks.0.attn.qkv.bias', 'module.pretrained.blocks.0.attn.proj.weight']
+total keys: 881
+first 5: ['module.pretrained.cls_token', 'module.pretrained.pos_embed', 'module.pretrained.mask_token', 'module.pretrained.patch_embed.proj.weight', 'module.pretrained.patch_embed.proj.bias']
+last 5: ['module.depth_head.scratch.output_conv1.bias', 'module.depth_head.scratch.output_conv2.0.weight', 'module.depth_head.scratch.output_conv2.0.bias', 'module.depth_head.scratch.output_conv2.2.weight', 'module.depth_head.scratch.output_conv2.2.bias']
+starts with module.: 881/881, non-module sample: []
+

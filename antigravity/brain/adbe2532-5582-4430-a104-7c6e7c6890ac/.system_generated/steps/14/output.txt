@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+합계 44
+drwxrwxrwx 11 winrain winrain 4096 12월 21 17:03 .
+drwxr-xr-x 16 winrain winrain 4096 12월 21 20:10 ..
+drwxr-xr-x  3 winrain winrain 4096 11월 23 15:31 20261123_153120_scenario_comparison
+drwxrwxrwx  3 winrain winrain 4096 12월  7 14:00 20261207_140046_scenario_comparison
+drwxrwxrwx  3 winrain winrain 4096 12월  7 15:18 20261207_151833_scenario_comparison
+drwxrwxrwx  2 winrain winrain 4096 12월 14 16:22 20261214_factored_fast_check
+drwxrwxrwx  2 winrain winrain 4096 12월 14 16:05 20261214_fast_check
+drwxrwxrwx  3 winrain winrain 4096 12월 15 11:44 20261214_final_5seed_factored
+drwxrwxrwx  2 winrain winrain 4096 12월 14 15:47 20261214_s1_s6_multiseed
+drwxrwxrwx  4 winrain winrain 4096 12월 21 13:00 20261221_v4_10dim_full
+drwxrwxrwx  5 winrain winrain 4096 12월 21 20:07 20261221_v5_13dim_5act_10seed

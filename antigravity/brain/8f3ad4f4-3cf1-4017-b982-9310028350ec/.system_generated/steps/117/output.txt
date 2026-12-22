@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+/home/winrain/projects/MonoDistVision/export_chart_datasets.py:52: FutureWarning: In the future `np.str` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+[PASS] export_excel_workbook_with_charts (new): 40005 bytes, chart8 series=2
+[PASS] export_excel_workbook_with_charts (old): 39875 bytes, chart8 series=1

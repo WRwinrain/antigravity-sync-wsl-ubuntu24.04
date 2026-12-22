@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+=== test_dataset/01_1DToF_sample/01_1DToF_sample.json
+  top keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration']
+=== test_dataset/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.json
+  top keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'sensor_intrinsics', 'sensor_extrinsics', 'raw_camera_intrinsics', 'effective_camera_intrinsics', 'sensor_data']
+  sensor_data keys: ['storage_mode', 'sensor_type', 'source_filename', 'detected_format', 'detected_unit', 'grid_shape', 'has_explicit_status', 'valid_statuses', 'min_distance_m', 'max_distance_m', 'distance_mm', 'target_status', 'signal', 'valid_mask', 'summary'] summary= {'total_zones': 1, 'valid_zones': 1, 'valid_ratio_pct': 100, 'min_m': 1.474, 'median_m': 1.474, 'max_m': 1.474, 'std_m': 0, 'avg_signal': 2000}
+=== test_dataset/02_8x8ToF_sample/02_8x8ToF_sample.json
+  top keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration']
+=== test_dataset/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.json
+  top keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'sensor_intrinsics', 'sensor_extrinsics', 'raw_camera_intrinsics', 'effective_camera_intrinsics', 'sensor_data']
+  sensor_data keys: ['storage_mode', 'sensor_type', 'source_filename', 'detected_format', 'detected_unit', 'grid_shape', 'has_explicit_status', 'valid_statuses', 'min_distance_m', 'max_distance_m', 'distance_mm', 'target_status', 'signal', 'valid_mask', 'summary'] summary= {'total_zones': 64, 'valid_zones': 62, 'valid_ratio_pct': 96.9, 'min_m': 0.993, 'median_m': 1.502, 'max_m': 1.545, 'std_m': 0.1227, 'avg_signal': 31.1}
+=== test_dataset/T2_D3.0_CA_S2/T2_D3.0_CA_S2.json
+  top keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration', 'sensors', 'active_sensor_slot_id']
+  sensors type: dict
+    sensor[vl53l1x_1d]: keys=['slot_id', 'label', 'sensor_id', 'sensor_type', 'sensor_name', 'supported_extensions', 'input_spec', 'intrinsics', 'extrinsics', 'extrinsics_saved']
+    sensor[vl53l5cx_8x8]: keys=['slot_id', 'label', 'sensor_id', 'sensor_type', 'sensor_name', 'storage_mode', 'supported_extensions', 'input_spec', 'intrinsics', 'extrinsics', 'extrinsics_saved']
+=== test_dataset/T2_D3.0_CA_S2/010. Image_20260828180207448/010. Image_20260828180207448.json
+  top keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'capture_sync_meta', 'sensors', 'raw_camera_intrinsics', 'effective_camera_intrinsics']
+  sensors type: dict
+    sensor[vl53l1x_1d]: keys=['slot_id', 'label', 'sensor_id', 'sensor_type', 'intrinsics', 'intrinsics_manual', 'extrinsics', 'extrinsics_manual', 'extrinsics_saved', 'sensor_data', 'is_local_only']
+      sensor_data keys: ['sensor_id', 'sensor_type', 'grid_shape', 'unit', 'source_file', 'captured_at', 'bus_num', 'i2c_addr', 'distance_mm', 'target_status', 'signal', 'valid_mask', 'summary', 'ambient', 'nb_targets'] summary= {'valid_zones': 1, 'total_zones': 1, 'valid_ratio_pct': 100.0, 'min_distance_m': 3.013, 'max_distance_m': 3.013, 'median_distance_m': 3.013, 'mean_distance_m': 3.013}
+    sensor[vl53l5cx_8x8]: keys=['slot_id', 'label', 'sensor_id', 'sensor_type', 'intrinsics', 'intrinsics_manual', 'extrinsics', 'extrinsics_manual', 'extrinsics_saved', 'sensor_data', 'is_local_only']
+      sensor_data keys: ['sensor_id', 'sensor_type', 'grid_shape', 'unit', 'source_file', 'captured_at', 'bus_num', 'i2c_addr', 'distance_mm', 'target_status', 'signal', 'valid_mask', 'summary', 'ambient', 'nb_targets', 'reflectance'] summary= {'valid_zones': 42, 'total_zones': 64, 'valid_ratio_pct': 65.6, 'min_distance_m': 2.93, 'max_distance_m': 3.1542, 'median_distance_m': 3.0558, 'mean_distance_m': 3.0486}

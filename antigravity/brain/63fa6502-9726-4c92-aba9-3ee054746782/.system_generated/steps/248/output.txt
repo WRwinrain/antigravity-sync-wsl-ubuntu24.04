@@ -1,0 +1,96 @@
+Command exited with code 0.
+
+Command output:
+합계 604
+drwxr-xr-x 2 winrain winrain   4096 12월 16 12:40 .
+drwxr-xr-x 4 winrain winrain   4096 11월  5 13:41 ..
+-rw-r--r-- 1 winrain winrain   1729 12월 16 13:47 api.js
+-rw-r--r-- 1 winrain winrain  42108 12월 21 16:03 calibration.js
+-rw-r--r-- 1 winrain winrain  31397 12월  3 13:00 canvas.js
+-rw-r--r-- 1 winrain winrain  58904 12월 21 11:27 collector_core.js
+-rw-r--r-- 1 winrain winrain  72746 12월 21 11:27 collector_dataset.js
+-rw-r--r-- 1 winrain winrain  46807 12월 16 16:35 collector_viewer.js
+-rw-r--r-- 1 winrain winrain  46842 12월 16 17:15 explorer.js
+-rw-r--r-- 1 winrain winrain 116245 12월 21 16:03 i18n.js
+-rw-r--r-- 1 winrain winrain  24261 12월 21 11:27 main.js
+-rw-r--r-- 1 winrain winrain  29760 12월  3 18:49 measurements.js
+-rw-r--r-- 1 winrain winrain 101439 12월 16 12:36 sensor_calibration.js
+-rw-r--r-- 1 winrain winrain  14976 12월 16 12:35 state.js
+dataset_manager/routers/images.py:23:    undistort_bgr_and_update_meta,
+dataset_manager/routers/images.py:61:    apply_undistort: bool = Form(False),
+dataset_manager/routers/images.py:154:      "is_undistorted": False,
+dataset_manager/routers/images.py:170:      "measurements": [],
+dataset_manager/routers/images.py:193:  if apply_undistort and k_mat and calib_dist and original_bgr is not None:
+dataset_manager/routers/images.py:194:    undist_bgr, meta_data = undistort_bgr_and_update_meta(
+dataset_manager/routers/images.py:258:@router.post("/recalibrate-undistort")
+dataset_manager/routers/images.py:259:def recalibrate_and_undistort(payload: ImageActionRequest):
+dataset_manager/routers/images.py:301:  undist_bgr, img_meta = undistort_bgr_and_update_meta(
+dataset_manager/routers/images.py:317:@router.post("/batch-undistort")
+dataset_manager/routers/images.py:318:def batch_undistort_images(payload: BatchScenarioRequest):
+dataset_manager/routers/images.py:355:          undist_bgr, meta = undistort_bgr_and_update_meta(
+dataset_manager/routers/images.py:515:@router.get("/undistort-preview")
+dataset_manager/routers/images.py:516:def get_image_undistort_preview(root_dir: str, scenario_name: str, img_id: str):
+dataset_manager/routers/images.py:549:    undist_bgr = cv2.undistort(raw_bgr, k_np, d_np, None, new_k)
+dataset_manager/routers/images.py:564:  # 사용자가 현재 상태에서 편집한 측정점 좌표를 raw_point와 동기화
+dataset_manager/routers/images.py:565:  is_undist = bool(incoming.get("is_undistorted", False))
+dataset_manager/routers/images.py:567:    for m in incoming.get("measurements", []):
+dataset_manager/routers/images.py:580:    for k in ("camera_intrinsics", "shooting_angle", "measurements"):
+dataset_manager/static/index.html:40:                            data-i18n="dc_tab_viewer">
+dataset_manager/static/index.html:47:                        <span data-i18n="dc_tab_dataset">📂 (2) 데이터셋 구축</span>
+dataset_manager/static/index.html:194:                    <span id="undistortBadge" class="hidden text-[10px] bg-indigo-950 border border-indigo-700 text-indigo-300 px-2 py-0.5 rounded font-semibold" data-i18n="undistort_badge">
+dataset_manager/static/index.html:270:                                    class="px-3 py-1 rounded text-xs font-bold bg-teal-600 text-white shadow transition" data-i18n="sensor_ws_tab_editor">
+dataset_manager/static/index.html:274:                                    class="px-3 py-1 rounded text-xs font-medium bg-gray-800 text-gray-300 hover:bg-gray-700 transition" data-i18n="sensor_ws_tab_preview">
+dataset_manager/static/index.html:305:                                    <span class="text-xs font-bold text-gray-200" data-i18n="sensor_editor_table_title">존별 내부 파라미터 수동 편집 테이블 (theta_x, theta_y, ray_x, ray_y, ray_z)</span>
+dataset_manager/static/index.html:309:                                    <table class="w-full text-[11px] font-mono text-left">
+dataset_manager/static/index.html:322:                                    </table>
+dataset_manager/static/index.html:342:                                <span data-i18n="dc_live_undistort_chk">왜곡 보정</span>
+dataset_manager/static/index.html:363:                                <span class="text-[11px] text-indigo-200" data-i18n="dc_live_undistort_chk">왜곡 보정</span>
+dataset_manager/static/index.html:521:                                <span class="text-[11px] text-indigo-200" data-i18n="dc_live_undistort_chk">왜곡 보정</span>
+dataset_manager/static/index.html:612:                        <button type="button" data-tab-group="meas" data-tab-target="gt" onclick="switchPanelTab('meas', 'gt')"
+dataset_manager/static/index.html:613:                                class="flex-1 py-1.5 px-2 text-[11px] font-bold rounded bg-blue-600 text-white shadow transition truncate" data-i18n="tab_meas_gt">
+dataset_manager/static/index.html:616:                        <button type="button" data-tab-group="meas" data-tab-target="camera" onclick="switchPanelTab('meas', 'camera')"
+dataset_manager/static/index.html:617:                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="tab_meas_camera">
+dataset_manager/static/index.html:620:                        <button type="button" id="btnMeasSensorTab" data-tab-group="meas" data-tab-target="sensor" onclick="switchPanelTab('meas', 'sensor')"
+dataset_manager/static/index.html:621:                                class="hidden flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="tab_meas_sensor">
+dataset_manager/static/index.html:629:                    <div data-tab-pane="meas" data-tab-name="gt" class="space-y-3">
+dataset_manager/static/index.html:647:                        <div id="measurementsContainer" class="space-y-2.5"></div>
+dataset_manager/static/index.html:651:                    <div data-tab-pane="meas" data-tab-name="camera" class="space-y-3 hidden">
+dataset_manager/static/index.html:730:                    <div data-tab-pane="meas" data-tab-name="sensor" class="space-y-3 hidden text-xs">
+dataset_manager/static/index.html:911:                        <button type="button" data-tab-group="calib" data-tab-target="spec" onclick="switchPanelTab('calib', 'spec')"
+dataset_manager/static/index.html:912:                                class="flex-1 py-1.5 px-2 text-[11px] font-bold rounded bg-blue-600 text-white shadow transition truncate" data-i18n="tab_calib_spec">
+dataset_manager/static/index.html:915:                        <button type="button" data-tab-group="calib" data-tab-target="files" onclick="switchPanelTab('calib', 'files')"
+dataset_manager/static/index.html:917:                            <span data-i18n="tab_calib_files">🖼️ 그룹 & 이미지</span>
+dataset_manager/static/index.html:925:                    <div data-tab-pane="calib" data-tab-name="spec" class="space-y-3">
+dataset_manager/static/index.html:951:                                <button onclick="batchUndistortAllImages()" class="flex-1 bg-indigo-700 hover:bg-indigo-600 text-white py-1.5 rounded font-semibold text-[11px] transition" data-i18n="btn_batch_undistort">
+dataset_manager/static/index.html:1021:                    <div data-tab-pane="calib" data-tab-name="files" class="space-y-3 hidden">
+dataset_manager/static/index.html:1130:                        <button type="button" data-tab-group="sensor" data-tab-target="intrinsics" onclick="switchSensorPanelTab('intrinsics')"
+dataset_manager/static/index.html:1132:                            <span data-i18n="tab_sensor_intr">⚙️ 내부 파라미터</span><span id="sensorTabIntrDot" class="hidden ml-1 text-amber-300 font-bold">●</span>
+dataset_manager/static/index.html:1134:                        <button type="button" data-tab-group="sensor" data-tab-target="extrinsics" onclick="switchSensorPanelTab('extrinsics')"
+dataset_manager/static/index.html:1136:                            <span data-i18n="tab_sensor_extr">🧭 외부 파라미터</span><span id="sensorTabExtrDot" class="hidden ml-1 text-amber-300 font-bold">●</span>
+dataset_manager/static/index.html:1138:                        <button type="button" data-tab-group="sensor" data-tab-target="preview" onclick="switchSensorPanelTab('preview')"
+dataset_manager/static/index.html:1139:                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="tab_sensor_preview">
+dataset_manager/static/index.html:1147:                    <div data-tab-pane="sensor" data-tab-name="intrinsics" class="space-y-3">
+dataset_manager/static/index.html:1256:                    <div data-tab-pane="sensor" data-tab-name="extrinsics" class="space-y-3 hidden">
+dataset_manager/static/index.html:1318:                    <div data-tab-pane="sensor" data-tab-name="preview" class="space-y-3 hidden">
+dataset_manager/static/index.html:1366:                        <button type="button" data-tab-group="scenario" data-tab-target="overview" onclick="switchPanelTab('scenario', 'overview')"
+dataset_manager/static/index.html:1367:                                class="flex-1 py-1.5 px-2 text-[11px] font-bold rounded bg-blue-600 text-white shadow transition truncate" data-i18n="tab_sc_overview">
+dataset_manager/static/index.html:1370:                        <button type="button" data-tab-group="scenario" data-tab-target="config" onclick="switchPanelTab('scenario', 'config')"
+dataset_manager/static/index.html:1371:                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="tab_sc_config">
+dataset_manager/static/index.html:1379:                    <div data-tab-pane="scenario" data-tab-name="overview" class="space-y-3.5">
+dataset_manager/static/index.html:1447:                    <div data-tab-pane="scenario" data-tab-name="config" class="space-y-3 hidden">
+dataset_manager/static/index.html:1477:                        <button type="button" data-tab-group="dc_viewer" data-tab-target="devices" onclick="switchPanelTab('dc_viewer', 'devices')"
+dataset_manager/static/index.html:1478:                                class="flex-1 py-1.5 px-2 text-[11px] font-bold rounded bg-blue-600 text-white shadow transition truncate" data-i18n="dc_viewer_tab_devices">
+dataset_manager/static/index.html:1481:                        <button type="button" data-tab-group="dc_viewer" data-tab-target="params" onclick="switchPanelTab('dc_viewer', 'params')"
+dataset_manager/static/index.html:1482:                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="dc_viewer_tab_params">
+dataset_manager/static/index.html:1485:                        <button type="button" data-tab-group="dc_viewer" data-tab-target="raw" onclick="switchPanelTab('dc_viewer', 'raw')"
+dataset_manager/static/index.html:1486:                                class="flex-1 py-1.5 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="dc_viewer_tab_raw">
+dataset_manager/static/index.html:1494:                    <div data-tab-pane="dc_viewer" data-tab-name="devices" class="space-y-4">
+dataset_manager/static/index.html:1671:                    <div data-tab-pane="dc_viewer" data-tab-name="params" class="space-y-4 hidden">
+dataset_manager/static/index.html:1782:                    <div data-tab-pane="dc_viewer" data-tab-name="raw" class="space-y-3.5 hidden">
+dataset_manager/static/index.html:1952:                                <span data-i18n="dc_ds_cap_undistort">저장 시 왜곡 보정 적용</span>
+dataset_manager/static/index.html:2164:                <input type="text" id="dupSrcName" readonly tabindex="-1" class="w-full bg-gray-900 border border-gray-700 rounded px-3 py-1.5 text-xs text-gray-400">
+dataset_manager/static/index.html:2317:                        class="flex-1 py-1.5 rounded text-[11px] font-bold bg-sky-600 text-white shadow transition" data-i18n="sensor_manual_tab_form">
+dataset_manager/static/index.html:2321:                        class="flex-1 py-1.5 rounded text-[11px] font-medium text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition" data-i18n="sensor_manual_tab_text">
+dataset_manager/static/index.html:2616:                            <div class="font-semibold text-emerald-200" data-i18n="dc_calib_fin_chk_undistort">데이터셋 이미지 왜곡 재보정 일괄 수행</div>
+dataset_manager/static/index.html:2617:                            <div class="text-[10px] text-gray-400 leading-relaxed" data-i18n="dc_calib_fin_chk_undistort_desc">무손실 원본(.raw_backup) 기준 새 K/D로 왜곡 보정 및 GT 좌표를 자동 변환합니다. (K 행렬 적용 자동 포함)</div>
+dataset_manager/static/index.html:2660:    <script src="/static/js/measurements.js?v=5.7"></script>

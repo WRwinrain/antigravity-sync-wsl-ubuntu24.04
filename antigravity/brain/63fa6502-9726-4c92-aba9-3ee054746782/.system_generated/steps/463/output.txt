@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+METRIC3D_RUNTIME_PATCH_OK

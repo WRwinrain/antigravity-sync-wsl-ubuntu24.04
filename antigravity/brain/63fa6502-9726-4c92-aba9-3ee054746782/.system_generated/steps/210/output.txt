@@ -1,0 +1,59 @@
+Duration: 55s
+Command exited with code 0.
+
+Command output:
+[Device] Using device: cuda
+[Mode] 단일 시나리오 모드: '02_8x8ToF_sample'
+
+######################################################################
+[Run Config] Marigold_marigold-depth-v1-1_rel | Model: marigold-depth-v1-1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median', 'foreground'], calibrators=auto, save=[depth:True, dist:True, K:True, npy:True, calib:True])
+######################################################################
+
+ -> [Scenario] 02_8x8ToF_sample 진행 중...
+    └── [완료] 다중 조건 보고서 저장: 8개 조건 -> comparison_summary.csv / .txt
+
+######################################################################
+[Run Config] DepthAnythingV2_dav2-large_rel_K | Model: dav2-large (depth_mode=relative, est_K=True, est_pts=False, kernel_size=auto, extract=['median', 'foreground'], calibrators=auto, save=[depth:True, dist:True, K:True, npy:True, calib:True])
+######################################################################
+
+ -> [Scenario] 02_8x8ToF_sample 진행 중...
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [Marigold_marigold-depth-v1-1_rel[vl53l5cx_8x8__ransac_local_scale__foreground]] 시나리오: 02_8x8ToF_sample | kernel=3px
+   - 측정 건수: 유효=4건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.1668m (104.08%) | 평균추론: 0.0020s (2.0ms, 약 506.84 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+▶ [DepthAnythingV2_dav2-large_rel_K[vl53l5cx_8x8__ransac_local_inv_affine__foreground]] 시나리오: 02_8x8ToF_sample | kernel=3px
+   - 측정 건수: 유효=4건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0770m (47.72%) | 평균추론: 0.0019s (1.9ms, 약 529.66 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+[Device] Using device: cuda
+[Mode] 단일 시나리오 모드: '01_1DToF_sample'
+
+######################################################################
+[Run Config] Marigold_marigold-depth-v1-1_rel | Model: marigold-depth-v1-1 (depth_mode=relative, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=auto, save=[depth:True, dist:True, K:False, npy:True, calib:True])
+######################################################################
+
+ -> [Scenario] 01_1DToF_sample 진행 중...
+    └── [완료] 다중 조건 보고서 저장: 1개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [Marigold_marigold-depth-v1-1_rel[vl53l1x_1d__scale__median]] 시나리오: 01_1DToF_sample | kernel=3px
+   - 측정 건수: 유효=4건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.2947m (174.67%) | 평균추론: 0.0021s (2.1ms, 약 477.95 FPS) | 피크VRAM: 순수 0.0MB (예약 0.0MB)
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+[PASS] Multi-condition benchmark (8x8 + 1D, linear + inverse, all save flags=True) PASSED!
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'pandas'

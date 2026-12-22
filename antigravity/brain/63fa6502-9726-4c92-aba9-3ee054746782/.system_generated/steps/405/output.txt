@@ -1,0 +1,41 @@
+Command exited with code 0.
+
+Command output:
+ M MDV/__init__.py
+ M MDV/analysis.py
+ M MDV/calibrators/__init__.py
+ M MDV/calibrators/inverse.py
+ M MDV/calibrators/linear.py
+ M MDV/calibrators/registry.py
+ M MDV/estimators/marigold.py
+ M MDV/estimators/metadepth.py
+ M MDV/estimators/metric3d.py
+ M MDV/estimators/nddepth.py
+ M MDV/io.py
+ M MDV/sensors/__init__.py
+ M MDV/sensors/registry.py
+ M MDV/sensors/tof_zone.py
+ M dataset_manager/routers/images.py
+ M dataset_manager/routers/scenarios.py
+ M dataset_manager/services/image_service.py
+ M dataset_manager/static/index.html
+ M dataset_manager/static/js/canvas.js
+ M dataset_manager/static/js/explorer.js
+ M dataset_manager/static/js/i18n.js
+ M dataset_manager/static/js/main.js
+ M dataset_manager/static/js/measurements.js
+ M dataset_manager/static/js/state.js
+ M depth_algo/metric3d/mono/model/decode_heads/HourGlassDecoder.py
+ M execute_all.py
+ M export_chart_datasets.py
+ M scripts/1.run_unidepth.py
+ M scripts/2.run_metric3d.py
+ M scripts/3.run_zoedepth.py
+ M scripts/4.run_depth_anything.py
+ M scripts/5.run_nddepth.py
+ M scripts/6.run_patchrefinerv2.py
+ M scripts/7.run_metadepth.py
+ M scripts/8.run_marigold.py
+?? MDV/depth_eval.py
+?? MDV/sensors/sw_anchor.py
+?? dataset_manager/static/js/depth_gt.js

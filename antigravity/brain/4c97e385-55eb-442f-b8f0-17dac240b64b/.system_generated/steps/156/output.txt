@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+-    기존 v2.0 단일 센서 구조(`sensor_data` + `sensor_calibration`)를 모두 호환합니다.
+=== export_chart_datasets.py diff highlights ===
++++ b/export_chart_datasets.py
++def parse_config_folder(
++        "total_time_s",
++        "total_time_ms",
++    # inference_time_ms / inference_time_s 및 total_time_ms / total_time_s 상호 보완
++    if "total_time_ms" not in df.columns and "total_time_s" in df.columns:
++        df["total_time_ms"] = df["total_time_s"] * 1000.0
++    elif "total_time_s" not in df.columns and "total_time_ms" in df.columns:
++        df["total_time_s"] = df["total_time_ms"] / 1000.0
++    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 순수 추론·전체 처리 시간 및 속도-정확도 Pareto Trade-off 비교)
++    has_total_col = "total_time_ms" in df.columns
++            df.dropna(subset=["total_time_ms"])
++                )["total_time_ms"].dropna()
++            # raw/none이 없는 경우(상대 깊이 + 센서 보정 등): 유효 total_time이 있는 조건 중 최저 MAPE 조건 선택
++                    if cgrp["total_time_ms"].dropna().empty:
++                        )["total_time_ms"].dropna()
++        )["total_time_ms"].dropna()
++def build_chart10_sensor_calibration_comparison(df: pd.DataFrame) -> pd.DataFrame:
++    """10) chart10_sensor_calibration_comparison (센서 × 보정기 × 깊이추출모드 조건별 성능 비교표)"""
++            img_dedup["total_time_ms"].dropna()
++            if "total_time_ms" in img_dedup.columns
++def load_depth_eval_data(
++def build_chart11_depth_accuracy_comparison(depth_df: pd.DataFrame) -> pd.DataFrame:
++    """11) chart11_depth_accuracy_comparison (순수 미보정 절대 깊이 모델별 깊이 추정 정확도 비교표)"""
++        _save(c10_sensor_calib, "chart10_sensor_calibration_comparison.csv", index=False)
++        _save(c11_depth_accuracy, "chart11_depth_accuracy_comparison.csv", index=False)
++        cats_ref8 = Reference(ws8, min_col=1, max_col=idx_offset, min_row=h8a + 1, max_row=r8_chart_end)
++            Reference(ws8, min_col=inf_ms_col, max_col=inf_ms_col, min_row=h8a, max_row=r8_chart_end),
++                Reference(ws8, min_col=tot_ms_col, max_col=tot_ms_col, min_row=h8a, max_row=r8_chart_end),
++            Reference(ws8, min_col=inf_fps_col, max_col=inf_fps_col, min_row=h8a, max_row=r8_chart_end),
++                Reference(ws8, min_col=tot_fps_col, max_col=tot_fps_col, min_row=h8a, max_row=r8_chart_end),
++def export_depth_only_excel(xlsx_path: str, c11_depth_accuracy: pd.DataFrame) -> bool:
++    c11_depth_accuracy = build_chart11_depth_accuracy_comparison(depth_df)
++        print(f"• [안내] 거리 평가 CSV 없음 ({exc}) → 순수 깊이 정확도(Chart 11) 단독 추출을 진행합니다.")
++        c11_csv_path = os.path.join(csv_dir, "chart11_depth_accuracy_comparison.csv")
++        c1_a, c1_b, c1_c = build_chart1_algorithm_range_performance(df)
++        c2_mean, c2_std, c2_all = build_chart2_best_backbone_by_distance(df)
++        c3_dist, c3_members = build_chart3_distance_overall_and_groups(df)
++        c4_top, c4_matrix = build_chart4_best_model_per_distance(df)
++        c5_matrices, c5_combined = build_chart5_angle_pitch_yaw_heatmap(df)
++        c6_all, c6_sr, c6_vsr, c6_detail = build_chart6_track_abcd_comparison(df)
++        c7_summary, c7_by_dist = build_chart7_single_vs_multi_object(df)
++        c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)
++        c9_vram_backbone, c9_vram_all_cfg = build_chart9_vram_comparison(df)
++        c10_sensor_calib = build_chart10_sensor_calibration_comparison(df)
++        xlsx_ok = export_excel_workbook_with_charts(

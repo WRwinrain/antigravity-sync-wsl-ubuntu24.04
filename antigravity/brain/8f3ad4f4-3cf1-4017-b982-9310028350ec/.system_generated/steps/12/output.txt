@@ -1,0 +1,90 @@
+Command exited with code 0.
+
+Command output:
+MDV/estimators/base.py:91:    inference_time_s: Optional[float] = None  # 순수 모델 추론 소요 시간 (단위: 초)
+MDV/estimators/base.py:104:    inference_time_s: Optional[float] = None
+MDV/estimators/base.py:136:        torch.cuda.synchronize()
+MDV/estimators/base.py:207:            torch.cuda.synchronize()
+MDV/estimators/base.py:389:                torch.cuda.synchronize()
+MDV/estimators/base.py:394:            t0 = time.perf_counter()
+MDV/estimators/base.py:398:                torch.cuda.synchronize()
+MDV/estimators/base.py:408:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:428:                torch.cuda.synchronize()
+MDV/estimators/base.py:433:            t0 = time.perf_counter()
+MDV/estimators/base.py:437:                torch.cuda.synchronize()
+MDV/estimators/base.py:447:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:472:        t0 = time.perf_counter()
+MDV/estimators/base.py:475:        result.inference_time_s = time.perf_counter() - t0
+MDV/depth_eval.py:190:    inf_time_s = getattr(output, "inference_time_s", None)
+MDV/depth_eval.py:240:                "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+MDV/depth_eval.py:241:                "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+MDV/depth_eval.py:485:        "inference_time_s",
+MDV/depth_eval.py:486:        "inference_time_ms",
+MDV/io.py:458:        "inference_time_s",
+MDV/io.py:459:        "inference_time_ms",
+MDV/io.py:578:        if total_stats.get("mean_inference_time_s") is not None:
+MDV/io.py:579:            mean_t_s = total_stats["mean_inference_time_s"]
+MDV/io.py:580:            mean_t_ms = total_stats["mean_inference_time_ms"]
+MDV/io.py:582:            min_t_s = total_stats["min_inference_time_s"]
+MDV/io.py:583:            max_t_s = total_stats["max_inference_time_s"]
+MDV/io.py:584:            tot_t_s = total_stats["total_inference_time_s"]
+MDV/analysis.py:194:        t_s = it.get("inference_time_s")
+MDV/analysis.py:257:        "mean_inference_time_s": mean_inf_s,
+MDV/analysis.py:258:        "mean_inference_time_ms": mean_inf_s * 1000.0 if mean_inf_s is not None else None,
+MDV/analysis.py:259:        "min_inference_time_s": float(np.min(inf_times)) if inf_times else None,
+MDV/analysis.py:260:        "max_inference_time_s": float(np.max(inf_times)) if inf_times else None,
+MDV/analysis.py:261:        "total_inference_time_s": float(np.sum(inf_times)) if inf_times else None,
+MDV/analysis.py:498:        inf_time_s = getattr(output, "inference_time_s", None)
+MDV/analysis.py:516:            "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+MDV/analysis.py:517:            "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+MDV/analysis.py:590:        mean_inf_s = run.get("mean_inference_time_s")
+MDV/analysis.py:752:        float(m["inference_time_s"])
+MDV/analysis.py:754:        if m.get("inference_time_s") is not None
+MDV/analysis.py:755:        and np.isfinite(m["inference_time_s"])
+MDV/analysis.py:756:        and m["inference_time_s"] > 0
+MDV/analysis.py:772:        "mean_inference_time_s": mean_t,
+MDV/analysis.py:980:                inference_time_s=getattr(output, "inference_time_s", None),
+MDV/analysis.py:1527:                        "inference_time_s": getattr(output, "inference_time_s", None),
+MDV/analysis.py:1715:                            "mean_inference_time_s": infer_summary["mean_inference_time_s"],
+MDV/analysis.py:1736:                            "mean_inference_time_s": (
+MDV/analysis.py:1737:                                best_tot.get("mean_inference_time_s")
+MDV/analysis.py:1739:                                else infer_summary["mean_inference_time_s"]
+MDV/analysis.py:1783:                        "mean_inference_time_s": infer_summary["mean_inference_time_s"],
+MDV/analysis.py:1850:                    "mean_inference_time_s": (
+MDV/analysis.py:1851:                        tot_stats.get("mean_inference_time_s")
+MDV/analysis.py:1853:                        else infer_summary["mean_inference_time_s"]
+execute_all.py:1678:    pipeline_start = time.perf_counter()
+execute_all.py:1735:        t0 = time.perf_counter()
+execute_all.py:1743:            elapsed = time.perf_counter() - t0
+execute_all.py:1744:            print(f"\n=== [{task_name}] 정상 완료 (소요 시간: {elapsed:.2f}초) ===")
+execute_all.py:1750:                "elapsed_s": elapsed,
+execute_all.py:1753:            elapsed = time.perf_counter() - t0
+execute_all.py:1755:            print(f"\n=== [{task_name}] 사용자 중단 완료 (경과 시간: {elapsed:.2f}초) ===")
+execute_all.py:1761:                "elapsed_s": elapsed,
+execute_all.py:1765:            elapsed = time.perf_counter() - t0
+execute_all.py:1767:                f"\n[오류 발생] {task_name} 실행 실패 (종료 코드: {e.returncode}, 소요 시간: {elapsed:.2f}초)",
+execute_all.py:1775:                "elapsed_s": elapsed,
+execute_all.py:1780:            elapsed = time.perf_counter() - t0
+execute_all.py:1790:                "elapsed_s": elapsed,
+execute_all.py:1795:    total_elapsed = time.perf_counter() - pipeline_start
+execute_all.py:1807:            f"시간: {float(rec['elapsed_s']):.2f}s"
+execute_all.py:1810:    print(f" 총 소요 시간: {total_elapsed:.2f}초 ({total_elapsed / 60.0:.2f}분)")
+export_chart_datasets.py:24:  8) chart8_inference_time_and_tradeoff  : 사전학습 모델별 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교
+export_chart_datasets.py:497:        "inference_time_s",
+export_chart_datasets.py:498:        "inference_time_ms",
+export_chart_datasets.py:516:    # inference_time_ms / inference_time_s 상호 보완
+export_chart_datasets.py:517:    if "inference_time_ms" not in df.columns and "inference_time_s" in df.columns:
+export_chart_datasets.py:518:        df["inference_time_ms"] = df["inference_time_s"] * 1000.0
+export_chart_datasets.py:519:    elif "inference_time_s" not in df.columns and "inference_time_ms" in df.columns:
+export_chart_datasets.py:520:        df["inference_time_s"] = df["inference_time_ms"] / 1000.0
+export_chart_datasets.py:1187:def build_chart8_inference_time_and_tradeoff(
+export_chart_datasets.py:1190:    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 추론 시간 및 속도-정확도 Pareto Trade-off 비교)
+export_chart_datasets.py:1199:    has_time_col = "inference_time_ms" in df.columns
+export_chart_datasets.py:1202:            df.dropna(subset=["inference_time_ms"])
+export_chart_datasets.py:1214:                "inference_time_ms"
+export_chart_datasets.py:1276:            img_time_df[img_time_df["config_folder"] == cfg]["inference_time_ms"].dropna()
+export_chart_datasets.py:1707:    _save(c8_backbone, "chart8_inference_time_and_tradeoff.csv", index=True)
+export_chart_datasets.py:1708:    _save(c8_all_cfg, "chart8_inference_time_all_tracks.csv", index=True)
+export_chart_datasets.py:2296:    # Sheet 8: chart8_inference_time (사전학습 모델별 추론 시간 및 속도-정확도 Trade-off)
+export_chart_datasets.py:2298:    ws8 = wb.create_sheet(title="chart8_inference_time")
+export_chart_datasets.py:2566:        c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)

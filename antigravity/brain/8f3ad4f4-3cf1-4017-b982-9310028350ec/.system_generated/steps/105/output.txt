@@ -1,0 +1,1013 @@
+Command exited with code 0.
+
+Command output:
+diff --git a/export_chart_datasets.py b/export_chart_datasets.py
+index 33429b8..77fc303 100644
+--- a/export_chart_datasets.py
++++ b/export_chart_datasets.py
+@@ -79,9 +79,10 @@ KNOWN_ALGORITHM_PREFIXES = [
+     "MetaDepth",
+     "ZoeDepth",
+     "NDDepth",
++    "Marigold",
+ ]
+ 
+-# 보고서 7대 표준 알고리즘 정렬 순서
++# 보고서 표준 알고리즘 정렬 순서 (8대 알고리즘: 절대 깊이 7종 + 상대 깊이 Marigold)
+ REPORT_7_ALGORITHMS = [
+     "UniDepthV2",
+     "Metric3D_V2",
+@@ -90,6 +91,7 @@ REPORT_7_ALGORITHMS = [
+     "NDDepth",
+     "PatchRefinerV2",
+     "MetaDepth",
++    "Marigold",
+ ]
+ 
+ TRACK_ORDER = ["Track A", "Track B", "Track C", "Track D"]
+@@ -132,7 +134,7 @@ def unify_report_algorithm_family(algorithm: str) -> str:
+ 
+ 
+ def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+-    """시나리오명(예: CamA_D0.3_sg, CamB_D3.0_mt)에서 camera, distance_m, object_mode(sg/mt), range_group을 파싱합니다."""
++    """시나리오명(예: CamA_D0.3_sg, CamB_D3.0_mt, T2_D3.0_CA_S2)에서 camera, distance_m, object_mode, range_group을 파싱합니다."""
+     s = scenario_name.strip()
+     pattern = r"^(Cam[A-Za-z0-9]+)_D([0-9]+(?:\.[0-9]+)?)_(sg|mt)$"
+     match = re.match(pattern, s)
+@@ -146,7 +148,22 @@ def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+             "range_group": classify_range_group(dist_val),
+         }
+ 
+-    cam_match = re.search(r"(Cam[A-Za-z0-9]+)", s)
++    # T2 센서 테스트 시나리오 규칙 지원 (예: T2_D3.0_CA_S2)
++    t2_pattern = r"^T\d+_D([0-9]+(?:\.[0-9]+)?)_(C[A-Za-z0-9]+)(?:_(S\d+|sg|mt))?$"
++    t2_match = re.match(t2_pattern, s, flags=re.IGNORECASE)
++    if t2_match:
++        dist_val = float(t2_match.group(1))
++        cam_code = t2_match.group(2).upper()
++        suffix = (t2_match.group(3) or "unknown").lower()
++        return {
++            "scenario": s,
++            "camera": cam_code,
++            "distance_m": dist_val,
++            "object_mode": suffix,
++            "range_group": classify_range_group(dist_val),
++        }
++
++    cam_match = re.search(r"(Cam[A-Za-z0-9]+|\bC[A-Z]\b)", s)
+     dist_match = re.search(r"D([0-9]+(?:\.[0-9]+)?)", s)
+     dist_val = float(dist_match.group(1)) if dist_match else np.nan
+     if "_sg" in s.lower():
+@@ -165,11 +182,15 @@ def parse_scenario_name(scenario_name: str) -> Dict[str, Any]:
+     }
+ 
+ 
+-def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+-    """{설정_폴더명}에서 algorithm, algorithm_group(7대 분류), backbone_model, track(Track A~D)을 분리합니다."""
++def parse_config_folder(
++    config_folder: str,
++    condition_id: Optional[str] = None,
++) -> Dict[str, Any]:
++    """{설정_폴더명} 및 선택적 다중 조건 ID에서 algorithm, backbone_model, depth_mode, track(Track A~D)을 분리합니다."""
+     working = config_folder.strip()
+     has_pts = False
+     has_k = False
++    has_rel = False
+ 
+     if working.endswith("_pts"):
+         has_pts = True
+@@ -182,6 +203,10 @@ def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+             has_k = True
+             working = working[:-2]
+ 
++    if working.endswith("_rel"):
++        has_rel = True
++        working = working[:-4]
++
+     algorithm = None
+     backbone_model = None
+     for prefix in KNOWN_ALGORITHM_PREFIXES:
+@@ -208,8 +233,7 @@ def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+     else:
+         track = "Track D"
+ 
+-    # 사전학습 모델+트랙 식별용 표시 라벨
+-    suffix_tag = ""
++    # 사전학습 모델+트랙(+상대깊이/보정조건) 식별용 표시 라벨
+     if has_k and has_pts:
+         suffix_tag = " [Track D: K+Pts]"
+     elif has_pts:
+@@ -219,12 +243,23 @@ def parse_config_folder(config_folder: str) -> Dict[str, Any]:
+     else:
+         suffix_tag = " [Track A]"
+ 
++    if has_rel:
++        suffix_tag = f" [Rel]{suffix_tag}"
++
++    effective_config_folder = (
++        f"{config_folder}[{condition_id}]" if condition_id else config_folder
++    )
++    cond_label = f" ({condition_id})" if condition_id else ""
++
+     return {
+-        "config_folder": config_folder,
+-        "algorithm": algorithm,  # 세부 알고리즘명 (DepthAnythingV2, DepthAnythingV3 구분)
+-        "algorithm_7": unify_report_algorithm_family(algorithm),  # 보고서 7대 알고리즘명
++        "base_config_folder": config_folder,
++        "config_folder": effective_config_folder,
++        "condition_id": condition_id or "raw__none__median",
++        "is_relative": has_rel,
++        "algorithm": algorithm,  # 세부 알고리즘명 (DepthAnythingV2, DepthAnythingV3 등 구분)
++        "algorithm_7": unify_report_algorithm_family(algorithm),  # 보고서 표준 알고리즘 패밀리명
+         "backbone_model": backbone_model,
+-        "model_with_track": f"{backbone_model}{suffix_tag}",
++        "model_with_track": f"{backbone_model}{suffix_tag}{cond_label}",
+         "track": track,
+         "est_K": has_k,
+         "est_pts": has_pts,
+@@ -253,7 +288,7 @@ def load_dataset_shooting_angles(
+             continue
+ 
+         for entry_name in sorted(os.listdir(scenario_path)):
+-            if entry_name == "calibration" or entry_name.startswith("."):
++            if entry_name in ("calibration", "sensor_calibration") or entry_name.startswith("."):
+                 continue
+             img_dir = os.path.join(scenario_path, entry_name)
+             if not os.path.isdir(img_dir):
+@@ -302,19 +337,21 @@ def load_and_preprocess_data(
+     result_dir: str = "test_result",
+     dataset_dir: str = "test_dataset",
+ ) -> pd.DataFrame:
+-    """test_result/ 하위의 모든 result_*_result.csv를 재귀적으로 탐색하여 통합 DataFrame으로 병합·전처리합니다.
++    """test_result/ 하위의 단일 조건(result_*_result.csv) 및 다중 조건(conditions/<cond>/result_*.csv) CSV를
++    재귀적으로 탐색하여 통합 DataFrame으로 병합·전처리합니다.
+     촬영 각도(pitch/yaw/roll)는 결과 CSV의 shooting_* 컬럼을 1순위로 사용하고,
+     누락된 경우 dataset_dir 내 이미지 메타 JSON의 shooting_angle을 폴백으로 참조합니다.
+     """
+     if not os.path.exists(result_dir):
+         raise FileNotFoundError(f"결과 디렉터리를 찾을 수 없습니다: '{result_dir}'")
+ 
+-    pattern = os.path.join(result_dir, "**", "result_*_result.csv")
+-    csv_files = sorted(glob.glob(pattern, recursive=True))
++    single_files = glob.glob(os.path.join(result_dir, "**", "result_*_result.csv"), recursive=True)
++    cond_files = glob.glob(os.path.join(result_dir, "**", "conditions", "*", "result_*.csv"), recursive=True)
++    csv_files = sorted(set(single_files) | set(cond_files))
+ 
+     if not csv_files:
+         raise FileNotFoundError(
+-            f"'{result_dir}' 하위에서 'result_*_result.csv' 파일을 찾을 수 없습니다."
++            f"'{result_dir}' 하위에서 결과 CSV('result_*_result.csv' 또는 'conditions/*/result_*.csv')를 찾을 수 없습니다."
+         )
+ 
+     angle_by_folder, angle_by_raw = load_dataset_shooting_angles(dataset_dir)
+@@ -324,7 +361,17 @@ def load_and_preprocess_data(
+         rel_path = os.path.relpath(csv_path, result_dir)
+         parts = os.path.normpath(rel_path).split(os.sep)
+ 
+-        if len(parts) >= 3:
++        condition_id: Optional[str] = None
++        if "conditions" in parts:
++            c_idx = parts.index("conditions")
++            if c_idx >= 2 and c_idx + 1 < len(parts):
++                scenario_name = parts[c_idx - 2]
++                config_folder = parts[c_idx - 1]
++                condition_id = parts[c_idx + 1]
++            else:
++                scenario_name = parts[0] if parts else "UnknownScenario"
++                config_folder = parts[1] if len(parts) > 1 else "UnknownConfig"
++        elif len(parts) >= 3:
+             scenario_name = parts[-3]
+             config_folder = parts[-2]
+         else:
+@@ -344,13 +391,31 @@ def load_and_preprocess_data(
+             continue
+ 
+         sc_meta = parse_scenario_name(scenario_name)
+-        cfg_meta = parse_config_folder(config_folder)
++        cfg_meta = parse_config_folder(config_folder, condition_id=condition_id)
+ 
+         for k, v in sc_meta.items():
+             df_part[k] = v
+         for k, v in cfg_meta.items():
+             df_part[k] = v
+ 
++        # 센서/보정 조건 컬럼 정규화 (구버전 CSV 하위 호환)
++        if "depth_mode" not in df_part.columns:
++            df_part["depth_mode"] = "relative" if cfg_meta["is_relative"] else "metric"
++        else:
++            df_part["depth_mode"] = df_part["depth_mode"].fillna(
++                "relative" if cfg_meta["is_relative"] else "metric"
++            )
++        for col_name, default_val in (
++            ("sensor_id", "raw"),
++            ("sensor_type", "none"),
++            ("calibrator_id", "none"),
++            ("depth_extract_mode", "median"),
++        ):
++            if col_name not in df_part.columns:
++                df_part[col_name] = default_val
++            else:
++                df_part[col_name] = df_part[col_name].fillna(default_val)
++
+         if "method" not in df_part.columns:
+             df_part["method"] = cfg_meta["track"]
+ 
+@@ -431,6 +496,8 @@ def load_and_preprocess_data(
+         "shooting_roll_deg",
+         "inference_time_s",
+         "inference_time_ms",
++        "total_time_s",
++        "total_time_ms",
+         "model_vram_mb",
+         "peak_vram_allocated_mb",
+         "peak_vram_reserved_mb",
+@@ -448,12 +515,17 @@ def load_and_preprocess_data(
+             np.nan,
+         )
+ 
+-    # inference_time_ms / inference_time_s 상호 보완
++    # inference_time_ms / inference_time_s 및 total_time_ms / total_time_s 상호 보완
+     if "inference_time_ms" not in df.columns and "inference_time_s" in df.columns:
+         df["inference_time_ms"] = df["inference_time_s"] * 1000.0
+     elif "inference_time_s" not in df.columns and "inference_time_ms" in df.columns:
+         df["inference_time_s"] = df["inference_time_ms"] / 1000.0
+ 
++    if "total_time_ms" not in df.columns and "total_time_s" in df.columns:
++        df["total_time_ms"] = df["total_time_s"] * 1000.0
++    elif "total_time_s" not in df.columns and "total_time_ms" in df.columns:
++        df["total_time_s"] = df["total_time_ms"] / 1000.0
++
+     # 파생 지표 추가
+     df["accuracy_pct"] = np.where(
+         df["error_rate_pct"].notna(),
+@@ -1122,15 +1194,16 @@ def build_chart7_single_vs_multi_object(
+ def build_chart8_inference_time_and_tradeoff(
+     df: pd.DataFrame,
+ ) -> Tuple[pd.DataFrame, pd.DataFrame]:
+-    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 추론 시간 및 속도-정확도 Pareto Trade-off 비교)
++    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 순수 추론·전체 처리 시간 및 속도-정확도 Pareto Trade-off 비교)
+     - 추가 권장 2 반영:
+-      * 동일 이미지 내 다중 측정 타겟 중복을 제거한 이미지 단위 순수 추론 시간(ms, s, FPS) 집계
++      * 동일 이미지 내 다중 측정 타겟 중복을 제거한 이미지 단위 순수 추론 시간(ms, s, FPS) 및
++        전체 처리 시간(이미지 로드 + 추론 + 보정 + 절대 거리 계산; ms, s, FPS) 집계
+       * 각 사전학습 모델의 Short Range MAPE(%), Very Short Range MAPE(%), Overall MAPE(%)를 병기하여
+         속도(FPS/ms) 대비 정확도(MAPE) Pareto 최적 모델 도출 지원
+-    - Table 8-A: 사전학습 백본 모델별(backbone_model 단위) 추론 시간 및 정확도 비교 (메인 차트 연결)
+-    - Table 8-B: 전체 설정별(backbone_model × Track A~D) 세부 추론 시간 및 정확도 비교
++    - Table 8-A: 사전학습 백본 모델별(backbone_model 단위) 순수 추론/전체 처리 시간 및 정확도 비교 (메인 차트 연결)
++    - Table 8-B: 전체 설정별(backbone_model × Track A~D) 세부 추론/전체 처리 시간 및 정확도 비교
+     """
+-    # 이미지 단위 추론 시간 중복 제거: (scenario, config_folder, image_name) 기준 첫 행
++    # 이미지 단위 순수 추론 시간 중복 제거: (scenario, config_folder, image_name) 기준 첫 행
+     has_time_col = "inference_time_ms" in df.columns
+     if has_time_col:
+         img_time_df = (
+@@ -1141,6 +1214,72 @@ def build_chart8_inference_time_and_tradeoff(
+     else:
+         img_time_df = pd.DataFrame()
+ 
++    # 이미지 단위 전체 처리 시간 중복 제거: 보정/추출 조건마다 달라지므로 조건 키 포함
++    cond_dedup_cols = [
++        c
++        for c in ("scenario", "config_folder", "sensor_id", "calibrator_id", "depth_extract_mode", "image_name")
++        if c in df.columns
++    ]
++    has_total_col = "total_time_ms" in df.columns
++    if has_total_col:
++        img_total_df = (
++            df.dropna(subset=["total_time_ms"])
++            .drop_duplicates(subset=cond_dedup_cols)
++            .copy()
++        )
++    else:
++        img_total_df = pd.DataFrame()
++
++    def _select_rep_total_series(grp_all: pd.DataFrame, tot_sub_df: pd.DataFrame) -> pd.Series:
++        """다중 조건이 혼재된 경우 raw/none 우선(없으면 최저 오차율 조건)의 이미지별 전체 처리 시간(ms) 반환."""
++        if tot_sub_df.empty:
++            return pd.Series(dtype=float)
++
++        has_cond_cols = {"sensor_id", "calibrator_id"}.issubset(tot_sub_df.columns)
++        if has_cond_cols:
++            raw_df = tot_sub_df[
++                (tot_sub_df["sensor_id"].astype(str) == "raw")
++                & (tot_sub_df["calibrator_id"].astype(str) == "none")
++            ]
++            if not raw_df.empty:
++                if "depth_extract_mode" in raw_df.columns:
++                    med_df = raw_df[raw_df["depth_extract_mode"].astype(str) == "median"]
++                    if not med_df.empty:
++                        raw_df = med_df
++                return raw_df.drop_duplicates(
++                    subset=["scenario", "config_folder", "image_name"]
++                )["total_time_ms"].dropna()
++
++            # raw/none이 없는 경우(상대 깊이 + 센서 보정 등): 유효 total_time이 있는 조건 중 최저 MAPE 조건 선택
++            cond_key_cols = [
++                c for c in ("sensor_id", "calibrator_id", "depth_extract_mode") if c in grp_all.columns
++            ]
++            if cond_key_cols:
++                best_key = None
++                best_err = float("inf")
++                for ckey, cgrp in grp_all.groupby(cond_key_cols, dropna=False):
++                    if cgrp["total_time_ms"].dropna().empty:
++                        continue
++                    err_m = float(cgrp["error_rate_pct"].dropna().mean()) if not cgrp["error_rate_pct"].dropna().empty else float("inf")
++                    if err_m < best_err:
++                        best_err = err_m
++                        best_key = ckey
++                if best_key is not None:
++                    if not isinstance(best_key, tuple):
++                        best_key = (best_key,)
++                    mask = pd.Series(True, index=tot_sub_df.index)
++                    for col, val in zip(cond_key_cols, best_key):
++                        mask &= (tot_sub_df[col] == val)
++                    sel_df = tot_sub_df[mask]
++                    if not sel_df.empty:
++                        return sel_df.drop_duplicates(
++                            subset=["scenario", "config_folder", "image_name"]
++                        )["total_time_ms"].dropna()
++
++        return tot_sub_df.drop_duplicates(
++            subset=["scenario", "config_folder", "image_name"]
++        )["total_time_ms"].dropna()
++
+     # 8-A: 사전학습 백본 모델(algorithm + backbone_model) 단위 요약 (Track 간 추론 시간 통합 및 대표 정확도 병기)
+     rows_8a: List[Dict[str, Any]] = []
+     for (alg, bb), grp in df.groupby(["algorithm", "backbone_model"]):
+@@ -1151,6 +1290,12 @@ def build_chart8_inference_time_and_tradeoff(
+             if not img_time_df.empty
+             else pd.Series(dtype=float)
+         )
++        tot_df_sub = (
++            img_total_df[(img_total_df["algorithm"] == alg) & (img_total_df["backbone_model"] == bb)]
++            if not img_total_df.empty
++            else pd.DataFrame()
++        )
++        tot_sub = _select_rep_total_series(grp, tot_df_sub)
+ 
+         # 동일 백본에 여러 Track이 있는 경우 가장 오차가 낮은 Track의 정확도를 해당 백본의 도달 가능 성능으로 표시
+         best_trk_name = "-"
+@@ -1177,17 +1322,32 @@ def build_chart8_inference_time_and_tradeoff(
+         mean_s = (mean_ms / 1000.0) if pd.notna(mean_ms) else np.nan
+         fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+ 
++        tot_mean_ms = float(tot_sub.mean()) if not tot_sub.empty else np.nan
++        tot_std_ms = float(tot_sub.std(ddof=1)) if len(tot_sub) > 1 else (0.0 if len(tot_sub) == 1 else np.nan)
++        tot_med_ms = float(tot_sub.median()) if not tot_sub.empty else np.nan
++        tot_min_ms = float(tot_sub.min()) if not tot_sub.empty else np.nan
++        tot_max_ms = float(tot_sub.max()) if not tot_sub.empty else np.nan
++        tot_mean_s = (tot_mean_ms / 1000.0) if pd.notna(tot_mean_ms) else np.nan
++        tot_fps = (1000.0 / tot_mean_ms) if (pd.notna(tot_mean_ms) and tot_mean_ms > 0) else np.nan
++
+         rows_8a.append({
+             "algorithm": alg,
+             "backbone_model": bb,
+             "최적 Track": best_trk_name,
+             "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
++            "평균 전체 처리 시간 (ms)": round(tot_mean_ms, 2) if pd.notna(tot_mean_ms) else np.nan,
+             "평균 추론 시간 (s)": round(mean_s, 3) if pd.notna(mean_s) else np.nan,
++            "평균 전체 처리 시간 (s)": round(tot_mean_s, 3) if pd.notna(tot_mean_s) else np.nan,
+             "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
++            "전체 처리 속도 (FPS)": round(tot_fps, 2) if pd.notna(tot_fps) else np.nan,
+             "추론 시간 중앙값 (ms)": round(med_ms, 2) if pd.notna(med_ms) else np.nan,
+             "추론 시간 표준편차 (ms)": round(std_ms, 2) if pd.notna(std_ms) else np.nan,
+             "최소 추론 시간 (ms)": round(min_ms, 2) if pd.notna(min_ms) else np.nan,
+             "최대 추론 시간 (ms)": round(max_ms, 2) if pd.notna(max_ms) else np.nan,
++            "전체 처리 시간 중앙값 (ms)": round(tot_med_ms, 2) if pd.notna(tot_med_ms) else np.nan,
++            "전체 처리 시간 표준편차 (ms)": round(tot_std_ms, 2) if pd.notna(tot_std_ms) else np.nan,
++            "최소 전체 처리 시간 (ms)": round(tot_min_ms, 2) if pd.notna(tot_min_ms) else np.nan,
++            "최대 전체 처리 시간 (ms)": round(tot_max_ms, 2) if pd.notna(tot_max_ms) else np.nan,
+             "Short Range MAPE (1.5~3.0m, %)": round(best_sr_mape, 2) if pd.notna(best_sr_mape) else np.nan,
+             "Very Short Range MAPE (0.3~1.0m, %)": round(best_vsr_mape, 2) if pd.notna(best_vsr_mape) else np.nan,
+             "Overall MAPE (0.3~3.0m, %)": round(best_all_mape, 2) if pd.notna(best_all_mape) else np.nan,
+@@ -1202,7 +1362,7 @@ def build_chart8_inference_time_and_tradeoff(
+             na_position="last",
+         ).set_index(["algorithm", "backbone_model"])
+ 
+-    # 8-B: 설정 폴더별 (backbone_model × Track 전체) 추론 시간 상세표
++    # 8-B: 설정 폴더별 (backbone_model × Track 전체) 추론/전체 처리 시간 상세표
+     rows_8b: List[Dict[str, Any]] = []
+     for (alg, bb, trk, cfg), grp in df.groupby(
+         ["algorithm", "backbone_model", "track", "config_folder"]
+@@ -1212,19 +1372,30 @@ def build_chart8_inference_time_and_tradeoff(
+             if not img_time_df.empty
+             else pd.Series(dtype=float)
+         )
++        tot_df_sub = (
++            img_total_df[img_total_df["config_folder"] == cfg]
++            if not img_total_df.empty
++            else pd.DataFrame()
++        )
++        tot_sub = _select_rep_total_series(grp, tot_df_sub)
++
+         sr_v = grp[grp["distance_m"] >= 1.5]["error_rate_pct"].dropna()
+         vsr_v = grp[grp["distance_m"] <= 1.0]["error_rate_pct"].dropna()
+         all_v = grp["error_rate_pct"].dropna()
+ 
+         mean_ms = float(t_sub.mean()) if not t_sub.empty else np.nan
+         fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
++        tot_mean_ms = float(tot_sub.mean()) if not tot_sub.empty else np.nan
++        tot_fps = (1000.0 / tot_mean_ms) if (pd.notna(tot_mean_ms) and tot_mean_ms > 0) else np.nan
+ 
+         rows_8b.append({
+             "algorithm": alg,
+             "backbone_model": bb,
+             "track": trk,
+             "평균 추론 시간 (ms)": round(mean_ms, 2) if pd.notna(mean_ms) else np.nan,
++            "평균 전체 처리 시간 (ms)": round(tot_mean_ms, 2) if pd.notna(tot_mean_ms) else np.nan,
+             "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
++            "전체 처리 속도 (FPS)": round(tot_fps, 2) if pd.notna(tot_fps) else np.nan,
+             "Short Range MAPE (1.5~3.0m, %)": round(float(sr_v.mean()), 2) if not sr_v.empty else np.nan,
+             "Very Short Range MAPE (0.3~1.0m, %)": round(float(vsr_v.mean()), 2) if not vsr_v.empty else np.nan,
+             "Overall MAPE (0.3~3.0m, %)": round(float(all_v.mean()), 2) if not all_v.empty else np.nan,
+@@ -1398,6 +1569,195 @@ def build_chart9_vram_comparison(
+     return df_9a, df_9b
+ 
+ 
++def build_chart10_sensor_calibration_comparison(df: pd.DataFrame) -> pd.DataFrame:
++    """10) chart10_sensor_calibration_comparison (센서 × 보정기 × 깊이추출모드 조건별 성능 비교표)"""
++    group_cols = [
++        "algorithm_7",
++        "backbone_model",
++        "depth_mode",
++        "sensor_id",
++        "calibrator_id",
++        "depth_extract_mode",
++    ]
++    rows: List[Dict[str, Any]] = []
++    for keys, grp in df.groupby(group_cols, dropna=False):
++        alg7, bb, dmode, sid, cid, ext_m = keys
++        err_pct = grp["error_rate_pct"].dropna()
++        err_m = grp["error_m"].dropna()
++        if err_pct.empty:
++            continue
++        pass_cnt = int((err_pct < 5.0).sum())
++        pass_pct = (pass_cnt / len(err_pct)) * 100.0
++
++        img_dedup = grp.drop_duplicates(subset=["scenario", "config_folder", "image_name"])
++        inf_ms_s = (
++            img_dedup["inference_time_ms"].dropna()
++            if "inference_time_ms" in img_dedup.columns
++            else pd.Series(dtype=float)
++        )
++        tot_ms_s = (
++            img_dedup["total_time_ms"].dropna()
++            if "total_time_ms" in img_dedup.columns
++            else pd.Series(dtype=float)
++        )
++        mean_inf_ms = float(inf_ms_s.mean()) if not inf_ms_s.empty else np.nan
++        mean_tot_ms = float(tot_ms_s.mean()) if not tot_ms_s.empty else np.nan
++        tot_fps = (1000.0 / mean_tot_ms) if (pd.notna(mean_tot_ms) and mean_tot_ms > 0) else np.nan
++
++        rows.append({
++            "algorithm": str(alg7),
++            "backbone_model": str(bb),
++            "depth_mode": str(dmode),
++            "sensor_id": str(sid),
++            "calibrator_id": str(cid),
++            "depth_extract_mode": str(ext_m),
++            "측정 건수 (N)": int(len(err_pct)),
++            "평균 오차율 (MAPE, %)": round(float(err_pct.mean()), 2),
++            "표준편차 (SD, %)": round(float(err_pct.std(ddof=1)), 2) if len(err_pct) > 1 else 0.0,
++            "최대 오차율 (Max, %)": round(float(err_pct.max()), 2),
++            "평균 절대 오차 (cm)": round(float(err_m.mean()) * 100.0, 2) if not err_m.empty else np.nan,
++            "5% 미만 통과율 (%)": round(pass_pct, 1),
++            "평균 순수 추론 시간 (ms)": round(mean_inf_ms, 2) if pd.notna(mean_inf_ms) else np.nan,
++            "평균 전체 처리 시간 (ms)": round(mean_tot_ms, 2) if pd.notna(mean_tot_ms) else np.nan,
++            "전체 처리 속도 (FPS)": round(tot_fps, 2) if pd.notna(tot_fps) else np.nan,
++        })
++
++    out = pd.DataFrame(rows)
++    if not out.empty:
++        out = out.sort_values(
++            ["평균 오차율 (MAPE, %)", "평균 절대 오차 (cm)"],
++            ascending=[True, True],
++            na_position="last",
++        ).reset_index(drop=True)
++    return out
++
++
++def load_depth_eval_data(
++    result_dir: str,
++    dataset_dir: str = "test_dataset",
++) -> pd.DataFrame:
++    """test_result/ 하위에서 순수(Raw) 깊이 정확도 평가 CSV(depth_eval_*.csv)를 모두 로드합니다."""
++    pattern = os.path.join(result_dir, "**", "depth_eval_*.csv")
++    csv_files = sorted(
++        p
++        for p in glob.glob(pattern, recursive=True)
++        if not os.path.basename(p).startswith("depth_eval_summary_")
++    )
++    if not csv_files:
++        return pd.DataFrame()
++
++    frames: List[pd.DataFrame] = []
++    for csv_path in csv_files:
++        rel_path = os.path.relpath(csv_path, result_dir)
++        parts = os.path.normpath(rel_path).split(os.sep)
++        if len(parts) >= 3:
++            scenario_name = parts[-3]
++            config_folder = parts[-2]
++        else:
++            scenario_name = parts[0] if len(parts) >= 2 else "UnknownScenario"
++            config_folder = os.path.splitext(os.path.basename(csv_path))[0]
++
++        try:
++            df_part = pd.read_csv(csv_path)
++        except Exception as exc:
++            print(f"[경고] 깊이 평가 CSV 로드 실패 (스킵): {csv_path} ({exc})")
++            continue
++
++        if df_part.empty:
++            continue
++
++        sc_meta = parse_scenario_name(scenario_name)
++        cfg_meta = parse_config_folder(config_folder)
++        for k, v in sc_meta.items():
++            df_part[k] = v
++        for k, v in cfg_meta.items():
++            df_part[k] = v
++        frames.append(df_part)
++
++    if not frames:
++        return pd.DataFrame()
++
++    depth_df = pd.concat(frames, ignore_index=True)
++    numeric_cols = [
++        "gt_z_m",
++        "pred_z_m",
++        "signed_err_m",
++        "abs_err_m",
++        "abs_rel_pct",
++        "signed_rel_pct",
++        "sq_rel",
++        "log_err",
++        "delta_ratio",
++        "roi_std_m",
++        "roi_iqr_m",
++        "valid_px",
++        "total_px",
++        "distance_m",
++    ]
++    for col in numeric_cols:
++        if col in depth_df.columns:
++            depth_df[col] = pd.to_numeric(depth_df[col], errors="coerce")
++
++    return depth_df
++
++
++def build_chart11_depth_accuracy_comparison(depth_df: pd.DataFrame) -> pd.DataFrame:
++    """11) chart11_depth_accuracy_comparison (순수 미보정 절대 깊이 모델별 깊이 추정 정확도 비교표)"""
++    if depth_df is None or depth_df.empty:
++        return pd.DataFrame()
++
++    from MDV.depth_eval import calc_depth_accuracy_metrics
++
++    group_cols = ["algorithm_7", "backbone_model", "track"]
++    rows: List[Dict[str, Any]] = []
++
++    for keys, grp in depth_df.groupby(group_cols, dropna=False):
++        alg7, bb, trk = keys
++        valid_grp = grp.dropna(subset=["gt_z_m", "pred_z_m"])
++        valid_grp = valid_grp[(valid_grp["gt_z_m"] > 0) & (valid_grp["pred_z_m"] > 0)]
++        if valid_grp.empty:
++            continue
++
++        recs = valid_grp.to_dict(orient="records")
++        m = calc_depth_accuracy_metrics(recs)
++        if not m:
++            continue
++
++        rows.append({
++            "algorithm": str(alg7),
++            "backbone_model": str(bb),
++            "track": str(trk),
++            "샘플 수 (N)": int(m["count"]),
++            "이미지 수": int(m["image_count"]),
++            "평균 GT 깊이 (m)": round(float(m["mean_gt_z_m"]), 3),
++            "AbsRel (%)": round(float(m["abs_rel_pct"]), 2),
++            "Signed Rel Bias (%)": round(float(m["signed_rel_bias_pct"]), 2),
++            "MAE (cm)": round(float(m["mae_cm"]), 2),
++            "RMSE (cm)": round(float(m["rmse_cm"]), 2),
++            "Signed Bias (cm)": round(float(m["signed_bias_cm"]), 2),
++            "SqRel": round(float(m["sq_rel"]), 4),
++            "RMSE log": round(float(m["rmse_log"]), 4),
++            "SiLog": round(float(m["silog"]), 2) if m.get("silog") is not None else np.nan,
++            "Spearman ρ": round(float(m["spearman_rho"]), 4) if m.get("spearman_rho") is not None else np.nan,
++            "δ1 (%)": round(float(m["delta1_pct"]), 1),
++            "δ2 (%)": round(float(m["delta2_pct"]), 1),
++            "δ3 (%)": round(float(m["delta3_pct"]), 1),
++            "<5% 통과율 (%)": round(float(m["pass_lt5_pct"]), 1),
++            "<10% 통과율 (%)": round(float(m["pass_lt10_pct"]), 1),
++            "평균 ROI Std (cm)": round(float(m["mean_roi_std_cm"]), 2) if m.get("mean_roi_std_cm") is not None else np.nan,
++            "평균 ROI IQR (cm)": round(float(m["mean_roi_iqr_cm"]), 2) if m.get("mean_roi_iqr_cm") is not None else np.nan,
++        })
++
++    out = pd.DataFrame(rows)
++    if not out.empty:
++        out = out.sort_values(
++            ["AbsRel (%)", "RMSE (cm)"],
++            ascending=[True, True],
++            na_position="last",
++        ).reset_index(drop=True)
++    return out
++
++
+ # ==============================================================================
+ # 4. 개별 CSV 저장 함수
+ # ==============================================================================
+@@ -1425,6 +1785,8 @@ def export_all_csvs(
+     c8_all_cfg: pd.DataFrame,
+     c9_vram_backbone: pd.DataFrame,
+     c9_vram_all_cfg: pd.DataFrame,
++    c10_sensor_calib: Optional[pd.DataFrame] = None,
++    c11_depth_accuracy: Optional[pd.DataFrame] = None,
+ ) -> List[str]:
+     """9종 차트 집계 데이터셋(보조 테이블 포함)을 utf-8-sig 인코딩으로 개별 CSV 파일에 저장합니다."""
+     os.makedirs(csv_dir, exist_ok=True)
+@@ -1474,6 +1836,14 @@ def export_all_csvs(
+     _save(c9_vram_backbone, "chart9_vram_comparison.csv", index=True)
+     _save(c9_vram_all_cfg, "chart9_vram_all_tracks.csv", index=True)
+ 
++    # 10) 센서 × 보정기 × 추출모드 조건별 성능 비교
++    if c10_sensor_calib is not None and not c10_sensor_calib.empty:
++        _save(c10_sensor_calib, "chart10_sensor_calibration_comparison.csv", index=False)
++
++    # 11) 순수(Raw) 절대 깊이 추정 정확도 비교
++    if c11_depth_accuracy is not None and not c11_depth_accuracy.empty:
++        _save(c11_depth_accuracy, "chart11_depth_accuracy_comparison.csv", index=False)
++
+     return saved_paths
+ 
+ 
+@@ -1504,6 +1874,8 @@ def export_excel_workbook_with_charts(
+     c8_all_cfg: pd.DataFrame,
+     c9_vram_backbone: pd.DataFrame,
+     c9_vram_all_cfg: pd.DataFrame,
++    c10_sensor_calib: Optional[pd.DataFrame] = None,
++    c11_depth_accuracy: Optional[pd.DataFrame] = None,
+ ) -> bool:
+     """openpyxl을 사용하여 9종 차트 데이터셋을 시트별로 기록하고,
+     서식(헤더 디자인, 0.00 숫자 포맷, 열 너비 자동 맞춤) 및 Excel 네이티브 차트를 내장합니다.
+@@ -2056,7 +2428,7 @@ def export_excel_workbook_with_charts(
+         start_row=1,
+         start_col=1,
+         include_index=True,
+-        section_title="8-A. 사전학습 모델별 평균 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교",
++        section_title="8-A. 사전학습 모델별 평균 순수 추론 / 전체 처리 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교",
+         int_columns={"측정 이미지 수 (N_images)"},
+     )
+     write_dataframe_block(
+@@ -2065,7 +2437,7 @@ def export_excel_workbook_with_charts(
+         start_row=r8a_end + 3,
+         start_col=1,
+         include_index=True,
+-        section_title="8-B. 전체 설정별(사전학습 모델 × Track A~D) 세부 추론 시간 및 정확도 일람",
++        section_title="8-B. 전체 설정별(사전학습 모델 × Track A~D) 세부 추론 / 전체 처리 시간 및 정확도 일람",
+         int_columns={"측정 이미지 수 (N_images)"},
+     )
+     autofit_columns(ws8)
+@@ -2075,38 +2447,78 @@ def export_excel_workbook_with_charts(
+     r8_chart_end = h8a + valid_time_rows if valid_time_rows > 0 else r8a_end
+ 
+     if r8_chart_end > h8a:
++        idx_offset = int(getattr(c8_backbone.index, "nlevels", 2))
++        col_pos_8a = {col: idx_offset + 1 + i for i, col in enumerate(c8_backbone.columns)}
++        has_tot_ms = (
++            "평균 전체 처리 시간 (ms)" in c8_backbone.columns
++            and bool(c8_backbone["평균 전체 처리 시간 (ms)"].notna().any())
++        )
++        has_tot_fps = (
++            "전체 처리 속도 (FPS)" in c8_backbone.columns
++            and bool(c8_backbone["전체 처리 속도 (FPS)"].notna().any())
++        )
++
++        cats_ref8 = Reference(ws8, min_col=1, max_col=idx_offset, min_row=h8a + 1, max_row=r8_chart_end)
++
+         bar8_ms = BarChart()
+         bar8_ms.type = "bar"  # 긴 모델명 가독성을 위한 가로 막대그래프
+         bar8_ms.style = 10
+-        bar8_ms.title = "사전학습 모델별 1장당 평균 추론 시간 (ms, 낮을수록 빠름)"
+-        bar8_ms.x_axis.title = "평균 추론 시간 (ms)"
++        bar8_ms.grouping = "clustered"
++        bar8_ms.title = (
++            "사전학습 모델별 1장당 순수 추론 vs 전체 처리 시간 (ms, 낮을수록 빠름)"
++            if has_tot_ms
++            else "사전학습 모델별 1장당 평균 추론 시간 (ms, 낮을수록 빠름)"
++        )
++        bar8_ms.x_axis.title = "평균 소요 시간 (ms)"
+         bar8_ms.y_axis.title = "Algorithm / Backbone Model"
+         bar8_ms.width = 24
+         bar8_ms.height = 15
+ 
+-        # col 4: 평균 추론 시간 (ms)
+-        data_ref8_ms = Reference(ws8, min_col=4, max_col=4, min_row=h8a, max_row=r8_chart_end)
+-        cats_ref8 = Reference(ws8, min_col=1, max_col=2, min_row=h8a + 1, max_row=r8_chart_end)
+-        bar8_ms.add_data(data_ref8_ms, titles_from_data=True)
++        inf_ms_col = col_pos_8a["평균 추론 시간 (ms)"]
++        bar8_ms.add_data(
++            Reference(ws8, min_col=inf_ms_col, max_col=inf_ms_col, min_row=h8a, max_row=r8_chart_end),
++            titles_from_data=True,
++        )
++        if has_tot_ms:
++            tot_ms_col = col_pos_8a["평균 전체 처리 시간 (ms)"]
++            bar8_ms.add_data(
++                Reference(ws8, min_col=tot_ms_col, max_col=tot_ms_col, min_row=h8a, max_row=r8_chart_end),
++                titles_from_data=True,
++            )
++        else:
++            bar8_ms.legend = None
+         bar8_ms.set_categories(cats_ref8)
+-        bar8_ms.legend = None
+         ws8.add_chart(bar8_ms, f"{get_column_letter(c8a_end + 2)}2")
+ 
+         # 초당 처리 속도(FPS) 비교 차트
+         bar8_fps = BarChart()
+         bar8_fps.type = "col"
+         bar8_fps.style = 11
+-        bar8_fps.title = "사전학습 모델별 초당 처리 속도 (FPS, 높을수록 빠름)"
++        bar8_fps.grouping = "clustered"
++        bar8_fps.title = (
++            "사전학습 모델별 순수 추론 vs 전체 처리 속도 (FPS, 높을수록 빠름)"
++            if has_tot_fps
++            else "사전학습 모델별 초당 처리 속도 (FPS, 높을수록 빠름)"
++        )
+         bar8_fps.y_axis.title = "FPS (Frames Per Second)"
+         bar8_fps.x_axis.title = "Algorithm / Backbone Model"
+         bar8_fps.width = 24
+         bar8_fps.height = 13
+ 
+-        # col 6: 초당 처리 속도 (FPS)
+-        data_ref8_fps = Reference(ws8, min_col=6, max_col=6, min_row=h8a, max_row=r8_chart_end)
+-        bar8_fps.add_data(data_ref8_fps, titles_from_data=True)
++        inf_fps_col = col_pos_8a["초당 처리 속도 (FPS)"]
++        bar8_fps.add_data(
++            Reference(ws8, min_col=inf_fps_col, max_col=inf_fps_col, min_row=h8a, max_row=r8_chart_end),
++            titles_from_data=True,
++        )
++        if has_tot_fps:
++            tot_fps_col = col_pos_8a["전체 처리 속도 (FPS)"]
++            bar8_fps.add_data(
++                Reference(ws8, min_col=tot_fps_col, max_col=tot_fps_col, min_row=h8a, max_row=r8_chart_end),
++                titles_from_data=True,
++            )
++        else:
++            bar8_fps.legend = None
+         bar8_fps.set_categories(cats_ref8)
+-        bar8_fps.legend = None
+         ws8.add_chart(bar8_fps, f"{get_column_letter(c8a_end + 2)}32")
+ 
+     # --------------------------------------------------------------------------
+@@ -2182,6 +2594,38 @@ def export_excel_workbook_with_charts(
+         bar9_gb.set_categories(cats_ref9)
+         ws9.add_chart(bar9_gb, f"{get_column_letter(c9a_end + 2)}32")
+ 
++    # ------------------------------------------------------------------
++    # Sheet 10: 센서 × 보정기 × 추출모드 조건별 성능 비교
++    # ------------------------------------------------------------------
++    if c10_sensor_calib is not None and not c10_sensor_calib.empty:
++        ws10 = wb.create_sheet("10_Sensor_Calibration")
++        write_df_to_sheet(
++            ws10,
++            c10_sensor_calib,
++            start_row=1,
++            start_col=1,
++            include_index=False,
++            section_title="10. 센서 × 보정기 × 깊이 추출 모드별 오차율 비교",
++            int_columns={"측정 건수 (N)"},
++        )
++        autofit_columns(ws10)
++
++    # ------------------------------------------------------------------
++    # Sheet 11: 순수(Raw) 절대 깊이 추정 정확도 비교
++    # ------------------------------------------------------------------
++    if c11_depth_accuracy is not None and not c11_depth_accuracy.empty:
++        ws11 = wb.create_sheet("11_Depth_Accuracy")
++        write_df_to_sheet(
++            ws11,
++            c11_depth_accuracy,
++            start_row=1,
++            start_col=1,
++            include_index=False,
++            section_title="11. 순수(Raw) 절대 깊이 추정 정확도 비교 (Manual Depth GT)",
++            int_columns={"샘플 수 (N)", "이미지 수"},
++        )
++        autofit_columns(ws11)
++
+     if default_ws in wb.worksheets and len(wb.worksheets) > 1:
+         wb.remove(default_ws)
+ 
+@@ -2189,6 +2633,28 @@ def export_excel_workbook_with_charts(
+     return True
+ 
+ 
++def export_depth_only_excel(xlsx_path: str, c11_depth_accuracy: pd.DataFrame) -> bool:
++    """거리 평가 CSV 없이 깊이 정확도 평가(depth_eval_*.csv)만 존재할 때 단독 Excel 워크북을 생성합니다."""
++    if c11_depth_accuracy is None or c11_depth_accuracy.empty:
++        return False
++    try:
++        from openpyxl import Workbook
++    except ImportError as exc:
++        print(f"[경고] 'openpyxl' 패키지가 없어 Excel 생성을 건너뜁니다 ({exc}).")
++        return False
++
++    os.makedirs(os.path.dirname(os.path.abspath(xlsx_path)), exist_ok=True)
++    wb = Workbook()
++    ws = wb.active
++    ws.title = "11_Depth_Accuracy"
++    cols = list(c11_depth_accuracy.columns)
++    ws.append(cols)
++    for row in c11_depth_accuracy.itertuples(index=False, name=None):
++        ws.append([None if pd.isna(v) else v for v in row])
++    wb.save(xlsx_path)
++    return True
++
++
+ # ==============================================================================
+ # 6. 메인 실행부
+ # ==============================================================================
+@@ -2215,84 +2681,112 @@ def main() -> None:
+     args = parser.parse_args()
+ 
+     print("=" * 88)
+-    print(" [Monocular Metric Depth Estimation] 보고서 차트용 집계 데이터셋(9종) 추출 시작")
++    print(" [Monocular Metric Depth Estimation] 보고서 차트용 집계 데이터셋(11종) 추출 시작")
+     print("=" * 88)
+ 
+-    # 1. 데이터 로드 및 전처리
+-    df = load_and_preprocess_data(
++    # 1. 데이터 로드 및 전처리 (거리 평가 CSV + 순수 깊이 평가 CSV)
++    depth_df = load_depth_eval_data(
+         result_dir=args.result_dir,
+         dataset_dir=args.dataset_dir,
+     )
+-    print(f"• 통합 로드 완료  : 총 {len(df):,} 행")
+-    print(f"  - 시나리오 수   : {df['scenario'].nunique()} 개")
+-    print(f"  - 거리 분포(m)  : {', '.join(f'{d:.1f}m' for d in sorted(df['distance_m'].dropna().unique()))}")
+-    print(f"  - 7대 알고리즘  : {', '.join(REPORT_7_ALGORITHMS)}")
+-    print(f"  - 세부 설정 수  : {df['config_folder'].nunique()} 종")
+-
+-    # 2. 9종 차트 집계 데이터셋 생성
+-    c1_a, c1_b, c1_c = build_chart1_algorithm_range_performance(df)
+-    c2_mean, c2_std, c2_all = build_chart2_best_backbone_by_distance(df)
+-    c3_dist, c3_members = build_chart3_distance_overall_and_groups(df)
+-    c4_top, c4_matrix = build_chart4_best_model_per_distance(df)
+-    c5_matrices, c5_combined = build_chart5_angle_pitch_yaw_heatmap(df)
+-    c6_all, c6_sr, c6_vsr, c6_detail = build_chart6_track_abcd_comparison(df)
+-    c7_summary, c7_by_dist = build_chart7_single_vs_multi_object(df)
+-    c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)
+-    c9_vram_backbone, c9_vram_all_cfg = build_chart9_vram_comparison(df)
+-
+-    # 3. 개별 CSV 저장 (utf-8-sig)
+-    csv_dir = os.path.join(args.output_dir, "csv")
+-    saved_csvs = export_all_csvs(
+-        csv_dir=csv_dir,
+-        c1_a=c1_a,
+-        c1_b=c1_b,
+-        c1_c=c1_c,
+-        c2_mean=c2_mean,
+-        c2_std=c2_std,
+-        c2_all=c2_all,
+-        c3_dist=c3_dist,
+-        c3_members=c3_members,
+-        c4_top=c4_top,
+-        c4_matrix=c4_matrix,
+-        c5_combined=c5_combined,
+-        c6_all=c6_all,
+-        c6_sr=c6_sr,
+-        c6_vsr=c6_vsr,
+-        c6_detail=c6_detail,
+-        c7_summary=c7_summary,
+-        c7_by_dist=c7_by_dist,
+-        c8_backbone=c8_backbone,
+-        c8_all_cfg=c8_all_cfg,
+-        c9_vram_backbone=c9_vram_backbone,
+-        c9_vram_all_cfg=c9_vram_all_cfg,
+-    )
++    c11_depth_accuracy = build_chart11_depth_accuracy_comparison(depth_df)
+ 
+-    # 4. 통합 Excel (.xlsx) 저장 및 네이티브 차트 내장
++    df: Optional[pd.DataFrame] = None
++    try:
++        df = load_and_preprocess_data(
++            result_dir=args.result_dir,
++            dataset_dir=args.dataset_dir,
++        )
++    except (FileNotFoundError, RuntimeError) as exc:
++        if c11_depth_accuracy.empty:
++            raise
++        print(f"• [안내] 거리 평가 CSV 없음 ({exc}) → 순수 깊이 정확도(Chart 11) 단독 추출을 진행합니다.")
++
++    csv_dir = os.path.join(args.output_dir, "csv")
+     xlsx_path = os.path.join(args.output_dir, "benchmark_chart_datasets.xlsx")
+-    xlsx_ok = export_excel_workbook_with_charts(
+-        xlsx_path=xlsx_path,
+-        c1_a=c1_a,
+-        c1_b=c1_b,
+-        c1_c=c1_c,
+-        c2_mean=c2_mean,
+-        c2_std=c2_std,
+-        c2_all=c2_all,
+-        c3_dist=c3_dist,
+-        c3_members=c3_members,
+-        c4_top=c4_top,
+-        c4_matrix=c4_matrix,
+-        c5_matrices=c5_matrices,
+-        c6_all=c6_all,
+-        c6_sr=c6_sr,
+-        c6_vsr=c6_vsr,
+-        c6_detail=c6_detail,
+-        c7_summary=c7_summary,
+-        c7_by_dist=c7_by_dist,
+-        c8_backbone=c8_backbone,
+-        c8_all_cfg=c8_all_cfg,
+-        c9_vram_backbone=c9_vram_backbone,
+-        c9_vram_all_cfg=c9_vram_all_cfg,
+-    )
++
++    if df is None:
++        os.makedirs(csv_dir, exist_ok=True)
++        c11_csv_path = os.path.join(csv_dir, "chart11_depth_accuracy_comparison.csv")
++        c11_depth_accuracy.to_csv(c11_csv_path, index=False, encoding="utf-8-sig")
++        saved_csvs = [c11_csv_path]
++        xlsx_ok = export_depth_only_excel(xlsx_path, c11_depth_accuracy)
++    else:
++        print(f"• 통합 로드 완료  : 총 {len(df):,} 행")
++        print(f"  - 시나리오 수   : {df['scenario'].nunique()} 개")
++        print(f"  - 거리 분포(m)  : {', '.join(f'{d:.1f}m' for d in sorted(df['distance_m'].dropna().unique()))}")
++        print(f"  - 표준 알고리즘 : {', '.join(REPORT_7_ALGORITHMS)}")
++        print(f"  - 세부 설정 수  : {df['config_folder'].nunique()} 종")
++        if not depth_df.empty:
++            print(f"  - 깊이 정확도   : 총 {len(depth_df):,} 건 ({len(c11_depth_accuracy)}개 모델 집계)")
++
++        # 2. 11종 차트 집계 데이터셋 생성
++        c1_a, c1_b, c1_c = build_chart1_algorithm_range_performance(df)
++        c2_mean, c2_std, c2_all = build_chart2_best_backbone_by_distance(df)
++        c3_dist, c3_members = build_chart3_distance_overall_and_groups(df)
++        c4_top, c4_matrix = build_chart4_best_model_per_distance(df)
++        c5_matrices, c5_combined = build_chart5_angle_pitch_yaw_heatmap(df)
++        c6_all, c6_sr, c6_vsr, c6_detail = build_chart6_track_abcd_comparison(df)
++        c7_summary, c7_by_dist = build_chart7_single_vs_multi_object(df)
++        c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)
++        c9_vram_backbone, c9_vram_all_cfg = build_chart9_vram_comparison(df)
++        c10_sensor_calib = build_chart10_sensor_calibration_comparison(df)
++
++        # 3. 개별 CSV 저장 (utf-8-sig)
++        saved_csvs = export_all_csvs(
++            csv_dir=csv_dir,
++            c1_a=c1_a,
++            c1_b=c1_b,
++            c1_c=c1_c,
++            c2_mean=c2_mean,
++            c2_std=c2_std,
++            c2_all=c2_all,
++            c3_dist=c3_dist,
++            c3_members=c3_members,
++            c4_top=c4_top,
++            c4_matrix=c4_matrix,
++            c5_combined=c5_combined,
++            c6_all=c6_all,
++            c6_sr=c6_sr,
++            c6_vsr=c6_vsr,
++            c6_detail=c6_detail,
++            c7_summary=c7_summary,
++            c7_by_dist=c7_by_dist,
++            c8_backbone=c8_backbone,
++            c8_all_cfg=c8_all_cfg,
++            c9_vram_backbone=c9_vram_backbone,
++            c9_vram_all_cfg=c9_vram_all_cfg,
++            c10_sensor_calib=c10_sensor_calib,
++            c11_depth_accuracy=c11_depth_accuracy,
++        )
++
++        # 4. 통합 Excel (.xlsx) 저장 및 네이티브 차트 내장
++        xlsx_ok = export_excel_workbook_with_charts(
++            xlsx_path=xlsx_path,
++            c1_a=c1_a,
++            c1_b=c1_b,
++            c1_c=c1_c,
++            c2_mean=c2_mean,
++            c2_std=c2_std,
++            c2_all=c2_all,
++            c3_dist=c3_dist,
++            c3_members=c3_members,
++            c4_top=c4_top,
++            c4_matrix=c4_matrix,
++            c5_matrices=c5_matrices,
++            c6_all=c6_all,
++            c6_sr=c6_sr,
++            c6_vsr=c6_vsr,
++            c6_detail=c6_detail,
++            c7_summary=c7_summary,
++            c7_by_dist=c7_by_dist,
++            c8_backbone=c8_backbone,
++            c8_all_cfg=c8_all_cfg,
++            c9_vram_backbone=c9_vram_backbone,
++            c9_vram_all_cfg=c9_vram_all_cfg,
++            c10_sensor_calib=c10_sensor_calib,
++            c11_depth_accuracy=c11_depth_accuracy,
++        )
+ 
+     print("\n" + "-" * 88)
+     print(" [생성된 파일 목록]")

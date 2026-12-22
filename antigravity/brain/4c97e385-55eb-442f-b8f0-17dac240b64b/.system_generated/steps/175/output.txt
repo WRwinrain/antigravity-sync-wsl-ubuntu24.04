@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+합계 408
+drwxr-xr-x 18 winrain winrain   4096 12월 22 17:56 .
+dr-xr-xr-x  3 winrain winrain     60 12월 22 18:02 ..
+drwxr-xr-x  8 winrain winrain   4096 12월 22 17:00 .git
+-rw-r--r--  1 winrain winrain    630 12월 22 17:59 .gitignore
+drwxr-xr-x  2 winrain winrain   4096 10월 21 22:37 .vscode
+drwxr-xr-x  7 winrain winrain   4096 12월 22 13:40 MDV
+-rw-r--r--  1 winrain winrain  15689 12월 22 17:50 README.md
+drwxrwxrwx  2 winrain winrain   4096 12월 22 17:46 __pycache__
+drwxr-xr-x  3 winrain winrain   4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain   4096 12월  1 11:43 checkpoint
+drwxrwxrwx  4 winrain winrain   4096 12월 16 12:42 data_collector
+drwxr-xr-x  8 winrain winrain   4096 12월 21 11:34 dataset_manager
+drwxrwxrwx 10 winrain winrain   4096 12월 21 16:29 depth_algo
+-rw-r--r--  1 winrain winrain  83190 12월 22 17:46 execute_all.py
+-rw-r--r--  1 winrain winrain 128442 12월 22 17:17 export_chart_datasets.py
+-rw-r--r--  1 winrain winrain  38653 12월 22 17:50 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain  30578 12월 22 17:50 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain    877 11월 25 17:04 note.md
+drwxr-xr-x  3 winrain winrain   4096 12월  1 11:40 report_chart_data
+drwxr-xr-x  2 winrain winrain   4096 12월 21 17:22 requires
+drwxrwxrwx  3 winrain winrain   4096 12월 21 17:17 scripts
+drwxr-xr-x  2 winrain winrain   4096 12월 22 17:55 scripts_report
+drwxr-xr-x 10 winrain winrain   4096 12월 22 17:53 test_dataset
+drwxr-xr-x  3 winrain winrain   4096 12월 22 15:20 test_result
+drwxr-xr-x  4 winrain winrain   4096 12월 21 17:19 venvs
+-rw-r--r--  1 winrain winrain  28853 12월 22 17:50 version.md
+=== scripts_report ===
+합계 8
+drwxr-xr-x  2 winrain winrain 4096 12월 22 17:55 .
+drwxr-xr-x 18 winrain winrain 4096 12월 22 17:56 ..
+=== grep export_chart_datasets / report_chart_data in *.md ===
+/home/winrain/projects/MonoDistVision/README.md:14:  - 시나리오·촬영 각도·보정 조건·깊이 정확도(Chart 1~11) CSV/TXT 요약 리포트 및 차트·엑셀 집계 자동화 (`export_chart_datasets.py`)
+/home/winrain/projects/MonoDistVision/README.md:38:├── export_chart_datasets.py    # 결과 CSV 집계 및 차트(1~11)/엑셀 리포트 생성
+/home/winrain/projects/MonoDistVision/README.md:74:├── report_chart_data/          # 집계된 차트 CSV 및 엑셀 리포트 출력 폴더
+/home/winrain/projects/MonoDistVision/README.md:89:`execute_all.py`, `export_chart_datasets.py`, `dataset_manager`, `checkerboard` 실행을 위한 경량 공용 환경입니다(PyTorch 불필요).
+/home/winrain/projects/MonoDistVision/README.md:182:`test_result/`에 누적된 CSV 결과(및 누락 시 `test_dataset/` 이미지 메타 JSON의 `shooting_angle`)를 집계하여 `report_chart_data/`에 차트용 CSV 및 엑셀 파일을 생성합니다.
+/home/winrain/projects/MonoDistVision/README.md:185:python export_chart_datasets.py --result-dir test_result --dataset-dir test_dataset
+/home/winrain/projects/MonoDistVision/module_guide_algorithm.md:56:├── export_chart_datasets.py    # 결과 CSV 집계 및 차트/엑셀 리포트 생성
+/home/winrain/projects/MonoDistVision/module_guide_algorithm.md:102:├── report_chart_data/          # 집계된 차트 CSV 및 엑셀 리포트 출력 폴더
+/home/winrain/projects/MonoDistVision/version.md:10:- **단계별 전체 처리 시간(End-to-End Processing Time) 계측 및 리포트·차트 통합 (`MDV/analysis.py`, `MDV/io.py`, `export_chart_datasets.py`)**
+/home/winrain/projects/MonoDistVision/version.md:13:  - `export_chart_datasets.py`: `total_time_s/ms` 자동 파싱·보완 및 **Chart 8**(순수 추론 시간/FPS + 전체 처리 시간/Total FPS 비교 차트)과 **Chart 10**(조건별 전체 처리 시간 집계) 확장
+/home/winrain/projects/MonoDistVision/version.md:48:- **차트 집계 확장 (`export_chart_datasets.py`)**
+/home/winrain/projects/MonoDistVision/version.md:139:- **촬영 각도 집계 방식 개선 (`export_chart_datasets.py`)**
+/home/winrain/projects/MonoDistVision/version.md:160:  - PyTorch 없이 공용 환경(`MDV_env`)에서 `execute_all.py`, `export_chart_datasets.py`, `generate_angle_mapping.py`, `dataset_manager`, `checkerboard`를 실행하기 위한 경량 공통 패키지 목록 정의
+/home/winrain/projects/MonoDistVision/version.md:182:- **`export_chart_datasets.py` 중복 항목 정리**
+/home/winrain/projects/MonoDistVision/version.md:224:  - 기존 `zeodepth`로 잘못 표기되어 있던 스크립트·설정 및 코드 내 명칭을 `zoedepth`로 수정 (`3.main_zoedepth.py`, `execute_all.py`, `export_chart_datasets.py` 등)

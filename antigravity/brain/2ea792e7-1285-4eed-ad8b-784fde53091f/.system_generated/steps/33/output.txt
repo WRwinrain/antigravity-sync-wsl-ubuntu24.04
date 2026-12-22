@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+408:        - `to(dtype, silence_dtype_warnings=False) → DiffusionPipeline` to return a pipeline with the specified
+410:        - `to(device, silence_dtype_warnings=False) → DiffusionPipeline` to return a pipeline with the specified
+412:        - `to(device=None, dtype=None, silence_dtype_warnings=False) → DiffusionPipeline` to return a pipeline with the
+423:            silence_dtype_warnings (`str`, *optional*, defaults to `False`):
+431:        silence_dtype_warnings = kwargs.pop("silence_dtype_warnings", False)
+588:                and not silence_dtype_warnings
+1231:        self.to("cpu", silence_dtype_warnings=True)
+1346:            self.to("cpu", silence_dtype_warnings=True)

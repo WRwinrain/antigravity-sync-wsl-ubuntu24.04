@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+945:        f"{abs(cs_def_cnc['miss_rate_type2']['diff']):.2f}%p (−{B['t2m_rel_vs_cnc']['default']:.1f}%, "
+952:        f"{t_def_c2['mean']:.2f} ms), GCL-D3QN cuts T2M by {abs(cs_def_c2['miss_rate_type2']['diff']):.2f}%p "
+1124:                f"{tm['diff']:+.2f}%p ({fmt_p_sci(tm['p_t_seed'])}, {tm['p_w_seed']:.4f})",
+1197:        f"savings by +2.4%p on default ({abl_def['GCL-D3QN (w/o Det. EEE, 10-act)']['eee_power_saving_pct']['mean']:.1f}% "
+1198:        f"→ {abl_def['GCL-D3QN (Proposed, 13d/5a)']['eee_power_saving_pct']['mean']:.1f}%) and +13.5%p on "
+---
+paper_scripts/build_manuscript_en_v5.py:2:Official English MDPI Sensors (Section: Sensor Networks) Manuscript Builder — Version 5 (v5).
+paper_scripts/build_manuscript_en_v5.py:12:Output: TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+paper_scripts/build_manuscript_en_v5.py:36:from paper_scripts.v5_metrics_helper import (
+paper_scripts/build_manuscript_en_v5.py:42:    load_v5_bundle,
+paper_scripts/build_manuscript_en_v5.py:46:OUT_DOCX = ROOT / "TSN_GCL_D3QN_Sensors_Draft_en_v5.docx"
+paper_scripts/build_manuscript_en_v5.py:172:def build_english_document_v5() -> None:
+paper_scripts/build_manuscript_en_v5.py:173:    B = load_v5_bundle()
+paper_scripts/build_manuscript_en_v5.py:895:            ["GCL hypercycle / sub-slot", "10.0 ms / 1.0 ms (10 slots)", "Seeds / training episodes", "10 [42,100,2024,7,123,2025,314,999,512,77] / 250 ep"],
+paper_scripts/build_manuscript_en_v5.py:900:            ["Reward weights (α,w_jit,β,w_eee)", "140, 10, 8, 18 (scale 0.01)", "PPO update / ent / KL", "Every 4 ep (4 ep, mb=32) / c_ent=0.02 / KL≤0.03"],
+paper_scripts/build_manuscript_en_v5.py:1127:                f"{en['diff']:+.4f} ({fmt_p_clean(ce['reward']['p_t_holm'])})",
+paper_scripts/build_manuscript_en_v5.py:1132:        ["Scenario", "Comparison", "R_ep Δ [95% CI]", "R_ep p_t / p_W", "T2 Miss Δ (p_t, p_W)", "P99 Δ (p_t)", "EdgeQ Δ (p_t)", "E Δ (p_ep,Holm)"],
+paper_scripts/build_manuscript_en_v5.py:1203:        f"eliminating the significant negative reversals seen in v4), while **every component improves mean reward, "
+paper_scripts/build_manuscript_en_v5.py:1482:        f"**Why v5 succeeds across all benchmarks and models:** Combining the zero-redundancy 13-dim class-aware "
+paper_scripts/build_manuscript_en_v5.py:1659:    assert "**" not in full_txt, "Literal ** markdown left in EN v5 DOCX!"
+paper_scripts/build_manuscript_en_v5.py:1660:    assert "crimson" not in full_txt.lower(), "Color-dependent word 'crimson' left in EN v5 DOCX!"
+paper_scripts/build_manuscript_en_v5.py:1665:    assert "_" not in chk_math, f"Raw underscore left in EN v5 DOCX: {[m.group(0) for m in re.finditer(r'.{0,10}_.{0,10}', chk_math)][:5]}"
+paper_scripts/build_manuscript_en_v5.py:1666:    assert "^" not in chk_math, f"Raw caret left in EN v5 DOCX: {[m.group(0) for m in re.finditer(r'.{0,10}\\^.{0,10}', chk_math)][:5]}"
+paper_scripts/build_manuscript_en_v5.py:1674:    body_blob = "\n".join(body_chunks).replace("[42,100,2024,7,123,2025,314,999,512,77]", "")
+paper_scripts/build_manuscript_en_v5.py:1692:    print(f"[OK] Generated v5 English MDPI Sensors manuscript: {OUT_DOCX}")
+paper_scripts/build_manuscript_en_v5.py:1700:    build_english_document_v5()
+paper_scripts/build_manuscript_kr_v5.py:2:Reproducible MDPI Sensors (Section: Sensor Networks) Korean Manuscript Builder — Version 5 (v5).
+paper_scripts/build_manuscript_kr_v5.py:3:100% structurally and numerically synchronized with `build_manuscript_en_v5.py`:
+paper_scripts/build_manuscript_kr_v5.py:12:Output: TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+paper_scripts/build_manuscript_kr_v5.py:40:from paper_scripts.v5_metrics_helper import (
+paper_scripts/build_manuscript_kr_v5.py:46:    load_v5_bundle,
+paper_scripts/build_manuscript_kr_v5.py:49:OUT_DOCX = ROOT / "TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx"
+paper_scripts/build_manuscript_kr_v5.py:338:def build_korean_document_v5() -> None:
+paper_scripts/build_manuscript_kr_v5.py:339:    B = load_v5_bundle()
+paper_scripts/build_manuscript_kr_v5.py:747:            ["GCL 사이클 / 서브 슬롯", "10.0 ms / 1.0 ms (10슬롯)", "독립 시드 / 에피소드", "10 [42,100,2024,7,123,2025,314,999,512,77] / 250 ep"],
+paper_scripts/build_manuscript_kr_v5.py:925:                f"{en['diff']:+.4f} ({fmt_p_clean(ce['reward']['p_t_holm'])})",
+paper_scripts/build_manuscript_kr_v5.py:931:        ["시나리오", "비교 대조", "R_ep Δ [95% CI]", "R_ep p_t / p_W", "T2 Miss Δ (p_t, p_W)", "P99 Δ (p_t)", "EdgeQ Δ (p_t)", "E Δ (p_ep,Holm)"],
+paper_scripts/build_manuscript_kr_v5.py:986:        f"표 8·그림 5(a)의 **10-시드 완전 Ablation**은 4가지 핵심 사실을 입증한다: (1) **5-행동 분해+CNC 매핑**이 압도적인 통계적 주동력이다(Vanilla D3QN {abl_def['Vanilla D3QN (Flat 70)']['reward']['mean']:.2f} → 제안 {abl_def['GCL-D3QN (Proposed, 13d/5a)']['reward']['mean']:.2f}, p_W = 0.0020, 10/10 승); (2) **결정론적 EEE(5-행동 vs. 10-행동)**는 불필요한 탐색 잡음을 제거해 EEE 절전율을 default +2.4%p({abl_def['GCL-D3QN (w/o Det. EEE, 10-act)']['eee_power_saving_pct']['mean']:.1f}% → {abl_def['GCL-D3QN (Proposed, 13d/5a)']['eee_power_saving_pct']['mean']:.1f}%), congested_edge +13.5%p({abl_cong['GCL-D3QN (w/o Det. EEE, 10-act)']['eee_power_saving_pct']['mean']:.1f}% → {abl_cong['GCL-D3QN (Proposed, 13d/5a)']['eee_power_saving_pct']['mean']:.1f}%) 높이며 양 레짐 모두 8/10 시드 우위이다; (3) **13-dim 클래스 인지 문맥·Shielded Mask·α_coop = 0.15**는 저경합 default에서 통계적 동등(전 변형 p_seed ≥ {min(ps_d_19['reward']['p_t_seed'], ps_d_10['reward']['p_t_seed'], ps_d_sh['reward']['p_t_seed'], ps_d_co['reward']['p_t_seed']):.2f}, v4의 유의한 역전 완전 해소)을 보이며, **병목 congested_edge에서는 전 구성요소가 평균 보상·T2M·P99를 단조 개선**한다(+19d {abl_cong['GCL-D3QN (+Global Mean, 19-dim)']['reward']['mean']:.2f}, 10d {abl_cong['GCL-D3QN (w/o Class Ctx, 10-dim)']['reward']['mean']:.2f}, w/o Mask {abl_cong['GCL-D3QN (w/o Shielded Mask)']['reward']['mean']:.2f}, 10-act EEE {abl_cong['GCL-D3QN (w/o Det. EEE, 10-act)']['reward']['mean']:.2f}, α=0 {abl_cong['GCL-D3QN (w/o Coop, α=0)']['reward']['mean']:.2f} vs. 제안 {abl_cong['GCL-D3QN (Proposed, 13d/5a)']['reward']['mean']:.2f}, 6–8/10 승; 개별 p_seed = {min(ps_c_10['reward']['p_t_seed'], ps_c_ee['reward']['p_t_seed'], ps_c_sh['reward']['p_t_seed'], ps_c_co['reward']['p_t_seed']):.2f}–{max(ps_c_10['reward']['p_t_seed'], ps_c_ee['reward']['p_t_seed'], ps_c_sh['reward']['p_t_seed'], ps_c_co['reward']['p_t_seed']):.2f}); (4) **4배 예산(1,000 ep) CleanRL GCL-PPO**(5 시드)는 양 시나리오에서 Type 3 IPDV 함정(default T3 = {pe_d['t3_mean_lat_ms']['mean']:.2f} ms, congested_edge T3 = {pe_c['t3_mean_lat_ms']['mean']:.2f} ms)에 고착된다. Type 3 수동 로컬 고정 진단(5 시드, 250 ep)에서는 default가 R_ep = {tf_d['reward']['mean']:.2f}(T2M {tf_d['miss_rate_type2']['mean']:.2f}%, 자율 GCL-D3QN 하회)로 회복되는 반면 congested_edge는 {tf_c['reward']['mean']:.2f}({tf_c['miss_rate_type2']['mean']:.2f}%)로 붕괴해, PPO가 Type 3 IPDV 함정과 큐 포화 하 On-Policy 불안정성을 동시에 겪음을 확인하였다.",
+paper_scripts/build_manuscript_kr_v5.py:1185:        f"**v5 구조 개선의 메커니즘:** 무중복 13-dim 클래스 인지 문맥과 5-행동 결정론적 EEE(14배 축소), 완화된 협력 보상(α_coop = 0.15)은 당해 사이클 비전 버스트 부분 관측성과 불필요한 EEE 탐색 잡음을 동시에 해소한다. 그 결과 사전치 오차를 제거한 CNC-2Pass 및 Work-Conserving 비상쇄 MEC 공유 대안 모델 하에서도 1위 불변성을 유지하였다. 또한 비상쇄 MEC 재학습과 Type 3 고정 진단으로 GCL-PPO의 Type 3 정체가 식 (5) 소거가 유발하는 1-스텝 RFC 3393 IPDV 함정 기인임을 명확히 규명하였다.",
+paper_scripts/build_manuscript_kr_v5.py:1311:    assert "**" not in full_txt, "Literal ** markdown left in KR v5 DOCX!"
+paper_scripts/build_manuscript_kr_v5.py:1312:    assert "crimson" not in full_txt.lower() and "적색" not in full_txt, "Color-dependent caption word left in KR v5 DOCX!"
+paper_scripts/build_manuscript_kr_v5.py:1317:    assert "_" not in chk_math, f"Raw underscore left in KR v5 DOCX: {[m.group(0) for m in re.finditer(r'.{0,10}_.{0,10}', chk_math)][:5]}"
+paper_scripts/build_manuscript_kr_v5.py:1318:    assert "^" not in chk_math, f"Raw caret left in KR v5 DOCX: {[m.group(0) for m in re.finditer(r'.{0,10}\\^.{0,10}', chk_math)][:5]}"
+paper_scripts/build_manuscript_kr_v5.py:1326:    body_blob = "\n".join(all_body_chunks).replace("[42,100,2024,7,123,2025,314,999,512,77]", "")
+paper_scripts/build_manuscript_kr_v5.py:1338:    assert seen_order == list(range(1, n_cited + 1)), f"KR v5 Citations out of order! len={len(seen_order)}"
+paper_scripts/build_manuscript_kr_v5.py:1341:    assert omml_count == 17, f"Expected 17 OMML equations in KR v5, found {omml_count}"
+paper_scripts/build_manuscript_kr_v5.py:1344:    print(f"[OK] Generated v5 Korean MDPI Sensors manuscript: {OUT_DOCX}")
+paper_scripts/build_manuscript_kr_v5.py:1352:    build_korean_document_v5()

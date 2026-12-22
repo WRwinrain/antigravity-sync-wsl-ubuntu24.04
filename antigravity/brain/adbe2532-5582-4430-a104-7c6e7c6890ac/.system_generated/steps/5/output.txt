@@ -1,0 +1,62 @@
+Command exited with code 0.
+
+Command output:
+paper_figures/out_v5:
+합계 4900
+drwxrwxrwx 2 winrain winrain   4096 12월 21 20:08 .
+drwxr-xr-x 6 winrain winrain   4096 12월 21 20:08 ..
+-rw-rw-rw- 1 winrain winrain  87428 12월 21 20:08 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 861632 12월 21 20:08 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain 110048 12월 21 20:09 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 680404 12월 21 20:09 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  89456 12월 21 20:09 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 619445 12월 21 20:09 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 117122 12월 21 20:08 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 627436 12월 21 20:08 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  94690 12월 21 20:08 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 613745 12월 21 20:08 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  80838 12월 21 20:09 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 498825 12월 21 20:09 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  54391 12월 21 20:08 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 443658 12월 21 20:08 fig7_s6_robustness.png
+
+paper_scripts:
+합계 948
+drwxr-xr-x  3 winrain winrain   4096 12월 21 19:27 .
+drwxr-xr-x 16 winrain winrain   4096 12월 21 20:10 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 21 20:09 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 12월 21 11:22 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain 111074 12월 21 13:12 build_manuscript_en_v4.py
+-rw-r--r--  1 winrain winrain 107137 12월 21 20:08 build_manuscript_en_v5.py
+-rw-r--r--  1 winrain winrain  94305 12월 21 11:21 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain 111070 12월 21 13:16 build_manuscript_kr_v4.py
+-rw-r--r--  1 winrain winrain  91342 12월 21 20:09 build_manuscript_kr_v5.py
+-rw-r--r--  1 winrain winrain  10935 12월 15 13:43 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  16042 12월 21 19:15 omml_eq.py
+-rw-r--r--  1 winrain winrain  23678 12월 21 11:53 references_registry.py
+-rw-r--r--  1 winrain winrain  10210 12월 21 13:07 v4_metrics_helper.py
+-rw-r--r--  1 winrain winrain  14292 12월 21 19:18 v5_metrics_helper.py
+
+results:
+합계 76
+drwxr-xr-x 19 winrain winrain 4096 12월  7 15:10 .
+drwxr-xr-x 16 winrain winrain 4096 12월 21 20:10 ..
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:11 20261123_151142_default
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:15 20261123_151531_heavy_vision
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:19 20261123_151932_strict_deadline
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:23 20261123_152311_congested_edge
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:26 20261123_152650_large_scale
+drwxr-xr-x  4 winrain winrain 4096 11월 23 15:46 20261123_154651_default
+drwxr-xr-x  4 winrain winrain 4096 11월 23 16:33 20261123_163313_default
+drwxrwxrwx  4 winrain winrain 4096 12월  7 13:23 20261207_132355_default
+drwxrwxrwx  4 winrain winrain 4096 12월  7 13:31 20261207_133111_heavy_vision
+drwxrwxrwx  4 winrain winrain 4096 12월  7 13:38 20261207_133826_strict_deadline
+drwxrwxrwx  4 winrain winrain 4096 12월  7 13:45 20261207_134517_congested_edge
+drwxrwxrwx  4 winrain winrain 4096 12월  7 13:52 20261207_135208_large_scale
+drwxrwxrwx  4 winrain winrain 4096 12월  7 14:44 20261207_144410_default
+drwxrwxrwx  4 winrain winrain 4096 12월  7 14:51 20261207_145109_heavy_vision
+drwxrwxrwx  4 winrain winrain 4096 12월  7 14:58 20261207_145806_strict_deadline
+drwxrwxrwx  4 winrain winrain 4096 12월  7 15:04 20261207_150432_congested_edge
+drwxrwxrwx  4 winrain winrain 4096 12월  7 15:10 20261207_151046_large_scale

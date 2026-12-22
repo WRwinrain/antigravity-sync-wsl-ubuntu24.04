@@ -1,0 +1,1 @@
+Applied 1 edit (1 replacement) in /home/winrain/projects/MonoDistVision/execute_all.py (+255/-15 lines).

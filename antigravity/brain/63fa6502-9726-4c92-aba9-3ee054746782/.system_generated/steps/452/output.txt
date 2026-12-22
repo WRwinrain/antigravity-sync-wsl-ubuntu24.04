@@ -1,0 +1,6 @@
+Command exited with code 128.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+fatal: '/home/winrain/projects/MonoDistVision/.git/index.lock'을 만들 수 없습니다: 읽기전용 파일 시스템

@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+v4/v5 internal jargon: 2 matches -> sample: ['v4', 'v5']
+percent-point notation %p: 19 matches -> sample: ['%p', '%p', '%p', '%p', '%p', '%p', '%p', '%p', '%p', '%p']
+non-standard math or unicode: 40 matches -> sample: ['↔', '→', '→', '→', '→', '→', '→', '←', '←', '←']
+Table 8 ambiguous labels: 2 matches -> sample: ['250 ep / 1,000 ep', 'CNC-Only / CNC-2Pass']
+missing space before citation: 0 matches -> sample: []
+undefined/mixed abbreviations: 117 matches -> sample: ['dim', 'dim', 'dim', 'dim', 'dim', 'dim', 'dim', 'dim', 'dim', 'dim']

@@ -1,0 +1,6 @@
+Duration: 13s
+Command exited with code 0.
+
+Command output:
+LOADED OK: hyden_da2_reldepth HyDenDepthAnything relative_inverse_depth
+PREDICT OK: shape= (64, 64) dtype= float32 depth_type= relative_inverse_depth min/max= 1.1434911489486694 2.427419900894165

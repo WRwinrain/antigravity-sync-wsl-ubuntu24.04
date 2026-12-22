@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+JSON 003 verified: {'point_id': 'depth_1', 'shape': 'box', 'box': [78, 63, 2379, 1045], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}
+py_compile passed for unidepth.py and analysis.py
+Traceback (most recent call last):
+  File "<stdin>", line 23, in <module>
+  File "<test>", line 159, in <module>
+TypeError: type 'NoneType' is not subscriptable

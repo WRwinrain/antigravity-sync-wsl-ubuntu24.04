@@ -1,0 +1,123 @@
+Command exited with code 0.
+
+Command output:
+         for sensor_id, entry in img_sensors.items():
+-            if not isinstance(entry, dict):
++            if str(sensor_id) in excluded_slots or not isinstance(entry, dict):
+                 continue
+             sc_entry = sc_sensors.get(sensor_id) if isinstance(sc_sensors, dict) else {}
+             sc_entry = sc_entry if isinstance(sc_entry, dict) else {}
+@@ -165,17 +251,24 @@ def extract_all_sensors_from_meta(
+                 "extrinsics": extrinsics,
+                 "sensor_data": sensor_data,
+             })
+-        if bundles:
+-            return bundles
+-
+-    # 2) v2.0 단일 센서 구조 폴백
+-    single = extract_sensor_from_meta(img_meta, scenario_meta)
+-    if single.get("enabled") and single.get("sensor_data") is not None:
+-        s_type = single.get("sensor_type") or "unknown_sensor"
+-        s_id = single.get("sensor_id") or s_type
+-        single["sensor_id"] = str(s_id)
+-        single["sensor_type"] = str(s_type)
+-        bundles.append(single)
++
++    # 2) v2.0 단일 센서 구조 폴백 (v3.0 물리 센서가 없을 때만)
++    if not bundles:
++        single = extract_sensor_from_meta(img_meta, scenario_meta)
++        if single.get("enabled") and single.get("sensor_data") is not None:
++            s_type = single.get("sensor_type") or "unknown_sensor"
++            s_id = single.get("sensor_id") or s_type
++            single["sensor_id"] = str(s_id)
++            single["sensor_type"] = str(s_type)
++            bundles.append(single)
++
++    # 3) 순수 SW 보정 기준점(depth_gt, use_for_calib=True) 추가 (선택)
++    if include_sw_anchor:
++        sw_bundle = extract_sw_anchor_bundle_from_meta(
++            img_meta, point_kernel_size=sw_point_kernel_size
++        )
++        if sw_bundle is not None:
++            bundles.append(sw_bundle)
+ 
+     return bundles
+ 
+@@ -234,10 +327,12 @@ def load_image_and_meta(
+     with open(json_path, "r", encoding="utf-8") as f:
+         meta_data = json.load(f)
+ 
+-    valid_exts = ("*.png", "*.jpg", "*.jpeg", "*.bmp")
+-    img_files = []
+-    for ext in valid_exts:
+-        img_files.extend(glob.glob(os.path.join(image_folder_path, ext)))
++    img_files = sorted([
++        os.path.join(image_folder_path, fname)
++        for fname in os.listdir(image_folder_path)
++        if os.path.isfile(os.path.join(image_folder_path, fname))
++        and os.path.splitext(fname)[1].lower() in VALID_IMAGE_EXTS
++    ])
+ 
+     if not img_files:
+         raise FileNotFoundError(
+@@ -362,6 +457,11 @@ def save_results_csv(csv_path: str, results_history: List[Dict[str, Any]]) -> No
+         "error_rate_pct",
+         "inference_time_s",
+         "inference_time_ms",
++        "load_time_ms",
++        "calib_time_ms",
++        "dist_calc_time_ms",
++        "total_time_s",
++        "total_time_ms",
+         "model_vram_mb",
+         "peak_vram_allocated_mb",
+         "peak_vram_reserved_mb",
+@@ -490,15 +590,45 @@ def save_summary_txt(
+             img_cnt = total_stats["image_count"]
+             f.write("-" * 70 + "\n")
+             f.write(
+-                f"- 이미지당 평균 추론 시간: {mean_t_s:.4f} s"
++                f"- 이미지당 평균 순수 추론 시간: {mean_t_s:.4f} s"
+                 f" ({mean_t_ms:.2f} ms | 약 {fps:.2f} FPS)\n"
+             )
+             f.write(
+-                f"- 최소 / 최대 추론 시간  : {min_t_s:.4f} s / {max_t_s:.4f} s\n"
++                f"- 최소 / 최대 순수 추론 시간  : {min_t_s:.4f} s / {max_t_s:.4f} s\n"
++            )
++            f.write(
++                f"- 시나리오 총 순수 추론 시간  : {tot_t_s:.4f} s (총 {img_cnt}장)\n"
++            )
++        if total_stats.get("mean_total_time_s") is not None:
++            mean_tot_s = total_stats["mean_total_time_s"]
++            mean_tot_ms = total_stats["mean_total_time_ms"]
++            tot_fps = total_stats["total_fps"]
++            min_tot_s = total_stats["min_total_time_s"]
++            max_tot_s = total_stats["max_total_time_s"]
++            sum_tot_s = total_stats["total_processing_time_s"]
++            tot_img_cnt = total_stats.get("total_time_image_count", total_stats.get("image_count", 0))
++            f.write("-" * 70 + "\n")
++            f.write(
++                f"- 이미지당 평균 전체 처리 시간: {mean_tot_s:.4f} s"
++                f" ({mean_tot_ms:.2f} ms | 약 {tot_fps:.2f} FPS)\n"
++            )
++            f.write(
++                f"- 최소 / 최대 전체 처리 시간  : {min_tot_s:.4f} s / {max_tot_s:.4f} s\n"
+             )
+             f.write(
+-                f"- 시나리오 총 추론 시간  : {tot_t_s:.4f} s (총 {img_cnt}장)\n"
++                f"- 시나리오 총 전체 처리 시간  : {sum_tot_s:.4f} s (총 {tot_img_cnt}장)\n"
+             )
++            parts = []
++            if total_stats.get("mean_load_time_ms") is not None:
++                parts.append(f"로드 {total_stats['mean_load_time_ms']:.2f} ms")
++            if total_stats.get("mean_inference_time_ms") is not None:
++                parts.append(f"추론 {total_stats['mean_inference_time_ms']:.2f} ms")
++            if total_stats.get("mean_calib_time_ms") is not None:
++                parts.append(f"보정 {total_stats['mean_calib_time_ms']:.2f} ms")
++            if total_stats.get("mean_dist_calc_time_ms") is not None:
++                parts.append(f"거리계산 {total_stats['mean_dist_calc_time_ms']:.2f} ms")
++            if parts:
++                f.write(f"- 단계별 평균 소요 시간       : {' + '.join(parts)}\n")
+         if total_stats.get("max_peak_vram_allocated_mb") is not None:
+             model_vram = total_stats.get("mean_model_vram_mb", 0.0) or 0.0
+             mean_alloc = total_stats.get("mean_peak_vram_allocated_mb", 0.0) or 0.0

@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== default ===
+  GCL-D3QN vs CNC-Only (No RL)      : E diff=+0.01484 pt=1.8257e-07 pw=0.0020 | P99 diff=-0.8027 | EdgeQ diff=-0.2696
+  GCL-D3QN vs CNC-2Pass (Iter. BR)  : E diff=+0.01336 pt=2.3756e-07 pw=0.0020 | P99 diff=-0.3138 | EdgeQ diff=-0.1049
+  GCL-D3QN vs GCL-PPO (SOTA PG)     : E diff=+0.02274 pt=2.0828e-09 pw=0.0020 | P99 diff=-0.3782 | EdgeQ diff=-0.0973
+=== heavy_vision ===
+  GCL-D3QN vs CNC-Only (No RL)      : E diff=+0.01336 pt=1.331e-05 pw=0.0020 | P99 diff=-1.1862 | EdgeQ diff=-0.7702
+  GCL-D3QN vs CNC-2Pass (Iter. BR)  : E diff=+0.01097 pt=7.1206e-05 pw=0.0020 | P99 diff=-0.8012 | EdgeQ diff=-0.4747
+  GCL-D3QN vs GCL-PPO (SOTA PG)     : E diff=+0.04131 pt=1.6953e-06 pw=0.0020 | P99 diff=-7.7644 | EdgeQ diff=-3.1189
+=== strict_deadline ===
+  GCL-D3QN vs CNC-Only (No RL)      : E diff=+0.00634 pt=0.00016861 pw=0.0020 | P99 diff=-0.2520 | EdgeQ diff=-0.0009
+  GCL-D3QN vs CNC-2Pass (Iter. BR)  : E diff=+0.00429 pt=0.002734 pw=0.0059 | P99 diff=-0.0021 | EdgeQ diff=+0.0003
+  GCL-D3QN vs GCL-PPO (SOTA PG)     : E diff=+0.00897 pt=0.020913 pw=0.0039 | P99 diff=-0.3489 | EdgeQ diff=-0.0293
+=== congested_edge ===
+  GCL-D3QN vs CNC-Only (No RL)      : E diff=+0.00208 pt=0.3007 pw=0.2754 | P99 diff=-0.5454 | EdgeQ diff=-1.3295
+  GCL-D3QN vs CNC-2Pass (Iter. BR)  : E diff=+0.00171 pt=0.38476 pw=0.3750 | P99 diff=-0.6006 | EdgeQ diff=-1.1452
+  GCL-D3QN vs GCL-PPO (SOTA PG)     : E diff=+0.03334 pt=0.0061677 pw=0.0098 | P99 diff=-10.8369 | EdgeQ diff=-7.5628
+=== large_scale ===
+  GCL-D3QN vs CNC-Only (No RL)      : E diff=+0.02022 pt=6.9051e-06 pw=0.0020 | P99 diff=-0.6520 | EdgeQ diff=-0.2276
+  GCL-D3QN vs CNC-2Pass (Iter. BR)  : E diff=+0.01659 pt=2.7131e-05 pw=0.0020 | P99 diff=-0.2961 | EdgeQ diff=-0.0755
+  GCL-D3QN vs GCL-PPO (SOTA PG)     : E diff=+0.05930 pt=1.267e-05 pw=0.0020 | P99 diff=-5.1611 | EdgeQ diff=-2.7075

@@ -1,0 +1,5 @@
+Duration: 14s
+Command exited with code 0.
+
+Command output:
+Import/load note (marigold venv): RuntimeError Incompatible MetaDepth relative-depth checkpoint: missing keys=['cnn_encoder.stage0.0.0.weight', 'cnn_encoder.stage0.0.0.bias', 'cnn_encoder.stage0.0.1.weight', 'cnn_encoder.stage0.0.1.bias', 'cnn_encoder.stage0.0.1.running_mean', 'cnn_encoder.stage0.0.1.running_var', 'cnn_encoder.stage0.1.pw.0.weight', 'cnn_encoder.stage0.1.pw.1.weight'], unexpected keys=['metanet_encoder.metanet.stage0.layer_0.conv.weight', 'metanet_encoder.metanet.stage0.layer_0.conv.bias', 'metanet_encoder.metanet.stage0.layer_0.norm.weight', 'metanet_encoder.metanet.stage0.layer_0.norm.bias', 'metanet_encoder.metanet.stage0.layer_0.norm.running_mean', 'metanet_encoder.metanet.stage0.layer_0.norm.running_var', 'metanet_encoder.metanet.stage0.layer_0.norm.num_batches_tracked', 'metanet_encoder.metanet.stage0.layer_1.pw.conv.weight'].

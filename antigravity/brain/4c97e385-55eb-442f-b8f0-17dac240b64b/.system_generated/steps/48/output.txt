@@ -1,0 +1,44 @@
+Command exited with code 0.
+
+Command output:
+=== depth_gt across all 12 images in T2_D3.0_CA_S2 ===
+  001. Image_20260828175017013: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [62, 65, 2379, 1195], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=6
+  002. Image_20260828175854516: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [46, 39, 2401, 1187], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=6
+  003. Image_20260828175911728: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [78, 63, 2379, 1045], 'depth_gt_m': 0.3, 'depth_gt_cm': 30, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=4
+  004. Image_20260828175924222: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [68, 60, 2379, 1105], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=6
+  005. Image_20260828175938751: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [57, 55, 2385, 987], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=6
+  006. Image_20260828180002616: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [52, 42, 2369, 1097], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=16
+  007. Image_20260828180126475: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [57, 52, 2395, 1280], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=5
+  008. Image_20260828180141170: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [49, 60, 2366, 1153], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=5
+  009. Image_20260828180155380: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [60, 52, 2372, 1029], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=3
+  010. Image_20260828180207448: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [78, 76, 2390, 1071], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=5
+  011. Image_20260828180220579: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [89, 68, 2372, 981], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=5
+  012. Image_20260828180247018: depth_gt=[{'point_id': 'depth_1', 'shape': 'box', 'box': [57, 63, 2379, 1071], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': True, 'description': ''}] | shooting_angle={'pitch_deg': None, 'yaw_deg': None, 'roll_deg': None} | n_meas=15
+
+=== Check depth_eval rows for UniDepthV2_unidepth-v2-vitl14 ===
+  001. Image_20260828175017013: gt=3.0 pred=2.489492 abs_rel=17.0169% abs_err=0.510508m
+  002. Image_20260828175854516: gt=3.0 pred=2.706492 abs_rel=9.7836% abs_err=0.293508m
+  003. Image_20260828175911728: gt=0.3 pred=2.503837 abs_rel=734.6122% abs_err=2.203837m
+  004. Image_20260828175924222: gt=3.0 pred=2.743927 abs_rel=8.5358% abs_err=0.256073m
+  005. Image_20260828175938751: gt=3.0 pred=2.725639 abs_rel=9.1454% abs_err=0.274361m
+  006. Image_20260828180002616: gt=3.0 pred=2.779252 abs_rel=7.3583% abs_err=0.220748m
+  007. Image_20260828180126475: gt=3.0 pred=3.199268 abs_rel=6.6423% abs_err=0.199268m
+  008. Image_20260828180141170: gt=3.0 pred=3.258743 abs_rel=8.6248% abs_err=0.258743m
+  009. Image_20260828180155380: gt=3.0 pred=2.797086 abs_rel=6.7638% abs_err=0.202914m
+  010. Image_20260828180207448: gt=3.0 pred=3.257705 abs_rel=8.5902% abs_err=0.257705m
+  011. Image_20260828180220579: gt=3.0 pred=3.127786 abs_rel=4.2595% abs_err=0.127786m
+  012. Image_20260828180247018: gt=3.0 pred=3.065447 abs_rel=2.1816% abs_err=0.065447m
+
+=== Check sw_anchor__scale__foreground calib_scale_s per image (Metric3D vit_large) ===
+  001. Image_20260828175017013: s=0.816057 err%=2.3917 est=0.225262 gt=0.22
+  002. Image_20260828175854516: s=0.733824 err%=2.9388 est=0.226465 gt=0.22
+  003. Image_20260828175911728: s=0.074186 err%=89.7641 est=0.023645 gt=0.231
+  004. Image_20260828175924222: s=0.781337 err%=15.9657 est=0.144957 gt=0.125
+  005. Image_20260828175938751: s=0.752688 err%=5.1473 est=0.541509 gt=0.515
+  006. Image_20260828180002616: s=0.696143 err%=22.8932 est=0.270365 gt=0.22
+  007. Image_20260828180126475: s=0.629906 err%=3.7631 est=0.211721 gt=0.22
+  008. Image_20260828180141170: s=0.625113 err%=0.6206 est=0.221365 gt=0.22
+  009. Image_20260828180155380: s=0.649186 err%=1.3228 est=0.234056 gt=0.231
+  010. Image_20260828180207448: s=0.665866 err%=1.7256 est=0.127157 gt=0.125
+  011. Image_20260828180220579: s=0.659797 err%=4.9176 est=0.540326 gt=0.515
+  012. Image_20260828180247018: s=0.60679 err%=4.8482 est=0.209334 gt=0.22

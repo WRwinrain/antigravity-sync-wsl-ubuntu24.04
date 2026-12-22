@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+grep: MDV/sensors/__pycache__/tof_zone.cpython-310.pyc: 바이너리 파일 일치함
+MDV/sensors/tof_zone.py:468:                    "z_cam_m": round(z_cam_c, 4) if (is_val and math.isfinite(z_cam_c)) else None,
+MDV/sensors/tof_zone.py:515:            # 카메라 좌표계로 변환된 광축 깊이(z_cam_m: dz_mm, 틸트 회전, radial 모드 반영)를 우선 사용
+MDV/sensors/tof_zone.py:516:            z_cam_raw = z.get("z_cam_m")
+grep: dataset_manager/routers/__pycache__/scenarios.cpython-310.pyc: 바이너리 파일 일치함
+grep: dataset_manager/routers/__pycache__/scenarios.cpython-312.pyc: 바이너리 파일 일치함
+grep: dataset_manager/routers/__pycache__/sensor_calibration.cpython-310.pyc: 바이너리 파일 일치함
+grep: dataset_manager/routers/__pycache__/sensor_calibration.cpython-312.pyc: 바이너리 파일 일치함
+dataset_manager/routers/images.py:579:    # 편집 가능한 섹션만 안전하게 병합 (별도 API로 관리되는 sensor_data, excluded_sensor_slots 등 덮어쓰기 방지)
+dataset_manager/routers/scenarios.py:196:                excluded_slots = set(im_meta.get("excluded_sensor_slots") or [])
+dataset_manager/routers/sensor_calibration.py:398:  - 전역 센서 슬롯: 이미지 JSON에서 제거 + excluded_sensor_slots에 기록하여 전역 동기화 시 재추가 방지
+dataset_manager/routers/sensor_calibration.py:420:  excluded = list(meta.get("excluded_sensor_slots") or [])
+dataset_manager/routers/sensor_calibration.py:423:  meta["excluded_sensor_slots"] = excluded
+dataset_manager/routers/sensor_calibration.py:433:      "excluded_sensor_slots": excluded,
+dataset_manager/routers/sensor_calibration.py:452:  excluded = list(meta.get("excluded_sensor_slots") or [])
+dataset_manager/routers/sensor_calibration.py:475:  meta["excluded_sensor_slots"] = excluded
+dataset_manager/routers/sensor_calibration.py:483:      "excluded_sensor_slots": excluded,
+dataset_manager/routers/sensor_calibration.py:976:    excluded = set(img_meta.get("excluded_sensor_slots") or [])
+grep: dataset_manager/services/__pycache__/sensor_service.cpython-312.pyc: 바이너리 파일 일치함
+grep: dataset_manager/services/__pycache__/sensor_service.cpython-310.pyc: 바이너리 파일 일치함
+dataset_manager/services/sensor_service.py:264:    excluded = meta.get("excluded_sensor_slots") or []
+dataset_manager/static/js/sensor_calibration.js:1294:    const excludedSet = new Set(Array.isArray(meta?.excluded_sensor_slots) ? meta.excluded_sensor_slots : []);
+dataset_manager/static/js/sensor_calibration.js:1600:        state.imageData.excluded_sensor_slots = res.excluded_sensor_slots || [];
+dataset_manager/static/js/sensor_calibration.js:1652:        state.imageData.excluded_sensor_slots = res.excluded_sensor_slots || [];

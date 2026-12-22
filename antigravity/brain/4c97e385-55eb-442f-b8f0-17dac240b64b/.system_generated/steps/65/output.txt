@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+=== Checking depth_gt across ALL scenarios in test_dataset ===
+  T2_D0.3_CA_S2       : 1 entries, unique (m, cm)=[(0.3, 30)]
+  T2_D3.0_CA_S2       : 12 entries, unique (m, cm)=[(0.3, 30), (3, 300)]
+      001. Image_20260: m=3, cm=300
+      002. Image_20260: m=3, cm=300
+      003. Image_20260: m=0.3, cm=30
+      004. Image_20260: m=3, cm=300
+      005. Image_20260: m=3, cm=300
+      006. Image_20260: m=3, cm=300
+      007. Image_20260: m=3, cm=300
+      008. Image_20260: m=3, cm=300
+      009. Image_20260: m=3, cm=300
+      010. Image_20260: m=3, cm=300
+      011. Image_20260: m=3, cm=300
+      012. Image_20260: m=3, cm=300
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-310.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/MonoDistVision/MDV/__pycache__/analysis.cpython-39.pyc: 바이너리 파일 일치함
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:526:                active_k = (
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:535:                    intrinsics=active_k,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:938:    # 거리 역투영용 K (Track B/D 등 est_K=True 모델은 추정 K 우선, 그 외 실측 K)
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:939:    active_k = output.intrinsics if output.intrinsics is not None else k_matrix
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:941:    sensor_proj_k = k_matrix if k_matrix is not None else active_k
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:993:    if active_k is None:
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1031:        if s_type != "sw_anchor" and sensor_proj_k is None:
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1039:                k_matrix=sensor_proj_k,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1066:                    sensor_proj_k,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1105:                intrinsics=active_k,
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1141:                    k_matrix=active_k,

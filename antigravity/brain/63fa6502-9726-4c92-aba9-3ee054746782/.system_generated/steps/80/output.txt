@@ -1,0 +1,71 @@
+Command exited with code 0.
+
+Command output:
+depth_algo/depth_anything_3/:
+합계 60
+drwxr-xr-x  6 winrain winrain  4096 11월 25 14:22 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+drwxr-xr-x  2 winrain winrain  4096 11월 25 14:22 __pycache__
+-rw-r--r--  1 winrain winrain 17986 11월 13 14:37 api.py
+-rw-r--r--  1 winrain winrain  5037 11월 13 14:37 cfg.py
+drwxr-xr-x  2 winrain winrain  4096 11월 13 14:37 configs
+drwxr-xr-x  5 winrain winrain  4096 11월 25 14:22 model
+-rw-r--r--  1 winrain winrain  2047 11월 13 14:37 registry.py
+-rw-r--r--  1 winrain winrain  1686 11월 13 14:37 specs.py
+drwxr-xr-x  5 winrain winrain  4096 11월 25 14:22 utils
+
+depth_algo/marigold/:
+합계 44
+drwxr-xr-x  4 winrain winrain  4096 12월 21 17:21 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+-rw-r--r--  1 winrain winrain   324 12월 21 17:18 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 21 17:21 __pycache__
+-rw-r--r--  1 winrain winrain 21437 12월 21 16:29 marigold_depth_pipeline.py
+drwxr-xr-x  3 winrain winrain  4096 12월 21 17:21 util
+
+depth_algo/metadepth/:
+합계 40
+drwxr-xr-x  6 winrain winrain  4096 11월 24 20:43 .
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 ..
+-rw-r--r--  1 winrain winrain 11501 11월 12 13:33 LICENSE
+-rw-r--r--  1 winrain winrain   395 11월 12 13:33 __init__.py
+drwxr-xr-x  2 winrain winrain  4096 11월 24 20:43 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월 24 20:43 cnn
+drwxr-xr-x  3 winrain winrain  4096 11월 24 20:43 da2
+drwxr-xr-x  3 winrain winrain  4096 11월 24 20:43 mogev2
+
+depth_algo/metric3d/:
+합계 12
+drwxr-xr-x  3 winrain winrain 4096 12월 21 17:16 .
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 ..
+drwxr-xr-x  5 winrain winrain 4096 12월 21 17:16 mono
+
+depth_algo/nddepth/:
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 .
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 ..
+drwxr-xr-x  3 winrain winrain 4096 11월 24 14:17 nddepth
+drwxr-xr-x  3 winrain winrain 4096 11월 24 14:17 nddepth_kittiofficial
+
+depth_algo/patchrefinerv2/:
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 11월 24 19:44 .
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 ..
+drwxr-xr-x  3 winrain winrain 4096 11월 24 19:44 .env
+drwxr-xr-x  5 winrain winrain 4096 11월 24 14:17 upstream
+
+depth_algo/unidepth/:
+합계 24
+drwxr-xr-x  6 winrain winrain 4096 11월 24 14:17 .
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 ..
+drwxr-xr-x  3 winrain winrain 4096 11월 25 14:52 layers
+drwxr-xr-x  6 winrain winrain 4096 11월 25 14:52 models
+drwxr-xr-x  6 winrain winrain 4096 11월 25 14:52 ops
+drwxr-xr-x  3 winrain winrain 4096 11월 25 14:52 utils
+
+depth_algo/zoedepth/:
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 11월 24 14:17 .
+drwxrwxrwx 10 winrain winrain 4096 12월 21 16:29 ..
+drwxr-xr-x  7 winrain winrain 4096 11월 25 14:58 models
+drwxr-xr-x  4 winrain winrain 4096 11월 25 14:58 utils

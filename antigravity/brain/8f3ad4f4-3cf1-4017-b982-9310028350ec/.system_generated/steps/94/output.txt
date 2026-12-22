@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+home = /home/winrain/miniconda3/envs/unidepth/bin
+implementation = CPython
+uv = 0.13.9
+version_info = 3.10.22
+include-system-site-packages = false
+lrwxrwxrwx 1 winrain winrain 53 12월  2 11:04 venvs/base/bin/python -> /home/winrain/miniconda3/envs/unidepth/bin/python3.10
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 venvs/base/bin/python3 -> python
+lrwxrwxrwx 1 winrain winrain  6 12월  2 11:04 venvs/base/bin/python3.10 -> python

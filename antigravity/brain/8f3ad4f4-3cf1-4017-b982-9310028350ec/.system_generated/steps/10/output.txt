@@ -1,0 +1,515 @@
+Command exited with code 0.
+
+Command output:
+grep: MDV/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/depth_eval.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/base.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/analysis.cpython-39.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/io.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/__pycache__/depth_eval.cpython-310.pyc: 바이너리 파일 일치함
+MDV/io.py:458:        "inference_time_s",
+MDV/io.py:459:        "inference_time_ms",
+MDV/io.py:578:        if total_stats.get("mean_inference_time_s") is not None:
+MDV/io.py:579:            mean_t_s = total_stats["mean_inference_time_s"]
+MDV/io.py:580:            mean_t_ms = total_stats["mean_inference_time_ms"]
+MDV/io.py:581:            fps = total_stats["fps"]
+MDV/io.py:582:            min_t_s = total_stats["min_inference_time_s"]
+MDV/io.py:583:            max_t_s = total_stats["max_inference_time_s"]
+MDV/io.py:584:            tot_t_s = total_stats["total_inference_time_s"]
+MDV/io.py:589:                f" ({mean_t_ms:.2f} ms | 약 {fps:.2f} FPS)\n"
+MDV/depth_eval.py:190:    inf_time_s = getattr(output, "inference_time_s", None)
+MDV/depth_eval.py:240:                "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+MDV/depth_eval.py:241:                "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+MDV/depth_eval.py:485:        "inference_time_s",
+MDV/depth_eval.py:486:        "inference_time_ms",
+MDV/hardware/tof_1d_driver.py:39:        self._mock_t0 = time.monotonic()
+MDV/hardware/tof_1d_driver.py:45:            self._mock_t0 = time.monotonic()
+MDV/hardware/tof_1d_driver.py:84:            time.sleep(0.06)
+MDV/hardware/tof_1d_driver.py:85:            elapsed = time.monotonic() - self._mock_t0
+MDV/hardware/tof_1d_driver.py:86:            dist_mm = 1180.0 + 380.0 * math.sin(elapsed * 0.9)
+MDV/hardware/tof_1d_driver.py:89:            amb = 18.5 + 3.0 * math.cos(elapsed * 0.4)
+MDV/hardware/tof_1d_driver.py:95:        deadline = time.monotonic() + timeout_s
+MDV/hardware/tof_1d_driver.py:97:            if time.monotonic() > deadline:
+MDV/hardware/tof_1d_driver.py:99:            time.sleep(0.005)
+MDV/hardware/tof_1d_driver.py:133:            timestamp_wall=time.time(),
+MDV/hardware/tof_1d_driver.py:134:            timestamp_mono=time.monotonic(),
+MDV/hardware/tof_1d_driver.py:175:        self._stop_event = threading.Event()
+MDV/hardware/tof_1d_driver.py:176:        self._reconnect_event = threading.Event()
+MDV/hardware/tof_1d_driver.py:183:        self.fps: float = 0.0
+MDV/hardware/tof_1d_driver.py:206:            self.fps = 0.0
+MDV/hardware/tof_1d_driver.py:215:            if self.last_read_mono > 0 and (time.monotonic() - self.last_read_mono) >= 3.0:
+MDV/hardware/tof_1d_driver.py:233:            stale_sec = round(max(0.0, time.monotonic() - self.last_read_mono), 1) if self.last_read_mono > 0 else None
+MDV/hardware/tof_1d_driver.py:248:                "fps": round(self.fps, 1),
+MDV/hardware/tof_1d_driver.py:280:                    t0 = time.monotonic()
+MDV/hardware/tof_1d_driver.py:297:                        time.monotonic() - t0,
+MDV/hardware/tof_1d_driver.py:305:                        self.fps = 0.0
+MDV/hardware/tof_1d_driver.py:310:                fps_times: List[float] = []
+MDV/hardware/tof_1d_driver.py:323:                        now = time.monotonic()
+MDV/hardware/tof_1d_driver.py:324:                        fps_times.append(now)
+MDV/hardware/tof_1d_driver.py:325:                        fps_times = [t for t in fps_times if now - t <= 2.0]
+MDV/hardware/tof_1d_driver.py:326:                        fps = len(fps_times) / max(0.2, (fps_times[-1] - fps_times[0])) if len(fps_times) >= 2 else 0.0
+MDV/hardware/tof_1d_driver.py:331:                            self.fps = fps
+MDV/hardware/tof_1d_driver.py:341:                        self.fps = 0.0
+MDV/hardware/tof_8x8_driver.py:50:        self._mock_t0 = time.monotonic()
+MDV/hardware/tof_8x8_driver.py:55:            time.sleep(0.1)
+MDV/hardware/tof_8x8_driver.py:57:            self._mock_t0 = time.monotonic()
+MDV/hardware/tof_8x8_driver.py:70:        t0 = time.monotonic()
+MDV/hardware/tof_8x8_driver.py:91:            time.monotonic() - t0,
+MDV/hardware/tof_8x8_driver.py:100:            time.sleep(1.0 / max(1, self.freq_hz))
+MDV/hardware/tof_8x8_driver.py:101:            elapsed = time.monotonic() - self._mock_t0
+MDV/hardware/tof_8x8_driver.py:103:            cx = 3.5 + 1.4 * math.sin(elapsed * 0.7)
+MDV/hardware/tof_8x8_driver.py:104:            cy = 3.5 + 0.9 * math.cos(elapsed * 0.5)
+MDV/hardware/tof_8x8_driver.py:109:                        dist_grid[r, c] = 880.0 + 110.0 * math.sin(elapsed) + 25.0 * d_c
+MDV/hardware/tof_8x8_driver.py:126:        deadline = time.monotonic() + timeout_s
+MDV/hardware/tof_8x8_driver.py:128:            if time.monotonic() > deadline:
+MDV/hardware/tof_8x8_driver.py:130:            time.sleep(0.005)
+MDV/hardware/tof_8x8_driver.py:192:            timestamp_wall=time.time(),
+MDV/hardware/tof_8x8_driver.py:193:            timestamp_mono=time.monotonic(),
+MDV/hardware/tof_8x8_driver.py:234:        self._stop_event = threading.Event()
+MDV/hardware/tof_8x8_driver.py:235:        self._reconnect_event = threading.Event()
+MDV/hardware/tof_8x8_driver.py:242:        self.fps: float = 0.0
+MDV/hardware/tof_8x8_driver.py:265:            self.fps = 0.0
+MDV/hardware/tof_8x8_driver.py:274:            if self.last_read_mono > 0 and (time.monotonic() - self.last_read_mono) >= 3.0:
+MDV/hardware/tof_8x8_driver.py:292:            stale_sec = round(max(0.0, time.monotonic() - self.last_read_mono), 1) if self.last_read_mono > 0 else None
+MDV/hardware/tof_8x8_driver.py:307:                "fps": round(self.fps, 1),
+MDV/hardware/tof_8x8_driver.py:359:                        self.fps = 0.0
+MDV/hardware/tof_8x8_driver.py:364:                fps_times: List[float] = []
+MDV/hardware/tof_8x8_driver.py:377:                        now = time.monotonic()
+MDV/hardware/tof_8x8_driver.py:378:                        fps_times.append(now)
+MDV/hardware/tof_8x8_driver.py:379:                        fps_times = [t for t in fps_times if now - t <= 2.0]
+MDV/hardware/tof_8x8_driver.py:380:                        fps = len(fps_times) / max(0.2, (fps_times[-1] - fps_times[0])) if len(fps_times) >= 2 else 0.0
+MDV/hardware/tof_8x8_driver.py:385:                            self.fps = fps
+MDV/hardware/tof_8x8_driver.py:395:                        self.fps = 0.0
+MDV/hardware/camera_driver.py:112:        self.usb_fps: Optional[float] = None
+MDV/hardware/camera_driver.py:119:        self._stop_event = threading.Event()
+MDV/hardware/camera_driver.py:133:        self.fps: float = 0.0
+MDV/hardware/camera_driver.py:171:            "fps": self.usb_fps,
+MDV/hardware/camera_driver.py:322:        fps: Optional[float] = None,
+MDV/hardware/camera_driver.py:337:            self.usb_fps = float(fps) if fps else None
+MDV/hardware/camera_driver.py:393:            if self.usb_fps:
+MDV/hardware/camera_driver.py:394:                cap.set(cv2.CAP_PROP_FPS, float(self.usb_fps))
+MDV/hardware/camera_driver.py:398:            actual_fps = float(cap.get(cv2.CAP_PROP_FPS) or 0.0)
+MDV/hardware/camera_driver.py:416:                    "AcquisitionFrameRate": round(actual_fps, 1),
+MDV/hardware/camera_driver.py:529:                    time.sleep(wait_s)
+MDV/hardware/camera_driver.py:549:                self.fps = 0.0
+MDV/hardware/camera_driver.py:658:            fps=cfg.get("fps"),
+MDV/hardware/camera_driver.py:680:            cur_fps = self.fps
+MDV/hardware/camera_driver.py:688:        fps_use = cur_fps if 3.0 <= cur_fps <= 30.0 else 15.0
+MDV/hardware/camera_driver.py:700:            fps=fps_use,
+MDV/hardware/camera_driver.py:716:                age = time.monotonic() - self.latest_frame.timestamp_mono
+MDV/hardware/camera_driver.py:725:        now_m = time.monotonic()
+MDV/hardware/camera_driver.py:746:                "fps": round(self.fps, 1),
+MDV/hardware/camera_driver.py:752:                "rec_elapsed_s": round(self.recorder.elapsed_s, 1),
+MDV/hardware/camera_driver.py:784:            self.fps = 0.0
+MDV/hardware/camera_driver.py:820:        fps_times: List[float] = []
+MDV/hardware/camera_driver.py:825:                    time.sleep(1.0 / 15.0)
+MDV/hardware/camera_driver.py:832:                    t_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")[:-3]
+MDV/hardware/camera_driver.py:849:                        time.sleep(0.03)
+MDV/hardware/camera_driver.py:866:                now_m = time.monotonic()
+MDV/hardware/camera_driver.py:867:                now_w = time.time()
+MDV/hardware/camera_driver.py:882:                fps_times.append(now_m)
+MDV/hardware/camera_driver.py:883:                fps_times = [t for t in fps_times if now_m - t <= 1.5]
+MDV/hardware/camera_driver.py:884:                cur_fps = len(fps_times) / max(0.2, (fps_times[-1] - fps_times[0])) if len(fps_times) >= 2 else 0.0
+MDV/hardware/camera_driver.py:888:                    self.fps = cur_fps
+MDV/hardware/camera_driver.py:894:                    self.recorder.push_frame(frame, cam_fps=cur_fps)
+MDV/hardware/camera_driver.py:909:                    fps_times = []
+MDV/hardware/camera_driver.py:917:                            "timestamp": time.time(),
+MDV/hardware/camera_driver.py:933:            self.fps = 0.0
+MDV/hardware/camera_driver.py:940:                self.fps = 0.0
+MDV/hardware/camera_driver.py:972:                            if self.usb_fps:
+MDV/hardware/camera_driver.py:973:                                cap.set(cv2.CAP_PROP_FPS, float(self.usb_fps))
+MDV/hardware/camera_driver.py:976:                            actual_fps = float(cap.get(cv2.CAP_PROP_FPS) or 0.0)
+MDV/hardware/camera_driver.py:986:                                    self.node_summary["AcquisitionFrameRate"] = round(actual_fps, 1)
+grep: MDV/hardware/__pycache__/camera_driver.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/tof_8x8_driver.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/camera_driver.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/tof_1d_driver.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/tof_1d_driver.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/types.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/tof_8x8_driver.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/sensor_hub.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/sync_capture.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/types.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/sync_capture.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/video_sensor_recorder.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/sensor_hub.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/hardware/__pycache__/video_sensor_recorder.cpython-312.pyc: 바이너리 파일 일치함
+MDV/hardware/sensor_hub.py:274:        duration_s: float = 1.0,
+MDV/hardware/sensor_hub.py:278:        """방식 B: 호출 시점부터 `duration_s` 동안 각 버스에서 새로 들어오는 유효 측정 샘플을 수집합니다."""
+MDV/hardware/sensor_hub.py:286:        t0 = time.monotonic()
+MDV/hardware/sensor_hub.py:287:        dur = max(0.05, min(5.0, float(duration_s)))
+MDV/hardware/sensor_hub.py:299:            now = time.monotonic()
+MDV/hardware/sensor_hub.py:315:            time.sleep(min(poll_interval_s, max(0.005, deadline - now)))
+MDV/hardware/sensor_hub.py:341:            now_m = time.monotonic()
+MDV/hardware/types.py:125:        ts_iso = datetime.fromtimestamp(self.timestamp_wall).isoformat(timespec="milliseconds")
+MDV/hardware/types.py:187:    duration_s: float = 1.0,
+MDV/hardware/types.py:222:                "duration_s": round(float(duration_s), 2),
+MDV/hardware/types.py:338:            "duration_s": round(float(duration_s), 2),
+MDV/hardware/types.py:363:    ts_str = sensor_data.get("captured_at") or datetime.now().isoformat(timespec="milliseconds")
+MDV/hardware/types.py:375:            f"aggregation: {agg.get('duration_s', 1.0)}s {agg.get('method', 'mean')} (frames={agg['total_frames']})"
+MDV/hardware/types.py:432:        ts_file = datetime.fromtimestamp(reading.timestamp_wall).strftime("%Y%m%d_%H%M%S_%f")[:-3]
+MDV/hardware/video_sensor_recorder.py:86:        "cam_fps",
+MDV/hardware/video_sensor_recorder.py:126:    cam_fps: float,
+MDV/hardware/video_sensor_recorder.py:131:    cam_iso = datetime.fromtimestamp(frame.timestamp_wall).isoformat(timespec="milliseconds")
+MDV/hardware/video_sensor_recorder.py:139:            round(cam_fps, 2),
+MDV/hardware/video_sensor_recorder.py:160:    sen_iso = datetime.fromtimestamp(reading.timestamp_wall).isoformat(timespec="milliseconds")
+MDV/hardware/video_sensor_recorder.py:174:        round(cam_fps, 2),
+MDV/hardware/video_sensor_recorder.py:228:        self._fps_val: float = 15.0
+MDV/hardware/video_sensor_recorder.py:241:        fps: float = 15.0,
+MDV/hardware/video_sensor_recorder.py:267:                    "timestamp": time.time(),
+MDV/hardware/video_sensor_recorder.py:276:            ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+MDV/hardware/video_sensor_recorder.py:278:            fps_val = max(1.0, min(60.0, float(fps)))
+MDV/hardware/video_sensor_recorder.py:301:                wr = cv2.VideoWriter(str(cand_path), fourcc, fps_val, (w, h))
+MDV/hardware/video_sensor_recorder.py:346:            self._fps_val = fps_val
+MDV/hardware/video_sensor_recorder.py:353:            self.start_mono = time.monotonic()
+MDV/hardware/video_sensor_recorder.py:354:            self.start_wall = time.time()
+MDV/hardware/video_sensor_recorder.py:374:    def push_frame(self, frame: CameraFrame, cam_fps: float = 0.0) -> None:
+MDV/hardware/video_sensor_recorder.py:384:            self._queue.put_nowait((frame, cam_fps, snapshots))
+MDV/hardware/video_sensor_recorder.py:412:        elapsed = self._write_meta_once()
+MDV/hardware/video_sensor_recorder.py:422:            "duration_s": round(elapsed, 2),
+MDV/hardware/video_sensor_recorder.py:428:        end_wall = time.time()
+MDV/hardware/video_sensor_recorder.py:429:        elapsed = max(0.0, time.monotonic() - self.start_mono) if self.start_mono > 0 else 0.0
+MDV/hardware/video_sensor_recorder.py:431:            return elapsed
+MDV/hardware/video_sensor_recorder.py:434:            "started_at": datetime.fromtimestamp(self.start_wall).isoformat(timespec="milliseconds"),
+MDV/hardware/video_sensor_recorder.py:435:            "stopped_at": datetime.fromtimestamp(end_wall).isoformat(timespec="milliseconds"),
+MDV/hardware/video_sensor_recorder.py:436:            "duration_s": round(elapsed, 3),
+MDV/hardware/video_sensor_recorder.py:441:            "target_fps": self._fps_val,
+MDV/hardware/video_sensor_recorder.py:457:        return elapsed
+MDV/hardware/video_sensor_recorder.py:460:    def elapsed_s(self) -> float:
+MDV/hardware/video_sensor_recorder.py:461:        return (time.monotonic() - self.start_mono) if self.is_recording else 0.0
+MDV/hardware/video_sensor_recorder.py:467:        last_disk_check = time.monotonic()
+MDV/hardware/video_sensor_recorder.py:475:                cam_frame, cam_fps, snapshots = item
+MDV/hardware/video_sensor_recorder.py:478:                now_mono = time.monotonic()
+MDV/hardware/video_sensor_recorder.py:492:                                "timestamp": time.time(),
+MDV/hardware/video_sensor_recorder.py:520:                                cam_fps=cam_fps,
+MDV/hardware/sync_capture.py:31:        duration_s: float = 1.0,
+MDV/hardware/sync_capture.py:72:                duration_s=duration_s,
+MDV/hardware/sync_capture.py:86:                agg_r = aggregate_sensor_readings(samples, duration_s=duration_s)
+MDV/hardware/sync_capture.py:94:                        "duration_s": agg_r.aggregation.get("duration_s"),
+MDV/hardware/sync_capture.py:108:        now_w = time.time()
+MDV/hardware/sync_capture.py:109:        now_m = time.monotonic()
+MDV/hardware/sync_capture.py:125:        duration_s: float = 1.0,
+MDV/hardware/sync_capture.py:133:            duration_s=duration_s,
+MDV/estimators/base.py:91:    inference_time_s: Optional[float] = None  # 순수 모델 추론 소요 시간 (단위: 초)
+MDV/estimators/base.py:104:    inference_time_s: Optional[float] = None
+MDV/estimators/base.py:136:        torch.cuda.synchronize()
+MDV/estimators/base.py:207:            torch.cuda.synchronize()
+MDV/estimators/base.py:389:                torch.cuda.synchronize()
+MDV/estimators/base.py:394:            t0 = time.perf_counter()
+MDV/estimators/base.py:398:                torch.cuda.synchronize()
+MDV/estimators/base.py:408:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:428:                torch.cuda.synchronize()
+MDV/estimators/base.py:433:            t0 = time.perf_counter()
+MDV/estimators/base.py:437:                torch.cuda.synchronize()
+MDV/estimators/base.py:447:            result.inference_time_s = time.perf_counter() - t0
+MDV/estimators/base.py:472:        t0 = time.perf_counter()
+MDV/estimators/base.py:475:        result.inference_time_s = time.perf_counter() - t0
+grep: MDV/estimators/__pycache__/base.cpython-312.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-310.pyc: 바이너리 파일 일치함
+grep: MDV/estimators/__pycache__/base.cpython-39.pyc: 바이너리 파일 일치함
+MDV/analysis.py:194:        t_s = it.get("inference_time_s")
+MDV/analysis.py:257:        "mean_inference_time_s": mean_inf_s,
+MDV/analysis.py:258:        "mean_inference_time_ms": mean_inf_s * 1000.0 if mean_inf_s is not None else None,
+MDV/analysis.py:259:        "min_inference_time_s": float(np.min(inf_times)) if inf_times else None,
+MDV/analysis.py:260:        "max_inference_time_s": float(np.max(inf_times)) if inf_times else None,
+MDV/analysis.py:261:        "total_inference_time_s": float(np.sum(inf_times)) if inf_times else None,
+MDV/analysis.py:262:        "fps": (1.0 / mean_inf_s) if (mean_inf_s is not None and mean_inf_s > 0) else None,
+MDV/analysis.py:498:        inf_time_s = getattr(output, "inference_time_s", None)
+MDV/analysis.py:516:            "inference_time_s": round(float(inf_time_s), 6) if inf_time_s is not None else None,
+MDV/analysis.py:517:            "inference_time_ms": round(float(inf_time_s) * 1000.0, 2) if inf_time_s is not None else None,
+MDV/analysis.py:590:        mean_inf_s = run.get("mean_inference_time_s")
+MDV/analysis.py:591:        fps = run.get("fps")
+MDV/analysis.py:602:            f" | 평균추론: {mean_inf_s:.4f}s ({mean_inf_s * 1000.0:.1f}ms, 약 {fps:.2f} FPS)"
+MDV/analysis.py:603:            if mean_inf_s is not None and fps is not None
+MDV/analysis.py:752:        float(m["inference_time_s"])
+MDV/analysis.py:754:        if m.get("inference_time_s") is not None
+MDV/analysis.py:755:        and np.isfinite(m["inference_time_s"])
+MDV/analysis.py:756:        and m["inference_time_s"] > 0
+MDV/analysis.py:772:        "mean_inference_time_s": mean_t,
+MDV/analysis.py:773:        "fps": (1.0 / mean_t) if (mean_t is not None and mean_t > 0) else None,
+MDV/analysis.py:980:                inference_time_s=getattr(output, "inference_time_s", None),
+MDV/analysis.py:1527:                        "inference_time_s": getattr(output, "inference_time_s", None),
+MDV/analysis.py:1715:                            "mean_inference_time_s": infer_summary["mean_inference_time_s"],
+MDV/analysis.py:1716:                            "fps": infer_summary["fps"],
+MDV/analysis.py:1736:                            "mean_inference_time_s": (
+MDV/analysis.py:1737:                                best_tot.get("mean_inference_time_s")
+MDV/analysis.py:1739:                                else infer_summary["mean_inference_time_s"]
+MDV/analysis.py:1741:                            "fps": best_tot.get("fps") if best_tot else infer_summary["fps"],
+MDV/analysis.py:1783:                        "mean_inference_time_s": infer_summary["mean_inference_time_s"],
+MDV/analysis.py:1784:                        "fps": infer_summary["fps"],
+MDV/analysis.py:1850:                    "mean_inference_time_s": (
+MDV/analysis.py:1851:                        tot_stats.get("mean_inference_time_s")
+MDV/analysis.py:1853:                        else infer_summary["mean_inference_time_s"]
+MDV/analysis.py:1855:                    "fps": tot_stats.get("fps") if tot_stats else infer_summary["fps"],
+execute_all.py:1678:    pipeline_start = time.perf_counter()
+execute_all.py:1735:        t0 = time.perf_counter()
+execute_all.py:1743:            elapsed = time.perf_counter() - t0
+execute_all.py:1744:            print(f"\n=== [{task_name}] 정상 완료 (소요 시간: {elapsed:.2f}초) ===")
+execute_all.py:1750:                "elapsed_s": elapsed,
+execute_all.py:1753:            elapsed = time.perf_counter() - t0
+execute_all.py:1755:            print(f"\n=== [{task_name}] 사용자 중단 완료 (경과 시간: {elapsed:.2f}초) ===")
+execute_all.py:1761:                "elapsed_s": elapsed,
+execute_all.py:1765:            elapsed = time.perf_counter() - t0
+execute_all.py:1767:                f"\n[오류 발생] {task_name} 실행 실패 (종료 코드: {e.returncode}, 소요 시간: {elapsed:.2f}초)",
+execute_all.py:1775:                "elapsed_s": elapsed,
+execute_all.py:1780:            elapsed = time.perf_counter() - t0
+execute_all.py:1790:                "elapsed_s": elapsed,
+execute_all.py:1795:    total_elapsed = time.perf_counter() - pipeline_start
+execute_all.py:1807:            f"시간: {float(rec['elapsed_s']):.2f}s"
+execute_all.py:1810:    print(f" 총 소요 시간: {total_elapsed:.2f}초 ({total_elapsed / 60.0:.2f}분)")
+export_chart_datasets.py:24:  8) chart8_inference_time_and_tradeoff  : 사전학습 모델별 추론 시간(ms, FPS) 및 속도-정확도(Pareto Trade-off) 비교
+export_chart_datasets.py:497:        "inference_time_s",
+export_chart_datasets.py:498:        "inference_time_ms",
+export_chart_datasets.py:516:    # inference_time_ms / inference_time_s 상호 보완
+export_chart_datasets.py:517:    if "inference_time_ms" not in df.columns and "inference_time_s" in df.columns:
+export_chart_datasets.py:518:        df["inference_time_ms"] = df["inference_time_s"] * 1000.0
+export_chart_datasets.py:519:    elif "inference_time_s" not in df.columns and "inference_time_ms" in df.columns:
+export_chart_datasets.py:520:        df["inference_time_s"] = df["inference_time_ms"] / 1000.0
+export_chart_datasets.py:1187:def build_chart8_inference_time_and_tradeoff(
+export_chart_datasets.py:1190:    """8) chart8_inference_time_and_tradeoff (사전학습 모델별 추론 시간 및 속도-정확도 Pareto Trade-off 비교)
+export_chart_datasets.py:1199:    has_time_col = "inference_time_ms" in df.columns
+export_chart_datasets.py:1202:            df.dropna(subset=["inference_time_ms"])
+export_chart_datasets.py:1214:                "inference_time_ms"
+export_chart_datasets.py:1243:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+export_chart_datasets.py:1251:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+export_chart_datasets.py:1276:            img_time_df[img_time_df["config_folder"] == cfg]["inference_time_ms"].dropna()
+export_chart_datasets.py:1285:        fps = (1000.0 / mean_ms) if (pd.notna(mean_ms) and mean_ms > 0) else np.nan
+export_chart_datasets.py:1292:            "초당 처리 속도 (FPS)": round(fps, 2) if pd.notna(fps) else np.nan,
+export_chart_datasets.py:1707:    _save(c8_backbone, "chart8_inference_time_and_tradeoff.csv", index=True)
+export_chart_datasets.py:1708:    _save(c8_all_cfg, "chart8_inference_time_all_tracks.csv", index=True)
+export_chart_datasets.py:2296:    # Sheet 8: chart8_inference_time (사전학습 모델별 추론 시간 및 속도-정확도 Trade-off)
+export_chart_datasets.py:2298:    ws8 = wb.create_sheet(title="chart8_inference_time")
+export_chart_datasets.py:2343:        bar8_fps = BarChart()
+export_chart_datasets.py:2344:        bar8_fps.type = "col"
+export_chart_datasets.py:2345:        bar8_fps.style = 11
+export_chart_datasets.py:2346:        bar8_fps.title = "사전학습 모델별 초당 처리 속도 (FPS, 높을수록 빠름)"
+export_chart_datasets.py:2347:        bar8_fps.y_axis.title = "FPS (Frames Per Second)"
+export_chart_datasets.py:2348:        bar8_fps.x_axis.title = "Algorithm / Backbone Model"
+export_chart_datasets.py:2349:        bar8_fps.width = 24
+export_chart_datasets.py:2350:        bar8_fps.height = 13
+export_chart_datasets.py:2353:        data_ref8_fps = Reference(ws8, min_col=6, max_col=6, min_row=h8a, max_row=r8_chart_end)
+export_chart_datasets.py:2354:        bar8_fps.add_data(data_ref8_fps, titles_from_data=True)
+export_chart_datasets.py:2355:        bar8_fps.set_categories(cats_ref8)
+export_chart_datasets.py:2356:        bar8_fps.legend = None
+export_chart_datasets.py:2357:        ws8.add_chart(bar8_fps, f"{get_column_letter(c8a_end + 2)}32")
+export_chart_datasets.py:2566:        c8_backbone, c8_all_cfg = build_chart8_inference_time_and_tradeoff(df)
+grep: test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/003. Image_20260828160813612/003. Image_20260828160813612.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/004. Image_20260828160925872/004. Image_20260828160925872.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/007. Image_20261104121400640.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/005. Image_20261104121104879.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/003. Image_20261104120947519.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/002. Image_20261104121645839.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/001. Image_20261104121508400.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/004. Image_20261104121029012.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/calibration/006. Image_20261104121233789.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/002. Image_20260828160644358/002. Image_20260828160644358.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/01_1DToF_sample/001. Image_20260828160535698/001. Image_20260828160535698.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/002. Image_20261202192414753/002. Image_20261202192414753.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/004. Image_20261202192522257/004. Image_20261202192522257.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/007. Image_20261104121400640.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/005. Image_20261104121104879.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/003. Image_20261104120947519.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/002. Image_20261104121645839.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/001. Image_20261104121508400.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/004. Image_20261104121029012.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/calibration/006. Image_20261104121233789.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/001. Image_20261202192350860/001. Image_20261202192350860.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.bmp: 바이너리 파일 일치함
+grep: test/sensor_calibration/test_input/02_8x8ToF_sample/003. Image_20261202192438496/003. Image_20261202192438496.raw_backup: 바이너리 파일 일치함
+grep: test/sensor_calibration/__pycache__/test_da3_sensor_distance.cpython-312.pyc: 바이너리 파일 일치함
+test/sensor_calibration/test_da3_sensor_distance.py:410:        """(D_abs_m, D_rel, elapsed_s)를 반환합니다. 두 배열 모두 원본 (H, W) float32입니다."""
+test/sensor_calibration/test_da3_sensor_distance.py:414:        t0 = time.perf_counter()
+test/sensor_calibration/test_da3_sensor_distance.py:416:        elapsed = time.perf_counter() - t0
+test/sensor_calibration/test_da3_sensor_distance.py:432:        return abs_depth, rel_depth, elapsed
+test/sensor_calibration/test_da3_sensor_distance.py:1161:    infer_time_s: float,
+test/sensor_calibration/test_da3_sensor_distance.py:1182:        f"  - DA3 Time      : {infer_time_s:.2f} s",
+test/sensor_calibration/test_da3_sensor_distance.py:1426:            infer_time_s=infer_s,
+test/data_collection/test_camera.py:363:    def start(self, save_dir: Path, frame_size_wh: Tuple[int, int], fps: float = 15.0) -> Path:
+test/data_collection/test_camera.py:372:            ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+test/data_collection/test_camera.py:374:            fps_val = max(1.0, min(60.0, float(fps)))
+test/data_collection/test_camera.py:384:                wr = cv2.VideoWriter(str(cand_path), fourcc, fps_val, (w, h))
+test/data_collection/test_camera.py:406:            self.start_mono = time.monotonic()
+test/data_collection/test_camera.py:438:    def elapsed_s(self) -> float:
+test/data_collection/test_camera.py:439:        return (time.monotonic() - self.start_mono) if self.is_recording else 0.0
+test/data_collection/test_camera.py:485:        self._stop_event = threading.Event()
+test/data_collection/test_camera.py:494:        self.fps: float = 0.0
+test/data_collection/test_camera.py:594:            t0 = time.monotonic()
+test/data_collection/test_camera.py:598:            self.logger.info("[Camera] %s 완료 (%.2fs) -> 검색된 GenTL 장치 %d대", step, time.monotonic() - t0, len(devices))
+test/data_collection/test_camera.py:614:            t1 = time.monotonic()
+test/data_collection/test_camera.py:618:            self.logger.info("[Camera] %s 성공 (%.2fs)", step, time.monotonic() - t1)
+test/data_collection/test_camera.py:659:            t2 = time.monotonic()
+test/data_collection/test_camera.py:665:            self.logger.info("[Camera] %s 성공 (%.2fs)", step, time.monotonic() - t2)
+test/data_collection/test_camera.py:722:            self.fps = 0.0
+test/data_collection/test_camera.py:732:                "fps": self.fps,
+test/data_collection/test_camera.py:734:                "rec_elapsed_s": self.recorder.elapsed_s,
+test/data_collection/test_camera.py:748:        ts = datetime.fromtimestamp(frame.timestamp_wall).strftime("%Y%m%d%H%M%S%f")[:-3]
+test/data_collection/test_camera.py:765:            cur_fps = self.fps
+test/data_collection/test_camera.py:775:        fps_use = cur_fps if 3.0 <= cur_fps <= 30.0 else 15.0
+test/data_collection/test_camera.py:776:        out_path = self.recorder.start(save_dir, (vid_w, vid_h), fps=fps_use)
+test/data_collection/test_camera.py:838:        fps_times: List[float] = []
+test/data_collection/test_camera.py:841:        last_heartbeat = time.monotonic()
+test/data_collection/test_camera.py:847:                    time.sleep(1.0 / 15.0)
+test/data_collection/test_camera.py:851:                    t_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")[:-3]
+test/data_collection/test_camera.py:887:                now_m = time.monotonic()
+test/data_collection/test_camera.py:888:                now_w = time.time()
+test/data_collection/test_camera.py:913:                fps_times.append(now_m)
+test/data_collection/test_camera.py:914:                fps_times = [t for t in fps_times if now_m - t <= 1.5]
+test/data_collection/test_camera.py:915:                cur_fps = len(fps_times) / max(0.2, (fps_times[-1] - fps_times[0])) if len(fps_times) >= 2 else 0.0
+test/data_collection/test_camera.py:919:                    self.fps = cur_fps
+test/data_collection/test_camera.py:931:                        cur_fps,
+test/data_collection/test_camera.py:1019:    hdr1 = f"{snap['device_label']}  |  {res_txt}  |  FPS: {snap['fps']:.1f}"
+test/data_collection/test_camera.py:1025:        el = float(snap["rec_elapsed_s"])
+test/data_collection/test_camera.py:1291:                now = time.monotonic()
+test/data_collection/test_camera.py:1317:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_camera.py:1330:                    toast_until = time.monotonic() + 3.5
+test/data_collection/test_camera.py:1339:                        toast_until = time.monotonic() + 4.0
+test/data_collection/test_camera.py:1344:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_camera.py:1348:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera.py:1354:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera.py:1360:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera.py:1377:                        snap["fps"],
+test/data_collection/test_camera.py:1388:                        rec_started_at = time.monotonic()
+test/data_collection/test_camera.py:1390:                    if rec_started_at is not None and (time.monotonic() - rec_started_at) >= args.record_seconds:
+test/data_collection/test_camera.py:1400:                time.sleep(0.25)
+grep: test/data_collection/__pycache__/test_1d_tof.cpython-312.pyc: 바이너리 파일 일치함
+grep: test/data_collection/__pycache__/test_camera.cpython-312.pyc: 바이너리 파일 일치함
+grep: test/data_collection/__pycache__/test_8x8_tof.cpython-312.pyc: 바이너리 파일 일치함
+grep: test/data_collection/__pycache__/test_camera_nopatch.cpython-312.pyc: 바이너리 파일 일치함
+test/data_collection/test_camera_nopatch.py:193:    def start(self, save_dir: Path, frame_size_wh: Tuple[int, int], fps: float = 15.0) -> Path:
+test/data_collection/test_camera_nopatch.py:202:            ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+test/data_collection/test_camera_nopatch.py:204:            fps_val = max(1.0, min(60.0, float(fps)))
+test/data_collection/test_camera_nopatch.py:214:                wr = cv2.VideoWriter(str(cand_path), fourcc, fps_val, (w, h))
+test/data_collection/test_camera_nopatch.py:236:            self.start_mono = time.monotonic()
+test/data_collection/test_camera_nopatch.py:268:    def elapsed_s(self) -> float:
+test/data_collection/test_camera_nopatch.py:269:        return (time.monotonic() - self.start_mono) if self.is_recording else 0.0
+test/data_collection/test_camera_nopatch.py:315:        self._stop_event = threading.Event()
+test/data_collection/test_camera_nopatch.py:324:        self.fps: float = 0.0
+test/data_collection/test_camera_nopatch.py:421:            t0 = time.monotonic()
+test/data_collection/test_camera_nopatch.py:425:            self.logger.info("[Camera] %s 완료 (%.2fs) -> 검색된 GenTL 장치 %d대", step, time.monotonic() - t0, len(devices))
+test/data_collection/test_camera_nopatch.py:441:            t1 = time.monotonic()
+test/data_collection/test_camera_nopatch.py:445:            self.logger.info("[Camera] %s 성공 (%.2fs)", step, time.monotonic() - t1)
+test/data_collection/test_camera_nopatch.py:486:            t2 = time.monotonic()
+test/data_collection/test_camera_nopatch.py:492:            self.logger.info("[Camera] %s 성공 (%.2fs)", step, time.monotonic() - t2)
+test/data_collection/test_camera_nopatch.py:549:            self.fps = 0.0
+test/data_collection/test_camera_nopatch.py:559:                "fps": self.fps,
+test/data_collection/test_camera_nopatch.py:561:                "rec_elapsed_s": self.recorder.elapsed_s,
+test/data_collection/test_camera_nopatch.py:575:        ts = datetime.fromtimestamp(frame.timestamp_wall).strftime("%Y%m%d%H%M%S%f")[:-3]
+test/data_collection/test_camera_nopatch.py:592:            cur_fps = self.fps
+test/data_collection/test_camera_nopatch.py:602:        fps_use = cur_fps if 3.0 <= cur_fps <= 30.0 else 15.0
+test/data_collection/test_camera_nopatch.py:603:        out_path = self.recorder.start(save_dir, (vid_w, vid_h), fps=fps_use)
+test/data_collection/test_camera_nopatch.py:665:        fps_times: List[float] = []
+test/data_collection/test_camera_nopatch.py:668:        last_heartbeat = time.monotonic()
+test/data_collection/test_camera_nopatch.py:674:                    time.sleep(1.0 / 15.0)
+test/data_collection/test_camera_nopatch.py:678:                    t_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")[:-3]
+test/data_collection/test_camera_nopatch.py:714:                now_m = time.monotonic()
+test/data_collection/test_camera_nopatch.py:715:                now_w = time.time()
+test/data_collection/test_camera_nopatch.py:740:                fps_times.append(now_m)
+test/data_collection/test_camera_nopatch.py:741:                fps_times = [t for t in fps_times if now_m - t <= 1.5]
+test/data_collection/test_camera_nopatch.py:742:                cur_fps = len(fps_times) / max(0.2, (fps_times[-1] - fps_times[0])) if len(fps_times) >= 2 else 0.0
+test/data_collection/test_camera_nopatch.py:746:                    self.fps = cur_fps
+test/data_collection/test_camera_nopatch.py:758:                        cur_fps,
+test/data_collection/test_camera_nopatch.py:846:    hdr1 = f"{snap['device_label']}  |  {res_txt}  |  FPS: {snap['fps']:.1f}"
+test/data_collection/test_camera_nopatch.py:852:        el = float(snap["rec_elapsed_s"])
+test/data_collection/test_camera_nopatch.py:1117:                now = time.monotonic()
+test/data_collection/test_camera_nopatch.py:1143:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_camera_nopatch.py:1156:                    toast_until = time.monotonic() + 3.5
+test/data_collection/test_camera_nopatch.py:1165:                        toast_until = time.monotonic() + 4.0
+test/data_collection/test_camera_nopatch.py:1170:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_camera_nopatch.py:1174:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera_nopatch.py:1180:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera_nopatch.py:1186:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_camera_nopatch.py:1203:                        snap["fps"],
+test/data_collection/test_camera_nopatch.py:1214:                        rec_started_at = time.monotonic()
+test/data_collection/test_camera_nopatch.py:1216:                    if rec_started_at is not None and (time.monotonic() - rec_started_at) >= args.record_seconds:
+test/data_collection/test_camera_nopatch.py:1226:                time.sleep(0.25)
+test/data_collection/test_8x8_tof.py:86:        self._mock_t0 = time.monotonic()
+test/data_collection/test_8x8_tof.py:98:            time.sleep(0.15)
+test/data_collection/test_8x8_tof.py:100:            self._mock_t0 = time.monotonic()
+test/data_collection/test_8x8_tof.py:118:        t0 = time.monotonic()
+test/data_collection/test_8x8_tof.py:139:        t_fw = time.monotonic()
+test/data_collection/test_8x8_tof.py:142:        self._log(logging.INFO, "[VL53L5CX] 단계 3/5: begin() 완료 (%.2fs)", time.monotonic() - t_fw)
+test/data_collection/test_8x8_tof.py:158:            time.monotonic() - t0,
+test/data_collection/test_8x8_tof.py:166:            time.sleep(1.0 / max(1, self.freq_hz))
+test/data_collection/test_8x8_tof.py:167:            elapsed = time.monotonic() - self._mock_t0
+test/data_collection/test_8x8_tof.py:170:            cx = 3.5 + 1.5 * math.sin(elapsed * 0.8)
+test/data_collection/test_8x8_tof.py:171:            cy = 3.5 + 1.0 * math.cos(elapsed * 0.6)
+test/data_collection/test_8x8_tof.py:176:                        dist_grid[r, c] = 850.0 + 120.0 * math.sin(elapsed) + 25.0 * d_center
+test/data_collection/test_8x8_tof.py:189:            deadline = time.monotonic() + timeout_s
+test/data_collection/test_8x8_tof.py:191:                if time.monotonic() > deadline:
+test/data_collection/test_8x8_tof.py:193:                time.sleep(0.005)
+test/data_collection/test_8x8_tof.py:236:            timestamp_wall=time.time(),
+test/data_collection/test_8x8_tof.py:237:            timestamp_mono=time.monotonic(),
+test/data_collection/test_8x8_tof.py:277:        self._stop_event = threading.Event()
+test/data_collection/test_8x8_tof.py:278:        self._force_reconnect_event = threading.Event()
+test/data_collection/test_8x8_tof.py:285:        self.fps: float = 0.0
+test/data_collection/test_8x8_tof.py:325:                "fps": self.fps,
+test/data_collection/test_8x8_tof.py:391:            last_ok_mono = time.monotonic()
+test/data_collection/test_8x8_tof.py:394:            fps_window: List[float] = []
+test/data_collection/test_8x8_tof.py:399:                    now_m = time.monotonic()
+test/data_collection/test_8x8_tof.py:408:                    fps_window.append(now_m)
+test/data_collection/test_8x8_tof.py:409:                    fps_window = [t for t in fps_window if now_m - t <= 1.5]
+test/data_collection/test_8x8_tof.py:410:                    cur_fps = (
+test/data_collection/test_8x8_tof.py:411:                        len(fps_window) / max(0.2, (fps_window[-1] - fps_window[0]))
+test/data_collection/test_8x8_tof.py:412:                        if len(fps_window) >= 2
+test/data_collection/test_8x8_tof.py:418:                        self.fps = cur_fps
+test/data_collection/test_8x8_tof.py:428:                            "[VL53L5CX bus=%d] valid=%d/64 fps=%.1f",
+test/data_collection/test_8x8_tof.py:431:                            cur_fps,
+test/data_collection/test_8x8_tof.py:447:                self.fps = 0.0
+test/data_collection/test_8x8_tof.py:471:    fps = float(snap["fps"])
+test/data_collection/test_8x8_tof.py:490:        f"FPS: {fps:.1f}  |  Reconnects: {reconn}  |  Backend: {snap['backend']}",
+test/data_collection/test_8x8_tof.py:712:                now = time.monotonic()
+test/data_collection/test_8x8_tof.py:730:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_8x8_tof.py:736:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_8x8_tof.py:744:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_8x8_tof.py:755:                    lines = [f"[VL53L5CX bus={snap['bus_num']}] valid={valid_cnt}/64 | {snap['fps']:.1f} Hz (mm)"]
+test/data_collection/test_8x8_tof.py:772:                time.sleep(0.5)
+test/data_collection/test_1d_tof.py:77:        self._mock_t0 = time.monotonic()
+test/data_collection/test_1d_tof.py:83:            self._mock_t0 = time.monotonic()
+test/data_collection/test_1d_tof.py:128:            time.sleep(0.05)
+test/data_collection/test_1d_tof.py:129:            elapsed = time.monotonic() - self._mock_t0
+test/data_collection/test_1d_tof.py:130:            dist_mm = round(1450.0 + 750.0 * math.sin(elapsed * 0.9), 1)
+test/data_collection/test_1d_tof.py:132:            sig = round(1850.0 + 250.0 * math.cos(elapsed * 0.9), 1)
+test/data_collection/test_1d_tof.py:139:            deadline = time.monotonic() + timeout_s
+test/data_collection/test_1d_tof.py:141:                if time.monotonic() > deadline:
+test/data_collection/test_1d_tof.py:143:                time.sleep(0.005)
+test/data_collection/test_1d_tof.py:184:            timestamp_wall=time.time(),
+test/data_collection/test_1d_tof.py:185:            timestamp_mono=time.monotonic(),
+test/data_collection/test_1d_tof.py:225:        self._stop_event = threading.Event()
+test/data_collection/test_1d_tof.py:226:        self._force_reconnect_event = threading.Event()
+test/data_collection/test_1d_tof.py:233:        self.fps: float = 0.0
+test/data_collection/test_1d_tof.py:273:                "fps": self.fps,
+test/data_collection/test_1d_tof.py:302:                t0 = time.monotonic()
+test/data_collection/test_1d_tof.py:304:                init_s = time.monotonic() - t0
+test/data_collection/test_1d_tof.py:337:            last_ok_mono = time.monotonic()
+test/data_collection/test_1d_tof.py:340:            fps_window: List[float] = []
+test/data_collection/test_1d_tof.py:345:                    now_m = time.monotonic()
+test/data_collection/test_1d_tof.py:354:                    fps_window.append(now_m)
+test/data_collection/test_1d_tof.py:355:                    fps_window = [t for t in fps_window if now_m - t <= 1.5]
+test/data_collection/test_1d_tof.py:356:                    cur_fps = (
+test/data_collection/test_1d_tof.py:357:                        len(fps_window) / max(0.2, (fps_window[-1] - fps_window[0]))
+test/data_collection/test_1d_tof.py:358:                        if len(fps_window) >= 2
+test/data_collection/test_1d_tof.py:364:                        self.fps = cur_fps
+test/data_collection/test_1d_tof.py:375:                            "[VL53L1X bus=%d] dist=%.1fmm status=%d valid=%s fps=%.1f",
+test/data_collection/test_1d_tof.py:380:                            cur_fps,
+test/data_collection/test_1d_tof.py:396:                self.fps = 0.0
+test/data_collection/test_1d_tof.py:419:    fps = float(snap["fps"])
+test/data_collection/test_1d_tof.py:438:        f"FPS: {fps:.1f}  |  Reconnects: {reconn}  |  Backend: {snap['backend']}",
+test/data_collection/test_1d_tof.py:629:                now = time.monotonic()
+test/data_collection/test_1d_tof.py:647:                    toast_until = time.monotonic() + 3.0
+test/data_collection/test_1d_tof.py:651:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_1d_tof.py:659:                    toast_until = time.monotonic() + 2.0
+test/data_collection/test_1d_tof.py:682:                        snap["fps"],
+test/data_collection/test_1d_tof.py:693:                time.sleep(0.25)
+test/data_collection/i2c_utils.py:119:    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+test/data_collection/i2c_utils.py:265:    ts_str = datetime.fromtimestamp(reading.timestamp_wall).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3]
+test/data_collection/i2c_utils.py:321:    ts_tag = datetime.fromtimestamp(reading.timestamp_wall).strftime("%Y%m%d_%H%M%S_%f")[:-3]
