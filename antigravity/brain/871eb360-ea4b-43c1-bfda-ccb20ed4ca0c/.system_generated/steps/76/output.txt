@@ -1,0 +1,100 @@
+Command exited with code 0.
+
+Command output:
+
+=== UniDepthV2_unidepth-v2-vitb14 | raw__none__median ===
+Cols: ['image_name', 'measurement_id', 'p1_z_m', 'p2_z_m', 'mean_z_m', 'estimated_m', 'ground_truth_m', 'error_m', 'error_rate_pct', 'inference_time_s', 'inference_time_ms', 'load_time_ms', 'calib_time_ms', 'dist_calc_time_ms', 'total_time_s', 'total_time_ms', 'model_vram_mb', 'peak_vram_allocated_mb', 'peak_vram_reserved_mb', 'shooting_pitch_deg', 'shooting_yaw_deg', 'shooting_roll_deg', 'shooting_angle_tag', 'depth_mode', 'sensor_id', 'sensor_type', 'calibrator_id', 'depth_extract_mode', 'calib_scale_s', 'calib_shift_t', 'calib_inliers', 'calib_tof_rmse_m']
+  001. Image | 낮은상자         | gt=? pred=? err=7.889% | z=2.927507 | s=1.0 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=50.1029% | z=2.847272 | s=1.0 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=0.6033% | z=2.800409 | s=1.0 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=81.8357% | z=2.880644 | s=1.0 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=71.0689% | z=2.94766 | s=1.0 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=29.7536% | z=2.766516 | s=1.0 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=13.7296% | z=3.096193 | s=1.0 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=20.2779% | z=3.00285 | s=1.0 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=6.3255% | z=2.957824 | s=1.0 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=35.021% | z=3.051167 | s=1.0 t=0.0
+
+=== UniDepthV2_unidepth-v2-vitb14 | sw_anchor__scale__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=13.1596% | z=3.070521 | s=1.048852 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=57.4358% | z=2.986367 | s=1.048852 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=4.2524% | z=2.937215 | s=1.048852 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=90.7188% | z=3.021369 | s=1.048852 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=69.6556% | z=3.091659 | s=1.048852 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=26.3219% | z=2.901665 | s=1.048852 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=12.0081% | z=3.049327 | s=0.984863 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=18.4573% | z=2.957396 | s=0.984863 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=4.7161% | z=2.913052 | s=0.984863 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=32.9772% | z=3.004982 | s=0.984863 t=0.0
+
+=== UniDepthV2_unidepth-v2-vitb14 | vl53l1x_1d__scale__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=10.5935% | z=3.00089 | s=1.025067 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=53.8654% | z=2.918645 | s=1.025067 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=1.8882% | z=2.870607 | s=1.025067 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=86.3937% | z=2.952853 | s=1.025067 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=70.3437% | z=3.021549 | s=1.025067 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=27.9928% | z=2.835864 | s=1.025067 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=9.2321% | z=2.973751 | s=0.960454 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=15.5214% | z=2.884099 | s=0.960454 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=2.1208% | z=2.840854 | s=0.960454 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=29.6815% | z=2.930505 | s=0.960454 t=0.0
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | vl53l1x_1d__scale__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=11.0434% | z=3.01033 | s=0.348828 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=12.8867% | z=3.016695 | s=0.348828 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=5.8845% | z=2.982917 | s=0.348828 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=1.6769% | z=2.976553 | s=0.348828 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=16.0472% | z=2.666224 | s=0.348828 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=31.8546% | z=2.905494 | s=0.348828 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=7.6623% | z=3.042577 | s=0.357749 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=12.2983% | z=3.005527 | s=0.357749 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=9.0629% | z=2.991355 | s=0.357749 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=9.4165% | z=3.028404 | s=0.357749 t=0.0
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | sw_anchor__scale__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=32.4256% | z=3.589992 | s=0.415997 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=34.6239% | z=3.597582 | s=0.415997 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=26.2734% | z=3.5573 | s=0.415997 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=21.2556% | z=3.54971 | s=0.415997 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=38.393% | z=3.179624 | s=0.415997 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=18.7327% | z=3.464968 | s=0.415997 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=26.6171% | z=3.578246 | s=0.420734 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=32.0693% | z=3.534674 | s=0.420734 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=28.2643% | z=3.518007 | s=0.420734 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=28.6801% | z=3.561579 | s=0.420734 t=0.0
+
+=== DepthAnythingV2_dav2-large_rel | vl53l5cx_8x8__inv_affine__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=8.216% | z=3.014874 | s=7e-06 t=0.331139
+  001. Image | 낮은상자         | gt=? pred=? err=4.8758% | z=3.012732 | s=7e-06 t=0.331139
+  001. Image | 낮은상자         | gt=? pred=? err=6.5125% | z=3.010757 | s=7e-06 t=0.331139
+  001. Image | 낮은상자         | gt=? pred=? err=3.0255% | z=3.012899 | s=7e-06 t=0.331139
+  001. Image | 검은책상         | gt=? pred=? err=69.9599% | z=3.015795 | s=7e-06 t=0.331139
+  001. Image | 검은책상         | gt=? pred=? err=87.3103% | z=3.010048 | s=7e-06 t=0.331139
+  002. Image | 높은상자         | gt=? pred=? err=6.7958% | z=3.019138 | s=4.2e-05 t=0.328126
+  002. Image | 높은상자         | gt=? pred=? err=7.7669% | z=3.008989 | s=4.2e-05 t=0.328126
+  002. Image | 높은상자         | gt=? pred=? err=7.2623% | z=2.999164 | s=4.2e-05 t=0.328126
+  002. Image | 높은상자         | gt=? pred=? err=8.7024% | z=3.009313 | s=4.2e-05 t=0.328126
+
+=== Marigold_marigold-depth-v1-1_rel | vl53l5cx_8x8__scale__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=158.3482% | z=2.445962 | s=3.654445 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=9.4444% | z=2.15466 | s=3.654445 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=24.7795% | z=2.124771 | s=3.654445 t=0.0
+  001. Image | 낮은상자         | gt=? pred=? err=557.4985% | z=2.416074 | s=3.654445 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=57.9313% | z=3.269908 | s=3.654445 t=0.0
+  001. Image | 검은책상         | gt=? pred=? err=530.7166% | z=1.685753 | s=3.654445 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=83.28% | z=2.644714 | s=3.348609 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=81.4664% | z=2.318519 | s=3.348609 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=21.7207% | z=2.151743 | s=3.348609 t=0.0
+  002. Image | 높은상자         | gt=? pred=? err=282.2755% | z=2.477938 | s=3.348609 t=0.0
+
+=== Marigold_marigold-depth-v1-1_rel | vl53l5cx_8x8__affine__median ===
+  001. Image | 낮은상자         | gt=? pred=? err=8.2262% | z=3.015015 | s=0.007418 t=3.009734
+  001. Image | 낮은상자         | gt=? pred=? err=5.2027% | z=3.014256 | s=0.007418 t=3.009734
+  001. Image | 낮은상자         | gt=? pred=? err=6.6287% | z=3.014048 | s=0.007418 t=3.009734
+  001. Image | 낮은상자         | gt=? pred=? err=3.2744% | z=3.014807 | s=0.007418 t=3.009734
+  001. Image | 검은책상         | gt=? pred=? err=69.9115% | z=3.016344 | s=0.007418 t=3.009734
+  001. Image | 검은책상         | gt=? pred=? err=87.349% | z=3.013166 | s=0.007418 t=3.009734
+  002. Image | 높은상자         | gt=? pred=? err=6.7355% | z=3.016299 | s=0.112522 t=2.926194
+  002. Image | 높은상자         | gt=? pred=? err=7.7111% | z=3.005338 | s=0.112522 t=2.926194
+  002. Image | 높은상자         | gt=? pred=? err=7.2324% | z=2.998498 | s=0.112522 t=2.926194
+  002. Image | 높은상자         | gt=? pred=? err=8.7132% | z=3.009459 | s=0.112522 t=2.926194

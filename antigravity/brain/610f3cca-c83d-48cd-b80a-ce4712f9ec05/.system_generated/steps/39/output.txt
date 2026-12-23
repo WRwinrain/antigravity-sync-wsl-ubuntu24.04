@@ -1,0 +1,8 @@
+Command exited with code 127.
+
+Command output:
+Models per algorithm: {'DepthAnythingV2': 9, 'DepthAnythingV3': 8, 'Marigold': 2, 'MetaDepth': 2, 'Metric3D_V2': 8, 'NDDepth': 3, 'PatchRefinerV2': 2, 'UniDepthV2': 12, 'ZoeDepth': 3}
+Total models: 49
+Sensor vl53l1x_1d calibrators (model count): {'scale': 45, 'inv_affine': 4}
+Sensor vl53l5cx_8x8 calibrators (model count): {'ransac_local_affine': 45, 'affine': 45, 'ransac_local_scale': 45, 'scale': 45, 'ransac_local_inv_affine': 4, 'inv_affine': 4}
+bash: 줄 14: venvs/base/bin/python: 그런 파일이나 디렉터리가 없습니다

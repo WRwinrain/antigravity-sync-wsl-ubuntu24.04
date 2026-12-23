@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+README.md:14:  - 시나리오·촬영 각도·보정 조건·깊이 정확도(Chart 1~11) CSV/TXT 요약 리포트 및 차트·엑셀 집계 자동화 (`scripts_report/export_chart_datasets.py`)
+README.md:43:│   ├── export_chart_datasets.py  # 결과 CSV 집계 및 차트(1~11)/엑셀 리포트 생성
+README.md:44:│   └── report_chart_data/        # 집계된 차트 CSV 및 엑셀 리포트 출력 폴더
+README.md:90:`execute_all.py`, `scripts_report/` 분석 리포트 스크립트(`export_chart_datasets.py` 등), `dataset_manager`, `checkerboard` 실행을 위한 경량 공용 환경입니다(PyTorch 불필요).
+README.md:184:`test_result/`에 누적된 CSV 결과(및 누락 시 `test_dataset/` 이미지 메타 JSON의 `shooting_angle`)를 집계하여 `scripts_report/report_chart_data/`에 차트용 CSV 및 엑셀 파일을 생성합니다.
+README.md:187:python scripts_report/export_chart_datasets.py --result-dir test_result --dataset-dir test_dataset

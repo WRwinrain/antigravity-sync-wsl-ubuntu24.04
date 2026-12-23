@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+Total jsons: 100 non_null shooting_angle: 0 values: []
+T2_D0.3_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D0.5_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D0.7_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D1.0_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D1.5_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D2.0_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D2.5_CA_S2: result_csv=309, depth_eval_csv=34
+T2_D3.0_CA_S2: result_csv=309, depth_eval_csv=34

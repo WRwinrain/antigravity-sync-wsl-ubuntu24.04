@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+=== Top-level in test_result/T2_D3.0_CA_S2 ===
+Files: []
+Model dirs (49):
+  - DepthAnythingV2_dav2-base_rel
+  - DepthAnythingV2_dav2-large_rel
+  - DepthAnythingV2_dav2-metric-indoor-base
+  - DepthAnythingV2_dav2-metric-indoor-large
+  - DepthAnythingV2_dav2-metric-indoor-small
+  - DepthAnythingV2_dav2-metric-outdoor-base
+  - DepthAnythingV2_dav2-metric-outdoor-large
+  - DepthAnythingV2_dav2-metric-outdoor-small
+  - DepthAnythingV2_dav2-small_rel
+  - DepthAnythingV3_da3-base_rel_K
+  - DepthAnythingV3_da3-giant_rel_K
+  - DepthAnythingV3_da3-large_rel_K
+  - DepthAnythingV3_da3-small_rel_K
+  - DepthAnythingV3_da3metric-large
+  - DepthAnythingV3_da3mono-large_rel
+  - DepthAnythingV3_da3nested-giant-large
+  - DepthAnythingV3_da3nested-giant-large_K
+  - Marigold_marigold-depth-v1-0_rel
+  - Marigold_marigold-depth-v1-1_rel
+  - MetaDepth_hyden_da2_reldepth_rel
+  - MetaDepth_hyden_mogev2_metric_point_K_pts
+  - Metric3D_V2_metric3d_convnext_large
+  - Metric3D_V2_metric3d_convnext_large_rel
+  - Metric3D_V2_metric3d_vit_giant2
+  - Metric3D_V2_metric3d_vit_giant2_rel
+  - Metric3D_V2_metric3d_vit_large
+  - Metric3D_V2_metric3d_vit_large_rel
+  - Metric3D_V2_metric3d_vit_small
+  - Metric3D_V2_metric3d_vit_small_rel
+  - NDDepth_NDDepth_K
+  - NDDepth_NDDepth_KO
+  - NDDepth_NDDepth_N
+  - PatchRefinerV2_patchrefinerv2_cityscapes
+  - PatchRefinerV2_patchrefinerv2_u4k
+  - UniDepthV2_unidepth-v2-vitb14
+  - UniDepthV2_unidepth-v2-vitb14_K
+  - UniDepthV2_unidepth-v2-vitb14_K_pts
+  - UniDepthV2_unidepth-v2-vitb14_pts
+  - UniDepthV2_unidepth-v2-vitl14
+  - UniDepthV2_unidepth-v2-vitl14_K
+  - UniDepthV2_unidepth-v2-vitl14_K_pts
+  - UniDepthV2_unidepth-v2-vitl14_pts
+  - UniDepthV2_unidepth-v2-vits14
+  - UniDepthV2_unidepth-v2-vits14_K
+  - UniDepthV2_unidepth-v2-vits14_K_pts
+  - UniDepthV2_unidepth-v2-vits14_pts
+  - ZoeDepth_ZoeD_K
+  - ZoeDepth_ZoeD_N
+  - ZoeDepth_ZoeD_NK

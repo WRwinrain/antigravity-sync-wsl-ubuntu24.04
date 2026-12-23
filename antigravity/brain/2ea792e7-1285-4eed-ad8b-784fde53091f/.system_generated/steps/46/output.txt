@@ -1,0 +1,84 @@
+Command exited with code 0.
+
+Command output:
+185:# False: 실패한 알고리즘을 기록하고 다음 알고리즘을 계속 실행
+191:#   2: 일부 모델/시나리오만 완료 (부분 실패)
+192:#   1(기타 0 아님): 전체 실패 또는 실행 예외
+200:def discover_scenarios(dataset_dir: Path) -> List[str]:
+211:def format_model_spec_label(m_spec: Dict[str, Any]) -> Tuple[str, str]:
+241:def parse_index_selection(
+256:        raise ValueError("선택할 번호를 입력해주세요.")
+268:        raise ValueError("선택할 번호를 입력해주세요.")
+286:                raise ValueError(
+294:                raise ValueError(
+301:            raise ValueError(
+306:        raise ValueError("선택된 항목이 없습니다.")
+311:def resolve_model_selection(
+325:        raise ValueError("선택할 세부 모델을 입력해주세요.")
+332:    except ValueError as idx_err:
+353:def resolve_scenario_selection(
+366:        raise ValueError("선택할 시나리오를 입력해주세요.")
+375:    except ValueError as idx_err:
+393:def flush_stale_stdin() -> None:
+415:def parse_depth_mode_selection(raw_input: str) -> str:
+424:    raise ValueError(
+430:def format_depth_mode_label(depth_mode: str) -> str:
+439:def format_calib_source_label(calib_sources: str) -> str:
+448:def format_eval_scope_label(eval_scope: str) -> str:
+457:def is_model_compatible_with_options(
+474:def filter_tasks_by_options(
+499:def filter_tasks_by_depth_mode(
+507:def prompt_depth_mode_selection() -> str:
+521:        except EOFError:
+528:        except ValueError as e:
+532:def prompt_calibration_mode(depth_mode: str) -> str:
+561:        except EOFError:
+599:def prompt_calibration_source(depth_mode: str) -> str:
+614:        except EOFError:
+632:def prompt_calibrator_strategy(
+669:        except EOFError:
+708:def prompt_extract_modes() -> Optional[str]:
+718:        except EOFError:
+733:def prompt_calibration_step(
+753:def prompt_algorithm_selection(
+793:        except EOFError:
+802:        except ValueError as e:
+806:def prompt_model_selection_for_tasks(
+830:            except EOFError:
+870:            except EOFError:
+882:            except ValueError as e:
+888:def parse_cli_model_selection_for_tasks(
+910:                raise ValueError(
+915:                raise ValueError(f"알고리즘 ID는 숫자여야 합니다: '{alg_str}'")
+936:def prompt_scenario_selection(all_scenarios: Sequence[str]) -> List[str]:
+957:        except EOFError:
+976:        except ValueError as e:
+996:def parse_save_options(raw_input: str) -> Tuple[bool, bool, bool, bool, bool]:
+1018:                raise ValueError("0(저장 안 함)은 다른 저장 항목과 함께 선택할 수 없습니다.")
+1033:                raise ValueError(
+1042:                raise ValueError(
+1048:        raise ValueError(
+1055:def format_save_options_label(
+1079:def prompt_eval_scope_selection(has_metric_models: bool) -> str:
+1095:        except EOFError:
+1113:def prompt_image_saving_selection() -> Tuple[bool, bool, bool, bool, bool]:
+1130:        except EOFError:
+1137:        except ValueError as e:
+1145:def build_worker_python_args(
+1215:def execute_worker_task(
+1238:        raise ValueError(f"정의되지 않은 알고리즘 ID입니다: {task_id}")
+1319:            def _filtered_get_scenario_dirs(
+1367:def build_arg_parser() -> argparse.ArgumentParser:
+1472:def parse_cli_image_option(opt_str: str) -> Tuple[bool, bool, bool, bool, bool]:
+1477:def main() -> None:
+1657:    # 실행 설정 최종 요약 출력
+1775:        except subprocess.CalledProcessError as e:
+1779:                    f"\n=== [{task_name}] 부분 완료 (일부 모델/시나리오 실패, 소요 시간: {elapsed:.2f}초) ===",
+1782:                status_label = "부분 실패"
+1785:                    f"\n[오류 발생] {task_name} 실행 실패 (종료 코드: {e.returncode}, 소요 시간: {elapsed:.2f}초)",
+1788:                status_label = f"실패 (code={e.returncode})"
+1798:        except FileNotFoundError as e:
+1817:        "            [사용자 중단(Ctrl+C) - 진행 내역 최종 요약]"
+1819:        else "                [선택 알고리즘 순차 실행 최종 요약]"
+1830:    n_partial = sum(1 for rec in summary_records if rec["status"] == "부분 실패")
+1834:        f"성공 {n_ok} / 부분 실패 {n_partial} / 실패·기타 {n_fail}"

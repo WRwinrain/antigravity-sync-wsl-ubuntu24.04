@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+49:def get_model_config_tag(cfg: Dict[str, Any], resolved_model_name: Optional[str] = None) -> str:
+72:def validate_model_config(
+84:            f"[Skip] {tag}: 지원하지 않는 depth_mode입니다: '{depth_mode}' "
+95:            print(f"[Skip] {tag}: {e}")
+106:            f"[Skip] {tag}: '{model_cls.__name__}' 모델은 절대 깊이(Metric Depth) 추론을 "
+113:            f"[Skip] {tag}: '{model_cls.__name__}' 모델은 상대 깊이(Relative Depth) 추론을 "
+120:            f"[Skip] {tag}: 상대 깊이 모드(depth_mode='relative')에서는 "
+127:            f"[Skip] {tag}: '{model_cls.__name__}' 모델은 카메라 파라미터(K) 자체 추정을 "
+141:            f"[Skip] {tag}: '{model_cls.__name__}' 모델은 자체 추정 카메라 기하만 "
+148:            f"[Skip] {tag}: '{model_cls.__name__}' 모델은 3D 포인트 클라우드(points) "
+156:def _resolve_eval_k(
+173:def resolve_kernel_size(
+195:def calc_error_stats(items: List[Dict[str, Any]]) -> Dict[str, Any]:
+348:def analyze_scenario_results(
+380:def evaluate_single_image(
+426:    def _ensure_img_dir() -> None:
+507:                raise ValueError("ground_truth_m 또는 ground_truth_cm가 없습니다.")
+510:                raise ValueError(f"유효하지 않은 ground_truth_m 값입니다: {gt_m}")
+517:                raise ValueError("측정 좌표(point1, point2)가 누락되었습니다.")
+524:                raise ValueError("측정 좌표에 None 값이 포함되어 있습니다.")
+528:                raise ValueError("측정 좌표가 유한한 값(finite)이 아닙니다.")
+559:                raise ValueError("계산된 거리 또는 깊이(Z)가 유한한 값(finite)이 아닙니다.")
+566:                raise ValueError("계산된 오차가 유한한 값(finite)이 아닙니다.")
+572:        except (KeyError, TypeError, ValueError, IndexError, OverflowError) as e:
+581:            print(f"    [Skip] Measurement {prefix}{img_id}/{m_id}: {reason}")
+690:def _print_final_console_summary(
+695:    """모든 모델 및 시나리오 실행 완료 후 콘솔에 최종 요약 및 실패·스킵 내역을 출력합니다."""
+800:        print(f" [실패한 모델 ({len(failed_models)}건)]")
+821:def _normalize_calib_sources(calib_sources: Optional[str]) -> str:
+833:def _normalize_eval_scope(eval_scope: Optional[str]) -> Tuple[str, bool, bool]:
+843:def _filter_sensor_bundles_by_source(
+856:def _is_sensor_compatible_with_depth_type(
+870:def _extract_target_segments(
+893:            except (TypeError, ValueError):
+898:def _summarize_infer_metrics(
+930:def _run_multi_condition_for_image(
+1067:            print(f"    [Warn] 센서 핸들러 '{s_type}' 로드 실패 ({img_id}): {exc}")
+1094:            print(f"    [Warn] 보정 소스 '{s_id}' 투영/관측 추출 실패 ({img_id}): {exc}")
+1138:                print(f"    [Warn] 보정 실패 ({s_id}/{cal_id}, {img_id}): {exc}")
+1225:def _finalize_depth_eval_report(
+1263:            print(f"    [Warn] summary.txt 깊이 요약 추가 실패: {exc}")
+1279:def _normalize_str_list(
+1291:def _resolve_calibrator_ids(
+1314:def _save_calib_fit_plot(
+1353:        print(f"    [Warn] calib_fit.png 저장 실패: {exc}")
+1356:def _save_shared_raw_artifacts(
+1384:def _save_comparison_summary(
+1462:def run_benchmark(
+1626:                    print(f"[Fail] 모델 로드 실패 ({model_name}): {e}")
+1649:                    print(f"[Skip] 시나리오 JSON 부재: {sc_json_path}")
+1688:                        reason = f"이미지 폴더 로드 실패: {e}"
+1689:                        print(f"    [Error] {img_entry} - {reason}")
+1701:                        print(f"    [Skip] {img_entry}: {reason}")
+1725:                        reason = f"추론 실패: {e}"
+1726:                        print(f"    [Error] {img_entry} - {reason}")
+2104:    _print_final_console_summary(
+2124:            f"[Partial] 일부 모델/시나리오에서 실패가 발생했습니다. "
+2125:            f"(성공 실행={len(success_runs)}건, 모델 로드 실패={len(failed_models)}건, "
+2131:            f"[Failed] 정상 완료된 모델/시나리오가 없습니다. "
+2132:            f"(모델 로드 실패={len(failed_models)}건, 처리 이미지 0건={len(zero_proc_runs)}건, "

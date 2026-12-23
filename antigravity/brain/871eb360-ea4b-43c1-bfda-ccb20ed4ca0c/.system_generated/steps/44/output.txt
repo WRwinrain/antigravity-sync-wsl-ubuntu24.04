@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+T2_D0.3_CA_S2: 3 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D0.5_CA_S2: 3 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D0.7_CA_S2: 12 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D1.0_CA_S2: 10 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D1.5_CA_S2: 12 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D2.0_CA_S2: 12 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D2.5_CA_S2: 12 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']
+T2_D3.0_CA_S2: 12 imgs, angles=['{"pitch_deg": null, "roll_deg": null, "yaw_deg": null}']

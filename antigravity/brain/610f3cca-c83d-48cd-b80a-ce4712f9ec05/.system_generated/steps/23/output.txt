@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Total rows: 442 Unique measurement_ids: 9
+Top 15: [('나무상자', 82), ('낮은상자', 80), ('높은상자', 80), ('휴지통', 40), ('검은책상', 35), ('검흰상자', 32), ('흰검상자', 32), ('큰상자', 32), ('흰책상', 29)]
+GT range (m): 0.0447 ~ 0.515

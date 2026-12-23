@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+'test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/001. Image_20260828175017013':
+합계 864
+drwxr-xr-x  2 winrain winrain   4096 12월 23 11:23 .
+drwxr-xr-x 14 winrain winrain   4096 12월 23 11:24 ..
+-rw-r--r--  1 winrain winrain 875597 12월 23 11:23 depth_raw.png
+
+'test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/sw_anchor__scale__median/001. Image_20260828175017013':
+합계 10176
+drwxr-xr-x  2 winrain winrain    4096 12월 23 11:23 .
+drwxr-xr-x 14 winrain winrain    4096 12월 23 11:24 ..
+-rw-r--r--  1 winrain winrain 5224510 12월 23 11:23 dist_result.png
+-rw-r--r--  1 winrain winrain 5183789 12월 23 11:23 sw_anchor_overlay.png

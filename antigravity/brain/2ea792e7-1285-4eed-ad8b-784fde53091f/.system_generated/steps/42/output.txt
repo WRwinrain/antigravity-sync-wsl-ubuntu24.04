@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+합계 276
+drwxr-xr-x 17 winrain winrain  4096 12월 22 18:02 .
+dr-xr-xr-x  3 winrain winrain    60 12월 23 19:14 ..
+drwxr-xr-x  8 winrain winrain  4096 12월 22 18:08 .git
+-rw-r--r--  1 winrain winrain   658 12월 23 16:59 .gitignore
+drwxr-xr-x  2 winrain winrain  4096 10월 21 22:37 .vscode
+drwxr-xr-x  7 winrain winrain  4096 12월 22 13:40 MDV
+-rw-r--r--  1 winrain winrain 16709 12월 23 18:20 README.md
+drwxrwxrwx  2 winrain winrain  4096 12월 22 17:46 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain  4096 12월  1 11:43 checkpoint
+drwxrwxrwx  4 winrain winrain  4096 12월 16 12:42 data_collector
+drwxr-xr-x  8 winrain winrain  4096 12월 21 11:34 dataset_manager
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 depth_algo
+-rw-r--r--  1 winrain winrain 83190 12월 22 17:46 execute_all.py
+-rw-r--r--  1 winrain winrain 33300 12월 22 18:06 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain 30578 12월 22 17:50 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain   877 11월 25 17:04 note.md
+drwxr-xr-x  2 winrain winrain  4096 12월 21 17:22 requires
+drwxrwxrwx  3 winrain winrain  4096 12월 21 17:17 scripts
+drwxr-xr-x  5 winrain winrain  4096 12월 23 18:20 scripts_report
+drwxr-xr-x 10 winrain winrain  4096 12월 22 17:53 test_dataset
+drwxr-xr-x 10 winrain winrain  4096 12월 23 13:52 test_result
+drwxr-xr-x  4 winrain winrain  4096 12월 21 17:19 venvs
+-rw-r--r--  1 winrain winrain 31694 12월 23 18:20 version.md

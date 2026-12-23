@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:19 .
+drwxr-xr-x 17 winrain winrain 4096 12월 22 18:02 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  5 winrain winrain 4096 12월  2 11:07 base
+drwxr-xr-x  5 winrain winrain 4096 12월 21 17:23 marigold
+합계 108
+drwxr-xr-x 2 winrain winrain 4096 12월  2 11:07 .
+drwxr-xr-x 5 winrain winrain 4096 12월  2 11:07 ..
+-rw-r--r-- 1 winrain winrain 4252 12월  2 11:04 activate
+-rw-r--r-- 1 winrain winrain 2681 12월  2 11:04 activate.bat
+-rw-r--r-- 1 winrain winrain 2631 12월  2 11:04 activate.csh
+-rw-r--r-- 1 winrain winrain 4342 12월  2 11:04 activate.fish
+-rw-r--r-- 1 winrain winrain 3959 12월  2 11:04 activate.nu
+-rw-r--r-- 1 winrain winrain 2765 12월  2 11:04 activate.ps1
+-rw-r--r-- 1 winrain winrain 3867 12월  2 11:04 activate.xsh
+/home/winrain/.local/bin/uv
+/usr/share/fonts/opentype/urw-base35/URWGothic-BookOblique.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-DemiOblique.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-Book.otf
+/usr/share/fonts/opentype/urw-base35/URWGothic-Demi.otf
+/usr/share/fonts/truetype/noto/NotoSansMono-Bold.ttf
+/usr/share/fonts/truetype/noto/NotoMono-Regular.ttf
+/usr/share/fonts/truetype/noto/NotoSansMono-Regular.ttf

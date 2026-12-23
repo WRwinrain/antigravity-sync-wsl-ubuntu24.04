@@ -1,0 +1,21 @@
+Duration: 1m13s
+Command exited with code 0.
+
+Command output:
+========================================================================================
+ [MonoDistVision] 벤치마크 리포트 생성 시작
+========================================================================================
+• 실행 모드 : 공통 + T2 테스트 실행 (--mode t2)
+• 입력 결과 : /home/winrain/projects/MonoDistVision/test_result
+• 출력 경로 : /home/winrain/projects/MonoDistVision/scripts_report/benchmark_report
+• 거리 평가 CSV 로드 완료 : 136,578행 | 시나리오 8개 | 모델 49종 | 조건 10종
+• 순수 깊이 CSV 로드 완료 : 2,584건 | 모델 34종
+
+----------------------------------------------------------------------------------------
+ [리포트 생성 완료 요약]
+----------------------------------------------------------------------------------------
+• 생성 시트 수  : 23개 (0_Overview 포함)
+• 저장 CSV 수   : 55개 → /home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/csv
+• 통합 Excel    : /home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/benchmark_report.xlsx
+• 저장 PNG 수   : 94장 (폰트: NanumGothic) → /home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/chart
+========================================================================================

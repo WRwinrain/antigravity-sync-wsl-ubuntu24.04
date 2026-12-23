@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+Dataset T2_D3.0_CA_S2: 12 images, 82 measurements, 12 depth_eval, 12 depth_calib
+
+=== Issues Found (24) ===
+  [DepthAnythingV2_dav2-base_rel | vl53l1x_1d__inv_affine__median] extreme/invalid mean_err=263.46% (max=1804.65%)
+  [DepthAnythingV2_dav2-base_rel | vl53l5cx_8x8__inv_affine__median] extreme/invalid mean_err=144.61% (max=1753.71%)
+  [DepthAnythingV2_dav2-base_rel | vl53l5cx_8x8__ransac_local_inv_affine__median] extreme/invalid mean_err=151.28% (max=1853.54%)
+  [DepthAnythingV2_dav2-large_rel | vl53l1x_1d__inv_affine__median] extreme/invalid mean_err=262.25% (max=1837.24%)
+  [DepthAnythingV2_dav2-large_rel | vl53l5cx_8x8__inv_affine__median] extreme/invalid mean_err=119.19% (max=1352.99%)
+  [DepthAnythingV2_dav2-large_rel | vl53l5cx_8x8__ransac_local_inv_affine__median] extreme/invalid mean_err=114.04% (max=1425.82%)
+  [DepthAnythingV2_dav2-metric-outdoor-base | raw__none__median] extreme/invalid mean_err=239.94% (max=1155.80%)
+  [DepthAnythingV2_dav2-metric-outdoor-large | raw__none__median] extreme/invalid mean_err=577.42% (max=3113.53%)
+  [DepthAnythingV2_dav2-metric-outdoor-small | raw__none__median] extreme/invalid mean_err=228.83% (max=1686.72%)
+  [DepthAnythingV2_dav2-small_rel | vl53l1x_1d__inv_affine__median] extreme/invalid mean_err=229.30% (max=1602.24%)
+  [DepthAnythingV2_dav2-small_rel | vl53l5cx_8x8__inv_affine__median] extreme/invalid mean_err=134.51% (max=1553.55%)
+  [DepthAnythingV2_dav2-small_rel | vl53l5cx_8x8__ransac_local_inv_affine__median] extreme/invalid mean_err=143.86% (max=1651.56%)
+  [Marigold_marigold-depth-v1-0_rel | vl53l1x_1d__scale__median] extreme/invalid mean_err=241.16% (max=1360.04%)
+  [Marigold_marigold-depth-v1-0_rel | vl53l5cx_8x8__scale__median] extreme/invalid mean_err=234.98% (max=1325.98%)
+  [Marigold_marigold-depth-v1-0_rel | vl53l5cx_8x8__ransac_local_scale__median] extreme/invalid mean_err=240.70% (max=1348.95%)
+  [Marigold_marigold-depth-v1-1_rel | vl53l1x_1d__scale__median] extreme/invalid mean_err=243.97% (max=1499.72%)
+  [Marigold_marigold-depth-v1-1_rel | vl53l5cx_8x8__scale__median] extreme/invalid mean_err=242.36% (max=1501.58%)
+  [Marigold_marigold-depth-v1-1_rel | vl53l5cx_8x8__ransac_local_scale__median] extreme/invalid mean_err=243.13% (max=1509.40%)
+  [MetaDepth_hyden_da2_reldepth_rel | vl53l1x_1d__inv_affine__median] extreme/invalid mean_err=253.06% (max=1573.67%)
+  [MetaDepth_hyden_da2_reldepth_rel | vl53l5cx_8x8__inv_affine__median] extreme/invalid mean_err=152.42% (max=1654.80%)
+  [MetaDepth_hyden_da2_reldepth_rel | vl53l5cx_8x8__ransac_local_inv_affine__median] extreme/invalid mean_err=148.67% (max=1603.88%)
+  [NDDepth_NDDepth_K | raw__none__median] extreme/invalid mean_err=259.22% (max=877.33%)
+  [NDDepth_NDDepth_KO | raw__none__median] extreme/invalid mean_err=218.45% (max=3647.61%)
+  [PatchRefinerV2_patchrefinerv2_cityscapes | raw__none__median] extreme/invalid mean_err=194.47% (max=376.16%)
+
+=== Metric Models Depth Eval (34) ===
+  UniDepthV2_unidepth-v2-vitb14                 | n=12 | AbsRel=  5.28% | meanZ= 3.119m [2.826~3.369] | roiStd= 1.28cm
+  UniDepthV2_unidepth-v2-vitb14_pts             | n=12 | AbsRel=  5.28% | meanZ= 3.119m [2.826~3.369] | roiStd= 1.28cm
+  Metric3D_V2_metric3d_convnext_large           | n=12 | AbsRel=  6.47% | meanZ= 3.140m [2.786~3.382] | roiStd= 3.90cm
+  UniDepthV2_unidepth-v2-vitl14                 | n=12 | AbsRel=  8.79% | meanZ= 2.888m [2.489~3.259] | roiStd= 1.30cm
+  UniDepthV2_unidepth-v2-vitl14_pts             | n=12 | AbsRel=  8.79% | meanZ= 2.888m [2.489~3.259] | roiStd= 1.30cm
+  DepthAnythingV3_da3metric-large               | n=12 | AbsRel= 12.23% | meanZ= 3.180m [2.600~3.856] | roiStd= 1.48cm
+  UniDepthV2_unidepth-v2-vitb14_K               | n=12 | AbsRel= 14.00% | meanZ= 2.580m [2.332~2.799] | roiStd= 2.11cm
+  UniDepthV2_unidepth-v2-vitb14_K_pts           | n=12 | AbsRel= 14.00% | meanZ= 2.580m [2.332~2.799] | roiStd= 2.11cm
+  UniDepthV2_unidepth-v2-vitl14_K               | n=12 | AbsRel= 18.06% | meanZ= 2.458m [2.104~2.817] | roiStd= 1.87cm
+  UniDepthV2_unidepth-v2-vitl14_K_pts           | n=12 | AbsRel= 18.06% | meanZ= 2.458m [2.104~2.817] | roiStd= 1.87cm
+  DepthAnythingV2_dav2-metric-indoor-base       | n=12 | AbsRel= 18.44% | meanZ= 2.447m [2.258~2.626] | roiStd= 2.36cm
+  DepthAnythingV2_dav2-metric-indoor-large      | n=12 | AbsRel= 22.73% | meanZ= 2.318m [2.162~2.582] | roiStd= 2.84cm
+  UniDepthV2_unidepth-v2-vits14                 | n=12 | AbsRel= 23.01% | meanZ= 2.310m [2.028~2.708] | roiStd= 1.17cm
+  UniDepthV2_unidepth-v2-vits14_pts             | n=12 | AbsRel= 23.01% | meanZ= 2.310m [2.028~2.708] | roiStd= 1.17cm
+  DepthAnythingV2_dav2-metric-indoor-small      | n=12 | AbsRel= 26.38% | meanZ= 2.209m [2.059~2.404] | roiStd= 2.03cm
+  ZoeDepth_ZoeD_N                               | n=12 | AbsRel= 30.02% | meanZ= 2.100m [2.013~2.241] | roiStd= 1.93cm
+  ZoeDepth_ZoeD_NK                              | n=12 | AbsRel= 32.93% | meanZ= 2.012m [1.866~2.137] | roiStd= 1.44cm
+  UniDepthV2_unidepth-v2-vits14_K               | n=12 | AbsRel= 33.18% | meanZ= 2.005m [1.769~2.347] | roiStd= 2.10cm
+  UniDepthV2_unidepth-v2-vits14_K_pts           | n=12 | AbsRel= 33.18% | meanZ= 2.005m [1.769~2.347] | roiStd= 2.10cm
+  NDDepth_NDDepth_N                             | n=12 | AbsRel= 36.06% | meanZ= 1.918m [1.737~2.091] | roiStd= 7.00cm
+  Metric3D_V2_metric3d_vit_giant2               | n=12 | AbsRel= 37.01% | meanZ= 4.110m [3.653~4.579] | roiStd= 2.01cm
+  ZoeDepth_ZoeD_K                               | n=12 | AbsRel= 39.06% | meanZ= 1.828m [1.723~1.931] | roiStd= 9.40cm
+  PatchRefinerV2_patchrefinerv2_u4k             | n=12 | AbsRel= 40.38% | meanZ= 1.789m [1.620~1.942] | roiStd= 2.76cm
+  DepthAnythingV3_da3nested-giant-large_K       | n=12 | AbsRel= 40.84% | meanZ= 1.775m [1.088~2.414] | roiStd= 0.80cm
+  DepthAnythingV3_da3nested-giant-large         | n=12 | AbsRel= 40.84% | meanZ= 1.775m [1.088~2.414] | roiStd= 0.80cm
+  Metric3D_V2_metric3d_vit_large                | n=12 | AbsRel= 44.78% | meanZ= 4.344m [3.676~4.944] | roiStd= 2.03cm
+  Metric3D_V2_metric3d_vit_small                | n=12 | AbsRel= 50.36% | meanZ= 4.511m [4.034~5.103] | roiStd= 1.99cm
+  MetaDepth_hyden_mogev2_metric_point_K_pts     | n=12 | AbsRel= 51.50% | meanZ= 1.455m [1.092~1.880] | roiStd= 0.96cm
+  DepthAnythingV2_dav2-metric-outdoor-small     | n=12 | AbsRel=109.02% | meanZ= 6.271m [4.475~8.486] | roiStd=15.89cm
+  DepthAnythingV2_dav2-metric-outdoor-base      | n=12 | AbsRel=128.91% | meanZ= 6.867m [4.493~9.530] | roiStd= 9.81cm
+  NDDepth_NDDepth_KO                            | n=12 | AbsRel=147.02% | meanZ= 7.411m [7.055~8.035] | roiStd=440.34cm
+  NDDepth_NDDepth_K                             | n=12 | AbsRel=166.70% | meanZ= 8.001m [7.640~8.447] | roiStd=60.19cm
+  PatchRefinerV2_patchrefinerv2_cityscapes      | n=12 | AbsRel=177.25% | meanZ= 8.318m [7.228~9.403] | roiStd=13.78cm
+  DepthAnythingV2_dav2-metric-outdoor-large     | n=12 | AbsRel=270.14% | meanZ=11.104m [9.778~13.187] | roiStd=25.38cm

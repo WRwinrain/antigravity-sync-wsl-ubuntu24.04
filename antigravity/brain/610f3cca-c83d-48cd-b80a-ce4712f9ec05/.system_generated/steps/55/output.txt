@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+[raw__none__median] SR>100%: 6, All>100%: 31
+   ('NDDepth_NDDepth_KO', 1000.7, 2996.3)
+   ('DepthAnythingV2_dav2-metric-outdoor-large', 692.2, 1839.6)
+   ('DepthAnythingV2_dav2-metric-outdoor-base', 395.6, 1362.9)
+   ('NDDepth_NDDepth_K', 372.4, 1216.8)
+   ('DepthAnythingV2_dav2-metric-outdoor-small', 323.9, 1169.7)
+[sw_anchor__scale__median] SR>100%: 1, All>100%: 1
+   ('NDDepth_NDDepth_KO', 139.9, 133.0)
+[vl53l1x_1d__scale__median] SR>100%: 3, All>100%: 3
+   ('NDDepth_NDDepth_KO', 161.8, 169.5)
+   ('Marigold_marigold-depth-v1-0_rel', 155.3, 115.5)
+   ('Marigold_marigold-depth-v1-1_rel', 141.6, 104.0)
+[vl53l5cx_8x8__scale__median] SR>100%: 3, All>100%: 3
+   ('NDDepth_NDDepth_KO', 161.8, 162.5)
+   ('Marigold_marigold-depth-v1-0_rel', 153.5, 124.9)
+   ('Marigold_marigold-depth-v1-1_rel', 141.2, 110.5)
+[vl53l5cx_8x8__affine__median] SR>100%: 1, All>100%: 1
+   ('NDDepth_NDDepth_KO', 133.0, 146.3)

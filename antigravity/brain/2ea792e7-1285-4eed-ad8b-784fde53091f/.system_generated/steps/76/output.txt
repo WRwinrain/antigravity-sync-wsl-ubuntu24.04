@@ -1,0 +1,74 @@
+Command exited with code 0.
+
+Command output:
+1909-                            best_cond_id = cid
+1910-                    best_rows = cond_histories.get(best_cond_id, []) if best_cond_id else []
+1911-                    best_tot = analyze_scenario_results(best_rows).get("total_stats") if best_rows else None
+1912-                    if not best_rows and depth_mode == "relative":
+1913-                        rel_depth_type = next(
+1914-                            (m["depth_type"] for m in sc_infer_metrics if m.get("depth_type")),
+1915-                            getattr(estimator, "RELATIVE_DEPTH_TYPE", None),
+1916-                        )
+1917:                        benchmark_runs.append({
+1918-                            "tag": f"{tag}[no_valid_calib]",
+1919-                            "scenario": sc_name,
+1920-                            "depth_mode": "relative",
+1921-                            "eval_scope": cfg_eval_scope,
+1922-                            "relative_depth_type": rel_depth_type,
+1923-                            "processed_images": len(sc_infer_metrics),
+1924-                            "valid_count": 0,
+1925-                            "fallback_count": 0,
+--
+1931-                            "fps": infer_summary["fps"],
+1932-                            "max_peak_vram_allocated_mb": infer_summary["max_peak_vram_allocated_mb"],
+1933-                            "max_peak_vram_reserved_mb": infer_summary["max_peak_vram_reserved_mb"],
+1934-                            "kernel_size_info": "",
+1935-                            "depth_eval_count": 0,
+1936-                            "depth_eval_skipped": 0,
+1937-                        })
+1938-                    else:
+1939:                        benchmark_runs.append({
+1940-                            "tag": f"{tag}[{best_cond_id or 'none'}]",
+1941-                            "scenario": sc_name,
+1942-                            "depth_mode": "metric",
+1943-                            "eval_scope": cfg_eval_scope,
+1944-                            "processed_images": len(sc_infer_metrics),
+1945-                            "valid_count": len(best_rows),
+1946-                            "fallback_count": cond_fallbacks.get(best_cond_id, 0) if best_cond_id else 0,
+1947-                            "skipped_records": cond_skipped.get(best_cond_id, []) if best_cond_id else [],
+--
+1979-                    rel_depth_type = next(
+1980-                        (
+1981-                            m["depth_type"]
+1982-                            for m in sc_infer_metrics
+1983-                            if m.get("depth_type")
+1984-                        ),
+1985-                        getattr(estimator, "RELATIVE_DEPTH_TYPE", None),
+1986-                    )
+1987:                    benchmark_runs.append({
+1988-                        "tag": tag,
+1989-                        "scenario": sc_name,
+1990-                        "depth_mode": "relative",
+1991-                        "eval_scope": cfg_eval_scope,
+1992-                        "relative_depth_type": rel_depth_type,
+1993-                        "processed_images": len(sc_infer_metrics),
+1994-                        "valid_count": 0,
+1995-                        "fallback_count": 0,
+--
+2047-                d_tot = depth_summary.get("total_stats") or {}
+2048-
+2049-                if (not cfg_eval_dist) and cfg_eval_depth and (not sc_depth_eval_records) and (not sc_depth_eval_skipped):
+2050-                    print("    └── [안내] 깊이 GT(use_for_eval) 항목이 없어 깊이 정확도 리포트를 생성하지 않았습니다.")
+2051-
+2052-                stats_summary = analyze_scenario_results(sc_results_history) if cfg_eval_dist else {}
+2053-                tot_stats = stats_summary.get("total_stats")
+2054-
+2055:                benchmark_runs.append({
+2056-                    "tag": tag,
+2057-                    "scenario": sc_name,
+2058-                    "depth_mode": "metric",
+2059-                    "eval_scope": cfg_eval_scope,
+2060-                    "processed_images": len(sc_infer_metrics),
+2061-                    "valid_count": len(sc_results_history),
+2062-                    "fallback_count": sc_fallback_count,
+2063-                    "skipped_records": sc_skipped_records,

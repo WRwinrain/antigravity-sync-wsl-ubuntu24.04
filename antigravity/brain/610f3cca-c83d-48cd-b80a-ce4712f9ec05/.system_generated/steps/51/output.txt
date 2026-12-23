@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/truetype/droid:
+DroidSansFallbackFull.ttf
+
+/usr/share/fonts/truetype/noto:
+NotoMono-Regular.ttf  NotoSansMono-Bold.ttf  NotoSansMono-Regular.ttf

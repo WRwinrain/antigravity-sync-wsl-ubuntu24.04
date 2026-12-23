@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+466:def run_in_env(
+467-    detected_env: DetectedEnv,
+468-    python_args: Sequence[str],
+469-    cwd: Path = PROJECT_ROOT,
+470-    conda_exe: Optional[str] = None,
+471-    grace_timeout_s: float = 5.0,
+472-    extra_env: Optional[Dict[str, str]] = None,
+473-) -> None:
+474-    """격리된 환경변수로 대상 가상환경을 활성화하고 Python 명령을 실행합니다."""
+475-    cmd, _ = build_env_command(
+476-        detected_env=detected_env,
+477-        python_args=python_args,
+478-        conda_exe=conda_exe,
+479-    )
+480-    child_env = build_clean_subprocess_env(detected_env, extra_env=extra_env)
+481-    run_subprocess_gracefully(
+482-        cmd=cmd,
+483-        cwd=cwd,
+484-        env=child_env,
+485-        grace_timeout_s=grace_timeout_s,
+486-    )
+487-
+488-
+489-def is_running_in_env(detected_env: DetectedEnv) -> bool:
+490-    """현재 Python 프로세스가 지정된 가상환경 내부에서 실행 중인지 확인합니다."""
+491-    try:
+492-        cur_prefix = Path(sys.prefix).resolve()
+493-        target_path = detected_env.path.resolve()
+494-        if cur_prefix == target_path:
+495-            return True
+496-    except OSError:
+497-        pass
+498-
+499-    # 심볼릭 링크를 따라가지 않은 실행 파일 경로도 비교 (uv/venv 대응)
+500-    cur_exe = os.path.normcase(os.path.abspath(sys.executable))
+501-    target_exe = os.path.normcase(os.path.abspath(str(detected_env.python_bin)))
+502-    return cur_exe == target_exe
+503-
+504-
+505-def ensure_env(
+506-    env_name: str,
+507-    aliases: Sequence[str] = (),
+508-    req_file: Optional[str] = None,
+509-    task_id: Optional[int] = None,
+510-    project_root: Path = PROJECT_ROOT,
+511-    custom_venvs_dir: Optional[str] = None,

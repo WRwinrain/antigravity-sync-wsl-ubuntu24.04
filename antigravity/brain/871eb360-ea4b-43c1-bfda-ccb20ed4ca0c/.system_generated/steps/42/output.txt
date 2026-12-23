@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+Top-level dirs: ['.git', '.vscode', 'MDV', '__pycache__', 'checkerboard', 'checkpoint', 'data_collector', 'dataset_manager', 'depth_algo', 'requires', 'scripts', 'scripts_report', 'test_dataset', 'test_result', 'venvs']
+Scenario JSON keys: ['scenario_name', 'description', 'use_scenario_camera_k', 'calibrated_intrinsics', 'distortion', 'schema_version', 'use_sensor_calibration', 'sensor_calibration', 'sensors', 'active_sensor_slot_id']
+002. Image_20260828175854516 depth_gt: [{'point_id': 'depth_1', 'shape': 'box', 'box': [46, 39, 2401, 1187], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': False, 'description': ''}]
+003. Image_20260828175911728 depth_gt: [{'point_id': 'depth_1', 'shape': 'box', 'box': [78, 63, 2379, 1045], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': False, 'description': ''}]
+004. Image_20260828175924222 depth_gt: [{'point_id': 'depth_1', 'shape': 'box', 'box': [68, 60, 2379, 1105], 'depth_gt_m': 3, 'depth_gt_cm': 300, 'use_for_eval': True, 'use_for_calib': False, 'description': ''}]

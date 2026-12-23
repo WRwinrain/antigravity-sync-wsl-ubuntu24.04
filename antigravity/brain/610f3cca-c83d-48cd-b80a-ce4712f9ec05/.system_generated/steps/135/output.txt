@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Total model_settings: 49 | Unique backbones (incl _rel): 39
+Metric model_settings: 34 | Relative model_settings: 15
+20% of 49: 10 | 30% of 34: 10 | 10% of 49: 5

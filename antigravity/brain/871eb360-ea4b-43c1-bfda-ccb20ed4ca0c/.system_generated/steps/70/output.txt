@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 66
+    header = f"{\"Model\":46s} | " + " | ".join(f"{s:>7s}" for s in short)
+                 ^
+SyntaxError: unexpected character after line continuation character

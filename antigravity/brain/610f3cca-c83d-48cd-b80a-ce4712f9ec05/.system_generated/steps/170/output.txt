@@ -1,0 +1,68 @@
+Command exited with code 0.
+
+Command output:
+scripts_report/benchmark_report/chart/1_algorithm_error/1-1-1_pure_multi_track_detail_sr.png
+scripts_report/benchmark_report/chart/1_algorithm_error/1-1-1_pure_track_abcd_sr.png
+scripts_report/benchmark_report/chart/1_algorithm_error/1-1_pure_algorithm_min_error.png
+scripts_report/benchmark_report/chart/1_algorithm_error/1-2_sw_calib_min_error.png
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3_hw_calib_min_error.png
+scripts_report/benchmark_report/chart/1_algorithm_error/1_algorithm_min_error_all.png
+scripts_report/benchmark_report/chart/2_sensor_calibration/2-2_vl53l5cx_8x8_calibrator_comparison.png
+scripts_report/benchmark_report/chart/2_sensor_calibration/2_sensor_error_and_improvement.png
+scripts_report/benchmark_report/chart/3_distance_error/3-1_distance_min_error_pure.png
+scripts_report/benchmark_report/chart/3_distance_error/3-2_distance_min_error_sw.png
+scripts_report/benchmark_report/chart/3_distance_error/3-3_distance_min_error_hw.png
+scripts_report/benchmark_report/chart/3_distance_error/3_distance_min_error_comparison.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4-1_stage_latency_excl_inference.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4-2_min_error_models_speed.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4-3_min_error_models_tradeoff.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4-4_max_speed_models_speed.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4-5_max_speed_models_tradeoff.png
+scripts_report/benchmark_report/chart/4_speed_accuracy_tradeoff/4_speed_error_tradeoff_scatter.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-1_pure_fps_GroupA_UniDepth_Metric3D.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-1_pure_fps_GroupB_DepthAnything.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-1_pure_fps_GroupC_Others.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-2_vram_GroupA_UniDepth_Metric3D.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-2_vram_GroupB_DepthAnything.png
+scripts_report/benchmark_report/chart/5_inference_vram/5-2_vram_GroupC_Others.png
+scripts_report/benchmark_report/chart/5_inference_vram/5_pure_fps_vs_vram_tradeoff.png
+scripts_report/benchmark_report/chart/6_T2_depth_accuracy/6-1_T2_depth_min_error_by_algorithm.png
+scripts_report/benchmark_report/chart/6_T2_depth_accuracy/6-2_T2_depth_min_error_by_distance.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-1_desk_by_algorithm.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-1_desk_by_calibration.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-1_desk_by_distance.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-2_contrast_box_by_algorithm.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-2_contrast_box_by_calibration.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-2_contrast_box_by_distance.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-3_error_by_object_size_bin.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-3_object_by_algorithm_heatmap.png
+scripts_report/benchmark_report/chart/7_T2_target_comparison/7-3_object_material_size_by_calibration.png
+=== TOC ===
+﻿항목 번호,구분,Excel 시트명,항목 제목,상태,CSV 표 수,PNG 차트 수
+1,공통,1_Algo_MinError_All,1. 알고리즘별 최소 오차율 모델 및 세팅 비교 (보정 포함),생성 완료,2,1
+1-1,공통,1-1_Pure_MinError,1-1. 순수 알고리즘(미보정) 알고리즘별 최소 오차율 모델 및 세팅,생성 완료,2,1
+1-1-1,공통,1-1-1_Pure_Track,1-1-1. 순수 알고리즘 기준 세팅(Track A/B/C/D)별 오차율 비교,생성 완료,2,2
+1-2,공통,1-2_SW_MinError,1-2. SW 보정(sw_anchor) 알고리즘별 최소 오차율 모델 및 세팅,생성 완료,2,1
+1-3,공통,1-3_HW_MinError,1-3. HW 보정 알고리즘별 최소 오차율 모델·세팅 및 보정 방식,생성 완료,2,1
+2,공통,2_Sensor_Comparison,"2. 센서·보정 소스별 오차율 및 개선율 (상위 30%, 10개 모델·세팅 평균 기준)",생성 완료,2,1
+2-2,공통,2-2_vl53l5cx_8x8_Calib,"2-2. HW 센서 [vl53l5cx_8x8] 보정 방식별 오차율 및 Raw 대비 개선율 (상위 30%, 10개 평균)",생성 완료,1,1
+3,공통,3_Dist_MinError_All,3. 거리별 최소 오차율 모델·세팅 (보정 포함) 및 보정 방식별 최저 오차율 추이,생성 완료,2,1
+3-1,공통,3-1_Dist_MinError_Pure,3-1. 순수 알고리즘 기준 거리별 최소 오차율 모델·세팅,생성 완료,1,1
+3-2,공통,3-2_Dist_MinError_SW,3-2. SW 보정(sw_anchor) 기준 거리별 최소 오차율 모델·세팅,생성 완료,1,1
+3-3,공통,3-3_Dist_MinError_HW,3-3. HW 보정 기준 거리별 최소 오차율 모델·세팅,생성 완료,1,1
+4,공통,4_Speed_Err_Tradeoff,4. 거리 추정 도출 속도(FPS)와 오차율(MAPE) 트레이드오프 점도표,생성 완료,2,1
+4-1,공통,4-1_Stage_Latency,4-1. 세부 처리 과정별 평균 처리 시간 (순수 모델 추론 시간 제외 — 5-1 참조),생성 완료,1,1
+4-2,공통,4-2_MinErr_Speed,4-2. (1번 최소 오차율 모델 기준) 알고리즘별 거리 추정 도출 속도 (FPS),생성 완료,1,1
+4-3,공통,4-3_MinErr_Tradeoff,4-3. (1번 최소 오차율 모델 기준) 알고리즘별 도출 속도 vs 오차율 트레이드오프,생성 완료,1,1
+4-4,공통,4-4_MaxSpeed_Speed,4-4. (알고리즘별 최고 순수 추론 속도 모델 기준) 거리 추정 도출 속도 (FPS),생성 완료,1,1
+4-5,공통,4-5_MaxSpeed_Tradeoff,4-5. (알고리즘별 최고 순수 추론 속도 모델 기준) 도출 속도 vs 오차율 트레이드오프,생성 완료,1,1
+5,공통,5_PureFPS_vs_VRAM,5. 순수 추론 속도(FPS)와 GPU VRAM 사용량 트레이드오프 점도표,생성 완료,2,1
+5-1,공통,5-1_Model_Pure_FPS,5-1. 알고리즘 세부 모델별 순수 추론 속도 (FPS) 비교,생성 완료,2,3
+5-2,공통,5-2_Model_VRAM,5-2. 알고리즘 세부 모델별 GPU VRAM 사용량 비교,생성 완료,2,3
+6-1,T2 전용,6-1_T2_Depth_Algo,6-1. [T2] 알고리즘별 최저 깊이 추정 오차율 모델 및 세팅 (Manual Depth GT),생성 완료,2,1
+6-2,T2 전용,6-2_T2_Depth_Dist,6-2. [T2] 거리별(0.3~3.0m) 최저 깊이 추정 오차율 알고리즘 및 세팅,생성 완료,2,1
+7-1,T2 전용,7-1_T2_Desk_Compare,7-1. [T2] 책상 표면 비교 (흰책상 44.5cm vs 검은책상 49.8cm),생성 완료,3,3
+7-2,T2 전용,7-2_T2_Contrast_Box,"7-2. [T2] 명암 대조 소형 상자 비교 (검흰상자 vs 흰검상자, 0.3~0.7m)",생성 완료,3,3
+7-3,T2 전용,7-3_T2_Material_Size,7-3. [T2] 재질·크기별 물체 오차 비교 (나무상자 / 종이상자[낮은·높은·큰] / 휴지통),생성 완료,3,3
+=== CHECK KPI & TERMS ===
+Clean: 0 matches

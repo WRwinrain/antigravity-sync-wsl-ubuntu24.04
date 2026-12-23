@@ -1,0 +1,69 @@
+Command was terminated by signal or canceled.
+
+Command output:
+/home/winrain/projects/MonoDistVision/MDV/io.py:496:    """계산된 타겟별/전체 통계 분석 결과를 TXT 요약 리포트로 저장합니다."""
+/home/winrain/projects/MonoDistVision/MDV/io.py:672:    """측정된 오차 결과를 CSV로 기록하고, 통계 분석 결과를 TXT 요약 파일로 저장합니다."""
+/home/winrain/projects/MonoDistVision/MDV/depth_eval.py:507:    """깊이 추정 정확도 분석 결과를 TXT 요약 리포트로 저장합니다."""
+/home/winrain/projects/MonoDistVision/MDV/depth_eval.py:526:    """깊이 정확도 평가 CSV 및 TXT 요약 리포트를 저장하고 분석 결과 딕셔너리를 반환합니다."""
+/home/winrain/projects/MonoDistVision/MDV/hardware/types.py:91:        """실시간 UI/WebSocket 및 JSON 저장용 요약 통계."""
+/home/winrain/projects/MonoDistVision/MDV/sensors/base.py:85:        """업로드된 센서 원본 데이터를 파싱해 표준 sensor_data 구조와 미리보기 요약을 반환합니다."""
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:690:def _print_final_console_summary(
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:695:    """모든 모델 및 시나리오 실행 완료 후 콘솔에 최종 요약 및 실패·스킵 내역을 출력합니다."""
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:702:    print("                    [최종 실행 요약 리포트]")
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1234:    """시나리오의 순수(Raw) 깊이 정확도 평가 CSV/TXT를 저장하고 요약 통계를 반환합니다."""
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1254:            " [4] 순수(Raw) 깊이 추정 정확도 요약 (Manual Depth GT)",
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1263:            print(f"    [Warn] summary.txt 깊이 요약 추가 실패: {exc}")
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:1902:                    # benchmark_runs에 최적 조건 요약 기록
+/home/winrain/projects/MonoDistVision/MDV/analysis.py:2104:    _print_final_console_summary(
+/home/winrain/projects/MonoDistVision/dataset_manager/routers/sensor_calibration.py:1057:    # 대표 요약 지표
+/home/winrain/projects/MonoDistVision/dataset_manager/services/calibration_service.py:1275:    # 값만 복사(링크 모드): 설정/결과 요약만 저장하고 실제 이미지·수정은 원본 참조
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/sensor_calibration.js:1529:    // 이미지별 센서 내부 파라미터 요약 및 읽기 전용 제어 (전역 센서는 수정 불가)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:380:                // 이미 포커싱된 시나리오를 한 번 더 클릭하면 내부로 진입, 처음 클릭은 포커스/요약 표시
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:614:    // 캘리브레이션 링크(참조) 정보 카드 (우측 요약 탭)
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:635:    // 카메라 파라미터 품질 요약 카드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/explorer.js:664:    // 센서 캘리브레이션 요약 카드
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:71:        sc_integrity_title: "📊 데이터셋 무결성 요약",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:305:        tab_sc_overview: "📊 요약",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:324:        sensor_intr_summary_title: "산출된 내부 파라미터 요약",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:382:        calib_groups_summary_title: "체커보드 그룹별 규격 요약",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/js/i18n.js:388:        sc_sensor_summary_title: "📡 센서 캘리브레이션 요약",
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:963:                    <!-- 탭 1: 결과 & 적용 (왜곡 모델 선택 + 재계산 + K 적용 + 일괄 보정/복원 + 그룹 요약 + 품질 결과) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:999:                        <!-- 그룹별 체커보드 규격 요약 (읽기 전용) -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1001:                            <span class="font-bold text-gray-300 text-[11px] block" data-i18n="calib_groups_summary_title">체커보드 그룹별 규격 요약</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1284:                                <span class="font-bold text-teal-300" data-i18n="sensor_intr_summary_title">산출된 내부 파라미터 요약</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1401:            <!-- [모드 3] 시나리오 요약 & 기본 정보 패널 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1407:                            📊 요약
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1417:                    <!-- 탭 1: 시나리오 요약 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1437:                        <!-- 데이터셋 전체 무결성 요약 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1440:                                <span class="font-bold text-gray-200" data-i18n="sc_integrity_title">📊 데이터셋 무결성 요약</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1466:                        <!-- 카메라 파라미터 품질 요약 카드 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1469:                                <span class="font-bold text-purple-200 text-xs" data-i18n="sc_calib_summary_title">🎯 카메라 파라미터 품질 요약</span>
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1475:                        <!-- 센서 캘리브레이션 요약 카드 -->
+/home/winrain/projects/MonoDistVision/dataset_manager/static/index.html:1478:                                <span class="font-bold text-teal-200 text-xs" data-i18n="sc_sensor_summary_title">📡 센서 캘리브레이션 요약</span>
+/home/winrain/projects/MonoDistVision/execute_all.py:191:#   2: 일부 모델/시나리오만 완료 (부분 실패)
+/home/winrain/projects/MonoDistVision/execute_all.py:1657:    # 실행 설정 최종 요약 출력
+/home/winrain/projects/MonoDistVision/execute_all.py:1782:                status_label = "부분 실패"
+/home/winrain/projects/MonoDistVision/execute_all.py:1817:        "            [사용자 중단(Ctrl+C) - 진행 내역 최종 요약]"
+/home/winrain/projects/MonoDistVision/execute_all.py:1819:        else "                [선택 알고리즘 순차 실행 최종 요약]"
+/home/winrain/projects/MonoDistVision/execute_all.py:1830:    n_partial = sum(1 for rec in summary_records if rec["status"] == "부분 실패")
+/home/winrain/projects/MonoDistVision/execute_all.py:1834:        f"성공 {n_ok} / 부분 실패 {n_partial} / 실패·기타 {n_fail}"
+/home/winrain/projects/MonoDistVision/scripts_report/README.md:73:> 모든 항목은 **핵심 요약 그래프 + 전체 세부 수치 표(Excel/CSV)**를 함께 저장하며, 산출 불가하거나 제외된 모델·알고리즘은 시트 상단 주석 및 `0_Overview`에 사유와 함께 자동 기록됩니다. (KPI 통과율/달성률 지표는 제외)
+/home/winrain/projects/MonoDistVision/scripts_report/README.md:76:- **`0_Overview`**: 실행 설정·데이터셋 요약, 생성 항목 목차, **약어 및 용어 표기 정리(Glossary)**, 항목별 제외/생략 알고리즘 총괄
+/home/winrain/projects/MonoDistVision/scripts_report/generate_benchmark_report.py:6:- 핵심 요약 차트 중심 + 전체 세부 수치 표(Excel/CSV) 동시 저장 구조
+/home/winrain/projects/MonoDistVision/scripts_report/generate_benchmark_report.py:273:    print(" [리포트 생성 완료 요약]")
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_dataset.py:160:            title="6-1-A. [T2] 알고리즘별 최저 깊이 추정 오차율 모델·세팅 요약",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_dataset.py:664:            title="7-3-C. [T2] 실측 물체 길이 구간별(<10cm / 10~25cm / >25cm) 오차율 요약",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/loader.py:755:    """알고리즘별 제외 모델 목록을 읽기 좋은 1줄 요약 문자열로 포맷합니다."""
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:2:"""공통 항목(1~5번) 및 0_Overview 데이터 집계·차트 명세 생성 모듈 (핵심 요약 차트 + 전체 상세 표)."""
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:231:            title=f"{item_id}-A. 알고리즘별 최소 오차율 모델·세팅 요약 (Overall / VSR / SR)",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1245:                title="4-3-A. (1번 최소 오차율 모델 기준) 알고리즘별 도출 속도(FPS) vs 오차율(MAPE) 요약",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1481:                title="5-A. 순수 추론 속도(FPS)와 GPU VRAM 상관관계 요약",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1488:                title="5-B. 고유 백본 모델별 순수 추론 속도(FPS) 및 VRAM 사용량 요약",
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1621:# 0번 시트: 0_Overview (실행 요약 · 약어 정리 · 항목별 제외 알고리즘 총괄)
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1633:    """0_Overview 요약·목차·약어정리·제외사유 총괄 섹션 생성."""
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_common.py:1696:        TableBlock(title="0-1. 실행 설정 및 입력 데이터셋 요약", df=pd.DataFrame(meta_rows), csv_filename="0-1_overview_summary.csv"),
+/home/winrain/projects/MonoDistVision/README.md:77:├── test_result/                # 벤치마크 출력 결과 (CSV, 요약 TXT, 선택 시각화/.npy/보정 그래프)
+/home/winrain/projects/MonoDistVision/README.md:221:- `summary*.txt`: 타겟별/전체/촬영 각도별 평균 오차, 표준편차, 순수 추론 FPS, 전체 처리 시간·단계별 소요 시간·Total FPS, 피크 VRAM 요약 (단일 조건에서 깊이 GT 평가 시 `[4] 순수(Raw) 깊이 추정 정확도 요약` 병기)
+/home/winrain/projects/MonoDistVision/data_collector/compat/vendored_mdv/io.py:396:    """계산된 타겟별/전체 통계 분석 결과를 TXT 요약 리포트로 저장합니다."""
+/home/winrain/projects/MonoDistVision/data_collector/compat/vendored_mdv/io.py:542:    """측정된 오차 결과를 CSV로 기록하고, 통계 분석 결과를 TXT 요약 파일로 저장합니다."""
+/home/winrain/projects/MonoDistVision/data_collector/compat/vendored_mdv/sensors/base.py:85:        """업로드된 센서 원본 데이터를 파싱해 표준 sensor_data 구조와 미리보기 요약을 반환합니다."""

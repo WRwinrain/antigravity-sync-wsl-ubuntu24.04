@@ -1,0 +1,21 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-cz02zcqd because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+------------------------------------------------------------------------------
+ [실패 / 부분 실패 상세 내역 (3개 알고리즘)]
+  ✖ 6. PatchRefinerV2 [부분 실패]
+     - [모델 로드 실패] PatchRefinerV2_zoedepth_nyu: 체크포인트 파일 없음
+     - [시나리오 실패] PatchRefinerV2_da_nyu / T2_D3.0_CA_S2 (처리 0장):
+         · 추론 실패: CUDA out of memory (4건, 예: img_001, img_002, img_003 외 1건)
+         · 이미지 폴더 로드 실패: corrupt png (img_005)
+     - [일부 이미지 오류] PatchRefinerV2_da_kitti / T1_D2.0 (성공 9장, 오류 1건):
+         · 이미지 폴더 로드 실패: corrupt png (img_005)
+  ✖ 999. Unknown [실패 (code=1)]
+     - [워커 실행 오류 / 초기화] ValueError: 정의되지 않은 알고리즘 ID입니다: 999
+  ✖ 7. MetaDepth [실패 (code=137)]
+     - [실행 오류] 프로세스가 강제 종료되었습니다 (code=137, 시스템 메모리/VRAM 부족으로 인한 OS 강제 종료(OOM Kill) 추정)
+
+ALL CHECKS PASSED

@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+검은책상: cnt=35, dists=5 (T2_D1.0_CA_S2~T2_D3.0_CA_S2), gts=[0.498]
+검흰상자: cnt=32, dists=3 (T2_D0.3_CA_S2~T2_D0.7_CA_S2), gts=[0.045, 0.056, 0.061]
+나무상자: cnt=82, dists=6 (T2_D0.7_CA_S2~T2_D3.0_CA_S2), gts=[0.125, 0.265]
+낮은상자: cnt=80, dists=6 (T2_D0.7_CA_S2~T2_D3.0_CA_S2), gts=[0.09, 0.22]
+높은상자: cnt=80, dists=6 (T2_D0.7_CA_S2~T2_D3.0_CA_S2), gts=[0.18, 0.22]
+큰상자: cnt=32, dists=4 (T2_D1.5_CA_S2~T2_D3.0_CA_S2), gts=[0.318, 0.515]
+휴지통: cnt=40, dists=5 (T2_D1.0_CA_S2~T2_D3.0_CA_S2), gts=[0.178, 0.231]
+흰검상자: cnt=32, dists=3 (T2_D0.3_CA_S2~T2_D0.7_CA_S2), gts=[0.045, 0.055, 0.056, 0.061]
+흰책상: cnt=29, dists=5 (T2_D1.0_CA_S2~T2_D3.0_CA_S2), gts=[0.445]
+raw__none__median: metric=34, rel=0
+sw_anchor__scale__median: metric=34, rel=4
+vl53l1x_1d__inv_affine__median: metric=0, rel=4
+vl53l1x_1d__scale__median: metric=34, rel=11
+vl53l5cx_8x8__affine__median: metric=34, rel=11
+vl53l5cx_8x8__inv_affine__median: metric=0, rel=4
+vl53l5cx_8x8__ransac_local_affine__median: metric=34, rel=11
+vl53l5cx_8x8__ransac_local_inv_affine__median: metric=0, rel=4
+vl53l5cx_8x8__ransac_local_scale__median: metric=34, rel=11
+vl53l5cx_8x8__scale__median: metric=34, rel=11

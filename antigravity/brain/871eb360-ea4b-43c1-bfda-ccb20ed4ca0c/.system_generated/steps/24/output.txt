@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+MDV/analysis.py:173:def resolve_kernel_size(

@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/opentype/:
+urw-base35
+
+/usr/share/fonts/truetype/:
+dejavu	droid  lato  liberation  lyx  noto  ubuntu

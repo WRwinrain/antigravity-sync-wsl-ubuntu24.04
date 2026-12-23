@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+==> test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/raw__none__median/result_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts_raw__none__median.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,load_time_ms,calib_time_ms,dist_calc_time_ms,total_time_s,total_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag,depth_mode,sensor_id,sensor_type,calibrator_id,depth_extract_mode,calib_scale_s,calib_shift_t,calib_inliers,calib_tof_rmse_m
+001. Image_20260828173545533,검은책상,1.738645,1.417637,1.578141,0.327541,0.498,0.170459,34.2287,0.290302,290.3,23.77,0.0,1.65,0.315731,315.73,1358.85,2541.15,3054.0,,,,unknown,metric,raw,none,none,median,1.0,0.0,,
+001. Image_20260828173545533,낮은상자,1.738821,1.643122,1.690971,0.349953,0.22,0.129953,59.0697,0.290302,290.3,23.77,0.0,1.65,0.315731,315.73,1358.85,2541.15,3054.0,,,,unknown,metric,raw,none,none,median,1.0,0.0,,
+001. Image_20260828173545533,낮은상자,1.643122,1.634098,1.63861,0.126256,0.09,0.036256,40.2849,0.290302,290.3,23.77,0.0,1.65,0.315731,315.73,1358.85,2541.15,3054.0,,,,unknown,metric,raw,none,none,median,1.0,0.0,,
+001. Image_20260828173545533,낮은상자,1.634098,1.637554,1.635826,0.323262,0.22,0.103262,46.9372,0.290302,290.3,23.77,0.0,1.65,0.315731,315.73,1358.85,2541.15,3054.0,,,,unknown,metric,raw,none,none,median,1.0,0.0,,
+
+==> test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/sw_anchor__scale__median/result_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts_sw_anchor__scale__median.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,load_time_ms,calib_time_ms,dist_calc_time_ms,total_time_s,total_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag,depth_mode,sensor_id,sensor_type,calibrator_id,depth_extract_mode,calib_scale_s,calib_shift_t,calib_inliers,calib_tof_rmse_m
+001. Image_20260828173545533,검은책상,2.122642,1.730737,1.926689,0.394563,0.498,0.103437,20.7706,0.290302,290.3,23.77,38.64,0.97,0.353687,353.69,1358.85,2541.15,3054.0,,,,unknown,metric,sw_anchor,sw_anchor,scale,median,1.22086,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,2.122857,2.006023,2.06444,0.275331,0.22,0.055331,25.1506,0.290302,290.3,23.77,38.64,0.97,0.353687,353.69,1358.85,2541.15,3054.0,,,,unknown,metric,sw_anchor,sw_anchor,scale,median,1.22086,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,2.006023,1.995005,2.000514,0.097142,0.09,0.007142,7.9351,0.290302,290.3,23.77,38.64,0.97,0.353687,353.69,1358.85,2541.15,3054.0,,,,unknown,metric,sw_anchor,sw_anchor,scale,median,1.22086,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,1.995005,1.999225,1.997115,0.239517,0.22,0.019517,8.8715,0.290302,290.3,23.77,38.64,0.97,0.353687,353.69,1358.85,2541.15,3054.0,,,,unknown,metric,sw_anchor,sw_anchor,scale,median,1.22086,0.0,1,0.0
+
+==> test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l1x_1d__scale__median/result_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts_vl53l1x_1d__scale__median.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,load_time_ms,calib_time_ms,dist_calc_time_ms,total_time_s,total_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag,depth_mode,sensor_id,sensor_type,calibrator_id,depth_extract_mode,calib_scale_s,calib_shift_t,calib_inliers,calib_tof_rmse_m
+001. Image_20260828173545533,검은책상,2.002825,1.633041,1.817933,0.372291,0.498,0.125709,25.2428,0.290302,290.3,23.77,45.88,1.01,0.360968,360.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l1x_1d,tof_1d,scale,median,1.151946,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,2.003027,1.892788,1.947908,0.25979,0.22,0.03979,18.0862,0.290302,290.3,23.77,45.88,1.01,0.360968,360.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l1x_1d,tof_1d,scale,median,1.151946,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,1.892788,1.882393,1.88759,0.091658,0.09,0.001658,1.8425,0.290302,290.3,23.77,45.88,1.01,0.360968,360.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l1x_1d,tof_1d,scale,median,1.151946,0.0,1,0.0
+001. Image_20260828173545533,낮은상자,1.882393,1.886374,1.884383,0.225997,0.22,0.005997,2.726,0.290302,290.3,23.77,45.88,1.01,0.360968,360.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l1x_1d,tof_1d,scale,median,1.151946,0.0,1,0.0
+
+==> test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__affine__median/result_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts_vl53l5cx_8x8__affine__median.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,load_time_ms,calib_time_ms,dist_calc_time_ms,total_time_s,total_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag,depth_mode,sensor_id,sensor_type,calibrator_id,depth_extract_mode,calib_scale_s,calib_shift_t,calib_inliers,calib_tof_rmse_m
+001. Image_20260828173545533,검은책상,2.002121,1.951939,1.97703,0.108609,0.498,0.389391,78.191,0.290302,290.3,23.77,60.83,1.06,0.375966,375.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l5cx_8x8,tof_zone,affine,median,0.156328,1.730322,33,0.011805
+001. Image_20260828173545533,낮은상자,2.002149,1.987189,1.994669,0.238242,0.22,0.018242,8.2918,0.290302,290.3,23.77,60.83,1.06,0.375966,375.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l5cx_8x8,tof_zone,affine,median,0.156328,1.730322,33,0.011805
+001. Image_20260828173545533,낮은상자,1.987189,1.985778,1.986483,0.097335,0.09,0.007335,8.1505,0.290302,290.3,23.77,60.83,1.06,0.375966,375.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l5cx_8x8,tof_zone,affine,median,0.156328,1.730322,33,0.011805
+001. Image_20260828173545533,낮은상자,1.985778,1.986318,1.986048,0.238047,0.22,0.018047,8.2033,0.290302,290.3,23.77,60.83,1.06,0.375966,375.97,1358.85,2541.15,3054.0,,,,unknown,metric,vl53l5cx_8x8,tof_zone,affine,median,0.156328,1.730322,33,0.011805
+
+==> test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median/result_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts_vl53l5cx_8x8__ransac_local_affine__median.csv <==
+image_name,measurement_id,p1_z_m,p2_z_m,mean_z_m,estimated_m,ground_truth_m,error_m,error_rate_pct,inference_time_s,inference_time_ms,load_time_ms,calib_time_ms,dist_calc_time_ms,total_time_s,total_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag,depth_mode,sensor_id,sensor_type,calibrator_id,depth_extract_mode,calib_scale_s,calib_shift_t,calib_inliers,calib_tof_rmse_m
+--- DEPTH EVAL ---
+image_name,point_id,shape,gt_z_m,pred_z_m,signed_err_m,abs_err_m,abs_rel_pct,signed_rel_pct,sq_rel,log_err,delta_ratio,roi_std_m,roi_iqr_m,valid_px,total_px,inference_time_s,inference_time_ms,model_vram_mb,peak_vram_allocated_mb,peak_vram_reserved_mb,shooting_pitch_deg,shooting_yaw_deg,shooting_roll_deg,shooting_angle_tag
+001. Image_20260828173545533,depth_1,box,2.0,1.713229,-0.286771,0.286771,14.3385,-14.3385,0.041119,-0.154767,1.167386,0.024783,0.037955,2618210,2618210,0.290302,290.3,1358.85,2541.15,3054.0,,,,unknown
+002. Image_20260828173555825,depth_1,box,2.0,1.824998,-0.175002,0.175002,8.7501,-8.7501,0.015313,-0.091568,1.095891,0.028966,0.04701,2618210,2618210,0.29006,290.06,1358.85,2541.15,3054.0,,,,unknown
+003. Image_20260828173603816,depth_1,box,2.0,1.442997,-0.557003,0.557003,27.8502,-27.8502,0.155126,-0.326425,1.386005,0.017853,0.027129,2291006,2291006,0.290296,290.3,1358.85,2541.15,3054.0,,,,unknown
+004. Image_20260828173612985,depth_1,box,2.0,1.616438,-0.383562,0.383562,19.1781,-19.1781,0.07356,-0.212922,1.237289,0.025129,0.037264,2273330,2273330,0.292175,292.17,1358.85,2541.15,3054.0,,,,unknown
+--- COMPARISON SUMMARY ---
+condition_id,sensor_id,sensor_type,calibrator_id,depth_extract_mode,count,mean_error_m,mean_error_cm,mean_error_rate_pct,max_error_rate_pct,pass_lt5_count,pass_lt5_pct,mean_inference_time_ms,mean_total_time_ms,total_fps
+raw__none__median,raw,none,none,median,76,0.099991,9.999,43.1237,132.814,0,0.0,292.33,317.12,3.15
+vl53l1x_1d__scale__median,vl53l1x_1d,tof_1d,scale,median,76,0.037489,3.749,16.4367,124.0723,24,31.58,292.33,362.41,2.76
+vl53l5cx_8x8__scale__median,vl53l5cx_8x8,tof_zone,scale,median,76,0.039664,3.966,17.6245,128.1181,21,27.63,292.33,377.1,2.65
+vl53l5cx_8x8__affine__median,vl53l5cx_8x8,tof_zone,affine,median,76,0.067859,6.786,18.6975,79.4321,6,7.89,292.33,379.02,2.64
+vl53l5cx_8x8__ransac_local_scale__median,vl53l5cx_8x8,tof_zone,ransac_local_scale,median,76,0.038742,3.874,17.0965,126.5983,21,27.63,292.33,378.14,2.64
+vl53l5cx_8x8__ransac_local_affine__median,vl53l5cx_8x8,tof_zone,ransac_local_affine,median,76,0.068147,6.815,18.7217,79.4458,10,13.16,292.33,378.7,2.64
+sw_anchor__scale__median,sw_anchor,sw_anchor,scale,median,76,0.043669,4.367,19.7391,131.5809,15,19.74,292.33,353.68,2.83

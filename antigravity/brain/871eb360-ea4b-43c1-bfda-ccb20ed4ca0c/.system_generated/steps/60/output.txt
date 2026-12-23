@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+updated_files=76, updated_points=76, verified=76, bad=0

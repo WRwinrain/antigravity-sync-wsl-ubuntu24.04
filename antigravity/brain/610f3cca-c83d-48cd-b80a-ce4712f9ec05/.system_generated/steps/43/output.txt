@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+=== venvs/base/bin/python ===
+bash: 줄 3: venvs/base/bin/python: 그런 파일이나 디렉터리가 없습니다
+=== venvs/marigold/bin/python ===
+  pandas MISSING: No module named 'pandas'
+  openpyxl MISSING: No module named 'openpyxl'
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-szcxpgr8 because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+  matplotlib 3.10.9

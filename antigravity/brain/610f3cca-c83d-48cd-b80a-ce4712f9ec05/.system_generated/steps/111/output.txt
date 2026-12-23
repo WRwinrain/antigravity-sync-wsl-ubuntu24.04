@@ -1,0 +1,124 @@
+Command exited with code 0.
+
+Command output:
+0-1_overview_summary.csv
+0-2_overview_toc.csv
+0-3_overview_glossary.csv
+0-4_overview_exclusions.csv
+1-1-1_track_abcd_by_algorithm.csv
+1-1-1_track_abcd_multi_detail.csv
+1-1_pure_algorithm_best_summary.csv
+1-1_pure_algorithm_error.csv
+1-2_sw_calibration_best_summary.csv
+1-2_sw_calibration_error.csv
+1-3-0_hw_calibrator_by_algorithm.csv
+1-3-0_hw_calibrator_comparison.csv
+1-3-1_hw_vl53l1x_1d_all_calibrators.csv
+1-3-1_hw_vl53l1x_1d_best_per_model.csv
+1-3-1_hw_vl53l1x_1d_best_summary.csv
+1-3-2_hw_vl53l5cx_8x8_all_calibrators.csv
+1-3-2_hw_vl53l5cx_8x8_best_per_model.csv
+1-3-2_hw_vl53l5cx_8x8_best_summary.csv
+2-1_calibration_by_distance.csv
+2-1_calibration_improvement_by_algorithm.csv
+2-1_calibration_improvement_detail.csv
+2-2_metric_vs_relative_detail.csv
+2-2_metric_vs_relative_summary.csv
+3-1_distance_overall_error.csv
+3-1_divergent_excluded_list.csv
+3-2_distance_best_pure_by_algorithm.csv
+3-2_distance_best_pure_top_models.csv
+3-3_distance_best_calibrated_by_algorithm.csv
+3-3_distance_best_calibrated_top_models.csv
+4-1_pure_inference_fps.csv
+4-1_pure_inference_fps_summary.csv
+4-2-1_latency_breakdown_by_algorithm.csv
+4-2-1_latency_breakdown_by_condition.csv
+4-2_total_processing_fps_by_condition.csv
+4-2_total_processing_fps_detail.csv
+4-3_vram_speed_correlation.csv
+4-3_vram_usage.csv
+5-1_best_error_models_speed_by_algorithm.csv
+5-1_best_error_top30_speed.csv
+5-2_over_min_fps_error.csv
+5-2_ref_fastest_top15_error.csv
+5-2_ref_pure_over_min_fps_error.csv
+6-1_T2_depth_accuracy_all.csv
+6-1_T2_depth_accuracy_summary.csv
+6-2_T2_depth_absrel_by_distance.csv
+6-2_T2_depth_signed_bias_by_distance.csv
+7-1_T2_desk_white_vs_black_by_algorithm.csv
+7-1_T2_desk_white_vs_black_by_calibration.csv
+7-1_T2_desk_white_vs_black_by_distance.csv
+7-2_T2_box_contrast_by_algorithm.csv
+7-2_T2_box_contrast_by_calibration.csv
+7-2_T2_box_contrast_by_distance.csv
+7-3_T2_error_by_object_size_bin.csv
+7-3_T2_object_by_algorithm.csv
+7-3_T2_object_material_size.csv
+=== CHART DIRS ===
+scripts_report/benchmark_report/chart
+scripts_report/benchmark_report/chart/1_algorithm_error
+scripts_report/benchmark_report/chart/1_algorithm_error/1-1-1_track_abcd
+scripts_report/benchmark_report/chart/1_algorithm_error/1-1_pure
+scripts_report/benchmark_report/chart/1_algorithm_error/1-2_sw_anchor
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-0_hw_calibrator
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-1_hw_vl53l1x_1d
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-1_hw_vl53l1x_1d/by_calibrator_inv_affine
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-1_hw_vl53l1x_1d/by_calibrator_scale
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_affine
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_inv_affine
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_ransac_local_affine
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_ransac_local_inv_affine
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_ransac_local_scale
+scripts_report/benchmark_report/chart/1_algorithm_error/1-3-2_hw_vl53l5cx_8x8/by_calibrator_scale
+scripts_report/benchmark_report/chart/2_calibration_comparison
+scripts_report/benchmark_report/chart/3_distance_error
+scripts_report/benchmark_report/chart/4_speed_vram
+scripts_report/benchmark_report/chart/4_speed_vram/4-1_pure_fps
+scripts_report/benchmark_report/chart/4_speed_vram/4-2-1_latency_breakdown
+scripts_report/benchmark_report/chart/4_speed_vram/4-2_total_fps
+scripts_report/benchmark_report/chart/4_speed_vram/4-3_vram
+scripts_report/benchmark_report/chart/5_speed_accuracy_tradeoff
+scripts_report/benchmark_report/chart/6_T2_depth_accuracy
+scripts_report/benchmark_report/chart/7_T2_target_comparison
+=== OVERVIEW TOC ===
+﻿항목 번호,구분,Excel 시트명,항목 제목,상태,CSV 표 수,PNG 차트 수
+1-1,공통,1-1_Pure_Algo_Error,1-1. 순수 알고리즘(미보정) 세부 모델·세팅별 오차율 비교 (Overall / VSR / SR),생성 완료,2,5
+1-1-1,공통,1-1-1_Track_ABCD,1-1-1. 연산 세팅(Track A/B/C/D: K 입력·3D Pts) 효과 비교 (순수 알고리즘 기준),생성 완료,2,3
+1-2,공통,1-2_SW_Calib_Error,1-2. SW 보정(sw_anchor) 세부 모델·세팅별 오차율 비교 (Overall / VSR / SR),생성 완료,2,5
+1-3-0,공통,1-3-0_HW_Calibrators,1-3-0. HW 센서 내 보정기(Calibrator)별 성능 및 보정 품질(시간/RMSE/Inlier) 비교,생성 완료,2,2
+1-3-1,공통,1-3-1_HW_vl53l1x_1d,1-3-1. HW 보정 [vl53l1x_1d] 세부 모델·세팅·보정기별 오차율 비교,생성 완료,3,10
+1-3-2,공통,1-3-2_HW_vl53l5cx_8x8,1-3-2. HW 보정 [vl53l5cx_8x8] 세부 모델·세팅·보정기별 오차율 비교,생성 완료,3,23
+2-1,공통,2-1_Calib_Improvement,2-1. 순수 알고리즘 vs SW 보정 vs HW 보정 성능 비교 및 개선율 분석,생성 완료,3,3
+2-2,공통,2-2_Metric_vs_Relative,"2-2. 절대 깊이(Metric) vs 상대 깊이(Relative, 보정 적용) 최종 성능·속도·VRAM 비교",생성 완료,2,2
+3-1,공통,3-1_Dist_Overall_Error,3-1. 거리별 전체 평균 오차율 (발산군 포함 vs 제외 + 중앙값/표준편차/최대오차),생성 완료,2,2
+3-2,공통,3-2_Dist_Best_Pure,3-2. (순수 알고리즘) 거리별 최저 오차율 모델·세팅,생성 완료,2,2
+3-3,공통,3-3_Dist_Best_Calib,3-3. (보정 포함) 거리별 최저 오차율 모델·세팅,생성 완료,2,2
+4-1,공통,4-1_Pure_Infer_FPS,4-1. 순수 추론 속도 (FPS 기준) 비교,생성 완료,2,4
+4-2,공통,4-2_Total_Proc_FPS,4-2. 절대 거리 계산 포함 전체 처리 속도 (FPS 기준) 비교,생성 완료,2,4
+4-2-1,공통,4-2-1_Latency_Breakdown,4-2-1. 전체 처리 시간 단계별 분해 (Load / Inference / Calibration / Dist Calc),생성 완료,2,2
+4-3,공통,4-3_VRAM_and_Corr,4-3. GPU VRAM 사용량 및 순수 추론 속도(FPS) 상관관계 분석,생성 완료,2,4
+5-1,공통,5-1_BestErr_Speed,5-1. 최저 오차율 알고리즘·세팅(보정 포함)의 추론 속도(전체 FPS) 및 트레이드오프,생성 완료,2,3
+5-2,공통,5-2_Over_MinFPS_Err,5-2. 5.0 FPS 이상(절대 거리 계산 포함) 알고리즘·세팅 오차율 비교,생성 완료,3,2
+6-1,T2 전용,6-1_T2_Depth_Accuracy,6-1. [T2] 순수 절대 깊이(Z) 추정 종합 정확도 비교 (Manual Depth GT),생성 완료,2,5
+6-2,T2 전용,6-2_T2_Depth_By_Dist,6-2. [T2] 거리별(0.3~3.0m) 순수 깊이 정확도(AbsRel) 및 편향(Signed Bias) 추이,생성 완료,2,2
+7-1,T2 전용,7-1_T2_Desk_Compare,7-1. [T2] 책상 표면 비교 (흰책상 44.5cm vs 검은책상 49.8cm),생성 완료,3,3
+7-2,T2 전용,7-2_T2_Contrast_Box,"7-2. [T2] 명암 대조 소형 상자 비교 (검흰상자 vs 흰검상자, 0.3~0.7m)",생성 완료,3,3
+7-3,T2 전용,7-3_T2_Material_Size,7-3. [T2] 재질·크기별 물체 오차 비교 (나무상자 / 종이상자[낮은·높은·큰] / 휴지통),생성 완료,3,3
+=== EXCLUSIONS ===
+﻿항목 번호,항목명,제외 건수,제외 대상 (알고리즘/모델),제외 사유
+1-1,1-1. 순수 알고리즘(미보정) 세부 모델·세팅별 오차율 비교 (Overall / VSR / SR),15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정(raw) 상태에서 절대 거리(m) 산출이 불가능하여 제외됨
+1-1-1,1-1-1. 연산 세팅(Track A/B/C/D: K 입력·3D Pts) 효과 비교 (순수 알고리즘 기준),15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정(raw) 기준 Track 비교 대상에서 제외됨
+1-1-1,1-1-1. 연산 세팅(Track A/B/C/D: K 입력·3D Pts) 효과 비교 (순수 알고리즘 기준),20,단일 Track만 지원하는 백본 20종,Track A 등 단일 연산 방식만 지원하여 다중 Track 정밀 비교표(1-1-1-B)에서 제외됨
+1-2,1-2. SW 보정(sw_anchor) 세부 모델·세팅별 오차율 비교 (Overall / VSR / SR),11,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A])",역깊이(Disparity) 출력 상대 깊이 모델 등 SW 앵커 단순 scale 보정(sw_anchor) 미지원 모델 제외
+2-1,2-1. 순수 알고리즘 vs SW 보정 vs HW 보정 성능 비교 및 개선율 분석,15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정(raw) 기준값이 없어 'Raw 대비 개선율' 산출 불가 (보정 후 최종 성능은 2-2에서 비교)
+3-1,3-1. 거리별 전체 평균 오차율 (발산군 포함 vs 제외 + 중앙값/표준편차/최대오차),21,발산군 설정 21건 (세부 명단은 3-1-B 표 참조),Short Range(1.5~3.0m) 평균 MAPE > 100% 기준으로 '[발산제외]' 통계에서 분리됨
+3-2,3-2. (순수 알고리즘) 거리별 최저 오차율 모델·세팅,15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정(raw) 상태에서 절대 거리 산출 불가로 제외됨
+5-2,5-2. 5.0 FPS 이상(절대 거리 계산 포함) 알고리즘·세팅 오차율 비교,307,전체 처리 속도 5.0 FPS 미만 조합 307건 (49개 모델·세팅),절대 거리 계산 포함 전체 처리 속도가 기준(5.0 FPS) 미만이어서 5-2 본표에서 제외됨
+6-1,6-1. [T2] 순수 절대 깊이(Z) 추정 종합 정확도 비교 (Manual Depth GT),15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정 절대 깊이(m)를 출력하지 않아 depth_eval 평가 대상에서 제외됨
+6-2,6-2. [T2] 거리별(0.3~3.0m) 순수 깊이 정확도(AbsRel) 및 편향(Signed Bias) 추이,15,"DepthAnything(8종: [Rel] dav2-base [A], [Rel] dav2-large [A], [Rel] dav2-small [A], [Rel] da3-base [B(K)], [Rel] da3-giant [B(K)], [Rel] da3-large [B(K)] 외 2종) / Marigold(2종: [Rel] marigold-depth-v1-0 [A], [Rel] marigold-depth-v1-1 [A]) / MetaDepth(1종: [Rel] hyden_da2_reldepth [A]) / Metric3D_V2(4종: [Rel] metric3d_convnext_large [A], [Rel] metric3d_vit_giant2 [A], [Rel] metric3d_vit_large [A], [Rel] metric3d_vit_small [A])",상대 깊이(Relative) 모델은 미보정 절대 깊이(m) 미출력으로 제외됨
+7-1,7-1. [T2] 책상 표면 비교 (흰책상 44.5cm vs 검은책상 49.8cm),21,발산군 설정 21건,발산 모델(SR MAPE > 100%)에 의한 평균 왜곡을 방지하기 위해 대상 비교 통계에서 제외됨
+7-2,"7-2. [T2] 명암 대조 소형 상자 비교 (검흰상자 vs 흰검상자, 0.3~0.7m)",21,발산군 설정 21건,발산 모델(SR MAPE > 100%)에 의한 평균 왜곡을 방지하기 위해 대상 비교 통계에서 제외됨
+7-3,7-3. [T2] 재질·크기별 물체 오차 비교 (나무상자 / 종이상자[낮은·높은·큰] / 휴지통),21,발산군 설정 21건,발산 모델(SR MAPE > 100%)에 의한 평균 왜곡을 방지하기 위해 물체별 비교 통계에서 제외됨

@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+T2_D0.3_CA_S2: imgs=3, Z=0.3m, eval_box_ok=3/3, calib_pt_ok=3/3, unique_boxes=1, pts=[(1224, 50)]
+T2_D0.5_CA_S2: imgs=3, Z=0.5m, eval_box_ok=3/3, calib_pt_ok=3/3, unique_boxes=1, pts=[(1224, 50)]
+T2_D0.7_CA_S2: imgs=12, Z=0.7m, eval_box_ok=12/12, calib_pt_ok=12/12, unique_boxes=1, pts=[(1224, 50)]
+T2_D1.0_CA_S2: imgs=10, Z=1.0m, eval_box_ok=10/10, calib_pt_ok=10/10, unique_boxes=1, pts=[(1224, 50)]
+T2_D1.5_CA_S2: imgs=12, Z=1.5m, eval_box_ok=12/12, calib_pt_ok=12/12, unique_boxes=1, pts=[(1224, 50)]
+T2_D2.0_CA_S2: imgs=12, Z=2.0m, eval_box_ok=12/12, calib_pt_ok=12/12, unique_boxes=1, pts=[(1224, 50)]
+T2_D2.5_CA_S2: imgs=12, Z=2.5m, eval_box_ok=12/12, calib_pt_ok=12/12, unique_boxes=1, pts=[(1224, 50)]
+T2_D3.0_CA_S2: imgs=12, Z=3.0m, eval_box_ok=12/12, calib_pt_ok=12/12, unique_boxes=12, pts=[(1224, 50)]
+Total errors: 0

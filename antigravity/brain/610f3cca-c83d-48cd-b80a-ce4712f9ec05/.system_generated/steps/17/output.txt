@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Total jsons: 100 checked: 50 with shooting_angle: 40 with depth_gt: 40
+Sample keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'capture_sync_meta', 'sensors', 'raw_camera_intrinsics', 'effective_camera_intrinsics', 'depth_gt']
+Sample meas ids: [None]
+Unique conditions: ['raw__none__median', 'sw_anchor__scale__median', 'vl53l1x_1d__inv_affine__median', 'vl53l1x_1d__scale__median', 'vl53l5cx_8x8__affine__median', 'vl53l5cx_8x8__inv_affine__median', 'vl53l5cx_8x8__ransac_local_affine__median', 'vl53l5cx_8x8__ransac_local_inv_affine__median', 'vl53l5cx_8x8__ransac_local_scale__median', 'vl53l5cx_8x8__scale__median']
+Model count in T2_D2.0_CA_S2: 49
+Metric models: 34 Relative models: 15

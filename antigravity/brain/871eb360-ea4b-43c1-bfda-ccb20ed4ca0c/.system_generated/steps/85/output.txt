@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 25
+    print(f"  {im} | s={d[\"s\"]:>10s} t={d[\"t\"]:>10s} inl={d[\"inl\"]:>2s} rmse={d[\"rmse\"]:>8s} | mean_err={sum(d[\"errs\"])/len(d[\"errs\"]):7.2f}% max={max(d[\"errs\"]):7.2f}%")
+                           ^
+SyntaxError: unexpected character after line continuation character

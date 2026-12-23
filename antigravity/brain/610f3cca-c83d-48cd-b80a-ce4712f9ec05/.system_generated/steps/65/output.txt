@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+나눔고딕,NanumGothic
+나눔고딕코딩,NanumGothicCoding
+나눔명조,NanumMyeongjo
+나눔바른고딕,NanumBarunGothic
+나눔스퀘어,NanumSquare
+나눔스퀘어,NanumSquare,NanumSquare Bold,나눔스퀘어 Bold
+나눔스퀘어라운드,NanumSquareRound,NanumSquareRound Bold,나눔스퀘어라운드 Bold
+나눔스퀘어라운드,NanumSquareRound,NanumSquareRound Regular,나눔스퀘어라운드 Regular
+/usr/share/fonts/truetype/nanum
+/usr/share/fonts/truetype/nanum/NanumGothicCoding.ttf
+/usr/share/fonts/truetype/nanum/NanumMyeongjo.ttf
+/usr/share/fonts/truetype/nanum/NanumSquareB.ttf
+/usr/share/fonts/truetype/nanum/NanumGothic.ttf
+/usr/share/fonts/truetype/nanum/NanumSquareR.ttf
+/usr/share/fonts/truetype/nanum/NanumGothicCodingBold.ttf
+/usr/share/fonts/truetype/nanum/NanumSquareRoundB.ttf
+/usr/share/fonts/truetype/nanum/NanumMyeongjoBold.ttf
+/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf

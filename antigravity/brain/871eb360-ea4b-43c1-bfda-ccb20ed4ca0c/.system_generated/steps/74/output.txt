@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 26
+    print(f"  {r.get(\"image_name\")[:10]} | {r.get(\"item_id\",\"?\"):12s} | gt={r.get(\"gt_m\",\"?\")}m pred={r.get(\"pred_m\",\"?\")}m err={r.get(\"error_rate_pct\",\"?\")}% | z={r.get(\"mean_z_m\",\"?\")}m | s={r.get(\"calib_scale_s\",\"?\")} t={r.get(\"calib_shift_t\",\"?\")}")
+                      ^
+SyntaxError: unexpected character after line continuation character

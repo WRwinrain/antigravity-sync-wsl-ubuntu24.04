@@ -1,0 +1,32 @@
+Duration: 33s
+Command exited with code 1.
+
+Command output:
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/loader.py:28: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+/home/winrain/projects/MonoDistVision/scripts_report/report_lib/loader.py:28: FutureWarning: In the future `np.str` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, _np_alias):
+========================================================================================
+ [MonoDistVision] 벤치마크 리포트 생성 시작
+========================================================================================
+• 실행 모드 : 공통 + T2 테스트 실행 (--mode t2)
+• 입력 결과 : /home/winrain/projects/MonoDistVision/test_result
+• 출력 경로 : /home/winrain/projects/MonoDistVision/scripts_report/benchmark_report
+• 거리 평가 CSV 로드 완료 : 136,578행 | 시나리오 8개 | 모델 49종 | 조건 10종
+• 순수 깊이 CSV 로드 완료 : 2,584건 | 모델 34종
+Traceback (most recent call last):
+  File "/home/winrain/projects/MonoDistVision/scripts_report/generate_benchmark_report.py", line 285, in <module>
+    main()
+  File "/home/winrain/projects/MonoDistVision/scripts_report/generate_benchmark_report.py", line 233, in main
+    sections.append(build_item_6_1_depth_accuracy(depth_df, df, div_th))
+  File "/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_dataset.py", line 60, in build_item_6_1_depth_accuracy
+    calc_depth_accuracy_metrics = _import_calc_depth_metrics()
+  File "/home/winrain/projects/MonoDistVision/scripts_report/report_lib/builders_dataset.py", line 35, in _import_calc_depth_metrics
+    from MDV.depth_eval import calc_depth_accuracy_metrics
+  File "/home/winrain/projects/MonoDistVision/MDV/depth_eval.py", line 11, in <module>
+    from .dist import extract_robust_value
+  File "/home/winrain/projects/MonoDistVision/MDV/dist.py", line 4, in <module>
+    from MDV.estimators.base import AlgorithmOutput
+  File "/home/winrain/projects/MonoDistVision/MDV/estimators/base.py", line 13, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

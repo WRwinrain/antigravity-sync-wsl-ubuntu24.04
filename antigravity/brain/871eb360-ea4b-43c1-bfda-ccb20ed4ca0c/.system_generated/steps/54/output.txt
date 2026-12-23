@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 29
+    errors.append(f"{sc}/{idir}: eval depth mismatch {eval_items[0][\"depth_gt_m\"]} != {expected_m}")
+                                                                     ^
+SyntaxError: unexpected character after line continuation character

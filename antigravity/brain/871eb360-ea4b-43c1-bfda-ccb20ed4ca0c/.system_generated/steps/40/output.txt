@@ -1,0 +1,132 @@
+Command exited with code 0.
+
+Command output:
+=== Reference image 1 in T2_D3.0_CA_S2 ===
+File: test_dataset/T2_D3.0_CA_S2/001. Image_20260828175017013/001. Image_20260828175017013.json
+Keys: ['image_name', 'raw_backup_file', 'has_exif_k', 'is_undistorted', 'camera_intrinsics', 'distortion_applied', 'shooting_angle', 'measurements', 'capture_sync_meta', 'sensors', 'raw_camera_intrinsics', 'effective_camera_intrinsics', 'depth_gt']
+is_undistorted: True
+image_size/resolution: None None None
+depth_gt: [
+  {
+    "point_id": "depth_1",
+    "shape": "box",
+    "box": [
+      62,
+      65,
+      2379,
+      1195
+    ],
+    "depth_gt_m": 3,
+    "depth_gt_cm": 300,
+    "use_for_eval": true,
+    "use_for_calib": false,
+    "description": ""
+  },
+  {
+    "point_id": "depth_2",
+    "shape": "point",
+    "depth_gt_m": 3,
+    "depth_gt_cm": 300,
+    "use_for_eval": false,
+    "use_for_calib": true,
+    "description": "",
+    "point": [
+      1224,
+      50
+    ]
+  }
+]
+
+=== Summary across all scenarios & images ===
+
+[T2_D0.3_CA_S2] (3 images)
+  001. Image_20260828224453658: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828224503742: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828224525132: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D0.5_CA_S2] (3 images)
+  001. Image_20260828212445409: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828212459507: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828212508132: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D0.7_CA_S2] (12 images)
+  001. Image_20260828201341141: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828201404554: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828201425680: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  004. Image_20260828201607187: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  005. Image_20260828201621562: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  006. Image_20260828201636732: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  007. Image_20260828201748205: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  008. Image_20260828201758181: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  009. Image_20260828201810636: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  010. Image_20260828201826113: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  011. Image_20260828201834805: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  012. Image_20260828201844773: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D1.0_CA_S2] (10 images)
+  001. Image_20260828191142030: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828191213717: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828191229912: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  004. Image_20260828191240635: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  005. Image_20260828191350188: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  006. Image_20260828191436190: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  007. Image_20260828191446590: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  008. Image_20260828191501077: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  009. Image_20260828191647178: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  010. Image_20260828191707449: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D1.5_CA_S2] (12 images)
+  001. Image_20260828175505987: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828175558265: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828175608611: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  004. Image_20260828175618588: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  005. Image_20260828175629263: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  006. Image_20260828175653711: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  007. Image_20260828175736657: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  008. Image_20260828175746261: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  009. Image_20260828175755912: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  010. Image_20260828175806313: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  011. Image_20260828175820313: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  012. Image_20260828175859663: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D2.0_CA_S2] (12 images)
+  001. Image_20260828173545533: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828173555825: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828173603816: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  004. Image_20260828173612985: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  005. Image_20260828173623278: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  006. Image_20260828173651004: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  007. Image_20260828173726715: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  008. Image_20260828173741242: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  009. Image_20260828173749178: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  010. Image_20260828173757651: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  011. Image_20260828173808009: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  012. Image_20260828173830525: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D2.5_CA_S2] (12 images)
+  001. Image_20260828171647989: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  002. Image_20260828171706545: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  003. Image_20260828171722308: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  004. Image_20260828171734644: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  005. Image_20260828171750994: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  006. Image_20260828171819893: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  007. Image_20260828172348748: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  008. Image_20260828172416845: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  009. Image_20260828172428052: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  010. Image_20260828172440600: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  011. Image_20260828172453954: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+  012. Image_20260828172517550: sz=(2448, 2048), undist=True, depth_gt(0)=[]
+
+[T2_D3.0_CA_S2] (12 images)
+  001. Image_20260828175017013: sz=(2448, 2048), undist=True, depth_gt(2)=[('depth_1', 'box', 3, True, False, False), ('depth_2', 'point', 3, False, True, False)]
+  002. Image_20260828175854516: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  003. Image_20260828175911728: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  004. Image_20260828175924222: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  005. Image_20260828175938751: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  006. Image_20260828180002616: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  007. Image_20260828180126475: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  008. Image_20260828180141170: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  009. Image_20260828180155380: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  010. Image_20260828180207448: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  011. Image_20260828180220579: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]
+  012. Image_20260828180247018: sz=(2448, 2048), undist=True, depth_gt(1)=[('depth_1', 'box', 3, True, False, False)]

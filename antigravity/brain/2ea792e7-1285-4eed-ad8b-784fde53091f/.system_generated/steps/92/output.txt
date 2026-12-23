@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+ M .gitignore
+ M MDV/analysis.py
+ M README.md
+ M execute_all.py
+ M requires/0.requirements_common.txt
+ D scripts_report/export_chart_datasets.py
+ D scripts_report/report_chart_data/.gitkeep
+ M version.md
+?? scripts_report/README.md
+?? scripts_report/benchmark_report/
+?? scripts_report/generate_benchmark_report.py
+?? scripts_report/report_lib/
+ .gitignore                                |    4 +-
+ MDV/analysis.py                           |  199 +-
+ README.md                                 |   28 +-
+ execute_all.py                            |  474 +++--
+ requires/0.requirements_common.txt        |   11 +-
+ scripts_report/export_chart_datasets.py   | 2813 -----------------------------
+ scripts_report/report_chart_data/.gitkeep |    0
+ version.md                                |   22 +-
+ 8 files changed, 557 insertions(+), 2994 deletions(-)

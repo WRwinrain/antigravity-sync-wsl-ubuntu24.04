@@ -1,0 +1,1265 @@
+Command exited with code 0.
+
+Command output:
+test_result
+test_result/.gitkeep
+test_result/T2_D3.0_CA_S2
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/conditions/vl53l1x_1d__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/conditions/vl53l5cx_8x8__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/conditions/vl53l5cx_8x8__ransac_local_inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-base_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/conditions/vl53l1x_1d__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/conditions/vl53l5cx_8x8__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/conditions/vl53l5cx_8x8__ransac_local_inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-large_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-base.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-base.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-large.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-large.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-small.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-small.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-base.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-base.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-large.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-large.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-large/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/depth_eval_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-small.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV2_dav2-metric-outdoor-small.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-metric-outdoor-small/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/conditions/vl53l1x_1d__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/conditions/vl53l5cx_8x8__inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/conditions/vl53l5cx_8x8__ransac_local_inv_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV2_dav2-small_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-base_rel_K/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-giant_rel_K/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-large_rel_K/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3-small_rel_K/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/depth_eval_T2_D3.0_CA_S2_DepthAnythingV3_da3metric-large.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV3_da3metric-large.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3metric-large/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3mono-large_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/depth_eval_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large/run_meta.json
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/depth_eval_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large_K.csv
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large_K.txt
+test_result/T2_D3.0_CA_S2/DepthAnythingV3_da3nested-giant-large_K/run_meta.json
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-0_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Marigold_marigold-depth-v1-1_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/conditions
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/conditions/vl53l1x_1d__inv_affine__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/conditions/vl53l5cx_8x8__inv_affine__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/conditions/vl53l5cx_8x8__ransac_local_inv_affine__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_da2_reldepth_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/depth_eval_T2_D3.0_CA_S2_MetaDepth_hyden_mogev2_metric_point_K_pts.csv
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/depth_eval_summary_T2_D3.0_CA_S2_MetaDepth_hyden_mogev2_metric_point_K_pts.txt
+test_result/T2_D3.0_CA_S2/MetaDepth_hyden_mogev2_metric_point_K_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/depth_eval_T2_D3.0_CA_S2_Metric3D_V2_metric3d_convnext_large.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/depth_eval_summary_T2_D3.0_CA_S2_Metric3D_V2_metric3d_convnext_large.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_convnext_large_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/depth_eval_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_giant2.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/depth_eval_summary_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_giant2.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_giant2_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/depth_eval_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_large.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/depth_eval_summary_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_large.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/depth_eval_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_small.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/depth_eval_summary_T2_D3.0_CA_S2_Metric3D_V2_metric3d_vit_small.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small/run_meta.json
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/Metric3D_V2_metric3d_vit_small_rel/run_meta.json
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/depth_eval_T2_D3.0_CA_S2_NDDepth_NDDepth_K.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/depth_eval_summary_T2_D3.0_CA_S2_NDDepth_NDDepth_K.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_K/run_meta.json
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/depth_eval_T2_D3.0_CA_S2_NDDepth_NDDepth_KO.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/depth_eval_summary_T2_D3.0_CA_S2_NDDepth_NDDepth_KO.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_KO/run_meta.json
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/depth_eval_T2_D3.0_CA_S2_NDDepth_NDDepth_N.csv
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/depth_eval_summary_T2_D3.0_CA_S2_NDDepth_NDDepth_N.txt
+test_result/T2_D3.0_CA_S2/NDDepth_NDDepth_N/run_meta.json
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/depth_eval_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/depth_eval_summary_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_cityscapes/run_meta.json
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/depth_eval_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_u4k.csv
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/depth_eval_summary_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_u4k.txt
+test_result/T2_D3.0_CA_S2/PatchRefinerV2_patchrefinerv2_u4k/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_K.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_K.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_K.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_K.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_K_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_K_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_K_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_pts.csv
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14_pts.txt
+test_result/T2_D3.0_CA_S2/UniDepthV2_unidepth-v2-vits14_pts/run_meta.json
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/depth_eval_T2_D3.0_CA_S2_ZoeDepth_ZoeD_K.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/depth_eval_summary_T2_D3.0_CA_S2_ZoeDepth_ZoeD_K.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_K/run_meta.json
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/depth_eval_T2_D3.0_CA_S2_ZoeDepth_ZoeD_N.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/depth_eval_summary_T2_D3.0_CA_S2_ZoeDepth_ZoeD_N.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_N/run_meta.json
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/001. Image_20260828175017013
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/002. Image_20260828175854516
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/003. Image_20260828175911728
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/004. Image_20260828175924222
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/005. Image_20260828175938751
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/006. Image_20260828180002616
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/007. Image_20260828180126475
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/008. Image_20260828180141170
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/009. Image_20260828180155380
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/010. Image_20260828180207448
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/011. Image_20260828180220579
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/_shared_raw/012. Image_20260828180247018
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/comparison_summary.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/comparison_summary.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/raw__none__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/sw_anchor__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/vl53l1x_1d__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/vl53l5cx_8x8__affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/vl53l5cx_8x8__ransac_local_affine__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/vl53l5cx_8x8__ransac_local_scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/conditions/vl53l5cx_8x8__scale__median
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/depth_eval_T2_D3.0_CA_S2_ZoeDepth_ZoeD_NK.csv
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/depth_eval_summary_T2_D3.0_CA_S2_ZoeDepth_ZoeD_NK.txt
+test_result/T2_D3.0_CA_S2/ZoeDepth_ZoeD_NK/run_meta.json

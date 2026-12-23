@@ -1,0 +1,99 @@
+Command exited with code 0.
+
+Command output:
+
+=== UniDepthV2_unidepth-v2-vitb14 | raw__none__median ===
+  item=낮은상자         | n=16 | mean=  38.16% | median=  35.35% | max= 106.84%
+  item=검은책상         | n=12 | mean=  48.87% | median=  69.49% | max=  71.07%
+  item=높은상자         | n=16 | mean=  19.22% | median=  20.28% | max=  46.82%
+  item=휴지통          | n= 8 | mean=   4.86% | median=   4.92% | max=   6.77%
+  item=나무상자         | n=16 | mean=   9.10% | median=   7.84% | max=  18.97%
+  item=큰상자          | n= 8 | mean=  15.38% | median=  15.47% | max=  24.64%
+  item=흰책상          | n= 6 | mean=  20.89% | median=  20.68% | max=  28.11%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=2.953 p2_z=2.902 | gt=0.220m est=0.237m | err=7.89% | s=1.0
+    001. Image 낮은상자     | p1_z=2.902 p2_z=2.793 | gt=0.090m est=0.135m | err=50.10% | s=1.0
+    001. Image 낮은상자     | p1_z=2.793 p2_z=2.808 | gt=0.220m est=0.219m | err=0.60% | s=1.0
+    001. Image 낮은상자     | p1_z=2.808 p2_z=2.953 | gt=0.090m est=0.164m | err=81.84% | s=1.0
+    001. Image 검은책상     | p1_z=2.952 p2_z=2.943 | gt=0.498m est=0.144m | err=71.07% | s=1.0
+    001. Image 검은책상     | p1_z=2.941 p2_z=2.592 | gt=0.498m est=0.350m | err=29.75% | s=1.0
+
+=== UniDepthV2_unidepth-v2-vitb14 | sw_anchor__scale__median ===
+  item=낮은상자         | n=16 | mean=  36.59% | median=  39.83% | max= 107.88%
+  item=검은책상         | n=12 | mean=  48.72% | median=  69.66% | max=  70.54%
+  item=높은상자         | n=16 | mean=  15.89% | median=  18.46% | max=  33.29%
+  item=휴지통          | n= 8 | mean=   3.59% | median=   4.10% | max=   7.50%
+  item=나무상자         | n=16 | mean=   6.13% | median=   5.84% | max=  12.90%
+  item=큰상자          | n= 8 | mean=   9.89% | median=  11.50% | max=  17.10%
+  item=흰책상          | n= 6 | mean=  25.82% | median=  27.01% | max=  28.85%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=3.097 p2_z=3.044 | gt=0.220m est=0.249m | err=13.16% | s=1.048852
+    001. Image 낮은상자     | p1_z=3.044 p2_z=2.929 | gt=0.090m est=0.142m | err=57.44% | s=1.048852
+    001. Image 낮은상자     | p1_z=2.929 p2_z=2.945 | gt=0.220m est=0.229m | err=4.25% | s=1.048852
+    001. Image 낮은상자     | p1_z=2.945 p2_z=3.097 | gt=0.090m est=0.172m | err=90.72% | s=1.048852
+    001. Image 검은책상     | p1_z=3.096 p2_z=3.087 | gt=0.498m est=0.151m | err=69.66% | s=1.048852
+    001. Image 검은책상     | p1_z=3.085 p2_z=2.719 | gt=0.498m est=0.367m | err=26.32% | s=1.048852
+
+=== DepthAnythingV3_da3nested-giant-large_K | sw_anchor__scale__median ===
+  item=낮은상자         | n=16 | mean=  33.65% | median=  25.51% | max= 112.34%
+  item=검은책상         | n=12 | mean=  43.04% | median=  70.67% | max=  71.64%
+  item=높은상자         | n=16 | mean=  13.31% | median=   9.90% | max=  35.76%
+  item=휴지통          | n= 8 | mean=   2.61% | median=   3.04% | max=   4.23%
+  item=나무상자         | n=16 | mean=   3.84% | median=   3.67% | max=  10.47%
+  item=큰상자          | n= 8 | mean=   8.41% | median=   9.58% | max=  16.77%
+  item=흰책상          | n= 6 | mean=   7.82% | median=   7.70% | max=  10.90%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=3.054 p2_z=3.010 | gt=0.220m est=0.244m | err=10.88% | s=2.799376
+    001. Image 낮은상자     | p1_z=3.010 p2_z=2.888 | gt=0.090m est=0.146m | err=62.50% | s=2.799376
+    001. Image 낮은상자     | p1_z=2.888 p2_z=2.935 | gt=0.220m est=0.232m | err=5.42% | s=2.799376
+    001. Image 낮은상자     | p1_z=2.935 p2_z=3.054 | gt=0.090m est=0.144m | err=60.18% | s=2.799376
+    001. Image 검은책상     | p1_z=3.069 p2_z=3.037 | gt=0.498m est=0.146m | err=70.69% | s=2.799376
+    001. Image 검은책상     | p1_z=3.080 p2_z=2.639 | gt=0.498m est=0.442m | err=11.28% | s=2.799376
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | vl53l1x_1d__scale__median ===
+  item=낮은상자         | n=16 | mean=   7.11% | median=   5.88% | max=  23.63%
+  item=검은책상         | n=12 | mean=  28.67% | median=  30.53% | max=  59.57%
+  item=높은상자         | n=16 | mean=   8.97% | median=   9.25% | max=  21.14%
+  item=휴지통          | n= 8 | mean=   4.42% | median=   4.24% | max=   9.33%
+  item=나무상자         | n=16 | mean=   3.83% | median=   3.65% | max=   7.39%
+  item=큰상자          | n= 8 | mean=   3.35% | median=   3.38% | max=   7.69%
+  item=흰책상          | n= 6 | mean=  20.87% | median=  20.35% | max=  38.26%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=2.981 p2_z=3.040 | gt=0.220m est=0.244m | err=11.04% | s=0.348828
+    001. Image 낮은상자     | p1_z=3.040 p2_z=2.994 | gt=0.090m est=0.102m | err=12.89% | s=0.348828
+    001. Image 낮은상자     | p1_z=2.994 p2_z=2.972 | gt=0.220m est=0.233m | err=5.88% | s=0.348828
+    001. Image 낮은상자     | p1_z=2.972 p2_z=2.981 | gt=0.090m est=0.092m | err=1.68% | s=0.348828
+    001. Image 검은책상     | p1_z=2.955 p2_z=2.378 | gt=0.498m est=0.578m | err=16.05% | s=0.348828
+    001. Image 검은책상     | p1_z=3.075 p2_z=2.736 | gt=0.498m est=0.339m | err=31.85% | s=0.348828
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | sw_anchor__scale__median ===
+  item=낮은상자         | n=16 | mean=  28.55% | median=  28.65% | max=  46.25%
+  item=검은책상         | n=12 | mean=  33.20% | median=  33.35% | max=  80.65%
+  item=높은상자         | n=16 | mean=  29.76% | median=  28.68% | max=  43.91%
+  item=휴지통          | n= 8 | mean=  23.06% | median=  23.51% | max=  29.88%
+  item=나무상자         | n=16 | mean=  22.18% | median=  23.01% | max=  26.58%
+  item=큰상자          | n= 8 | mean=  19.05% | median=  17.04% | max=  26.48%
+  item=흰책상          | n= 6 | mean=  17.18% | median=  23.56% | max=  37.75%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=3.555 p2_z=3.625 | gt=0.220m est=0.291m | err=32.43% | s=0.415997
+    001. Image 낮은상자     | p1_z=3.625 p2_z=3.570 | gt=0.090m est=0.121m | err=34.62% | s=0.415997
+    001. Image 낮은상자     | p1_z=3.570 p2_z=3.544 | gt=0.220m est=0.278m | err=26.27% | s=0.415997
+    001. Image 낮은상자     | p1_z=3.544 p2_z=3.555 | gt=0.090m est=0.109m | err=21.26% | s=0.415997
+    001. Image 검은책상     | p1_z=3.524 p2_z=2.836 | gt=0.498m est=0.689m | err=38.39% | s=0.415997
+    001. Image 검은책상     | p1_z=3.667 p2_z=3.263 | gt=0.498m est=0.405m | err=18.73% | s=0.415997
+
+=== DepthAnythingV2_dav2-large_rel | vl53l5cx_8x8__inv_affine__median ===
+  item=낮은상자         | n=16 | mean= 158.86% | median=   8.22% | max=1352.99%
+  item=검은책상         | n=12 | mean= 106.28% | median=  71.93% | max= 358.96%
+  item=높은상자         | n=16 | mean= 126.83% | median=   9.09% | max= 882.99%
+  item=휴지통          | n= 8 | mean=  66.50% | median=   7.19% | max= 417.10%
+  item=나무상자         | n=16 | mean=  84.85% | median=  27.61% | max= 434.12%
+  item=큰상자          | n= 8 | mean= 106.83% | median=  67.31% | max= 463.64%
+  item=흰책상          | n= 6 | mean= 197.14% | median= 278.74% | max= 372.60%
+  --- first 6 rows detail ---
+    001. Image 낮은상자     | p1_z=3.015 p2_z=3.015 | gt=0.220m est=0.238m | err=8.22% | s=7e-06
+    001. Image 낮은상자     | p1_z=3.015 p2_z=3.011 | gt=0.090m est=0.094m | err=4.88% | s=7e-06
+    001. Image 낮은상자     | p1_z=3.011 p2_z=3.011 | gt=0.220m est=0.234m | err=6.51% | s=7e-06
+    001. Image 낮은상자     | p1_z=3.011 p2_z=3.015 | gt=0.090m est=0.093m | err=3.03% | s=7e-06
+    001. Image 검은책상     | p1_z=3.016 p2_z=3.015 | gt=0.498m est=0.150m | err=69.96% | s=7e-06
+    001. Image 검은책상     | p1_z=3.016 p2_z=3.004 | gt=0.498m est=0.063m | err=87.31% | s=7e-06

@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+=== Scenarios ===
+- T2_D0.3_CA_S2 (3 image dirs, sc_json=True)
+- T2_D0.5_CA_S2 (3 image dirs, sc_json=True)
+- T2_D0.7_CA_S2 (12 image dirs, sc_json=True)
+- T2_D1.0_CA_S2 (10 image dirs, sc_json=True)
+- T2_D1.5_CA_S2 (12 image dirs, sc_json=True)
+- T2_D2.0_CA_S2 (12 image dirs, sc_json=True)
+- T2_D2.5_CA_S2 (12 image dirs, sc_json=True)
+- T2_D3.0_CA_S2 (12 image dirs, sc_json=True)

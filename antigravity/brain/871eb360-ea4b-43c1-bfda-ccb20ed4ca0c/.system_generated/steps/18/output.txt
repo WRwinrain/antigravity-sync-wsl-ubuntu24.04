@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:189:    point_kernel_size: int = 15,
+MDV/io.py:203:            "point_kernel_size": max(1, int(point_kernel_size) | 1),
+MDV/io.py:214:    sw_point_kernel_size: int = 15,
+MDV/io.py:268:            img_meta, point_kernel_size=sw_point_kernel_size
+MDV/sensors/sw_anchor.py:61:        point_kernel = max(1, int(measurement.get("point_kernel_size", 15)) | 1)
+MDV/analysis.py:941:    eff_kernel: int,
+MDV/analysis.py:975:    cal_ids = _resolve_calibrator_ids(cfg_calibrators_raw, out_depth_type)
+MDV/analysis.py:1012:                kernel_size=eff_kernel,
+MDV/analysis.py:1050:        sw_point_kernel_size=eff_kernel,
+MDV/analysis.py:1187:                    kernel_size=eff_kernel,
+MDV/analysis.py:1291:def _resolve_calibrator_ids(
+MDV/analysis.py:1742:                    eff_kernel = resolve_kernel_size(
+MDV/analysis.py:1746:                    used_kernels.add(eff_kernel)
+MDV/analysis.py:1757:                                kernel_size=eff_kernel,
+MDV/analysis.py:1774:                                kernel_size=eff_kernel,
+MDV/analysis.py:1809:                                eff_kernel=eff_kernel,

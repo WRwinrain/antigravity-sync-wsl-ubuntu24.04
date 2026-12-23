@@ -1,0 +1,137 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/README.md:72:   - 왜곡 보정(사각형 4꼭짓점 변환 포함), 무손실 원본 복원 및 시나리오 배율 복제 시 등록된 거리 GT(`measurements`)와 깊이 GT(`depth_gt`) 픽셀 좌표 자동 동기화.
+dataset_manager/routers/images.py:23:    sync_depth_gt_raw_coords,
+dataset_manager/routers/images.py:172:      "depth_gt": [],
+dataset_manager/routers/images.py:576:    sync_depth_gt_raw_coords(incoming)
+dataset_manager/routers/images.py:583:    for k in ("camera_intrinsics", "shooting_angle", "measurements", "depth_gt"):
+dataset_manager/routers/scenarios.py:27:    scale_depth_gt_coords,
+dataset_manager/routers/scenarios.py:155:          depth_gt_count = 0
+dataset_manager/routers/scenarios.py:156:          valid_depth_gt_count = 0
+dataset_manager/routers/scenarios.py:191:                d_gt = im_meta.get("depth_gt", [])
+dataset_manager/routers/scenarios.py:193:                  depth_gt_count = len(d_gt)
+dataset_manager/routers/scenarios.py:198:                    d_val = d_item.get("depth_gt_m")
+dataset_manager/routers/scenarios.py:199:                    if d_val is None and d_item.get("depth_gt_cm") is not None:
+dataset_manager/routers/scenarios.py:200:                      d_val = float(d_item["depth_gt_cm"]) / 100.0
+dataset_manager/routers/scenarios.py:209:                      valid_depth_gt_count += 1
+dataset_manager/routers/scenarios.py:253:              "depth_gt_count": depth_gt_count,
+dataset_manager/routers/scenarios.py:254:              "valid_depth_gt_count": valid_depth_gt_count,
+dataset_manager/routers/scenarios.py:645:            scale_depth_gt_coords(img_data.get("depth_gt", []), scale)
+dataset_manager/services/image_service.py:299:def sync_depth_gt_raw_coords(img_meta: Dict[str, Any]) -> None:
+dataset_manager/services/image_service.py:300:  """비왜곡보정(raw) 상태에서 depth_gt의 box/point 좌표를 raw_box/raw_point와 동기화."""
+dataset_manager/services/image_service.py:303:  for d in img_meta.get("depth_gt", []) or []:
+dataset_manager/services/image_service.py:318:def transform_depth_gt_undistort(
+dataset_manager/services/image_service.py:319:    depth_gt_list: List[Dict[str, Any]],
+dataset_manager/services/image_service.py:325:  """왜곡 보정 시 depth_gt 항목들의 사각형(box) 및 점(point) 좌표를 동기화."""
+dataset_manager/services/image_service.py:326:  for d in depth_gt_list or []:
+dataset_manager/services/image_service.py:356:def transform_depth_gt_restore_raw(
+dataset_manager/services/image_service.py:357:    depth_gt_list: List[Dict[str, Any]],
+dataset_manager/services/image_service.py:362:  """무손실 원본 복원 시 depth_gt 항목들의 좌표를 원본 영상 기준으로 복원."""
+dataset_manager/services/image_service.py:363:  for d in depth_gt_list or []:
+dataset_manager/services/image_service.py:391:def scale_depth_gt_coords(
+dataset_manager/services/image_service.py:392:    depth_gt_list: List[Dict[str, Any]],
+dataset_manager/services/image_service.py:395:  """시나리오 해상도 배율 복제 시 depth_gt의 box/point/raw 좌표를 비례 스케일링."""
+dataset_manager/services/image_service.py:396:  for d in depth_gt_list or []:
+dataset_manager/services/image_service.py:442:    transform_depth_gt_undistort(
+dataset_manager/services/image_service.py:443:        img_meta.get("depth_gt", []), k_np, d_np, new_k, was_undistorted
+dataset_manager/services/image_service.py:513:    transform_depth_gt_restore_raw(
+dataset_manager/services/image_service.py:514:        img_meta.get("depth_gt", []), k_np, d_np, new_k
+dataset_manager/static/js/state.js:38:    activeMeasTab: 'gt',          // 'gt' | 'depth_gt' | 'camera' | 'sensor'
+dataset_manager/static/js/state.js:267:        depth_gt: state.imageData.depth_gt || []
+dataset_manager/static/js/state.js:282:        state.imageData.depth_gt = Array.isArray(prev.depth_gt) ? prev.depth_gt : [];
+dataset_manager/static/js/state.js:292:        renderDepthGtTable(state.imageData.depth_gt || []);
+dataset_manager/static/js/state.js:409:            } else if (tabName === 'depth_gt' && typeof renderDepthGtTable === 'function') {
+dataset_manager/static/js/state.js:410:                renderDepthGtTable(state.imageData.depth_gt || []);
+dataset_manager/static/js/measurements.js:217:    if (!Array.isArray(meta.depth_gt)) meta.depth_gt = [];
+dataset_manager/static/js/measurements.js:220:        renderDepthGtTable(meta.depth_gt);
+dataset_manager/static/js/depth_gt.js:7:    if (!Array.isArray(state.imageData.depth_gt)) {
+dataset_manager/static/js/depth_gt.js:8:        state.imageData.depth_gt = [];
+dataset_manager/static/js/depth_gt.js:10:    return state.imageData.depth_gt;
+dataset_manager/static/js/depth_gt.js:45:        depth_gt_m: null,
+dataset_manager/static/js/depth_gt.js:46:        depth_gt_cm: null,
+dataset_manager/static/js/depth_gt.js:141:        item.depth_gt_m = null;
+dataset_manager/static/js/depth_gt.js:142:        item.depth_gt_cm = null;
+dataset_manager/static/js/depth_gt.js:144:        item.depth_gt_m = num;
+dataset_manager/static/js/depth_gt.js:145:        item.depth_gt_cm = parseFloat((num * 100).toFixed(2));
+dataset_manager/static/js/depth_gt.js:146:        const cmInput = document.getElementById(`depth_gt_cm_${idx}`);
+dataset_manager/static/js/depth_gt.js:148:            cmInput.value = item.depth_gt_cm;
+dataset_manager/static/js/depth_gt.js:151:        item.depth_gt_cm = num;
+dataset_manager/static/js/depth_gt.js:152:        item.depth_gt_m = parseFloat((num / 100).toFixed(4));
+dataset_manager/static/js/depth_gt.js:153:        const mInput = document.getElementById(`depth_gt_m_${idx}`);
+dataset_manager/static/js/depth_gt.js:155:            mInput.value = item.depth_gt_m;
+dataset_manager/static/js/depth_gt.js:225:        empty.innerText = t('depth_gt_empty');
+dataset_manager/static/js/depth_gt.js:275:                        ${isPicking ? t('depth_gt_btn_drawing_box') : t('depth_gt_btn_draw_box')}
+dataset_manager/static/js/depth_gt.js:316:                        ${isPicking ? t('depth_gt_btn_picking_pt') : t('depth_gt_btn_pick_pt')}
+dataset_manager/static/js/depth_gt.js:349:                        <option value="box" ${shape === 'box' ? 'selected' : ''}>${t('depth_gt_shape_box')}</option>
+dataset_manager/static/js/depth_gt.js:350:                        <option value="point" ${shape === 'point' ? 'selected' : ''}>${t('depth_gt_shape_point')}</option>
+dataset_manager/static/js/depth_gt.js:361:                    <label class="text-[10px] text-gray-400 block">${t('depth_gt_z_m')}</label>
+dataset_manager/static/js/depth_gt.js:362:                    <input type="number" step="0.001" id="depth_gt_m_${idx}" value="${item.depth_gt_m ?? ''}"
+dataset_manager/static/js/depth_gt.js:369:                    <label class="text-[10px] text-gray-400 block">${t('depth_gt_z_cm')}</label>
+dataset_manager/static/js/depth_gt.js:370:                    <input type="number" step="0.1" id="depth_gt_cm_${idx}" value="${item.depth_gt_cm ?? ''}"
+dataset_manager/static/js/depth_gt.js:383:                    <span>${t('depth_gt_use_eval')}</span>
+dataset_manager/static/js/depth_gt.js:389:                    <span>${t('depth_gt_use_calib')}</span>
+dataset_manager/static/js/depth_gt.js:418:    if (state.activeMeasTab !== 'depth_gt' || !state.imageData) return false;
+dataset_manager/static/js/depth_gt.js:482:    if (state.activeMeasTab !== 'depth_gt' || !state.imageData) return false;
+dataset_manager/static/js/depth_gt.js:504:    if (state.activeMeasTab !== 'depth_gt' || !state.imageData) return false;
+dataset_manager/static/js/depth_gt.js:551:    if (item.depth_gt_m !== null && item.depth_gt_m !== undefined && !isNaN(parseFloat(item.depth_gt_m))) {
+dataset_manager/static/js/depth_gt.js:552:        zStr = ` Z=${parseFloat(item.depth_gt_m).toFixed(2)}m`;
+dataset_manager/static/js/depth_gt.js:553:    } else if (item.depth_gt_cm !== null && item.depth_gt_cm !== undefined && !isNaN(parseFloat(item.depth_gt_cm))) {
+dataset_manager/static/js/depth_gt.js:554:        zStr = ` Z=${(parseFloat(item.depth_gt_cm) / 100.0).toFixed(2)}m`;
+dataset_manager/static/js/depth_gt.js:564:    const list = Array.isArray(state.imageData.depth_gt) ? state.imageData.depth_gt : [];
+dataset_manager/static/js/depth_gt.js:633:    if (!targetLoupeCtx || !state.imageData || !Array.isArray(state.imageData.depth_gt)) return;
+dataset_manager/static/js/depth_gt.js:634:    state.imageData.depth_gt.forEach((item) => {
+dataset_manager/static/js/i18n.js:281:        tab_meas_depth_gt: "📍 깊이 GT",
+dataset_manager/static/js/i18n.js:284:        btn_save_depth_gt: "💾 깊이 GT 저장 (Enter / Ctrl+S)",
+dataset_manager/static/js/i18n.js:285:        depth_gt_list_title: "실측 깊이 목록 (Z-Depth GT)",
+dataset_manager/static/js/i18n.js:286:        btn_add_depth_gt: "+ 깊이 GT 추가",
+dataset_manager/static/js/i18n.js:287:        depth_gt_default_shape: "기본 입력 도형",
+dataset_manager/static/js/i18n.js:288:        depth_gt_shape_box: "사각형(Box)",
+dataset_manager/static/js/i18n.js:289:        depth_gt_shape_point: "점(Point)",
+dataset_manager/static/js/i18n.js:290:        depth_gt_guide_text: "* 광축 깊이(Z)만 입력합니다. 사각형은 이미지 위를 드래그하고, 점은 클릭으로 지정하세요. (평가/SW보정 용도 개별 선택 가능)",
+dataset_manager/static/js/i18n.js:291:        depth_gt_empty: "등록된 깊이 GT가 없습니다. [+ 깊이 GT 추가]를 눌러 영역(사각형) 또는 점을 지정하세요.",
+dataset_manager/static/js/i18n.js:292:        depth_gt_btn_draw_box: "▢ 영역 드래그",
+dataset_manager/static/js/i18n.js:293:        depth_gt_btn_drawing_box: "▢ 드래그 대기...",
+dataset_manager/static/js/i18n.js:294:        depth_gt_btn_pick_pt: "⊕ 점 찍기",
+dataset_manager/static/js/i18n.js:295:        depth_gt_btn_picking_pt: "⊕ 클릭 대기...",
+dataset_manager/static/js/i18n.js:296:        depth_gt_z_m: "실측 깊이 Z (m)",
+dataset_manager/static/js/i18n.js:297:        depth_gt_z_cm: "실측 깊이 Z (cm)",
+dataset_manager/static/js/i18n.js:298:        depth_gt_use_eval: "깊이 정확도 평가(Eval)",
+dataset_manager/static/js/i18n.js:299:        depth_gt_use_calib: "순수 SW 보정(Calib)",
+dataset_manager/static/js/i18n.js:1050:        tab_meas_depth_gt: "📍 Depth GT",
+dataset_manager/static/js/i18n.js:1053:        btn_save_depth_gt: "💾 Save Depth GT (Enter / Ctrl+S)",
+dataset_manager/static/js/i18n.js:1054:        depth_gt_list_title: "Depth Ground Truth List (Z-Depth)",
+dataset_manager/static/js/i18n.js:1055:        btn_add_depth_gt: "+ Add Depth GT",
+dataset_manager/static/js/i18n.js:1056:        depth_gt_default_shape: "Default Shape",
+dataset_manager/static/js/i18n.js:1057:        depth_gt_shape_box: "Box (Rect)",
+dataset_manager/static/js/i18n.js:1058:        depth_gt_shape_point: "Point",
+dataset_manager/static/js/i18n.js:1059:        depth_gt_guide_text: "* Enter optical-axis Z-depth only. Drag a box or click a point on the image. (Toggle Eval / SW Calib usage per item)",
+dataset_manager/static/js/i18n.js:1060:        depth_gt_empty: "No Depth GT entries yet. Click [+ Add Depth GT] to draw a box or pick a point.",
+dataset_manager/static/js/i18n.js:1061:        depth_gt_btn_draw_box: "▢ Draw Box",
+dataset_manager/static/js/i18n.js:1062:        depth_gt_btn_drawing_box: "▢ Drag on image...",
+dataset_manager/static/js/i18n.js:1063:        depth_gt_btn_pick_pt: "⊕ Pick Pt",
+dataset_manager/static/js/i18n.js:1064:        depth_gt_btn_picking_pt: "⊕ Click image...",
+dataset_manager/static/js/i18n.js:1065:        depth_gt_z_m: "GT Depth Z (m)",
+dataset_manager/static/js/i18n.js:1066:        depth_gt_z_cm: "GT Depth Z (cm)",
+dataset_manager/static/js/i18n.js:1067:        depth_gt_use_eval: "Use for Eval",
+dataset_manager/static/js/i18n.js:1068:        depth_gt_use_calib: "Use for SW Calib",
+dataset_manager/static/js/canvas.js:104:        } else if (state.activeMeasTab === 'depth_gt' && typeof renderDepthGtLoupeOverlay === 'function') {
+dataset_manager/static/js/canvas.js:113:    const crossColor = (state.activeMeasTab === 'depth_gt' && state.activeDepthPickIdx !== null)
+dataset_manager/static/js/canvas.js:139:        if (state.activeMeasTab === 'depth_gt' && state.activeDepthPickIdx !== null) {
+dataset_manager/static/js/canvas.js:247:            if (state.activeMeasTab === 'depth_gt' && typeof handleDepthGtMouseDown === 'function') {
+dataset_manager/static/js/canvas.js:343:            } else if (state.activeMeasTab === 'depth_gt' && typeof handleDepthGtClick === 'function') {
+dataset_manager/static/js/canvas.js:379:    // - 'depth_gt' 탭: 깊이 GT(depth_gt)만 표시
+dataset_manager/static/js/canvas.js:414:        } else if (state.activeMeasTab === 'depth_gt' && typeof renderDepthGtCanvasOverlay === 'function') {
+dataset_manager/static/js/main.js:155:                if (state.activeMeasTab === 'depth_gt' && typeof nudgeSelectedDepthGt === 'function' && nudgeSelectedDepthGt(dx, dy)) {
+dataset_manager/static/js/main.js:238:                    renderDepthGtTable(state.imageData.depth_gt || []);
+dataset_manager/static/index.html:616:                        <button type="button" data-tab-group="meas" data-tab-target="depth_gt" onclick="switchPanelTab('meas', 'depth_gt')"
+dataset_manager/static/index.html:617:                                class="flex-1 py-1.5 px-1.5 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition truncate" data-i18n="tab_meas_depth_gt">
+dataset_manager/static/index.html:655:                    <div data-tab-pane="meas" data-tab-name="depth_gt" class="space-y-3 hidden">
+dataset_manager/static/index.html:656:                        <button onclick="saveImageMeta()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs py-2 rounded font-semibold transition shadow" data-i18n="btn_save_depth_gt">
+dataset_manager/static/index.html:660:                            <span class="text-xs font-bold text-gray-300" data-i18n="depth_gt_list_title">실측 깊이 목록 (Z-Depth GT)</span>
+dataset_manager/static/index.html:665:                                <button onclick="addDepthGtRow()" class="bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] px-2 py-1 rounded transition font-semibold" data-i18n="btn_add_depth_gt">
+dataset_manager/static/index.html:671:                            <span class="text-[11px] text-gray-400 shrink-0" data-i18n="depth_gt_default_shape">기본 입력 도형</span>
+dataset_manager/static/index.html:674:                                        class="flex-1 py-1 px-2 text-[11px] font-bold rounded bg-emerald-600 text-white shadow transition" data-i18n="depth_gt_shape_box">
+dataset_manager/static/index.html:678:                                        class="flex-1 py-1 px-2 text-[11px] font-medium rounded text-gray-400 hover:text-gray-200 hover:bg-gray-800 transition" data-i18n="depth_gt_shape_point">
+dataset_manager/static/index.html:683:                        <div class="text-[11px] text-gray-400 leading-relaxed" data-i18n="depth_gt_guide_text">
+dataset_manager/static/index.html:2700:    <script src="/static/js/depth_gt.js?v=1.0"></script>

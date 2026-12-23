@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 26
+    print(f"    {r[\"image_name\"][:10]} {r[\"measurement_id\"]:8s} | p1_z={float(r[\"p1_z_m\"]):.3f} p2_z={float(r[\"p2_z_m\"]):.3f} | gt={float(r[\"ground_truth_m\"]):.3f}m est={float(r[\"estimated_m\"]):.3f}m | err={float(r[\"error_rate_pct\"]):.2f}% | s={r[\"calib_scale_s\"]}")
+                    ^
+SyntaxError: unexpected character after line continuation character

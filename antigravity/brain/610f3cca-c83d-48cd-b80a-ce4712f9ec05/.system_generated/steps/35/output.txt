@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+Top 15 by total_fps across 8 dists:
+  tot_fps=5.13, inf_fps=5.91 | UniDepthV2_unidepth-v2-vitb14_K_pts [raw__none__median]
+  tot_fps=4.97, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_K [raw__none__median]
+  tot_fps=4.97, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_pts [raw__none__median]
+  tot_fps=4.88, inf_fps=5.59 | UniDepthV2_unidepth-v2-vits14_K [raw__none__median]
+  tot_fps=4.76, inf_fps=5.45 | UniDepthV2_unidepth-v2-vits14_K_pts [raw__none__median]
+  tot_fps=4.73, inf_fps=5.36 | UniDepthV2_unidepth-v2-vitb14 [raw__none__median]
+  tot_fps=4.67, inf_fps=5.34 | UniDepthV2_unidepth-v2-vits14_pts [raw__none__median]
+  tot_fps=4.29, inf_fps=5.91 | UniDepthV2_unidepth-v2-vitb14_K_pts [sw_anchor__scale__median]
+  tot_fps=4.19, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_pts [sw_anchor__scale__median]
+  tot_fps=4.15, inf_fps=5.91 | UniDepthV2_unidepth-v2-vitb14_K_pts [vl53l1x_1d__scale__median]
+  tot_fps=4.14, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_K [sw_anchor__scale__median]
+  tot_fps=4.08, inf_fps=5.59 | UniDepthV2_unidepth-v2-vits14_K [sw_anchor__scale__median]
+  tot_fps=4.05, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_pts [vl53l1x_1d__scale__median]
+  tot_fps=4.01, inf_fps=5.70 | UniDepthV2_unidepth-v2-vitb14_K [vl53l1x_1d__scale__median]
+  tot_fps=4.01, inf_fps=5.45 | UniDepthV2_unidepth-v2-vits14_K_pts [sw_anchor__scale__median]
+Count tot_fps >= 5.0: 1
+Count tot_fps >= 3.0: 61
+Count inf_fps >= 5.0: 49

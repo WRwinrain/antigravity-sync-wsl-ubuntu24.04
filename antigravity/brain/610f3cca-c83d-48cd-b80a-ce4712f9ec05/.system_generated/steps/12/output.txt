@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+합계 40
+drwxr-xr-x 10 winrain winrain 4096 12월 23 13:52 .
+drwxr-xr-x 17 winrain winrain 4096 12월 22 18:02 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:35 T2_D0.3_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:36 T2_D0.5_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:36 T2_D0.7_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:36 T2_D1.0_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:37 T2_D1.5_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:37 T2_D2.0_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:38 T2_D2.5_CA_S2
+drwxr-xr-x 51 winrain winrain 4096 12월 23 15:38 T2_D3.0_CA_S2
+test_result/T2_D2.0_CA_S2/Metric3D_V2_metric3d_vit_small/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/Metric3D_V2_metric3d_vit_small/depth_eval_T2_D2.0_CA_S2_Metric3D_V2_metric3d_vit_small.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV3_da3-small_rel_K/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/depth_eval_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_pts.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/depth_eval_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_pts.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV2_dav2-large_rel/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/ZoeDepth_ZoeD_K/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/ZoeDepth_ZoeD_K/depth_eval_T2_D2.0_CA_S2_ZoeDepth_ZoeD_K.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/depth_eval_T2_D2.0_CA_S2_DepthAnythingV2_dav2-metric-indoor-large.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV2_dav2-metric-indoor-large/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/Metric3D_V2_metric3d_convnext_large/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/Metric3D_V2_metric3d_convnext_large/depth_eval_T2_D2.0_CA_S2_Metric3D_V2_metric3d_convnext_large.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/depth_eval_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV3_da3metric-large/depth_eval_T2_D2.0_CA_S2_DepthAnythingV3_da3metric-large.csv
+test_result/T2_D2.0_CA_S2/DepthAnythingV3_da3metric-large/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/Metric3D_V2_metric3d_vit_large_rel/comparison_summary.csv
+test_result/T2_D2.0_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/depth_eval_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vitl14_K_pts.csv

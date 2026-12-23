@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Total (model, cond) pairs in D2.0: 309, total_fps>=5: 3 pairs (3 unique models)
+Sample >=5fps: [(5.02, 5.786367318597385, 'UniDepthV2_unidepth-v2-vitb14_pts', 'raw__none__median', 19.0351), (5.0, 5.712653527563553, 'UniDepthV2_unidepth-v2-vitb14_K', 'raw__none__median', 41.5558), (5.01, 5.775005775005775, 'UniDepthV2_unidepth-v2-vitb14_K_pts', 'raw__none__median', 42.7259)]
+Max total_fps: 5.02 UniDepthV2_unidepth-v2-vitb14_pts raw__none__median
+/usr/bin/python3
+venvs/base/bin/python
+venvs/marigold/bin/python

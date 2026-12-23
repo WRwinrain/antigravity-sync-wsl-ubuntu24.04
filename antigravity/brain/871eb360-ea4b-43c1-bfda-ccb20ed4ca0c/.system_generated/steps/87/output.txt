@@ -1,0 +1,87 @@
+Command exited with code 0.
+
+Command output:
+
+=== DepthAnythingV2_dav2-large_rel | vl53l1x_1d__inv_affine__median (per image) ===
+  001. Image | s=  0.006381 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 263.15% max= 571.33%
+  002. Image | s=  0.006697 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 176.91% max= 287.99%
+  003. Image | s=  0.006468 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 133.74% max= 353.52%
+  004. Image | s=  0.007081 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 209.27% max= 421.73%
+  005. Image | s=  0.007519 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 230.41% max= 488.09%
+  006. Image | s=  0.006492 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 351.40% max=1837.24%
+  007. Image | s=  0.005753 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 253.29% max= 681.23%
+  008. Image | s=  0.005594 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 251.83% max= 567.33%
+  009. Image | s=  0.005638 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 128.73% max= 353.91%
+  010. Image | s=  0.005851 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 238.95% max= 415.86%
+  011. Image | s=  0.006272 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 232.63% max= 486.26%
+  012. Image | s=  0.005744 t=       0.0 inl= 1 rmse=     0.0 | mean_err= 319.92% max=1371.94%
+
+=== DepthAnythingV2_dav2-large_rel | vl53l5cx_8x8__inv_affine__median (per image) ===
+  001. Image | s=     7e-06 t=  0.331139 inl=23 rmse=0.038972 | mean_err=  29.98% max=  87.31%
+  002. Image | s=   4.2e-05 t=  0.328126 inl=22 rmse=0.036487 | mean_err=  30.56% max=  82.79%
+  003. Image | s=  0.006392 t=       0.0 inl=24 rmse=0.116864 | mean_err= 135.95% max= 358.96%
+  004. Image | s=   5.5e-05 t=  0.327834 inl=26 rmse=0.038541 | mean_err=  28.02% max=  79.22%
+  005. Image | s=   9.4e-05 t=  0.327015 inl=21 rmse=0.039804 | mean_err=  27.22% max=  71.44%
+  006. Image | s=   0.00075 t=  0.293159 inl=21 rmse=0.039446 | mean_err=  71.92% max= 457.21%
+  007. Image | s=   2.1e-05 t=  0.329329 inl=25 rmse=0.034711 | mean_err=  22.07% max=  85.30%
+  008. Image | s=   5.9e-05 t=  0.327671 inl=25 rmse=0.031364 | mean_err=  20.07% max=  73.33%
+  009. Image | s=   4.6e-05 t=  0.328471 inl=24 rmse=0.049422 | mean_err=  29.57% max=  77.35%
+  010. Image | s=  0.005651 t=       0.0 inl=27 rmse=0.780627 | mean_err= 249.53% max= 434.12%
+  011. Image | s=  0.006523 t=       0.0 inl=25 rmse=0.961864 | mean_err= 221.34% max= 463.64%
+  012. Image | s=  0.005819 t=       0.0 inl=23 rmse=0.664264 | mean_err= 315.37% max=1352.99%
+
+=== Marigold_marigold-depth-v1-1_rel | vl53l5cx_8x8__affine__median (per image) ===
+  001. Image | s=  0.007418 t=  3.009734 inl=23 rmse=0.039058 | mean_err=  30.10% max=  87.35%
+  002. Image | s=  0.112522 t=  2.926194 inl=22 rmse=0.036316 | mean_err=  30.27% max=  81.61%
+  003. Image | s=  3.313839 t=       0.0 inl=24 rmse=0.109936 | mean_err= 129.60% max= 378.10%
+  004. Image | s=  0.109957 t=  2.930498 inl=26 rmse=0.037849 | mean_err=  28.31% max=  81.47%
+  005. Image | s=  0.148192 t=  2.882512 inl=21 rmse=0.039739 | mean_err=  29.13% max=  77.61%
+  006. Image | s=  0.516021 t=  2.535814 inl=21 rmse=0.038497 | mean_err=  25.59% max= 147.24%
+  007. Image | s=  0.037615 t=  2.991105 inl=25 rmse=0.035257 | mean_err=  22.32% max=  86.12%
+  008. Image | s=  0.107217 t=  2.923191 inl=25 rmse=0.033439 | mean_err=  20.83% max=  76.84%
+  009. Image | s=  0.004795 t=  3.014136 inl=24 rmse= 0.05016 | mean_err=  33.07% max=  86.78%
+  010. Image | s=  3.662369 t=       0.0 inl=27 rmse=0.545894 | mean_err= 140.93% max= 574.75%
+  011. Image | s=  3.445133 t=       0.0 inl=25 rmse= 0.51393 | mean_err= 215.21% max= 557.09%
+  012. Image | s=  3.303076 t=       0.0 inl=23 rmse=0.488292 | mean_err= 286.45% max=1501.58%
+
+=== UniDepthV2_unidepth-v2-vitb14 | sw_anchor__scale__median (per image) ===
+  001. Image | s=  1.048852 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  43.59% max=  90.72%
+  002. Image | s=  0.984863 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  27.99% max=  70.26%
+  003. Image | s=  1.010857 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  28.79% max=  70.34%
+  004. Image | s=  1.008849 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  21.72% max=  70.37%
+  005. Image | s=  0.965701 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  21.37% max=  70.54%
+  006. Image | s=  1.004995 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  22.11% max= 107.88%
+  007. Image | s=  0.896982 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  28.96% max=  58.72%
+  008. Image | s=  0.900488 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  17.61% max=  32.21%
+  009. Image | s=  0.967026 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  10.84% max=  27.22%
+  010. Image | s=  0.892149 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   8.70% max=  26.92%
+  011. Image | s=  0.939486 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  12.33% max=  19.93%
+  012. Image | s=  1.043309 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  17.17% max= 105.44%
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | sw_anchor__scale__median (per image) ===
+  001. Image | s=  0.415997 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  28.62% max=  38.39%
+  002. Image | s=  0.420734 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  29.19% max=  32.07%
+  003. Image | s=  0.383724 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  29.99% max=  48.55%
+  004. Image | s=  0.415136 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  27.25% max=  44.07%
+  005. Image | s=  0.379392 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  23.79% max=  80.65%
+  006. Image | s=  0.372495 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  26.09% max=  43.91%
+  007. Image | s=    0.5148 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  31.24% max=  42.57%
+  008. Image | s=  0.482133 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  24.77% max=  33.04%
+  009. Image | s=  0.461999 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  22.26% max=  28.33%
+  010. Image | s=  0.479577 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  20.08% max=  26.58%
+  011. Image | s=   0.42255 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  25.89% max=  37.75%
+  012. Image | s=  0.410455 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  23.93% max=  46.25%
+
+=== PatchRefinerV2_patchrefinerv2_cityscapes | vl53l1x_1d__scale__median (per image) ===
+  001. Image | s=  0.348828 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  13.23% max=  31.85%
+  002. Image | s=  0.357749 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  14.84% max=  41.34%
+  003. Image | s=  0.337188 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  20.29% max=  41.44%
+  004. Image | s=  0.360466 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  14.88% max=  37.29%
+  005. Image | s=  0.335115 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  13.24% max=  59.57%
+  006. Image | s=  0.313561 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   8.27% max=  21.92%
+  007. Image | s=  0.415784 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  13.69% max=  38.26%
+  008. Image | s=  0.396274 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   9.67% max=  20.35%
+  009. Image | s=  0.383445 t=       0.0 inl= 1 rmse=     0.0 | mean_err=  12.81% max=  27.83%
+  010. Image | s=  0.399647 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   6.46% max=  15.98%
+  011. Image | s=  0.359756 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   7.44% max=  17.28%
+  012. Image | s=  0.346961 t=       0.0 inl= 1 rmse=     0.0 | mean_err=   4.98% max=  23.63%

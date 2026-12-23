@@ -1,0 +1,96 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:130:def extract_depth_gt_from_meta(
+MDV/io.py:141:            - "calib": 순수 SW 보정용 (`use_for_calib == True`)
+MDV/io.py:153:        use_calib = bool(item.get("use_for_calib", True))
+MDV/io.py:180:            "use_for_calib": use_calib,
+MDV/io.py:187:def extract_sw_anchor_bundle_from_meta(
+MDV/io.py:189:    point_kernel_size: int = 15,
+MDV/io.py:191:    """이미지 메타데이터의 `depth_gt(use_for_calib=True)`를 가상 SW 보정 센서 번들로 변환합니다."""
+MDV/io.py:192:    calib_entries = extract_depth_gt_from_meta(img_meta, role="calib")
+MDV/io.py:197:        "sensor_id": "sw_anchor",
+MDV/io.py:198:        "sensor_type": "sw_anchor",
+MDV/io.py:199:        "intrinsics": {"mode": "image_space_sw_anchor"},
+MDV/io.py:202:            "sensor_type": "sw_anchor",
+MDV/io.py:203:            "point_kernel_size": max(1, int(point_kernel_size) | 1),
+MDV/io.py:213:    include_sw_anchor: bool = False,
+MDV/io.py:214:    sw_point_kernel_size: int = 15,
+MDV/io.py:220:    그리고 선택적으로 순수 SW 기준점(`depth_gt`, `include_sw_anchor=True`)을 모두 호환합니다.
+MDV/io.py:265:    # 3) 순수 SW 보정 기준점(depth_gt, use_for_calib=True) 추가 (선택)
+MDV/io.py:266:    if include_sw_anchor:
+MDV/io.py:267:        sw_bundle = extract_sw_anchor_bundle_from_meta(
+MDV/io.py:268:            img_meta, point_kernel_size=sw_point_kernel_size
+MDV/__init__.py:71:        extract_depth_gt_from_meta,
+MDV/__init__.py:75:        extract_sw_anchor_bundle_from_meta,
+MDV/__init__.py:153:    "extract_depth_gt_from_meta": (".io", "extract_depth_gt_from_meta"),
+MDV/__init__.py:154:    "extract_sw_anchor_bundle_from_meta": (".io", "extract_sw_anchor_bundle_from_meta"),
+MDV/depth_eval.py:14:    extract_depth_gt_from_meta,
+MDV/depth_eval.py:167:    depth_entries = extract_depth_gt_from_meta(img_meta, role="eval")
+MDV/sensors/sw_anchor.py:12:class SWAnchorHandler(BaseSensorHandler):
+MDV/sensors/sw_anchor.py:13:    """이미지 내 수동 지정 깊이 GT(`depth_gt`, use_for_calib=True)를 보정 관측치로 변환하는 순수 SW 센서 핸들러.
+MDV/sensors/sw_anchor.py:20:    sensor_type: str = "sw_anchor"
+MDV/sensors/sw_anchor.py:26:        return {"mode": "image_space_sw_anchor"}
+MDV/sensors/sw_anchor.py:31:        return dict(intrinsics or {"mode": "image_space_sw_anchor"})
+MDV/sensors/sw_anchor.py:61:        point_kernel = max(1, int(measurement.get("point_kernel_size", 15)) | 1)
+MDV/sensors/__init__.py:16:from .sw_anchor import SWAnchorHandler
+MDV/sensors/__init__.py:25:    "SWAnchorHandler",
+MDV/sensors/registry.py:8:from .sw_anchor import SWAnchorHandler
+MDV/sensors/registry.py:19:    "sw_anchor": SWAnchorHandler(),
+MDV/analysis.py:822:    """보정 소스 필터 옵션을 표준 문자열('all', 'tof', 'sw_anchor')로 정규화합니다."""
+MDV/analysis.py:826:    if val in ("sw", "sw_anchor", "sw-anchor", "anchor"):
+MDV/analysis.py:827:        return "sw_anchor"
+MDV/analysis.py:847:    """선택된 보정 소스('all', 'tof', 'sw_anchor')에 해당하는 센서 번들만 필터링합니다."""
+MDV/analysis.py:850:        return [b for b in sensor_bundles if b.get("sensor_type") != "sw_anchor"]
+MDV/analysis.py:851:    if mode == "sw_anchor":
+MDV/analysis.py:852:        return [b for b in sensor_bundles if b.get("sensor_type") == "sw_anchor"]
+MDV/analysis.py:865:    if sensor_type == "sw_anchor":
+MDV/analysis.py:1045:    include_sw = cfg_calib_sources in ("all", "sw_anchor")
+MDV/analysis.py:1049:        include_sw_anchor=include_sw,
+MDV/analysis.py:1050:        sw_point_kernel_size=eff_kernel,
+MDV/analysis.py:1073:        if s_type != "sw_anchor" and sensor_proj_k is None:
+MDV/analysis.py:1121:            "sw_anchor_overlay.png" if s_type == "sw_anchor" else "tof_overlay.png"
+MDV/analysis.py:1331:        is_sw = str(getattr(calib_res, "sensor_id", "")) == "sw_anchor"
+scripts/6.run_patchrefinerv2.py:30:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만)
+scripts/2.run_metric3d.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만)
+scripts/3.run_zoedepth.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만)
+scripts/4.run_depth_anything.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만 — 절대 깊이 모델만 적용)
+scripts/5.run_nddepth.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만)
+scripts/7.run_metadepth.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만 — 절대 깊이 모델만 적용)
+scripts/1.run_unidepth.py:29:# CALIB_SOURCES: "all" (ToF + SW) | "tof" (물리 ToF만) | "sw_anchor" (순수 SW 깊이 GT만)
+dataset_manager/README.md:70:   - **깊이 GT (`📍 깊이 GT`)**: 이미지별 개별 광축 깊이($Z$) 등록 전용 — 사각형(`box`, 기본 드래그) 및 점(`point`, 클릭) 도형 지원, `m` ↔ `cm` 실시간 양방향 단위 동기화, 항목별 **깊이 정확도 평가(`use_for_eval`)** 및 **순수 SW 보정(`use_for_calib`)** 사용 여부 선택(기본 ON), `Ctrl+Z` 실행취소 및 방향키 미세 이동 지원.
+dataset_manager/static/js/depth_gt.js:48:        use_for_calib: true,
+dataset_manager/static/js/depth_gt.js:236:        const useCalib = (item.use_for_calib !== undefined) ? !!item.use_for_calib : true;
+dataset_manager/static/js/depth_gt.js:387:                           onchange="toggleDepthGtFlag(${idx}, 'use_for_calib', this.checked)"
+dataset_manager/static/js/depth_gt.js:557:    const useCalib = (item.use_for_calib !== undefined) ? !!item.use_for_calib : true;
+README.md:10:  - 공용 거리 센서·SW 기준점 보정 코어(`MDV/sensors/`: `VL53L1X` 1D ToF, `VL53L5CX` 8×8 Zone ToF, 순수 SW 기준점 `sw_anchor` — 절대/캐노니컬 깊이 전용) 및 깊이 보정 전략(`MDV/calibrators/`: `scale`, `affine`, `ransac_local_scale/affine`, `inv_affine`, `ransac_local_inv_affine`, `--calib-sources {all,tof,sw_anchor}`)
+README.md:61:│   │   └── tof_1d.py / tof_zone.py / sw_anchor.py
+README.md:158:감지된 가상환경에 맞춰 여러 알고리즘을 순차 실행합니다. 시작 시 **깊이 추정 모드**와 **보정 사용 여부·소스(`all`/`tof`/`sw_anchor`)·전략**을 먼저 선택하면, 이후 단계에서는 **해당 조건에서 실행 가능한 알고리즘과 모델만 자동으로 필터링**되어 표시됩니다.
+README.md:172:python execute_all.py --depth-mode all --calibrators auto --calib-sources sw_anchor
+README.md:194:벤치마크 실행 결과는 `test_result/<시나리오명>/<모델_설정>/` 경로에 저장됩니다. 미보정(Raw)·SW 보정(`sw_anchor`)·물리 센서 보정(1D/8×8 ToF)을 함께 실행하는 **다중 조건 모드**에서는 같은 모델 폴더 아래 `conditions/<조건ID>/`로 조건별 격리 저장되고, 원시 산출물은 `_shared_raw/`에 1회만 공유 저장됩니다.
+README.md:202:└── conditions/<보정소스>__<보정기>__<추출모드>/   # 조건별 분리 결과 (raw__none__*, sw_anchor__scale__*, vl53l1x_1d__*, vl53l5cx_8x8__*)
+README.md:205:    └── <이미지명>/                               # dist_result.png, tof_overlay.png / sw_anchor_overlay.png, calib_fit.png
+module_guide_algorithm.md:89:   * `extract_all_sensors_from_meta(img_meta, scenario_meta, include_sw_anchor=...)`가 `excluded_sensor_slots`를 제외한 다중 ToF 센서 및 순수 SW 기준점(`sw_anchor`) 번들을 반환합니다.
+module_guide_algorithm.md:90:   * `extract_depth_gt_from_meta(img_meta, role="all"|"eval"|"calib")`가 이미지별 광축 깊이 GT(`shape`: `"box"` 또는 `"point"`, `depth_gt_m`, `use_for_eval`, `use_for_calib`)를 추출하여 `MDV/depth_eval.py` 및 `SWAnchorHandler`에 전달합니다.
+module_guide_algorithm.md:376:   * 데이터셋 이미지에 물리 ToF 센서 또는 수동 `depth_gt`(`sw_anchor`)가 존재하고 `calibrators` 옵션이 지정된 경우, 원시 추론을 1회만 수행한 뒤 `_shared_raw/`에 원시 산출물을 공유 저장하고 `conditions/<보정소스>__<보정기>__<추출모드>/`로 조건별 비교 평가를 수행합니다.
+module_guide_algorithm.md:443:   - Supports `depth_extract_mode` (`median` / `foreground`), sensor & `sw_anchor` calibration strategies (`calibrators`, `calib_sources`), shooting-angle breakdowns, per-stage end-to-end timing (`load_time_ms`, `calib_time_ms`, `dist_calc_time_ms`, `total_time_s/ms`, `total_fps`), and selective per-image outputs (`_shared_raw/` + `conditions/` in multi-condition mode).
+module_guide_sensor.md:80:│  - tof_1d, tof_zone, sw_anchor(수동 GT) │
+module_guide_sensor.md:107:- **새 센서(예: LiDAR, Radar, 16×16 ToF)** 또는 **가상 SW 기준점(`sw_anchor`)**을 추가해도 `SensorObservation`만 반환하면 기존 7종 보정 전략과 `dataset_manager` UI가 즉시 동작합니다.
+module_guide_sensor.md:120:│   └── sw_anchor.py            # 순수 SW 깊이 기준점 핸들러 (수동 depth_gt 기반, metric/canonical_depth 전용)
+module_guide_sensor.md:355:  - 다중 조건 실행 시 미보정(`raw__none__*`), SW 보정(`sw_anchor__scale__*`), 물리 센서 보정(`vl53l1x_1d__*`, `vl53l5cx_8x8__*`)은 동일 모델 폴더 아래 `conditions/<보정소스>__<보정기>__<추출모드>/`로 분리 저장되며, 원시 산출물(`depth_raw.png`, `intrinsics_estimated.txt`, `.npy`)은 `_shared_raw/<이미지명>/`에 1회만 공유 저장됩니다.
+module_guide_sensor.md:480:   - Also provides `SWAnchorHandler` (`MDV/sensors/sw_anchor.py`, `sensor_type="sw_anchor"`) to turn manual image-space `depth_gt` (`use_for_calib=True`, `box`/`point`) into calibration observations strictly for `metric` and `canonical_depth` outputs (selectable via `--calib-sources {all,tof,sw_anchor}`).
+version.md:37:- **순수 SW 깊이 기준점 보정 핸들러 추가 (`MDV/sensors/sw_anchor.py`, `SWAnchorHandler`)**
+version.md:38:  - 이미지별 수동 `depth_gt` (`use_for_calib=True`, 광축 깊이 $Z$)를 가상 센서 관측치(`sensor_id="sw_anchor"`)로 변환해 **절대 깊이(`metric`)** 및 **캐노니컬 깊이(`canonical_depth`, Metric3D 상대깊이)**에만 보정 적용 (`relative_depth`, `relative_inverse_depth` 자동 스킵)
+version.md:39:  - `MDV/io.py`에 `extract_depth_gt_from_meta()`, `extract_sw_anchor_bundle_from_meta()` 추가 및 `extract_all_sensors_from_meta(..., include_sw_anchor=True)` 통합
+version.md:40:  - 보정 시각화 활성화 시 `sw_anchor_overlay.png` 및 `calib_fit.png` 저장 지원
+version.md:45:  - `[1단계] 깊이 모드` → `[2단계] 보정 적용 방식(미적용/보정만/둘다)·소스(all/tof/sw_anchor)·보정기 전략(`auto`/`auto_calibrated`)·추출 방식` → `[3단계] 실행 가능 알고리즘 자동 필터링` → `[4단계] 세부 모델` → `[5단계] 시나리오` → `[6단계] 평가 범위(both/dist/depth)` → `[7단계] 이미지별 추가 저장 항목`으로 단계 분리 및 모듈화
+version.md:46:  - `filter_tasks_by_options()`로 선택한 깊이 모드·보정 소스에서 실행 가능한 알고리즘/모델만 표시 (예: `relative` + `sw_anchor` 시 `Metric3D V2`만 노출)
+version.md:47:  - CLI `--calib-sources {all,tof,sw_anchor}`, `--eval-scope {both,dist,depth}` 옵션 추가 및 `scripts/1~8`에 `CALIB_SOURCES`, `EVAL_SCOPE` 상수 동기화
+execute_all.py:443:    if calib_sources == "sw_anchor":
+execute_all.py:466:    # 순수 SW 보정(sw_anchor) 단독 선택 시: 절대 깊이 및 캐노니컬 깊이(Metric3D)만 허용
+execute_all.py:467:    if calib_sources == "sw_anchor":
+execute_all.py:623:        if ans in ("3", "sw", "sw_anchor", "anchor"):
+execute_all.py:624:            chosen = "sw_anchor"
+execute_all.py:1123:    print("  [5] 보정 시각화              (tof/sw_anchor_overlay.png + calib_fit.png, 보정 실행 시)")
+execute_all.py:1449:        choices=("all", "tof", "sw_anchor"),
+execute_all.py:1451:        help="사용할 보정 소스 필터 (all: ToF+SW, tof: 물리 ToF만, sw_anchor: 순수 SW 깊이 GT만 — 절대/캐노니컬 깊이 전용)",
