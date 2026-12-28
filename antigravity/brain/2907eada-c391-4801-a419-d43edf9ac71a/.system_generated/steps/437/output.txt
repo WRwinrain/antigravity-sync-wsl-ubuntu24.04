@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+   782987   4368 -rw-rw-rw-   1 winrain  winrain   4470993 12월 28 13:12 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+   102213   3780 -rw-rw-rw-   1 winrain  winrain   3867437 12월 17 11:10 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+   316771   4168 -rw-rw-rw-   1 winrain  winrain   4268025 12월 21 13:17 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+   206299   4336 -rw-rw-rw-   1 winrain  winrain   4436164 12월 22 18:30 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+   597628   4312 -rw-rw-rw-   1 winrain  winrain   4412222 12월 22 18:31 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+   105494   3784 -rw-rw-rw-   1 winrain  winrain   3873991 12월 21 11:22 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+    57225   3788 -rw-rw-rw-   1 winrain  winrain   3878767 12월 17 11:10 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+    52308   3804 -rw-rw-rw-   1 winrain  winrain   3892001 12월 21 11:22 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+   316761   4188 -rw-rw-rw-   1 winrain  winrain   4284951 12월 21 13:13 /home/winrain/projects/mynetsim/paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+   783006   4344 -rw-rw-rw-   1 winrain  winrain   4444215 12월 28 13:12 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx

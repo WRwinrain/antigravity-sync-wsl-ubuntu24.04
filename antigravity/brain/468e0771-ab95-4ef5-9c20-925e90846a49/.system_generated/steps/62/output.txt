@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+MDV/sensors/base.py:110:    def render_overlay(
+MDV/sensors/tof_1d.py:48:    def render_overlay(
+MDV/sensors/sw_anchor.py:203:    def render_overlay(
+MDV/sensors/tof_zone.py:632:    def render_overlay(
+MDV/analysis.py:1160:                cached_ov_bgr = handler.render_overlay(
+dataset_manager/routers/sensor_calibration.py:1161:    overlay_bgr = handler.render_overlay(bgr, projection, measurement, metrics)

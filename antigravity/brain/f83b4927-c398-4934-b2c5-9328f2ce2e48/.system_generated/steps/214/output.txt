@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Saved: /home/winrain/projects/MonoDistVision/for_meeting/_ppt_assets/chart_slide9_calibrators.png
+Saved: /home/winrain/projects/MonoDistVision/for_meeting/_ppt_assets/chart_slide14_dz_vs_xy.png

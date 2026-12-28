@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+합계 288
+drwxr-xr-x 17 winrain winrain  4096 12월 22 18:02 .
+dr-xr-xr-x  3 winrain winrain    60 12월 24 14:04 ..
+drwxr-xr-x  8 winrain winrain  4096 12월 24 13:43 .git
+-rw-r--r--  1 winrain winrain   658 12월 23 16:59 .gitignore
+drwxr-xr-x  2 winrain winrain  4096 12월 24 12:43 .vscode
+drwxr-xr-x  7 winrain winrain  4096 12월 24 13:15 MDV
+-rw-r--r--  1 winrain winrain 16937 12월 24 13:24 README.md
+drwxrwxrwx  2 winrain winrain  4096 12월 23 19:19 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain  4096 12월  1 11:43 checkpoint
+drwxrwxrwx  4 winrain winrain  4096 12월 16 12:42 data_collector
+drwxr-xr-x  8 winrain winrain  4096 12월 21 11:34 dataset_manager
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 depth_algo
+-rw-r--r--  1 winrain winrain 93974 12월 24 12:43 execute_all.py
+-rw-r--r--  1 winrain winrain 33300 12월 22 18:06 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain 30578 12월 22 17:50 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain   877 11월 25 17:04 note.md
+drwxr-xr-x  2 winrain winrain  4096 12월 21 17:22 requires
+drwxrwxrwx  3 winrain winrain  4096 12월 21 17:17 scripts
+drwxr-xr-x  5 winrain winrain  4096 12월 23 18:20 scripts_report
+drwxr-xr-x 10 winrain winrain  4096 12월 22 17:53 test_dataset
+drwxr-xr-x 11 winrain winrain  4096 12월 24 13:39 test_result
+drwxr-xr-x  4 winrain winrain  4096 12월 21 17:19 venvs
+-rw-r--r--  1 winrain winrain 36014 12월 24 13:24 version.md
+합계 40
+drwxr-xr-x 10 winrain winrain 4096 12월 22 17:53 .
+drwxr-xr-x 17 winrain winrain 4096 12월 22 18:02 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  6 winrain winrain 4096 12월 22 17:50 T2_D0.3_CA_S2
+drwxr-xr-x  6 winrain winrain 4096 12월 22 17:50 T2_D0.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 22 17:50 T2_D0.7_CA_S2
+drwxr-xr-x 13 winrain winrain 4096 12월 22 17:50 T2_D1.0_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 22 17:50 T2_D1.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 22 17:50 T2_D2.0_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 22 17:50 T2_D2.5_CA_S2
+drwxr-xr-x 15 winrain winrain 4096 12월 21 16:10 T2_D3.0_CA_S2

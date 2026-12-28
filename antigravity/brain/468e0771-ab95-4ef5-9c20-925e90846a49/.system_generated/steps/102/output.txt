@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+Detected Korean font: /usr/share/fonts/truetype/nanum/NanumGothicBold.ttf
+1. visualize_dist_multi OK -> /home/winrain/.gemini/antigravity/brain/468e0771-ab95-4ef5-9c20-925e90846a49/scratch/korean_render_test/test_dist_result.png
+2. SWAnchorHandler.render_overlay OK -> /home/winrain/.gemini/antigravity/brain/468e0771-ab95-4ef5-9c20-925e90846a49/scratch/korean_render_test/test_sw_anchor.png
+3a. LiveOverlayService placeholder OK -> /home/winrain/.gemini/antigravity/brain/468e0771-ab95-4ef5-9c20-925e90846a49/scratch/korean_render_test/test_live_placeholder.jpg
+3b. LiveOverlayService 1D label OK -> /home/winrain/.gemini/antigravity/brain/468e0771-ab95-4ef5-9c20-925e90846a49/scratch/korean_render_test/test_live_sensor.png
+4. ASCII & fallback tests OK

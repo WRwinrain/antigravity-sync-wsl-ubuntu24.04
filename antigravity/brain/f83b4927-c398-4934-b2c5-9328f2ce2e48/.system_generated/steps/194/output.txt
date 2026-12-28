@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Layout 1: '제목' -> 0 placeholders
+Layout 2: '챕터 제목' -> 3 placeholders
+   ('10', 'dt', '날짜 개체 틀 3', {}, {})
+   ('11', 'ftr', '바닥글 개체 틀 4', {}, {})
+   ('12', 'sldNum', '슬라이드 번호 개체 틀 5', {}, {})
+Layout 3: '제목 및 내용' -> 5 placeholders
+   ('0', 'title', '제목 1', {}, {})
+   ('1', 'body', '내용 개체 틀 2', {}, {})
+   ('10', 'dt', '날짜 개체 틀 3', {}, {})
+   ('11', 'ftr', '바닥글 개체 틀 4', {}, {})
+   ('12', 'sldNum', '슬라이드 번호 개체 틀 5', {}, {})
+Layout 4: '제목만' -> 4 placeholders
+   ('0', 'title', '제목 1', {}, {})
+   ('10', 'dt', '날짜 개체 틀 2', {}, {})
+   ('11', 'ftr', '바닥글 개체 틀 3', {}, {})
+   ('12', 'sldNum', '슬라이드 번호 개체 틀 4', {}, {})
+Layout 5: '빈 화면' -> 3 placeholders
+   ('10', 'dt', '날짜 개체 틀 1', {}, {})
+   ('11', 'ftr', '바닥글 개체 틀 2', {}, {})
+   ('12', 'sldNum', '슬라이드 번호 개체 틀 3', {}, {})
+Layout 6: '감사합니다.' -> 0 placeholders
+Layout 7: 'Thank you' -> 0 placeholders

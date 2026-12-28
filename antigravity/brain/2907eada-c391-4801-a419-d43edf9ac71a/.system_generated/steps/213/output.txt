@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built English v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx (4,470,644 bytes)
+Total words: 16472
+Pattern [IPDV              ]: 0 matches
+Pattern [SOTA              ]: 0 matches
+Pattern [Max WCET          ]: 0 matches
+Pattern [WCET              ]: 3 matches
+   -> Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4 on a Linux workstat
+   -> Model fidelity, causality, real-time timing, and coordination trade-offs: Four practical engineering insights emerge fro
+   -> WCET
+Pattern [control drop      ]: 0 matches
+Pattern [zero-drop         ]: 0 matches
+Pattern [0.00% drop        ]: 0 matches
+Pattern [0.00% Type 1 drop ]: 0 matches
+Pattern [49/50 seed        ]: 4 matches
+   -> Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-time control, bursty high-bandw
+   -> Tables 9–10 and Figure 3 present cross-scenario evaluation across all five independently trained presets, reporting CNC-
+   -> *Δ = GCL-D3QN − baseline. Exact Wilcoxon minimum at n = 10 is pW = 0.00195 (10/10 wins). Vs. CNC-Only: 49/50 seed–scenar
+   -> This paper presented GCL-D3QN, a hierarchical cooperative co-design framework for heterogeneous wired IIoT sensor networ
+Pattern [47/50             ]: 5 matches
+   -> Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-time control, bursty high-bandw
+   -> Tables 9–10 and Figure 3 present cross-scenario evaluation across all five independently trained presets, reporting CNC-
+   -> *Δ = GCL-D3QN − baseline. Exact Wilcoxon minimum at n = 10 is pW = 0.00195 (10/10 wins). Vs. CNC-Only: 49/50 seed–scenar
+   -> Cross-benchmark mechanisms, role separation, and MEC-sharing insight: Explicitly decoupling upper-layer offloading optim
+Pattern [42/50             ]: 4 matches
+   -> Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-time control, bursty high-bandw
+   -> Tables 9–10 and Figure 3 present cross-scenario evaluation across all five independently trained presets, reporting CNC-
+   -> *Δ = GCL-D3QN − baseline. Exact Wilcoxon minimum at n = 10 is pW = 0.00195 (10/10 wins). Vs. CNC-Only: 49/50 seed–scenar
+   -> This paper presented GCL-D3QN, a hierarchical cooperative co-design framework for heterogeneous wired IIoT sensor networ
+Pattern [zero-redundancy   ]: 0 matches
+Pattern [generalization    ]: 0 matches
+Pattern [n = 5             ]: 0 matches
+Pattern [5-seed            ]: 0 matches
+Pattern [Five-seed         ]: 0 matches
+
+--- Table captions ---
+  Table 1. Comparison of representative prior literature and the proposed GCL-D3QN framework across cross-layer 
+  Table 2. Heterogeneous IIoT sensor traffic classes, assumed simulation workloads, Markovian vision burst speci
+  Table 3. (Part A) Sensor-node energy accounting boundary and IEEE 802.3az 5GBASE-T EEE scope; (Part B) structu
+  Table 4. (Part A) Complete 13-dimensional per-node observation vector specification (observation instant, unit
+  Table 5. Five heterogeneous IIoT evaluation scenario presets (10 independent seeds × 30 evaluation episodes ea
+  Table 6. Physical system parameters and complete DRL (13-dim 5-action GCL-D3QN and GCL-PPO baseline) training 
+  Table 7. Fairness and capability matrix across all eight online policies and the restricted single-cycle MINLP
+  Table 8. Default scenario (M = 15, 50 GHz) ten-seed multi-objective comparison across all eight online policie
+  Table 9. Cross-scenario ten-seed mean performance across four stressed IIoT presets and six active policies in
+  Table 10. Paired statistical tests for GCL-D3QN vs. top three baselines (independent seed-level n = 10, df = 9
+  Table 11. Complete uniform ten-seed unconfounded ablation (default & congested_edge), CNC-2Pass, and 4×-budget
+  Table 12. Small-scale restricted single-cycle exact MINLP oracle comparison (M = 10, 32 GHz; fixed Type 1 shie
+  Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default (Mean; nominal 
+  Table 14. Ten-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) verification on default and co
+  Table 15. Ten-seed model-fidelity, IEEE 802.3az 5GBASE-T LPI, deployable causal-DVFS, and compound safety veri
+  Table A1. Complete ten-seed ablation paired statistics (GCL-D3QN Proposed 13d/5a vs. each variant on default a

@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+T2_D0.3_CA_S2: imgs=6, depth_gt=3, bmp_size=14.34MB, targets=[]
+T2_D0.5_CA_S2: imgs=6, depth_gt=3, bmp_size=14.34MB, targets=[]
+T2_D0.7_CA_S2: imgs=15, depth_gt=12, bmp_size=14.34MB, targets=[]
+T2_D1.0_CA_S2: imgs=13, depth_gt=10, bmp_size=14.34MB, targets=[]
+T2_D1.5_CA_S2: imgs=15, depth_gt=12, bmp_size=14.34MB, targets=[]
+T2_D2.0_CA_S2: imgs=15, depth_gt=12, bmp_size=14.34MB, targets=[]
+T2_D2.5_CA_S2: imgs=15, depth_gt=12, bmp_size=14.34MB, targets=[]
+T2_D3.0_CA_S2: imgs=15, depth_gt=12, bmp_size=14.34MB, targets=[]
+    help="실행할 시나리오 번호 또는 폴더명 (예: '1,2,3' 또는 '1-5,10' 또는 'all'). 미지정 시 실행 화면에서 입력",
+    )
+    parser.add_argument(
+        "-i",
+        "--save-images",
+        default=None,
+        help=(
+            "이미지별 추가 저장 항목 (0/n: 저장 안 함, 1: depth_result.png, 2: dist_result.png, "
+            "3: intrinsics_estimated.txt, 4: depth_*.npy, 5: tof_overlay+calib_fit.png, "
+            "복수/범위 예: '1,2', '2,5', '1-5', 'all', 'depth,npy,calib'). 미지정 시 실행 화면에서 입력"
+        ),
+    )
+    parser.add_argument(
+        "--venvs-dir",
+        default=DEFAULT_VENVS_DIR,
+        help=f"프로젝트 내 uv/venv 가상환경 폴더 경로 (기본값: {DEFAULT_VENVS_DIR})",
+    )
+    parser.add_argument(
+        "--dataset-dir",
+        default=DEFAULT_DATASET_DIR,
+        help=f"시나리오 데이터셋 루트 폴더 (기본값: {DEFAULT_DATASET_DIR})",
+    )
+    parser.add_argument(
+        "--output-dir",
+
+============================================================
+oth: 절대 거리+순수 깊이 정확도, dist: 절대 거리만, depth: 순수 깊이 정확도만)",
+    )
+
+    # 내부 서브프로세스 워커 전용 인자
+    parser.add_argument("--worker-task-id", type=int, default=None, help=argparse.SUPPRESS)
+    parser.add_argument("--worker-models-json", type=str, default=None, help=argparse.SUPPRESS)
+    parser.add_argument("--worker-scenarios-json", type=str, default=None, help=argparse.SUPPRESS)
+    parser.add_argument("--worker-report-json", type=str, default=None, help=argparse.SUPPRESS)
+    parser.add_argument("--save-depth-vis", type=int, default=1, help=argparse.SUPPRESS)
+    parser.add_argu
+============================================================

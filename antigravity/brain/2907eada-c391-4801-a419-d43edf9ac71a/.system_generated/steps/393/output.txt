@@ -1,0 +1,8 @@
+Duration: 11m59s
+Command exited with code 0.
+
+Command output:
+[ZERO-SHOT M=15->heavy_vision | 287.4s] ZS -21.34/33.77% (T1M 0.00%) | Native -15.31/24.55% | CNC1 -21.61/38.77%
+[ZERO-SHOT M=15->large_scale  | 345.7s] ZS  -8.13/19.85% (T1M 0.00%) | Native  -7.68/18.65% | CNC1 -10.41/28.17%
+[PROP1:T1-DVFS-OFF congested_edge | 82.0s] R=-20.90 T1M=0.00% maxT1=1.9946 ms
+[ZS+PROP1] DONE in 715.2s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v7_validation/shards/v7_zs_prop1.json

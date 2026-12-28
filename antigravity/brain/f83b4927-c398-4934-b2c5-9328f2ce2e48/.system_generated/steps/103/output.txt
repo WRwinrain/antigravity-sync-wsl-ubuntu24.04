@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+AttributeError: 'tuple' object has no attribute 'keys'

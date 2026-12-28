@@ -1,0 +1,12 @@
+Duration: 32m53s
+Command exited with code 0.
+
+Command output:
+[M3:DVFS] start (Oracle vs Causal DVFS x 6 perturbation levels)
+  [M3:ideal_0pct         | 409.5s] Oracle R=-3.364 T1M=0.00% T2M=11.58% E=0.0871 | Causal R=-3.364 T1M=0.00% T2M=11.58% E=0.0871
+  [M3:noise_5pct         | 333.2s] Oracle R=-3.543 T1M=0.00% T2M=11.77% E=0.0873 | Causal R=-3.678 T1M=0.00% T2M=12.08% E=0.0875
+  [M3:noise_10pct        | 342.0s] Oracle R=-3.707 T1M=0.00% T2M=11.89% E=0.0877 | Causal R=-4.268 T1M=0.00% T2M=13.42% E=0.0879
+  [M3:noise_20pct_th85   | 298.5s] Oracle R=-4.319 T1M=0.48% T2M=12.53% E=0.0890 | Causal R=-5.896 T1M=0.48% T2M=16.41% E=0.0892
+  [M3:noise_20pct_th80   | 291.4s] Oracle R=-4.433 T1M=0.00% T2M=13.14% E=0.0886 | Causal R=-6.053 T1M=0.00% T2M=17.16% E=0.0888
+  [M3:drift_100us        | 293.8s] Oracle R=-4.240 T1M=0.00% T2M=12.60% E=0.0875 | Causal R=-4.248 T1M=0.00% T2M=12.59% E=0.0879
+[M3:DVFS] DONE in 1968.5s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/fid_m3_dvfs.json

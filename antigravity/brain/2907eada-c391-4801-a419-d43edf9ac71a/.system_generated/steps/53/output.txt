@@ -1,0 +1,56 @@
+Command exited with code 0.
+
+Command output:
+=== 1. WC-MEC 5-seed detailed data ===
+
+-- WC-MEC default (seeds=[42, 100, 2024, 7, 123]) --
+  GCL-PPO (SOTA PG)     : R= -5.358±1.229 | T2M=11.84±1.92% | T3Lat=2.98ms | EdgeQ=0.13ms
+  CNC-Only (No RL)      : R= -6.061±0.388 | T2M=19.23±0.82% | T3Lat=2.98ms | EdgeQ=0.28ms
+  CNC-2Pass (Iter. BR)  : R= -4.792±0.379 | T2M=15.03±0.80% | T3Lat=2.96ms | EdgeQ=0.23ms
+  GCL-D3QN (Proposed)   : R= -4.412±0.530 | T2M=12.36±0.99% | T3Lat=2.85ms | EdgeQ=0.16ms
+  GCL-D3QN vs CNC-Only (No RL)    : R diff=+1.649 [+1.018,+2.280] pt=0.0019 pW=0.0625 d=+3.24 w=5/5 | T2M diff=-6.87 pt=0.0002 w=5/5
+  GCL-D3QN vs CNC-2Pass (Iter. BR): R diff=+0.381 [-0.100,+0.861] pt=0.0927 pW=0.1250 d=+0.98 w=4/5 | T2M diff=-2.67 pt=0.0019 w=5/5
+  GCL-D3QN vs GCL-PPO (SOTA PG)   : R diff=+0.946 [-0.060,+1.953] pt=0.0594 pW=0.0625 d=+1.17 w=5/5 | T2M diff=+0.52 pt=0.5708 w=3/5
+
+-- WC-MEC congested_edge (seeds=[42, 100, 2024, 7, 123]) --
+  GCL-PPO (SOTA PG)     : R=-27.974±4.665 | T2M=52.12±7.29% | T3Lat=4.74ms | EdgeQ=2.37ms
+  CNC-Only (No RL)      : R=-25.219±0.631 | T2M=55.01±0.83% | T3Lat=3.81ms | EdgeQ=3.52ms
+  CNC-2Pass (Iter. BR)  : R=-23.400±0.636 | T2M=50.57±1.11% | T3Lat=3.70ms | EdgeQ=3.12ms
+  GCL-D3QN (Proposed)   : R=-21.428±0.442 | T2M=45.81±0.93% | T3Lat=3.06ms | EdgeQ=2.31ms
+  GCL-D3QN vs CNC-Only (No RL)    : R diff=+3.791 [+3.514,+4.069] pt=0.0000 pW=0.0625 d=+16.95 w=5/5 | T2M diff=-9.19 pt=0.0000 w=5/5
+  GCL-D3QN vs CNC-2Pass (Iter. BR): R diff=+1.972 [+1.694,+2.250] pt=0.0000 pW=0.0625 d=+8.80 w=5/5 | T2M diff=-4.76 pt=0.0000 w=5/5
+  GCL-D3QN vs GCL-PPO (SOTA PG)   : R diff=+6.546 [+0.462,+12.631] pt=0.0404 pW=0.1250 d=+1.34 w=4/5 | T2M diff=-6.31 pt=0.1402 w=4/5
+
+=== 2. PPO Extended 1000-ep 5-seed detailed data ===
+
+-- PPO 1000-ep default --
+  {'seed': 42, 'reward': -11.0442, 'miss_rate_type2': 15.4583, 't2_p99_lat_ms': 18.3864, 't3_mean_lat_ms': 24.6913, 'mean_edge_queue_ms': 0.2385, 'total_energy_j': 0.06835, 'eee_power_saving_pct': 85.31, 'tsn_compliance_rate': 98.676}
+  {'seed': 100, 'reward': -10.1209, 'miss_rate_type2': 12.6667, 't2_p99_lat_ms': 17.9096, 't3_mean_lat_ms': 24.447, 'mean_edge_queue_ms': 0.1686, 'total_energy_j': 0.06923, 'eee_power_saving_pct': 85.34, 'tsn_compliance_rate': 98.922}
+  {'seed': 2024, 'reward': -11.0355, 'miss_rate_type2': 15.6458, 't2_p99_lat_ms': 18.4396, 't3_mean_lat_ms': 25.4731, 'mean_edge_queue_ms': 0.2318, 'total_energy_j': 0.06367, 'eee_power_saving_pct': 84.96, 'tsn_compliance_rate': 98.725}
+  {'seed': 7, 'reward': -10.6391, 'miss_rate_type2': 14.1875, 't2_p99_lat_ms': 18.1807, 't3_mean_lat_ms': 24.8583, 'mean_edge_queue_ms': 0.2204, 'total_energy_j': 0.06382, 'eee_power_saving_pct': 85.19, 'tsn_compliance_rate': 98.917}
+  {'seed': 123, 'reward': -10.7151, 'miss_rate_type2': 14.6771, 't2_p99_lat_ms': 18.0515, 't3_mean_lat_ms': 25.2192, 'mean_edge_queue_ms': 0.1861, 'total_energy_j': 0.06442, 'eee_power_saving_pct': 84.68, 'tsn_compliance_rate': 98.953}
+  SUMMARY: R=-10.711±0.377 | T2M=14.53±1.20% | T3Lat=24.94±0.41ms
+  T3-FIX : R= -4.173±0.493 | T2M=13.78±1.92%
+
+-- PPO 1000-ep congested_edge --
+  {'seed': 42, 'reward': -37.0971, 'miss_rate_type2': 68.625, 't2_p99_lat_ms': 25.3257, 't3_mean_lat_ms': 33.3479, 'mean_edge_queue_ms': 4.1223, 'total_energy_j': 0.08122, 'eee_power_saving_pct': 85.51, 'tsn_compliance_rate': 98.694}
+  {'seed': 100, 'reward': -35.3002, 'miss_rate_type2': 61.5729, 't2_p99_lat_ms': 25.6637, 't3_mean_lat_ms': 32.4442, 'mean_edge_queue_ms': 3.5166, 'total_energy_j': 0.08602, 'eee_power_saving_pct': 85.34, 'tsn_compliance_rate': 98.964}
+  {'seed': 2024, 'reward': -49.72, 'miss_rate_type2': 80.7292, 't2_p99_lat_ms': 30.922, 't3_mean_lat_ms': 35.989, 'mean_edge_queue_ms': 6.6033, 'total_energy_j': 0.08213, 'eee_power_saving_pct': 85.24, 'tsn_compliance_rate': 98.835}
+  {'seed': 7, 'reward': -36.8977, 'miss_rate_type2': 66.6354, 't2_p99_lat_ms': 25.1154, 't3_mean_lat_ms': 32.7742, 'mean_edge_queue_ms': 3.8657, 'total_energy_j': 0.08236, 'eee_power_saving_pct': 85.52, 'tsn_compliance_rate': 98.988}
+  {'seed': 123, 'reward': -72.1998, 'miss_rate_type2': 94.8333, 't2_p99_lat_ms': 35.0243, 't3_mean_lat_ms': 43.9402, 'mean_edge_queue_ms': 12.3216, 'total_energy_j': 0.058, 'eee_power_saving_pct': 84.86, 'tsn_compliance_rate': 98.955}
+  SUMMARY: R=-46.243±15.625 | T2M=74.48±13.38% | T3Lat=35.70±4.81ms
+  T3-FIX : R=-63.251±27.572 | T2M=86.52±17.32%
+
+=== 3. Main 10-seed GCL-D3QN vs PPO vs CNC-2Pass (first 5 vs last 5 seeds!) ===
+
+-- Main default: seeds 0..4 vs seeds 5..9 --
+  GCL-D3QN (Proposed)   : first5 R= -3.71±1.22 (T3=3.1) | last5 R= -3.02±0.33 (T3=3.1)
+  GCL-PPO (SOTA PG)     : first5 R=-10.82±0.39 (T3=25.1) | last5 R=-10.61±0.65 (T3=25.0)
+  CNC-2Pass (Iter. BR)  : first5 R= -4.12±0.35 (T3=3.1) | last5 R= -4.08±0.36 (T3=3.1)
+  CNC-Only (No RL)      : first5 R= -5.89±0.32 (T3=3.1) | last5 R= -5.94±0.40 (T3=3.1)
+
+-- Main congested_edge: seeds 0..4 vs seeds 5..9 --
+  GCL-D3QN (Proposed)   : first5 R=-18.38±3.35 (T3=3.1) | last5 R=-17.16±3.41 (T3=3.1)
+  GCL-PPO (SOTA PG)     : first5 R=-61.23±26.55 (T3=40.6) | last5 R=-70.03±22.98 (T3=43.8)
+  CNC-2Pass (Iter. BR)  : first5 R=-21.89±0.80 (T3=3.1) | last5 R=-22.25±0.66 (T3=3.1)
+  CNC-Only (No RL)      : first5 R=-23.09±0.54 (T3=3.1) | last5 R=-23.42±0.73 (T3=3.1)

@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+local_venvs: ['marigold']
+conda_envs: []
+conda_exe: None
+Task 1 UniDepth V2 -> env: None
+Task 3 ZoeDepth -> env: None
+Task 4 Depth Anything (V2/V3) -> env: None
+Task 6 PatchRefinerV2 -> env: None
+Traceback (most recent call last):
+  File "<string>", line 18, in <module>
+AttributeError: module 'execute_all' has no attribute 'filter_tasks_for_conditions'. Did you mean: 'filter_tasks_by_options'?

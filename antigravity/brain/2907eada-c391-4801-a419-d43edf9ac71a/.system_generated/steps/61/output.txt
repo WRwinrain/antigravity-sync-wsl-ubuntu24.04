@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/python
+/usr/bin/python3
+/home/winrain/.local/bin/uv
+/home/winrain/.cache/conda
+.venv:
+합계 28
+drwxr-xr-x  6 winrain winrain 4096 11월  2 14:17 .
+drwxr-xr-x 19 winrain winrain 4096 12월 28 11:15 ..
+drwxr-xr-x  2 winrain winrain 4096 11월  2 14:18 bin
+drwxr-xr-x  3 winrain winrain 4096 11월  2 13:59 include
+drwxr-xr-x  3 winrain winrain 4096 11월  2 13:59 lib
+lrwxrwxrwx  1 winrain winrain    3 11월  2 13:59 lib64 -> lib
+-rw-r--r--  1 winrain winrain  175 11월  2 13:59 pyvenv.cfg
+drwxr-xr-x  3 winrain winrain 4096 11월  2 14:17 share
+ D GCL_D3QN_Paper_Introduction.pptx
+ D TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+ D TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+ D TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+ D TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+ D TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+ D TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+ D sensors-template.docx
+ D sensors-template.dot
+?? MDPI_Sensors_Reviewer_Revision_Recommendations.md
+?? "paper template/"
+?? paper_old/
+?? "paper_reference list/"
+paper_figures/:
+합계 124
+drwxr-xr-x  6 winrain winrain  4096 12월 21 20:08 .
+drwxr-xr-x 19 winrain winrain  4096 12월 28 11:15 ..
+-rw-r--r--  1 winrain winrain  2270 12월 14 17:31 README.md
+-rw-r--r--  1 winrain winrain    85 12월 14 17:31 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 22 18:18 __pycache__
+-rw-r--r--  1 winrain winrain 17901 12월 21 19:16 fig_architecture.py
+-rw-r--r--  1 winrain winrain 58213 12월 22 18:17 fig_results.py
+-rw-r--r--  1 winrain winrain  7385 12월 21 19:16 fig_style.py
+-rw-r--r--  1 winrain winrain  2843 12월 21 11:51 generate_all_figures.py
+drwxrwxrwx  2 winrain winrain  4096 12월 14 17:32 out
+drwxrwxrwx  2 winrain winrain  4096 12월 21 13:01 out_v4
+drwxrwxrwx  2 winrain winrain  4096 12월 21 20:08 out_v5
+
+paper_old/:
+합계 23520
+drwxr-xr-x  2 winrain winrain    4096 12월 28 11:05 .
+drwxr-xr-x 19 winrain winrain    4096 12월 28 11:15 ..
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3892001 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw-  1 winrain winrain 4284951 12월 21 13:13 TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw-  1 winrain winrain 3873991 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw-  1 winrain winrain 4268025 12월 21 13:17 TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx

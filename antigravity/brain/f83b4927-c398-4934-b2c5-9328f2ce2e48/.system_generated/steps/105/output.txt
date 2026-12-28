@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+discover_all_envs len: 3
+Detected envs: ['marigold']
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+TypeError: match_task_environment() missing 1 required positional argument: 'conda_envs'

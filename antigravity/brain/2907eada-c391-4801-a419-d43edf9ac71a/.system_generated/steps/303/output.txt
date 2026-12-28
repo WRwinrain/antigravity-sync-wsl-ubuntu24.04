@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+Fixed equation table grids: 17
+OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built English v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx (4,470,993 bytes)
+KR fixed equation table grids: 17
+KR OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built Korean v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx (4,444,215 bytes)
+[VERIFIED] TSN_GCL_D3QN_Sensors_Draft_en_v6.docx (4.26 MB): XML=OK, bidi=0, oMath=17(IPDV=0,ICDV=2,supHide=3), figs=7/7, tables=['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', 'A1'], banned={}
+[VERIFIED] TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx (4.24 MB): XML=OK, bidi=0, oMath=17(IPDV=0,ICDV=2,supHide=3), figs=7/7, tables=['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', 'A1'], banned={}
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx
+-rw-rw-rw- 1 winrain winrain 443K 12월 28 12:44 result_scenarios/20261228_v6_validation/v6_validation_report.json
+
+paper_figures/out_v6/:
+합계 5.1M
+-rw-rw-rw- 1 winrain winrain  86K 12월 28 12:21 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 853K 12월 28 12:21 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain 110K 12월 28 12:21 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 698K 12월 28 12:21 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  92K 12월 28 12:21 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 661K 12월 28 12:21 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 115K 12월 28 12:21 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 613K 12월 28 12:21 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain  99K 12월 28 12:21 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 767K 12월 28 12:21 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  80K 12월 28 12:21 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 489K 12월 28 12:21 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  54K 12월 28 12:21 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 445K 12월 28 12:21 fig7_s6_robustness.png

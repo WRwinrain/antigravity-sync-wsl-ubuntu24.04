@@ -1,0 +1,13 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-132
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-132.log
+Log output:
+[M2:EEE] start (default + heavy_vision x 6 LPI configs)
+  [M2:default      | v5_surrogate           | 284.3s] GCL EEE=89.04% E=0.0871J R= -3.36
+  [M2:default      | lpi_5g_spec_ref3.1pct  | 275.3s] GCL EEE=85.80% E=0.0901J R= -3.59
+  [M2:default      | lpi_5g_ref10pct        | 280.0s] GCL EEE=79.87% E=0.0954J R= -4.02
+  [M2:default      | lpi_min_idle_1.0ms     | 272.2s] GCL EEE=85.36% E=0.0905J R= -3.63
+  [M2:default      | lpi_min_idle_2.5ms     | 241.8s] GCL EEE=84.29% E=0.0914J R= -3.70
+  [M2:default      | lpi_min_idle_5.0ms     | 246.8s] GCL EEE=77.45% E=0.0976J R= -4.17
+
+Last progress: 3m22s ago

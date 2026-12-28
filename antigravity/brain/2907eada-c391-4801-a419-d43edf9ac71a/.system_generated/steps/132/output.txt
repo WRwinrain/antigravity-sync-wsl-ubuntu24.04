@@ -1,0 +1,18 @@
+Duration: 53m59s
+Command exited with code 0.
+
+Command output:
+[M2:EEE] start (default + heavy_vision x 6 LPI configs)
+  [M2:default      | v5_surrogate           | 284.3s] GCL EEE=89.04% E=0.0871J R= -3.36
+  [M2:default      | lpi_5g_spec_ref3.1pct  | 275.3s] GCL EEE=85.80% E=0.0901J R= -3.59
+  [M2:default      | lpi_5g_ref10pct        | 280.0s] GCL EEE=79.87% E=0.0954J R= -4.02
+  [M2:default      | lpi_min_idle_1.0ms     | 272.2s] GCL EEE=85.36% E=0.0905J R= -3.63
+  [M2:default      | lpi_min_idle_2.5ms     | 241.8s] GCL EEE=84.29% E=0.0914J R= -3.70
+  [M2:default      | lpi_min_idle_5.0ms     | 246.8s] GCL EEE=77.45% E=0.0976J R= -4.17
+  [M2:heavy_vision | v5_surrogate           | 301.4s] GCL EEE=81.94% E=0.1460J R=-15.31
+  [M2:heavy_vision | lpi_5g_spec_ref3.1pct  | 276.1s] GCL EEE=79.22% E=0.1495J R=-15.49
+  [M2:heavy_vision | lpi_5g_ref10pct        | 267.5s] GCL EEE=74.26% E=0.1559J R=-15.82
+  [M2:heavy_vision | lpi_min_idle_1.0ms     | 272.1s] GCL EEE=78.92% E=0.1499J R=-15.52
+  [M2:heavy_vision | lpi_min_idle_2.5ms     | 258.2s] GCL EEE=78.30% E=0.1507J R=-15.55
+  [M2:heavy_vision | lpi_min_idle_5.0ms     | 258.5s] GCL EEE=76.16% E=0.1535J R=-15.65
+[M2:EEE] DONE in 3234.3s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/fid_m2_eee.json

@@ -1,0 +1,10 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-133
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-133.log
+Log output:
+[M3:DVFS] start (Oracle vs Causal DVFS x 6 perturbation levels)
+  [M3:ideal_0pct         | 409.5s] Oracle R=-3.364 T1M=0.00% T2M=11.58% E=0.0871 | Causal R=-3.364 T1M=0.00% T2M=11.58% E=0.0871
+  [M3:noise_5pct         | 333.2s] Oracle R=-3.543 T1M=0.00% T2M=11.77% E=0.0873 | Causal R=-3.678 T1M=0.00% T2M=12.08% E=0.0875
+  [M3:noise_10pct        | 342.0s] Oracle R=-3.707 T1M=0.00% T2M=11.89% E=0.0877 | Causal R=-4.268 T1M=0.00% T2M=13.42% E=0.0879
+
+Last progress: 1m2s ago

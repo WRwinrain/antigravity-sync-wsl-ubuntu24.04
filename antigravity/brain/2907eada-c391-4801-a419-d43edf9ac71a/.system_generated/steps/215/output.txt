@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+P 21: ['Table 14', 'Table 15']  ||  ICDV Basin Diagnosis & Multi-Fidelity Model Verification: We isolate why on-policy GCL-PPO remains trapped in the T
+P 31: ['Table 1 ']  ||  Three recent DRL works closely border our joint TSN-MEC scope, making a direct contrast essential. First, Xu et al.
+P 93: ['Table 7']  ||  *Grading criteria per column: ○ = explicitly formulated and evaluated for wired TSN-MEC; △ = partially addressed, w
+P101: ['Table 2']  ||  Guided by IEC/IEEE 60802:2026 [55] and 3GPP TS 22.104 [56] for timing criticality and complemented by representativ
+P140: ['Table 15, ']  ||  For data-partitionable partial offloading um ∈ {0, 0.25, 0.50, 0.75, 1.0} and shared egress slot sm ∈ {2, …, 8} (Ty
+P145: ['Table 3 ', 'Table 14']  ||  At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in GHz = Mcycles/
+P152: ['Table 15, ']  ||  Equation (5)'s right-hand expansion cancels um Wm, coupling edge runtime to aggregate weighted demand Σk ωk inverse
+P158: ['Table 3 ', 'Table 15, ']  ||  Per-cycle sensor-node energy Etot,m = Elocal,m + Etx,m + Ewait,m combines CMOS cubic-power local SoC DVFS computati
+P178: ['Table 15']  ||  Sensor-side access-link PHY (5GBASE-T; verified w/ LPI transitions in Table 15B)
+P193: ['Table 14']  ||  Preemptive RT thread + work-conserving weighted Linux CFS / GPS pool (10-seed verified, Table 14)
+P207: ['Table 4, ', 'Table 4, ']  ||  To expose inter-cycle carry-over queues Bedge(t), Markovian vision bursts, and ICDV history, we construct a per-nod
+P264: ['Table 15']  ||  Closed-form Eq. (6) parallel-slack scaling (causal nominal; estimator-tested Table 15C)
+P279: ['Table 5', 'Table 6 ']  ||  Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4 on a Linux wor
+P351: ['Table 7 ']  ||  We evaluate eight online policies plus a restricted single-cycle MINLP oracle (Section 5.5); Table 7 summarizes the
+P454: ['Table 8 ']  ||  Table 8 and Figure 2 report 10-seed results on default (M = 15, 50 GHz). GCL-D3QN achieves 0.00% observed Type 1 co
+P568: ['Tables 9–10 ', 'Table 9 ']  ||  Tables 9–10 and Figure 3 present cross-scenario evaluation across all five independently trained presets, reporting
+P1031: ['Tables 6–7']  ||  Figure 4. Ten-seed training curves across four representative scenarios (w = 11, Mean ± 95% CI) and final greedy ev
+P1032: ['Table 11 ', 'Table A1', 'Table A1']  ||  Table 11 and Figure 5a–b present our complete 10-seed unconfounded ablation on default and congested_edge alongside
+P1254: ['Table A1']  ||  *1,000-ep tuned GCL-PPO baseline (uniform n = 10 seeds, 40k steps, LR/entropy anneal, return normalization); 250-ep
+P1257: ['Table A1']  ||  Figure 5. 2×2 ten-seed ablation and hyperparameter sensitivity: (a) default ablation; (b) congested_edge ablation (
+P1259: ['Table 12, ']  ||  On a small topology (M = 10, Fedge = 32.0 GHz), our Restricted Single-Cycle Exact MINLP Oracle solves a tractable s
+P1329: ['Table 13, ']  ||  We first stress-tested all ten seeds zero-shot under CRN streams across three deployment non-idealities (Table 13, 
+P1330: ['Tables 14–15', 'Table 14 ', 'Table 3, ']  ||  Next, we conducted five structural model-fidelity and causality verifications across all ten seeds (Tables 14–15). 
+P1477: ['Table 3, ']  ||  *WC-MEC (Table 3, Part B): Type 1 preemptively executes at full Fedge (0.00% T1M, max observed T1 = 1.700 ms across
+P1478: ['Table 15 ']  ||  Third, Table 15 summarizes four additional 10-seed physical-fidelity, causality, and compound-safety verifications 
+P1614: ['Table 14', 'Table 11 ', 'Table 14 ']  ||  Cross-benchmark mechanisms, role separation, and MEC-sharing insight: Explicitly decoupling upper-layer offloading 
+P1615: ['Table 15', 'Table 12']  ||  Model fidelity, causality, real-time timing, and coordination trade-offs: Four practical engineering insights emerg
+P1616: ['Table 15', 'Table 2']  ||  Limitations and future work: Key scope boundaries remain: (i) a single-hop star topology rather than multi-hop brid
+P1627: ['Table 15']  ||  Proof. Proceed by induction on t assuming Qm(t) = 0 (base case Qm(0) = 0). Case 1 (um* = 0.00, local branch): the s
+P1628: ['Table 15']  ||  Empirical Tightness & Failure Boundaries. Across all five nominal evaluation presets (60,000 total evaluation cycle
+P1630: ['Table A1 ']  ||  Reproducibility Specification (Code-Private Self-Contained Summary): (1) Software & Hardware: Python 3.12.3, PyTorc

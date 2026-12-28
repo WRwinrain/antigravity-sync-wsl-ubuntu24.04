@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:485:        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+MDV/depth_eval.py:497:        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+MDV/hardware/video_sensor_recorder.py:331:                    cw = csv.writer(fh)
+MDV/analysis.py:1502:            writer = csv.DictWriter(f, fieldnames=list(comp_rows[0].keys()))
+scripts_report/report_lib/excel_exporter.py:25:            blk.df.to_csv(path, index=blk.include_index, encoding="utf-8-sig")

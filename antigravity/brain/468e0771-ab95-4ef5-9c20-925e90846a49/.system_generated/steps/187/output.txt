@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+README.md:5:- **Current Version**: `3.6.0` ([변경 이력 보기](version.md))
+README.md:55:│   ├── visualize.py            # 깊이맵 및 다중 타겟 거리 계측 오버레이 시각화
+version.md:3:**Current Version**: `3.6.0`
+version.md:7:## [3.6.0] - 2026-12-23

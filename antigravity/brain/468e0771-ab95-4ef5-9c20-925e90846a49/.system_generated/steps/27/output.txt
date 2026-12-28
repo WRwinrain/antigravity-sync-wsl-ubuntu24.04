@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+venvs/base/bin/python: bash: 줄 1: venvs/base/bin/python: 그런 파일이나 디렉터리가 없습니다
+venvs/marigold/bin/python: PIL OK 12.3.0

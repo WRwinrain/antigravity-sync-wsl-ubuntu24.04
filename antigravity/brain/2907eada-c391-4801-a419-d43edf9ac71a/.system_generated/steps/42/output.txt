@@ -1,0 +1,23 @@
+The search for ""Table 78-2" "5GBASE-T" "Tw_phy" OR "Ts" OR "Tq" "IEEE 802.3"" returned the following summary:
+In **IEEE Std 802.3** (specifically within **Clause 78**, *Energy-Efficient Ethernet / EEE*), **Table 78-2** (“Summary of the key EEE parameters for supported PHYs or interfaces”) outlines the baseline low-power idle timing parameters for various Ethernet PHY types[1][2]. 
+
+For twisted-pair physical layers like **5GBASE-T** (introduced via IEEE Std 802.3bz)[3][4], the table defines critical timing constraints for Low-Power Idle (LPI) state transitions using parameters such as $T_s$, $T_q$, and $T_r$ (alongside system-level wakeup parameters like $Tw\_phy$ / $Tw\_sys$)[5][6]:
+
+### Key EEE Timing Parameters in Table 78-2:
+* **$T_s$ (Sleep Time):** The duration for which the transmitter sends the sleep signal before turning off or entering the quiet state[5].
+* **$T_q$ (Quiet Time):** The duration that the link remains in the low-power quiet state (where transmitters are disabled to save energy)[5].
+* **$T_r$ (Refresh Time):** The period during which refresh signals are periodically sent during long idle quiet spans to maintain receiver adaptive equalization and timing lock[5][7].
+* **$Tw\_phy$ (Wake Time):** The time required for the PHY to transition from the low-power mode back to active normal operations. 
+
+*(Note: For exact numerical minimum and maximum values of $T_s$, $T_q$, $T_r$, and $Tw\_phy$ designated for **5GBASE-T** under Clause 126, refer directly to the official published text of **IEEE Std 802.3 Table 78-2**, as values scale appropriately relative to the signaling rates derived from 10GBASE-T architectures[4][1].)*
+
+Sources:
+[1] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXcZCoI9WrLXS15v1A8bM6ujN2K5lWu3fXjzDOaODgnBs4mLsKf4GgPIA40-5OnM5HpkNjmpVryLSC26wzaOu-fMlw2vKOxAidiy50LrY3n8SasrkDoZv8XAKI1c8X65JM0DGqwb-w7bruVqM=)
+[2] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqC1hheFdQXxbwe_xptvRjots3YjX931jeKfrV71JCCV_FI-LHbrrax__teZv_bSQXW4Pq3IcoMdOYz95wBrw1WsaxoCjm2IO6Be9DWfdeFzjaiv2kh5usq7Z3jnzLT0uUsGM-IjV9bcNPNpofI8G9_gygxEp2phQIV7xsymz7ytsi)
+[3] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEd82o6i9opSkFkYwXjIyuFTJxEXh79IQGtEhbW96SM7Jmuvz5Xb33uZseft_BYiO-uOZ28Fp23gpeZ7x7KYHJ1oVNijwxHTA8RYfHhSVD_1_EGrx2VyG96QLDKQ==)
+[4] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5qKI38lSULD3pcaUvQ47AzrWTmaRskJAGVeyl4R4cEI46aAd_jdAA0Ec_U8AKlB-ryKtxbgUgzZPZCzKCD7TfyQkOr_dlGKTFAn353CnCn6mULUXybyBpjjNfxkXo06VnbsGml1VTc6ko)
+[5] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoRSAyJl_Mlad0zYMIjUXb8FxEDPtgUvOrW8fOmIofZ7RMxl2CMvRKXua80vmJVtI3xXjkMqik2HWyn-q8SBLljCkZrgpSIc2Jsjz8HihL4YMe4q4dyMc=)
+[6] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4jVLChs0z5KRAUmQqz29SDqDMOeff4dL93MyyusROlF7drEUZyLCbDbGcC3khC-csmoaV_C_034Su7Tx3SbTcq4QiDHXfyeAkRVyemxW5yx1Qye0eQxUOST7Wc1gvnVP57l7UmxmoCHUKrFG8Ours_RgdbbHLQGwPWQ==)
+[7] [amd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi1SaDbmjNmkWZhqnRDM1YkYEFU-9LgwT-Wkif0OXjy-D_fWSUrDEf0s9BoitTDtYOz7ZmgZmqO6H9FyIJi4Gy4Yh7AyNOlLSaOiCZeZwcxoaUj1IRlrttbSM-WQ5IZPIMjihGYctcLsZIRrj4yh4hR1Kmw8xJNll5)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

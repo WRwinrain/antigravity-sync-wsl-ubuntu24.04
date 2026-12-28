@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+MDV/hardware/camera_driver.py:835:                    cv2.putText(bgr, f"{tag} | {w}x{h} | #{self._frame_seq + 1} | {t_str}", (24, 56), cv2.FONT_HERSHEY_SIMPLEX, scale_f, (0, 0, 0), 4, cv2.LINE_AA)
+MDV/hardware/camera_driver.py:836:                    cv2.putText(bgr, f"{tag} | {w}x{h} | #{self._frame_seq + 1} | {t_str}", (24, 56), cv2.FONT_HERSHEY_SIMPLEX, scale_f, (90, 255, 165), 2, cv2.LINE_AA)
+MDV/visualize.py:111:        cv2.putText(
+MDV/visualize.py:122:        cv2.putText(
+MDV/visualize.py:140:    (text_w, text_h), baseline = cv2.getTextSize(
+MDV/visualize.py:153:    cv2.putText(
+MDV/visualize.py:253:                cv2.putText(
+MDV/visualize.py:263:                cv2.putText(
+MDV/visualize.py:289:        (text_w, text_h), baseline = cv2.getTextSize(
+MDV/visualize.py:308:        cv2.putText(
+MDV/sensors/tof_1d.py:86:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 0), 4, cv2.LINE_AA)
+MDV/sensors/tof_1d.py:87:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2, cv2.LINE_AA)
+MDV/sensors/sw_anchor.py:239:            cv2.putText(blended, lbl, (iu + 8, max(24, iv - 8)), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), thick + 2, cv2.LINE_AA)
+MDV/sensors/sw_anchor.py:240:            cv2.putText(blended, lbl, (iu + 8, max(24, iv - 8)), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), max(1, thick - 1), cv2.LINE_AA)
+MDV/sensors/tof_zone.py:677:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:678:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (220, 255, 255), 1, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:682:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:683:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), 1, cv2.LINE_AA)
+dataset_manager/routers/sensor_calibration.py:140:          cv2.putText(
+dataset_manager/services/calibration_service.py:716:    cv2.putText(
+dataset_manager/services/live_overlay_service.py:297:                    cv2.putText(canvas, txt, (uc - 15, vc + 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 0.78, (15, 15, 15), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:298:                    cv2.putText(canvas, txt, (uc - 15, vc + 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 0.78, (255, 255, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:309:                        cv2.putText(canvas, txt, (cx + r + 6, cy + 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 1.05, (15, 15, 15), 3, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:310:                        cv2.putText(canvas, txt, (cx + r + 6, cy + 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 1.05, (255, 255, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:322:            cv2.putText(placeholder, f"Camera: {st['state']}", (40, 240), cv2.FONT_HERSHEY_SIMPLEX, 1.05, (230, 238, 248), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:324:            cv2.putText(placeholder, msg[:92], (40, 290), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (145, 180, 245), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:407:            cv2.putText(canvas, hud_txt, (22, 31), cv2.FONT_HERSHEY_SIMPLEX, 0.54, (130, 255, 230), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:490:                cv2.putText(canvas, f"CHESSBOARD DETECTED ({pw}x{ph})", (22, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.65, (120, 255, 160), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:494:                cv2.putText(canvas, f"Searching Chessboard ({pw}x{ph})...", (22, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.60, (225, 185, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:582:                    cv2.putText(canvas, "Camera K: UNSET (Approx Preview / Undistort OFF)", (22, 31), cv2.FONT_HERSHEY_SIMPLEX, 0.52, (110, 220, 255), 1, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_1d.py:86:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 0), 4, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_1d.py:87:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:668:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:669:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (220, 255, 255), 1, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:673:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:674:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), 1, cv2.LINE_AA)

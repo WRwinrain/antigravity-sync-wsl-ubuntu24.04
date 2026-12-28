@@ -1,0 +1,54 @@
+Command exited with code 0.
+
+Command output:
+OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built English v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx (4,470,631 bytes)
+KR OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built Korean v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx (4,444,133 bytes)
+v6 PNG MD5s: {'fig1_system_architecture_gcl.png': '2987d1d2', 'fig2_default_multimetric.png': '61df707f', 'fig3_cross_scenario_performance.png': '1fd8e928', 'fig4_training_convergence.png': 'bd82d5b4', 'fig5_ablation_and_sensitivity.png': '8e16d06b', 'fig6_s4_minlp_oracle.png': '71eccd3a', 'fig7_s6_robustness.png': '71189144'}
+
+================ AUDIT: TSN_GCL_D3QN_Sensors_Draft_en_v6.docx ================
+Embedded Fig 1-7 MD5s: ['2987d1d2', '61df707f', '1fd8e928', 'bd82d5b4', '8e16d06b', '71eccd3a', '71189144'] | Match out_v6: True
+Words: 16472
+OMML equations count: 17 | IPDV in OMML: 0 | ICDV in OMML: 2
+Table captions (16):
+  Table 1. Comparison of representative prior literature and the proposed GCL-D3QN framework acro
+  Table 2. Heterogeneous IIoT sensor traffic classes, assumed simulation workloads, Markovian vis
+  Table 3. (Part A) Sensor-node energy accounting boundary and IEEE 802.3az 5GBASE-T EEE scope; (
+  Table 4. (Part A) Complete 13-dimensional per-node observation vector specification (observatio
+  Table 5. Five heterogeneous IIoT evaluation scenario presets (10 independent seeds × 30 evaluat
+  Table 6. Physical system parameters and complete DRL (13-dim 5-action GCL-D3QN and GCL-PPO base
+  Table 7. Fairness and capability matrix across all eight online policies and the restricted sin
+  Table 8. Default scenario (M = 15, 50 GHz) ten-seed multi-objective comparison across all eight
+  Table 9. Cross-scenario ten-seed mean performance across four stressed IIoT presets and six act
+  Table 10. Paired statistical tests for GCL-D3QN vs. top three baselines (independent seed-level
+  Table 11. Complete uniform ten-seed unconfounded ablation (default & congested_edge), CNC-2Pass
+  Table 12. Small-scale restricted single-cycle exact MINLP oracle comparison (M = 10, 32 GHz; fi
+  Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default 
+  Table 14. Ten-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) verification on
+  Table 15. Ten-seed model-fidelity, IEEE 802.3az 5GBASE-T LPI, deployable causal-DVFS, and compo
+  Table A1. Complete ten-seed ablation paired statistics (GCL-D3QN Proposed 13d/5a vs. each varia
+
+================ AUDIT: TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx ================
+Embedded Fig 1-7 MD5s: ['2987d1d2', '61df707f', '1fd8e928', 'bd82d5b4', '8e16d06b', '71eccd3a', '71189144'] | Match out_v6: True
+Words: 13216
+  [WARN] IPDV: 1 -> ['식 (5)의 um Wm 소거는 (i) 비전 혼잡 외부효과와 (ii) Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc']
+  [WARN] n = 5: 1 -> ['셋째, 표 15는 저장된 v5 정책을 재학습 없이 10개 시드 전체에 적용한 4종 물리 충실도·인과성·복합 안전성 검증 결과를 요약한다: (A) 프레임 단위 이더넷 MTU·가드밴드']
+OMML equations count: 17 | IPDV in OMML: 0 | ICDV in OMML: 2
+Table captions (16):
+  표 1. 주요 선행 연구와 제안 기법(GCL-D3QN)의 핵심 교차 계층 기능 비교
+  표 2. IIoT 네트워크의 3종 이종 센서 트래픽 클래스, 가정 워크로드, 마르코프 버스트 명세 및 파라미터 근거
+  표 3. (Part A) 센서 노드 에너지 측정 경계 및 IEEE 802.3az 5GBASE-T EEE 적용 범위; (Part B) 기본 MEC 공유 모델(식 (3)–(5
+  표 4. (Part A) 13차원 노드별 입력 상태 명세(관측 시점·단위·정규화·인과성); (Part B) 상위 DRL 계획기와 하위 결정론적 CNC 간 제어 변수 역할 
+  표 5. 5종 IIoT 네트워크 평가 시나리오 프리셋 명세 (시나리오별 독립 학습, 10개 독립 시드 × 30 평가 에피소드)
+  표 6. 시스템 물리 파라미터 및 DRL(13-dim 5-행동 GCL-D3QN / GCL-PPO 비교군) 전체 학습 하이퍼파라미터
+  표 7. 전체 8종 온라인 비교 정책 및 소규모 제약 단일 사이클 MINLP Oracle의 정보·기능·복잡도 공정성 대조표
+  표 8. 기본 시나리오(default, M = 15, 50 GHz) 전체 8종 온라인 비교 기법 10-시드 통합 성능 (Mean ± Std, n = 10)
+  표 9. 4종 고부하 시나리오별 6종 핵심 비교 기법(CNC-2Pass 포함) 10-시드 교차 평가 (default는 표 8 참조; ±Std는 그림 3)
+  표 10. GCL-D3QN 대 상위 3종 비교군 쌍체 통계 검정 (독립 시드 n = 10, df = 9 기준 paired t-검정 pt 및 양측 정확한 Wilcoxon p
+  표 11. 균일 10-시드 완전 비교란 Ablation(default & congested_edge), CNC-2Pass 및 4배 예산(1,000 ep) GCL-PPO 비
+  표 12. 소규모 제약 단일 사이클 MINLP Oracle 대조 (M = 10, 32 GHz; Type 1 쉴드·Type 3 로컬 고정; 단독 4-스레드 워크스테이션 측정
+  표 13. 10-시드 CRN Zero-Shot 배포 비이상성 강건성 요약 (default, Mean; 기본 식 (6) DVFS 기준, 인과적 DVFS는 표 15C)
+  표 14. 10-시드 재학습 Work-Conserving 비상쇄 MEC 공유(WC-MEC) 검증 (default & congested_edge, Mean ± Std, n 
+  표 15. 10-시드 물리 모델 충실도(프레임 MTU·가드밴드), 5GBASE-T LPI 정밀 민감도, 배포 가능 인과적 DVFS 및 복합 안전성 스트레스 검증 (전 10
+  표 A1. 10-시드 완전 Ablation 쌍체 통계 상세 (GCL-D3QN Proposed 13d/5a vs. 각 변형, default 및 congested_edge; 

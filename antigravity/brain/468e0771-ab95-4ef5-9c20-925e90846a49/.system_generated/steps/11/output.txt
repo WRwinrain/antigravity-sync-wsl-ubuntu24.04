@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+MDV/visualize.py:282:        short_id = _short_target_label(item.get("measurement_id", f"#{idx + 1}"))
+MDV/visualize.py:284:        label_text = f"[{short_id}] {dist_cm:.1f}cm"

@@ -1,0 +1,11 @@
+Duration: 23m5s
+Command exited with code 0.
+
+Command output:
+[v6:WC-MEC10 default:h0] start | seeds=[42, 100, 2024, 7, 123]
+  [WC-MEC default:h0 | s=  42 | 300.9s] GCL R= -5.11 T2M=13.71% | CNC1 R= -6.35 | CNC2 R= -5.26 | PPO R= -7.05 T3= 2.9ms
+  [WC-MEC default:h0 | s= 100 | 284.9s] GCL R= -3.65 T2M=11.06% | CNC1 R= -5.75 | CNC2 R= -4.41 | PPO R= -3.71 T3= 3.0ms
+  [WC-MEC default:h0 | s=2024 | 252.3s] GCL R= -4.37 T2M=11.86% | CNC1 R= -6.57 | CNC2 R= -5.11 | PPO R= -5.51 T3= 2.9ms
+  [WC-MEC default:h0 | s=   7 | 269.7s] GCL R= -4.62 T2M=12.79% | CNC1 R= -5.67 | CNC2 R= -4.48 | PPO R= -4.79 T3= 3.1ms
+  [WC-MEC default:h0 | s= 123 | 270.1s] GCL R= -4.30 T2M=12.38% | CNC1 R= -5.97 | CNC2 R= -4.70 | PPO R= -5.73 T3= 2.9ms
+[v6:WC-MEC10 default:h0] DONE in 1377.9s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/wc_mec10_default_h0.json

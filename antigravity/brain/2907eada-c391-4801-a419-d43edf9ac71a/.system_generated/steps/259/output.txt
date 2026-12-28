@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v6.docx EQUATION TABLES ===
+  T[3] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | Dintra,m + 1.5·Om(1)
+  T[4] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | ,   else  0.2·Qmt(2)
+  T[5] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | 0, 1.5FedgeTcycle(3)
+  T[6] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | ·ωmkωk   (um > 0)(4)
+  T[7] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | dge·ρm   (um > 0)(5)
+  T[8] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | f,m; else flocal)(6)
+  T[9] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | 2·𝕀em = 1, um > 0(7)
+  T[10] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | m = Ptx·τtx,m1000(8)
+  T[11] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | Ewait,m(0) [em=0](9)
+  T[13] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | Ψeee,m − Ψidle,m(10)
+  T[14] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] |  wm·𝕀τtot,m > wm(11)
+  T[15] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | lm   (6, 25, 10)(12)
+  T[16] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | τtot,m≤wm, compm(13)
+  T[17] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | = t=1401Mm=1Mrmt(14)
+  T[18] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] |   (αcoop = 0.15)(15)
+  T[20] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] | Qestxt+1,m, c; θ(16)
+  T[21] tblW=['7857'](['dxa']) layout=['fixed'] ind=['2608'] grid=['5233', '5233'] tcWs=['7085', '763'] |  > 10−4 + 1.8·ns(17)
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx EQUATION TABLES ===
+  T[2] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | Dintra,m + 1.5·Om(1)
+  T[3] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | ,   else  0.2·Qmt(2)
+  T[4] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | 0, 1.5FedgeTcycle(3)
+  T[5] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | ·ωmkωk   (um > 0)(4)
+  T[6] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | dge·ρm   (um > 0)(5)
+  T[7] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | f,m; else flocal)(6)
+  T[8] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | 2·𝕀em = 1, um > 0(7)
+  T[9] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | m = Ptx·τtx,m1000(8)
+  T[10] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | Ewait,m(0) [em=0](9)
+  T[12] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | Ψeee,m − Ψidle,m(10)
+  T[13] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] |  wm·𝕀τtot,m > wm(11)
+  T[14] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | lm   (6, 25, 10)(12)
+  T[15] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | τtot,m≤wm, compm(13)
+  T[16] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | = t=1401Mm=1Mrmt(14)
+  T[17] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] |   (αcoop = 0.15)(15)
+  T[19] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] | Qestxt+1,m, c; θ(16)
+  T[20] tblW=['0'](['auto']) layout=['fixed'] ind=[] grid=['5141', '5141'] tcWs=['9144', '936'] |  > 10−4 + 1.8·ns(17)
+
+=== KR IPDV hit ===
+KR P[41]: 식 (5)의 um Wm 소거는 (i) 비전 혼잡 외부효과와 (ii) Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc,base,m < τoff,m이면 DVFS가 feff,m을 최소 0.45 flocal까지 조정하며(식 (6): 0.2 ms 하한, 0.96 wm 4% 마감 여유), 연장된 로컬 시간 τloc,eff,m과 보수적 PHY 웨이크업 0.02 ms가 식 (7)에 반영된다. 핵심적으로 정상 조건(δ = 0, σsync = 0)에서는 CNC가 t = 0 이전에 전체 (St, At)를 결정하므로 정확한 τoff,m과 feff,m을 100% 인과적으로 사전 산출할 수 있다; 반면 잡음·드리프트 조건에서 실현 τoff,m을 쓰는 식 (6)은 낙관적 상한이며, 관측된 잡음 입력(T̂m, εsync = 0)만으로 feff,m을 사전 결정하는 배포 가능 인과적 DVFS(Causal-DVFS)와의 차이를 5.6절(표 15C)에서 정량 검증한다. 또한 IETF RFC 3393[32]의 패킷 쌍 단방향 네트워크 지연 차분(IPDV)과 사이클 단위 종단간 작업 완료 지연 변동을 혼동하지 않도록, 본 논문은 RFC 3393 개념에서 착안한 지표명을 사이클 간 지연 변동 ICDVm(t) = |τtot,m(t) − τtot,m(t − 1)| (t ≥ 2)으로 정의하고, 클래스별 풀링 분포(시드당 1,200 사이클 전체 완료 태스크) 기준 P99 및 PDV(P99 − P50)를 병기한다.
+
+=== 49/50 hits in EN ===
+EN P[5]: Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-time control, bursty high-bandwidth vision, and condition-monitoring sensor traffic over shared wired determini...
+EN P[72]: Tables 9–10 and Figure 3 present cross-scenario evaluation across all five independently trained presets, reporting CNC-2Pass alongside modeled NIC EEE% and maximum observed inference times across all...
+EN P[76]: *Δ = GCL-D3QN − baseline. Exact Wilcoxon minimum at n = 10 is pW = 0.00195 (10/10 wins). Vs. CNC-Only: 49/50 seed–scenario pair Rep wins (pseed,Holm ≤ 0.0023), 49/50 T2M wins (pseed,Holm ≤ 0.0003). Vs...
+EN P[112]: This paper presented GCL-D3QN, a hierarchical cooperative co-design framework for heterogeneous wired IIoT sensor networks that decouples a compact 13-dimensional class-aware 5-action Dueling Double D...

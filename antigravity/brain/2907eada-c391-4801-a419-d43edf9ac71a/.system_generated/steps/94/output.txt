@@ -1,0 +1,11 @@
+Duration: 23m8s
+Command exited with code 0.
+
+Command output:
+[v6:WC-MEC10 congested_edge:h0] start | seeds=[42, 100, 2024, 7, 123]
+  [WC-MEC congested_edge:h0 | s=  42 | 304.0s] GCL R=-21.77 T2M=46.07% | CNC1 R=-25.50 | CNC2 R=-23.68 | PPO R=-26.91 T3= 4.5ms
+  [WC-MEC congested_edge:h0 | s= 100 | 287.2s] GCL R=-21.16 T2M=45.65% | CNC1 R=-24.75 | CNC2 R=-23.04 | PPO R=-27.82 T3= 5.3ms
+  [WC-MEC congested_edge:h0 | s=2024 | 258.7s] GCL R=-21.87 T2M=47.09% | CNC1 R=-26.02 | CNC2 R=-24.21 | PPO R=-29.66 T3= 4.7ms
+  [WC-MEC congested_edge:h0 | s=   7 | 260.9s] GCL R=-20.81 T2M=44.49% | CNC1 R=-24.43 | CNC2 R=-22.54 | PPO R=-34.18 T3= 6.1ms
+  [WC-MEC congested_edge:h0 | s= 123 | 269.7s] GCL R=-21.53 T2M=45.77% | CNC1 R=-25.40 | CNC2 R=-23.52 | PPO R=-21.30 T3= 3.2ms
+[v6:WC-MEC10 congested_edge:h0] DONE in 1380.4s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/wc_mec10_congested_edge_h0.json

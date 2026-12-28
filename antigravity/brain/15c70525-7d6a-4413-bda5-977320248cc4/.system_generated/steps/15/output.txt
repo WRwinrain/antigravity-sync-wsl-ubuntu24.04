@@ -1,0 +1,129 @@
+Command exited with code 0.
+
+Command output:
+=== Sample model dir contents ===
+. -> dirs: ['conditions'] files: ['run_meta.json', 'depth_eval_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K.csv', 'comparison_summary.csv', 'comparison_summary.txt', 'depth_eval_summary_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K.txt']
+conditions -> dirs: ['sw_anchor__scale__median', 'vl53l5cx_8x8__ransac_local_affine__median', 'vl53l5cx_8x8__affine__median', 'raw__none__median', 'vl53l5cx_8x8__ransac_local_scale__median'] files: []
+conditions/sw_anchor__scale__median -> dirs: [] files: ['summary.txt', 'result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_sw_anchor__scale__median.csv']
+conditions/vl53l5cx_8x8__ransac_local_affine__median -> dirs: [] files: ['result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_vl53l5cx_8x8__ransac_local_affine__median.csv', 'summary.txt']
+conditions/vl53l5cx_8x8__affine__median -> dirs: [] files: ['result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_vl53l5cx_8x8__affine__median.csv', 'summary.txt']
+conditions/raw__none__median -> dirs: [] files: ['summary.txt', 'result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_raw__none__median.csv']
+conditions/vl53l5cx_8x8__ransac_local_scale__median -> dirs: [] files: ['summary.txt', 'result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_vl53l5cx_8x8__ransac_local_scale__median.csv']
+conditions/vl53l1x_1d__scale__median -> dirs: [] files: ['result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_vl53l1x_1d__scale__median.csv', 'summary.txt']
+conditions/vl53l5cx_8x8__scale__median -> dirs: [] files: ['summary.txt', 'result_T2_D0.5_CA_S2_UniDepthV2_unidepth-v2-vitb14_K_vl53l5cx_8x8__scale__median.csv']
+
+Total depth_eval_summary_*.txt: 272
+
+--- depth_eval_summary (Raw Depth AbsRel) < 5.0%: 0 ---
+
+--- Top 10 lowest depth_eval_summary (Raw Depth AbsRel) ---
+  5.28% | T2_D3.0_CA_S2 | UniDepthV2_unidepth-v2-vitb14 | N=12
+  5.28% | T2_D3.0_CA_S2 | UniDepthV2_unidepth-v2-vitb14_pts | N=12
+  5.51% | T2_D1.0_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K | N=10
+  5.51% | T2_D1.0_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K_pts | N=10
+  6.47% | T2_D3.0_CA_S2 | Metric3D_V2_metric3d_convnext_large | N=12
+  7.24% | T2_D2.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14 | N=12
+  7.24% | T2_D2.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_pts | N=12
+  8.08% | T2_D2.0_CA_S2 | ZoeDepth_ZoeD_N | N=12
+  8.42% | T2_D2.0_CA_S2 | ZoeDepth_ZoeD_K | N=12
+  8.79% | T2_D3.0_CA_S2 | UniDepthV2_unidepth-v2-vitl14 | N=12
+
+Condition-level depth_eval_summary_*.txt count: 0
+
+Total benchmark_report CSVs: 96
+  T2/agx orin/csv/0-1_overview_summary.csv
+  T2/agx orin/csv/0-2_overview_toc.csv
+  T2/agx orin/csv/0-3_overview_glossary.csv
+  T2/agx orin/csv/0-4_overview_exclusions.csv
+  T2/agx orin/csv/1-1-1_pure_multi_track_detail.csv
+  T2/agx orin/csv/1-1-1_pure_track_by_algorithm.csv
+  T2/agx orin/csv/1-1_pure_algorithm_min_error_all_detail.csv
+  T2/agx orin/csv/1-1_pure_algorithm_min_error_min_error.csv
+  T2/agx orin/csv/1-2_sw_calib_min_error_all_detail.csv
+  T2/agx orin/csv/1-2_sw_calib_min_error_min_error.csv
+  T2/agx orin/csv/1-3_hw_calib_min_error_all_detail.csv
+  T2/agx orin/csv/1-3_hw_calib_min_error_min_error.csv
+  T2/agx orin/csv/1_algorithm_min_error_all_all_detail.csv
+  T2/agx orin/csv/1_algorithm_min_error_all_min_error.csv
+  T2/agx orin/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+  T2/agx orin/csv/2_sensor_error_and_improvement.csv
+  T2/agx orin/csv/2_sensor_selected_models_detail.csv
+  T2/agx orin/csv/3-1_distance_min_error_pure.csv
+  T2/agx orin/csv/3-2_distance_min_error_sw.csv
+  T2/agx orin/csv/3-3_distance_min_error_hw.csv
+  T2/agx orin/csv/3_distance_min_error_all.csv
+  T2/agx orin/csv/3_distance_min_error_curve_comparison.csv
+  T2/agx orin/csv/4-1_stage_processing_time_excl_inference.csv
+  T2/agx orin/csv/4-2_min_error_models_speed.csv
+  T2/agx orin/csv/4-3_min_error_models_tradeoff.csv
+  T2/agx orin/csv/4-4_max_speed_models_speed.csv
+  T2/agx orin/csv/4-5_max_speed_models_tradeoff.csv
+  T2/agx orin/csv/4_tradeoff_all_models.csv
+  T2/agx orin/csv/4_tradeoff_highlighted_models.csv
+  T2/agx orin/csv/5-1_model_pure_fps_all_settings.csv
+  T2/agx orin/csv/5-1_model_pure_fps_by_backbone.csv
+  T2/agx orin/csv/5-2_model_vram_all_settings.csv
+  T2/agx orin/csv/5-2_model_vram_by_backbone.csv
+  T2/agx orin/csv/5_pure_fps_vram_by_backbone.csv
+  T2/agx orin/csv/5_pure_fps_vram_correlation.csv
+  T2/agx orin/csv/6-1_T2_depth_accuracy_all.csv
+  T2/agx orin/csv/6-1_T2_depth_min_error_by_algorithm.csv
+  T2/agx orin/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+  T2/agx orin/csv/6-2_T2_depth_min_error_by_distance.csv
+  T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+  T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+  T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+  T2/agx orin/csv/7-2_T2_box_contrast_by_algorithm.csv
+  T2/agx orin/csv/7-2_T2_box_contrast_by_calibration.csv
+  T2/agx orin/csv/7-2_T2_box_contrast_by_distance.csv
+  T2/agx orin/csv/7-3_T2_error_by_object_size_bin.csv
+  T2/agx orin/csv/7-3_T2_object_by_algorithm.csv
+  T2/agx orin/csv/7-3_T2_object_material_size.csv
+  T2/desktop pc/csv/0-1_overview_summary.csv
+  T2/desktop pc/csv/0-2_overview_toc.csv
+  T2/desktop pc/csv/0-3_overview_glossary.csv
+  T2/desktop pc/csv/0-4_overview_exclusions.csv
+  T2/desktop pc/csv/1-1-1_pure_multi_track_detail.csv
+  T2/desktop pc/csv/1-1-1_pure_track_by_algorithm.csv
+  T2/desktop pc/csv/1-1_pure_algorithm_min_error_all_detail.csv
+  T2/desktop pc/csv/1-1_pure_algorithm_min_error_min_error.csv
+  T2/desktop pc/csv/1-2_sw_calib_min_error_all_detail.csv
+  T2/desktop pc/csv/1-2_sw_calib_min_error_min_error.csv
+  T2/desktop pc/csv/1-3_hw_calib_min_error_all_detail.csv
+  T2/desktop pc/csv/1-3_hw_calib_min_error_min_error.csv
+  T2/desktop pc/csv/1_algorithm_min_error_all_all_detail.csv
+  T2/desktop pc/csv/1_algorithm_min_error_all_min_error.csv
+  T2/desktop pc/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+  T2/desktop pc/csv/2_sensor_error_and_improvement.csv
+  T2/desktop pc/csv/2_sensor_selected_models_detail.csv
+  T2/desktop pc/csv/3-1_distance_min_error_pure.csv
+  T2/desktop pc/csv/3-2_distance_min_error_sw.csv
+  T2/desktop pc/csv/3-3_distance_min_error_hw.csv
+  T2/desktop pc/csv/3_distance_min_error_all.csv
+  T2/desktop pc/csv/3_distance_min_error_curve_comparison.csv
+  T2/desktop pc/csv/4-1_stage_processing_time_excl_inference.csv
+  T2/desktop pc/csv/4-2_min_error_models_speed.csv
+  T2/desktop pc/csv/4-3_min_error_models_tradeoff.csv
+  T2/desktop pc/csv/4-4_max_speed_models_speed.csv
+  T2/desktop pc/csv/4-5_max_speed_models_tradeoff.csv
+  T2/desktop pc/csv/4_tradeoff_all_models.csv
+  T2/desktop pc/csv/4_tradeoff_highlighted_models.csv
+  T2/desktop pc/csv/5-1_model_pure_fps_all_settings.csv
+  T2/desktop pc/csv/5-1_model_pure_fps_by_backbone.csv
+  T2/desktop pc/csv/5-2_model_vram_all_settings.csv
+  T2/desktop pc/csv/5-2_model_vram_by_backbone.csv
+  T2/desktop pc/csv/5_pure_fps_vram_by_backbone.csv
+  T2/desktop pc/csv/5_pure_fps_vram_correlation.csv
+  T2/desktop pc/csv/6-1_T2_depth_accuracy_all.csv
+  T2/desktop pc/csv/6-1_T2_depth_min_error_by_algorithm.csv
+  T2/desktop pc/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+  T2/desktop pc/csv/6-2_T2_depth_min_error_by_distance.csv
+  T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+  T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+  T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+  T2/desktop pc/csv/7-2_T2_box_contrast_by_algorithm.csv
+  T2/desktop pc/csv/7-2_T2_box_contrast_by_calibration.csv
+  T2/desktop pc/csv/7-2_T2_box_contrast_by_distance.csv
+  T2/desktop pc/csv/7-3_T2_error_by_object_size_bin.csv
+  T2/desktop pc/csv/7-3_T2_object_by_algorithm.csv
+  T2/desktop pc/csv/7-3_T2_object_material_size.csv

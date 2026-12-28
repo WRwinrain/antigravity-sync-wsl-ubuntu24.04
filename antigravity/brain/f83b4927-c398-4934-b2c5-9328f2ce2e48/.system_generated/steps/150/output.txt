@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+32M	for_meeting/01_pipeline_how_it_works
+75M	for_meeting/02_calibration_before_after
+65M	for_meeting/03_algorithm_visual_comparison
+43M	for_meeting/04_distance_and_edge_cases
+4.0K	for_meeting/README.md
+56K	for_meeting/__pycache__
+4.2G	for_meeting/_raw_runs
+52K	for_meeting/build_meeting_data.py
+--- 01~04 TOTAL ---
+32M	for_meeting/01_pipeline_how_it_works
+75M	for_meeting/02_calibration_before_after
+65M	for_meeting/03_algorithm_visual_comparison
+43M	for_meeting/04_distance_and_edge_cases
+4.0K	for_meeting/README.md
+215M	합계

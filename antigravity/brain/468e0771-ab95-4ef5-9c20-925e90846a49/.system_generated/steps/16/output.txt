@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+scripts_report/report_lib/chart_renderer.py:2:"""matplotlib 기반 고해상도 PNG 차트 렌더링 및 한글 폰트 자동 탐지 모듈."""
+scripts_report/report_lib/chart_renderer.py:29:    "NanumGothic",
+scripts_report/report_lib/chart_renderer.py:30:    "NanumBarunGothic",
+scripts_report/report_lib/chart_renderer.py:31:    "NanumSquare",
+scripts_report/report_lib/chart_renderer.py:32:    "NanumSquareRound",
+scripts_report/report_lib/chart_renderer.py:41:    "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
+scripts_report/report_lib/chart_renderer.py:42:    "/usr/share/fonts/truetype/nanum/NanumBarunGothic.ttf",
+scripts_report/report_lib/chart_renderer.py:43:    "/usr/share/fonts/truetype/nanum/NanumSquareR.ttf",
+scripts_report/report_lib/chart_renderer.py:45:    "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
+scripts_report/report_lib/chart_renderer.py:50:    """matplotlib을 Agg 백엔드로 로드하고 한글 폰트를 자동 설정합니다."""
+scripts_report/report_lib/chart_renderer.py:63:    installed_names = {f.name for f in fm.fontManager.ttflist}
+scripts_report/report_lib/chart_renderer.py:92:    return plt, chosen_font or "default (한글 폰트 미탐지)"

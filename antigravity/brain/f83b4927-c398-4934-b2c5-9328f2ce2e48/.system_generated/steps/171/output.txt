@@ -1,0 +1,78 @@
+Command exited with code 0.
+
+Command output:
+ppt/media/image1.png  (0.34 MB)
+ppt/media/image2.png  (0.01 MB)
+ppt/media/image3.png  (0.03 MB)
+ppt/media/image4.png  (0.01 MB)
+ppt/media/media1.mp4  (4.82 MB)
+ppt/media/image5.jpeg  (0.04 MB)
+ppt/media/image6.jpeg  (0.07 MB)
+ppt/media/media2.mp4  (2.62 MB)
+ppt/media/image7.jpeg  (0.03 MB)
+ppt/media/image8.jpeg  (0.39 MB)
+ppt/media/image9.jpeg  (0.40 MB)
+ppt/media/image10.jpeg  (0.41 MB)
+ppt/media/image11.jpeg  (0.47 MB)
+ppt/media/image12.jpeg  (0.40 MB)
+ppt/media/image13.jpeg  (0.39 MB)
+ppt/media/image14.jpeg  (0.48 MB)
+ppt/media/image15.jpeg  (0.25 MB)
+ppt/media/image16.jpeg  (0.27 MB)
+ppt/media/media3.mp4  (3.79 MB)
+ppt/media/image17.jpeg  (0.03 MB)
+ppt/media/image18.jpeg  (0.26 MB)
+ppt/media/image19.jpeg  (0.27 MB)
+ppt/media/image20.jpeg  (0.25 MB)
+ppt/media/image21.jpeg  (0.27 MB)
+ppt/media/image22.jpeg  (0.25 MB)
+ppt/media/image23.jpeg  (0.27 MB)
+ppt/media/image24.jpeg  (0.26 MB)
+ppt/media/image25.jpeg  (0.28 MB)
+ppt/media/image26.jpeg  (0.22 MB)
+ppt/media/image27.jpeg  (0.24 MB)
+ppt/media/image28.jpeg  (0.56 MB)
+ppt/media/image29.jpeg  (0.37 MB)
+ppt/media/image30.jpeg  (0.55 MB)
+ppt/media/image31.jpeg  (0.16 MB)
+ppt/media/image32.jpeg  (0.10 MB)
+﻿약어 / 표기,영문 / 풀네임,설명
+VSR,Very Short Range,초근거리 촬영 구간 (0.3m ~ 1.0m)
+SR,Short Range,근거리 촬영 구간 (1.5m ~ 3.0m)
+Overall,Overall Range,전체 촬영 거리 구간 (0.3m ~ 3.0m)
+MAPE,Mean Absolute Percentage Error (%),평균 절대 백분율 오차율: mean(|예측 - 실측| / 실측 × 100)
+Median,Median Error (%),오차율 중앙값 (이상치에 덜 민감한 대표 오차 지표)
+Std,Standard Deviation (%p),오차율 표준편차 (측정 일관성·안정성 지표)
+Max,Maximum Error (%),최대 오차율 (최악 케이스 오차)
+MAE,Mean Absolute Error (cm),평균 절대 오차 (단위: cm)
+RMSE,Root Mean Square Error (cm),"평균 제곱근 오차 (큰 오차에 가중치를 둔 지표, 단위: cm)"
+AbsRel,Absolute Relative Error (%),순수 깊이(Z) 평균 상대 오차: mean(|Z_pred - Z_gt| / Z_gt × 100)
+Signed Rel Bias,Signed Relative Bias (%),"부호 포함 상대 편향 (+: 과대 추정, -: 과소 추정)"
+SqRel,Squared Relative Error,제곱 상대 오차: mean((Z_pred - Z_gt)² / Z_gt)
+RMSE log,Log-space RMSE,로그 공간 RMSE: sqrt(mean((log Z_pred - log Z_gt)²))
+SiLog,Scale-Invariant Log Error,"스케일 불변 로그 오차 (×100 스케일, 상대 구조 정확도 지표)"
+Spearman ρ,Spearman Rank Correlation,"순위 상관계수 (-1 ~ +1, 1에 가까울수록 단조 순서 일치)"
+δ1 / δ2 / δ3,Delta Threshold Accuracy (%),"max(Z_pred/Z_gt, Z_gt/Z_pred) < 1.25 / 1.25² / 1.25³ 비율"
+ROI Std / IQR,ROI Uniformity (cm),깊이 GT 영역 내 픽셀 표준편차 / 사분위 범위(Q75-Q25)
+FPS,Frames Per Second,"초당 처리 프레임 수 (1000 / 처리시간 ms, 높을수록 빠름)"
+ms,Millisecond,"밀리초 (1/1000초, 소요 시간 단위)"
+VRAM,Video RAM (MB / GB),GPU 메모리 사용량 (가중치 / 피크 할당 Allocated / 피크 예약 Reserved)
+K,Camera Intrinsic Matrix,"카메라 내부 파라미터 행렬 (초점거리 fx, fy 및 주점 cx, cy)"
+Pts,3D Point Cloud Output,모델이 직접 추론하는 3D 포인트 좌표 출력 방식
+Track A,실측 K + Depth,캘리브레이션 실측 K 사용 + 2D 깊이 맵 기반 3D 역투영
+Track B,추정 K + Depth,모델 내부 추정 K 사용 + 2D 깊이 맵 기반 3D 역투영
+Track C,실측 K + 3D Pts,캘리브레이션 실측 K 사용 + 모델 직접 3D 포인트 출력
+Track D,추정 K + 3D Pts,모델 내부 추정 K 사용 + 모델 직접 3D 포인트 출력
+Metric / Relative,절대 깊이 / 상대 깊이,Metric: m 단위 절대 깊이 직접 출력 / Relative: 스케일 미정 상대 깊이(보정 필수)
+Raw,미보정 (순수 알고리즘),센서·SW 보정 없이 모델 원본 출력으로 계산 (raw__none__median)
+SW (sw_anchor),소프트웨어 앵커 보정,알려진 기준점/앵커를 활용한 소프트웨어 스케일 보정
+HW (ToF),하드웨어 센서 보정,Time-of-Flight 거리 센서 기반 깊이 스케일/아핀 보정
+vl53l1x_1d,VL53L1X 1D ToF 센서,단일 구역(1점) 측정 방식의 1D 레이저 ToF 거리 센서
+vl53l5cx_8x8,VL53L5CX 8×8 ToF 센서,64구역(8×8 매트릭스) 다중 구역 측정 방식의 ToF 거리 센서
+scale / affine,전역 스케일 / 아핀 보정기,scale: z' = s·z / affine: z' = s·z + t 전역 선형 보정
+inv_affine,역깊이(Disparity) 아핀 보정기,상대 역깊이(d)를 거리로 변환: z' = 1 / (a·d + b)
+ransac_local_*,RANSAC 국소 보정기,이상치 제거(RANSAC) 및 타겟 주변 국소 영역 기반 보정
+GT,Ground Truth,실측 기준값 (줄자/레이저 거리계 등으로 측정한 참값)
+sg / mt,Single / Multi Object,T1 데이터셋 시나리오 구분: 단일 물체(sg) vs 복수 물체(mt)
+Pitch / Yaw,상하 / 좌우 촬영 각도 (°),"T1 데이터셋 촬영 각도 (Pitch: 30°→-15°, Yaw: -30°→+30°)"
+발산군 (Divergent),고편차 발산 모델 그룹,Short Range(1.5~3.0m) 평균 오차율 > 100% 인 모델·조건 (실외 특화·스케일 발산 등)

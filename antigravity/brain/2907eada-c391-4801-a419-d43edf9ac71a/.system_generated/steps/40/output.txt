@@ -1,0 +1,40 @@
+Duration: 13s
+The search for ""IEEE 802.3bz" OR "5GBASE-T" EEE LPI timing parameters Ts Tw Tq Tr microseconds" returned the following summary:
+In IEEE 802.3 (specifically governed for Energy Efficient Ethernet under **Clause 78**, Table 78-2 and Table 78-4, and corresponding physical layer clauses like Clause 126 for **5GBASE-T** and **2.5GBASE-T**[1]), the Low Power Idle (LPI) timing parameters define the durations for transitioning into and out of power-saving states[2][3]. 
+
+The standard timing symbols are defined as follows:
+* **$T_s$ (Sleep Time):** The time duration for which the transmitter sends sleep signals before entering the quiet state[3].
+* **$T_q$ (Quiet Time):** The period during which the transmitter remains silent (or in a low-power baseline state)[3].
+* **$T_r$ (Refresh Time):** The duration of periodic refresh signals transmitted during LPI to maintain receiver adaptive equalization, timing, and PLL lock[3].
+* **$T_w$ ($T_{w\_phy}$ / Wake Time):** The time required for the PHY to transition from LPI mode back to the active state so that data transmission can resume[4][5].
+
+### Values for 5GBASE-T and 2.5GBASE-T (IEEE 802.3bz)
+Unlike older PHYs (like 1000BASE-T) where timing parameters are fixed absolute microseconds[6], MultiGBASE-T parameters scale proportionally with data rate based on symbol/clock periods[7]. 
+
+From **IEEE Std 802.3 Table 78-2** (Summary of key EEE parameters for PHYs):
+
+* **5GBASE-T ($S = 1$[7]):**
+  * **$T_s$ (Sleep):** $2.04\ \mu\text{s}$ (Min / Max)
+  * **$T_q$ (Quiet):** $3.68\ \mu\text{s}$ (Min / Max) — *Note: part of repetitive internal sub-intervals or operational framework blocks.*
+  * **$T_r$ (Refresh):** $0.64\ \mu\text{s}$ (Min / Max)
+  * **$T_w$ ($T_{w\_phy}$ Wake):** $16.0\ \mu\text{s}$ (Nominal PHY wake-up time minimum; system-level $Tw\_sys$ defaults to this[4] unless negotiated otherwise via LLDP[8]).
+
+* **2.5GBASE-T ($S = 0.5$[7]):**
+  * **$T_s$ (Sleep):** $4.08\ \mu\text{s}$ (Min / Max)
+  * **$T_q$ (Quiet):** $7.36\ \mu\text{s}$ (Min / Max)
+  * **$T_r$ (Refresh):** $1.28\ \mu\text{s}$ (Min / Max)
+  * **$T_w$ ($T_{w\_phy}$ Wake):** $29.44\ \mu\text{s}$ or $32.0\ \mu\text{s}$ depending on exact sublayer block mapping constraints.
+
+*(Note: Exact microsecond figures scale directly with symbol rate parameters specified inside Clause 126 block structures; system architects commonly reference the LLDP data link parameters in Table 78-4 for aggregate buffer management constraints[5].)*
+
+Sources:
+[1] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCFjj1vXLHZvfYP7zhcIBNIce4w7RDD6Y97LzOhD1-JA--J6sgIy67A_0mzo1U-Z5Mh_WuqxaN1cSwr8FHqtXX-pZ_O4F06PfpfXYzVe5AIrLAownvO9UQ7AmnB8C3QIWrnOjz85OIz7ZEJUWT)
+[2] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE1l0WN53rHpL-fBzR4EALgOqRFMyB7jez0RXzq_krlZ3xCO_ptKY4lWQhsaDTHMAWsvVRNgQg3QDQPpxog4Fu4eBZjAMKIch_WyWg3Xs6jiXm1Hny_J3m)
+[3] [ti.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELz_hHbfAH41evt7kXD7BtTr96yE7VBHUrWeSVqJ2WtHLCttZhjsiU4LQK_DrFiwVkLQL71pMogn3x2q6k4FtzI5SgC6t_33SYUPEGK0YaldkNkC1wnS60)
+[4] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnz1TrDDUQiqZi1C_nti0a6TJnwzfdKuJu9glhy0Yan_ZD1qGHP_xBkkolAXaJm-7hsLMjd2oQZgmR0yR9lF_udLusJZoK_UncdnGSvjWOATHWpPzL0uA6EGdewGejFW38B-gI7LGlYrZXM2hvJ1q-NWI-TxsNVSSMO-k=)
+[5] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1rmgySSLOwXzS_zLAM9inwaTYh1lUzrFbOrW_yfxFQ4DHvA_xcAJmvcLnigosoaHewtmCUPNGHCmiRccLfSrVRQhl_vsIjP9-n_Y58aiyxUifYdZ7AfwZro25uClellTXapvS4XXqkA5bOoRJC8EpnEDRAZs3il9Wi20=)
+[6] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnz1TrDDUQiqZi1C_nti0a6TJnwzfdKuJu9glhy0Yan_ZD1qGHP_xBkkolAXaJm-7hsLMjd2oQZgmR0yR9lF_udLusJZoK_UncdnGSvjWOATHWpPzL0uA6EGdewGejFW38B-gI7LGlYrZXM2hvJ1q-NWI-TxsNVSSMO-k=)
+[7] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFndfuE4DOFapI0VwLXJ4W8xpj5UlQEqYTZXaIq5EXMh5xF8BoeLzR1xGrXDMdUd_JNhDIbw7COTC_Rjxp8bkvOiaE1ndrH0E1zzwYna8Dc7iaZSQWqOlcBr6LW0vyUHXs21LO0KdNAws_fAbD1TqH3ZSUnp0OdmLZUACComLDC1ybUiYqtYY_35h9_Z5Bm_DFGubGSOlRZtPlAtcOs3s=)
+[8] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnz1TrDDUQiqZi1C_nti0a6TJnwzfdKuJu9glhy0Yan_ZD1qGHP_xBkkolAXaJm-7hsLMjd2oQZgmR0yR9lF_udLusJZoK_UncdnGSvjWOATHWpPzL0uA6EGdewGejFW38B-gI7LGlYrZXM2hvJ1q-NWI-TxsNVSSMO-k=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Fixed equation table grids: 17
+OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built English v7 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v7.docx (4,407,321 bytes)
+KR fixed equation table grids: 17
+KR OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built Korean v7 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx (4,381,777 bytes)
+[VERIFIED] TSN_GCL_D3QN_Sensors_Draft_en_v7.docx (4.20 MB): XML=OK, bidi=0, oMath=17(IPDV=0,ICDV=2,supHide=3), figs=7/7, tables=['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', 'A1'], banned={}, IPDV_ctx=['ct from standard network IPDV and reported alongside p']
+[VERIFIED] TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx (4.18 MB): XML=OK, bidi=0, oMath=17(IPDV=0,ICDV=2,supHide=3), figs=7/7, tables=['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', 'A1'], banned={}, IPDV_ctx=[]

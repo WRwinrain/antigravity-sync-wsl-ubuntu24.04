@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/sensor_calibration.js:175:        opt.innerText = `📡 ${slot.label || slot.sensor_name || sid} (${slot.sensor_id})${unsetTag}`;
+dataset_manager/static/js/sensor_calibration.js:343:            showToast(t('toast_slot_created', { label: res.slot?.label || res.slot_id }), 'success');
+dataset_manager/static/js/sensor_calibration.js:358:            showToast(t('toast_slot_created_need_calc', { label: res.slot?.label || res.slot_id }), 'info', 5500);
+dataset_manager/static/js/sensor_calibration.js:369:    const newLabel = window.prompt(t('prompt_rename_sensor_slot'), curSlot.label || curSlot.sensor_name || state.activeSensorSlotId);
+dataset_manager/static/js/sensor_calibration.js:430:    const delLabel = state.sensorSlots[slotId]?.label || slotId;
+dataset_manager/static/js/sensor_calibration.js:447:        showToast(t('toast_slot_deleted', { label: delLabel }), 'info');
+dataset_manager/static/js/sensor_calibration.js:676:    const curLabel = state.sensorSlots[state.activeSensorSlotId]?.label || state.currentScenario;
+dataset_manager/static/js/sensor_calibration.js:1286:        return { [sid]: { ...sc, slot_id: sid, label: sc.label || sc.sensor_name || sid } };
+dataset_manager/static/js/sensor_calibration.js:1585:    const label = slot.label || slotId;
+dataset_manager/static/js/sensor_calibration.js:1591:            ? t('confirm_exclude_global_slot', { label })
+dataset_manager/static/js/sensor_calibration.js:1592:            : t('confirm_del_local_sensor_slot', { label }),
+dataset_manager/static/js/sensor_calibration.js:1604:        showToast(t('toast_slot_deleted', { label }), 'info');
+dataset_manager/static/js/i18n.js:316:        new_sc_copy_sensor_label: "기존 시나리오에서 센서 캘리브레이션 복사 (선택)",
+dataset_manager/static/js/i18n.js:319:        sensor_select_label: "지원 센서 종류 선택",
+dataset_manager/static/js/i18n.js:356:        sensor_import_unit_label: "단위:",
+dataset_manager/static/js/i18n.js:419:        sensor_guide_preview_label: "샘플 미리보기",
+dataset_manager/static/js/i18n.js:448:        toast_slot_created: "센서 슬롯 '{label}'을(를) 추가했습니다.",
+dataset_manager/static/js/i18n.js:449:        toast_slot_deleted: "센서 슬롯 '{label}'을(를) 삭제했습니다.",
+dataset_manager/static/js/i18n.js:450:        toast_slot_promoted: "'{label}' 슬롯을 시나리오 전역 센서로 승격했습니다.",
+dataset_manager/static/js/i18n.js:452:        confirm_del_local_sensor_slot: "이 이미지의 개별 센서 슬롯 '{label}'을(를) 삭제하시겠습니까?",
+dataset_manager/static/js/i18n.js:463:        confirm_exclude_global_slot: "이 이미지에서 전역 센서 '{label}'을(를) 제외(삭제)하시겠습니까?\n(나중에 [삭제된 전역 센서 복구] 버튼으로 다시 복원할 수 있습니다.)",
+dataset_manager/static/js/i18n.js:469:        toast_slot_created_need_calc: "센서 슬롯 '{label}' 추가 완료! 내부·외부 파라미터를 계산·저장한 뒤 [모든 이미지에 적용]을 눌러주세요.",
+dataset_manager/static/js/i18n.js:572:        dc_slot_hw_select_label: "연결된 물리 센서 선택",
+dataset_manager/static/js/i18n.js:574:        dc_slot_hw_created_toast: "'{label}' 슬롯 생성 및 내부 파라미터 자동 구성 완료! 이제 외부 파라미터만 입력·저장하세요.",
+dataset_manager/static/js/i18n.js:657:        dc_params_import_slot_label: "센서 슬롯",

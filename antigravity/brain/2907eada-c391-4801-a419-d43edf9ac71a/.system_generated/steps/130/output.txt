@@ -1,0 +1,11 @@
+Duration: 24m59s
+Command exited with code 0.
+
+Command output:
+[M1:default] start (10 seeds x 5 frame modes)
+  [M1:default | payload                | 331.0s] GCL R= -3.36 T1M=0.00% T2M=11.58% TSN= 98.7% | CNC2 R= -4.10 T2M=15.77%
+  [M1:default | jumbo9000_udp          | 306.5s] GCL R= -3.87 T1M=0.00% T2M=12.04% TSN= 97.0% | CNC2 R= -4.77 T2M=16.44%
+  [M1:default | mtu1500_l2             | 295.3s] GCL R= -3.85 T1M=0.00% T2M=12.00% TSN= 96.8% | CNC2 R= -4.79 T2M=16.54%
+  [M1:default | mtu1500_udp            | 293.0s] GCL R= -4.23 T1M=0.00% T2M=12.34% TSN= 95.4% | CNC2 R= -5.33 T2M=17.13%
+  [M1:default | mtu1500_udp_strict9ms  | 268.9s] GCL R= -7.09 T1M=0.00% T2M=15.63% TSN= 95.7% | CNC2 R= -8.75 T2M=21.01%
+[M1:default] DONE in 1494.6s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/fid_m1_default.json

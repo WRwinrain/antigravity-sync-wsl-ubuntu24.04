@@ -1,0 +1,10 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-94
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-94.log
+Log output:
+[v6:WC-MEC10 congested_edge:h0] start | seeds=[42, 100, 2024, 7, 123]
+  [WC-MEC congested_edge:h0 | s=  42 | 304.0s] GCL R=-21.77 T2M=46.07% | CNC1 R=-25.50 | CNC2 R=-23.68 | PPO R=-26.91 T3= 4.5ms
+  [WC-MEC congested_edge:h0 | s= 100 | 287.2s] GCL R=-21.16 T2M=45.65% | CNC1 R=-24.75 | CNC2 R=-23.04 | PPO R=-27.82 T3= 5.3ms
+  [WC-MEC congested_edge:h0 | s=2024 | 258.7s] GCL R=-21.87 T2M=47.09% | CNC1 R=-26.02 | CNC2 R=-24.21 | PPO R=-29.66 T3= 4.7ms
+
+Last progress: 48s ago

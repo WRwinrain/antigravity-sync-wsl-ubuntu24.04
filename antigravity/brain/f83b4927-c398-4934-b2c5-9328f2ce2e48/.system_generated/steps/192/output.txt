@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+=== ppt template.pptx files ===
+  ppt/_rels/presentation.xml.rels
+  ppt/media/image1.png
+  ppt/media/image2.png
+  ppt/media/image3.png
+  ppt/media/image4.png
+  ppt/presentation.xml
+  ppt/slideLayouts/_rels/slideLayout1.xml.rels
+  ppt/slideLayouts/_rels/slideLayout2.xml.rels
+  ppt/slideLayouts/_rels/slideLayout3.xml.rels
+  ppt/slideLayouts/_rels/slideLayout4.xml.rels
+  ppt/slideLayouts/_rels/slideLayout5.xml.rels
+  ppt/slideLayouts/_rels/slideLayout6.xml.rels
+  ppt/slideLayouts/_rels/slideLayout7.xml.rels
+  ppt/slideLayouts/slideLayout1.xml
+  ppt/slideLayouts/slideLayout2.xml
+  ppt/slideLayouts/slideLayout3.xml
+  ppt/slideLayouts/slideLayout4.xml
+  ppt/slideLayouts/slideLayout5.xml
+  ppt/slideLayouts/slideLayout6.xml
+  ppt/slideLayouts/slideLayout7.xml
+  ppt/slides/slide1.xml
+  ppt/slides/slide2.xml
+  ppt/slides/slide3.xml
+  ppt/slides/slide4.xml
+  ppt/slides/slide5.xml
+  ppt/slides/slide6.xml
+Slide size EMU: {'cx': '12192000', 'cy': '6858000'}
+=== data collection PPT video & poster relationships ===
+Slide 2 rels:
+  rId2 video ../media/media1.mp4
+  rId1 media ../media/media1.mp4
+  rId6 image ../media/image5.jpeg
+  rId5 image ../media/image4.png
+Slide 4 rels:
+  rId2 video ../media/media2.mp4
+  rId1 media ../media/media2.mp4
+  rId6 image ../media/image7.jpeg
+  rId5 image ../media/image4.png
+Slide 7 rels:
+  rId2 video ../media/media3.mp4
+  rId1 media ../media/media3.mp4
+  rId6 image ../media/image17.jpeg
+  rId5 image ../media/image4.png
+Slide 13 rels:

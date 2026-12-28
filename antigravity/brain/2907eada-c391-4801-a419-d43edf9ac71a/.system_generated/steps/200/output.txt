@@ -1,0 +1,122 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v5.docx ===
+Sections: 1 | Paras: 174 | Tables: 31
+Paragraph styles: ['MDPI_1.1_article_type', 'MDPI_1.2_title', 'MDPI_1.3_authornames', 'MDPI_1.6_affiliation', 'MDPI_1.7_abstract', 'MDPI_1.8_keywords', 'MDPI_1.9_line', 'MDPI_2.1_heading1', 'MDPI_2.2_heading2', 'MDPI_3.1_text', 'MDPI_3.2_text_no_indent', 'MDPI_3.8_bullet', 'MDPI_4.1.1_one_table_caption', 'MDPI_4.3_table_footer', 'MDPI_5.1.1_one_figure_caption', 'MDPI_5.2_figure', 'MDPI_6.2_back_matter', 'MDPI_6.3_notes', 'MDPI_8.1_references']
+Table styles: ['Normal Table']
+  P  1 [MDPI_1.2_title      ]: TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Netw
+  P  5 [MDPI_1.7_abstract   ]: Abstract: Industrial Internet of Things (IIoT) networks concurrently transport hard real-t
+  P  6 [MDPI_1.8_keywords   ]: Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking
+  P  8 [MDPI_2.1_heading1   ]: 1. Introduction
+  P 16 [MDPI_2.1_heading1   ]: 2. Related Work
+  P 17 [MDPI_2.2_heading2   ]: 2.1. IEEE 802.1Qbv TSN Scheduling and Deterministic TSN-MEC Co-Design
+  P 20 [MDPI_2.2_heading2   ]: 2.2. MEC Partial Offloading, Industry 5.0 Edge Intelligence, and DVFS/EEE Control
+  P 23 [MDPI_2.2_heading2   ]: 2.3. Deep Reinforcement Learning, Action Factorization, and Safety-Constrained Control
+  P 26 [MDPI_4.1.1_one_table_caption]: Table 1. Comparison of representative prior literature and the proposed GCL-D3QN framework
+  P 28 [MDPI_2.1_heading1   ]: 3. System Model and Problem Formulation
+  P 29 [MDPI_2.2_heading2   ]: 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look-Ahead Pipeline
+  P 30 [MDPI_3.1_text       ]: Figure 1 shows the single-hop star-aggregated wired deterministic IIoT sensor network comp
+  P 33 [MDPI_5.1.1_one_figure_caption]: Figure 1. (a) Wired deterministic IIoT topology and hierarchical 5-action GCL-D3QN archite
+  P 34 [MDPI_2.2_heading2   ]: 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Markovian Vision Bursts
+  P 36 [MDPI_4.1.1_one_table_caption]: Table 2. Heterogeneous IIoT sensor traffic classes, physical workloads, and Markovian visi
+  P 37 [MDPI_2.2_heading2   ]: 3.3. TSN GCL Latency, Lindley MEC Queue, Parallel-Slack DVFS, and RFC 3393 IPDV
+  P 41 [MDPI_2.2_heading2   ]: 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model
+  P 43 [MDPI_2.2_heading2   ]: 3.5. Multi-Objective Optimization Problem Formulation
+  P 46 [MDPI_2.1_heading1   ]: 4. Proposed Method: Hierarchical 5-Action GCL-D3QN
+  P 47 [MDPI_2.2_heading2   ]: 4.1. Nine-Dimensional Augmented-State MDP, Metric Rep, and 5-Action Factorization
+  P 49 [MDPI_2.2_heading2   ]: 4.2. Zero-Redundancy 13-dim Class-Aware Context Encoder and Shielded Double-Q Target
+  P 53 [MDPI_2.2_heading2   ]: 4.3. Deterministic CNC Safety Shield, Slot Mapper, Det. EEE, and Pareto Interpolation
+  P 55 [MDPI_2.1_heading1   ]: 5. Experimental Evaluation
+  P 56 [MDPI_2.2_heading2   ]: 5.1. Simulation Setup, Ten-Seed Statistical Protocol, and Baselines
+  P 58 [MDPI_4.1.1_one_table_caption]: Table 3. Five heterogeneous IIoT evaluation scenario presets (10 independent seeds × 30 ev
+  P 60 [MDPI_4.1.1_one_table_caption]: Table 4. Physical system parameters and complete DRL (13-dim 5-action GCL-D3QN and GCL-PPO
+  P 62 [MDPI_2.2_heading2   ]: 5.2. Default Scenario Ten-Seed Multi-Objective Comparison
+  P 63 [MDPI_3.1_text       ]: Table 5 and Figure 2 report 10-seed results on default (M = 15, 50 GHz). GCL-D3QN achieves
+  P 64 [MDPI_4.1.1_one_table_caption]: Table 5. Default scenario (M = 15, 50 GHz) ten-seed multi-objective comparison across all 
+  P 67 [MDPI_5.1.1_one_figure_caption]: Figure 2. Default scenario across all eight online policies including CNC-2Pass (10-seed M
+  P 68 [MDPI_2.2_heading2   ]: 5.3. Cross-Scenario Generalization and Ten-Seed Statistical Significance
+  P 70 [MDPI_4.1.1_one_table_caption]: Table 6. Cross-scenario ten-seed mean performance across four stressed IIoT presets and si
+  P 72 [MDPI_4.1.1_one_table_caption]: Table 7. Paired statistical tests for GCL-D3QN vs. top three baselines (all columns: indep
+  P 75 [MDPI_5.1.1_one_figure_caption]: Figure 3. Five-scenario cross-comparison across six active policies including CNC-2Pass (1
+  P 76 [MDPI_2.2_heading2   ]: 5.4. Convergence, Ten-Seed Ablation, Extended GCL-PPO, and Sensitivity
+  P 77 [MDPI_3.1_text       ]: Figure 4 plots 10-seed training curves (w = 11 moving average, Mean ± 95% CI). Overlaid gr
+  P 79 [MDPI_5.1.1_one_figure_caption]: Figure 4. Ten-seed training curves across four representative scenarios (w = 11, Mean ± 95
+  P 80 [MDPI_3.1_text       ]: Table 8 and Figure 5a–b present our complete 10-seed unconfounded ablation on default and 
+  P 81 [MDPI_4.1.1_one_table_caption]: Table 8. Complete ten-seed unconfounded ablation (default & congested_edge), CNC-2Pass, an
+  P 83 [MDPI_3.1_text       ]: Figure 5c–d sweeps λQ ∈ [0, 1] and θctrl ∈ [0.65, 1.15] over ten seeds on default. In Figu
+  P 85 [MDPI_5.1.1_one_figure_caption]: Figure 5. 2×2 ten-seed ablation and hyperparameter sensitivity: (a) default ablation; (b) 
+  P 86 [MDPI_2.2_heading2   ]: 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and Complexity
+  P 88 [MDPI_4.1.1_one_table_caption]: Table 9. Small-scale restricted exact MINLP oracle comparison (M = 10, 32 GHz; incl. CNC-2
+  P 91 [MDPI_5.1.1_one_figure_caption]: Figure 6. Small-scale restricted exact MINLP oracle (M = 10, 32 GHz): (a) 40-step T2M (−48
+  P 92 [MDPI_2.2_heading2   ]: 5.6. Deployment Robustness (CRN), Overflow, and Work-Conserving MEC Sensitivity
+  P 95 [MDPI_4.1.1_one_table_caption]: Table 10. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on def
+  P 98 [MDPI_5.1.1_one_figure_caption]: Figure 7. Ten-seed CRN zero-shot robustness (Mean ± Std): (a) payload noise ±0–20% (1.9× r
+  P 99 [MDPI_4.1.1_one_table_caption]: Table 11. Five-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) sensitivi
+  P101 [MDPI_2.1_heading1   ]: 6. Discussion
+  P105 [MDPI_2.1_heading1   ]: 7. Conclusions
+  P113 [MDPI_2.1_heading1   ]: Abbreviations
+  P115 [MDPI_2.1_heading1   ]: References
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx ===
+Sections: 1 | Paras: 177 | Tables: 30
+Paragraph styles: ['Heading 1', 'Heading 2', 'Normal']
+Table styles: ['Normal Table']
+  P  4 [Heading 1           ]: Abstract
+  P  8 [Heading 1           ]: 1. 서론 (Introduction)
+  P 16 [Heading 1           ]: 2. 관련 연구 (Related Work)
+  P 17 [Heading 2           ]: 2.1. IEEE 802.1Qbv TSN 스케줄링 및 결정론적 TSN-MEC 공동 설계
+  P 20 [Heading 2           ]: 2.2. MEC 부분 오프로딩, 인더스트리 5.0 엣지 지능 및 DVFS·EEE 최적화
+  P 23 [Heading 2           ]: 2.3. TSN-IIoT에서의 심층 강화학습, 행동 분해 및 안전 제약 제어
+  P 26 [Normal              ]: 표 1. 주요 선행 연구와 제안 기법(GCL-D3QN)의 핵심 교차 계층 기능 비교
+  P 28 [Heading 1           ]: 3. 시스템 모델 및 다목적 최적화 문제 정의 (System Model & Problem Formulation)
+  P 29 [Heading 2           ]: 3.1. 유선 결정론적 IIoT 토폴로지, GCL 구조 및 선행 추론 타임라인
+  P 30 [Normal              ]: 그림 1의 유선 결정론적 IIoT 네트워크는 단일 홉 스타 구조의 M대 이종 스마트 센서 노드(iED, 로컬 flocal = 2.0 GHz), IEEE 802.3
+  P 33 [Normal              ]: 그림 1. (a) 유선 결정론적 IIoT 토폴로지 및 계층적 5-행동 GCL-D3QN 아키텍처(13-dim 클래스 인지 상위 D3QN + 하위 CNC 안전 쉴드·
+  P 34 [Heading 2           ]: 3.2. 이종 센서 트래픽 물리 근거 및 2-상태 마르코프 버스트 모델
+  P 36 [Normal              ]: 표 2. IIoT 네트워크의 3종 이종 센서 트래픽 클래스 및 마르코프 버스트 명세
+  P 38 [Heading 2           ]: 3.3. TSN GCL 지연, Lindley MEC 이월 큐, 병렬 슬랙 DVFS 및 RFC 3393 IPDV
+  P 42 [Heading 2           ]: 3.4. 센서 노드 DVFS 및 IEEE 802.3az EEE 에너지 모델
+  P 44 [Heading 2           ]: 3.5. 다목적 최적화 문제 정식화 (Problem Formulation)
+  P 47 [Heading 1           ]: 4. 제안 기법: 계층적 5-행동 분해 기반 GCL-D3QN (Proposed Method)
+  P 48 [Heading 2           ]: 4.1. 9차원 확장 상태 MDP, 평가 지표 Rep 및 5-행동 공간 분해
+  P 50 [Heading 2           ]: 4.2. 무중복 13-차원 클래스 인지 문맥 인코더 및 Shielded Double-Q 타깃
+  P 54 [Heading 2           ]: 4.3. CNC 안전 쉴드, 소프트 패킹 슬롯 매퍼, 결정론적 EEE 및 파레토 보간
+  P 57 [Heading 1           ]: 5. 실험 환경 및 다목적 성능 평가 (Experimental Evaluation)
+  P 58 [Heading 2           ]: 5.1. 시뮬레이션 설정, 10-시드 통계 프로토콜 및 비교 기법
+  P 60 [Normal              ]: 표 3. 5종 IIoT 네트워크 평가 시나리오 프리셋 명세 (10개 독립 시드 × 30 평가 에피소드)
+  P 62 [Normal              ]: 표 4. 시스템 물리 파라미터 및 DRL(13-dim 5-행동 GCL-D3QN / GCL-PPO) 전체 학습 하이퍼파라미터
+  P 65 [Heading 2           ]: 5.2. 기본 시나리오(default) 10-시드 다목적 성능 비교
+  P 66 [Normal              ]: 표 5·그림 2에서 GCL-D3QN은 Type 1 드랍 0.00%(스위치 슬롯 격리가 클래스 간 간섭을 차단하고, CNC 쉴드가 학습 탐색 드랍을 제거함: Van
+  P 67 [Normal              ]: 표 5. 기본 시나리오(default, M = 15, 50 GHz) 전체 8종 온라인 비교 기법 10-시드 통합 성능 (Mean ± Std, n = 10)
+  P 70 [Normal              ]: 그림 2. 기본 시나리오 전체 8종 온라인 정책(CNC-2Pass 포함, 10-시드 Mean ± Std): (a) Type 2 미스율(CNC-Only 대비 −44
+  P 71 [Heading 2           ]: 5.3. 5종 IIoT 시나리오 교차 비교 및 10-시드 통계 검정
+  P 72 [Normal              ]: 표 6(CNC-2Pass 포함·EEE% 복원·전 시나리오 Max WCET 투명 공개)·표 7·그림 3에서 GCL-D3QN은 CNC-Only 대비 Rep 49/50
+  P 73 [Normal              ]: 표 6. 4종 고부하 시나리오별 6종 핵심 비교 기법(CNC-2Pass 포함) 10-시드 교차 비교 (EEE% 복원·Max WCET 전체 공개; default는 
+  P 75 [Normal              ]: 표 7. GCL-D3QN 대 상위 3종 비교군 쌍체 통계 검정 (전 열 독립 시드 n = 10, df = 9 기준 paired t-검정 pt 및 양측 정확한 Wi
+  P 78 [Normal              ]: 그림 3. 5종 시나리오 6종 활성 정책(CNC-2Pass 포함) 교차 비교(10-시드 Mean ± Std): (a) Rep, (b) Type 2 미스율(% vs
+  P 79 [Heading 2           ]: 5.4. 10-시드 수렴성, 완전 Ablation, 확장 GCL-PPO 및 민감도 분석
+  P 80 [Normal              ]: 그림 4는 10-시드 학습 곡선(w = 11 이동평균, Mean ± 95% CI)을 제시한다. (a)의 탐욕 평가(ε = 0) 체크포인트(오차 막대 ±Std)는 
+  P 82 [Normal              ]: 그림 4. 4개 대표 시나리오 10-시드 학습 곡선(w = 11, Mean ± 95% CI) 및 최종 탐욕 평균(점선; strict_deadline 역시 동일한 
+  P 83 [Normal              ]: 표 8·그림 5(a)–(b)의 10-시드 완전 Ablation은 4가지 핵심 사실을 입증한다: (1) 5-행동 분해+CNC 매핑이 압도적인 통계적 주동력이다(Va
+  P 84 [Normal              ]: 표 8. 10-시드 완전 비교란 Ablation(default & congested_edge), CNC-2Pass 및 4배 예산(1,000 ep) GCL-PPO 
+  P 86 [Normal              ]: 그림 5(c)–(d)는 default 10-시드 λQ ∈ [0, 1] 및 θctrl ∈ [0.65, 1.15] 민감도를 보인다. 그림 5(c)에서 혼합 블렌드(λ
+  P 88 [Normal              ]: 그림 5. 2×2 10-시드 Ablation 및 하이퍼파라미터 민감도: (a) default Ablation, (b) congested_edge Ablation(
+  P 89 [Heading 2           ]: 5.5. 소규모 제약 비선형 MINLP Oracle 대조 및 계산 복잡도 평가
+  P 91 [Normal              ]: 표 9. 소규모 제약 비선형 MINLP Oracle 대조 (M = 10, 32 GHz; CNC-2Pass 포함, 단독 4-스레드 측정)
+  P 94 [Normal              ]: 그림 6. 소규모 MINLP Oracle 비교(M = 10, 32 GHz): (a) 40-스텝 T2M(CNC-Only 대비 −48.2%, CNC-2Pass 대비 
+  P 95 [Heading 2           ]: 5.6. 배포 비이상성 강건성(CRN), 오버플로우 및 Work-Conserving MEC 민감도
+  P 98 [Normal              ]: 표 10. 10-시드 CRN Zero-Shot 배포 비이상성 강건성 요약 (default, Mean; 1행 공유 이상적 기준)
+  P101 [Normal              ]: 그림 7. 10-시드 CRN Zero-Shot 강건성(Mean ± Std): (a) 페이로드 오차 ±0–20%(1.9배 강건, ☆ θctrl = 0.80 T1M 
+  P102 [Normal              ]: 표 11. 5-시드 재학습 Work-Conserving 비상쇄 MEC 공유(WC-MEC) 민감도 분석 (default & congested_edge, Mean ±
+  P104 [Heading 1           ]: 6. 토의 (Discussion)
+  P108 [Heading 1           ]: 7. 결론 (Conclusions)
+  P110 [Heading 1           ]: Back Matter
+  P117 [Heading 1           ]: Abbreviations
+  P119 [Heading 1           ]: References
+  P120 [Normal              ]: 1. Wu, Y.; Dai, H.-N.; Wang, H. Convergence of blockchain and edge computing for secure an
+  P121 [Normal              ]: 2. Serror, M.; Hack, S.; Henze, M.; Schuba, M.; Wehrle, K. Challenges and opportunities in
+  P122 [Normal              ]: 3. Wang, X.; Han, Y.; Leung, V.C.M.; Niyato, D.; Yan, X.; Chen, X. Convergence of edge com
+  P123 [Normal              ]: 4. Mali, B.; Hazra, A.; Mazumdar, N.; Gurusamy, M. Edge computing for latency-critical tas
+  P124 [Normal              ]: 5. Liu, J.; Du, Y.; Yang, K.; Wu, J.; Wang, Y.; Hu, X.; Wang, Z.; Liu, Y.; Sun, P.; Bouker
+  P125 [Normal              ]: 6. IEEE Std 802.3-2022; IEEE Standard for Ethernet (Incorporating IEEE 802.3az EEE and IEE
+  P126 [Normal              ]: 7. Cenedese, A.; Tramarin, F.; Vitturi, S. An Energy Efficient Ethernet strategy based on 

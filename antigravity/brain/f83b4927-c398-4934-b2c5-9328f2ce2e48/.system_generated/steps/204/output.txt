@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+Collecting python-pptx
+  Using cached python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: Pillow>=3.3.2 in /usr/lib/python3/dist-packages (from python-pptx) (10.2.0)
+Collecting XlsxWriter>=0.5.7 (from python-pptx)
+  Downloading xlsxwriter-3.3.7-py3-none-any.whl.metadata (3.2 kB)
+Requirement already satisfied: lxml>=3.1.0 in /usr/lib/python3/dist-packages (from python-pptx) (5.2.1)
+Requirement already satisfied: typing-extensions>=4.9.0 in /usr/lib/python3/dist-packages (from python-pptx) (4.10.0)
+Using cached python_pptx-1.0.2-py3-none-any.whl (472 kB)
+Downloading xlsxwriter-3.3.7-py3-none-any.whl (194 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 194.6/194.6 kB 5.7 MB/s eta 0:00:00
+
+Installing collected packages: XlsxWriter, python-pptx
+Successfully installed XlsxWriter-3.3.7 python-pptx-1.0.2

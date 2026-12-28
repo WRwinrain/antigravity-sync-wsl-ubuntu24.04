@@ -1,0 +1,36 @@
+Command exited with code 1.
+
+Command output:
+{
+  "scenario": "T2_D2.0_CA_S2",
+  "model_tag": "DepthAnythingV3_da3-giant_rel_K",
+  "model_name": "da3-giant",
+  "depth_mode": "relative",
+  "est_K": true,
+  "est_pts": false,
+  "calibrators": "auto",
+  "calib_sources": "all",
+  "eval_scope": "both",
+  "depth_extract_modes": [
+    "median"
+  ],
+  "fg_percentile": 20.0,
+  "conditions": [
+    "vl53l1x_1d__scale__median",
+    "vl53l5cx_8x8__scale__median",
+    "vl53l5cx_8x8__affine__median",
+    "vl53l5cx_8x8__ransac_local_scale__median",
+    "vl53l5cx_8x8__ransac_local_affine__median"
+  ],
+  "depth_eval_count": 0
+}
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:19 .
+drwxr-xr-x 17 winrain winrain 4096 12월 22 18:02 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  5 winrain winrain 4096 12월  2 11:07 base
+drwxr-xr-x  5 winrain winrain 4096 12월 21 17:23 marigold
+  File "<string>", line 10
+    print(f"  Task {t[\"id\"]} ({t[\"name\"]}):")
+                       ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+MDV/hardware/camera_driver.py:797:                img = cv2.imread(str(c))
+MDV/visualize.py:168:    cv2.imwrite(save_path, vis_img)
+MDV/visualize.py:205:        cv2.imwrite(save_path, vis_img)
+MDV/visualize.py:323:    cv2.imwrite(save_path, vis_img)
+MDV/analysis.py:1268:                        cv2.imwrite(
+dataset_manager/compat/mdv_bridge.py:218:def load_default_reference_params() -> Dict[str, Any]:
+dataset_manager/compat/mdv_bridge.py:266:    "load_default_reference_params",
+dataset_manager/routers/images.py:110:    original_bgr = cv2.imread(final_img_path)
+dataset_manager/routers/images.py:126:      original_bgr = cv2.imread(final_img_path)
+dataset_manager/routers/images.py:199:    cv2.imwrite(final_img_path, undist_bgr)
+dataset_manager/routers/images.py:241:  cv2.imwrite(os.path.join(img_folder, active_img_name), raw_bgr)
+dataset_manager/routers/images.py:308:  cv2.imwrite(os.path.join(img_folder, active_img_name), undist_bgr)
+dataset_manager/routers/images.py:365:          cv2.imwrite(os.path.join(img_folder, active_name), undist_bgr)
+dataset_manager/routers/images.py:404:          cv2.imwrite(os.path.join(img_folder, active_name), raw_bgr)
+dataset_manager/routers/dataset_collector.py:20:    load_default_reference_params,
+dataset_manager/routers/dataset_collector.py:73:    return {"status": "success", **load_default_reference_params()}
+dataset_manager/routers/dataset_collector.py:162:    ok = cv2.imwrite(target_path, frame.image_bgr)
+dataset_manager/routers/dataset_collector.py:420:    if not cv2.imwrite(final_img_path, original_bgr):
+dataset_manager/routers/dataset_collector.py:543:        cv2.imwrite(final_img_path, undist_bgr)
+dataset_manager/routers/calibration.py:581:  img = cv2.imread(calib_file)
+dataset_manager/routers/sensor_calibration.py:186:        headers={"Content-Disposition": f'attachment; filename="{filename}"'},
+dataset_manager/routers/sensor_calibration.py:964:  bgr = cv2.imread(img_path)
+dataset_manager/services/raw_storage_service.py:118:    ok = cv2.imwrite(str(out_path), frame.image_bgr)
+dataset_manager/services/raw_storage_service.py:157:    if not cv2.imwrite(str(img_path), bundle.camera_frame.image_bgr):
+dataset_manager/services/calibration_service.py:32:  cleaned = re.sub(r"[^a-zA-Z0-9_\-]", "_", group_id.strip())
+dataset_manager/services/calibration_service.py:460:  img = cv2.imread(img_path)
+dataset_manager/services/calibration_service.py:702:  img = cv2.imread(img_path)
+dataset_manager/services/image_service.py:65:    img_bgr = cv2.imread(src_path)
+dataset_manager/services/image_service.py:71:      cv2.imwrite(tgt_path, resized_bgr)
+dataset_manager/services/sensor_service.py:24:  cleaned = re.sub(r"[^a-zA-Z0-9_\-]", "_", str(raw_id).strip().lower())
+checkerboard/app.py:415:    headers = {"Content-Disposition": f'{disposition}; filename="{filename}"'}

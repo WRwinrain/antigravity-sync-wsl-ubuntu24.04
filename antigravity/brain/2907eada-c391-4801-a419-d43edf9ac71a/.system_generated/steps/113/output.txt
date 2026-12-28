@@ -1,0 +1,8 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-96
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-96.log
+Log output:
+[v6:PPO-Ext-H1 default] start | ep=1000 | seeds=[2025, 314, 999, 512, 77]
+  [PPO-Ext-H1 default | s=2025 | 515.4s] 1000ep R=-10.11 T2M=13.83% T3=24.73ms | T3-Fix R= -3.88 T2M=12.90%
+
+Last progress: 6m24s ago

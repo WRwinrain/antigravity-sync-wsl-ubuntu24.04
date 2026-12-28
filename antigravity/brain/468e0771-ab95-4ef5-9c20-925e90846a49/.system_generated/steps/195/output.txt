@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+ M MDV/__init__.py
+ M MDV/analysis.py
+ M MDV/hardware/camera_driver.py
+ M MDV/hardware/video_sensor_recorder.py
+ M MDV/io.py
+ M MDV/sensors/sw_anchor.py
+ M MDV/visualize.py
+ M README.md
+ M data_collector/README.md
+ M data_collector/build_standalone.py
+ M data_collector/compat/vendored_mdv/io.py
+ M data_collector/compat/vendored_mdv/sensors/__init__.py
+ M data_collector/compat/vendored_mdv/sensors/registry.py
+ M data_collector/compat/vendored_mdv/sensors/tof_zone.py
+ M dataset_manager/README.md
+ M dataset_manager/build_standalone.py
+ M dataset_manager/compat/mdv_bridge.py
+ M dataset_manager/routers/calibration.py
+ M dataset_manager/routers/dataset_collector.py
+ M dataset_manager/routers/images.py
+ M dataset_manager/routers/sensor_calibration.py
+ M dataset_manager/services/calibration_service.py
+ M dataset_manager/services/image_service.py
+ M dataset_manager/services/live_overlay_service.py
+ M dataset_manager/services/raw_storage_service.py
+ M version.md
+?? MDV/text_render.py
+?? data_collector/compat/vendored_mdv/sensors/sw_anchor.py
+?? data_collector/compat/vendored_mdv/text_render.py

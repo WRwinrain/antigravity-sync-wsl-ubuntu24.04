@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+L1578:     parser.add_argument(
+L1587:     parser.add_argument(
+L1593:     parser.add_argument(
+L1599:     parser.add_argument(
+L1605:     parser.add_argument(
+L1615:     parser.add_argument(
+L1620:     parser.add_argument(
+L1625:     parser.add_argument(
+L1630:     parser.add_argument(
+L1636:     parser.add_argument(
+L1642:     parser.add_argument(
+L1648:     parser.add_argument(
+L1654:     parser.add_argument(
+L1660:     parser.add_argument(
+L1668:     parser.add_argument("--worker-task-id", type=int, default=None, help=argparse.SUPPRESS)
+L1669:     parser.add_argument("--worker-models-json", type=str, default=None, help=argparse.SUPPRESS)
+L1670:     parser.add_argument("--worker-scenarios-json", type=str, default=None, help=argparse.SUPPRESS)
+L1671:     parser.add_argument("--worker-report-json", type=str, default=None, help=argparse.SUPPRESS)
+L1672:     parser.add_argument("--save-depth-vis", type=int, default=1, help=argparse.SUPPRESS)
+L1673:     parser.add_argument("--save-dist-vis", type=int, default=1, help=argparse.SUPPRESS)
+L1674:     parser.add_argument("--save-est-k", type=int, default=1, help=argparse.SUPPRESS)
+L1675:     parser.add_argument("--save-depth-npy", type=int, default=0, help=argparse.SUPPRESS)
+L1676:     parser.add_argument("--save-calib-vis", type=int, default=0, help=argparse.SUPPRESS)

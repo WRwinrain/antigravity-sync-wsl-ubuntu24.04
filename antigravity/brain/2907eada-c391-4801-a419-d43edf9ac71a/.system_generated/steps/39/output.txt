@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Type 1 Analytical Worst-Case Bound (Q=0, u=0.5, ideal obs) ===
+default         : sum_omega= 2580.2, tau_edge=1.0751ms, tau_net=0.1556ms, tau_tot_max=1.3400ms (WC-MEC: 1.3400ms)
+heavy_vision    : sum_omega= 4190.2, tau_edge=1.1639ms, tau_net=0.1556ms, tau_tot_max=1.3400ms (WC-MEC: 1.3400ms)
+strict_deadline : sum_omega= 2410.3, tau_edge=1.0043ms, tau_net=0.2612ms, tau_tot_max=1.3400ms (WC-MEC: 1.3400ms)
+congested_edge  : sum_omega= 2580.2, tau_edge=1.4146ms, tau_net=0.1556ms, tau_tot_max=1.5902ms (WC-MEC: 1.3400ms)
+large_scale     : sum_omega= 4900.3, tau_edge=1.1343ms, tau_net=0.2612ms, tau_tot_max=1.4155ms (WC-MEC: 1.3400ms)
+
+=== 2. 600 KB Wire-Level Transmission Time @ 5 Gbps (625,000 B/ms) ===
+Ideal payload (SI 600,000 B)                            : frames=   1, wire= 600000 B -> 0.9600 ms
+L2 1500B MTU (802.1Q tagged, 42B L1/L2 OH)              : frames= 400, wire= 616800 B -> 0.9869 ms
+UDP/IPv4/GVSP over 1500B MTU (1464B eff, 78B total OH)  : frames= 410, wire= 631980 B -> 1.0112 ms
+Jumbo 9000B MTU (GigE Vision std, 8964B eff, 78B OH)    : frames=  67, wire= 605226 B -> 0.9684 ms
+KiB (614,400 B) over 1500B MTU L2                       : frames= 410, wire= 631620 B -> 1.0106 ms
+
+=== 3. Checking v5_master_report.json keys & seed stats ===
+-- Ablation paired stats (default) --
+  vs Vanilla D3QN (Flat 70)            : R diff=+8.332 (pt=0.0000, pW=0.0020, d=+4.14, w=10/10) | EEE diff=+13.15 (w=10/10)
+  vs GCL-PPO (250 ep)                  : R diff=+7.350 (pt=0.0000, pW=0.0020, d=+8.45, w=10/10) | EEE diff=+3.96 (w=10/10)
+  vs CNC-Only (No RL)                  : R diff=+2.551 (pt=0.0000, pW=0.0020, d=+2.73, w=10/10) | EEE diff=-0.03 (w=3/10)
+  vs CNC-2Pass (Iter. BR)              : R diff=+0.738 (pt=0.0247, pW=0.0840, d=+0.85, w=9/10) | EEE diff=+0.02 (w=6/10)
+  vs DQN (Flat 70)                     : R diff=+8.895 (pt=0.0002, pW=0.0020, d=+1.97, w=10/10) | EEE diff=+19.14 (w=10/10)
+  vs DDQN (Flat 70)                    : R diff=+9.278 (pt=0.0000, pW=0.0020, d=+2.59, w=10/10) | EEE diff=+15.82 (w=10/10)
+  vs GCL-D3QN (+Global Mean, 19-dim)   : R diff=-0.217 (pt=0.4237, pW=1.0000, d=-0.27, w=5/10) | EEE diff=+0.00 (w=6/10)
+  vs GCL-D3QN (w/o Class Ctx, 10-dim)  : R diff=-0.085 (pt=0.7589, pW=0.4316, d=-0.10, w=7/10) | EEE diff=+0.01 (w=6/10)
+  vs GCL-D3QN (w/o Det. EEE, 10-act)   : R diff=-0.006 (pt=0.9832, pW=0.1602, d=-0.01, w=8/10) | EEE diff=+2.48 (w=10/10)
+  vs GCL-D3QN (w/o Shielded Mask)      : R diff=-0.128 (pt=0.5943, pW=0.1934, d=-0.17, w=8/10) | EEE diff=+0.01 (w=6/10)
+  vs GCL-D3QN (w/o Coop, α=0)          : R diff=-0.263 (pt=0.3609, pW=0.4922, d=-0.30, w=4/10) | EEE diff=+0.00 (w=5/10)
+-- Ablation paired stats (congested_edge) --
+  vs CNC-Only (No RL)                  : R diff=+5.485 (pt=0.0003, pW=0.0020, d=+1.80, w=10/10) | EEE diff=+0.16 (w=10/10)
+  vs CNC-2Pass (Iter. BR)              : R diff=+4.302 (pt=0.0015, pW=0.0039, d=+1.42, w=9/10) | EEE diff=+0.15 (w=10/10)
+  vs GCL-PPO (250 ep)                  : R diff=+47.859 (pt=0.0003, pW=0.0020, d=+1.84, w=10/10) | EEE diff=+4.28 (w=10/10)
+  vs GCL-D3QN (+Global Mean, 19-dim)   : R diff=+0.310 (pt=0.5627, pW=0.4922, d=+0.19, w=6/10) | EEE diff=+0.00 (w=4/10)
+  vs GCL-D3QN (w/o Class Ctx, 10-dim)  : R diff=+0.571 (pt=0.4544, pW=0.3223, d=+0.25, w=7/10) | EEE diff=-0.01 (w=4/10)
+  vs GCL-D3QN (w/o Det. EEE, 10-act)   : R diff=+1.188 (pt=0.2395, pW=0.1602, d=+0.40, w=8/10) | EEE diff=+13.52 (w=10/10)
+  vs GCL-D3QN (w/o Shielded Mask)      : R diff=+0.967 (pt=0.1898, pW=0.1602, d=+0.45, w=7/10) | EEE diff=+0.01 (w=5/10)
+  vs GCL-D3QN (w/o Coop, α=0)          : R diff=+1.515 (pt=0.2373, pW=0.2754, d=+0.40, w=7/10) | EEE diff=-0.00 (w=5/10)

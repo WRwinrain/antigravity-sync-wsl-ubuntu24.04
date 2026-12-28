@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/build_standalone.py:167:    cleaned = re.sub(
+dataset_manager/routers/images.py:513:  _, buffer = cv2.imencode(".jpg", raw_bgr, [cv2.IMWRITE_JPEG_QUALITY, 92])
+dataset_manager/routers/images.py:555:  _, buffer = cv2.imencode(".jpg", undist_bgr, [cv2.IMWRITE_JPEG_QUALITY, 92])
+dataset_manager/routers/dataset_collector.py:37:    sanitize_group_id,
+dataset_manager/routers/dataset_collector.py:146:    gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:28:    sanitize_distortion_model,
+dataset_manager/routers/calibration.py:29:    sanitize_group_id,
+dataset_manager/routers/calibration.py:90:  target_gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:143:    cfg["distortion_model"] = sanitize_distortion_model(payload.distortion_model)
+dataset_manager/routers/calibration.py:198:  target_gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:354:  gid = sanitize_group_id(group_id)
+dataset_manager/routers/calibration.py:481:  _, buffer = cv2.imencode(".jpg", vis, [cv2.IMWRITE_JPEG_QUALITY, 92])
+dataset_manager/routers/calibration.py:594:  _, buffer = cv2.imencode(".jpg", undist, [cv2.IMWRITE_JPEG_QUALITY, 92])
+dataset_manager/routers/sensor_calibration.py:43:    sanitize_slot_id,
+dataset_manager/routers/sensor_calibration.py:184:        content=content.encode("utf-8"),
+dataset_manager/routers/sensor_calibration.py:1052:    ok, buf = cv2.imencode(".jpg", canvas, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
+dataset_manager/routers/sensor_calibration.py:1055:    b64 = base64.b64encode(buf.tobytes()).decode("ascii")
+dataset_manager/routers/sensor_calibration.py:1162:    ok, buf = cv2.imencode(".jpg", overlay_bgr, [int(cv2.IMWRITE_JPEG_QUALITY), 90])
+dataset_manager/routers/sensor_calibration.py:1165:    b64 = base64.b64encode(buf.tobytes()).decode("ascii")
+dataset_manager/services/calibration_service.py:22:def sanitize_distortion_model(mode: Optional[str]) -> str:
+dataset_manager/services/calibration_service.py:29:def sanitize_group_id(group_id: Optional[str]) -> str:
+dataset_manager/services/calibration_service.py:32:  cleaned = re.sub(r"[^a-zA-Z0-9_\-]", "_", group_id.strip())
+dataset_manager/services/calibration_service.py:37:  gid = sanitize_group_id(group_id)
+dataset_manager/services/calibration_service.py:62:      gid = sanitize_group_id(parts[1])
+dataset_manager/services/calibration_service.py:94:      gid = sanitize_group_id(g.get("group_id", "default" if idx == 0 else f"group_{idx + 1}"))
+dataset_manager/services/calibration_service.py:131:      gid = sanitize_group_id(dname)
+dataset_manager/services/calibration_service.py:145:  active_gid = sanitize_group_id(raw.get("active_group_id", "default"))
+dataset_manager/services/calibration_service.py:161:      "distortion_model": sanitize_distortion_model(
+dataset_manager/services/calibration_service.py:175:        "group_id": sanitize_group_id(g.get("group_id")),
+dataset_manager/services/calibration_service.py:183:  active_gid = sanitize_group_id(cfg_data.get("active_group_id", "default"))
+dataset_manager/services/calibration_service.py:200:      "distortion_model": sanitize_distortion_model(
+dataset_manager/services/calibration_service.py:804:  target_gid = sanitize_group_id(
+dataset_manager/services/calibration_service.py:807:  resolved_dist_model = sanitize_distortion_model(
+dataset_manager/services/live_overlay_service.py:325:            ok, buf = cv2.imencode(".jpg", placeholder, [cv2.IMWRITE_JPEG_QUALITY, 82])
+dataset_manager/services/live_overlay_service.py:427:            ok, buf = cv2.imencode(".jpg", canvas, [cv2.IMWRITE_JPEG_QUALITY, 90])
+dataset_manager/services/live_overlay_service.py:606:        ok, buf = cv2.imencode(".jpg", canvas, [cv2.IMWRITE_JPEG_QUALITY, jpeg_q])
+dataset_manager/services/sensor_service.py:21:def sanitize_slot_id(raw_id: Optional[str], fallback: str = "sensor_1") -> str:
+dataset_manager/services/sensor_service.py:24:  cleaned = re.sub(r"[^a-zA-Z0-9_\-]", "_", str(raw_id).strip().lower())
+dataset_manager/services/sensor_service.py:25:  cleaned = re.sub(r"_+", "_", cleaned).strip("_")
+dataset_manager/services/sensor_service.py:32:  base = sanitize_slot_id(base_id, fallback="sensor")
+dataset_manager/services/sensor_service.py:83:      clean_id = sanitize_slot_id(sid, fallback="sensor_1")
+dataset_manager/services/sensor_service.py:87:    legacy_id = sanitize_slot_id(
+MDV/sensors/tof_zone.py:21:        cleaned = re.sub(r"#.*$", "", line).strip()
+MDV/sensors/registry.py:114:        guide["sample_size_bytes"] = len(content_str.encode("utf-8"))
+MDV/estimators/metadepth.py:214:                    new_key = re.sub(r"\.layer_(\d+)\.", r".\1.", new_key)
+MDV/env.py:232:    return re.sub(r"[-_.\s]+", "", name.strip().lower())
+scripts_report/report_lib/excel_exporter.py:32:    cleaned = re.sub(r"[:\\/?*\[\]]", "_", name).strip()[:31]
+scripts_report/report_lib/loader.py:221:    return re.sub(r"^\d+\.\s*", "", base).strip()
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:21:        cleaned = re.sub(r"#.*$", "", line).strip()
+data_collector/compat/vendored_mdv/sensors/registry.py:112:        guide["sample_size_bytes"] = len(content_str.encode("utf-8"))

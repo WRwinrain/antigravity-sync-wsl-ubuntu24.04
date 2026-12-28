@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+================ desktop pc ================
+  [3-3_distance_min_error_hw.csv] hits (2):
+    최소 평균 오차율 (MAPE, %)=4.82% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=DepthAnythingV2 | 세부 모델 및 세팅=dav2-metric-outdoor-base [A] | 보정 조건=vl53l1x_1d/scale
+    최소 평균 오차율 (MAPE, %)=3.24% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=UniDepthV2 | 세부 모델 및 세팅=unidepth-v2-vitb14 [B(K)] | 보정 조건=vl53l1x_1d/scale
+  [3_distance_min_error_all.csv] hits (2):
+    최소 평균 오차율 (MAPE, %)=4.82% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=DepthAnythingV2 | 세부 모델 및 세팅=dav2-metric-outdoor-base [A] | 보정 조건=vl53l1x_1d/scale
+    최소 평균 오차율 (MAPE, %)=3.24% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=UniDepthV2 | 세부 모델 및 세팅=unidepth-v2-vitb14 [B(K)] | 보정 조건=vl53l1x_1d/scale
+  [3_distance_min_error_curve_comparison.csv] hits (4):
+    HW 보정 최소 MAPE (%)=4.82% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m)
+    전체(보정 포함) 최소 MAPE (%)=4.82% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m)
+    HW 보정 최소 MAPE (%)=3.24% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m)
+    전체(보정 포함) 최소 MAPE (%)=3.24% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m)
+================ agx orin ================
+  [3-3_distance_min_error_hw.csv] hits (2):
+    최소 평균 오차율 (MAPE, %)=4.83% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=DepthAnythingV2 | 세부 모델 및 세팅=dav2-metric-outdoor-base [A] | 보정 조건=vl53l1x_1d/scale
+    최소 평균 오차율 (MAPE, %)=3.25% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=UniDepthV2 | 세부 모델 및 세팅=unidepth-v2-vitb14 [B(K)] | 보정 조건=vl53l1x_1d/scale
+  [3_distance_min_error_all.csv] hits (2):
+    최소 평균 오차율 (MAPE, %)=4.83% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=DepthAnythingV2 | 세부 모델 및 세팅=dav2-metric-outdoor-base [A] | 보정 조건=vl53l1x_1d/scale
+    최소 평균 오차율 (MAPE, %)=3.25% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m) | 최소 오차율 알고리즘=UniDepthV2 | 세부 모델 및 세팅=unidepth-v2-vitb14 [B(K)] | 보정 조건=vl53l1x_1d/scale
+  [3_distance_min_error_curve_comparison.csv] hits (4):
+    HW 보정 최소 MAPE (%)=4.83% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m)
+    전체(보정 포함) 최소 MAPE (%)=4.83% | distance_m=0.3m | 거리 구간=VSR (0.3~1.0m)
+    HW 보정 최소 MAPE (%)=3.25% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m)
+    전체(보정 포함) 최소 MAPE (%)=3.25% | distance_m=0.5m | 거리 구간=VSR (0.3~1.0m)

@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+pptx MISSING: No module named 'pptx'
+Matplotlib created a temporary config/cache directory at /tmp/matplotlib-d16opvuh because the default path (/home/winrain/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+matplotlib OK: 3.6.3
+PIL OK: 10.2.0
+cv2 MISSING: No module named 'cv2'
+lrwxrwxrwx 1 winrain winrain 53 12월  2 11:04 venvs/base/bin/python -> /home/winrain/miniconda3/envs/unidepth/bin/python3.10

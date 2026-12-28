@@ -1,0 +1,19 @@
+Task: f83b4927-c398-4934-b2c5-9328f2ce2e48/task-134
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/f83b4927-c398-4934-b2c5-9328f2ce2e48/.system_generated/tasks/task-134.log
+Log output:
+<truncated 33 lines>
+ated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+xFormers not available
+xFormers not available
+/home/winrain/miniconda3/envs/patchrefiner/lib/python3.10/site-packages/timm/models/_factory.py:117: UserWarning: Mapping deprecated model name tf_efficientnet_b5_ap to current tf_efficientnet_b5.ap_in1k.
+  model = create_fn(
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv, depth_eval_summary_T2_D0.3_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt (N=3건, AbsRel=2535.10%, RMSE=760.59cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+
+Last progress: 34s ago

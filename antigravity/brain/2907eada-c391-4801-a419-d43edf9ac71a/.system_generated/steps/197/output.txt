@@ -1,0 +1,78 @@
+Command exited with code 0.
+
+Command output:
+[Assemble] Wrote /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/fidelity_modules_1to4.json
+[v6:Merge] ALL DONE -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/v6_validation_report.json
+================ 1. WC-MEC 10-SEED ================
+
+--- WC-MEC default (n=10) ---
+  GCL-PPO (SOTA PG)     : R= -5.28±0.87 | T2M=11.34±1.77% | P99=18.44 | EQ=0.14 | T3=3.00 | EEE=88.7% | Shares(T1/T2/T3)=48.0/50.4/1.6% | maxT1=1.700
+  CNC-Only (No RL)      : R= -6.07±0.31 | T2M=19.23±0.71% | P99=19.61 | EQ=0.28 | T3=2.98 | EEE=87.7% | Shares(T1/T2/T3)=48.0/47.7/4.3% | maxT1=1.700
+  CNC-2Pass (Iter. BR)  : R= -4.81±0.31 | T2M=15.10±0.71% | P99=19.47 | EQ=0.23 | T3=2.95 | EEE=87.7% | Shares(T1/T2/T3)=48.0/47.8/4.3% | maxT1=1.700
+  GCL-D3QN (Proposed)   : R= -4.23±0.65 | T2M=12.18±1.24% | P99=18.68 | EQ=0.16 | T3=2.87 | EEE=88.4% | Shares(T1/T2/T3)=48.0/49.6/2.4% | maxT1=1.700
+  GCL-D3QN vs CNC-Only (No RL)    : R Δ=+1.84 [+1.39,+2.29] pt=0.0000 pW=0.0020 d=+2.93 w=10/10 | T2M Δ=-7.05 pt=0.0000 pW=0.0020 w=10/10
+  GCL-D3QN vs CNC-2Pass (Iter. BR): R Δ=+0.59 [+0.15,+1.02] pt=0.0147 pW=0.0137 d=+0.95 w=8/10 | T2M Δ=-2.92 pt=0.0000 pW=0.0020 w=10/10
+  GCL-D3QN vs GCL-PPO (SOTA PG)   : R Δ=+1.05 [+0.43,+1.68] pt=0.0041 pW=0.0098 d=+1.21 w=9/10 | T2M Δ=+0.84 pt=0.2500 pW=0.5566 w=5/10
+
+--- WC-MEC congested_edge (n=10) ---
+  GCL-PPO (SOTA PG)     : R=-30.64±5.79 | T2M=56.96±9.22% | P99=26.84 | EQ=3.05 | T3=5.08 | EEE=87.2% | Shares(T1/T2/T3)=48.0/47.1/4.8% | maxT1=1.700
+  CNC-Only (No RL)      : R=-25.53±0.61 | T2M=55.50±0.92% | P99=25.78 | EQ=3.60 | T3=3.84 | EEE=88.1% | Shares(T1/T2/T3)=48.0/49.1/2.8% | maxT1=1.700
+  CNC-2Pass (Iter. BR)  : R=-23.66±0.56 | T2M=51.00±0.94% | P99=25.45 | EQ=3.17 | T3=3.72 | EEE=88.1% | Shares(T1/T2/T3)=48.0/49.0/3.0% | maxT1=1.700
+  GCL-D3QN (Proposed)   : R=-21.00±0.73 | T2M=45.43±1.16% | P99=25.01 | EQ=2.09 | T3=3.05 | EEE=88.6% | Shares(T1/T2/T3)=48.0/50.2/1.8% | maxT1=1.700
+  GCL-D3QN vs CNC-Only (No RL)    : R Δ=+4.52 [+3.92,+5.13] pt=0.0000 pW=0.0020 d=+5.36 w=10/10 | T2M Δ=-10.07 pt=0.0000 pW=0.0020 w=10/10
+  GCL-D3QN vs CNC-2Pass (Iter. BR): R Δ=+2.66 [+2.06,+3.25] pt=0.0000 pW=0.0020 d=+3.19 w=10/10 | T2M Δ=-5.56 pt=0.0000 pW=0.0020 w=10/10
+  GCL-D3QN vs GCL-PPO (SOTA PG)   : R Δ=+9.64 [+5.16,+14.11] pt=0.0009 pW=0.0039 d=+1.54 w=9/10 | T2M Δ=-11.53 pt=0.0051 pW=0.0059 w=9/10
+
+================ 2. 1000-EP GCL-PPO 10-SEED ================
+--- default (n=10) ---
+  1000-ep PPO: R=-10.50±0.52 | T2M=14.27±1.20% | P99=18.09 | T3=24.95±0.35 | EEE=85.2% | TSN=98.8%
+  T3-Fix 250 : R= -4.01±0.40 | T2M=13.24±1.47% | P99=17.83
+--- congested_edge (n=10) ---
+  1000-ep PPO: R=-55.31±20.07 | T2M=80.83±14.81% | P99=31.20 | T3=38.18±5.89 | EEE=85.2% | TSN=98.7%
+  T3-Fix 250 : R=-55.20±23.04 | T2M=84.37±14.47% | P99=34.01
+
+================ 3. FRAME-LEVEL VALIDATION (10-SEED) ================
+--- default ---
+  payload               : GCL R= -3.36 T1M=0.00% T2M=11.58% P99=17.82 ICDV=2.02 TSN=98.7% | CNC2 R= -4.10 T2M=15.77% | CNC1 R= -5.91 T2M=20.69% | PPO R=-10.71 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0840/0.0039
+  jumbo9000_udp         : GCL R= -3.87 T1M=0.00% T2M=12.04% P99=18.36 ICDV=2.08 TSN=97.0% | CNC2 R= -4.77 T2M=16.44% | CNC1 R= -6.56 T2M=21.29% | PPO R=-11.44 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0645/0.0080
+  mtu1500_l2            : GCL R= -3.85 T1M=0.00% T2M=12.00% P99=18.28 ICDV=2.07 TSN=96.8% | CNC2 R= -4.79 T2M=16.54% | CNC1 R= -6.60 T2M=21.37% | PPO R=-11.39 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0645/0.0039
+  mtu1500_udp           : GCL R= -4.23 T1M=0.00% T2M=12.34% P99=18.68 ICDV=2.11 TSN=95.4% | CNC2 R= -5.33 T2M=17.13% | CNC1 R= -7.15 T2M=21.93% | PPO R=-11.91 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0273/0.0039
+  mtu1500_udp_strict9ms : GCL R= -7.09 T1M=0.00% T2M=15.63% P99=22.13 ICDV=2.69 TSN=95.7% | CNC2 R= -8.75 T2M=21.01% | CNC1 R=-10.68 T2M=25.73% | PPO R=-15.75 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0020
+--- heavy_vision ---
+  payload               : GCL R=-15.31 T1M=0.00% T2M=24.55% P99=19.50 ICDV=2.28 TSN=91.4% | CNC2 R=-18.93 T2M=33.44% | CNC1 R=-21.61 T2M=38.77% | PPO R=-41.88 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0039
+  jumbo9000_udp         : GCL R=-18.30 T1M=0.00% T2M=26.36% P99=21.24 ICDV=2.49 TSN=78.8% | CNC2 R=-23.20 T2M=36.42% | CNC1 R=-26.31 T2M=41.90% | PPO R=-48.18 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0020
+  mtu1500_l2            : GCL R=-18.40 T1M=0.00% T2M=26.43% P99=21.28 ICDV=2.49 TSN=78.0% | CNC2 R=-23.33 T2M=36.57% | CNC1 R=-26.46 T2M=42.03% | PPO R=-48.29 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0020
+  mtu1500_udp           : GCL R=-19.41 T1M=0.00% T2M=27.11% P99=21.70 ICDV=2.56 TSN=74.3% | CNC2 R=-24.71 T2M=37.71% | CNC1 R=-27.86 T2M=43.17% | PPO R=-49.61 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0020
+  mtu1500_udp_strict9ms : GCL R=-29.63 T1M=0.00% T2M=35.18% P99=26.35 ICDV=4.18 TSN=85.0% | CNC2 R=-36.55 T2M=46.42% | CNC1 R=-39.91 T2M=51.43% | PPO R=-60.44 | vsCNC1 pW(R/T2)=0.0020/0.0020 | vsCNC2 pW(R/T2)=0.0039/0.0020
+
+================ 4. EEE LPI SENSITIVITY (10-SEED) ================
+--- default ---
+  v5_surrogate          : GCL EEE=89.04% E=0.0871J R= -3.36 | CNC2 EEE=89.02% R= -4.10 | CNC1 EEE=89.07% R= -5.91
+  lpi_5g_spec_ref3.1pct : GCL EEE=85.80% E=0.0901J R= -3.59 | CNC2 EEE=85.77% R= -4.33 | CNC1 EEE=85.80% R= -6.13
+  lpi_5g_ref10pct       : GCL EEE=79.87% E=0.0954J R= -4.02 | CNC2 EEE=79.83% R= -4.74 | CNC1 EEE=79.87% R= -6.54
+  lpi_min_idle_1.0ms    : GCL EEE=85.36% E=0.0905J R= -3.63 | CNC2 EEE=85.32% R= -4.36 | CNC1 EEE=85.36% R= -6.17
+  lpi_min_idle_2.5ms    : GCL EEE=84.29% E=0.0914J R= -3.70 | CNC2 EEE=83.97% R= -4.45 | CNC1 EEE=83.94% R= -6.25
+  lpi_min_idle_5.0ms    : GCL EEE=77.45% E=0.0976J R= -4.17 | CNC2 EEE=76.98% R= -4.91 | CNC1 EEE=76.94% R= -6.68
+--- heavy_vision ---
+  v5_surrogate          : GCL EEE=81.94% E=0.1460J R=-15.31 | CNC2 EEE=81.58% R=-18.93 | CNC1 EEE=81.55% R=-21.61
+  lpi_5g_spec_ref3.1pct : GCL EEE=79.22% E=0.1495J R=-15.49 | CNC2 EEE=78.89% R=-19.10 | CNC1 EEE=78.86% R=-21.77
+  lpi_5g_ref10pct       : GCL EEE=74.26% E=0.1559J R=-15.82 | CNC2 EEE=73.96% R=-19.41 | CNC1 EEE=73.94% R=-22.07
+  lpi_min_idle_1.0ms    : GCL EEE=78.92% E=0.1499J R=-15.52 | CNC2 EEE=78.58% R=-19.12 | CNC1 EEE=78.55% R=-21.79
+  lpi_min_idle_2.5ms    : GCL EEE=78.30% E=0.1507J R=-15.55 | CNC2 EEE=77.97% R=-19.15 | CNC1 EEE=77.95% R=-21.82
+  lpi_min_idle_5.0ms    : GCL EEE=76.16% E=0.1535J R=-15.65 | CNC2 EEE=75.92% R=-19.24 | CNC1 EEE=75.90% R=-21.89
+
+================ 5. CAUSAL DVFS VS ORACLE DVFS (10-SEED) ================
+  ideal_0pct        : GCL Ora= -3.36(11.58%) Cau= -3.36(11.58%, T1M=0.00%) | CNC1 Ora= -5.91(20.69%) Cau= -5.91(20.69%) | PPO Cau=-10.71
+  noise_5pct        : GCL Ora= -3.54(11.77%) Cau= -3.68(12.08%, T1M=0.00%) | CNC1 Ora= -6.31(21.52%) Cau= -6.52(21.90%) | PPO Cau=-11.05
+  noise_10pct       : GCL Ora= -3.71(11.89%) Cau= -4.27(13.42%, T1M=0.00%) | CNC1 Ora= -6.68(22.12%) Cau= -7.28(23.46%) | PPO Cau=-11.70
+  noise_20pct_th85  : GCL Ora= -4.32(12.53%) Cau= -5.90(16.41%, T1M=0.48%) | CNC1 Ora= -7.69(23.46%) Cau= -9.10(26.41%) | PPO Cau=-13.08
+  noise_20pct_th80  : GCL Ora= -4.43(13.14%) Cau= -6.05(17.16%, T1M=0.00%) | CNC1 Ora= -7.84(24.24%) Cau= -9.21(27.11%) | PPO Cau=-13.27
+  drift_100us       : GCL Ora= -4.24(12.60%) Cau= -4.25(12.59%, T1M=0.00%) | CNC1 Ora= -6.95(21.82%) Cau= -6.97(21.81%) | PPO Cau=-11.94
+
+================ 6. COMPOUND SAFETY STRESS (10-SEED) ================
+  default_noise20_drift100_th85   : GCL T1M=0.44% (maxT1=2.119ms) T2M=17.16% R= -6.43 | CNC2 T1M=0.42% T2M=23.35% R= -8.34 | CNC1 R= -9.61
+  default_noise20_drift100_th80   : GCL T1M=0.00% (maxT1=1.995ms) T2M=17.81% R= -6.59 | CNC2 T1M=0.00% T2M=24.12% R= -8.47 | CNC1 R= -9.80
+  congested_noise20_drift100_th85 : GCL T1M=0.44% (maxT1=2.119ms) T2M=51.21% R=-20.57 | CNC2 T1M=0.42% T2M=63.67% R=-25.44 | CNC1 R=-26.67
+  congested_noise20_drift100_th80 : GCL T1M=0.00% (maxT1=1.995ms) T2M=52.31% R=-20.90 | CNC2 T1M=0.00% T2M=64.23% R=-25.55 | CNC1 R=-26.63
+  strict_noise20_drift100_th85    : GCL T1M=0.49% (maxT1=2.119ms) T2M=30.28% R= -5.00 | CNC2 T1M=0.49% T2M=33.50% R= -5.67 | CNC1 R= -6.27
+  strict_noise20_drift100_th80    : GCL T1M=0.00% (maxT1=1.994ms) T2M=32.72% R= -5.40 | CNC2 T1M=0.00% T2M=35.72% R= -5.98 | CNC1 R= -6.63

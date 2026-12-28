@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+[OK] 생성 완료: /home/winrain/projects/MonoDistVision/for_meeting/주토스_Track2_2차검증_결과보고.pptx (총 21장, 22.47 MB)

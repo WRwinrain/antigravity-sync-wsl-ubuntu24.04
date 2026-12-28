@@ -1,0 +1,7 @@
+Duration: 6m3s
+Command exited with code 0.
+
+Command output:
+[ROLE:default        | 178.2s] D3QN+Soft= -3.36/11.58% (TSN 98.7%) | D3QN+RR=-15.11/33.37% (TSN 83.5%) | CNC+Soft= -5.91/20.69% | CNC+RR=-15.30/36.35%
+[ROLE:congested_edge | 181.4s] D3QN+Soft=-17.77/46.39% (TSN 98.8%) | D3QN+RR=-30.51/64.23% (TSN 84.2%) | CNC+Soft=-23.26/61.50% | CNC+RR=-27.77/61.72%
+[ROLE] DONE in 359.6s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v7_validation/shards/v7_role.json

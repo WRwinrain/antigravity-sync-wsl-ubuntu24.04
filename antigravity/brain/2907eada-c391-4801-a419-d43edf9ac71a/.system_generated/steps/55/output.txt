@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v5.docx | words: 12465 | tables: 31
+  app.xml Pages: 7
+  app.xml Words: 2485
+  app.xml Characters: 14167
+  app.xml Paragraphs: 33
+TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx | words: 10136 | tables: 30
+  app.xml Pages: 1
+  app.xml Words: 0
+  app.xml Characters: 0
+  app.xml Paragraphs: 0

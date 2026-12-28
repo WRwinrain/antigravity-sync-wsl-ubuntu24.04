@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+TSN_GCL_D3QN_Sensors_Draft_en_v5.docx | media files: ['word/media/image1.png', 'word/media/image10.png', 'word/media/image11.png', 'word/media/image2.png', 'word/media/image3.png', 'word/media/image4.png', 'word/media/image5.png', 'word/media/image6.png', 'word/media/image7.png', 'word/media/image8.png', 'word/media/image9.png']
+TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx | media files: ['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png', 'word/media/image4.png', 'word/media/image5.png', 'word/media/image6.png', 'word/media/image7.png']

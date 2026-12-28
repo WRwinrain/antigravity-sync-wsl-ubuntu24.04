@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+KR sectPr: <ns0:sectPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main" ns0:rsidR="00FC693F" ns0:rsidRPr="0006063C" ns0:rsidSect="00034616"><ns0:pgSz ns0:w="12240" ns0:h="15840" /><ns0:pgMar ns0:top="893" ns0:right="979" ns0:bottom="893" ns0:left="979" ns0:header="720" ns0:footer="720" ns0:gutter="0" /><ns0:cols ns0:space="720" /><ns0:docGrid ns0:linePitch="360" /></ns0:sectPr>

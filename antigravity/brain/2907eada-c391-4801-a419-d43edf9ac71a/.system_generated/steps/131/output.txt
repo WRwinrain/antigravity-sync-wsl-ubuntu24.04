@@ -1,0 +1,11 @@
+Duration: 31m2s
+Command exited with code 0.
+
+Command output:
+[M1:heavy_vision] start (10 seeds x 5 frame modes)
+  [M1:heavy_vision | payload                | 414.4s] GCL R=-15.31 T1M=0.00% T2M=24.55% TSN= 91.4% | CNC2 R=-18.93 T2M=33.44%
+  [M1:heavy_vision | jumbo9000_udp          | 375.2s] GCL R=-18.30 T1M=0.00% T2M=26.36% TSN= 78.8% | CNC2 R=-23.20 T2M=36.42%
+  [M1:heavy_vision | mtu1500_l2             | 387.1s] GCL R=-18.40 T1M=0.00% T2M=26.43% TSN= 78.0% | CNC2 R=-23.33 T2M=36.57%
+  [M1:heavy_vision | mtu1500_udp            | 340.6s] GCL R=-19.41 T1M=0.00% T2M=27.11% TSN= 74.3% | CNC2 R=-24.71 T2M=37.71%
+  [M1:heavy_vision | mtu1500_udp_strict9ms  | 340.4s] GCL R=-29.63 T1M=0.00% T2M=35.18% TSN= 85.0% | CNC2 R=-36.55 T2M=46.42%
+[M1:heavy_vision] DONE in 1857.8s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/fid_m1_heavy_vision.json

@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+635-    depth_mode: str,
+636-    calib_mode: str = "both",
+637-) -> Optional[str]:
+638-    """[2-3] 보정기(Calibrator) 조합 전략을 선택받습니다 (calib_mode에 따라 Raw 포함 여부 자동 반영)."""
+639-    include_raw = (calib_mode == "both" and depth_mode != "relative")
+640-
+641-    print("\n  [보정기 알고리즘 전략 선택]")
+642-    if include_raw:
+643:        print("    [1 / auto / Enter] 미보정(Raw) + 보정기 전체 자동 비교 (calibrators='auto')")
+644-        print("    [2 / scale]        미보정 + 스케일 보정만 (none,scale)")
+645-        print("    [3 / affine]       미보정 + 아핀/국소 RANSAC 아핀 (none,affine,ransac_local_affine)")
+646-        if depth_mode == "all":
+647-            print("    [4 / default]      절대 깊이=미보정만, 상대 깊이=보정 자동 (기존 기본 방식)")
+648-    else:
+649:        print("    [1 / auto / Enter] 보정기 전체 자동 적용 — 미보정 제외 (calibrators='auto_calibrated')")
+650-        print("    [2 / scale]        단순 스케일 보정만 (scale)")
+651-        print("    [3 / affine]       아핀 + 국소 RANSAC 아핀 (affine,ransac_local_affine)")
+652-    print("    ※ 직접 입력 가능: 예) scale,affine 또는 none,scale,ransac_local_affine,inv_affine,ransac_local_inv_affine")
+653-
+654-    valid_cals = {
+655-        "auto",
+656-        "auto_calibrated",
+657-        "auto_calib",
+--
+668-    while True:
+669-        try:
+670-            ans = input("  ▶ 보정기 전략 선택 [기본값: 1(auto)]: ").strip().lower()
+671-        except EOFError:
+672-            ans = "1"
+673-
+674-        if include_raw:
+675-            if ans in ("", "1", "auto"):
+676:                print("  → 보정기 전략: calibrators='auto' (미보정 + 보정 동시 비교)")
+677-                return "auto"
+678-            if ans in ("2", "scale"):
+679:                print("  → 보정기 전략: calibrators='none,scale'")
+680-                return "none,scale"
+681-            if ans in ("3", "affine"):
+682:                print("  → 보정기 전략: calibrators='none,affine,ransac_local_affine'")
+683-                return "none,affine,ransac_local_affine"
+684-            if depth_mode == "all" and ans in ("4", "default"):
+685-                print("  → 보정기 전략: 기본값 (절대=미보정만, 상대=자동 보정)")
+686-                return None
+687-        else:
+688-            if ans in ("", "1", "auto", "auto_calibrated", "auto_calib"):

@@ -1,0 +1,660 @@
+Duration: 24m7s
+Command exited with code 0.
+
+Command output:
+============================================================================
+[Step 1] 대표 5종 모델 × 4개 거리(0.3m/1.0m/2.0m/3.0m) 이미지 생성 시작
+  - 출력 경로 (격리): /home/winrain/projects/MonoDistVision/for_meeting/_raw_runs
+  - 보호 대상 (비손상): /home/winrain/projects/MonoDistVision/test_result
+============================================================================
+
+[Run] 1/3. Metric 메인 파이프라인 대표 — UniDepthV2 vits14 (depth + dist + ToF/SW 오버레이·피팅)
+  CMD: /usr/bin/python3 -u /home/winrain/projects/MonoDistVision/execute_all.py --depth-mode metric --calibrators none,scale --calib-sources all -a 1 -m 1 -s T2_D0.3_CA_S2,T2_D1.0_CA_S2,T2_D2.0_CA_S2,T2_D3.0_CA_S2 -i 1,2,5 --eval-scope both --output-dir /home/winrain/projects/MonoDistVision/for_meeting/_raw_runs
+==============================================================================
+       [MDV] 단안 깊이/거리 추정 통합 벤치마크 실행 파이프라인
+==============================================================================
+[Venv/uv] 프로젝트 'venvs/' 감지 환경: base (uv), marigold (uv)
+[Conda]   시스템 Conda 감지 환경: depthanything, metadepth, metric3d, miniconda3, nddepth, patchrefiner, unidepth, zoedepth
+
+==============================================================================
+ [실행 구성 확인]
+  • 깊이 추정 모드       : 절대 깊이 (Metric Depth)
+  • 보정 소스 / 전략     : sources=all | calibrators=none,scale | extract=median
+  • 선택 알고리즘/모델   : 1.UniDepth V2(1종)
+  • 선택 시나리오        : 선택 시나리오 (4개): T2_D0.3_CA_S2, T2_D1.0_CA_S2, T2_D2.0_CA_S2, T2_D3.0_CA_S2
+  • 평가 결과 도출 범위  : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+  • 이미지 결과 도출     : depth_result.png + dist_result.png + tof/sw_overlay+calib_fit.png
+==============================================================================
+
+##############################################################################
+[1/1] 1. UniDepth V2 실행 시작 (세부 모델: 1/12종)
+ - 가상환경      : unidepth (conda) [/home/winrain/miniconda3/envs/unidepth]
+ - 대상 시나리오 : 4개
+ - 보정 / 추출   : sources=all, calibrators=none,scale, extract=median
+ - 평가 범위     : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+ - 결과 저장     : depth_vis=True, dist_vis=True, est_k=False, depth_npy=False, calib_vis=True
+##############################################################################
+/home/winrain/miniconda3/envs/unidepth/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/winrain/miniconda3/envs/unidepth/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/winrain/projects/MonoDistVision/depth_algo/unidepth/utils/chamfer_distance.py:9: UserWarning: !! To run evaluation you need KNN. Please compile KNN: `cd unidepth/ops/knn with && bash compile.sh`.
+  warnings.warn(
+Cannot import NystromAttention, you can not run original UniDepth. UniDepthV2 is available.
+[Device] Using device: cuda
+[Mode] 선택 시나리오 실행 모드: 총 4개 시나리오
+
+######################################################################
+[Run Config] UniDepthV2_unidepth-v2-vits14 | Model: unidepth-v2-vits14 (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=none,scale, calib_sources=all, eval_scope=both, save=[depth:True, dist:True, K:False, npy:False, calib:True])
+######################################################################
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Not loading pretrained weights for backbone
+EdgeGuidedLocalSSI reverts to a non cuda-optimized operation, you will experince large slowdown, please install it:  `cd ./unidepth/ops/extract_patches && bash compile.sh`
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+/home/winrain/projects/MonoDistVision/depth_algo/unidepth/models/unidepthv2/unidepthv2.py:262: UserWarning: !! self.resolution_level not set, using default bounds !!
+  warnings.warn("!! self.resolution_level not set, using default bounds !!")
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_UniDepthV2_unidepth-v2-vits14.csv, depth_eval_summary_T2_D0.3_CA_S2_UniDepthV2_unidepth-v2-vits14.txt (N=3건, AbsRel=740.57%, RMSE=223.78cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D1.0_CA_S2_UniDepthV2_unidepth-v2-vits14.csv, depth_eval_summary_T2_D1.0_CA_S2_UniDepthV2_unidepth-v2-vits14.txt (N=10건, AbsRel=122.73%, RMSE=141.97cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D2.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vits14.csv, depth_eval_summary_T2_D2.0_CA_S2_UniDepthV2_unidepth-v2-vits14.txt (N=12건, AbsRel=30.23%, RMSE=68.56cm, δ1=33.3%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D3.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14.csv, depth_eval_summary_T2_D3.0_CA_S2_UniDepthV2_unidepth-v2-vits14.txt (N=12건, AbsRel=23.01%, RMSE=72.53cm, δ1=33.3%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [UniDepthV2_unidepth-v2-vits14[vl53l1x_1d__scale__median]] 시나리오: T2_D0.3_CA_S2 | kernel=13px
+   - 측정 건수: 유효=16건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0066m (11.75%) | 순수추론: 0.9257s (925.7ms, 약 1.08 FPS) | 전체처리: 1.0707s (1070.7ms, 약 0.93 FPS) | 피크VRAM: 순수 691.8MB (예약 942.0MB)
+   - 깊이 정확도(Raw): N=3건 | AbsRel=740.57% | RMSE=223.78cm | δ1=0.0%
+▶ [UniDepthV2_unidepth-v2-vits14[sw_anchor__scale__median]] 시나리오: T2_D1.0_CA_S2 | kernel=13px
+   - 측정 건수: 유효=50건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0468m (20.01%) | 순수추론: 0.2777s (277.7ms, 약 3.60 FPS) | 전체처리: 0.3946s (394.6ms, 약 2.53 FPS) | 피크VRAM: 순수 691.8MB (예약 916.0MB)
+   - 깊이 정확도(Raw): N=10건 | AbsRel=122.73% | RMSE=141.97cm | δ1=0.0%
+▶ [UniDepthV2_unidepth-v2-vits14[vl53l1x_1d__scale__median]] 시나리오: T2_D2.0_CA_S2 | kernel=13px
+   - 측정 건수: 유효=76건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0311m (11.16%) | 순수추론: 0.3022s (302.2ms, 약 3.31 FPS) | 전체처리: 0.5746s (574.6ms, 약 1.74 FPS) | 피크VRAM: 순수 691.8MB (예약 916.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=30.23% | RMSE=68.56cm | δ1=33.3%
+▶ [UniDepthV2_unidepth-v2-vits14[sw_anchor__scale__median]] 시나리오: T2_D3.0_CA_S2 | kernel=13px
+   - 측정 건수: 유효=82건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0522m (17.39%) | 순수추론: 0.2792s (279.2ms, 약 3.58 FPS) | 전체처리: 0.4110s (411.0ms, 약 2.43 FPS) | 피크VRAM: 순수 691.8MB (예약 916.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=23.01% | RMSE=72.53cm | δ1=33.3%
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+=== [1. UniDepth V2] 정상 완료 (소요 시간: 145.39초) ===
+
+==============================================================================
+                [선택 알고리즘 순차 실행 최종 요약]
+==============================================================================
+ • 1. UniDepth V2             | 환경: unidepth (conda)     | 모델: 1/12종   | 상태: 성공              | 시간: 145.39s
+------------------------------------------------------------------------------
+ 총 소요 시간: 145.39초 (2.42분) | 성공 1 / 부분 실패 0 / 실패·기타 0
+==============================================================================
+
+[Run] 2/3. Metric 대표 비교 3종 — ZoeD_NK, DA3 da3nested-giant-large, PatchRefinerV2 cityscapes
+  CMD: /usr/bin/python3 -u /home/winrain/projects/MonoDistVision/execute_all.py --depth-mode metric --calibrators none,scale --calib-sources all -a 3,4,6 -m 3:1;4:8;6:2 -s T2_D0.3_CA_S2,T2_D1.0_CA_S2,T2_D2.0_CA_S2,T2_D3.0_CA_S2 -i 1,2 --eval-scope both --output-dir /home/winrain/projects/MonoDistVision/for_meeting/_raw_runs
+==============================================================================
+       [MDV] 단안 깊이/거리 추정 통합 벤치마크 실행 파이프라인
+==============================================================================
+[Venv/uv] 프로젝트 'venvs/' 감지 환경: base (uv), marigold (uv)
+[Conda]   시스템 Conda 감지 환경: depthanything, metadepth, metric3d, miniconda3, nddepth, patchrefiner, unidepth, zoedepth
+
+==============================================================================
+ [실행 구성 확인]
+  • 깊이 추정 모드       : 절대 깊이 (Metric Depth)
+  • 보정 소스 / 전략     : sources=all | calibrators=none,scale | extract=median
+  • 선택 알고리즘/모델   : 3.ZoeDepth(1종), 4.Depth Anything (V2/V3)(1종), 6.PatchRefinerV2(1종)
+  • 선택 시나리오        : 선택 시나리오 (4개): T2_D0.3_CA_S2, T2_D1.0_CA_S2, T2_D2.0_CA_S2, T2_D3.0_CA_S2
+  • 평가 결과 도출 범위  : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+  • 이미지 결과 도출     : depth_result.png + dist_result.png
+==============================================================================
+
+##############################################################################
+[1/3] 3. ZoeDepth 실행 시작 (세부 모델: 1/3종)
+ - 가상환경      : zoedepth (conda) [/home/winrain/miniconda3/envs/zoedepth]
+ - 대상 시나리오 : 4개
+ - 보정 / 추출   : sources=all, calibrators=none,scale, extract=median
+ - 평가 범위     : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+ - 결과 저장     : depth_vis=True, dist_vis=True, est_k=False, depth_npy=False, calib_vis=False
+##############################################################################
+[Device] Using device: cuda
+[Mode] 선택 시나리오 실행 모드: 총 4개 시나리오
+
+######################################################################
+[Run Config] ZoeDepth_ZoeD_NK | Model: ZoeD_NK (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=none,scale, calib_sources=all, eval_scope=both, save=[depth:True, dist:True, K:False, npy:False, calib:False])
+######################################################################
+img_size [384, 512]
+Using cache found in /home/winrain/.cache/torch/hub/intel-isl_MiDaS_master
+/home/winrain/miniconda3/envs/zoedepth/lib/python3.9/site-packages/wandb/apis/public.py:3105: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/home/winrain/miniconda3/envs/zoedepth/lib/python3.9/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1670525539683/work/aten/src/ATen/native/TensorShape.cpp:3190.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+Params passed to Resize transform:
+	width:  512
+	height:  384
+	resize_target:  True
+	keep_aspect_ratio:  True
+	ensure_multiple_of:  32
+	resize_method:  minimal
+Using pretrained resource url::https://github.com/isl-org/ZoeDepth/releases/download/v1.0/ZoeD_M12_NK.pt
+Loaded successfully
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_ZoeDepth_ZoeD_NK.csv, depth_eval_summary_T2_D0.3_CA_S2_ZoeDepth_ZoeD_NK.txt (N=3건, AbsRel=592.19%, RMSE=178.53cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D1.0_CA_S2_ZoeDepth_ZoeD_NK.csv, depth_eval_summary_T2_D1.0_CA_S2_ZoeDepth_ZoeD_NK.txt (N=10건, AbsRel=73.53%, RMSE=74.65cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D2.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D2.0_CA_S2_ZoeDepth_ZoeD_NK.csv, depth_eval_summary_T2_D2.0_CA_S2_ZoeDepth_ZoeD_NK.txt (N=12건, AbsRel=9.42%, RMSE=21.22cm, δ1=100.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D3.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D3.0_CA_S2_ZoeDepth_ZoeD_NK.csv, depth_eval_summary_T2_D3.0_CA_S2_ZoeDepth_ZoeD_NK.txt (N=12건, AbsRel=32.93%, RMSE=99.27cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [ZoeDepth_ZoeD_NK[vl53l1x_1d__scale__median]] 시나리오: T2_D0.3_CA_S2 | kernel=17px
+   - 측정 건수: 유효=16건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0086m (16.07%) | 순수추론: 2.0404s (2040.4ms, 약 0.49 FPS) | 전체처리: 2.1271s (2127.1ms, 약 0.47 FPS) | 피크VRAM: 순수 2187.3MB (예약 2434.0MB)
+   - 깊이 정확도(Raw): N=3건 | AbsRel=592.19% | RMSE=178.53cm | δ1=0.0%
+▶ [ZoeDepth_ZoeD_NK[vl53l1x_1d__scale__median]] 시나리오: T2_D1.0_CA_S2 | kernel=17px
+   - 측정 건수: 유효=50건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0431m (14.62%) | 순수추론: 0.6362s (636.2ms, 약 1.57 FPS) | 전체처리: 0.7061s (706.1ms, 약 1.42 FPS) | 피크VRAM: 순수 2187.8MB (예약 2524.0MB)
+   - 깊이 정확도(Raw): N=10건 | AbsRel=73.53% | RMSE=74.65cm | δ1=0.0%
+▶ [ZoeDepth_ZoeD_NK[raw__none__median]] 시나리오: T2_D2.0_CA_S2 | kernel=17px
+   - 측정 건수: 유효=76건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0189m (8.05%) | 순수추론: 0.6380s (638.0ms, 약 1.57 FPS) | 전체처리: 0.6627s (662.7ms, 약 1.51 FPS) | 피크VRAM: 순수 2188.4MB (예약 2504.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=9.42% | RMSE=21.22cm | δ1=100.0%
+▶ [ZoeDepth_ZoeD_NK[vl53l1x_1d__scale__median]] 시나리오: T2_D3.0_CA_S2 | kernel=17px
+   - 측정 건수: 유효=82건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0469m (16.33%) | 순수추론: 0.6527s (652.7ms, 약 1.53 FPS) | 전체처리: 0.7212s (721.2ms, 약 1.39 FPS) | 피크VRAM: 순수 2187.5MB (예약 2506.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=32.93% | RMSE=99.27cm | δ1=0.0%
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+=== [3. ZoeDepth] 정상 완료 (소요 시간: 121.62초) ===
+
+##############################################################################
+[2/3] 4. Depth Anything (V2/V3) 실행 시작 (세부 모델: 1/9종)
+ - 가상환경      : depthanything (conda) [/home/winrain/miniconda3/envs/depthanything]
+ - 대상 시나리오 : 4개
+ - 보정 / 추출   : sources=all, calibrators=none,scale, extract=median
+ - 평가 범위     : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+ - 결과 저장     : depth_vis=True, dist_vis=True, est_k=False, depth_npy=False, calib_vis=False
+##############################################################################
+[Device] Using device: cuda
+[Mode] 선택 시나리오 실행 모드: 총 4개 시나리오
+
+######################################################################
+[Run Config] DepthAnythingV3_da3nested-giant-large | Model: da3nested-giant-large (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=none,scale, calib_sources=all, eval_scope=both, save=[depth:True, dist:True, K:False, npy:False, calib:False])
+######################################################################
+/home/winrain/projects/MonoDistVision/depth_algo/depth_anything_3/cfg.py:25: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("eval", eval)
+[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ERROR:root:Could not load the library 'mslk.so'!
+
+
+Could not load this library: /home/winrain/miniconda3/envs/depthanything/lib/python3.10/site-packages/mslk/mslk.so
+
+
+
+WARNING:xformers:WARNING[XFORMERS]: mslk's native library could not be loaded, probably because it was built for a different version of PyTorch, so mslk is running in python-only mode. The default attention backends are unaffected on CUDA, but ops that need mslk's native kernels (e.g. MemoryEfficientAttentionCutlassBlackwellOp) won't work.
+  See https://github.com/meta-pytorch/MSLK#release-compatibility-table
+  Error: Could not load this library: /home/winrain/miniconda3/envs/depthanything/lib/python3.10/site-packages/mslk/mslk.so
+[INFO ] using SwiGLU layer as FFN
+[INFO ] using MLP layer as FFN
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.06620430946350098 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 7.758622884750366 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006892681121826172 seconds
+[INFO ] Processed Images Done taking 0.03465461730957031 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 5.197199821472168 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006983280181884766 seconds
+[INFO ] Processed Images Done taking 0.03518819808959961 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 4.891360282897949 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007452964782714844 seconds
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_DepthAnythingV3_da3nested-giant-large.csv, depth_eval_summary_T2_D0.3_CA_S2_DepthAnythingV3_da3nested-giant-large.txt (N=3건, AbsRel=44.51%, RMSE=15.63cm, δ1=33.3%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.056774139404296875 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 4.666748285293579 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006668567657470703 seconds
+[INFO ] Processed Images Done taking 0.059317827224731445 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 4.505919456481934 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006544589996337891 seconds
+[INFO ] Processed Images Done taking 0.05439305305480957 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.9782960414886475 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006816387176513672 seconds
+[INFO ] Processed Images Done taking 0.03748822212219238 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4515902996063232 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007128715515136719 seconds
+[INFO ] Processed Images Done taking 0.03454446792602539 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.775557518005371 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007290840148925781 seconds
+[INFO ] Processed Images Done taking 0.055966854095458984 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.8346073627471924 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007467269897460938 seconds
+[INFO ] Processed Images Done taking 0.02950596809387207 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4738361835479736 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006575584411621094 seconds
+[INFO ] Processed Images Done taking 0.029224634170532227 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.6816787719726562 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007207393646240234 seconds
+[INFO ] Processed Images Done taking 0.034171342849731445 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.3871140480041504 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.000713348388671875 seconds
+[INFO ] Processed Images Done taking 0.05549907684326172 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.647158622741699 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006992816925048828 seconds
+    └── [깊이정확도] depth_eval_T2_D1.0_CA_S2_DepthAnythingV3_da3nested-giant-large.csv, depth_eval_summary_T2_D1.0_CA_S2_DepthAnythingV3_da3nested-giant-large.txt (N=10건, AbsRel=19.49%, RMSE=22.04cm, δ1=60.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D2.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.034049034118652344 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4733734130859375 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007581710815429688 seconds
+[INFO ] Processed Images Done taking 0.0351560115814209 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.5646002292633057 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006854534149169922 seconds
+[INFO ] Processed Images Done taking 0.03464841842651367 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.477057695388794 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006961822509765625 seconds
+[INFO ] Processed Images Done taking 0.02986741065979004 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.6040966510772705 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007584095001220703 seconds
+[INFO ] Processed Images Done taking 0.037207603454589844 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.3899447917938232 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006973743438720703 seconds
+[INFO ] Processed Images Done taking 0.03514266014099121 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4093124866485596 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007393360137939453 seconds
+[INFO ] Processed Images Done taking 0.03504538536071777 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4827351570129395 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008194446563720703 seconds
+[INFO ] Processed Images Done taking 0.02998185157775879 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.3931922912597656 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007200241088867188 seconds
+[INFO ] Processed Images Done taking 0.05285334587097168 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.4446487426757812 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007624626159667969 seconds
+[INFO ] Processed Images Done taking 0.03060126304626465 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.415012836456299 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006978511810302734 seconds
+[INFO ] Processed Images Done taking 0.05554795265197754 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: -7.4399425983428955 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007183551788330078 seconds
+[INFO ] Processed Images Done taking 0.028301477432250977 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.416950225830078 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007538795471191406 seconds
+    └── [깊이정확도] depth_eval_T2_D2.0_CA_S2_DepthAnythingV3_da3nested-giant-large.csv, depth_eval_summary_T2_D2.0_CA_S2_DepthAnythingV3_da3nested-giant-large.txt (N=12건, AbsRel=48.79%, RMSE=102.37cm, δ1=8.3%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D3.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.0298309326171875 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.5421838760375977 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007128715515136719 seconds
+[INFO ] Processed Images Done taking 0.03069901466369629 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.678374767303467 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007326602935791016 seconds
+[INFO ] Processed Images Done taking 0.041890621185302734 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.5028724670410156 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007691383361816406 seconds
+[INFO ] Processed Images Done taking 0.036773681640625 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.7545828819274902 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008106231689453125 seconds
+[INFO ] Processed Images Done taking 0.029361963272094727 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.5832326412200928 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007297992706298828 seconds
+[INFO ] Processed Images Done taking 0.03375983238220215 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.810797691345215 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.000698089599609375 seconds
+[INFO ] Processed Images Done taking 0.03292560577392578 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.7388947010040283 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007643699645996094 seconds
+[INFO ] Processed Images Done taking 0.02958822250366211 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.748857259750366 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006990432739257812 seconds
+[INFO ] Processed Images Done taking 10.933029890060425 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: -7.407015562057495 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.000713348388671875 seconds
+[INFO ] Processed Images Done taking 0.0293581485748291 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.559833288192749 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0007045269012451172 seconds
+[INFO ] Processed Images Done taking 0.029580116271972656 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 14.309765815734863 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006411075592041016 seconds
+[INFO ] Processed Images Done taking 0.029052257537841797 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 3.492018461227417 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0006957054138183594 seconds
+    └── [깊이정확도] depth_eval_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large.csv, depth_eval_summary_T2_D3.0_CA_S2_DepthAnythingV3_da3nested-giant-large.txt (N=12건, AbsRel=40.84%, RMSE=128.48cm, δ1=8.3%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [DepthAnythingV3_da3nested-giant-large[vl53l1x_1d__scale__median]] 시나리오: T2_D0.3_CA_S2 | kernel=15px
+   - 측정 건수: 유효=16건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0049m (8.75%) | 순수추론: 6.2172s (6217.2ms, 약 0.16 FPS) | 전체처리: 6.3082s (6308.2ms, 약 0.16 FPS) | 피크VRAM: 순수 5601.4MB (예약 6094.0MB)
+   - 깊이 정확도(Raw): N=3건 | AbsRel=44.51% | RMSE=15.63cm | δ1=33.3%
+▶ [DepthAnythingV3_da3nested-giant-large[raw__none__median]] 시나리오: T2_D1.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=50건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0315m (12.32%) | 순수추론: 4.1065s (4106.5ms, 약 0.24 FPS) | 전체처리: 4.1299s (4129.9ms, 약 0.24 FPS) | 피크VRAM: 순수 5601.4MB (예약 6092.0MB)
+   - 깊이 정확도(Raw): N=10건 | AbsRel=19.49% | RMSE=22.04cm | δ1=60.0%
+▶ [DepthAnythingV3_da3nested-giant-large[vl53l1x_1d__scale__median]] 시나리오: T2_D2.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=76건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0286m (14.51%) | 순수추론: 3.7133s (3713.3ms, 약 0.27 FPS) | 전체처리: 3.7971s (3797.1ms, 약 0.26 FPS) | 피크VRAM: 순수 5601.4MB (예약 6092.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=48.79% | RMSE=102.37cm | δ1=8.3%
+▶ [DepthAnythingV3_da3nested-giant-large[sw_anchor__scale__median]] 시나리오: T2_D3.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=82건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0514m (17.86%) | 순수추론: 3.8560s (3856.0ms, 약 0.26 FPS) | 전체처리: 3.9208s (3920.8ms, 약 0.26 FPS) | 피크VRAM: 순수 5601.4MB (예약 6092.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=40.84% | RMSE=128.48cm | δ1=8.3%
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+=== [4. Depth Anything (V2/V3)] 정상 완료 (소요 시간: 269.90초) ===
+
+##############################################################################
+[3/3] 6. PatchRefinerV2 실행 시작 (세부 모델: 1/2종)
+ - 가상환경      : patchrefiner (conda) [/home/winrain/miniconda3/envs/patchrefiner]
+ - 대상 시나리오 : 4개
+ - 보정 / 추출   : sources=all, calibrators=none,scale, extract=median
+ - 평가 범위     : 절대 거리 + 순수(Raw) 깊이 정확도 모두 (Both)
+ - 결과 저장     : depth_vis=True, dist_vis=True, est_k=False, depth_npy=False, calib_vis=False
+##############################################################################
+[Device] Using device: cuda
+[Mode] 선택 시나리오 실행 모드: 총 4개 시나리오
+
+######################################################################
+[Run Config] PatchRefinerV2_patchrefinerv2_cityscapes | Model: patchrefinerv2_cityscapes (depth_mode=metric, est_K=False, est_pts=False, kernel_size=auto, extract=['median'], calibrators=none,scale, calib_sources=all, eval_scope=both, save=[depth:True, dist:True, K:False, npy:False, calib:False])
+######################################################################
+/home/winrain/miniconda3/envs/patchrefiner/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+xFormers not available
+xFormers not available
+/home/winrain/miniconda3/envs/patchrefiner/lib/python3.10/site-packages/timm/models/_factory.py:117: UserWarning: Mapping deprecated model name tf_efficientnet_b5_ap to current tf_efficientnet_b5.ap_in1k.
+  model = create_fn(
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D0.3_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv, depth_eval_summary_T2_D0.3_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt (N=3건, AbsRel=2535.10%, RMSE=760.59cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D1.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv, depth_eval_summary_T2_D1.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt (N=10건, AbsRel=724.12%, RMSE=725.19cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D2.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D2.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv, depth_eval_summary_T2_D2.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt (N=12건, AbsRel=300.58%, RMSE=603.33cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D3.0_CA_S2 진행 중...
+    └── [깊이정확도] depth_eval_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.csv, depth_eval_summary_T2_D3.0_CA_S2_PatchRefinerV2_patchrefinerv2_cityscapes.txt (N=12건, AbsRel=177.25%, RMSE=535.37cm, δ1=0.0%)
+    └── [완료] 다중 조건 보고서 저장: 4개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [PatchRefinerV2_patchrefinerv2_cityscapes[vl53l1x_1d__scale__median]] 시나리오: T2_D0.3_CA_S2 | kernel=3px
+   - 측정 건수: 유효=16건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0105m (21.02%) | 순수추론: 3.9840s (3984.0ms, 약 0.25 FPS) | 전체처리: 4.0772s (4077.2ms, 약 0.25 FPS) | 피크VRAM: 순수 5447.6MB (예약 6206.0MB)
+   - 깊이 정확도(Raw): N=3건 | AbsRel=2535.10% | RMSE=760.59cm | δ1=0.0%
+▶ [PatchRefinerV2_patchrefinerv2_cityscapes[vl53l1x_1d__scale__median]] 시나리오: T2_D1.0_CA_S2 | kernel=3px
+   - 측정 건수: 유효=50건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0325m (11.22%) | 순수추론: 3.4022s (3402.2ms, 약 0.29 FPS) | 전체처리: 3.4964s (3496.4ms, 약 0.29 FPS) | 피크VRAM: 순수 5447.4MB (예약 6202.0MB)
+   - 깊이 정확도(Raw): N=10건 | AbsRel=724.12% | RMSE=725.19cm | δ1=0.0%
+▶ [PatchRefinerV2_patchrefinerv2_cityscapes[vl53l1x_1d__scale__median]] 시나리오: T2_D2.0_CA_S2 | kernel=3px
+   - 측정 건수: 유효=76건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0441m (13.04%) | 순수추론: 3.4331s (3433.1ms, 약 0.29 FPS) | 전체처리: 3.5247s (3524.7ms, 약 0.28 FPS) | 피크VRAM: 순수 5446.9MB (예약 6206.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=300.58% | RMSE=603.33cm | δ1=0.0%
+▶ [PatchRefinerV2_patchrefinerv2_cityscapes[vl53l1x_1d__scale__median]] 시나리오: T2_D3.0_CA_S2 | kernel=3px
+   - 측정 건수: 유효=82건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0362m (10.37%) | 순수추론: 3.3890s (3389.0ms, 약 0.30 FPS) | 전체처리: 3.4825s (3482.5ms, 약 0.29 FPS) | 피크VRAM: 순수 5446.8MB (예약 6206.0MB)
+   - 깊이 정확도(Raw): N=12건 | AbsRel=177.25% | RMSE=535.37cm | δ1=0.0%
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+=== [6. PatchRefinerV2] 정상 완료 (소요 시간: 231.79초) ===
+
+==============================================================================
+                [선택 알고리즘 순차 실행 최종 요약]
+==============================================================================
+ • 3. ZoeDepth                | 환경: zoedepth (conda)     | 모델: 1/3종    | 상태: 성공              | 시간: 121.62s
+ • 4. Depth Anything (V2/V3)  | 환경: depthanything (conda) | 모델: 1/9종    | 상태: 성공              | 시간: 269.90s
+ • 6. PatchRefinerV2          | 환경: patchrefiner (conda) | 모델: 1/2종    | 상태: 성공              | 시간: 231.79s
+------------------------------------------------------------------------------
+ 총 소요 시간: 623.32초 (10.39분) | 성공 3 / 부분 실패 0 / 실패·기타 0
+==============================================================================
+
+[Run] 3/3. Relative 대표 — DepthAnythingV3 [Rel] da3-giant (depth + dist + ToF 오버레이·피팅)
+  CMD: /usr/bin/python3 -u /home/winrain/projects/MonoDistVision/execute_all.py --depth-mode relative --calibrators scale --calib-sources tof -a 4 -m 7 -s T2_D0.3_CA_S2,T2_D1.0_CA_S2,T2_D2.0_CA_S2,T2_D3.0_CA_S2 -i 1,2,5 --eval-scope dist --output-dir /home/winrain/projects/MonoDistVision/for_meeting/_raw_runs
+==============================================================================
+       [MDV] 단안 깊이/거리 추정 통합 벤치마크 실행 파이프라인
+==============================================================================
+[Venv/uv] 프로젝트 'venvs/' 감지 환경: base (uv), marigold (uv)
+[Conda]   시스템 Conda 감지 환경: depthanything, metadepth, metric3d, miniconda3, nddepth, patchrefiner, unidepth, zoedepth
+
+==============================================================================
+ [실행 구성 확인]
+  • 깊이 추정 모드       : 상대 깊이 (Relative Depth)
+  • 보정 소스 / 전략     : sources=tof | calibrators=scale | extract=median
+  • 선택 알고리즘/모델   : 4.Depth Anything (V2/V3)(1종)
+  • 선택 시나리오        : 선택 시나리오 (4개): T2_D0.3_CA_S2, T2_D1.0_CA_S2, T2_D2.0_CA_S2, T2_D3.0_CA_S2
+  • 평가 결과 도출 범위  : 절대 거리 오차만 (Distance Only)
+  • 이미지 결과 도출     : depth_result.png + dist_result.png + tof/sw_overlay+calib_fit.png
+==============================================================================
+
+##############################################################################
+[1/1] 4. Depth Anything (V2/V3) 실행 시작 (세부 모델: 1/8종)
+ - 가상환경      : depthanything (conda) [/home/winrain/miniconda3/envs/depthanything]
+ - 대상 시나리오 : 4개
+ - 보정 / 추출   : sources=tof, calibrators=scale, extract=median
+ - 평가 범위     : 절대 거리 오차만 (Distance Only)
+ - 결과 저장     : depth_vis=True, dist_vis=True, est_k=False, depth_npy=False, calib_vis=True
+##############################################################################
+[Device] Using device: cuda
+[Mode] 선택 시나리오 실행 모드: 총 4개 시나리오
+
+######################################################################
+[Run Config] DepthAnythingV3_da3-giant_rel_K | Model: da3-giant (depth_mode=relative, est_K=True, est_pts=False, kernel_size=auto, extract=['median'], calibrators=scale, calib_sources=tof, eval_scope=dist, save=[depth:True, dist:True, K:False, npy:False, calib:True])
+######################################################################
+/home/winrain/projects/MonoDistVision/depth_algo/depth_anything_3/cfg.py:25: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("eval", eval)
+[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ERROR:root:Could not load the library 'mslk.so'!
+
+
+Could not load this library: /home/winrain/miniconda3/envs/depthanything/lib/python3.10/site-packages/mslk/mslk.so
+
+
+
+WARNING:xformers:WARNING[XFORMERS]: mslk's native library could not be loaded, probably because it was built for a different version of PyTorch, so mslk is running in python-only mode. The default attention backends are unaffected on CUDA, but ops that need mslk's native kernels (e.g. MemoryEfficientAttentionCutlassBlackwellOp) won't work.
+  See https://github.com/meta-pytorch/MSLK#release-compatibility-table
+  Error: Could not load this library: /home/winrain/miniconda3/envs/depthanything/lib/python3.10/site-packages/mslk/mslk.so
+[INFO ] using SwiGLU layer as FFN
+
+ -> [Scenario] T2_D0.3_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.043679237365722656 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.1650516986846924 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0017452239990234375 seconds
+[INFO ] Processed Images Done taking 0.03511953353881836 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.4561951160430908 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008845329284667969 seconds
+[INFO ] Processed Images Done taking 0.03777766227722168 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.526930570602417 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009305477142333984 seconds
+    └── [완료] 다중 조건 보고서 저장: 2개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D1.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.035962581634521484 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.5133669376373291 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0014886856079101562 seconds
+[INFO ] Processed Images Done taking 0.03643798828125 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: -10.397194623947144 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009582042694091797 seconds
+[INFO ] Processed Images Done taking 0.03175950050354004 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.5086660385131836 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009942054748535156 seconds
+[INFO ] Processed Images Done taking 0.035143136978149414 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.49988317489624023 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009462833404541016 seconds
+[INFO ] Processed Images Done taking 0.035086870193481445 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.4964330196380615 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008671283721923828 seconds
+[INFO ] Processed Images Done taking 0.04087400436401367 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6136519908905029 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010082721710205078 seconds
+[INFO ] Processed Images Done taking 0.036904096603393555 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6663084030151367 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008940696716308594 seconds
+[INFO ] Processed Images Done taking 0.0444643497467041 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6168642044067383 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.001007080078125 seconds
+[INFO ] Processed Images Done taking 0.03227567672729492 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6307113170623779 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009510517120361328 seconds
+[INFO ] Processed Images Done taking 0.0735616683959961 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: -10.281755208969116 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010704994201660156 seconds
+    └── [완료] 다중 조건 보고서 저장: 2개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D2.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.037764787673950195 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6359310150146484 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009472370147705078 seconds
+[INFO ] Processed Images Done taking 0.07600164413452148 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6371991634368896 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009360313415527344 seconds
+[INFO ] Processed Images Done taking 0.04031205177307129 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.6414363384246826 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010237693786621094 seconds
+[INFO ] Processed Images Done taking 0.05028676986694336 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.9135019779205322 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009856224060058594 seconds
+[INFO ] Processed Images Done taking 0.0365147590637207 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8817377090454102 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010137557983398438 seconds
+[INFO ] Processed Images Done taking 0.036154985427856445 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.1178393363952637 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009214878082275391 seconds
+[INFO ] Processed Images Done taking 0.030236244201660156 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8112683296203613 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010387897491455078 seconds
+[INFO ] Processed Images Done taking 0.03757190704345703 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 11.746634483337402 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0012061595916748047 seconds
+[INFO ] Processed Images Done taking 0.0603327751159668 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8174088001251221 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009725093841552734 seconds
+[INFO ] Processed Images Done taking 0.03400564193725586 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8101263046264648 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009930133819580078 seconds
+[INFO ] Processed Images Done taking 0.040703535079956055 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8410956859588623 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010602474212646484 seconds
+[INFO ] Processed Images Done taking 0.04477882385253906 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 0.8938896656036377 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.001046895980834961 seconds
+    └── [완료] 다중 조건 보고서 저장: 2개 조건 -> comparison_summary.csv / .txt
+
+ -> [Scenario] T2_D3.0_CA_S2 진행 중...
+[INFO ] Processed Images Done taking 0.06885266304016113 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.597508192062378 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0008606910705566406 seconds
+[INFO ] Processed Images Done taking 0.0360720157623291 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.6579492092132568 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010864734649658203 seconds
+[INFO ] Processed Images Done taking 0.04166269302368164 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.6862738132476807 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0010020732879638672 seconds
+[INFO ] Processed Images Done taking 0.04881000518798828 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.252243995666504 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.010941505432128906 seconds
+[INFO ] Processed Images Done taking 0.06979846954345703 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.2148470878601074 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.001220703125 seconds
+[INFO ] Processed Images Done taking 0.034584760665893555 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.197209358215332 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0009276866912841797 seconds
+[INFO ] Processed Images Done taking 0.039957523345947266 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.1703681945800781 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0011606216430664062 seconds
+[INFO ] Processed Images Done taking 0.036133527755737305 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.173448085784912 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0011446475982666016 seconds
+[INFO ] Processed Images Done taking 0.0428617000579834 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.2014169692993164 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0012176036834716797 seconds
+[INFO ] Processed Images Done taking 0.03920626640319824 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.2135064601898193 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0011310577392578125 seconds
+[INFO ] Processed Images Done taking 0.04249072074890137 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.2104580402374268 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.0013918876647949219 seconds
+[INFO ] Processed Images Done taking 0.03404736518859863 seconds. Shape:  torch.Size([1, 3, 420, 504])
+[INFO ] Model Forward Pass Done. Time: 1.2288818359375 seconds
+[INFO ] Conversion to Prediction Done. Time: 0.001089334487915039 seconds
+    └── [완료] 다중 조건 보고서 저장: 2개 조건 -> comparison_summary.csv / .txt
+
+======================================================================
+                    [최종 실행 요약 리포트]
+======================================================================
+▶ [DepthAnythingV3_da3-giant_rel_K[vl53l1x_1d__scale__median]] 시나리오: T2_D0.3_CA_S2 | kernel=15px
+   - 측정 건수: 유효=16건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0049m (8.75%) | 순수추론: 0.9738s (973.8ms, 약 1.03 FPS) | 전체처리: 1.0632s (1063.2ms, 약 0.94 FPS) | 피크VRAM: 순수 5600.9MB (예약 6094.0MB)
+▶ [DepthAnythingV3_da3-giant_rel_K[vl53l5cx_8x8__scale__median]] 시나리오: T2_D1.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=50건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0497m (22.98%) | 순수추론: 0.8362s (836.2ms, 약 1.20 FPS) | 전체처리: 0.9316s (931.6ms, 약 1.07 FPS) | 피크VRAM: 순수 5600.9MB (예약 6094.0MB)
+▶ [DepthAnythingV3_da3-giant_rel_K[vl53l1x_1d__scale__median]] 시나리오: T2_D2.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=76건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0286m (14.51%) | 순수추론: 1.0940s (1094.0ms, 약 0.91 FPS) | 전체처리: 1.1950s (1195.0ms, 약 0.84 FPS) | 피크VRAM: 순수 5600.9MB (예약 6094.0MB)
+▶ [DepthAnythingV3_da3-giant_rel_K[vl53l1x_1d__scale__median]] 시나리오: T2_D3.0_CA_S2 | kernel=15px
+   - 측정 건수: 유효=82건, 스킵=0건 (이미지 스킵=0건) | 평균오차: 0.0521m (18.25%) | 순수추론: 1.6561s (1656.1ms, 약 0.60 FPS) | 전체처리: 1.7631s (1763.1ms, 약 0.57 FPS) | 피크VRAM: 순수 5600.9MB (예약 6094.0MB)
+----------------------------------------------------------------------
+※ 스킵된 측정 항목 없이 모든 데이터가 정상적으로 평가되었습니다.
+
+======================================================================
+[Complete] 모든 설정 및 시나리오에 대한 성능 검증이 완료되었습니다.
+======================================================================
+
+=== [4. Depth Anything (V2/V3)] 정상 완료 (소요 시간: 171.91초) ===
+
+==============================================================================
+                [선택 알고리즘 순차 실행 최종 요약]
+==============================================================================
+ • 4. Depth Anything (V2/V3)  | 환경: depthanything (conda) | 모델: 1/8종    | 상태: 성공              | 시간: 171.91s
+------------------------------------------------------------------------------
+ 총 소요 시간: 171.91초 (2.87분) | 성공 1 / 부분 실패 0 / 실패·기타 0
+==============================================================================
+
+============================================================================
+[Step 2] 발표 주제별 하위 폴더 큐레이션 · 비교판 병합 · GUIDE.md 생성 시작
+============================================================================
+  [OK] 01_pipeline_how_it_works/
+  [OK] 02_calibration_before_after/
+  [OK] 03_algorithm_visual_comparison/
+  [OK] 04_distance_and_edge_cases/
+  [OK] for_meeting/README.md
+
+완료! 모든 결과물은 아래 폴더에만 저장되었습니다:
+  → /home/winrain/projects/MonoDistVision/for_meeting

@@ -1,0 +1,7 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-393
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-393.log
+Log output:
+[ZERO-SHOT M=15->heavy_vision | 287.4s] ZS -21.34/33.77% (T1M 0.00%) | Native -15.31/24.55% | CNC1 -21.61/38.77%
+
+Last progress: 5m29s ago

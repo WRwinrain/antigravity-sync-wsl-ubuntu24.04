@@ -1,0 +1,9 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-131
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-131.log
+Log output:
+[M1:heavy_vision] start (10 seeds x 5 frame modes)
+  [M1:heavy_vision | payload                | 414.4s] GCL R=-15.31 T1M=0.00% T2M=24.55% TSN= 91.4% | CNC2 R=-18.93 T2M=33.44%
+  [M1:heavy_vision | jumbo9000_udp          | 375.2s] GCL R=-18.30 T1M=0.00% T2M=26.36% TSN= 78.8% | CNC2 R=-23.20 T2M=36.42%
+
+Last progress: 5m58s ago

@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+=== depth_mode=metric ===
+  Task 1 UniDepth V2
+    1 unidepth-v2-vits14 mode= metric K= False pts= False
+    2 unidepth-v2-vits14 mode= metric K= True pts= False
+    3 unidepth-v2-vits14 mode= metric K= False pts= True
+    4 unidepth-v2-vits14 mode= metric K= True pts= True
+    5 unidepth-v2-vitb14 mode= metric K= False pts= False
+    6 unidepth-v2-vitb14 mode= metric K= True pts= False
+    7 unidepth-v2-vitb14 mode= metric K= False pts= True
+    8 unidepth-v2-vitb14 mode= metric K= True pts= True
+    9 unidepth-v2-vitl14 mode= metric K= False pts= False
+    10 unidepth-v2-vitl14 mode= metric K= True pts= False
+    11 unidepth-v2-vitl14 mode= metric K= False pts= True
+    12 unidepth-v2-vitl14 mode= metric K= True pts= True
+  Task 3 ZoeDepth
+    1 ZoeD_NK mode= metric K= False pts= False
+    2 ZoeD_N mode= metric K= False pts= False
+    3 ZoeD_K mode= metric K= False pts= False
+  Task 4 Depth Anything (V2/V3)
+    1 dav2-metric-indoor-small mode= metric K= False pts= False
+    2 dav2-metric-indoor-base mode= metric K= False pts= False
+    3 dav2-metric-indoor-large mode= metric K= False pts= False
+    4 dav2-metric-outdoor-small mode= metric K= False pts= False
+    5 dav2-metric-outdoor-base mode= metric K= False pts= False
+    6 dav2-metric-outdoor-large mode= metric K= False pts= False
+    7 da3metric-large mode= metric K= False pts= False
+    8 da3nested-giant-large mode= metric K= False pts= False
+    9 da3nested-giant-large mode= metric K= True pts= False
+  Task 6 PatchRefinerV2
+    1 patchrefinerv2_u4k mode= metric K= False pts= False
+    2 patchrefinerv2_cityscapes mode= metric K= False pts= False
+=== depth_mode=relative ===
+  Task 4 Depth Anything (V2/V3)
+    1 dav2-small mode= relative K= False pts= False
+    2 dav2-base mode= relative K= False pts= False
+    3 dav2-large mode= relative K= False pts= False
+    4 da3-small mode= relative K= True pts= False
+    5 da3-base mode= relative K= True pts= False
+    6 da3-large mode= relative K= True pts= False
+    7 da3-giant mode= relative K= True pts= False
+    8 da3mono-large mode= relative K= False pts= False
+PIL OK: 10.2.0

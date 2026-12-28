@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+=== ALL comparison_summary.csv rows with mean_error_rate_pct < 5.0% (10 rows) ===
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.00% | err_cm=0.17 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitb14_K/comparison_summary.csv
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K_pts | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.00% | err_cm=0.17 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitb14_K_pts/comparison_summary.csv
+  3.28% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-small | vl53l1x_1d__scale__median | N=16 | max=9.59% | <5%pass=75.00% | err_cm=0.17 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/DepthAnythingV2_dav2-metric-indoor-small/comparison_summary.csv
+  4.37% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=13.64% | <5%pass=75.00% | err_cm=0.22 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/comparison_summary.csv
+  4.64% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-base | vl53l1x_1d__scale__median | N=16 | max=14.63% | <5%pass=75.00% | err_cm=0.25 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/DepthAnythingV2_dav2-metric-indoor-base/comparison_summary.csv
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14 | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.50% | err_cm=0.25 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitb14/comparison_summary.csv
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_pts | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.50% | err_cm=0.25 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitb14_pts/comparison_summary.csv
+  4.82% | T2_D0.3_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=21.28% | <5%pass=68.75% | err_cm=0.26 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.3_CA_S2/DepthAnythingV2_dav2-metric-outdoor-base/comparison_summary.csv
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.00% | err_cm=0.28 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitl14_K/comparison_summary.csv
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K_pts | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.00% | err_cm=0.28 | /home/winrain/projects/MonoDistVision/test_result/T2_D0.5_CA_S2/UniDepthV2_unidepth-v2-vitl14_K_pts/comparison_summary.csv
+
+=== Check all column headers of benchmark_report CSVs (desktop pc) ===
+0-1_overview_summary.csv: 항목,내용
+0-2_overview_toc.csv: 항목 번호,구분,Excel 시트명,항목 제목,상태,CSV 표 수,PNG 차트 수
+0-3_overview_glossary.csv: 약어 / 표기,영문 / 풀네임,설명
+0-4_overview_exclusions.csv: 항목 번호,항목명,제외 건수,제외 대상 (알고리즘/모델),제외 사유
+1-1-1_pure_multi_track_detail.csv: algorithm,backbone_model,거리 구간,"Track A (실측K+Depth, %)","Track B (추정K+Depth, %)","Track C (실측K+3D Pts, %)","Track D (추정K+3D Pts, %)","추정K 차이 (B-A, %p)","3D Pts 개선폭 (A-C, %p)"
+1-1-1_pure_track_by_algorithm.csv: algorithm,거리 구간,Track A,Track B,Track C,Track D
+1-1_pure_algorithm_min_error_all_detail.csv: algorithm_family,algorithm,backbone_model,track,setting_label,depth_mode,보정 구분,센서,보정 방식,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),샘플 수 (N),발산 여부
+1-1_pure_algorithm_min_error_min_error.csv: algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+1-2_sw_calib_min_error_all_detail.csv: algorithm_family,algorithm,backbone_model,track,setting_label,depth_mode,보정 구분,센서,보정 방식,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),샘플 수 (N),발산 여부
+1-2_sw_calib_min_error_min_error.csv: algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+1-3_hw_calib_min_error_all_detail.csv: algorithm_family,algorithm,backbone_model,track,setting_label,depth_mode,보정 구분,센서,보정 방식,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),샘플 수 (N),발산 여부
+1-3_hw_calib_min_error_min_error.csv: algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+1_algorithm_min_error_all_all_detail.csv: algorithm_family,algorithm,backbone_model,track,setting_label,depth_mode,보정 구분,센서,보정 방식,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),샘플 수 (N),발산 여부
+1_algorithm_min_error_all_min_error.csv: algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+2-2_sensor_vl53l5cx_8x8_calibrators.csv: 보정 방식,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",Overall 개선폭 (%p),Overall 개선율 (%),평균 보정 시간 (ms),평균 ToF RMSE (cm),평균 Inlier 수
+2_sensor_error_and_improvement.csv: 센서 / 보정 소스,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",Overall 개선폭 (%p),Overall 개선율 (%),VSR 개선율 (%),SR 개선율 (%)
+2_sensor_selected_models_detail.csv: algorithm_family,setting_label,Raw Overall (%),Raw VSR (%),Raw SR (%),SW Overall (%),SW VSR (%),SW SR (%),HW(vl53l1x_1d) Overall (%),HW(vl53l1x_1d) VSR (%),HW(vl53l1x_1d) SR (%),HW(vl53l5cx_8x8) Overall (%),HW(vl53l5cx_8x8) VSR (%),HW(vl53l5cx_8x8) SR (%)
+3-1_distance_min_error_pure.csv: distance_m,거리 구간,최소 오차율 알고리즘,세부 모델 및 세팅,"최소 평균 오차율 (MAPE, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+3-2_distance_min_error_sw.csv: distance_m,거리 구간,최소 오차율 알고리즘,세부 모델 및 세팅,"최소 평균 오차율 (MAPE, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+3-3_distance_min_error_hw.csv: distance_m,거리 구간,최소 오차율 알고리즘,세부 모델 및 세팅,보정 조건,"최소 평균 오차율 (MAPE, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+3_distance_min_error_all.csv: distance_m,거리 구간,최소 오차율 알고리즘,세부 모델 및 세팅,보정 조건,"최소 평균 오차율 (MAPE, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+3_distance_min_error_curve_comparison.csv: distance_m,거리 구간,순수 알고리즘 최소 MAPE (%),SW 보정 최소 MAPE (%),HW 보정 최소 MAPE (%),전체(보정 포함) 최소 MAPE (%)
+4-1_stage_processing_time_excl_inference.csv: 구분 (보정 연산 종류),이미지 로드 (ms),보정 연산 (ms),절대 거리 계산 (ms),비추론 처리 합계 (ms),순수 모델 추론 시간,측정 이미지 수 (N)
+4-2_min_error_models_speed.csv: algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+4-3_min_error_models_tradeoff.csv: algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+4-4_max_speed_models_speed.csv: algorithm_family,algorithm,setting_label,보정 조건,순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",최대 피크 예약 VRAM (GB)
+4-5_max_speed_models_tradeoff.csv: algorithm_family,algorithm,setting_label,보정 조건,순수 추론 속도 (FPS),거리 추정 도출 속도 (FPS),Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",최대 피크 예약 VRAM (GB)
+4_tradeoff_all_models.csv: 강조 구분,algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+4_tradeoff_highlighted_models.csv: 강조 구분,algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+5-1_model_pure_fps_all_settings.csv: algorithm_family,algorithm,setting_label,depth_mode,순수 추론 속도 (FPS),평균 추론 시간 (ms),측정 이미지 수 (N)
+5-1_model_pure_fps_by_backbone.csv: algorithm_family,algorithm,모델 표기,depth_mode,순수 추론 속도 (FPS),평균 추론 시간 (ms),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),측정 이미지 수 (N)
+5-2_model_vram_all_settings.csv: algorithm_family,algorithm,setting_label,depth_mode,모델 가중치 VRAM (MB),최대 피크 할당 VRAM (MB),최대 피크 예약 VRAM (MB),측정 이미지 수 (N)
+5-2_model_vram_by_backbone.csv: algorithm_family,algorithm,모델 표기,depth_mode,모델 가중치 VRAM (MB),최대 피크 할당 VRAM (MB),최대 피크 예약 VRAM (MB),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),측정 이미지 수 (N)
+5_pure_fps_vram_by_backbone.csv: algorithm_family,algorithm,backbone_model,모델 표기,depth_mode,순수 추론 속도 (FPS),평균 추론 시간 (ms),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),모델 가중치 VRAM (MB),최대 피크 할당 VRAM (MB),최대 피크 예약 VRAM (MB),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),측정 이미지 수 (N)
+5_pure_fps_vram_correlation.csv: 상관 분석 항목,유효 모델 수 (N),Pearson r,Spearman ρ
+6-1_T2_depth_accuracy_all.csv: algorithm_family,algorithm,backbone_model,track,setting_label,샘플 수 (N),이미지 수,평균 GT 깊이 (m),AbsRel (%),Signed Rel Bias (%),MAE (cm),RMSE (cm),Signed Bias (cm),SqRel,RMSE log,SiLog,Spearman ρ,δ1 (%),δ2 (%),δ3 (%),평균 ROI Std (cm),평균 ROI IQR (cm)
+6-1_T2_depth_min_error_by_algorithm.csv: algorithm_family,algorithm,backbone_model,track,setting_label,샘플 수 (N),이미지 수,평균 GT 깊이 (m),AbsRel (%),Signed Rel Bias (%),MAE (cm),RMSE (cm),Signed Bias (cm),SqRel,RMSE log,SiLog,Spearman ρ,δ1 (%),δ2 (%),δ3 (%),평균 ROI Std (cm),평균 ROI IQR (cm)
+6-2_T2_depth_absrel_pivot_by_algorithm.csv: distance_m,거리 구간,UniDepthV2 (unidepth-v2-vitl14 [B(K)]),Metric3D_V2 (metric3d_vit_large [A]),ZoeDepth (ZoeD_K [A]),DepthAnything (da3nested-giant-large [B(K)]),NDDepth (NDDepth_N [A]),PatchRefinerV2 (patchrefinerv2_u4k [A]),MetaDepth (hyden_mogev2_metric_point [D(K+Pts)])
+6-2_T2_depth_min_error_by_distance.csv: distance_m,거리 구간,최저 오차 알고리즘,세부 모델 및 세팅,AbsRel (%),Signed Rel Bias (%),MAE (cm),RMSE (cm),δ1 (%),샘플 수 (N)
+7-1_T2_desk_white_vs_black_by_algorithm.csv: algorithm_family,비교 기준,흰책상 MAPE (%),검은책상 MAPE (%),"차이 (검은책상-흰책상, %p)"
+7-1_T2_desk_white_vs_black_by_calibration.csv: 보정 방식,흰책상 평균 MAPE (%),검은책상 평균 MAPE (%),"오차 차이 (검은책상-흰책상, %p)",흰책상 중앙값 (%),검은책상 중앙값 (%),흰책상 MAE (cm),검은책상 MAE (cm),흰책상 N,검은책상 N
+7-1_T2_desk_white_vs_black_by_distance.csv: distance_m,거리 구간,[Raw] 흰책상 (%),[Raw] 검은책상 (%),[HW] 흰책상 (%),[HW] 검은책상 (%)
+7-2_T2_box_contrast_by_algorithm.csv: algorithm_family,비교 기준,검흰상자 MAPE (%),흰검상자 MAPE (%),"차이 (흰검상자-검흰상자, %p)"
+7-2_T2_box_contrast_by_calibration.csv: 보정 방식,검흰상자 평균 MAPE (%),흰검상자 평균 MAPE (%),"오차 차이 (흰검상자-검흰상자, %p)",검흰상자 중앙값 (%),흰검상자 중앙값 (%),검흰상자 MAE (cm),흰검상자 MAE (cm),검흰상자 N,흰검상자 N
+7-2_T2_box_contrast_by_distance.csv: distance_m,거리 구간,[Raw] 검흰상자 (%),[Raw] 흰검상자 (%),[HW] 검흰상자 (%),[HW] 흰검상자 (%)
+7-3_T2_error_by_object_size_bin.csv: 실측 길이 구간,샘플 수 (N),전체 평균 MAPE (%),중앙값 Median (%),평균 MAE (cm),순수 Raw (%),HW 보정 (%)
+7-3_T2_object_by_algorithm.csv: 물체명,UniDepthV2,Metric3D_V2,ZoeDepth,DepthAnything,NDDepth,PatchRefinerV2,MetaDepth,Marigold
+7-3_T2_object_material_size.csv: 물체명,재질 / 형태,실측 크기 범위,전체 평균 MAPE (%),중앙값 Median (%),표준편차 Std (%p),평균 MAE (cm),순수 Raw (%),SW 보정 (%),HW vl53l1x_1d (%),HW vl53l5cx_8x8 (%),샘플 수 (N)

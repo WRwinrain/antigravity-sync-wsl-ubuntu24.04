@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:20:    OpenCV `cv2.imread()`는 Windows에서 비-ASCII(한글 등) 경로에 대해 `None`을
+MDV/io.py:47:    OpenCV `cv2.imwrite()`는 Windows에서 비-ASCII(한글 등) 경로 저장에 실패하므로,
+MDV/visualize.py:208:        cv2.imwrite(save_path, vis_img)
+data_collector/compat/vendored_mdv/io.py:20:    OpenCV `cv2.imread()`는 Windows에서 비-ASCII(한글 등) 경로에 대해 `None`을
+data_collector/compat/vendored_mdv/io.py:47:    OpenCV `cv2.imwrite()`는 Windows에서 비-ASCII(한글 등) 경로 저장에 실패하므로,

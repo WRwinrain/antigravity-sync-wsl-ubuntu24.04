@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+=== desktop pc top 3 overall ===
+ZoeDepth ZoeD_NK [A] vl53l1x_1d / scale Overall: 12.1 VSR: 10.82 SR: 12.64
+PatchRefinerV2 patchrefinerv2_cityscapes [A] vl53l1x_1d / scale Overall: 13.25 VSR: 15.24 SR: 12.4
+UniDepthV2 unidepth-v2-vits14 [A] vl53l1x_1d / scale Overall: 13.57 VSR: 14.69 SR: 13.1
+=== agx orin top 3 overall ===
+PatchRefinerV2 patchrefinerv2_cityscapes [A] vl53l1x_1d / scale Overall: 13.25 VSR: 15.24 SR: 12.4
+UniDepthV2 unidepth-v2-vits14 [A] vl53l1x_1d / scale Overall: 13.57 VSR: 14.69 SR: 13.09
+NDDepth NDDepth_N [A] vl53l1x_1d / scale Overall: 14.78 VSR: 13.11 SR: 15.49

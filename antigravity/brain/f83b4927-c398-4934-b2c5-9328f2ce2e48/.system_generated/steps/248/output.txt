@@ -1,0 +1,47 @@
+Command exited with code 0.
+
+Command output:
+합계 65632
+drwxr-xr-x 10 winrain winrain     4096 12월 28 16:52  .
+drwxr-xr-x 18 winrain winrain     4096 12월 24 14:35  ..
+drwxrwxrwx  5 winrain winrain     4096 12월 28 14:20  .ppt_venv
+drwxr-xr-x  3 winrain winrain     4096 12월 28 11:36  01_pipeline_how_it_works
+drwxr-xr-x  3 winrain winrain     4096 12월 28 11:38  02_calibration_before_after
+drwxr-xr-x  3 winrain winrain     4096 12월 28 11:41  03_algorithm_visual_comparison
+drwxr-xr-x  3 winrain winrain     4096 12월 28 11:43  04_distance_and_edge_cases
+-rw-r--r--  1 winrain winrain 22672333 12월 28 16:26 '261229 미팅 발표자료.pptx'
+-rw-r--r--  1 winrain winrain 22345311 12월 28 16:51 '261229 미팅 발표자료_v2.pptx'
+-rw-r--r--  1 winrain winrain     3340 12월 28 11:43  README.md
+drwxrwxrwx  2 winrain winrain     4096 12월 24 14:35  __pycache__
+drwxrwxrwx  2 winrain winrain     4096 12월 28 14:29  _ppt_assets
+drwxrwxrwx  6 winrain winrain     4096 12월 28 11:21  _raw_runs
+-rw-r--r--  1 winrain winrain    51075 12월 24 14:35  build_meeting_data.py
+-rw-r--r--  1 winrain winrain    84745 12월 28 14:29  build_meeting_ppt.py
+-rw-r--r--  1 winrain winrain     8676 12월 28 14:23  make_ppt_charts.py
+-rw-r--r--  1 winrain winrain       25 12월 28 16:52  meeting_presentation_revised.pptx:Zone.Identifier
+-rw-r--r--  1 winrain winrain   449987 12월 18  2025 'ppt template.pptx'
+-rw-r--r--  1 winrain winrain   928514 12월 13 23:41 '순천향대학교 연구 개발에 대한 문의사항 답변서.docx'
+-rw-r--r--  1 winrain winrain 20601457 12월 18 17:07 '절대 거리 성능 비교 분석용 데이터 수집 환경.pptx'
+Matched v2 files: ['for_meeting/261229 미팅 발표자료_v2.pptx']
+Total slides: 21
+Slide  1: 단안 카메라 AI + 거리 센서(ToF) 결합 | 절대 거리 계측
+Slide  2: 목차
+Slide  3: CHAPTER 1 | 1. 연구 배경 및 검증 파이프라인 | 1차 검증 경과 · 데이터 수집 영상 3종 · 전처리(Dataset Manager)
+Slide  4: 1-1. 2차 검증 배경 및 목표
+Slide  5: 1-2. 데이터 수집 환경 및 촬영 절차 (실제 촬영 영상 3종)
+Slide  6: 1-3. 데이터 전처리 및 센서 정합 (Dataset Manager 개요)
+Slide  7: 1-4. 사진 1장으로 실제 크기를 산출하는 과정 (전체 파이프라인)
+Slide  8: CHAPTER 2 | 2. 센서 보정 연산 및 효과 · 깊이 정확도 검증 | 보정 연산 4종 · 미보정(Raw)·SW·1D/8×8 ToF 비교 
+Slide  9: 2-1. 센서 보정 연산의 종류 및 효과
+Slide 10: 2-2. 보정 방식별 정량 비교 (미보정 Raw · SW · 1D · 8×8 ToF)
+Slide 11: 2-3. 실제 화면으로 보는 보정 전·후 차이
+Slide 12: 2-4. AI 자체 깊이 추정 정확도 평가 방법 및 결과
+Slide 13: CHAPTER 3 | 3. 세부 조건별 분석 및 최적 알고리즘 선정 | 앞뒤 깊이(책상)와 정면 크기(물체) 비교 · 거리별 최저 오차 모델 ·
+Slide 14: 3-1. 계측 방향별 비교: 앞뒤 깊이(책상)와 정면 크기(물체)
+Slide 15: 3-2. 촬영 거리별(0.3~3.0m) 최저 오차 모델 분석
+Slide 16: 3-3. 대표 AI 모델 5종의 결과 비교 (2.0m 동일 장면)
+Slide 17: 3-4. 종합 평가 기반 최적 AI 모델 선정 (정확도·안정성·Orin 처리 속도·VRAM)
+Slide 18: CHAPTER 4 | 4. 목표 달성 판정 및 차기 과제 로드맵 | 답변서 KPI(오차 5%·5 FPS) 달성 현황 · 3대 병목 요인 · 단기
+Slide 19: 4-1. 답변서 KPI 대비 현황 판정 및 핵심 병목 진단
+Slide 20: 4-2. 답변서 연계 차기 과제 로드맵 및 주토스 협의 사항
+Slide 21: 순천향대학교 MCN 연구실 | (Mobile Computing & Networking Lab · Q&A)

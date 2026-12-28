@@ -1,0 +1,19 @@
+The search for ""5.76" "8.96" OR "14.72" "5GBASE-T" EEE" returned the following summary:
+These numbers (**5.76**, **8.96**, or **14.72**) relate to the **Low-Power Idle (LPI) timing parameters** (specifically the **Wake time, $T_w$**, measured in microseconds) for **Energy Efficient Ethernet (EEE)** defined under IEEE 802.3 standards (such as **5GBASE-T** / IEEE 802.3bz)[1].
+
+In the context of EEE (IEEE Clause 78):
+* **$T_s$ (Sleep Time):** The time the PHY takes to transition from active state to low-power (quiet) state[2][3].
+* **$T_q$ (Quiet Time):** The duration the link stays in low-power idle[2].
+* **$T_r$ (Refresh Time):** Periodic training/coefficient refresh duration[4][2].
+* **$T_w$ (Wake Time):** The time required for the PHY to transition from the low-power idle/quiet state back to the fully active state (including alert and timing recovery)[5][3].
+
+Depending on the specific multi-gigabit Ethernet variant, PHY design implementation, or related speed grades (such as variations mapped across 2.5GBASE-T, 5GBASE-T, or 10GBASE-T specifications), these precise microsecond values ($\mu\text{s}$) represent standard mandatory or negotiated system transition latency thresholds for wake-up synchronization.
+
+Sources:
+[1] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbmmFfaPCMx0HgNdarK6_8j60d8FYYSrKcbm6OdkCKjvGTJlX3ORBOBmQyLggfJ-5i66jx77fWFc0f8z_z_TS4Cx0QqT_dcivIA5bjffRMj0kHWT7jBXahLltUNjNFJapWgXc=)
+[2] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0zC2QYoDhJGj6WMHk84zTrehXkKX5ESmXMrLe0juZhksxCM2ndgTISes0ReN9KVv-PI03hV4Pi1_c_JqAk7k25-EuuXbcUe6TM9ERlyLmV4rO-DJYc6I5rw1cru2kBHciSb89CNbDrjovtUqAAnmO)
+[3] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVycSsCGEvYSHn7gM6t_leOPjWj0_Mw8vcAmvmnYsiZSPYMTroWAZOQaENMSMYM5ClqtqjJLMWWUkrURMKKXitoQp2YZYVv3IL8--TVVnLk74oiXfVnOJ52MORbSLj6vlyK0X_P62gxduUELo=)
+[4] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERTIVKssSDJtAbAM2z-TPDAlrMG1QUHhCjy7TyNaCUoxRnFrtovprKEkKqoSiPLIZRmy925y6Xky-VFXkb5A5g8BvAIJDXvTNCo_AsXjZbbchLKa37tq-emG35mXQ32WAQVEvEiA-c91pEPm-mwrPZoCAb)
+[5] [intel.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHTJWFlHFPIp1SiI6ocRNSMvz3yLmenpXj8u9bEIIJSdpflcPYPD7kPmkePNVnjTUsLqtbfg-P6czC7ibtVCXUMxtSXZUfS8MN_kafEMrvGWx2fXv6KxkO3tw3SFqdaaHcmxWqrq3n1FnVmJphRZ8ydAN43UcZWx0OoYTVNFLFgg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

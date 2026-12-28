@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager
+dataset_manager/app.py
+dataset_manager/build_standalone.py
+dataset_manager/requirements.txt
+dataset_manager/compat
+dataset_manager/compat/mdv_bridge.py
+dataset_manager/compat/__init__.py
+dataset_manager/README.md
+dataset_manager/routers
+dataset_manager/routers/raw_collector.py
+dataset_manager/routers/system.py
+dataset_manager/routers/images.py
+dataset_manager/routers/scenarios.py
+dataset_manager/routers/__init__.py
+dataset_manager/routers/dataset_collector.py
+dataset_manager/routers/calibration.py
+dataset_manager/routers/hardware_sensors.py
+dataset_manager/routers/sensor_calibration.py
+dataset_manager/routers/hardware_camera.py
+dataset_manager/schemas
+dataset_manager/schemas/models.py
+dataset_manager/schemas/__init__.py
+dataset_manager/schemas/collector_models.py
+dataset_manager/services
+dataset_manager/services/raw_storage_service.py
+dataset_manager/services/calibration_service.py
+dataset_manager/services/image_service.py
+dataset_manager/services/__init__.py
+dataset_manager/services/live_overlay_service.py
+dataset_manager/services/storage_service.py
+dataset_manager/services/sensor_service.py
+dataset_manager/services/hardware_context.py
+dataset_manager/static
+dataset_manager/static/css
+dataset_manager/static/css/style.css
+dataset_manager/static/js
+dataset_manager/static/js/sensor_calibration.js
+dataset_manager/static/js/state.js
+dataset_manager/static/js/measurements.js
+dataset_manager/static/js/depth_gt.js
+dataset_manager/static/js/explorer.js
+dataset_manager/static/js/i18n.js
+dataset_manager/static/js/canvas.js
+dataset_manager/static/js/api.js
+dataset_manager/static/js/collector_core.js
+dataset_manager/static/js/main.js
+dataset_manager/static/js/collector_viewer.js
+dataset_manager/static/js/calibration.js
+dataset_manager/static/js/collector_dataset.js
+dataset_manager/static/index.html
+dataset_manager/static/js/api.js:10:            cid = `tab-${rand}`;
+dataset_manager/static/js/api.js:16:            window._mdvFallbackClientId = `tab-${Math.random().toString(36).slice(2, 10)}`;
+dataset_manager/static/js/collector_core.js:426:                if (el.hasAttribute('data-tab-target')) return;
+dataset_manager/static/js/collector_core.js:498:        setRightPanelMode('dc_viewer', t('dc_tab_viewer'), 'Camera + ToF Hub');
+dataset_manager/static/js/depth_gt.js:269:                    <button tabindex="-1" type="button" onclick="setActiveDepthPickIdx(${idx})"
+dataset_manager/static/js/depth_gt.js:310:                    <button tabindex="-1" type="button" onclick="setActiveDepthPickIdx(${idx})"
+dataset_manager/static/js/depth_gt.js:354:                <button tabindex="-1" type="button" onclick="removeDepthGtRow(${idx})" class="text-rose-400 hover:text-rose-300 text-[11px] shrink-0">${t('btn_delete')}</button>
+dataset_manager/static/js/explorer.js:92:    const deletable = cachedScenariosList.filter(sc => !(sc.calib_linked_by && sc.calib_linked_by.length > 0));
+dataset_manager/static/js/explorer.js:93:    if (!deletable.length) return;
+dataset_manager/static/js/explorer.js:94:    const allSelected = deletable.every(sc => state.selectedScenarios.has(sc.scenario_name));
+dataset_manager/static/js/explorer.js:98:        deletable.forEach(sc => state.selectedScenarios.add(sc.scenario_name));
+dataset_manager/static/js/i18n.js:280:        tab_meas_gt: "📏 거리 GT",
+dataset_manager/static/js/i18n.js:281:        tab_meas_depth_gt: "📍 깊이 GT",
+dataset_manager/static/js/i18n.js:282:        tab_meas_camera: "📷 카메라",
+dataset_manager/static/js/i18n.js:283:        tab_meas_sensor: "📡 센서",
+dataset_manager/static/js/i18n.js:300:        tab_calib_spec: "📊 결과 & 적용",
+dataset_manager/static/js/i18n.js:301:        tab_calib_files: "🖼️ 그룹 & 이미지",
+dataset_manager/static/js/i18n.js:302:        tab_sensor_intr: "⚙️ 내부 파라미터",
+dataset_manager/static/js/i18n.js:303:        tab_sensor_extr: "🧭 외부 파라미터",
+dataset_manager/static/js/i18n.js:304:        tab_sensor_preview: "📊 정합 프리뷰",
+dataset_manager/static/js/i18n.js:305:        tab_sc_overview: "📊 요약",
+dataset_manager/static/js/i18n.js:306:        tab_sc_config: "⚙️ 기본 정보",
+dataset_manager/static/js/i18n.js:329:        sensor_ws_tab_editor: "✏️ 내부 파라미터 수동 편집",
+dataset_manager/static/js/i18n.js:330:        sensor_ws_tab_preview: "🎯 실시간 정합 프리뷰",
+dataset_manager/static/js/i18n.js:334:        sensor_editor_table_title: "존별 내부 파라미터 수동 편집 테이블 (theta_x, theta_y, ray_x, ray_y, ray_z)",
+dataset_manager/static/js/i18n.js:423:        sensor_manual_tab_form: "🧮 폼 / 그리드 입력",
+dataset_manager/static/js/i18n.js:424:        sensor_manual_tab_text: "📋 텍스트 직접 입력 / 붙여넣기",
+dataset_manager/static/js/i18n.js:481:        dc_tab_viewer: "📡 (1) 실시간 뷰어",
+dataset_manager/static/js/i18n.js:482:        dc_tab_dataset: "📂 (2) 데이터셋 구축",
+dataset_manager/static/js/i18n.js:496:        dc_viewer_tab_devices: "🔌 장치 연결",

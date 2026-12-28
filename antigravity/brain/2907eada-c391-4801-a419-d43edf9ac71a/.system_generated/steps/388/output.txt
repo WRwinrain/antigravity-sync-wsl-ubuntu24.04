@@ -1,0 +1,11 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-344
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-344.log
+Log output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-8gipl6ml because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[MERGE:default      | merge_0.5ms | 171.0s] GCL  -4.63/15.28% | 2P  -6.52/21.84% | C1  -7.97/25.61% | pW2=0.0039/0.0020
+[MERGE:default      | merge_1.0ms | 168.4s] GCL  -6.22/19.88% | 2P  -8.81/26.90% | C1 -10.15/30.49% | pW2=0.0020/0.0020
+[MERGE:default      | merge_1.5ms | 164.9s] GCL  -8.12/25.28% | 2P -11.13/31.59% | C1 -12.36/35.18% | pW2=0.0020/0.0020
+
+Last progress: 2m46s ago

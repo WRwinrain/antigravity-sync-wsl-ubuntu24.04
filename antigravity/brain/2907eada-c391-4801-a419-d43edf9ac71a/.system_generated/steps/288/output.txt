@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+T[3] (1) : len= 82, m:r=37, m:r/w:rPr=37, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[4] (2) : len= 67, m:r=26, m:r/w:rPr=26, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[5] (3) : len= 70, m:r=32, m:r/w:rPr=32, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[6] (4) : len= 50, m:r=30, m:r/w:rPr=30, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[7] (5) : len= 90, m:r=50, m:r/w:rPr=50, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[8] (6) : len=116, m:r=40, m:r/w:rPr=40, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[9] (7) : len= 83, m:r=37, m:r/w:rPr=37, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[10] (8) : len= 79, m:r=34, m:r/w:rPr=34, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[11] (9) : len=112, m:r=39, m:r/w:rPr=39, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[13] (10): len= 91, m:r=45, m:r/w:rPr=45, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[14] (11): len= 51, m:r=26, m:r/w:rPr=26, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[15] (12): len= 71, m:r=29, m:r/w:rPr=29, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[16] (13): len=119, m:r=51, m:r/w:rPr=51, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[17] (14): len=103, m:r=52, m:r/w:rPr=52, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[18] (15): len= 58, m:r=30, m:r/w:rPr=30, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[20] (16): len= 93, m:r=52, m:r/w:rPr=52, szs={'18'}, p_sz=[], p_style=['MDPI39equation']
+T[21] (17): len= 76, m:r=27, m:r/w:rPr=27, szs={'18'}, p_sz=[], p_style=['MDPI39equation']

@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+[OK] py_compile passed for 22 files
+[OK] Main repo Unicode I/O + visualize + video recorder (Linux & simulated Windows staging) passed
+[OK] Standalone bundle verified: /tmp/mdv_standalone_verify/dm_pure (vendored=True, hw=False)
+[OK] Standalone bundle verified: /tmp/mdv_standalone_verify/dm_with_collector (vendored=True, hw=True)
+[OK] Standalone bundle verified: /tmp/mdv_standalone_verify/dc_standalone (vendored=True, hw=True)
+[ALL TESTS PASSED]

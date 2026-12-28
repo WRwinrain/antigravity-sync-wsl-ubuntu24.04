@@ -1,0 +1,11 @@
+Duration: 35m5s
+Command exited with code 0.
+
+Command output:
+[v6:PPO-Ext-H1 default] start | ep=1000 | seeds=[2025, 314, 999, 512, 77]
+  [PPO-Ext-H1 default | s=2025 | 515.4s] 1000ep R=-10.11 T2M=13.83% T3=24.73ms | T3-Fix R= -3.88 T2M=12.90%
+  [PPO-Ext-H1 default | s= 314 | 432.7s] 1000ep R=-10.17 T2M=13.33% T3=24.89ms | T3-Fix R= -3.70 T2M=12.24%
+  [PPO-Ext-H1 default | s= 999 | 429.7s] 1000ep R= -9.55 T2M=12.68% T3=24.66ms | T3-Fix R= -3.55 T2M=11.81%
+  [PPO-Ext-H1 default | s= 512 | 359.7s] 1000ep R=-10.39 T2M=14.16% T3=25.00ms | T3-Fix R= -3.97 T2M=13.04%
+  [PPO-Ext-H1 default | s=  77 | 362.7s] 1000ep R=-11.21 T2M=16.10% T3=25.51ms | T3-Fix R= -4.17 T2M=13.57%
+[v6:PPO-Ext-H1 default] DONE in 2100.2s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation/shards/ppo_ext_h1_default.json

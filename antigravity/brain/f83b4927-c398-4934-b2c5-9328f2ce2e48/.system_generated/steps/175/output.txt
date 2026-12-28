@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+=== Calibrator summary across T2 models ===
+metric   | raw          | none                     | n=34 (<=100%:15) | mean(<=100%)= 78.89% | median=121.29% | best=35.15% (DepthAnythingV3_da3nested-giant-large)
+metric   | sw_anchor    | scale                    | n=34 (<=100%:33) | mean(<=100%)= 22.31% | median= 19.77% | best=14.42% (UniDepthV2_unidepth-v2-vits14)
+metric   | vl53l1x_1d   | scale                    | n=34 (<=100%:33) | mean(<=100%)= 19.65% | median= 16.72% | best=12.10% (ZoeDepth_ZoeD_NK)
+metric   | vl53l5cx_8x8 | affine                   | n=34 (<=100%:33) | mean(<=100%)= 20.53% | median= 19.87% | best=18.28% (UniDepthV2_unidepth-v2-vits14)
+metric   | vl53l5cx_8x8 | ransac_local_affine      | n=34 (<=100%:34) | mean(<=100%)= 22.88% | median= 19.51% | best=17.95% (UniDepthV2_unidepth-v2-vits14)
+metric   | vl53l5cx_8x8 | ransac_local_scale       | n=34 (<=100%:33) | mean(<=100%)= 20.96% | median= 18.34% | best=14.23% (UniDepthV2_unidepth-v2-vits14)
+metric   | vl53l5cx_8x8 | scale                    | n=34 (<=100%:33) | mean(<=100%)= 21.59% | median= 18.85% | best=14.88% (ZoeDepth_ZoeD_NK)
+relative | sw_anchor    | scale                    | n= 4 (<=100%: 4) | mean(<=100%)= 21.51% | median= 21.77% | best=18.13% (Metric3D_V2_metric3d_vit_giant2_rel)
+relative | vl53l1x_1d   | inv_affine               | n= 4 (<=100%: 0) | mean(<=100%)=   nan% | median=196.46% | best=163.65% (DepthAnythingV2_dav2-small_rel)
+relative | vl53l1x_1d   | scale                    | n=11 (<=100%: 9) | mean(<=100%)= 25.12% | median= 22.02% | best=16.08% (DepthAnythingV3_da3-giant_rel_K)
+relative | vl53l5cx_8x8 | affine                   | n=11 (<=100%:11) | mean(<=100%)= 24.08% | median= 20.94% | best=19.70% (DepthAnythingV3_da3-giant_rel_K)
+relative | vl53l5cx_8x8 | inv_affine               | n= 4 (<=100%: 4) | mean(<=100%)= 43.72% | median= 44.19% | best=38.09% (DepthAnythingV2_dav2-large_rel)
+relative | vl53l5cx_8x8 | ransac_local_affine      | n=11 (<=100%:11) | mean(<=100%)= 23.78% | median= 20.96% | best=19.29% (DepthAnythingV3_da3-large_rel_K)
+relative | vl53l5cx_8x8 | ransac_local_inv_affine  | n= 4 (<=100%: 4) | mean(<=100%)= 44.26% | median= 45.87% | best=37.14% (DepthAnythingV2_dav2-large_rel)
+relative | vl53l5cx_8x8 | ransac_local_scale       | n=11 (<=100%: 9) | mean(<=100%)= 25.71% | median= 22.50% | best=17.23% (DepthAnythingV3_da3-giant_rel_K)
+relative | vl53l5cx_8x8 | scale                    | n=11 (<=100%: 9) | mean(<=100%)= 26.49% | median= 22.77% | best=17.50% (DepthAnythingV3_da3-giant_rel_K)

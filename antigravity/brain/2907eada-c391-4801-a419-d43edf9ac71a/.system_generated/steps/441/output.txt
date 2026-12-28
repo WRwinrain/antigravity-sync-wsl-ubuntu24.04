@@ -1,0 +1,1 @@
+Applied 3 edits (3 replacements) in /home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/scratch/build_kr_v7.py (+134/-113 lines).

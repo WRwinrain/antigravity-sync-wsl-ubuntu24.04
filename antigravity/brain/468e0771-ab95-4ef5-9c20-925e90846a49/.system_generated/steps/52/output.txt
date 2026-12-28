@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+MDV/hardware/tof_1d_driver.py:261:            self.last_error = error
+MDV/hardware/tof_1d_driver.py:289:                        self.last_error = ""
+MDV/hardware/tof_1d_driver.py:306:                        self.last_error = str(exc)
+MDV/hardware/tof_1d_driver.py:334:                            self.last_error = ""
+MDV/hardware/tof_1d_driver.py:340:                        self.last_error = str(exc)
+MDV/hardware/tof_8x8_driver.py:320:            self.last_error = error
+MDV/hardware/tof_8x8_driver.py:349:                        self.last_error = ""
+MDV/hardware/tof_8x8_driver.py:360:                        self.last_error = str(exc)
+MDV/hardware/tof_8x8_driver.py:388:                            self.last_error = ""
+MDV/hardware/tof_8x8_driver.py:394:                        self.last_error = str(exc)
+MDV/hardware/camera_driver.py:362:                    self.last_error = ""
+MDV/hardware/camera_driver.py:418:                self.last_error = ""
+MDV/hardware/camera_driver.py:499:                    self.last_error = ""
+MDV/hardware/camera_driver.py:786:            self.last_error = msg
+MDV/hardware/camera_driver.py:891:                    self.last_error = ""
+MDV/hardware/camera_driver.py:942:                self.last_error = f"자동 재연결 시도 ({attempt + 1}/{max_attempts})... ({reason})"
+MDV/hardware/camera_driver.py:987:                                    self.last_error = ""
+MDV/hardware/camera_driver.py:1030:                            self.last_error = ""

@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Fixed equation table grids: 17
+OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built English v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx (4,470,553 bytes)
+KR fixed equation table grids: 17
+KR OMML IPDV->ICDV replacements: Eq(10)=1, Eq(14)=1
+[OK] Built Korean v6 manuscript -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx (4,444,166 bytes)
+TSN_GCL_D3QN_Sensors_Draft_en_v6.docx: bidi=0, oMath=17(IPDV=0,ICDV=2), eq_grids={('7237', '620')}, v6_figs=7/7, banned_hits={}
+TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx: bidi=0, oMath=17(IPDV=0,ICDV=2), eq_grids={('9522', '760')}, v6_figs=7/7, banned_hits={}

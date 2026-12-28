@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+checkerboard/app.py:4:from reportlab.lib import pagesizes
+checkerboard/app.py:5:from reportlab.lib.units import mm
+checkerboard/app.py:6:from reportlab.pdfgen import canvas
+checkerboard/app.py:216:    c = canvas.Canvas(buffer, pagesize=(width, height))
+checkerboard/app.py:298:                c.drawString(bx, text_y, label_str)

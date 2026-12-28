@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:7:from PIL import Image, ImageOps
+MDV/util.py:3:from PIL import Image, ImageOps, ExifTags
+MDV/estimators/metadepth.py:13:from PIL import Image
+MDV/estimators/marigold.py:7:from PIL import Image
+MDV/estimators/zoedepth.py:6:from PIL import Image

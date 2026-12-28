@@ -1,0 +1,226 @@
+Command exited with code 0.
+
+Command output:
+=== test_result top-level ===
+['.gitkeep', 'T2_D0.3_CA_S2', 'T2_D0.5_CA_S2', 'T2_D0.7_CA_S2', 'T2_D1.0_CA_S2', 'T2_D1.5_CA_S2', 'T2_D2.0_CA_S2', 'T2_D2.5_CA_S2', 'T2_D3.0_CA_S2']
+
+=== benchmark_report contents ===
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/.gitkeep
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/benchmark_report.xlsx
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/0-1_overview_summary.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/0-2_overview_toc.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/0-3_overview_glossary.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/0-4_overview_exclusions.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-1-1_pure_multi_track_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-1-1_pure_track_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-1_pure_algorithm_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-1_pure_algorithm_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-2_sw_calib_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-2_sw_calib_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-3_hw_calib_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1-3_hw_calib_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1_algorithm_min_error_all_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/1_algorithm_min_error_all_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/2_sensor_error_and_improvement.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/2_sensor_selected_models_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/3-1_distance_min_error_pure.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/3-2_distance_min_error_sw.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/3-3_distance_min_error_hw.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/3_distance_min_error_all.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/3_distance_min_error_curve_comparison.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4-1_stage_processing_time_excl_inference.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4-2_min_error_models_speed.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4-3_min_error_models_tradeoff.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4-4_max_speed_models_speed.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4-5_max_speed_models_tradeoff.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4_tradeoff_all_models.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/4_tradeoff_highlighted_models.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5-1_model_pure_fps_all_settings.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5-1_model_pure_fps_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5-2_model_vram_all_settings.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5-2_model_vram_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5_pure_fps_vram_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/5_pure_fps_vram_correlation.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/6-1_T2_depth_accuracy_all.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/6-1_T2_depth_min_error_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/6-2_T2_depth_min_error_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_calibration.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_error_by_object_size_bin.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_object_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_object_material_size.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-1_desk_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-1_desk_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-1_desk_by_distance.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-2_contrast_box_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-2_contrast_box_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-2_contrast_box_by_distance.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-3_error_by_object_size_bin.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-3_object_by_algorithm_heatmap.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison/7-3_object_material_size_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4-1_stage_latency_excl_inference.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4-2_min_error_models_speed.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4-3_min_error_models_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4-4_max_speed_models_speed.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4-5_max_speed_models_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff/4_speed_error_tradeoff_scatter.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/2_sensor_calibration/2-2_vl53l5cx_8x8_calibrator_comparison.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/2_sensor_calibration/2_sensor_error_and_improvement.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/3_distance_error/3-1_distance_min_error_pure.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/3_distance_error/3-2_distance_min_error_sw.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/3_distance_error/3-3_distance_min_error_hw.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/3_distance_error/3_distance_min_error_comparison.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-1_pure_fps_GroupA_UniDepth_Metric3D.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-1_pure_fps_GroupB_DepthAnything.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-1_pure_fps_GroupC_Others.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-2_vram_GroupA_UniDepth_Metric3D.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-2_vram_GroupB_DepthAnything.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5-2_vram_GroupC_Others.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram/5_pure_fps_vs_vram_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1-1-1_pure_multi_track_detail_sr.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1-1-1_pure_track_abcd_sr.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1-1_pure_algorithm_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1-2_sw_calib_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1-3_hw_calib_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error/1_algorithm_min_error_all.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/6_T2_depth_accuracy/6-1_T2_depth_min_error_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/desktop pc/chart/6_T2_depth_accuracy/6-2_T2_depth_min_error_by_distance.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/benchmark_report.xlsx
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/0-1_overview_summary.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/0-2_overview_toc.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/0-3_overview_glossary.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/0-4_overview_exclusions.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-1-1_pure_multi_track_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-1-1_pure_track_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-1_pure_algorithm_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-1_pure_algorithm_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-2_sw_calib_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-2_sw_calib_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-3_hw_calib_min_error_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1-3_hw_calib_min_error_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1_algorithm_min_error_all_all_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/1_algorithm_min_error_all_min_error.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/2_sensor_error_and_improvement.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/2_sensor_selected_models_detail.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/3-1_distance_min_error_pure.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/3-2_distance_min_error_sw.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/3-3_distance_min_error_hw.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/3_distance_min_error_all.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/3_distance_min_error_curve_comparison.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4-1_stage_processing_time_excl_inference.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4-2_min_error_models_speed.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4-3_min_error_models_tradeoff.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4-4_max_speed_models_speed.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4-5_max_speed_models_tradeoff.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_all_models.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_highlighted_models.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5-1_model_pure_fps_all_settings.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5-1_model_pure_fps_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5-2_model_vram_all_settings.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5-2_model_vram_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5_pure_fps_vram_by_backbone.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/5_pure_fps_vram_correlation.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/6-1_T2_depth_accuracy_all.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/6-1_T2_depth_min_error_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/6-2_T2_depth_min_error_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_calibration.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_distance.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_error_by_object_size_bin.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_object_by_algorithm.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_object_material_size.csv
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-1_desk_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-1_desk_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-1_desk_by_distance.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-2_contrast_box_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-2_contrast_box_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-2_contrast_box_by_distance.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-3_error_by_object_size_bin.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-3_object_by_algorithm_heatmap.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison/7-3_object_material_size_by_calibration.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4-1_stage_latency_excl_inference.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4-2_min_error_models_speed.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4-3_min_error_models_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4-4_max_speed_models_speed.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4-5_max_speed_models_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff/4_speed_error_tradeoff_scatter.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/2_sensor_calibration/2-2_vl53l5cx_8x8_calibrator_comparison.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/2_sensor_calibration/2_sensor_error_and_improvement.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/3_distance_error/3-1_distance_min_error_pure.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/3_distance_error/3-2_distance_min_error_sw.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/3_distance_error/3-3_distance_min_error_hw.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/3_distance_error/3_distance_min_error_comparison.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-1_pure_fps_GroupA_UniDepth_Metric3D.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-1_pure_fps_GroupB_DepthAnything.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-1_pure_fps_GroupC_Others.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-2_vram_GroupA_UniDepth_Metric3D.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-2_vram_GroupB_DepthAnything.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5-2_vram_GroupC_Others.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram/5_pure_fps_vs_vram_tradeoff.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1-1-1_pure_multi_track_detail_sr.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1-1-1_pure_track_abcd_sr.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1-1_pure_algorithm_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1-2_sw_calib_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1-3_hw_calib_min_error.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error/1_algorithm_min_error_all.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/6_T2_depth_accuracy/6-1_T2_depth_min_error_by_algorithm.png
+/home/winrain/projects/MonoDistVision/scripts_report/benchmark_report/T2/agx orin/chart/6_T2_depth_accuracy/6-2_T2_depth_min_error_by_distance.png
+
+Total comparison_summary.csv files: 392
+
+--- comparison_summary.csv: scenario x model x condition with mean_error_rate_pct < 5.0%: 10 ---
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.0% | err_cm=0.17
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K_pts | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.0% | err_cm=0.17
+  3.28% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-small | vl53l1x_1d__scale__median | N=16 | max=9.59% | <5%pass=75.0% | err_cm=0.17
+  4.37% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=13.64% | <5%pass=75.0% | err_cm=0.22
+  4.64% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-base | vl53l1x_1d__scale__median | N=16 | max=14.63% | <5%pass=75.0% | err_cm=0.25
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14 | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.5% | err_cm=0.25
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_pts | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.5% | err_cm=0.25
+  4.82% | T2_D0.3_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=21.28% | <5%pass=68.8% | err_cm=0.26
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.0% | err_cm=0.28
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K_pts | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.0% | err_cm=0.28
+
+--- Top 15 lowest mean_error_rate_pct in comparison_summary.csv ---
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.0% | err_cm=0.17
+  3.24% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_K_pts | vl53l1x_1d__scale__median | N=16 | max=8.10% | <5%pass=75.0% | err_cm=0.17
+  3.28% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-small | vl53l1x_1d__scale__median | N=16 | max=9.59% | <5%pass=75.0% | err_cm=0.17
+  4.37% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=13.64% | <5%pass=75.0% | err_cm=0.22
+  4.64% | T2_D0.5_CA_S2 | DepthAnythingV2_dav2-metric-indoor-base | vl53l1x_1d__scale__median | N=16 | max=14.63% | <5%pass=75.0% | err_cm=0.25
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14 | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.5% | err_cm=0.25
+  4.65% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitb14_pts | vl53l1x_1d__scale__median | N=16 | max=14.07% | <5%pass=62.5% | err_cm=0.25
+  4.82% | T2_D0.3_CA_S2 | DepthAnythingV2_dav2-metric-outdoor-base | vl53l1x_1d__scale__median | N=16 | max=21.28% | <5%pass=68.8% | err_cm=0.26
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.0% | err_cm=0.28
+  4.98% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_K_pts | vl53l1x_1d__scale__median | N=16 | max=21.43% | <5%pass=75.0% | err_cm=0.28
+  5.15% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14 | vl53l1x_1d__scale__median | N=16 | max=19.65% | <5%pass=75.0% | err_cm=0.29
+  5.15% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vitl14_pts | vl53l1x_1d__scale__median | N=16 | max=19.65% | <5%pass=75.0% | err_cm=0.29
+  5.74% | T2_D0.5_CA_S2 | ZoeDepth_ZoeD_NK | vl53l1x_1d__scale__median | N=16 | max=29.26% | <5%pass=68.8% | err_cm=0.31
+  5.92% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vits14_K | vl53l1x_1d__scale__median | N=16 | max=27.47% | <5%pass=75.0% | err_cm=0.34
+  5.92% | T2_D0.5_CA_S2 | UniDepthV2_unidepth-v2-vits14_K_pts | vl53l1x_1d__scale__median | N=16 | max=27.47% | <5%pass=75.0% | err_cm=0.34
+
+--- Top 15 lowest (model, condition) aggregated across scenarios (comparison_summary) ---
+w_mean= 12.10% | uw_mean= 11.71% | scens=8 | N=442 | ZoeDepth_ZoeD_NK | vl53l1x_1d__scale__median
+w_mean= 13.25% | uw_mean= 15.98% | scens=8 | N=442 | PatchRefinerV2_patchrefinerv2_cityscapes | vl53l1x_1d__scale__median
+w_mean= 13.57% | uw_mean= 13.07% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14 | vl53l1x_1d__scale__median
+w_mean= 13.57% | uw_mean= 13.07% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14_pts | vl53l1x_1d__scale__median
+w_mean= 13.68% | uw_mean= 12.42% | scens=8 | N=442 | ZoeDepth_ZoeD_N | vl53l1x_1d__scale__median
+w_mean= 14.23% | uw_mean= 15.46% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14 | vl53l5cx_8x8__ransac_local_scale__median
+w_mean= 14.23% | uw_mean= 15.46% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14_pts | vl53l5cx_8x8__ransac_local_scale__median
+w_mean= 14.35% | uw_mean= 15.45% | scens=8 | N=442 | ZoeDepth_ZoeD_NK | vl53l5cx_8x8__ransac_local_scale__median
+w_mean= 14.42% | uw_mean= 16.17% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14 | sw_anchor__scale__median
+w_mean= 14.42% | uw_mean= 16.17% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vits14_pts | sw_anchor__scale__median
+w_mean= 14.78% | uw_mean= 15.06% | scens=8 | N=442 | NDDepth_NDDepth_N | vl53l1x_1d__scale__median
+w_mean= 14.88% | uw_mean= 16.11% | scens=8 | N=442 | ZoeDepth_ZoeD_NK | vl53l5cx_8x8__scale__median
+w_mean= 14.91% | uw_mean= 12.76% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vitl14 | vl53l1x_1d__scale__median
+w_mean= 14.91% | uw_mean= 12.76% | scens=8 | N=442 | UniDepthV2_unidepth-v2-vitl14_pts | vl53l1x_1d__scale__median
+w_mean= 15.11% | uw_mean= 19.14% | scens=8 | N=442 | PatchRefinerV2_patchrefinerv2_cityscapes | vl53l5cx_8x8__ransac_local_scale__median

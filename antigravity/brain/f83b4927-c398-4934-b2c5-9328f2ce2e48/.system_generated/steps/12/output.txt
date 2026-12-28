@@ -1,0 +1,180 @@
+Command exited with code 0.
+
+Command output:
+scripts_report/benchmark_report/T2
+scripts_report/benchmark_report/T2/desktop pc
+scripts_report/benchmark_report/T2/desktop pc/csv
+scripts_report/benchmark_report/T2/desktop pc/csv/6-1_T2_depth_accuracy_all.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/3-1_distance_min_error_pure.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/3-2_distance_min_error_sw.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/3_distance_min_error_curve_comparison.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/0-1_overview_summary.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/3-3_distance_min_error_hw.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/0-4_overview_exclusions.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5-2_model_vram_by_backbone.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-1-1_pure_multi_track_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/0-2_overview_toc.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_calibration.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1_algorithm_min_error_all_min_error.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_object_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5_pure_fps_vram_by_backbone.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/6-1_T2_depth_min_error_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1_algorithm_min_error_all_all_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4_tradeoff_highlighted_models.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-3_hw_calib_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_object_material_size.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/2_sensor_selected_models_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5_pure_fps_vram_correlation.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4-1_stage_processing_time_excl_inference.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-1-1_pure_track_by_algorithm.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/3_distance_min_error_all.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/6-2_T2_depth_min_error_by_distance.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-2_sw_calib_min_error_min_error.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5-1_model_pure_fps_all_settings.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/0-3_overview_glossary.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-1_pure_algorithm_min_error_min_error.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4-3_min_error_models_tradeoff.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5-2_model_vram_all_settings.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-1_pure_algorithm_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4_tradeoff_all_models.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4-2_min_error_models_speed.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4-5_max_speed_models_tradeoff.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-2_T2_box_contrast_by_distance.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-2_sw_calib_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/4-4_max_speed_models_speed.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/5-1_model_pure_fps_by_backbone.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-3_T2_error_by_object_size_bin.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/1-3_hw_calib_min_error_min_error.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/2_sensor_error_and_improvement.csv
+scripts_report/benchmark_report/T2/desktop pc/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+scripts_report/benchmark_report/T2/desktop pc/chart
+scripts_report/benchmark_report/T2/desktop pc/chart/7_T2_target_comparison
+scripts_report/benchmark_report/T2/desktop pc/chart/4_speed_accuracy_tradeoff
+scripts_report/benchmark_report/T2/desktop pc/chart/2_sensor_calibration
+scripts_report/benchmark_report/T2/desktop pc/chart/3_distance_error
+scripts_report/benchmark_report/T2/desktop pc/chart/5_inference_vram
+scripts_report/benchmark_report/T2/desktop pc/chart/1_algorithm_error
+scripts_report/benchmark_report/T2/desktop pc/chart/6_T2_depth_accuracy
+scripts_report/benchmark_report/T2/desktop pc/benchmark_report.xlsx
+scripts_report/benchmark_report/T2/agx orin
+scripts_report/benchmark_report/T2/agx orin/csv
+scripts_report/benchmark_report/T2/agx orin/csv/6-1_T2_depth_accuracy_all.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/3-1_distance_min_error_pure.csv
+scripts_report/benchmark_report/T2/agx orin/csv/3-2_distance_min_error_sw.csv
+scripts_report/benchmark_report/T2/agx orin/csv/3_distance_min_error_curve_comparison.csv
+scripts_report/benchmark_report/T2/agx orin/csv/0-1_overview_summary.csv
+scripts_report/benchmark_report/T2/agx orin/csv/3-3_distance_min_error_hw.csv
+scripts_report/benchmark_report/T2/agx orin/csv/0-4_overview_exclusions.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5-2_model_vram_by_backbone.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-1-1_pure_multi_track_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/0-2_overview_toc.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_calibration.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1_algorithm_min_error_all_min_error.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_object_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5_pure_fps_vram_by_backbone.csv
+scripts_report/benchmark_report/T2/agx orin/csv/6-2_T2_depth_absrel_pivot_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/6-1_T2_depth_min_error_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1_algorithm_min_error_all_all_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_highlighted_models.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-3_hw_calib_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_object_material_size.csv
+scripts_report/benchmark_report/T2/agx orin/csv/2_sensor_selected_models_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5_pure_fps_vram_correlation.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4-1_stage_processing_time_excl_inference.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-1-1_pure_track_by_algorithm.csv
+scripts_report/benchmark_report/T2/agx orin/csv/3_distance_min_error_all.csv
+scripts_report/benchmark_report/T2/agx orin/csv/6-2_T2_depth_min_error_by_distance.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-2_sw_calib_min_error_min_error.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5-1_model_pure_fps_all_settings.csv
+scripts_report/benchmark_report/T2/agx orin/csv/0-3_overview_glossary.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-1_pure_algorithm_min_error_min_error.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4-3_min_error_models_tradeoff.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5-2_model_vram_all_settings.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-1_pure_algorithm_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_all_models.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4-2_min_error_models_speed.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4-5_max_speed_models_tradeoff.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-2_T2_box_contrast_by_distance.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-2_sw_calib_min_error_all_detail.csv
+scripts_report/benchmark_report/T2/agx orin/csv/4-4_max_speed_models_speed.csv
+scripts_report/benchmark_report/T2/agx orin/csv/5-1_model_pure_fps_by_backbone.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-3_T2_error_by_object_size_bin.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_calibration.csv
+scripts_report/benchmark_report/T2/agx orin/csv/2-2_sensor_vl53l5cx_8x8_calibrators.csv
+scripts_report/benchmark_report/T2/agx orin/csv/1-3_hw_calib_min_error_min_error.csv
+scripts_report/benchmark_report/T2/agx orin/csv/2_sensor_error_and_improvement.csv
+scripts_report/benchmark_report/T2/agx orin/csv/7-1_T2_desk_white_vs_black_by_distance.csv
+scripts_report/benchmark_report/T2/agx orin/chart
+scripts_report/benchmark_report/T2/agx orin/chart/7_T2_target_comparison
+scripts_report/benchmark_report/T2/agx orin/chart/4_speed_accuracy_tradeoff
+scripts_report/benchmark_report/T2/agx orin/chart/2_sensor_calibration
+scripts_report/benchmark_report/T2/agx orin/chart/3_distance_error
+scripts_report/benchmark_report/T2/agx orin/chart/5_inference_vram
+scripts_report/benchmark_report/T2/agx orin/chart/1_algorithm_error
+scripts_report/benchmark_report/T2/agx orin/chart/6_T2_depth_accuracy
+scripts_report/benchmark_report/T2/agx orin/benchmark_report.xlsx
+DepthAnythingV2_dav2-base_rel
+DepthAnythingV2_dav2-large_rel
+DepthAnythingV2_dav2-metric-indoor-base
+DepthAnythingV2_dav2-metric-indoor-large
+DepthAnythingV2_dav2-metric-indoor-small
+DepthAnythingV2_dav2-metric-outdoor-base
+DepthAnythingV2_dav2-metric-outdoor-large
+DepthAnythingV2_dav2-metric-outdoor-small
+DepthAnythingV2_dav2-small_rel
+DepthAnythingV3_da3-base_rel_K
+DepthAnythingV3_da3-giant_rel_K
+DepthAnythingV3_da3-large_rel_K
+DepthAnythingV3_da3-small_rel_K
+DepthAnythingV3_da3metric-large
+DepthAnythingV3_da3mono-large_rel
+DepthAnythingV3_da3nested-giant-large
+DepthAnythingV3_da3nested-giant-large_K
+Marigold_marigold-depth-v1-0_rel
+Marigold_marigold-depth-v1-1_rel
+MetaDepth_hyden_da2_reldepth_rel
+MetaDepth_hyden_mogev2_metric_point_K_pts
+Metric3D_V2_metric3d_convnext_large
+Metric3D_V2_metric3d_convnext_large_rel
+Metric3D_V2_metric3d_vit_giant2
+Metric3D_V2_metric3d_vit_giant2_rel
+Metric3D_V2_metric3d_vit_large
+Metric3D_V2_metric3d_vit_large_rel
+Metric3D_V2_metric3d_vit_small
+Metric3D_V2_metric3d_vit_small_rel
+NDDepth_NDDepth_K
+NDDepth_NDDepth_KO
+NDDepth_NDDepth_N
+PatchRefinerV2_patchrefinerv2_cityscapes
+PatchRefinerV2_patchrefinerv2_u4k
+UniDepthV2_unidepth-v2-vitb14
+UniDepthV2_unidepth-v2-vitb14_K
+UniDepthV2_unidepth-v2-vitb14_K_pts
+UniDepthV2_unidepth-v2-vitb14_pts
+UniDepthV2_unidepth-v2-vitl14
+UniDepthV2_unidepth-v2-vitl14_K
+UniDepthV2_unidepth-v2-vitl14_K_pts
+UniDepthV2_unidepth-v2-vitl14_pts
+UniDepthV2_unidepth-v2-vits14
+UniDepthV2_unidepth-v2-vits14_K
+UniDepthV2_unidepth-v2-vits14_K_pts
+UniDepthV2_unidepth-v2-vits14_pts
+ZoeDepth_ZoeD_K
+ZoeDepth_ZoeD_N
+ZoeDepth_ZoeD_NK
+--- DATASET COUNTS ---
+test_dataset/T2_D0.3_CA_S2: 3 images
+test_dataset/T2_D0.5_CA_S2: 3 images
+test_dataset/T2_D0.7_CA_S2: 12 images
+test_dataset/T2_D1.0_CA_S2: 10 images
+test_dataset/T2_D1.5_CA_S2: 12 images
+test_dataset/T2_D2.0_CA_S2: 12 images
+test_dataset/T2_D2.5_CA_S2: 12 images
+test_dataset/T2_D3.0_CA_S2: 12 images

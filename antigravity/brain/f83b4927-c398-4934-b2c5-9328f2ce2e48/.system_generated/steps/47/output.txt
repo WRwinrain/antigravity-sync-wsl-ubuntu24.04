@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+T2_D0.3_CA_S2: imgs=3, pairs=16, targets=['검흰상자', '흰검상자']
+T2_D0.5_CA_S2: imgs=3, pairs=16, targets=['검흰상자', '흰검상자']
+T2_D0.7_CA_S2: imgs=12, pairs=50, targets=['검흰상자', '나무상자', '낮은상자', '높은상자', '흰검상자']
+T2_D1.0_CA_S2: imgs=10, pairs=50, targets=['검은책상', '나무상자', '낮은상자', '높은상자', '휴지통', '흰책상']
+T2_D1.5_CA_S2: imgs=12, pairs=76, targets=['검은책상', '나무상자', '낮은상자', '높은상자', '큰상자', '휴지통', '흰책상']
+T2_D2.0_CA_S2: imgs=12, pairs=76, targets=['검은책상', '나무상자', '낮은상자', '높은상자', '큰상자', '휴지통', '흰책상']
+T2_D2.5_CA_S2: imgs=12, pairs=76, targets=['검은책상', '나무상자', '낮은상자', '높은상자', '큰상자', '휴지통', '흰책상']
+T2_D3.0_CA_S2: imgs=12, pairs=82, targets=['검은책상', '나무상자', '낮은상자', '높은상자', '큰상자', '휴지통', '흰책상']

@@ -1,0 +1,13 @@
+Duration: 19m54s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-8gipl6ml because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[MERGE:default      | merge_0.5ms | 171.0s] GCL  -4.63/15.28% | 2P  -6.52/21.84% | C1  -7.97/25.61% | pW2=0.0039/0.0020
+[MERGE:default      | merge_1.0ms | 168.4s] GCL  -6.22/19.88% | 2P  -8.81/26.90% | C1 -10.15/30.49% | pW2=0.0020/0.0020
+[MERGE:default      | merge_1.5ms | 164.9s] GCL  -8.12/25.28% | 2P -11.13/31.59% | C1 -12.36/35.18% | pW2=0.0020/0.0020
+[MERGE:heavy_vision | merge_0.5ms | 222.8s] GCL -17.60/29.37% | 2P -22.49/39.89% | C1 -24.92/44.39% | pW2=0.0020/0.0020
+[MERGE:heavy_vision | merge_1.0ms | 236.9s] GCL -20.17/34.70% | 2P -26.02/45.57% | C1 -28.45/50.06% | pW2=0.0020/0.0020
+[MERGE:heavy_vision | merge_1.5ms | 224.3s] GCL -23.06/40.54% | 2P -29.39/50.54% | C1 -31.92/55.12% | pW2=0.0020/0.0020
+[MERGE] DONE in 1188.4s -> /home/winrain/projects/mynetsim/result_scenarios/20261228_v7_validation/shards/v7_merge.json

@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/truetype/nanum/NanumSquareRoundB.ttf: 나눔스퀘어라운드,NanumSquareRound,NanumSquareRound Bold,나눔스퀘어라운드 Bold:style=Bold,Regular
+/usr/share/fonts/truetype/nanum/NanumGothicCodingBold.ttf: 나눔고딕코딩,NanumGothicCoding:style=Bold
+/usr/share/fonts/truetype/nanum/NanumSquareRoundR.ttf: 나눔스퀘어라운드,NanumSquareRound,NanumSquareRound Regular,나눔스퀘어라운드 Regular:style=Regular
+/usr/share/fonts/truetype/nanum/NanumSquareB.ttf: 나눔스퀘어,NanumSquare,NanumSquare Bold,나눔스퀘어 Bold:style=Bold
+/usr/share/fonts/truetype/nanum/NanumBarunGothic.ttf: 나눔바른고딕,NanumBarunGothic:style=Regular
+/usr/share/fonts/truetype/nanum/NanumGothic.ttf: 나눔고딕,NanumGothic:style=Regular
+/usr/share/fonts/truetype/nanum/NanumGothicCoding.ttf: 나눔고딕코딩,NanumGothicCoding:style=Regular
+/usr/share/fonts/truetype/nanum/NanumBarunGothicBold.ttf: 나눔바른고딕,NanumBarunGothic:style=Bold
+/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf: 나눔고딕,NanumGothic:style=Bold
+/usr/share/fonts/truetype/nanum/NanumSquareR.ttf: 나눔스퀘어,NanumSquare:style=Regular
+/usr/share/fonts/truetype/nanum/NanumMyeongjo.ttf: 나눔명조,NanumMyeongjo:style=Regular
+/usr/share/fonts/truetype/nanum/NanumMyeongjoBold.ttf: 나눔명조,NanumMyeongjo:style=Bold
+dejavu	droid  lato  liberation  lyx  nanum  noto  ubuntu

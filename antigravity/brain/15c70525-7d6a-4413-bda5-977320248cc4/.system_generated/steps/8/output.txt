@@ -1,0 +1,13 @@
+Command exited with code 2.
+
+Command output:
+ls: '/home/winrain/projects/MonoDistVision/test_result/backup'에 접근할 수 없음: 그런 파일이나 디렉터리가 없습니다
+/home/winrain/projects/MonoDistVision/scripts_report:
+합계 48
+drwxr-xr-x  5 winrain winrain  4096 12월 23 18:20 .
+drwxr-xr-x 17 winrain winrain  4096 12월 22 18:02 ..
+-rw-r--r--  1 winrain winrain  9067 12월 23 18:20 README.md
+drwxrwxrwx  2 winrain winrain  4096 12월 23 18:21 __pycache__
+drwxrwxrwx  3 winrain winrain  4096 12월 24 11:11 benchmark_report
+-rwxr-xr-x  1 winrain winrain 12792 12월 23 18:20 generate_benchmark_report.py
+drwxr-xr-x  3 winrain winrain  4096 12월 23 16:59 report_lib

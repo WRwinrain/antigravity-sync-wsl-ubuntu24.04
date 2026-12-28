@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+ M MDV/sensors/sw_anchor.py
+ M MDV/visualize.py
+ M dataset_manager/build_standalone.py
+ M dataset_manager/compat/mdv_bridge.py
+ M dataset_manager/services/live_overlay_service.py
+?? MDV/text_render.py
+ MDV/sensors/sw_anchor.py                         | 20 ++++++++++++----
+ MDV/visualize.py                                 | 29 +++++++++++++++--------
+ dataset_manager/build_standalone.py              |  7 ++++--
+ dataset_manager/compat/mdv_bridge.py             | 30 ++++++++++++++++++++++++
+ dataset_manager/services/live_overlay_service.py | 15 +++++++++---
+ 5 files changed, 81 insertions(+), 20 deletions(-)

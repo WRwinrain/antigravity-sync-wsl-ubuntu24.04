@@ -1,0 +1,15 @@
+Duration: 6s
+Command exited with code 1.
+
+There were sandbox errors that may or may not be related to the failure. If you think the failure is because of running in the sandbox, you can run the command again with `BypassSandbox` set to true to request explicit user permission.
+
+Command output:
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/experiments/run_v7_validation.py", line 462, in <module>
+    main()
+  File "/home/winrain/projects/mynetsim/experiments/run_v7_validation.py", line 456, in main
+    run_zs_prop1_worker(args.eval_episodes)
+  File "/home/winrain/projects/mynetsim/experiments/run_v7_validation.py", line 326, in run_zs_prop1_worker
+    zs_ag.policy_net.load_state_dict(src_ag.policy_net.state_dict())
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'D3QNAgent' object has no attribute 'policy_net'

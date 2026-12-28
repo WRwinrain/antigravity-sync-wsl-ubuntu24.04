@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+MDV/io.py:174:            "point_id": str(item.get("point_id") or f"depth_{idx + 1}"),
+MDV/depth_eval.py:184:                "point_id": str(e.get("point_id", "depth")),
+MDV/depth_eval.py:201:        p_id = str(entry.get("point_id") or "depth")
+MDV/depth_eval.py:225:                "point_id": p_id,
+MDV/depth_eval.py:255:                "point_id": p_id,
+MDV/depth_eval.py:330:    """깊이 GT 평가 이력을 항목(point_id)별, 촬영 각도별, 전체(TOTAL)로 그룹화해 통계를 산출합니다."""
+MDV/depth_eval.py:337:        point_groups[str(rec.get("point_id", "depth"))].append(rec)
+MDV/depth_eval.py:414:        f"[이미지: {min_it['image_name']} | 항목: {min_it['point_id']}]"
+MDV/depth_eval.py:418:        f"[이미지: {max_it['image_name']} | 항목: {max_it['point_id']}]"
+MDV/depth_eval.py:470:        "point_id",
+MDV/sensors/sw_anchor.py:106:                "point_id": str(entry.get("point_id") or f"depth_{idx + 1}"),
+MDV/sensors/sw_anchor.py:238:            lbl = f"{z.get('point_id', 'SW')}: Z={z['distance_m']:.3f}m"
+dataset_manager/routers/dataset_collector.py:37:    sanitize_group_id,
+dataset_manager/routers/dataset_collector.py:146:    gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:29:    sanitize_group_id,
+dataset_manager/routers/calibration.py:90:  target_gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:198:  target_gid = sanitize_group_id(payload.group_id)
+dataset_manager/routers/calibration.py:354:  gid = sanitize_group_id(group_id)
+dataset_manager/services/calibration_service.py:29:def sanitize_group_id(group_id: Optional[str]) -> str:
+dataset_manager/services/calibration_service.py:37:  gid = sanitize_group_id(group_id)
+dataset_manager/services/calibration_service.py:62:      gid = sanitize_group_id(parts[1])
+dataset_manager/services/calibration_service.py:94:      gid = sanitize_group_id(g.get("group_id", "default" if idx == 0 else f"group_{idx + 1}"))
+dataset_manager/services/calibration_service.py:131:      gid = sanitize_group_id(dname)
+dataset_manager/services/calibration_service.py:145:  active_gid = sanitize_group_id(raw.get("active_group_id", "default"))
+dataset_manager/services/calibration_service.py:175:        "group_id": sanitize_group_id(g.get("group_id")),
+dataset_manager/services/calibration_service.py:183:  active_gid = sanitize_group_id(cfg_data.get("active_group_id", "default"))
+dataset_manager/services/calibration_service.py:804:  target_gid = sanitize_group_id(

@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+184:DEFAULT_OUTPUT_DIR = "test_result"
+1322:    output_dir: str,
+1341:        output_dir,
+1388:    output_dir: str,
+1519:            base_output_dir=output_dir,
+1627:        default=DEFAULT_OUTPUT_DIR,
+1628:        help=f"추론 결과 저장 루트 폴더 (기본값: {DEFAULT_OUTPUT_DIR})",
+1707:                output_dir=args.output_dir,
+1941:            output_dir=args.output_dir,

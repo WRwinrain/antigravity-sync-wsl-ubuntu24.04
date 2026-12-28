@@ -1,0 +1,33 @@
+Command exited with code 0.
+
+Command output:
+MDV/hardware/camera_driver.py:797:                img = cv2.imread(str(c))
+MDV/hardware/video_sensor_recorder.py:286:                    (save_dir / f"Video_{ts}.avi", cv2.VideoWriter_fourcc(*"MJPG"), "avi"),
+MDV/hardware/video_sensor_recorder.py:287:                    (save_dir / f"Video_{ts}.avi", cv2.VideoWriter_fourcc(*"XVID"), "avi"),
+MDV/hardware/video_sensor_recorder.py:288:                    (save_dir / f"Video_{ts}.mp4", cv2.VideoWriter_fourcc(*"mp4v"), "mp4"),
+MDV/hardware/video_sensor_recorder.py:292:                    (save_dir / f"Video_{ts}.mp4", cv2.VideoWriter_fourcc(*"mp4v"), "mp4"),
+MDV/hardware/video_sensor_recorder.py:293:                    (save_dir / f"Video_{ts}.mp4", cv2.VideoWriter_fourcc(*"avc1"), "mp4"),
+MDV/hardware/video_sensor_recorder.py:294:                    (save_dir / f"Video_{ts}.avi", cv2.VideoWriter_fourcc(*"MJPG"), "avi"),
+MDV/hardware/video_sensor_recorder.py:301:                wr = cv2.VideoWriter(str(cand_path), fourcc, fps_val, (w, h))
+MDV/visualize.py:170:    cv2.imwrite(save_path, vis_img)
+MDV/visualize.py:207:        cv2.imwrite(save_path, vis_img)
+MDV/visualize.py:332:    cv2.imwrite(save_path, vis_img)
+MDV/analysis.py:1268:                        cv2.imwrite(
+dataset_manager/routers/images.py:110:    original_bgr = cv2.imread(final_img_path)
+dataset_manager/routers/images.py:126:      original_bgr = cv2.imread(final_img_path)
+dataset_manager/routers/images.py:199:    cv2.imwrite(final_img_path, undist_bgr)
+dataset_manager/routers/images.py:241:  cv2.imwrite(os.path.join(img_folder, active_img_name), raw_bgr)
+dataset_manager/routers/images.py:308:  cv2.imwrite(os.path.join(img_folder, active_img_name), undist_bgr)
+dataset_manager/routers/images.py:365:          cv2.imwrite(os.path.join(img_folder, active_name), undist_bgr)
+dataset_manager/routers/images.py:404:          cv2.imwrite(os.path.join(img_folder, active_name), raw_bgr)
+dataset_manager/routers/dataset_collector.py:162:    ok = cv2.imwrite(target_path, frame.image_bgr)
+dataset_manager/routers/dataset_collector.py:420:    if not cv2.imwrite(final_img_path, original_bgr):
+dataset_manager/routers/dataset_collector.py:543:        cv2.imwrite(final_img_path, undist_bgr)
+dataset_manager/routers/calibration.py:581:  img = cv2.imread(calib_file)
+dataset_manager/routers/sensor_calibration.py:964:  bgr = cv2.imread(img_path)
+dataset_manager/services/raw_storage_service.py:118:    ok = cv2.imwrite(str(out_path), frame.image_bgr)
+dataset_manager/services/raw_storage_service.py:157:    if not cv2.imwrite(str(img_path), bundle.camera_frame.image_bgr):
+dataset_manager/services/calibration_service.py:460:  img = cv2.imread(img_path)
+dataset_manager/services/calibration_service.py:702:  img = cv2.imread(img_path)
+dataset_manager/services/image_service.py:65:    img_bgr = cv2.imread(src_path)
+dataset_manager/services/image_service.py:71:      cv2.imwrite(tgt_path, resized_bgr)

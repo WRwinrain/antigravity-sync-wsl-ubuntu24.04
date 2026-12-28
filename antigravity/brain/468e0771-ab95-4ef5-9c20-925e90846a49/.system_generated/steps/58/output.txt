@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/static/js/measurements.js:311:                    <input type="text" value="${m.measurement_id || 'target_' + (idx + 1)}" 
+dataset_manager/static/js/measurements.js:313:                           oninput="updateMeasurementField(${idx}, 'measurement_id', this.value)"
+dataset_manager/static/js/measurements.js:499:        measurement_id: `target_${newIdx}`,
+dataset_manager/static/js/depth_gt.js:41:        point_id: `depth_${nextNum}`,
+dataset_manager/static/js/depth_gt.js:124:    if (field === 'point_id') drawCanvas();
+dataset_manager/static/js/depth_gt.js:336:        const safeId = (item.point_id || `depth_${idx + 1}`).replace(/"/g, '&quot;');
+dataset_manager/static/js/depth_gt.js:345:                           oninput="updateDepthGtField(${idx}, 'point_id', this.value)"
+dataset_manager/static/js/depth_gt.js:549:    const idStr = item.point_id || `depth_${idx + 1}`;

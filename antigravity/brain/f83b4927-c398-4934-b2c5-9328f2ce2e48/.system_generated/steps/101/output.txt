@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+AttributeError: 'dict' object has no attribute 'name'
+no nvidia-smi

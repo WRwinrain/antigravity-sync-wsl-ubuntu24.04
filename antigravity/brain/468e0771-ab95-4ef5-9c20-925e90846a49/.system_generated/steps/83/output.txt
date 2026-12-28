@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+cv2: 5.1.0 PIL: 12.3.0

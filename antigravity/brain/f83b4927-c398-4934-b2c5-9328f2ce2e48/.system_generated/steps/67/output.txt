@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+1809-    # 4. [3단계] 알고리즘 선택 (실행 가능한 알고리즘만 표시)
+1810-    if args.algorithms is not None:
+1811-        valid_ids = [int(t["id"]) for t in available_tasks]
+1812-        task_by_id = {int(t["id"]): t for t in available_tasks}
+1813-        chosen_ids = parse_index_selection(args.algorithms, valid_ids, default_all=True)
+1814-        selected_tasks = [task_by_id[i] for i in chosen_ids]
+1815-    else:
+1816-        selected_tasks = prompt_algorithm_selection(
+1817-            filtered_tasks,
+1818-            task_env_map,
+1819-            depth_mode=selected_depth_mode,
+1820-            calib_sources=selected_calib_sources,
+1821-        )
+1822-
+1823-    # 5. [4단계] 세부 모델 선택 (CLI 인자 또는 대화형 입력)
+1824:    if args.models is not None:
+1825:        selected_models_map = parse_cli_model_selection_for_tasks(args.models, selected_tasks)
+1826-    else:
+1827-        selected_models_map = prompt_model_selection_for_tasks(selected_tasks)
+1828-
+1829-    # 6. [5단계] 시나리오 선택 (CLI 인자 또는 대화형 입력)
+1830-    if args.scenarios is not None:
+1831-        selected_scenarios = resolve_scenario_selection(args.scenarios, all_scenarios, default_all=True)
+1832-    else:
+1833-        selected_scenarios = prompt_scenario_selection(all_scenarios)
+1834-
+1835-    # 선택된 모델 중 절대 깊이(Metric) 모델이 하나라도 포함되어 있는지 확인
+1836-    has_metric_models = False
+1837-    for t in selected_tasks:
+1838-        t_models = t.get("models", [])
+1839-        chosen_idxs = selected_models_map.get(int(t["id"]), list(range(1, len(t_models) + 1)))
+1840-        for idx_1based in chosen_idxs:

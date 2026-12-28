@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/requirements.txt
+dataset_manager/README.md
+data_collector/requirements.txt
+data_collector/README.md

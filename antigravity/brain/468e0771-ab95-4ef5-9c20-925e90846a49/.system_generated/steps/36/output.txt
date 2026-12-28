@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+MDV/__init__.py:104:# 불필요하게 torch/matplotlib 등이 즉시 로드되지 않도록 합니다.
+MDV/visualize.py:4:import matplotlib
+MDV/visualize.py:5:matplotlib.use("Agg")
+MDV/visualize.py:6:import matplotlib.pyplot as plt
+MDV/visualize.py:27:        cmap (str): matplotlib 컬러맵 이름 (기본값: 'turbo')
+MDV/visualize.py:44:    plt.imsave(save_path, depth_map, cmap=cmap)
+MDV/visualize.py:55:        cmap (str): matplotlib 컬러맵 이름 (기본값: 'turbo')
+MDV/visualize.py:77:    plt.imsave(save_path, z_depth_map, cmap=cmap)
+MDV/estimators/nddepth.py:11:의존성(커스텀 빌드된 skimage의 `all_felzenszwalb`, matplotlib 등)을 모듈 상단에서
+MDV/analysis.py:1371:        import matplotlib
+MDV/analysis.py:1373:        matplotlib.use("Agg")
+MDV/analysis.py:1374:        import matplotlib.pyplot as plt
+MDV/analysis.py:1377:        fig, ax = plt.subplots(figsize=(7.5, 5.5), dpi=130)
+MDV/analysis.py:1398:        plt.tight_layout()
+MDV/analysis.py:1400:        plt.close(fig)
+scripts_report/report_lib/chart_renderer.py:2:"""matplotlib 기반 고해상도 PNG 차트 렌더링 및 한글 폰트 자동 탐지 모듈."""
+scripts_report/report_lib/chart_renderer.py:49:def _setup_matplotlib() -> Tuple[Optional[Any], str]:
+scripts_report/report_lib/chart_renderer.py:50:    """matplotlib을 Agg 백엔드로 로드하고 한글 폰트를 자동 설정합니다."""
+scripts_report/report_lib/chart_renderer.py:52:        os.environ["MPLCONFIGDIR"] = "/tmp/matplotlib_mdv_cache"
+scripts_report/report_lib/chart_renderer.py:56:        import matplotlib
+scripts_report/report_lib/chart_renderer.py:57:        matplotlib.use("Agg")
+scripts_report/report_lib/chart_renderer.py:58:        import matplotlib.font_manager as fm
+scripts_report/report_lib/chart_renderer.py:59:        import matplotlib.pyplot as plt
+scripts_report/report_lib/chart_renderer.py:61:        return None, "matplotlib 미설치"
+scripts_report/report_lib/chart_renderer.py:83:        plt.rcParams["font.family"] = chosen_font
+scripts_report/report_lib/chart_renderer.py:84:    plt.rcParams["axes.unicode_minus"] = False
+scripts_report/report_lib/chart_renderer.py:85:    plt.rcParams["figure.facecolor"] = "white"
+scripts_report/report_lib/chart_renderer.py:86:    plt.rcParams["axes.facecolor"] = "#FAFBFC"
+scripts_report/report_lib/chart_renderer.py:87:    plt.rcParams["axes.edgecolor"] = "#CBD5E1"
+scripts_report/report_lib/chart_renderer.py:88:    plt.rcParams["grid.color"] = "#E2E8F0"
+scripts_report/report_lib/chart_renderer.py:89:    plt.rcParams["grid.linestyle"] = "--"
+scripts_report/report_lib/chart_renderer.py:90:    plt.rcParams["grid.alpha"] = 0.8
+scripts_report/report_lib/chart_renderer.py:119:            fig, ax = plt.subplots(figsize=(fig_w, fig_h))
+scripts_report/report_lib/chart_renderer.py:157:            fig, ax = plt.subplots(figsize=(fig_w, fig_h))
+scripts_report/report_lib/chart_renderer.py:216:            fig, ax = plt.subplots(figsize=(10.5, fig_h))
+scripts_report/report_lib/chart_renderer.py:256:            fig, ax = plt.subplots(figsize=(10.5, 6.0))
+scripts_report/report_lib/chart_renderer.py:298:            fig, ax1 = plt.subplots(figsize=(fig_w, 6.4))
+scripts_report/report_lib/chart_renderer.py:337:            fig, ax = plt.subplots(figsize=(10.8, 6.8))
+scripts_report/report_lib/chart_renderer.py:464:        plt.close(fig)
+scripts_report/report_lib/chart_renderer.py:469:            plt.close("all")
+scripts_report/report_lib/chart_renderer.py:477:    plt, font_info = _setup_matplotlib()
+scripts_report/report_lib/loader.py:174:    """PNG(matplotlib) 및 Excel 네이티브 차트 생성 명세."""

@@ -1,0 +1,13 @@
+Task: 2907eada-c391-4801-a419-d43edf9ac71a/task-134
+Status: RUNNING
+Log: file:///home/winrain/.gemini/antigravity/brain/2907eada-c391-4801-a419-d43edf9ac71a/.system_generated/tasks/task-134.log
+Log output:
+[M4:Safety] start (Nominal Max T1 across 5 presets + Compound Stress)
+  [M4:NominalMaxT1 | default        ] global max=1.6999 ms
+  [M4:NominalMaxT1 | heavy_vision   ] global max=1.6998 ms
+  [M4:NominalMaxT1 | strict_deadline] global max=1.7000 ms
+  [M4:NominalMaxT1 | congested_edge ] global max=1.6999 ms
+  [M4:NominalMaxT1 | large_scale    ] global max=1.7000 ms
+  [M4:Compound | default_noise20_drift100_th85    | 452.6s] GCL T1M=0.44% (maxT1=2.119ms) T2M=17.16% R= -6.43
+
+Last progress: 6m36s ago

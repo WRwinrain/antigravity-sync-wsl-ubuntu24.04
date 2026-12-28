@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+합계 68
+drwxr-xr-x  4 winrain winrain  4096 12월 24 14:35 .
+drwxr-xr-x 18 winrain winrain  4096 12월 24 14:35 ..
+drwxrwxrwx  2 winrain winrain  4096 12월 24 14:35 __pycache__
+drwxrwxrwx  2 winrain winrain  4096 12월 24 14:35 _raw_runs
+-rw-r--r--  1 winrain winrain 51075 12월 24 14:35 build_meeting_data.py
+합계 8
+drwxrwxrwx 2 winrain winrain 4096 12월 24 14:35 .
+drwxr-xr-x 4 winrain winrain 4096 12월 24 14:35 ..
+6665

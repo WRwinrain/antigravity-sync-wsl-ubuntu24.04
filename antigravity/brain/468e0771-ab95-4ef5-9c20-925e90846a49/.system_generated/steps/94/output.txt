@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+dataset_manager/app.py:77:            "MDV Dataset Manager v4.2.1 시작 (collector_enabled=%s, mode=%s, entry=%s, mock=%s, vendored_mdv=%s)",
+dataset_manager/app.py:91:            "MDV Dataset Manager v4.2.1 시작 (순수 Dataset Manager 모드, standalone=%s, vendored_mdv=%s)",
+dataset_manager/build_standalone.py:31:FALLBACK_VENDORED_MDV = DATA_COLLECTOR_COMPAT_DIR / "vendored_mdv"
+dataset_manager/build_standalone.py:142:    """최신 `MDV/io.py`와 `MDV/sensors/`를 `compat/vendored_mdv/`로 복사합니다."""
+dataset_manager/build_standalone.py:227:    _vendor_mdv_core(out_dir / "compat" / "vendored_mdv")
+dataset_manager/compat/mdv_bridge.py:4:- 라즈베리파이 단독 배포 번들 실행(`MDV/` 없음): 내장된 `compat/vendored_mdv` 및 `hardware`로 자동 폴백합니다.
+dataset_manager/compat/mdv_bridge.py:37:    from compat.vendored_mdv.io import (  # type: ignore
+dataset_manager/compat/mdv_bridge.py:42:    from compat.vendored_mdv.sensors import (  # type: ignore
+dataset_manager/compat/mdv_bridge.py:50:        from compat.vendored_mdv.text_render import draw_text, get_text_size  # type: ignore
+dataset_manager/compat/mdv_bridge.py:276:        "using_vendored_mdv": USING_VENDORED_MDV,

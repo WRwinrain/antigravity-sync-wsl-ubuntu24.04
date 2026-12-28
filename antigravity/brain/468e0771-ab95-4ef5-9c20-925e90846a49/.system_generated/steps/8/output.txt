@@ -1,0 +1,179 @@
+Command exited with code 0.
+
+Command output:
+MDV/dist.py:169:            - 'distance_cm' (float): 두 지점 간의 3차원 유클리디안 직선거리 (단위: cm).
+MDV/dist.py:229:    dist_cm = dist_m * 100.0
+MDV/dist.py:237:        "distance_cm": dist_cm,
+MDV/dist.py:273:            - 'distance_cm' (float): 두 지점 간의 3차원 유클리디안 직선거리 (단위: cm).
+MDV/dist.py:341:    dist_cm = dist_m * 100.0
+MDV/dist.py:349:        "distance_cm": dist_cm,
+MDV/io.py:164:        elif item.get("depth_gt_cm") is not None:
+MDV/io.py:166:                depth_m = float(item["depth_gt_cm"]) / 100.0
+MDV/depth_eval.py:304:        "mae_cm": float(np.mean(abs_err) * 100.0),
+MDV/depth_eval.py:306:        "signed_bias_cm": float(np.mean(signed_err) * 100.0),
+MDV/depth_eval.py:308:        "rmse_cm": float(np.sqrt(np.mean(signed_err ** 2)) * 100.0),
+MDV/depth_eval.py:324:        "mean_roi_std_cm": float(np.mean(roi_stds) * 100.0) if roi_stds else None,
+MDV/depth_eval.py:325:        "mean_roi_iqr_cm": float(np.mean(roi_iqrs) * 100.0) if roi_iqrs else None,
+MDV/depth_eval.py:383:                f"  - MAE / RMSE   : {st['mae_cm']:.2f} cm ({st['mae_m']:.4f} m) / "
+MDV/depth_eval.py:384:                f"{st['rmse_cm']:.2f} cm ({st['rmse_m']:.4f} m)"
+MDV/depth_eval.py:387:                f"  - Signed Bias  : {st['signed_bias_cm']:+.2f} cm "
+MDV/depth_eval.py:394:            if st.get("mean_roi_std_cm") is not None:
+MDV/depth_eval.py:396:                    f"  - ROI 균일도   : 평균 Std={st['mean_roi_std_cm']:.2f} cm, "
+MDV/depth_eval.py:397:                    f"IQR={st['mean_roi_iqr_cm']:.2f} cm"
+MDV/depth_eval.py:413:        f"- 최소 오차율  : {min_it['abs_rel_pct']:.2f}% ({min_it['abs_err_m']*100:.2f} cm) "
+MDV/depth_eval.py:417:        f"- 최대 오차율  : {max_it['abs_rel_pct']:.2f}% ({max_it['abs_err_m']*100:.2f} cm) "
+MDV/depth_eval.py:425:        f"- MAE / RMSE   : {tot['mae_cm']:.2f} cm ({tot['mae_m']:.4f} m) / "
+MDV/depth_eval.py:426:        f"{tot['rmse_cm']:.2f} cm ({tot['rmse_m']:.4f} m)"
+MDV/depth_eval.py:429:        f"- Signed Bias  : {tot['signed_bias_cm']:+.2f} cm ({tot['signed_bias_m']:+.4f} m)"
+MDV/depth_eval.py:444:    if tot.get("mean_roi_std_cm") is not None:
+MDV/depth_eval.py:446:            f"- ROI 평면 균일도: 평균 Std={tot['mean_roi_std_cm']:.2f} cm, "
+MDV/depth_eval.py:447:            f"IQR={tot['mean_roi_iqr_cm']:.2f} cm"
+MDV/depth_eval.py:458:                f"AbsRel {a_st['abs_rel_pct']:.2f}% | MAE {a_st['mae_cm']:.2f} cm | "
+MDV/depth_eval.py:459:                f"RMSE {a_st['rmse_cm']:.2f} cm | δ1 {a_st['delta1_pct']:.1f}%"
+MDV/hardware/camera_driver.py:835:                    cv2.putText(bgr, f"{tag} | {w}x{h} | #{self._frame_seq + 1} | {t_str}", (24, 56), cv2.FONT_HERSHEY_SIMPLEX, scale_f, (0, 0, 0), 4, cv2.LINE_AA)
+MDV/hardware/camera_driver.py:836:                    cv2.putText(bgr, f"{tag} | {w}x{h} | #{self._frame_seq + 1} | {t_str}", (24, 56), cv2.FONT_HERSHEY_SIMPLEX, scale_f, (90, 255, 165), 2, cv2.LINE_AA)
+MDV/hardware/capability_detector.py:29:    "bcm2835",
+MDV/visualize.py:21:def visualize_depth(output: Any, save_path: str, cmap: str = "turbo") -> None:
+MDV/visualize.py:27:        cmap (str): matplotlib 컬러맵 이름 (기본값: 'turbo')
+MDV/visualize.py:44:    plt.imsave(save_path, depth_map, cmap=cmap)
+MDV/visualize.py:48:    output: Any, save_path: str, cmap: str = "turbo"
+MDV/visualize.py:55:        cmap (str): matplotlib 컬러맵 이름 (기본값: 'turbo')
+MDV/visualize.py:77:    plt.imsave(save_path, z_depth_map, cmap=cmap)
+MDV/visualize.py:89:    """원본 이미지 위에 단일 측정 지점 쌍, 연결선, 지점별 깊이(Z), 계측 거리(cm/m)를 렌더링하여 저장합니다."""
+MDV/visualize.py:111:        cv2.putText(
+MDV/visualize.py:122:        cv2.putText(
+MDV/visualize.py:133:    dist_cm = calc_result.get("distance_cm", 0.0)
+MDV/visualize.py:135:    label_main = f"{dist_cm:.1f} cm ({dist_m:.3f} m)"
+MDV/visualize.py:153:    cv2.putText(
+MDV/visualize.py:253:                cv2.putText(
+MDV/visualize.py:263:                cv2.putText(
+MDV/visualize.py:274:    # 3단계: 각 선분 중앙에 반투명 배경 박스 및 "[T1] 21.8cm" 라벨 오버레이
+MDV/visualize.py:283:        dist_cm = calc_res.get("distance_cm", 0.0)
+MDV/visualize.py:284:        label_text = f"[{short_id}] {dist_cm:.1f}cm"
+MDV/visualize.py:308:        cv2.putText(
+MDV/sensors/tof_1d.py:86:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 0), 4, cv2.LINE_AA)
+MDV/sensors/tof_1d.py:87:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2, cv2.LINE_AA)
+MDV/sensors/sw_anchor.py:239:            cv2.putText(blended, lbl, (iu + 8, max(24, iv - 8)), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), thick + 2, cv2.LINE_AA)
+MDV/sensors/sw_anchor.py:240:            cv2.putText(blended, lbl, (iu + 8, max(24, iv - 8)), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), max(1, thick - 1), cv2.LINE_AA)
+MDV/sensors/tof_zone.py:677:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:678:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (220, 255, 255), 1, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:682:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+MDV/sensors/tof_zone.py:683:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), 1, cv2.LINE_AA)
+MDV/estimators/nddepth.py:827:  @staticmethod
+MDV/estimators/metric3d.py:277:    @staticmethod
+MDV/analysis.py:517:            elif m.get("ground_truth_cm") is not None:
+MDV/analysis.py:518:                gt_m = float(m["ground_truth_cm"]) / 100.0
+MDV/analysis.py:520:                raise ValueError("ground_truth_m 또는 ground_truth_cm가 없습니다.")
+MDV/analysis.py:603:        cmeta = condition_meta or {}
+MDV/analysis.py:629:            "depth_mode": cmeta.get("depth_mode", getattr(output, "depth_type", "metric")),
+MDV/analysis.py:630:            "sensor_id": cmeta.get("sensor_id", "raw"),
+MDV/analysis.py:631:            "sensor_type": cmeta.get("sensor_type", "none"),
+MDV/analysis.py:632:            "calibrator_id": cmeta.get("calibrator_id", "none"),
+MDV/analysis.py:633:            "depth_extract_mode": cmeta.get("depth_extract_mode", depth_extract_mode),
+MDV/analysis.py:634:            "calib_scale_s": cmeta.get("calib_scale_s", 1.0),
+MDV/analysis.py:635:            "calib_shift_t": cmeta.get("calib_shift_t", 0.0),
+MDV/analysis.py:636:            "calib_inliers": cmeta.get("calib_inliers"),
+MDV/analysis.py:637:            "calib_tof_rmse_m": cmeta.get("calib_tof_rmse_m"),
+MDV/analysis.py:814:            d_rmse_cm = run.get("depth_eval_rmse_cm")
+MDV/analysis.py:822:            if d_rmse_cm is not None:
+MDV/analysis.py:823:                d_parts.append(f"RMSE={d_rmse_cm:.2f}cm")
+MDV/analysis.py:1319:            f"RMSE={tot['rmse_cm']:.2f}cm, δ1={tot['delta1_pct']:.1f}%)"
+MDV/analysis.py:1392:        rmse_cm = calib_res.tof_rmse_m * 100.0 if math.isfinite(calib_res.tof_rmse_m) else float("nan")
+MDV/analysis.py:1395:        ax.set_title(f"{calib_res.sensor_id} | {calib_res.calibrator_id} (RMSE={rmse_cm:.2f} cm)")
+MDV/analysis.py:1448:            f"{'MeanErr(cm)':>11} | {'<5% Pass':>10} | {'Infer(ms)':>9} | {'Total(ms)':>9} | {'FPS':>6}"
+MDV/analysis.py:1478:            "mean_error_cm": round(tot["mean_error_m"] * 100.0, 3),
+MDV/analysis.py:2033:                            "depth_eval_rmse_cm": d_tot.get("rmse_cm"),
+MDV/analysis.py:2149:                    "depth_eval_rmse_cm": d_tot.get("rmse_cm"),
+MDV/env.py:392:            shell_cmd = f"source {quoted_act} && exec {quoted_py} {quoted_args}"
+MDV/env.py:393:            return [bash_bin, "-c", shell_cmd], detected_env.display_label
+MDV/env.py:397:            cmd_str = subprocess.list2cmdline(
+MDV/env.py:400:            return ["cmd.exe", "/d", "/s", "/c", cmd_str], detected_env.display_label
+MDV/env.py:420:                shell_cmd = (
+MDV/env.py:424:                return [bash_bin, "-c", shell_cmd], detected_env.display_label
+MDV/env.py:429:    conda_cmd = conda_exe or "conda"
+MDV/env.py:431:        [conda_cmd, "run", "--no-capture-output", "-n", detected_env.name, "python"] + args_list,
+MDV/env.py:437:    cmd: List[str],
+MDV/env.py:443:    proc = subprocess.Popen(cmd, cwd=str(cwd), env=env)
+MDV/env.py:447:            raise subprocess.CalledProcessError(returncode, cmd)
+MDV/env.py:475:    cmd, _ = build_env_command(
+MDV/env.py:482:        cmd=cmd,
+scripts_report/report_lib/builders_dataset.py:61:        "mae_cm": float(np.mean(abs_err) * 100.0),
+scripts_report/report_lib/builders_dataset.py:62:        "rmse_cm": float(np.sqrt(np.mean(signed_err ** 2)) * 100.0),
+scripts_report/report_lib/builders_dataset.py:63:        "signed_bias_cm": float(np.mean(signed_err) * 100.0),
+scripts_report/report_lib/builders_dataset.py:71:        "mean_roi_std_cm": float(roi_std_s.mean() * 100.0) if not roi_std_s.empty else None,
+scripts_report/report_lib/builders_dataset.py:72:        "mean_roi_iqr_cm": float(roi_iqr_s.mean() * 100.0) if not roi_iqr_s.empty else None,
+scripts_report/report_lib/builders_dataset.py:122:            "MAE (cm)": round(float(m["mae_cm"]), 2),
+scripts_report/report_lib/builders_dataset.py:123:            "RMSE (cm)": round(float(m["rmse_cm"]), 2),
+scripts_report/report_lib/builders_dataset.py:124:            "Signed Bias (cm)": round(float(m["signed_bias_cm"]), 2),
+scripts_report/report_lib/builders_dataset.py:132:            "평균 ROI Std (cm)": round(float(m["mean_roi_std_cm"]), 2) if m.get("mean_roi_std_cm") is not None else np.nan,
+scripts_report/report_lib/builders_dataset.py:133:            "평균 ROI IQR (cm)": round(float(m["mean_roi_iqr_cm"]), 2) if m.get("mean_roi_iqr_cm") is not None else np.nan,
+scripts_report/report_lib/builders_dataset.py:136:    tbl_all = pd.DataFrame(rows).sort_values(["AbsRel (%)", "RMSE (cm)"]).reset_index(drop=True)
+scripts_report/report_lib/builders_dataset.py:179:                title="6-1. [T2] 알고리즘별 최저 깊이 추정 오차율 (AbsRel %, RMSE cm)",
+scripts_report/report_lib/builders_dataset.py:186:                secondary_y_col="RMSE (cm)",
+scripts_report/report_lib/builders_dataset.py:189:                secondary_y_label="RMSE (cm, 낮을수록 정확)",
+scripts_report/report_lib/builders_dataset.py:191:                excel_y_cols=["AbsRel (%)", "RMSE (cm)"],
+scripts_report/report_lib/builders_dataset.py:244:            "MAE (cm)": round(float(best["mae_cm"]), 2),
+scripts_report/report_lib/builders_dataset.py:245:            "RMSE (cm)": round(float(best["rmse_cm"]), 2),
+scripts_report/report_lib/builders_dataset.py:311:                excel_y_cols=["AbsRel (%)", "RMSE (cm)"],
+scripts_report/report_lib/builders_dataset.py:370:    for cmode in calib_order:
+scripts_report/report_lib/builders_dataset.py:371:        cg = sub_norm[sub_norm["보정 방식"] == cmode]
+scripts_report/report_lib/builders_dataset.py:374:        ma_cm = cg[cg["measurement_id"] == target_a]["error_m"].dropna() * 100.0
+scripts_report/report_lib/builders_dataset.py:375:        mb_cm = cg[cg["measurement_id"] == target_b]["error_m"].dropna() * 100.0
+scripts_report/report_lib/builders_dataset.py:379:            "보정 방식": cmode,
+scripts_report/report_lib/builders_dataset.py:385:            f"{target_a} MAE (cm)": round(float(ma_cm.mean()), 2) if not ma_cm.empty else np.nan,
+scripts_report/report_lib/builders_dataset.py:386:            f"{target_b} MAE (cm)": round(float(mb_cm.mean()), 2) if not mb_cm.empty else np.nan,
+scripts_report/report_lib/builders_dataset.py:522:        title="7-1. [T2] 책상 표면 비교 (흰책상 44.5cm vs 검은책상 49.8cm)",
+scripts_report/report_lib/builders_dataset.py:584:        mae_cm = mg["error_m"].dropna() * 100.0
+scripts_report/report_lib/builders_dataset.py:593:            "평균 MAE (cm)": round(float(mae_cm.mean()), 2) if not mae_cm.empty else np.nan,
+scripts_report/report_lib/builders_dataset.py:618:    gt_cm = all_norm["ground_truth_m"] * 100.0
+scripts_report/report_lib/builders_dataset.py:620:        gt_cm,
+scripts_report/report_lib/builders_dataset.py:622:        labels=["소형 (<10cm)", "중형 (10~25cm)", "대형 (>25cm)"],
+scripts_report/report_lib/builders_dataset.py:625:    for sz_lbl in ("소형 (<10cm)", "중형 (10~25cm)", "대형 (>25cm)"):
+scripts_report/report_lib/builders_dataset.py:638:            "평균 MAE (cm)": round(float(mae.mean()), 2) if not mae.empty else np.nan,
+scripts_report/report_lib/builders_dataset.py:664:            title="7-3-C. [T2] 실측 물체 길이 구간별(<10cm / 10~25cm / >25cm) 오차율 요약",
+scripts_report/report_lib/chart_renderer.py:126:            im = ax.imshow(vals, cmap="RdYlGn_r", aspect="auto", vmin=vmin, vmax=vmax)
+scripts_report/report_lib/loader.py:92:    "흰책상": {"category": "책상(명암비교)", "material": "흰색 표면(고반사)", "size_note": "44.5cm"},
+scripts_report/report_lib/loader.py:93:    "검은책상": {"category": "책상(명암비교)", "material": "검은색 표면(저반사)", "size_note": "49.8cm"},
+scripts_report/report_lib/loader.py:94:    "검흰상자": {"category": "소형상자(명암비교)", "material": "검/흰 명암 대조", "size_note": "4.5~6.1cm"},
+scripts_report/report_lib/loader.py:95:    "흰검상자": {"category": "소형상자(명암비교)", "material": "흰/검 명암 대조", "size_note": "4.5~6.1cm"},
+scripts_report/report_lib/loader.py:96:    "나무상자": {"category": "일반물체(재질·크기)", "material": "목재", "size_note": "12.5~26.5cm"},
+scripts_report/report_lib/loader.py:97:    "낮은상자": {"category": "일반물체(재질·크기)", "material": "종이상자(소형)", "size_note": "9.0~22.0cm"},
+scripts_report/report_lib/loader.py:98:    "높은상자": {"category": "일반물체(재질·크기)", "material": "종이상자(중형)", "size_note": "18.0~22.0cm"},
+scripts_report/report_lib/loader.py:99:    "큰상자": {"category": "일반물체(재질·크기)", "material": "종이상자(대형)", "size_note": "31.8~51.5cm"},
+scripts_report/report_lib/loader.py:100:    "휴지통": {"category": "일반물체(재질·크기)", "material": "플라스틱/원통형", "size_note": "17.8~23.1cm"},
+scripts_report/report_lib/loader.py:112:    ("MAE", "Mean Absolute Error (cm)", "평균 절대 오차 (단위: cm)"),
+scripts_report/report_lib/loader.py:113:    ("RMSE", "Root Mean Square Error (cm)", "평균 제곱근 오차 (큰 오차에 가중치를 둔 지표, 단위: cm)"),
+scripts_report/report_lib/loader.py:121:    ("ROI Std / IQR", "ROI Uniformity (cm)", "깊이 GT 영역 내 픽셀 표준편차 / 사분위 범위(Q75-Q25)"),
+scripts_report/report_lib/builders_common.py:639:            chart_id="2_sensor_cmp",
+scripts_report/report_lib/builders_common.py:693:                "평균 ToF RMSE (cm)": np.nan,
+scripts_report/report_lib/builders_common.py:721:                "평균 ToF RMSE (cm)": round(float(rmse.mean()) * 100.0, 2) if not rmse.empty else np.nan,
+scripts_report/report_lib/builders_common.py:735:                chart_id=f"{item_id}_cal_cmp",
+scripts_report/report_lib/builders_common.py:832:    cmp_df = pd.DataFrame({
+scripts_report/report_lib/builders_common.py:844:            cmp_df[col_lbl] = [m_map.get(dm, np.nan) for dm in cmp_df["distance_m"]]
+scripts_report/report_lib/builders_common.py:864:            df=cmp_df,
+scripts_report/report_lib/builders_common.py:868:    curve_cols = [c for c in cmp_df.columns if c not in ("distance_m", "거리 구간")]
+scripts_report/report_lib/builders_common.py:877:                data=cmp_df,
+scripts_report/report_lib/builders_common.py:1128:            cm = float(g["calib_time_ms"].mean())
+scripts_report/report_lib/builders_common.py:1130:            sub_tot = lm + cm + dm
+scripts_report/report_lib/builders_common.py:1134:                "보정 연산 (ms)": round(cm, 2),
+dataset_manager/routers/scenarios.py:177:                    gt_val = m.get("ground_truth_cm") or m.get("ground_truth_m")
+dataset_manager/routers/scenarios.py:199:                    if d_val is None and d_item.get("depth_gt_cm") is not None:
+dataset_manager/routers/scenarios.py:200:                      d_val = float(d_item["depth_gt_cm"]) / 100.0
+dataset_manager/routers/sensor_calibration.py:140:          cv2.putText(
+dataset_manager/services/calibration_service.py:716:    cv2.putText(
+dataset_manager/services/live_overlay_service.py:297:                    cv2.putText(canvas, txt, (uc - 15, vc + 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 0.78, (15, 15, 15), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:298:                    cv2.putText(canvas, txt, (uc - 15, vc + 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 0.78, (255, 255, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:309:                        cv2.putText(canvas, txt, (cx + r + 6, cy + 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 1.05, (15, 15, 15), 3, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:310:                        cv2.putText(canvas, txt, (cx + r + 6, cy + 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale * 1.05, (255, 255, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:322:            cv2.putText(placeholder, f"Camera: {st['state']}", (40, 240), cv2.FONT_HERSHEY_SIMPLEX, 1.05, (230, 238, 248), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:324:            cv2.putText(placeholder, msg[:92], (40, 290), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (145, 180, 245), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:407:            cv2.putText(canvas, hud_txt, (22, 31), cv2.FONT_HERSHEY_SIMPLEX, 0.54, (130, 255, 230), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:490:                cv2.putText(canvas, f"CHESSBOARD DETECTED ({pw}x{ph})", (22, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.65, (120, 255, 160), 2, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:494:                cv2.putText(canvas, f"Searching Chessboard ({pw}x{ph})...", (22, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.60, (225, 185, 255), 1, cv2.LINE_AA)
+dataset_manager/services/live_overlay_service.py:582:                    cv2.putText(canvas, "Camera K: UNSET (Approx Preview / Undistort OFF)", (22, 31), cv2.FONT_HERSHEY_SIMPLEX, 0.52, (110, 220, 255), 1, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_1d.py:86:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 0), 4, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_1d.py:87:            cv2.putText(blended, lbl, (iu + 14, iv - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:668:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:669:                cv2.putText(blended, label, (iu - 12, iv - 4), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (220, 255, 255), 1, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:673:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (0, 0, 0), 3, cv2.LINE_AA)
+data_collector/compat/vendored_mdv/sensors/tof_zone.py:674:                cv2.putText(blended, label, (iu - 18, iv - 5), cv2.FONT_HERSHEY_SIMPLEX, font_scale, (255, 255, 255), 1, cv2.LINE_AA)

@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+================ desktop pc ================
+--- 0-1_overview_summary.csv ---
+﻿항목,내용
+실행 모드,공통 + T2 테스트 실행 (--mode t2)
+결과 입력 경로,/home/winrain/projects/MonoDistVision/test_result
+데이터셋 경로,/home/winrain/projects/MonoDistVision/test_dataset
+발산군 판정 기준,Short Range(1.5~3.0m) 평균 MAPE > 100.0%
+거리 평가 데이터 행 수,"136,578 행"
+시나리오 수,8 개
+촬영 거리 분포,"0.3m, 0.5m, 0.7m, 1.0m, 1.5m, 2.0m, 2.5m, 3.0m"
+평가 모델 수 (세팅 포함),총 49종 (Metric 34종 / Relative 15종)
+평가 보정 조건,"raw__none__median, sw_anchor__scale__median, vl53l1x_1d__inv_affine__median, vl53l1x_1d__scale__median, vl53l5cx_8x8__affine__median, vl53l5cx_8x8__inv_affine__median, vl53l5cx_8x8__ransac_local_affine__median, vl53l5cx_8x8__ransac_local_inv_affine__median, vl53l5cx_8x8__ransac_local_scale__median, vl53l5cx_8x8__scale__median"
+순수 깊이 평가(depth_eval),"총 2,584 건 (34개 모델)"
+
+================ agx orin ================
+--- 0-1_overview_summary.csv ---
+﻿항목,내용
+실행 모드,공통 + T2 테스트 실행 (--mode t2)
+결과 입력 경로,/media/zootos/data/MonoDistVision/test_result
+데이터셋 경로,/media/zootos/data/MonoDistVision/test_dataset
+발산군 판정 기준,Short Range(1.5~3.0m) 평균 MAPE > 100.0%
+거리 평가 데이터 행 수,"136,578 행"
+시나리오 수,8 개
+촬영 거리 분포,"0.3m, 0.5m, 0.7m, 1.0m, 1.5m, 2.0m, 2.5m, 3.0m"
+평가 모델 수 (세팅 포함),총 49종 (Metric 34종 / Relative 15종)
+평가 보정 조건,"raw__none__median, sw_anchor__scale__median, vl53l1x_1d__inv_affine__median, vl53l1x_1d__scale__median, vl53l5cx_8x8__affine__median, vl53l5cx_8x8__inv_affine__median, vl53l5cx_8x8__ransac_local_affine__median, vl53l5cx_8x8__ransac_local_inv_affine__median, vl53l5cx_8x8__ransac_local_scale__median, vl53l5cx_8x8__scale__median"
+순수 깊이 평가(depth_eval),"총 2,584 건 (34개 모델)"
+

@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+Template slide size: 13.333 x 7.500 in
+--- Template Slide 1 (layout='제목') ---
+  GROUP (6) name='그룹 1' pos=(4.80,1.57) sz=(3.74,2.51) txt=''
+  TEXT_BOX (17) name='TextBox 5' pos=(3.20,5.74) sz=(6.92,1.11) txt='2023.00.00 |  | Name'
+--- Template Slide 2 (layout='빈 화면') ---
+  TEXT_BOX (17) name='TextBox 1' pos=(0.37,0.44) sz=(0.90,0.52) txt='목차'
+  TEXT_BOX (17) name='내용 개체 틀 2' pos=(0.92,1.55) sz=(5.56,5.30) txt='제목 | 소제목 |  | 제목 | 소제목'
+  TEXT_BOX (17) name='내용 개체 틀 2' pos=(6.82,1.55) sz=(5.56,5.30) txt='제목 | 소제목 |  | 제목 | 소제목 | '
+--- Template Slide 3 (layout='챕터 제목') ---
+  TEXT_BOX (17) name='TextBox 1' pos=(0.37,2.99) sz=(12.59,1.11) txt='1. Chapter Header'
+--- Template Slide 4 (layout='제목 및 내용') ---
+  AUTO_SHAPE (1) name='직사각형 1' pos=(-0.00,1.50) sz=(13.33,6.00) txt=''
+  AUTO_SHAPE (1) name='직사각형 3' pos=(0.00,0.00) sz=(13.33,1.50) txt=''
+  AUTO_SHAPE (1) name='직사각형 4' pos=(0.37,1.29) sz=(12.59,6.00) txt=''
+  AUTO_SHAPE (1) name='직사각형 6' pos=(0.37,0.29) sz=(12.59,0.82) txt=''
+  TEXT_BOX (17) name='TextBox 2' pos=(0.37,0.44) sz=(1.25,0.52) txt='소제목'
+  TEXT_BOX (17) name='내용 개체 틀 2' pos=(0.38,1.27) sz=(12.55,5.83) txt='내용 | 내용'
+  PICTURE (13) name='그림 13' pos=(11.97,0.33) sz=(0.96,0.72) txt=''
+--- Template Slide 5 (layout='감사합니다.') ---
+--- Template Slide 6 (layout='Thank you') ---
+Extracted: video1_camera_sensor_mount.mp4
+Extracted: video1_poster.jpeg
+Extracted: video2_checkerboard_calib.mp4
+Extracted: video2_poster.jpeg
+Extracted: video3_desk_objects_capture.mp4
+Extracted: video3_poster.jpeg
+Extracted: ui_1d_tof_collector.jpeg
+Extracted: ui_8x8_tof_collector.jpeg

@@ -1,0 +1,5 @@
+Command exited with code 1.
+
+Command output:
+ERROR: Could not find a version that satisfies the requirement python-pptx (from versions: none)
+ERROR: No matching distribution found for python-pptx
