@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 37
+    print(f"  {sc.split(\"/\")[-1]}: imgs={len(seen)}, mean_inf={statistics.mean(sc_inf):.1f}ms ({1000/statistics.mean(sc_inf):.2f} FPS), mean_tot={statistics.mean(sc_tot):.1f}ms ({1000/statistics.mean(sc_tot):.2f} FPS)")
+                         ^
+SyntaxError: unexpected character after line continuation character

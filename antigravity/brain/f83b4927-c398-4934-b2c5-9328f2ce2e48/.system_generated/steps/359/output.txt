@@ -1,0 +1,15 @@
+Command exited with code 1.
+
+Command output:
+[OK] 맞춤 차트 생성: /home/winrain/projects/MonoDistVision/for_meeting/_ppt_assets/chart_slide18_selected_scatter.png
+Traceback (most recent call last):
+  File "/home/winrain/projects/MonoDistVision/for_meeting/make_v5_split_slide17.py", line 757, in <module>
+    main()
+  File "/home/winrain/projects/MonoDistVision/for_meeting/make_v5_split_slide17.py", line 748, in main
+    insert_slide_18_selected_models(prs)
+  File "/home/winrain/projects/MonoDistVision/for_meeting/make_v5_split_slide17.py", line 682, in insert_slide_18_selected_models
+    set_notes(
+  File "/home/winrain/projects/MonoDistVision/for_meeting/make_v5_split_slide17.py", line 283, in set_notes
+    tf.clear()
+    ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'clear'

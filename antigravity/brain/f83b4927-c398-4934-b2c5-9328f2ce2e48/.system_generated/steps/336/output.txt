@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,HW,vl53l1x_1d,scale,vl53l1x_1d / scale,13.57,14.69,13.09,7.63,16.34,130.8,4.39,3.22,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,HW,vl53l1x_1d,scale,vl53l1x_1d / scale,13.57,14.69,13.09,7.63,16.34,130.8,4.7,3.39,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,HW,vl53l5cx_8x8,ransac_local_scale,vl53l5cx_8x8 / ransac_local_scale,14.24,16.78,13.16,9.57,15.21,134.17,4.39,2.96,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,HW,vl53l5cx_8x8,ransac_local_scale,vl53l5cx_8x8 / ransac_local_scale,14.24,16.78,13.16,9.57,15.21,134.17,4.7,3.1,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,SW,sw_anchor,scale,sw_anchor / scale,14.42,18.94,12.49,10.35,15.18,128.77,4.39,3.35,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,SW,sw_anchor,scale,sw_anchor / scale,14.42,18.94,12.49,10.35,15.18,128.77,4.7,3.53,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,HW,vl53l5cx_8x8,scale,vl53l5cx_8x8 / scale,15.32,20.54,13.1,9.99,16.88,134.17,4.39,2.95,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,HW,vl53l5cx_8x8,scale,vl53l5cx_8x8 / scale,15.32,20.54,13.1,9.99,16.88,134.17,4.7,3.1,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,HW,vl53l5cx_8x8,ransac_local_affine,vl53l5cx_8x8 / ransac_local_affine,17.95,16.71,18.48,9.3,22.02,134.17,4.39,2.94,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,HW,vl53l5cx_8x8,ransac_local_affine,vl53l5cx_8x8 / ransac_local_affine,17.95,16.71,18.48,9.3,22.02,134.17,4.7,3.08,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,HW,vl53l5cx_8x8,affine,vl53l5cx_8x8 / affine,18.28,18.02,18.39,10.02,22.0,134.17,4.39,2.95,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,HW,vl53l5cx_8x8,affine,vl53l5cx_8x8 / affine,18.28,18.02,18.39,10.02,22.0,134.17,4.7,3.09,0.68,0.89,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track A,unidepth-v2-vits14 [A],metric,RAW,raw,none,미보정(Raw),165.68,469.2,36.44,44.15,257.76,1186.66,4.39,3.9,0.68,0.92,442,정상군
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,Track C,unidepth-v2-vits14 [C(Pts)],metric,RAW,raw,none,미보정(Raw),167.38,473.91,36.86,45.3,260.32,1195.0,4.7,4.12,0.68,0.89,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,HW,vl53l5cx_8x8,affine,vl53l5cx_8x8 / affine,23.77,23.84,23.74,11.93,26.17,107.25,0.79,0.73,2.1,2.44,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,HW,vl53l5cx_8x8,ransac_local_affine,vl53l5cx_8x8 / ransac_local_affine,24.22,21.93,25.2,11.69,26.5,119.46,0.79,0.73,2.1,2.44,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,HW,vl53l1x_1d,scale,vl53l1x_1d / scale,30.74,24.12,33.56,13.7,35.54,247.2,0.79,0.74,2.1,2.44,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,HW,vl53l5cx_8x8,scale,vl53l5cx_8x8 / scale,33.76,29.96,35.38,18.03,35.0,252.19,0.79,0.73,2.1,2.44,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,HW,vl53l5cx_8x8,ransac_local_scale,vl53l5cx_8x8 / ransac_local_scale,34.08,31.47,35.19,18.34,35.64,254.15,0.79,0.73,2.1,2.44,442,정상군
+ZoeDepth,ZoeDepth,ZoeD_N,Track A,ZoeD_N [A],metric,SW,sw_anchor,scale,sw_anchor / scale,40.27,39.62,40.55,28.01,32.9,232.76,0.79,0.75,2.1,2.44,442,정상군

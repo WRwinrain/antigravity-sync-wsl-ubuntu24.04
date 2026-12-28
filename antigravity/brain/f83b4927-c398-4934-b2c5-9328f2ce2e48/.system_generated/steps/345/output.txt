@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+=== Models whose Raw Depth AbsRel or ROI Std CHANGED between Desktop PC and AGX Orin ===
+  ZoeD_K [A]                               | PC AbsRel= 81.45% (Bias=  58.06%, Std= 7.43cm)  vs  Orin AbsRel=357.24% (Bias= 356.72%, Std=73.47cm)
+  ZoeD_N [A]                               | PC AbsRel= 92.20% (Bias=  73.57%, Std= 1.87cm)  vs  Orin AbsRel=165.63% (Bias=  135.7%, Std=17.88cm)
+  ZoeD_NK [A]                              | PC AbsRel= 90.50% (Bias=  69.62%, Std= 2.13cm)  vs  Orin AbsRel= 52.59% (Bias= -38.88%, Std= 9.93cm)
+
+=== ZoeDepth ALL conditions on AGX Orin ===
+  ZoeD_N [A]     | vl53l5cx_8x8 / affine              | MAPE= 23.77% (VSR= 23.84%, SR= 23.74%) | Med= 11.93% | Max= 107.25%
+  ZoeD_N [A]     | vl53l5cx_8x8 / ransac_local_affine | MAPE= 24.22% (VSR= 21.93%, SR=  25.2%) | Med= 11.69% | Max= 119.46%
+  ZoeD_N [A]     | vl53l1x_1d / scale                 | MAPE= 30.74% (VSR= 24.12%, SR= 33.56%) | Med=  13.7% | Max=  247.2%
+  ZoeD_N [A]     | vl53l5cx_8x8 / scale               | MAPE= 33.76% (VSR= 29.96%, SR= 35.38%) | Med= 18.03% | Max= 252.19%
+  ZoeD_N [A]     | vl53l5cx_8x8 / ransac_local_scale  | MAPE= 34.08% (VSR= 31.47%, SR= 35.19%) | Med= 18.34% | Max= 254.15%
+  ZoeD_K [A]     | vl53l5cx_8x8 / ransac_local_affine | MAPE= 40.21% (VSR= 42.01%, SR= 39.44%) | Med= 15.51% | Max= 500.12%
+  ZoeD_N [A]     | sw_anchor / scale                  | MAPE= 40.27% (VSR= 39.62%, SR= 40.55%) | Med= 28.01% | Max= 232.76%
+  ZoeD_NK [A]    | vl53l5cx_8x8 / ransac_local_affine | MAPE= 46.24% (VSR= 42.38%, SR= 47.89%) | Med= 18.36% | Max= 852.94%
+  ZoeD_NK [A]    | vl53l5cx_8x8 / affine              | MAPE=  46.4% (VSR= 56.41%, SR= 42.14%) | Med= 16.89% | Max= 850.22%
+  ZoeD_NK [A]    | 미보정(Raw)                           | MAPE= 68.35% (VSR= 90.01%, SR= 59.13%) | Med= 55.27% | Max= 560.39%
+  ZoeD_NK [A]    | sw_anchor / scale                  | MAPE= 69.17% (VSR= 54.48%, SR= 75.42%) | Med= 31.97% | Max=1268.64%
+  ZoeD_K [A]     | vl53l5cx_8x8 / affine              | MAPE= 69.61% (VSR= 98.31%, SR=  57.4%) | Med= 16.36% | Max=2045.86%
+  ZoeD_NK [A]    | vl53l1x_1d / scale                 | MAPE= 79.75% (VSR= 51.43%, SR= 91.81%) | Med= 35.86% | Max=1469.75%
+  ZoeD_NK [A]    | vl53l5cx_8x8 / scale               | MAPE= 80.61% (VSR= 56.54%, SR= 90.86%) | Med= 35.75% | Max=1484.66%
+  ZoeD_NK [A]    | vl53l5cx_8x8 / ransac_local_scale  | MAPE= 81.34% (VSR=  57.8%, SR= 91.37%) | Med= 38.54% | Max=1490.98%
+  ZoeD_K [A]     | vl53l1x_1d / scale                 | MAPE= 81.68% (VSR=  61.9%, SR=  90.1%) | Med= 31.73% | Max=1987.27%
+  ZoeD_K [A]     | vl53l5cx_8x8 / ransac_local_scale  | MAPE= 83.16% (VSR= 68.44%, SR= 89.42%) | Med= 35.37% | Max=1991.54%
+  ZoeD_K [A]     | vl53l5cx_8x8 / scale               | MAPE= 84.28% (VSR= 68.94%, SR=  90.8%) | Med= 35.22% | Max=2045.86%
+  ZoeD_K [A]     | sw_anchor / scale                  | MAPE= 85.17% (VSR= 67.66%, SR= 92.63%) | Med= 38.19% | Max=2157.44%
+  ZoeD_N [A]     | 미보정(Raw)                           | MAPE=161.96% (VSR=376.39%, SR= 70.65%) | Med= 63.38% | Max=1695.85%
+  ZoeD_K [A]     | 미보정(Raw)                           | MAPE=585.42% (VSR=1222.42%, SR=314.18%) | Med=333.65% | Max=7366.99%

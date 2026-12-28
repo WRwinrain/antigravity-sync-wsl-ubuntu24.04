@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+오차율 상위 10% (5개),ZoeDepth,ZoeDepth,ZoeD_NK [A],vl53l1x_1d / scale,12.1,10.82,12.64,1.53,1.72,2.46
+오차율 상위 10% (5개),PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],vl53l1x_1d / scale,13.25,15.24,12.4,0.3,0.31,6.07
+오차율 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],vl53l1x_1d / scale,13.57,14.69,13.1,2.93,4.74,0.92
+기타 모델,DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],vl53l1x_1d / scale,16.08,16.08,16.08,1.43,1.59,5.93
+=== AGX ORIN ===
+오차율 상위 10% (5개),PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],vl53l1x_1d / scale,13.25,15.24,12.4,0.15,0.15,6.0
+오차율 상위 10% & 속도 상위 10%,UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],vl53l1x_1d / scale,13.57,14.69,13.09,3.22,4.39,0.92
+기타 모델,DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],vl53l1x_1d / scale,16.08,16.05,16.09,0.9,0.96,5.93
+기타 모델,ZoeDepth,ZoeDepth,ZoeD_N [A],vl53l5cx_8x8 / affine,23.77,23.84,23.74,0.73,0.79,2.44
+기타 모델,ZoeDepth,ZoeDepth,ZoeD_K [A],vl53l5cx_8x8 / ransac_local_affine,40.21,42.01,39.44,0.21,0.22,3.72
+기타 모델,ZoeDepth,ZoeDepth,ZoeD_NK [A],vl53l5cx_8x8 / ransac_local_affine,46.24,42.38,47.89,0.67,0.73,2.36

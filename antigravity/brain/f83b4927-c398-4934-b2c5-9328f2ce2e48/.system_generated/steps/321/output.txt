@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+Total slides in current v4: 21
+  Slide  1: 에지 컴퓨팅용 경량형 고속 단안 깊이 추정 알고리즘 분석
+  Slide  2: 목차
+  Slide  3: CHAPTER 1 | 1. 연구 배경 및 검증 파이프라인 | 1차 검증 경과 · 데이터 수집 영상 3종 · 전처리(Dataset Man
+  Slide  4: 1-1. 2차 검증 배경 및 목표
+  Slide  5: 1-2. 데이터 수집 환경 및 촬영 절차 (실제 촬영 영상 3종)
+  Slide  6: 1-3. 데이터 전처리 및 센서 정합 (Dataset Manager 개요)
+  Slide  7: 1-4. 사진 1장으로 실제 크기를 산출하는 과정 (전체 파이프라인)
+  Slide  8: CHAPTER 2 | 2. 센서 보정 연산 및 효과 · 깊이 정확도 검증 | 보정 연산 4종 · 미보정(Raw)·SW·1D/8×8 To
+  Slide  9: 2-1. 센서 보정 연산의 종류 및 효과
+  Slide 10: 2-2. 보정 방식별 정량 비교 (미보정 Raw · SW · 1D · 8×8 ToF)
+  Slide 11: 2-3. 실제 화면으로 보는 보정 전·후 차이
+  Slide 12: 2-4. AI 자체 깊이 추정 정확도 평가 방법 및 결과
+  Slide 13: CHAPTER 3 | 3. 세부 조건별 분석 및 최적 알고리즘 선정 | 앞뒤 깊이(책상)와 정면 크기(물체) 비교 · 거리별 최저 오차
+  Slide 14: 3-1. 계측 방향별 비교: 앞뒤 깊이(책상)와 정면 크기(물체)
+  Slide 15: 3-2. 촬영 거리별(0.3~3.0m) 최저 오차 모델 분석
+  Slide 16: 3-3. 대표 AI 모델 5종의 결과 비교 (2.0m 동일 장면)
+  Slide 17: 3-4. 종합 평가 기반 최적 AI 모델 선정 (정확도·안정성·Orin 처리 속도·VRAM)
+  Slide 18: CHAPTER 4 | 4. 목표 달성도 요약 · 잔여 수행 및 차기 과제 | KPI 달성 현황 요약 · 남은 기간 수행 사항(SW+HW
+  Slide 19: 4-1. 현재까지의 목표 달성도 요약 및 남은 기간 수행 사항
+  Slide 20: 4-2. 답변서 연계 차기 과제: 3D Point Cloud 구성 및 물체 형상 재구성
+  Slide 21: 순천향대학교 MCN 연구실 | (Mobile Computing & Networking Lab · Q&A)
+   50 scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_all_models.csv
+   50 scripts_report/benchmark_report/T2/desktop pc/csv/4_tradeoff_all_models.csv
+  100 합계

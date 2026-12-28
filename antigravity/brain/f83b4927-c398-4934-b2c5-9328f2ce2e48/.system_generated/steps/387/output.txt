@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+=== 1. AGX Orin 5-1_model_pure_fps_all_settings.csv (Top 15 by Pure FPS) ===
+Columns: ['algorithm_family', 'algorithm', 'setting_label', 'depth_mode', '순수 추론 속도 (FPS)', '평균 추론 시간 (ms)', '측정 이미지 수 (N)']
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vits14 [D(K+Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '4.79', '평균 추론 시간 (ms)': '208.98', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vits14 [B(K)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '4.74', '평균 추론 시간 (ms)': '211.0', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vits14 [C(Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '4.7', '평균 추론 시간 (ms)': '212.92', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vits14 [A]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '4.39', '평균 추론 시간 (ms)': '227.95', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitb14 [B(K)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '3.23', '평균 추론 시간 (ms)': '309.71', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitb14 [D(K+Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '3.22', '평균 추론 시간 (ms)': '311.03', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitb14 [A]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '3.2', '평균 추론 시간 (ms)': '312.66', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitb14 [C(Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '3.19', '평균 추론 시간 (ms)': '313.39', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'DepthAnything', 'algorithm': 'DepthAnythingV2', 'setting_label': 'dav2-metric-outdoor-small [A]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '2.01', '평균 추론 시간 (ms)': '497.05', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'DepthAnything', 'algorithm': 'DepthAnythingV2', 'setting_label': 'dav2-metric-indoor-small [A]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '1.99', '평균 추론 시간 (ms)': '502.54', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'DepthAnything', 'algorithm': 'DepthAnythingV3', 'setting_label': '[Rel] da3-small [B(K)]', 'depth_mode': 'relative', '순수 추론 속도 (FPS)': '1.92', '평균 추론 시간 (ms)': '520.85', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitl14 [D(K+Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '1.89', '평균 추론 시간 (ms)': '530.25', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitl14 [B(K)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '1.88', '평균 추론 시간 (ms)': '531.89', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitl14 [A]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '1.87', '평균 추론 시간 (ms)': '535.6', '측정 이미지 수 (N)': '76'}
+  {'algorithm_family': 'UniDepthV2', 'algorithm': 'UniDepthV2', 'setting_label': 'unidepth-v2-vitl14 [C(Pts)]', 'depth_mode': 'metric', '순수 추론 속도 (FPS)': '1.87', '평균 추론 시간 (ms)': '535.96', '측정 이미지 수 (N)': '76'}
+
+=== 2. AGX Orin 1_algorithm_min_error_all_all_detail.csv (Top 15 by Pipeline FPS & Pure FPS) ===
+Columns: ['algorithm_family', 'algorithm', 'backbone_model', 'track', 'setting_label', 'depth_mode', '보정 구분', '센서', '보정 방식', '보정 조건', 'Overall MAPE (%)', 'VSR MAPE (0.3~1.0m, %)', 'SR MAPE (1.5~3.0m, %)', '중앙값 Median (%)', '표준편차 Std (%p)', '최대 오차 Max (%)', '순수 추론 속도 (FPS)', '거리 추정 도출 속도 (FPS)', '최대 피크 할당 VRAM (GB)', '최대 피크 예약 VRAM (GB)', '샘플 수 (N)', '발산 여부']
+FPS cols: ['순수 추론 속도 (FPS)', '거리 추정 도출 속도 (FPS)']
+--- Top 8 by 순수 추론 속도 (FPS) ---
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l1x_1d / scale | MAPE: 15.39 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.44'}
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l5cx_8x8 / ransac_local_scale | MAPE: 16.21 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.15'}
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l5cx_8x8 / scale | MAPE: 17.84 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.14'}
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l5cx_8x8 / affine | MAPE: 18.87 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.14'}
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l5cx_8x8 / ransac_local_affine | MAPE: 18.91 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.13'}
+  unidepth-v2-vits14 [D(K+Pts)] | sw_anchor / scale | MAPE: 18.92 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.58'}
+  unidepth-v2-vits14 [D(K+Pts)] | 미보정(Raw) | MAPE: 208.89 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '4.19'}
+  unidepth-v2-vits14 [B(K)] | vl53l1x_1d / scale | MAPE: 15.39 | {'순수 추론 속도 (FPS)': '4.74', '거리 추정 도출 속도 (FPS)': '3.39'}
+--- Top 8 by 거리 추정 도출 속도 (FPS) ---
+  unidepth-v2-vits14 [D(K+Pts)] | 미보정(Raw) | MAPE: 208.89 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '4.19'}
+  unidepth-v2-vits14 [B(K)] | 미보정(Raw) | MAPE: 206.49 | {'순수 추론 속도 (FPS)': '4.74', '거리 추정 도출 속도 (FPS)': '4.16'}
+  unidepth-v2-vits14 [C(Pts)] | 미보정(Raw) | MAPE: 167.38 | {'순수 추론 속도 (FPS)': '4.7', '거리 추정 도출 속도 (FPS)': '4.12'}
+  unidepth-v2-vits14 [A] | 미보정(Raw) | MAPE: 165.68 | {'순수 추론 속도 (FPS)': '4.39', '거리 추정 도출 속도 (FPS)': '3.9'}
+  unidepth-v2-vits14 [D(K+Pts)] | sw_anchor / scale | MAPE: 18.92 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.58'}
+  unidepth-v2-vits14 [C(Pts)] | sw_anchor / scale | MAPE: 14.42 | {'순수 추론 속도 (FPS)': '4.7', '거리 추정 도출 속도 (FPS)': '3.53'}
+  unidepth-v2-vits14 [B(K)] | sw_anchor / scale | MAPE: 18.92 | {'순수 추론 속도 (FPS)': '4.74', '거리 추정 도출 속도 (FPS)': '3.53'}
+  unidepth-v2-vits14 [D(K+Pts)] | vl53l1x_1d / scale | MAPE: 15.39 | {'순수 추론 속도 (FPS)': '4.79', '거리 추정 도출 속도 (FPS)': '3.44'}

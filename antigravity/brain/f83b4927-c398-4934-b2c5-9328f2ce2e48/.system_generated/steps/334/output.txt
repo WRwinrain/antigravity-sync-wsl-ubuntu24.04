@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+001. Image_20260828224453658 inf_ms= 2341.14 load_ms= 96.29 cal_ms= 63.55 tot_ms= 2501.93
+002. Image_20260828224503742 inf_ms= 135.15 load_ms= 73.71 cal_ms= 47.21 tot_ms= 256.94
+003. Image_20260828224525132 inf_ms= 166.67 load_ms= 95.3 cal_ms= 56.56 tot_ms= 320.19

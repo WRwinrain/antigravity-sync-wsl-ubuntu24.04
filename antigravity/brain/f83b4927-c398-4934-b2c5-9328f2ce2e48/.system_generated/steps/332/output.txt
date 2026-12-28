@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+=== 1. Report CSV (Desktop PC vs AGX Orin) for selected models ===
+--- desktop pc ---
+  ZoeD_NK [A] | cond: vl53l1x_1d / scale | MAPE: 12.1 | 도출FPS: 1.53 | 순수FPS: 1.72 | VRAM: 2.46
+  patchrefinerv2_cityscapes [A] | cond: vl53l1x_1d / scale | MAPE: 13.25 | 도출FPS: 0.3 | 순수FPS: 0.31 | VRAM: 6.07
+  unidepth-v2-vits14 [A] | cond: vl53l1x_1d / scale | MAPE: 13.57 | 도출FPS: 2.93 | 순수FPS: 4.74 | VRAM: 0.92
+  unidepth-v2-vits14 [C(Pts)] | cond: vl53l1x_1d / scale | MAPE: 13.57 | 도출FPS: 3.78 | 순수FPS: 5.35 | VRAM: 0.89
+  ZoeD_N [A] | cond: vl53l1x_1d / scale | MAPE: 13.68 | 도출FPS: 1.74 | 순수FPS: 1.99 | VRAM: 2.59
+  NDDepth_N [A] | cond: vl53l1x_1d / scale | MAPE: 14.78 | 도출FPS: 1.71 | 순수FPS: 1.95 | VRAM: 1.81
+  [Rel] da3-giant [B(K)] | cond: vl53l1x_1d / scale | MAPE: 16.08 | 도출FPS: 1.43 | 순수FPS: 1.59 | VRAM: 5.93
+--- agx orin ---
+  patchrefinerv2_cityscapes [A] | cond: vl53l1x_1d / scale | MAPE: 13.25 | 도출FPS: 0.15 | 순수FPS: 0.15 | VRAM: 6.0
+  unidepth-v2-vits14 [A] | cond: vl53l1x_1d / scale | MAPE: 13.57 | 도출FPS: 3.22 | 순수FPS: 4.39 | VRAM: 0.92
+  unidepth-v2-vits14 [C(Pts)] | cond: vl53l1x_1d / scale | MAPE: 13.57 | 도출FPS: 3.39 | 순수FPS: 4.7 | VRAM: 0.89
+  NDDepth_N [A] | cond: vl53l1x_1d / scale | MAPE: 14.78 | 도출FPS: 0.72 | 순수FPS: 0.76 | VRAM: 1.81
+  [Rel] da3-giant [B(K)] | cond: vl53l1x_1d / scale | MAPE: 16.08 | 도출FPS: 0.9 | 순수FPS: 0.96 | VRAM: 5.93
+  ZoeD_N [A] | cond: vl53l5cx_8x8 / affine | MAPE: 23.77 | 도출FPS: 0.73 | 순수FPS: 0.79 | VRAM: 2.44
+  ZoeD_NK [A] | cond: vl53l5cx_8x8 / ransac_local_affine | MAPE: 46.24 | 도출FPS: 0.67 | 순수FPS: 0.73 | VRAM: 2.36
+
+=== 2. Raw test_result/ CSV timing for UniDepthV2 vits14 (vl53l1x_1d__scale__median) ===
+  T2_D0.3_CA_S2: imgs=3, mean_inf=881.0ms (1.14 FPS), mean_tot=1026.4ms (0.97 FPS)
+  T2_D0.5_CA_S2: imgs=3, mean_inf=155.8ms (6.42 FPS), mean_tot=284.1ms (3.52 FPS)
+  T2_D0.7_CA_S2: imgs=12, mean_inf=186.9ms (5.35 FPS), mean_tot=320.7ms (3.12 FPS)
+  T2_D1.0_CA_S2: imgs=10, mean_inf=204.4ms (4.89 FPS), mean_tot=331.4ms (3.02 FPS)
+  T2_D1.5_CA_S2: imgs=12, mean_inf=196.4ms (5.09 FPS), mean_tot=324.5ms (3.08 FPS)
+  T2_D2.0_CA_S2: imgs=12, mean_inf=177.7ms (5.63 FPS), mean_tot=309.4ms (3.23 FPS)
+  T2_D2.5_CA_S2: imgs=12, mean_inf=180.4ms (5.54 FPS), mean_tot=306.1ms (3.27 FPS)
+  T2_D3.0_CA_S2: imgs=12, mean_inf=166.2ms (6.02 FPS), mean_tot=296.4ms (3.37 FPS)
+  ALL test_result: mean_inf=211.1ms (4.74 FPS), mean_load=75.6ms, mean_cal=53.2ms, mean_tot=341.2ms (2.93 FPS)

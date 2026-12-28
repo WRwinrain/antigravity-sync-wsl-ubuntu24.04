@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+s17 notes_text_frame: <pptx.text.text.TextFrame object at 0x7f462d966570>
+new slide notes shapes: []

@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+-rw-r--r-- 1 winrain winrain 22677055 12월 28 18:41 'for_meeting/261229 미팅 발표자료_v4.pptx'
+-rw-r--r-- 1 winrain winrain   449987 12월 18  2025 'for_meeting/ppt template.pptx'
+-rw-r--r-- 1 winrain winrain      165 12월 28 21:12 'for_meeting/~$261229 미팅 발표자료_v4.pptx'
+-rw-r--r-- 1 winrain winrain 20601457 12월 18 17:07 'for_meeting/절대 거리 성능 비교 분석용 데이터 수집 환경.pptx'
+=== AGX ORIN highlighted ===
+﻿강조 구분,algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [D(K+Pts)],vl53l1x_1d / scale,15.39,15.72,15.26,3.44,4.79,0.9
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [B(K)],vl53l1x_1d / scale,15.39,15.72,15.26,3.39,4.74,0.9
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [B(K)],vl53l1x_1d / scale,16.69,10.45,19.35,2.54,3.23,1.57
+오차율 상위 10% & 속도 상위 10%,UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],vl53l1x_1d / scale,13.57,14.69,13.09,3.22,4.39,0.92
+오차율 상위 10% & 속도 상위 10%,UniDepthV2,UniDepthV2,unidepth-v2-vits14 [C(Pts)],vl53l1x_1d / scale,13.57,14.69,13.09,3.39,4.7,0.89
+오차율 상위 10% (5개),PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],vl53l1x_1d / scale,13.25,15.24,12.4,0.15,0.15,6.0
+오차율 상위 10% (5개),NDDepth,NDDepth,NDDepth_N [A],vl53l1x_1d / scale,14.78,13.11,15.49,0.72,0.76,1.81
+오차율 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitl14 [C(Pts)],vl53l1x_1d / scale,14.91,10.07,16.97,1.62,1.87,3.04
+=== DESKTOP highlighted ===
+﻿강조 구분,algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [C(Pts)],vl53l1x_1d / scale,15.26,10.37,17.35,4.04,5.68,1.58
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [A],vl53l1x_1d / scale,15.26,10.37,17.35,3.92,5.46,1.58
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [B(K)],vl53l1x_1d / scale,15.4,15.73,15.25,3.84,5.49,0.9
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [B(K)],vl53l1x_1d / scale,16.72,10.45,19.38,4.06,5.77,1.57
+도출 속도 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [D(K+Pts)],vl53l1x_1d / scale,16.72,10.45,19.38,4.12,5.85,1.57
+오차율 상위 10% (5개),ZoeDepth,ZoeDepth,ZoeD_NK [A],vl53l1x_1d / scale,12.1,10.82,12.64,1.53,1.72,2.46
+오차율 상위 10% (5개),PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],vl53l1x_1d / scale,13.25,15.24,12.4,0.3,0.31,6.07
+오차율 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],vl53l1x_1d / scale,13.57,14.69,13.1,2.93,4.74,0.92
+오차율 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vits14 [C(Pts)],vl53l1x_1d / scale,13.57,14.69,13.1,3.78,5.35,0.89
+오차율 상위 10% (5개),ZoeDepth,ZoeDepth,ZoeD_N [A],vl53l1x_1d / scale,13.68,11.32,14.68,1.74,1.99,2.59

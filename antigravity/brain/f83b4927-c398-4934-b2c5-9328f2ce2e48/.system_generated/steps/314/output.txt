@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+grep: scripts_report/report_lib/builders_dataset.py:49:        float(np.sqrt(max(0.0, float(np.mean(log_diff ** 2) - (np.mean(log_diff) ** 2))))) * 100.0
+scripts_report/report_lib/__pycache__/loader.cpython-310.pyc: 바이너리 파일 일치함scripts_report/report_lib/excel_exporter.py:193:            ws.column_dimensions[col_letter].width = min(max(max_w + 3.5, 11.0), 46.0)
+
+scripts_report/report_lib/excel_exporter.py:249:                c_max = max(col_map[c] for c in cat_col_names)
+scripts_report/report_lib/excel_exporter.py:281:            c_max = max(col_map[c] for c in cat_col_names)
+scripts_report/report_lib/excel_exporter.py:344:            max_col = max(max_col, meta[2])
+scripts_report/report_lib/excel_exporter.py:348:        banner_end_col = max(max_col, 6)
+grep: scripts_report/report_lib/__pycache__/builders_common.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts_report/report_lib/__pycache__/loader.cpython-312.pyc: 바이너리 파일 일치함
+grep: scripts_report/report_lib/__pycache__/builders_common.cpython-310.pyc: 바이너리 파일 일치함
+scripts_report/report_lib/chart_renderer.py:117:            fig_w = max(7.5, n_cols * 1.15 + 2.2)
+scripts_report/report_lib/chart_renderer.py:118:            fig_h = max(4.8, n_rows * 0.72 + 2.0)
+scripts_report/report_lib/chart_renderer.py:155:            fig_w = max(8.5, min(22.0, n_items * (0.45 + 0.28 * n_series) + 2.2))
+scripts_report/report_lib/chart_renderer.py:160:            bar_w = total_w / max(1, n_series)
+scripts_report/report_lib/chart_renderer.py:193:            rot = 0 if (n_items <= 6 and max(len(l.split("\n")[0]) for l in labels) <= 14) else 32
+scripts_report/report_lib/chart_renderer.py:215:            fig_h = max(4.8, min(18.0, n_items * 0.44 + 2.0))
+scripts_report/report_lib/chart_renderer.py:297:            fig_w = max(9.0, min(18.0, n_items * 0.95 + 2.5))
+scripts_report/report_lib/chart_renderer.py:386:                x_line = np.linspace(float(xv.min()), float(xv.max()), 50)
+scripts_report/report_lib/chart_renderer.py:409:                x_span = max(float(xv.max() - xv.min()), 1e-6)
+scripts_report/report_lib/chart_renderer.py:410:                y_span = max(float(yv.max() - yv.min()), 1e-6)
+scripts_report/report_lib/loader.py:111:    ("Max", "Maximum Error (%)", "최대 오차율 (최악 케이스 오차)"),
+scripts_report/report_lib/loader.py:120:    ("δ1 / δ2 / δ3", "Delta Threshold Accuracy (%)", "max(Z_pred/Z_gt, Z_gt/Z_pred) < 1.25 / 1.25² / 1.25³ 비율"),
+scripts_report/report_lib/builders_common.py:45:    best_pct = min(candidates, key=lambda p: (abs(max(1, int(round(n_total * p / 100.0))) - target_n), p))
+scripts_report/report_lib/builders_common.py:46:    k = max(1, min(n_total, int(round(n_total * best_pct / 100.0))))
+scripts_report/report_lib/builders_common.py:70:        "max": round(float(all_v.max()), 2) if not all_v.empty else np.nan,
+scripts_report/report_lib/builders_common.py:129:            "최대 오차 Max (%)": st["max"],
+scripts_report/report_lib/builders_common.py:132:            "최대 피크 할당 VRAM (GB)": round(float(vram_alloc.max()) / 1024.0, 2) if not vram_alloc.empty else np.nan,
+scripts_report/report_lib/builders_common.py:133:            "최대 피크 예약 VRAM (GB)": round(float(vram_res.max()) / 1024.0, 2) if not vram_res.empty else np.nan,
+scripts_report/report_lib/builders_common.py:223:        "최대 오차 Max (%)",
+scripts_report/report_lib/builders_common.py:789:                    "max": float(v.max()),
+scripts_report/report_lib/builders_common.py:806:            "최대 오차 Max (%)": round(best["max"], 2),
+scripts_report/report_lib/builders_common.py:1294:            fastest_bcfg = str(bcfg_speed.idxmax())
+scripts_report/report_lib/builders_common.py:1401:        alloc_max = float(a_v.max()) if not a_v.empty else np.nan
+scripts_report/report_lib/builders_common.py:1402:        res_max = float(r_v.max()) if not r_v.empty else np.nan
+Total samples N=442, overall max single-sample error=131.50%
+Top 3 worst single measurement pairs:
+  (131.4997, 'T2_D3.0_CA_S2', '012. Image_20260828180247018', '낮은상자', '0.09', '0.20835')
+  (104.0008, 'T2_D3.0_CA_S2', '006. Image_20260828180002616', '낮은상자', '0.09', '0.183601')
+  (84.352, 'T2_D1.5_CA_S2', '006. Image_20260828175653711', '낮은상자', '0.09', '0.165917')

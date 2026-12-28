@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[OK] 맞춤 차트 생성: /home/winrain/projects/MonoDistVision/for_meeting/_ppt_assets/chart_slide18_selected_scatter.png
+[Verify] 전체 22장 본문·표·노트에서 TensorRT/FP16 문구 0건 확인 완료
+[OK] 생성 완료: /home/winrain/projects/MonoDistVision/for_meeting/261229 미팅 발표자료_v5.pptx (총 22장, 21.71 MB)
+6665

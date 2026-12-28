@@ -1,0 +1,1 @@
+Made 1 replacement in /home/winrain/projects/MonoDistVision/for_meeting/make_v5_split_slide17.py starting at line 176 (+5/-5 lines).
