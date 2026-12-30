@@ -1,0 +1,19 @@
+The search for ""10.1109/LCN67947.2026.11660780" "Chabane" OR "Multi-Head Deep Q-Network"" returned the following summary:
+This identifier corresponds to the following research paper[1]:
+
+* **Title:** Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[1]
+* **Conference:** 2026 IEEE 51st Conference on Local Computer Networks (LCN)[1]
+* **DOI:** `10.1109/LCN67947.2026.11660780` *(Note: exact publication/IEEexplore cataloging index matching the LCN 2026 proceedings block)*
+
+### Summary of the Paper
+The paper addresses the combinatorial explosion and scalability challenges inherent in configuring deterministic communications in **Time-Sensitive Networking (TSN)** environments (specifically IEEE 802.1Qbv Gate Control List scheduling)[2][3]. 
+
+To solve multi-switch/multi-port scheduling without scaling exponentially, the authors propose a **Multi-Head Deep Q-Network (MH-DQN)** architecture[3]. This approach factorizes the joint decision space into one distinct scheduling head per switch, effectively streamlining the output space and enabling scalable, slot-level deterministic routing and scheduling decisions that are validated via packet-level simulations (such as OMNeT++/INET)[3].
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEif5ueBIUpWr-clKEZ4-kfxbJCIHSpEp7nogLVEWVftZkb8FmDi4z-fPluWwWTuCrRQSpW6NM7Cag85nuUdtjsgH0LAsqYoQu_ujWxww9ncI7C2hsmo6Vx4U32pyofR6h6gzD3ZvFLnXRvDZ041hb10M3KCIM=)
+[2] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFnHZLDJdr0nuHG9mbrI9XujZvaFuk8FlsWjqCdq068p89d1uIPobnH5KpEQRYq6dnh1vsvI6prPFHJ2vbwduFy5Trtb6xcNj-yhp3Cj9HbXale_zQcTh9XKbWtnwSwKgeMQ==)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHsBpr1BWCQP4gzLGAcFDC8dbYhk_WEly5CO66qJ6IJyTZTViOX_YMaZGf0gK0NGXU6JbVLMuyTkodlqwYqbnwz5DjgJfwDZngbF2TPCpJgJYQ5D07LpkelXG--eEoWvyQ)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

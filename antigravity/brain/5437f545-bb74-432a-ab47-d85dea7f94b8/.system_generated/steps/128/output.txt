@@ -1,0 +1,130 @@
+Command exited with code 0.
+
+Command output:
+=== scripts_report/report_lib/builders_common.py:150-182 ===
+ 150:         return pd.DataFrame()
+ 151:     rows = []
+ 152:     for fam, grp in agg_df.groupby("algorithm_family"):
+ 153:         valid = grp.dropna(subset=["Overall MAPE (%)"])
+ 154:         if valid.empty:
+ 155:             continue
+ 156:         best = valid.sort_values("Overall MAPE (%)", ascending=True).iloc[0].copy()
+ 157:         if include_cond_in_label:
+ 158:             best["_chart_label"] = f"{fam}\n{best['setting_label']}\n({best['보정 조건']})"
+ 159:         else:
+ 160:             best["_chart_label"] = f"{fam}\n{best['setting_label']}"
+ 161:         rows.append(best.to_dict())
+ 162:     out = pd.DataFrame(rows)
+ 163:     if not out.empty:
+ 164:         out["_ord"] = out["algorithm_family"].map(lambda a: _family_order_key(str(a))[0])
+ 165:         out = out.sort_values(["_ord", "Overall MAPE (%)"]).drop(columns=["_ord"]).reset_index(drop=True)
+ 166:     return out
+ 167: 
+ 168: 
+ 169: def _clean_display_df(df: pd.DataFrame) -> pd.DataFrame:
+ 170:     """내부용 언더스코어(_) 컬럼을 제거한 출력용 DataFrame을 반환합니다."""
+ 171:     drop_cols = [c for c in df.columns if str(c).startswith("_")]
+ 172:     return df.drop(columns=drop_cols) if drop_cols else df.copy()
+ 173: 
+ 174: 
+ 175: # ==============================================================================
+ 176: # 1번 항목: 알고리즘별 최소 오차율 모델·세팅 비교 (1, 1-1, 1-1-1, 1-2, 1-3)
+ 177: # ==============================================================================
+ 178: 
+ 179: def _build_min_error_section(
+ 180:     all_df: pd.DataFrame,
+ 181:     sub_df: pd.DataFrame,
+ 182:     item_id: str,
+=== scripts_report/report_lib/builders_common.py:1025-1060 ===
+1025:         spd_top_set = set(per_model_df.nlargest(spd_k, "거리 추정 도출 속도 (FPS)")["_base_config_folder"].tolist())
+1026: 
+1027:         def _classify_highlight(bcfg: str) -> str:
+1028:             in_e = bcfg in err_top_set
+1029:             in_s = bcfg in spd_top_set
+1030:             if in_e and in_s:
+1031:                 return f"오차율 상위 {err_pct}% & 속도 상위 {spd_pct}%"
+1032:             if in_e:
+1033:                 return f"오차율 상위 {err_pct}% ({err_k}개)"
+1034:             if in_s:
+1035:                 return f"도출 속도 상위 {spd_pct}% ({spd_k}개)"
+1036:             return "기타 모델"
+1037: 
+1038:         per_model_df["강조 구분"] = per_model_df["_base_config_folder"].map(_classify_highlight)
+1039:         per_model_df["_point_label"] = per_model_df.apply(
+1040:             lambda r: f"{r['algorithm']} {r['setting_label']} ({r['보정 조건']})"
+1041:             if r["강조 구분"] != "기타 모델"
+1042:             else "",
+1043:             axis=1,
+1044:         )
+1045: 
+1046:         highlight_df = per_model_df[per_model_df["강조 구분"] != "기타 모델"].sort_values(["강조 구분", "Overall MAPE (%)"]).reset_index(drop=True)
+1047:         norm_scatter_df = per_model_df[per_model_df["발산 여부"] == "정상군"].copy()
+1048: 
+1049:         sec4.notes.append(
+1050:             f"모수: 세부 모델·세팅 {n_m}종(각 모델의 최저 오차율 보정 조건 기준) 중 "
+1051:             f"오차율 상위 {err_pct}%({err_k}개) 및 거리 추정 도출 속도 상위 {spd_pct}%({spd_k}개)를 강조 표시했습니다."
+1052:         )
+1053:         div_cnt = int((per_model_df["발산 여부"] == "발산군").sum())
+1054:         if div_cnt > 0:
+1055:             sec4.exclusions.append(
+1056:                 ExclusionNote("4", sec4.title, f"발산군 모델 {div_cnt}종", div_cnt,
+1057:                               f"점도표 스케일 왜곡 방지를 위해 발산군(SR MAPE > {div_threshold:.0f}%)은 산점도에서 제외(상세 표에는 수록)")
+1058:             )
+1059: 
+1060:         disp_cols = [
+=== scripts_report/report_lib/builders_dataset.py:130-158 ===
+ 130:             "δ2 (%)": round(float(m["delta2_pct"]), 1),
+ 131:             "δ3 (%)": round(float(m["delta3_pct"]), 1),
+ 132:             "평균 ROI Std (cm)": round(float(m["mean_roi_std_cm"]), 2) if m.get("mean_roi_std_cm") is not None else np.nan,
+ 133:             "평균 ROI IQR (cm)": round(float(m["mean_roi_iqr_cm"]), 2) if m.get("mean_roi_iqr_cm") is not None else np.nan,
+ 134:         })
+ 135: 
+ 136:     tbl_all = pd.DataFrame(rows).sort_values(["AbsRel (%)", "RMSE (cm)"]).reset_index(drop=True)
+ 137: 
+ 138:     # 알고리즘별 최저 AbsRel 모델·세팅 1종 선정
+ 139:     min_rows = []
+ 140:     for fam, fgrp in tbl_all.groupby("algorithm_family"):
+ 141:         chosen = fgrp.sort_values("AbsRel (%)").iloc[0].copy()
+ 142:         chosen["_chart_label"] = f"{fam}\n{chosen['setting_label']}"
+ 143:         min_rows.append(chosen.to_dict())
+ 144:     tbl_min = pd.DataFrame(min_rows)
+ 145:     if not tbl_min.empty:
+ 146:         tbl_min["_ord"] = tbl_min["algorithm_family"].map(lambda a: _family_order_key(str(a))[0])
+ 147:         tbl_min = tbl_min.sort_values(["_ord", "AbsRel (%)"]).drop(columns=["_ord"]).reset_index(drop=True)
+ 148: 
+ 149:     if result_df is not None and not result_df.empty:
+ 150:         excl_list, excl_by_alg = summarize_excluded_models(result_df, included_cfgs)
+ 151:         if excl_list:
+ 152:             sec.exclusions.append(
+ 153:                 ExclusionNote("6-1", sec.title, format_excluded_summary(excl_by_alg), len(excl_list),
+ 154:                               "상대 깊이(Relative) 모델은 미보정 절대 깊이(m)를 출력하지 않아 깊이 정확도 평가에서 제외됨")
+ 155:             )
+ 156: 
+ 157:     fmt = {"평균 GT 깊이 (m)": "0.000", "SqRel": "0.0000", "RMSE log": "0.0000", "Spearman ρ": "0.0000"}
+ 158:     sec.tables = [
+=== scripts_report/report_lib/builders_dataset.py:242-266 ===
+ 242:             "AbsRel (%)": round(float(best["abs_rel_pct"]), 2),
+ 243:             "Signed Rel Bias (%)": round(float(best["signed_rel_bias_pct"]), 2),
+ 244:             "MAE (cm)": round(float(best["mae_cm"]), 2),
+ 245:             "RMSE (cm)": round(float(best["rmse_cm"]), 2),
+ 246:             "δ1 (%)": round(float(best["delta1_pct"]), 1),
+ 247:             "샘플 수 (N)": int(best["count"]),
+ 248:             "_bar_label": f"{d:.1f}m\n{best['alg']}\n{best['slabel']}",
+ 249:         })
+ 250:     tbl_dist = pd.DataFrame(dist_rows)
+ 251: 
+ 252:     # Table B: 알고리즘별 최저 깊이 오차 모델의 거리별 AbsRel 피벗 (상세 표)
+ 253:     piv_abs = pd.DataFrame({
+ 254:         "distance_m": [f"{d:.1f}m" for d in obs_dists],
+ 255:         "거리 구간": [classify_range_group(d) for d in obs_dists],
+ 256:     })
+ 257:     fams = sorted(depth_df["algorithm_family"].dropna().unique().tolist(), key=_family_order_key)
+ 258:     for fam in fams:
+ 259:         f_sub = depth_df[depth_df["algorithm_family"] == fam]
+ 260:         best_cfg, best_val = None, float("inf")
+ 261:         for bcfg, g in f_sub.groupby("base_config_folder"):
+ 262:             v = g["abs_rel_pct"].dropna()
+ 263:             if not v.empty and float(v.mean()) < best_val:
+ 264:                 best_val = float(v.mean())
+ 265:                 best_cfg = str(bcfg)
+ 266:         if best_cfg is None:

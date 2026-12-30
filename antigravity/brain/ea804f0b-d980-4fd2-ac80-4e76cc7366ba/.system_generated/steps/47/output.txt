@@ -1,0 +1,70 @@
+Command exited with code 0.
+
+Command output:
+   679	            ("Part A: 배포 가능 인과적 DVFS", 8.0, 8.0, False, [0, 6]),  # Table 16 (7 cols, 2 parts)
+   680	            ("Part A: 단말 큐 민감도", 8.0, 8.0, False, [0, 10]),        # Table 17 (7 cols, 2 parts)
+   681	            ("Part A: 2×2 구성요소 역할 분리", 7.5, 7.5, False, [0, 10]), # Table 18 (8 cols, 2 parts)
+   682	            ("Ablation 비교 (제안 vs.)", 8.0, 8.0, True, None),          # Table A1 (7 cols)
+   683	            ("검증 실험 (표 번호)", 8.0, 8.0, True, None),                # Table A2 (5 cols)
+   684	        ]
+   685	    else:
+   686	        specs = [
+   687	            ("Literature Category / Study", 8.0, 8.0, True, None),      # Table 1 (6 cols)
+   688	            ("Application Unit (PCP)", 7.5, 7.5, True, None),           # Table 2 (9 cols)
+   689	            ("Component / Modeling Aspect", 8.5, 8.5, False, [0, 1, 6]), # Table 3 (3 cols, 2 parts)
+   690	            ("Feature / Decision Variable", 8.0, 8.0, False, [0, 1, 7]), # Table 4 (4 cols, 2 parts)
+   691	            ("Algorithm 1.", 8.0, 8.5, False, None),                    # Algorithm 1 (1 col)
+   692	            ("Primary Evaluation Focus", 8.0, 8.0, True, None),         # Table 5 (6 cols)
+   693	            ("System / Physical Parameter", 8.5, 8.5, True, None),      # Table 6 (4 cols)
+   694	            ("Action / Node", 7.5, 7.5, True, None),                    # Table 7 (10 cols)
+   695	            ("-120.32±0.76", 7.5, 7.5, True, None),                       # Table 8 (12 cols)
+   696	            ("(M=20, 70% T2)", 7.5, 7.5, True, None),                   # Table 9 (13 cols)
+   697	            ("Rep raw pt / pW", 8.0, 8.0, True, None),                  # Table 10 (8 cols)
+   698	            ("Model Variant", 7.5, 7.5, True, None),                    # Table 11 (10 cols)
+   699	            ("Restricted 1-Step MINLP*", 8.0, 8.0, True, None),         # Table 12 (8 cols)
+   700	            ("Deployment Condition / Perturbation", 8.0, 8.0, True, None), # Table 13 (6 cols)
+   701	            ("CPU% (1/2/3)", 7.5, 7.5, True, None),                     # Table 14 (9 cols)
+   702	            ("Part A: Frame-Level Ethernet", 8.0, 8.0, False, [0, 9]),  # Table 15 (7 cols, 2 parts)
+   703	            ("Part A: Deployable Causal-DVFS", 8.0, 8.0, False, [0, 6]), # Table 16 (7 cols, 2 parts)
+   704	            ("Part A: Device-Queue Sensitivity", 8.0, 8.0, False, [0, 10]), # Table 17 (7 cols, 2 parts)
+   705	            ("Part A: 2×2 Component Role-Separation", 7.5, 7.5, False, [0, 10]), # Table 18 (8 cols, 2 parts)
+   706	            ("Ablation Comparison (Proposed vs.)", 8.0, 8.0, True, None), # Table A1 (7 cols)
+   707	            ("Verification Experiment (Table)", 8.0, 8.0, True, None),  # Table A2 (5 cols)
+   708	        ]
+   709	
+   710	    matched_ids = set()
+   711	    for needle, body_pt, hdr_pt, single_schema, mp_starts in specs:
+   712	        tbl = find_table_by_cell_text(doc, needle)
+   713	        assert id(tbl._tbl) not in matched_ids, f"Duplicate table match for {needle!r}"
+   714	        matched_ids.add(id(tbl._tbl))
+   715	
+   716	        pad_lr = 35 if len(tbl.columns) >= 10 else 45
+   717	        set_table_width_and_margins(tbl, width_dxa=10465, pad_lr_dxa=pad_lr, pad_tb_dxa=35)
+   718	        resize_table_fonts(tbl, body_pt=body_pt, header_pt=hdr_pt)
+   719	        set_row_header(tbl.rows[0], enabled=single_schema)
+   720	        if mp_starts is not None:
+   721	            apply_multipart_keep_together(tbl, mp_starts)
+   722	
+   723	    # Keep all table captions attached to their tables and normalize EN table footer sizes
+   724	    for p in doc.paragraphs:
+   725	        if p.style.name in ("MDPI_4.1.1_one_table_caption", "MDPI_4.1_table_caption"):
+   726	            p.paragraph_format.keep_with_next = True
+   727	        elif p.style.name == "MDPI_4.3_table_footer":
+   728	            for r in p.runs:
+   729	                if r.font.size is not None and r.font.size.pt < 8.5:
+   730	                    r.font.size = None  # Inherit MDPI_4.3_table_footer standard 9.0 pt
+   731	        elif is_kr and p.text.startswith("*"):
+   732	            for r in p.runs:
+   733	                if r.font.size is not None and r.font.size.pt < 8.0:
+   734	                    r.font.size = Pt(8.0)
+   735	
+   736	
+   737	# ---------------------------------------------------------------------------
+   738	# EN v10 Builder
+   739	# ---------------------------------------------------------------------------
+   740	
+   741	
+   742	def build_en_v10() -> None:
+   743	    doc = Document(str(EN_IN))
+   744	
+   745	    # 1) Author metadata, two affiliations, correspondence, contributions, blank funding

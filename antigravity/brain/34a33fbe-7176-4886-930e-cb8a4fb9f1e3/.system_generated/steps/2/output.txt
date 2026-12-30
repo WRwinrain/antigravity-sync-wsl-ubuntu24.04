@@ -1,0 +1,14 @@
+The search for ""MDPI" "Sensors" "Instructions for Authors" "Abbreviations" optional OR mandatory OR required" returned the following summary:
+According to MDPI’s Instructions for Authors (including guidelines applicable to *Sensors*):
+
+* **Definition/Usage Rules:** 
+  * Any abbreviations used must be defined **at first use** in the abstract[1] and **again** at first use in the main text[2] (**mandatory/required**). 
+  * Abbreviations should generally be avoided in the title unless they are widely accepted or standard[2].
+* **Abbreviations Section:** 
+  * Providing a dedicated "Abbreviations" section in the manuscript defining terms and abbreviations used is **optional**[1]. MDPI notes that it can be omitted for most papers but may be useful if a large number of novel/unfamiliar terms are used, especially in multidisciplinary papers[1].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWisKy3t0toqJToE7bQoAlZJnd7taf456WUWOdBoDt04ljBfCQMmSzuJWeB9LU1z7cbUmeO7Bq7I8yD8djcHI1KgbJuGa1zHmlmUVI69JdK0hjPbq4Pz0geQ==)
+[2] [scispace.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKZ3ES8gIG_2m1f2zJqia01T_6LxfUpUVn40cml3Ov2ZBc9cVFBXmIlZT_aoODipEgUNtsOWCb8yieJVJ1e9bFF9bdmyHU_9yrBLq38jnBlkPOtqAlqaeEs6mHqWTH-oZVYxvIYGpiqQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

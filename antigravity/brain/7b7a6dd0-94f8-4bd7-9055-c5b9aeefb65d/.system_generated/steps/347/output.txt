@@ -1,0 +1,18 @@
+The search for ""Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network" "LCN67947"" returned the following summary:
+**"Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network"** is a research paper authored by Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[1]. It was published in the proceedings of the **IEEE 51st Conference on Local Computer Networks (LCN 2026)** under the document identifier (DOI) **10.1109/LCN67947.2026**[2][3].
+
+### Overview and Key Contributions:
+* **Topic:** The paper targets **Time-Sensitive Networking (TSN)** and addresses the computational complexity of synthesizing cyclic **Gate Control Lists (GCLs)** for IEEE 802.1Qbv time-aware shapers[4]. Traditional exact optimization methods face severe scalability limits (combinatorial explosion) as the number of data flows and switches increases[4].
+* **Methodology:** 
+  * Formulates the end-to-end scheduling problem as a Deep Reinforcement Learning (DRL) task[4].
+  * Introduces **constraint-aware action masking** to legally filter out infeasible gate scheduling choices[4].
+  * Proposes a **Multi-Head Deep Q-Network (MH-DQN)** architecture that factorizes the joint decision space into individual scheduling heads per switch, effectively managing output space scaling for multi-switch network topologies[4].
+* **Evaluation:** The slot-level decisions are translated into standard-compliant GCLs and validated using packet-level network simulations (such as OMNeT++/INET), demonstrating better scalability and higher schedulability rates compared to conventional heuristics like Earliest Deadline First (EDF) under increasing traffic loads[4].
+
+Sources:
+[1] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuzkZ2CoJmgYRzT0aJT2WXZNG7O8ORW5GRUD3ZA0bcJ5EQPwQIon9gaUTX3L4AgfD7k3UI4ENs6e_Awr8yieCYJKFmXuY9DQOEqfSWYcxrEzRbtjPkXfZwnfI_zR37TclXzg==)
+[2] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoSiEfYO5RlY3_GulEkpKUDPXlTN4hp4hy4duW6hCng5Zb9YW_uIoK_90bpc5TOYwly1JdhKxMSQ-sgmY4Q4sF5OwfeYs54uwWjy4AoR2Qb1IkG-XzBt4ZMtSAAiStgoUpg1CYnmBx2LyuzIe9UZ28smrTqg0=)
+[3] [fraunhofer.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAC57XxQcGjqd-z6pVhSQSzTPcVrI-VyXsk6foubrMiR_Pm8mqRgIlTGA8Gf-i6_DpvF9Gfmh01Pt3u97ISEcjf2q0TccmXTG5Z46J7kAX7qXo66m2d6g9pFwL2eFq9wueTfgnhA_eMSCbDO2JhnrqgZu5auHKlkd8uURymRSUhK51qR1aiYZb4mc=)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvphBbccmhqNnQoBLrXY_5dIQMUjmMoL6IhB3lv11xwwZfsJu_v9w_TvoWbS8i1MVu9R_FaQ81Q3yHQdRY2wmIs02draP2iQuzrKYGMh9X9xRH_lBBDjbM-Jc9I0pliYMo)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

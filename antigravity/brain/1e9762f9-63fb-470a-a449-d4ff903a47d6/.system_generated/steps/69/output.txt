@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+T# 2 (10x 6) tblW=['0', '10465'] tblHeader=True cantSplit=True | Literature Category / Study
+T# 3 ( 4x 9) tblW=['0', '10465'] tblHeader=True cantSplit=True | Traffic Class
+T#13 (10x 3) tblW=['0', '10465'] tblHeader=True cantSplit=True | Component / Modeling Aspect
+T#20 (13x 4) tblW=['0', '10465'] tblHeader=True cantSplit=True | Feature / Decision Variable
+T#23 ( 2x 1) tblW=['7857'] tblHeader=True cantSplit=True | Algorithm 1. Hierarchical 5-Action GCL
+T#24 ( 6x 6) tblW=['10465'] tblHeader=True cantSplit=True | Scenario
+T#25 ( 8x 4) tblW=['10465'] tblHeader=True cantSplit=True | System / Physical Parameter
+T#26 (10x10) tblW=['0', '10465'] tblHeader=True cantSplit=True | Policy
+T#27 ( 9x12) tblW=['10465'] tblHeader=True cantSplit=True | Method
+T#28 (25x13) tblW=['10465'] tblHeader=True cantSplit=True | Scenario
+T#29 (16x 8) tblW=['10465'] tblHeader=True cantSplit=True | Scenario
+T#30 (22x10) tblW=['10465'] tblHeader=True cantSplit=True | Scenario
+T#31 ( 8x 8) tblW=['10465'] tblHeader=True cantSplit=True | Method
+T#32 (10x 6) tblW=['10465'] tblHeader=True cantSplit=True | Deployment Condition / Perturbation
+T#33 ( 9x 9) tblW=['0', '10465'] tblHeader=True cantSplit=True | Scenario
+T#34 (27x 7) tblW=['10465'] tblHeader=False cantSplit=True | Block A: Frame-Level Ethernet MTU + No
+T#35 (18x 7) tblW=['10465'] tblHeader=False cantSplit=True | Part A: Device-Queue Sensitivity — Vir
+T#36 (20x 8) tblW=['10465'] tblHeader=False cantSplit=True | Part A: 2×2 Component Role-Separation 
+T#37 (22x 7) tblW=['0', '10465'] tblHeader=True cantSplit=True | Ablation Comparison (Proposed vs.)
+T#38 (10x 5) tblW=['10465'] tblHeader=True cantSplit=True | Verification Experiment (Table)
+T#39 (36x 4) tblW=['7857'] tblHeader=False cantSplit=True | 3GPP

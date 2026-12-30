@@ -1,0 +1,18 @@
+Task: ebb2e976-71fc-447d-830d-908c3db613e5/task-37
+Status: DONE
+Log: file:///home/winrain/.gemini/antigravity/brain/ebb2e976-71fc-447d-830d-908c3db613e5/.system_generated/tasks/task-37.log
+Log output:
+<truncated 2 lines>
+90 | sw_miss=  34 | sw_miss_and_cursor>open=   5
+default      | frozen_k10_cnc       | off= 3183 | sw_miss= 685 | sw_miss_and_cursor>open= 266
+default      | nom_greedy           | off= 3200 | sw_miss= 579 | sw_miss_and_cursor>open=  87
+heavy_vision | nom_cnc              | off= 5588 | sw_miss=   0 | sw_miss_and_cursor>open=   0
+heavy_vision | noise20_sync100_cnc  | off= 5571 | sw_miss=  32 | sw_miss_and_cursor>open=  15
+heavy_vision | frozen_k10_cnc       | off= 5565 | sw_miss= 891 | sw_miss_and_cursor>open= 557
+heavy_vision | nom_greedy           | off= 5600 | sw_miss=1063 | sw_miss_and_cursor>open= 629
+large_scale  | nom_cnc              | off= 5982 | sw_miss=   0 | sw_miss_and_cursor>open=   0
+large_scale  | noise20_sync100_cnc  | off= 5961 | sw_miss=  38 | sw_miss_and_cursor>open=  25
+large_scale  | frozen_k10_cnc       | off= 5948 | sw_miss=1012 | sw_miss_and_cursor>open= 688
+large_scale  | nom_greedy           | off= 6000 | sw_miss=1115 | sw_miss_and_cursor>open= 691
+
+Last progress: 3s ago

@@ -1,0 +1,16 @@
+The search for ""mohamed-el-amine-chabane.vercel.app" OR ("Chabane" "Ben Hadj Said" "Sarkiss" "TSN" LCN)" returned the following summary:
+This search query connects to the academic profile and research publications of **Mohamed El Amine Chabane**, a PhD researcher specializing in **Time-Sensitive Networking (TSN)**, deterministic communications, and artificial intelligence for networks at CEA List and Institut Polytechnique de Paris (Télécom SudParis)[1][2]. 
+
+* **`mohamed-el-amine-chabane.vercel.app`**: The personal academic and professional portfolio website of Mohamed El Amine Chabane[1][3].
+* **Co-authors (`Chabane`, `Ben Hadj Said`, `Sarkiss`)**: Refers to researchers **Mohamed El Amine Chabane**, **Siwar Ben Hadj Said** (CEA List), and **Mireille Sarkiss** (Télécom SudParis), who have co-authored joint scientific papers in the field of network optimization and reinforcement learning for TSN[4][5].
+* **Venues (`TSN`, `LCN`)**: Relates to their research publications centered around **Time-Sensitive Networking (TSN)** (such as IEEE 802.1Qbv Gate Control List scheduling using Q-learning and Deep Q-Networks) and conferences like the **IEEE Conference on Local Computer Networks (LCN)**[3][6].
+
+Sources:
+[1] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA6ucjrn_X4acuT7N0K9OlDwXJUszCTm1BT-e9AV3L4ILt2nMCVxIZylxNJmZ1i-C6MHhlsWJuz0hwMUgtxHdMncAsiMXht7ctA3TXXqUlCCBiymO5So5vQnkJMst5A3dFlA==)
+[2] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWDn4ENUO3yKCpJkqqf4ukWd0niN_w5EnqtXevGOEHlOx48wDiY4ZhGk0CB-iBuky02e5oYJlEnuSU8EVbItPYMS9GyK4fWXereMlZ_UPdV5sMdoo9aeXhlJko2YJHzjBEt0g2VQ==)
+[3] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsL-hILo59Kr2CBFv2E9FKSThAF7a04MWUA2o7WZt3bUkmhDU_ti2GKZOkWDVjg5aC8b21therx24XCdg9z58AJtwfru5sWmJKHkWW5gxErKCdMfFuesQzMMH1NZi_Oh0H)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu9xBLL6BBkc6z1XlxyEHzi16jm1raW-XEVi4zc05rJ6Ln0iYwAhxc1mUjsiPlIBH8-lu3CY96aDV6qesHpfNmVpnHEEEgAoYIudPwir9ouMKvB7dF-I_muaLVPw96)
+[5] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQhPDXJXXCN0hA5g7KbW-fvQ23MAjZ1osRTb6TZH44imN1f_R6j9GgEl-dY6DFO5faxETuORXo-RvswWa2NGeX2e2uLMBIKQTxnu0b6BujCOR5Xa0FM3VRoxh6HseC31M=)
+[6] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG74TjBGtjIkq3o6_z8GK1AErvlubpeP1unWtlsyyMwoTUiK0rixleK9QXT1uDThJN86esng9Jd0pJCPvDhdCrDWyKbLWixJaUgSgzCIkO0eQio28fAsIzitQ9d8JdDDdQJ0AzrpseKsQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

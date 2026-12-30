@@ -1,0 +1,10 @@
+Duration: 6m44s
+Command exited with code 0.
+
+Command output:
+drift_100us_causal         | GCL-D3QN (Proposed)  | R= -4.26 T2M=12.60% T1M=0.00%
+drift_100us_causal         | CNC-Only (No RL)     | R= -6.98 T2M=21.82% T1M=0.00%
+noise_10pct_causal         | GCL-D3QN (Proposed)  | R= -4.27 T2M=13.43% T1M=0.00%
+noise_10pct_causal         | CNC-Only (No RL)     | R= -7.28 T2M=23.46% T1M=0.00%
+noise_20pct_th80_causal    | GCL-D3QN (Proposed)  | R= -6.06 T2M=17.17% T1M=0.00%
+noise_20pct_th80_causal    | CNC-Only (No RL)     | R= -9.22 T2M=27.12% T1M=0.00%

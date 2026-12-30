@@ -1,0 +1,17 @@
+The search for ""LCN67947" "Chabane" OR "LCN67947" "Scalable End-to-End TSN" OR "LCN67947" "CSB"" returned the following summary:
+The search queries match the following research paper presented at the **IEEE 51st Conference on Local Computer Networks (LCN 2026)**[1][2]:
+
+* **Title:** *Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network*[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[1]
+* **IEEE Conference Record Number / DOI Identifier:** LCN67947 (DOI: `10.1109/LCN67947.2026`)[3][1]
+
+### Abstract / Context
+The paper focuses on **Time-Sensitive Networking (TSN)** and addresses the combinatorial complexity and scalability issues of configuring deterministic communications (such as Gate Control List scheduling for IEEE 802.1Qbv) across multi-switch, end-to-end network topologies[4]. It proposes a learning-based approach utilizing a **Multi-Head Deep Q-Network (DQN)** to optimize scheduling decisions efficiently[1].
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4n5cI1rki53WTae7EkyB0xCE0cZm_zaK14sFoeUKJfVfqtAP-ruRUk-h1nHmE_rN4n4P5yg2AcjdyRI4DsARxtzbGlu1_BrXyt_R_bF464daLVvxvKt7PmHUWCVN_rnE98atXLi8nkaxumRzi6CUbiDOtbwCk_HzwHlRS4ZuJsy6o1AGBqn8GXr-6rw0zrjFs4b1H0Bmox89cT5mjBNZw9MokFQ8hEw5)
+[2] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK3hl9oA3uHElvnIjY2RVq9gDIogdA2Fcq_b271Nfv21pWje7urwzUKyqP_deGuB0nPErRSTMmfJi17dWGd6vafamVIFewlegJw694YJfJVfW5zo6kdSVIThDnG4QNQA3QGmraWo9Hnl1V7pJw50_Y3N6Reg==)
+[3] [fraunhofer.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUhyZCfR2_ohHj7ou0F9sCVfeUrPtjOyACFmgCv46G2PqGpzog5k-DioiEYPBGKGcuaZMksRnYr7DYBLl3js8csfZgfc1eCYPdyXXphD1RfbC3iV2nfIDz9FcEPWB2iOG4wu43kfjGHr4TbAY3n1UbQVJ8y_nuLT-Zn3xR6hiuZytepI9vDkUKCQ==)
+[4] [vercel.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgJo2XKGVZA0Y69f8rz9oxEGPJUgRY-DbuRHtVwyBKryEuqvftqKo9_Q6MkFN25qdJnnf7dwH_HHkuH-cNQ3jx5zF606dyg3DT8NZvDvUl2Y4Arvqf8XgDqRi_8uIboBcs)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

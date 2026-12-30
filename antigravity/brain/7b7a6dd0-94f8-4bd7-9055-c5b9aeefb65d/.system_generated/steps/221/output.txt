@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+합계 8
+drwxrwxrwx  2 winrain winrain 4096 12월 30 17:33 .
+drwxrwxrwx 14 winrain winrain 4096 12월 30 17:33 ..

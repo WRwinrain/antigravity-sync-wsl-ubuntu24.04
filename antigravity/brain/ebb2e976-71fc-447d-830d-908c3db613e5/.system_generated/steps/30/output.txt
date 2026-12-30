@@ -1,0 +1,588 @@
+Command exited with code 0.
+
+Command output:
+commit 6a320e1f5a3c9b7874feaafef13b3a3fcbe7ceb6 (HEAD -> main, origin/main)
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Tue Dec 22 18:33:01 2026 +0900
+
+    업데이트
+
+ TSN_GCL_D3QN_Sensors_Draft_en_v5.docx              | Bin 4192851 -> 4436164 bytes
+ TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx              | Bin 4167153 -> 4412222 bytes
+ paper_figures/fig_results.py                       | 506 +++++++++-------
+ paper_figures/out_v5/fig2_default_multimetric.pdf  | Bin 110048 -> 112016 bytes
+ paper_figures/out_v5/fig2_default_multimetric.png  | Bin 680404 -> 708606 bytes
+ .../out_v5/fig3_cross_scenario_performance.pdf     | Bin 89456 -> 93891 bytes
+ .../out_v5/fig3_cross_scenario_performance.png     | Bin 619445 -> 676077 bytes
+ .../out_v5/fig5_ablation_and_sensitivity.pdf       | Bin 94690 -> 100448 bytes
+ .../out_v5/fig5_ablation_and_sensitivity.png       | Bin 613745 -> 785394 bytes
+ paper_figures/out_v5/fig6_s4_minlp_oracle.pdf      | Bin 80838 -> 80843 bytes
+ paper_figures/out_v5/fig6_s4_minlp_oracle.png      | Bin 498825 -> 499356 bytes
+ paper_figures/out_v5/fig7_s6_robustness.pdf        | Bin 54391 -> 55138 bytes
+ paper_figures/out_v5/fig7_s6_robustness.png        | Bin 443658 -> 454598 bytes
+ paper_scripts/build_manuscript_en_v5.py            | 650 +++++++++++++--------
+ paper_scripts/build_manuscript_kr_v5.py            | 272 ++++++---
+ paper_scripts/docx_math_fmt.py                     |   2 +-
+ paper_scripts/omml_eq.py                           |  14 +-
+ paper_scripts/references_registry.py               |  16 +
+ paper_scripts/v5_metrics_helper.py                 |  31 +
+ 19 files changed, 925 insertions(+), 566 deletions(-)
+
+commit 171595c8cfd0dca2e1652c74fde33fee593e297a
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Mon Dec 21 20:22:04 2026 +0900
+
+    업데이트
+
+ TSN_GCL_D3QN_AI_Vision_Offloading_Paper_Draft.docx |   Bin 3832335 -> 0 bytes
+ ...n.docx => TSN_GCL_D3QN_Sensors_Draft_en_v2.docx |   Bin
+ TSN_GCL_D3QN_Sensors_Draft_en_v3.docx              |   Bin 0 -> 3892001 bytes
+ TSN_GCL_D3QN_Sensors_Draft_en_v4.docx              |   Bin 0 -> 4284951 bytes
+ TSN_GCL_D3QN_Sensors_Draft_en_v5.docx              |   Bin 0 -> 4192851 bytes
+ ...2.docx => TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx |   Bin
+ TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx              |   Bin 0 -> 3873991 bytes
+ TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx              |   Bin 0 -> 4268025 bytes
+ TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx              |   Bin 0 -> 4167153 bytes
+ agents/baselines.py                                |    37 +-
+ agents/cnc_coordinator.py                          |   261 +-
+ agents/d3qn_agent.py                               |    45 +-
+ agents/networks.py                                 |    88 +-
+ agents/ppo_agent.py                                |    40 +-
+ config.py                                          |     8 +-
+ envs/tsn_edge_env.py                               |    38 +-
+ envs/tsn_switch.py                                 |     2 +-
+ experiments/run_v4_full_pipeline.py                |  1167 +
+ experiments/run_v5_full_pipeline.py                |  1382 +
+ paper_figures/fig_architecture.py                  |   522 +-
+ paper_figures/fig_results.py                       |  1290 +-
+ paper_figures/fig_style.py                         |   145 +-
+ paper_figures/generate_all_figures.py              |    19 +-
+ .../out/fig5_ablation_and_sensitivity.pdf          |   Bin 57018 -> 61865 bytes
+ .../out/fig5_ablation_and_sensitivity.png          |   Bin 496972 -> 520662 bytes
+ .../out_v4/fig1_system_architecture_gcl.pdf        |   Bin 0 -> 85542 bytes
+ .../out_v4/fig1_system_architecture_gcl.png        |   Bin 0 -> 856970 bytes
+ paper_figures/out_v4/fig2_default_multimetric.pdf  |   Bin 0 -> 110077 bytes
+ paper_figures/out_v4/fig2_default_multimetric.png  |   Bin 0 -> 698830 bytes
+ .../out_v4/fig3_cross_scenario_performance.pdf     |   Bin 0 -> 89742 bytes
+ .../out_v4/fig3_cross_scenario_performance.png     |   Bin 0 -> 648803 bytes
+ paper_figures/out_v4/fig4_training_convergence.pdf |   Bin 0 -> 118900 bytes
+ paper_figures/out_v4/fig4_training_convergence.png |   Bin 0 -> 699614 bytes
+ .../out_v4/fig5_ablation_and_sensitivity.pdf       |   Bin 0 -> 92732 bytes
+ .../out_v4/fig5_ablation_and_sensitivity.png       |   Bin 0 -> 607600 bytes
+ paper_figures/out_v4/fig6_s4_minlp_oracle.pdf      |   Bin 0 -> 78251 bytes
+ paper_figures/out_v4/fig6_s4_minlp_oracle.png      |   Bin 0 -> 481865 bytes
+ paper_figures/out_v4/fig7_s6_robustness.pdf        |   Bin 0 -> 53812 bytes
+ paper_figures/out_v4/fig7_s6_robustness.png        |   Bin 0 -> 449545 bytes
+ .../out_v5/fig1_system_architecture_gcl.pdf        |   Bin 0 -> 87428 bytes
+ .../out_v5/fig1_system_architecture_gcl.png        |   Bin 0 -> 861632 bytes
+ paper_figures/out_v5/fig2_default_multimetric.pdf  |   Bin 0 -> 110048 bytes
+ paper_figures/out_v5/fig2_default_multimetric.png  |   Bin 0 -> 680404 bytes
+ .../out_v5/fig3_cross_scenario_performance.pdf     |   Bin 0 -> 89456 bytes
+ .../out_v5/fig3_cross_scenario_performance.png     |   Bin 0 -> 619445 bytes
+ paper_figures/out_v5/fig4_training_convergence.pdf |   Bin 0 -> 117122 bytes
+ paper_figures/out_v5/fig4_training_convergence.png |   Bin 0 -> 627436 bytes
+ .../out_v5/fig5_ablation_and_sensitivity.pdf       |   Bin 0 -> 94690 bytes
+ .../out_v5/fig5_ablation_and_sensitivity.png       |   Bin 0 -> 613745 bytes
+ paper_figures/out_v5/fig6_s4_minlp_oracle.pdf      |   Bin 0 -> 80838 bytes
+ paper_figures/out_v5/fig6_s4_minlp_oracle.png      |   Bin 0 -> 498825 bytes
+ paper_figures/out_v5/fig7_s6_robustness.pdf        |   Bin 0 -> 54391 bytes
+ paper_figures/out_v5/fig7_s6_robustness.png        |   Bin 0 -> 443658 bytes
+ paper_scripts/build_manuscript_en_v3.py            |  1479 +
+ paper_scripts/build_manuscript_en_v4.py            |  1705 +
+ paper_scripts/build_manuscript_en_v5.py            |  1700 +
+ paper_scripts/build_manuscript_kr_v3.py            |  1206 +
+ paper_scripts/build_manuscript_kr_v4.py            |  1372 +
+ paper_scripts/build_manuscript_kr_v5.py            |  1352 +
+ paper_scripts/omml_eq.py                           |   426 +
+ paper_scripts/references_registry.py               |   139 +
+ paper_scripts/v4_metrics_helper.py                 |   211 +
+ paper_scripts/v5_metrics_helper.py                 |   281 +
+ .../checkpoints/congested_edge_gcl_d3qn_seed100.pt |   Bin 0 -> 554371 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed123.pt |   Bin 0 -> 554371 bytes
+ .../congested_edge_gcl_d3qn_seed2024.pt            |   Bin 0 -> 554393 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed42.pt  |   Bin 0 -> 554285 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed7.pt   |   Bin 0 -> 554263 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed100.pt  |   Bin 0 -> 835405 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed123.pt  |   Bin 0 -> 835405 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed2024.pt |   Bin 0 -> 835499 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed42.pt   |   Bin 0 -> 835375 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed7.pt    |   Bin 0 -> 835345 bytes
+ .../congested_edge_vanilla_d3qn_seed100.pt         |   Bin 0 -> 585371 bytes
+ .../congested_edge_vanilla_d3qn_seed123.pt         |   Bin 0 -> 585371 bytes
+ .../congested_edge_vanilla_d3qn_seed2024.pt        |   Bin 0 -> 585393 bytes
+ .../congested_edge_vanilla_d3qn_seed42.pt          |   Bin 0 -> 585349 bytes
+ .../congested_edge_vanilla_d3qn_seed7.pt           |   Bin 0 -> 585327 bytes
+ .../checkpoints/default_gcl_d3qn_seed100.pt        |   Bin 0 -> 554089 bytes
+ .../checkpoints/default_gcl_d3qn_seed123.pt        |   Bin 0 -> 554089 bytes
+ .../checkpoints/default_gcl_d3qn_seed2024.pt       |   Bin 0 -> 554111 bytes
+ .../checkpoints/default_gcl_d3qn_seed42.pt         |   Bin 0 -> 554067 bytes
+ .../checkpoints/default_gcl_d3qn_seed7.pt          |   Bin 0 -> 554045 bytes
+ .../checkpoints/default_gcl_ppo_seed100.pt         |   Bin 0 -> 835195 bytes
+ .../checkpoints/default_gcl_ppo_seed123.pt         |   Bin 0 -> 835195 bytes
+ .../checkpoints/default_gcl_ppo_seed2024.pt        |   Bin 0 -> 835225 bytes
+ .../checkpoints/default_gcl_ppo_seed42.pt          |   Bin 0 -> 835165 bytes
+ .../checkpoints/default_gcl_ppo_seed7.pt           |   Bin 0 -> 835071 bytes
+ .../checkpoints/default_vanilla_d3qn_seed100.pt    |   Bin 0 -> 585153 bytes
+ .../checkpoints/default_vanilla_d3qn_seed123.pt    |   Bin 0 -> 585153 bytes
+ .../checkpoints/default_vanilla_d3qn_seed2024.pt   |   Bin 0 -> 585239 bytes
+ .../checkpoints/default_vanilla_d3qn_seed42.pt     |   Bin 0 -> 585131 bytes
+ .../checkpoints/default_vanilla_d3qn_seed7.pt      |   Bin 0 -> 585109 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed100.pt   |   Bin 0 -> 554263 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed123.pt   |   Bin 0 -> 554263 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed2024.pt  |   Bin 0 -> 554285 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed42.pt    |   Bin 0 -> 554177 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed7.pt     |   Bin 0 -> 554155 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed100.pt    |   Bin 0 -> 835345 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed123.pt    |   Bin 0 -> 835345 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed2024.pt   |   Bin 0 -> 835375 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed42.pt     |   Bin 0 -> 835315 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed7.pt      |   Bin 0 -> 835285 bytes
+ .../heavy_vision_vanilla_d3qn_seed100.pt           |   Bin 0 -> 585327 bytes
+ .../heavy_vision_vanilla_d3qn_seed123.pt           |   Bin 0 -> 585327 bytes
+ .../heavy_vision_vanilla_d3qn_seed2024.pt          |   Bin 0 -> 585349 bytes
+ .../heavy_vision_vanilla_d3qn_seed42.pt            |   Bin 0 -> 585305 bytes
+ .../checkpoints/heavy_vision_vanilla_d3qn_seed7.pt |   Bin 0 -> 585283 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed100.pt    |   Bin 0 -> 554177 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed123.pt    |   Bin 0 -> 554177 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed2024.pt   |   Bin 0 -> 554263 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed42.pt     |   Bin 0 -> 554155 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed7.pt      |   Bin 0 -> 554133 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed100.pt     |   Bin 0 -> 835315 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed123.pt     |   Bin 0 -> 835315 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed2024.pt    |   Bin 0 -> 835345 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed42.pt      |   Bin 0 -> 835285 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed7.pt       |   Bin 0 -> 835255 bytes
+ .../large_scale_vanilla_d3qn_seed100.pt            |   Bin 0 -> 585305 bytes
+ .../large_scale_vanilla_d3qn_seed123.pt            |   Bin 0 -> 585305 bytes
+ .../large_scale_vanilla_d3qn_seed2024.pt           |   Bin 0 -> 585327 bytes
+ .../checkpoints/large_scale_vanilla_d3qn_seed42.pt |   Bin 0 -> 585283 bytes
+ .../checkpoints/large_scale_vanilla_d3qn_seed7.pt  |   Bin 0 -> 585261 bytes
+ .../checkpoints/milp_m10_gcl_d3qn.pt               |   Bin 0 -> 553871 bytes
+ .../checkpoints/milp_m10_gcl_ppo.pt                |   Bin 0 -> 834921 bytes
+ .../checkpoints/milp_m10_vanilla_d3qn.pt           |   Bin 0 -> 584935 bytes
+ .../strict_deadline_gcl_d3qn_seed100.pt            |   Bin 0 -> 554393 bytes
+ .../strict_deadline_gcl_d3qn_seed123.pt            |   Bin 0 -> 554393 bytes
+ .../strict_deadline_gcl_d3qn_seed2024.pt           |   Bin 0 -> 554415 bytes
+ .../checkpoints/strict_deadline_gcl_d3qn_seed42.pt |   Bin 0 -> 554371 bytes
+ .../checkpoints/strict_deadline_gcl_d3qn_seed7.pt  |   Bin 0 -> 554285 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed100.pt |   Bin 0 -> 835499 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed123.pt |   Bin 0 -> 835499 bytes
+ .../strict_deadline_gcl_ppo_seed2024.pt            |   Bin 0 -> 835529 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed42.pt  |   Bin 0 -> 835405 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed7.pt   |   Bin 0 -> 835375 bytes
+ .../strict_deadline_vanilla_d3qn_seed100.pt        |   Bin 0 -> 585393 bytes
+ .../strict_deadline_vanilla_d3qn_seed123.pt        |   Bin 0 -> 585393 bytes
+ .../strict_deadline_vanilla_d3qn_seed2024.pt       |   Bin 0 -> 585415 bytes
+ .../strict_deadline_vanilla_d3qn_seed42.pt         |   Bin 0 -> 585371 bytes
+ .../strict_deadline_vanilla_d3qn_seed7.pt          |   Bin 0 -> 585349 bytes
+ .../20261221_v4_10dim_full/merged_per_seed.csv     |   176 +
+ .../shards/abl_seed_100.json                       |   900 +
+ .../shards/abl_seed_123.json                       |   900 +
+ .../shards/abl_seed_2024.json                      |   900 +
+ .../20261221_v4_10dim_full/shards/abl_seed_42.json |   900 +
+ .../20261221_v4_10dim_full/shards/abl_seed_7.json  |   900 +
+ .../20261221_v4_10dim_full/shards/milp.json        |   106 +
+ .../shards/ppo_ext_congested_edge.json             |   167 +
+ .../shards/ppo_ext_default.json                    |   167 +
+ .../shards/scenario_congested_edge.json            |  5983 ++
+ .../shards/scenario_default.json                   |  6049 ++
+ .../shards/scenario_heavy_vision.json              |  5983 ++
+ .../shards/scenario_large_scale.json               |  5983 ++
+ .../shards/scenario_strict_deadline.json           |  5983 ++
+ .../20261221_v4_10dim_full/v4_master_report.json   | 32853 +++++++++++
+ .../checkpoints/congested_edge_gcl_d3qn_seed100.pt |   Bin 0 -> 554819 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed123.pt |   Bin 0 -> 554819 bytes
+ .../congested_edge_gcl_d3qn_seed2024.pt            |   Bin 0 -> 554841 bytes
+ .../congested_edge_gcl_d3qn_seed2025.pt            |   Bin 0 -> 554841 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed314.pt |   Bin 0 -> 554819 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed42.pt  |   Bin 0 -> 554797 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed512.pt |   Bin 0 -> 554819 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed7.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed77.pt  |   Bin 0 -> 554797 bytes
+ .../checkpoints/congested_edge_gcl_d3qn_seed999.pt |   Bin 0 -> 554819 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed100.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed123.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed2024.pt |   Bin 0 -> 839019 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed2025.pt |   Bin 0 -> 839019 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed314.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed42.pt   |   Bin 0 -> 838959 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed512.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed7.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed77.pt   |   Bin 0 -> 838959 bytes
+ .../checkpoints/congested_edge_gcl_ppo_seed999.pt  |   Bin 0 -> 838989 bytes
+ .../congested_edge_vanilla_d3qn_seed100.pt         |   Bin 0 -> 588443 bytes
+ .../congested_edge_vanilla_d3qn_seed123.pt         |   Bin 0 -> 588443 bytes
+ .../congested_edge_vanilla_d3qn_seed2024.pt        |   Bin 0 -> 588465 bytes
+ .../congested_edge_vanilla_d3qn_seed2025.pt        |   Bin 0 -> 588465 bytes
+ .../congested_edge_vanilla_d3qn_seed314.pt         |   Bin 0 -> 588443 bytes
+ .../congested_edge_vanilla_d3qn_seed42.pt          |   Bin 0 -> 588421 bytes
+ .../congested_edge_vanilla_d3qn_seed512.pt         |   Bin 0 -> 588443 bytes
+ .../congested_edge_vanilla_d3qn_seed7.pt           |   Bin 0 -> 588399 bytes
+ .../congested_edge_vanilla_d3qn_seed77.pt          |   Bin 0 -> 588421 bytes
+ .../congested_edge_vanilla_d3qn_seed999.pt         |   Bin 0 -> 588443 bytes
+ .../checkpoints/default_gcl_d3qn_seed100.pt        |   Bin 0 -> 554601 bytes
+ .../checkpoints/default_gcl_d3qn_seed123.pt        |   Bin 0 -> 554601 bytes
+ .../checkpoints/default_gcl_d3qn_seed2024.pt       |   Bin 0 -> 554623 bytes
+ .../checkpoints/default_gcl_d3qn_seed2025.pt       |   Bin 0 -> 554623 bytes
+ .../checkpoints/default_gcl_d3qn_seed314.pt        |   Bin 0 -> 554601 bytes
+ .../checkpoints/default_gcl_d3qn_seed42.pt         |   Bin 0 -> 554579 bytes
+ .../checkpoints/default_gcl_d3qn_seed512.pt        |   Bin 0 -> 554601 bytes
+ .../checkpoints/default_gcl_d3qn_seed7.pt          |   Bin 0 -> 554557 bytes
+ .../checkpoints/default_gcl_d3qn_seed77.pt         |   Bin 0 -> 554579 bytes
+ .../checkpoints/default_gcl_d3qn_seed999.pt        |   Bin 0 -> 554601 bytes
+ .../checkpoints/default_gcl_ppo_seed100.pt         |   Bin 0 -> 838779 bytes
+ .../checkpoints/default_gcl_ppo_seed123.pt         |   Bin 0 -> 838779 bytes
+ .../checkpoints/default_gcl_ppo_seed2024.pt        |   Bin 0 -> 838809 bytes
+ .../checkpoints/default_gcl_ppo_seed2025.pt        |   Bin 0 -> 838809 bytes
+ .../checkpoints/default_gcl_ppo_seed314.pt         |   Bin 0 -> 838779 bytes
+ .../checkpoints/default_gcl_ppo_seed42.pt          |   Bin 0 -> 838749 bytes
+ .../checkpoints/default_gcl_ppo_seed512.pt         |   Bin 0 -> 838779 bytes
+ .../checkpoints/default_gcl_ppo_seed7.pt           |   Bin 0 -> 838655 bytes
+ .../checkpoints/default_gcl_ppo_seed77.pt          |   Bin 0 -> 838749 bytes
+ .../checkpoints/default_gcl_ppo_seed999.pt         |   Bin 0 -> 838779 bytes
+ .../checkpoints/default_vanilla_d3qn_seed100.pt    |   Bin 0 -> 588225 bytes
+ .../checkpoints/default_vanilla_d3qn_seed123.pt    |   Bin 0 -> 588225 bytes
+ .../checkpoints/default_vanilla_d3qn_seed2024.pt   |   Bin 0 -> 588311 bytes
+ .../checkpoints/default_vanilla_d3qn_seed2025.pt   |   Bin 0 -> 588311 bytes
+ .../checkpoints/default_vanilla_d3qn_seed314.pt    |   Bin 0 -> 588225 bytes
+ .../checkpoints/default_vanilla_d3qn_seed42.pt     |   Bin 0 -> 588203 bytes
+ .../checkpoints/default_vanilla_d3qn_seed512.pt    |   Bin 0 -> 588225 bytes
+ .../checkpoints/default_vanilla_d3qn_seed7.pt      |   Bin 0 -> 588181 bytes
+ .../checkpoints/default_vanilla_d3qn_seed77.pt     |   Bin 0 -> 588203 bytes
+ .../checkpoints/default_vanilla_d3qn_seed999.pt    |   Bin 0 -> 588225 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed100.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed123.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed2024.pt  |   Bin 0 -> 554797 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed2025.pt  |   Bin 0 -> 554797 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed314.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed42.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed512.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed7.pt     |   Bin 0 -> 554667 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed77.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/heavy_vision_gcl_d3qn_seed999.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed100.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed123.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed2024.pt   |   Bin 0 -> 838959 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed2025.pt   |   Bin 0 -> 838959 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed314.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed42.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed512.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed7.pt      |   Bin 0 -> 838869 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed77.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/heavy_vision_gcl_ppo_seed999.pt    |   Bin 0 -> 838929 bytes
+ .../heavy_vision_vanilla_d3qn_seed100.pt           |   Bin 0 -> 588399 bytes
+ .../heavy_vision_vanilla_d3qn_seed123.pt           |   Bin 0 -> 588399 bytes
+ .../heavy_vision_vanilla_d3qn_seed2024.pt          |   Bin 0 -> 588421 bytes
+ .../heavy_vision_vanilla_d3qn_seed2025.pt          |   Bin 0 -> 588421 bytes
+ .../heavy_vision_vanilla_d3qn_seed314.pt           |   Bin 0 -> 588399 bytes
+ .../heavy_vision_vanilla_d3qn_seed42.pt            |   Bin 0 -> 588377 bytes
+ .../heavy_vision_vanilla_d3qn_seed512.pt           |   Bin 0 -> 588399 bytes
+ .../checkpoints/heavy_vision_vanilla_d3qn_seed7.pt |   Bin 0 -> 588355 bytes
+ .../heavy_vision_vanilla_d3qn_seed77.pt            |   Bin 0 -> 588377 bytes
+ .../heavy_vision_vanilla_d3qn_seed999.pt           |   Bin 0 -> 588399 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed100.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed123.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed2024.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed2025.pt   |   Bin 0 -> 554775 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed314.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed42.pt     |   Bin 0 -> 554667 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed512.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed7.pt      |   Bin 0 -> 554645 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed77.pt     |   Bin 0 -> 554667 bytes
+ .../checkpoints/large_scale_gcl_d3qn_seed999.pt    |   Bin 0 -> 554689 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed100.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed123.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed2024.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed2025.pt    |   Bin 0 -> 838929 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed314.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed42.pt      |   Bin 0 -> 838869 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed512.pt     |   Bin 0 -> 838899 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed7.pt       |   Bin 0 -> 838839 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed77.pt      |   Bin 0 -> 838869 bytes
+ .../checkpoints/large_scale_gcl_ppo_seed999.pt     |   Bin 0 -> 838899 bytes
+ .../large_scale_vanilla_d3qn_seed100.pt            |   Bin 0 -> 588377 bytes
+ .../large_scale_vanilla_d3qn_seed123.pt            |   Bin 0 -> 588377 bytes
+ .../large_scale_vanilla_d3qn_seed2024.pt           |   Bin 0 -> 588399 bytes
+ .../large_scale_vanilla_d3qn_seed2025.pt           |   Bin 0 -> 588399 bytes
+ .../large_scale_vanilla_d3qn_seed314.pt            |   Bin 0 -> 588377 bytes
+ .../checkpoints/large_scale_vanilla_d3qn_seed42.pt |   Bin 0 -> 588355 bytes
+ .../large_scale_vanilla_d3qn_seed512.pt            |   Bin 0 -> 588377 bytes
+ .../checkpoints/large_scale_vanilla_d3qn_seed7.pt  |   Bin 0 -> 588333 bytes
+ .../checkpoints/large_scale_vanilla_d3qn_seed77.pt |   Bin 0 -> 588355 bytes
+ .../large_scale_vanilla_d3qn_seed999.pt            |   Bin 0 -> 588377 bytes
+ .../checkpoints/milp_m10_gcl_d3qn.pt               |   Bin 0 -> 554383 bytes
+ .../checkpoints/milp_m10_gcl_ppo.pt                |   Bin 0 -> 838505 bytes
+ .../checkpoints/milp_m10_vanilla_d3qn.pt           |   Bin 0 -> 588007 bytes
+ .../strict_deadline_gcl_d3qn_seed100.pt            |   Bin 0 -> 554841 bytes
+ .../strict_deadline_gcl_d3qn_seed123.pt            |   Bin 0 -> 554841 bytes
+ .../strict_deadline_gcl_d3qn_seed2024.pt           |   Bin 0 -> 554863 bytes
+ .../strict_deadline_gcl_d3qn_seed2025.pt           |   Bin 0 -> 554863 bytes
+ .../strict_deadline_gcl_d3qn_seed314.pt            |   Bin 0 -> 554841 bytes
+ .../checkpoints/strict_deadline_gcl_d3qn_seed42.pt |   Bin 0 -> 554819 bytes
+ .../strict_deadline_gcl_d3qn_seed512.pt            |   Bin 0 -> 554841 bytes
+ .../checkpoints/strict_deadline_gcl_d3qn_seed7.pt  |   Bin 0 -> 554797 bytes
+ .../checkpoints/strict_deadline_gcl_d3qn_seed77.pt |   Bin 0 -> 554819 bytes
+ .../strict_deadline_gcl_d3qn_seed999.pt            |   Bin 0 -> 554841 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed100.pt |   Bin 0 -> 839019 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed123.pt |   Bin 0 -> 839019 bytes
+ .../strict_deadline_gcl_ppo_seed2024.pt            |   Bin 0 -> 839049 bytes
+ .../strict_deadline_gcl_ppo_seed2025.pt            |   Bin 0 -> 839049 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed314.pt |   Bin 0 -> 839019 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed42.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed512.pt |   Bin 0 -> 839019 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed7.pt   |   Bin 0 -> 838959 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed77.pt  |   Bin 0 -> 838989 bytes
+ .../checkpoints/strict_deadline_gcl_ppo_seed999.pt |   Bin 0 -> 839019 bytes
+ .../strict_deadline_vanilla_d3qn_seed100.pt        |   Bin 0 -> 588465 bytes
+ .../strict_deadline_vanilla_d3qn_seed123.pt        |   Bin 0 -> 588465 bytes
+ .../strict_deadline_vanilla_d3qn_seed2024.pt       |   Bin 0 -> 588487 bytes
+ .../strict_deadline_vanilla_d3qn_seed2025.pt       |   Bin 0 -> 588487 bytes
+ .../strict_deadline_vanilla_d3qn_seed314.pt        |   Bin 0 -> 588465 bytes
+ .../strict_deadline_vanilla_d3qn_seed42.pt         |   Bin 0 -> 588443 bytes
+ .../strict_deadline_vanilla_d3qn_seed512.pt        |   Bin 0 -> 588465 bytes
+ .../strict_deadline_vanilla_d3qn_seed7.pt          |   Bin 0 -> 588421 bytes
+ .../strict_deadline_vanilla_d3qn_seed77.pt         |   Bin 0 -> 588443 bytes
+ .../strict_deadline_vanilla_d3qn_seed999.pt        |   Bin 0 -> 588465 bytes
+ .../logs/abl_seed_100.log                          |    14 +
+ .../logs/abl_seed_123.log                          |    14 +
+ .../logs/abl_seed_2024.log                         |    14 +
+ .../logs/abl_seed_2025.log                         |    14 +
+ .../logs/abl_seed_314.log                          |    14 +
+ .../logs/abl_seed_42.log                           |    14 +
+ .../logs/abl_seed_512.log                          |    14 +
+ .../logs/abl_seed_7.log                            |    14 +
+ .../logs/abl_seed_77.log                           |    14 +
+ .../logs/abl_seed_999.log                          |    14 +
+ .../logs/finalize.log                              |    11 +
+ .../20261221_v5_13dim_5act_10seed/logs/milp.log    |     2 +
+ .../logs/ppo_ext_congested_edge.log                |     7 +
+ .../logs/ppo_ext_default.log                       |     7 +
+ .../logs/scen_congested_edge_h0.log                |     7 +
+ .../logs/scen_congested_edge_h1.log                |     7 +
+ .../logs/scen_default_h0.log                       |     7 +
+ .../logs/scen_default_h1.log                       |     7 +
+ .../logs/scen_heavy_vision_h0.log                  |     7 +
+ .../logs/scen_heavy_vision_h1.log                  |     7 +
+ .../logs/scen_large_scale_h0.log                   |     7 +
+ .../logs/scen_large_scale_h1.log                   |     7 +
+ .../logs/scen_strict_deadline_h0.log               |     7 +
+ .../logs/scen_strict_deadline_h1.log               |     7 +
+ .../logs/wc_mec_congested_edge.log                 |     7 +
+ .../logs/wc_mec_default.log                        |     7 +
+ .../merged_per_seed.csv                            |   401 +
+ .../shards/abl_seed_100.json                       |  1016 +
+ .../shards/abl_seed_123.json                       |  1016 +
+ .../shards/abl_seed_2024.json                      |  1016 +
+ .../shards/abl_seed_2025.json                      |  1016 +
+ .../shards/abl_seed_314.json                       |  1016 +
+ .../shards/abl_seed_42.json                        |  1016 +
+ .../shards/abl_seed_512.json                       |  1016 +
+ .../shards/abl_seed_7.json                         |  1016 +
+ .../shards/abl_seed_77.json                        |  1016 +
+ .../shards/abl_seed_999.json                       |  1016 +
+ .../20261221_v5_13dim_5act_10seed/shards/milp.json |   122 +
+ .../shards/ppo_ext_congested_edge.json             |   436 +
+ .../shards/ppo_ext_default.json                    |   436 +
+ .../shards/scenario_congested_edge_h0.json         | 16060 ++++++
+ .../shards/scenario_congested_edge_h1.json         | 16060 ++++++
+ .../shards/scenario_default_h0.json                | 16126 ++++++
+ .../shards/scenario_default_h1.json                | 16126 ++++++
+ .../shards/scenario_heavy_vision_h0.json           | 16060 ++++++
+ .../shards/scenario_heavy_vision_h1.json           | 16060 ++++++
+ .../shards/scenario_large_scale_h0.json            | 16060 ++++++
+ .../shards/scenario_large_scale_h1.json            | 16060 ++++++
+ .../shards/scenario_strict_deadline_h0.json        | 16060 ++++++
+ .../shards/scenario_strict_deadline_h1.json        | 16060 ++++++
+ .../shards/wc_mec_congested_edge.json              |   656 +
+ .../shards/wc_mec_default.json                     |   656 +
+ .../v5_master_report.json                          | 56591 +++++++++++++++++++
+ utils/runner.py                                    |     6 +-
+ 363 files changed, 312480 insertions(+), 832 deletions(-)
+
+commit 19f5d91fe7fc889efc2451b7b745a48123742363
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Thu Dec 17 17:29:46 2026 +0900
+
+    업데이트
+
+ .licenses/literature_search_arxiv_LICENSE.txt    |   3 +
+ .licenses/literature_search_openalex_LICENSE.txt |   3 +
+ TSN_GCL_D3QN_Sensors_Draft_v2.docx               | Bin 3864119 -> 3867437 bytes
+ TSN_GCL_D3QN_Sensors_EN_Submission.docx          | Bin 3875228 -> 3878767 bytes
+ paper_scripts/build_manuscript_docx.py           |  76 +++++---
+ paper_scripts/build_manuscript_en_sensors.py     | 211 ++++++++++++++-------
+ paper_scripts/references_registry.py             | 225 +++++++++++++++--------
+ 7 files changed, 345 insertions(+), 173 deletions(-)
+
+commit eff856f92b36d9b99821b43db5878ff1f3101daf
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Tue Dec 15 16:45:26 2026 +0900
+
+    업데이트 시뮬레이션 및 논문
+
+ TSN_GCL_D3QN_Sensors_Draft_v2.docx                 |  Bin 3548322 -> 3864119 bytes
+ TSN_GCL_D3QN_Sensors_EN_Submission.docx            |  Bin 0 -> 3875228 bytes
+ agents/d3qn_agent.py                               |   36 +-
+ agents/networks.py                                 |   11 +-
+ agents/ppo_agent.py                                |   45 +-
+ experiments/run_p1_supplementary.py                |  663 +++
+ paper_figures/fig_architecture.py                  |  424 +-
+ paper_figures/fig_results.py                       |  549 ++-
+ paper_figures/generate_all_figures.py              |    8 +
+ paper_figures/out/fig1_system_architecture_gcl.pdf |  Bin 83995 -> 88595 bytes
+ paper_figures/out/fig1_system_architecture_gcl.png |  Bin 761967 -> 839108 bytes
+ paper_figures/out/fig2_default_multimetric.pdf     |  Bin 51551 -> 58366 bytes
+ paper_figures/out/fig2_default_multimetric.png     |  Bin 577889 -> 618834 bytes
+ .../out/fig3_cross_scenario_performance.pdf        |  Bin 52449 -> 61470 bytes
+ .../out/fig3_cross_scenario_performance.png        |  Bin 488177 -> 499221 bytes
+ paper_figures/out/fig4_training_convergence.pdf    |  Bin 109834 -> 117638 bytes
+ paper_figures/out/fig4_training_convergence.png    |  Bin 736657 -> 786057 bytes
+ .../out/fig5_ablation_and_sensitivity.pdf          |  Bin 47842 -> 57018 bytes
+ .../out/fig5_ablation_and_sensitivity.png          |  Bin 438688 -> 496972 bytes
+ paper_figures/out/fig6_s4_minlp_oracle.pdf         |  Bin 49307 -> 52691 bytes
+ paper_figures/out/fig6_s4_minlp_oracle.png         |  Bin 386091 -> 417293 bytes
+ paper_figures/out/fig7_s6_robustness.pdf           |  Bin 43992 -> 53372 bytes
+ paper_figures/out/fig7_s6_robustness.png           |  Bin 350040 -> 399411 bytes
+ paper_scripts/build_manuscript_docx.py             | 1053 +++--
+ paper_scripts/build_manuscript_en_sensors.py       | 1509 +++++++
+ paper_scripts/docx_math_fmt.py                     |  301 ++
+ paper_scripts/references_registry.py               |  274 ++
+ .../p1_shards/congested_abl_seed_100.json          |   59 +
+ .../p1_shards/congested_abl_seed_123.json          |   59 +
+ .../p1_shards/congested_abl_seed_2024.json         |   59 +
+ .../p1_shards/congested_abl_seed_42.json           |   59 +
+ .../p1_shards/congested_abl_seed_7.json            |   59 +
+ .../p1_shards/gcl_d3qn_full_seed100.pt             |  Bin 0 -> 563175 bytes
+ .../p1_shards/gcl_d3qn_full_seed123.pt             |  Bin 0 -> 563175 bytes
+ .../p1_shards/gcl_d3qn_full_seed2024.pt            |  Bin 0 -> 563261 bytes
+ .../p1_shards/gcl_d3qn_full_seed42.pt              |  Bin 0 -> 563153 bytes
+ .../p1_shards/gcl_d3qn_full_seed7.pt               |  Bin 0 -> 563131 bytes
+ .../p1_shards/gcl_ppo_aligned_seed100.pt           |  Bin 0 -> 853627 bytes
+ .../p1_shards/gcl_ppo_aligned_seed123.pt           |  Bin 0 -> 853627 bytes
+ .../p1_shards/gcl_ppo_aligned_seed2024.pt          |  Bin 0 -> 853657 bytes
+ .../p1_shards/gcl_ppo_aligned_seed42.pt            |  Bin 0 -> 853597 bytes
+ .../p1_shards/gcl_ppo_aligned_seed7.pt             |  Bin 0 -> 853503 bytes
+ .../p1_shards/ppo_ext_congested_edge.json          |  118 +
+ .../p1_shards/ppo_ext_default.json                 |  118 +
+ .../p1_shards/seed_100.json                        |  745 ++++
+ .../p1_shards/seed_123.json                        |  745 ++++
+ .../p1_shards/seed_2024.json                       |  745 ++++
+ .../p1_shards/seed_42.json                         |  745 ++++
+ .../p1_shards/seed_7.json                          |  745 ++++
+ .../p1_supplementary_report.json                   | 4574 ++++++++++++++++++++
+ 50 files changed, 12953 insertions(+), 750 deletions(-)
+
+commit e1277d657d0f1dec1c383ecd415bbcaeba4cb010
+Author: WRwinrain <42168325+WRwinrain@users.noreply.github.com>
+Date:   Mon Dec 14 17:42:07 2026 +0900
+
+    update simulation
+
+ TSN_GCL_D3QN_Sensors_Draft_v2.docx                 |   Bin 1193769 -> 3548322 bytes
+ agents/__init__.py                                 |    17 +-
+ agents/baselines.py                                |   164 +-
+ agents/cnc_coordinator.py                          |   456 +
+ agents/d3qn_agent.py                               |   287 +-
+ agents/networks.py                                 |    94 +-
+ agents/ppo_agent.py                                |   240 +
+ agents/replay_buffer.py                            |    26 +-
+ config.py                                          |   144 +-
+ envs/traffic.py                                    |    54 +-
+ envs/tsn_edge_env.py                               |   285 +-
+ envs/tsn_switch.py                                 |    74 +-
+ experiments/__init__.py                            |     3 +
+ experiments/milp_oracle.py                         |   259 +
+ experiments/robustness_eval.py                     |    81 +
+ paper_figures/README.md                            |    29 +
+ paper_figures/__init__.py                          |     1 +
+ paper_figures/fig_architecture.py                  |   454 +
+ paper_figures/fig_results.py                       |   730 +
+ paper_figures/fig_style.py                         |   124 +
+ paper_figures/generate_all_figures.py              |    64 +
+ paper_figures/out/fig1_system_architecture_gcl.pdf |   Bin 0 -> 83995 bytes
+ paper_figures/out/fig1_system_architecture_gcl.png |   Bin 0 -> 761967 bytes
+ paper_figures/out/fig2_default_multimetric.pdf     |   Bin 0 -> 51551 bytes
+ paper_figures/out/fig2_default_multimetric.png     |   Bin 0 -> 577889 bytes
+ .../out/fig3_cross_scenario_performance.pdf        |   Bin 0 -> 52449 bytes
+ .../out/fig3_cross_scenario_performance.png        |   Bin 0 -> 488177 bytes
+ paper_figures/out/fig4_training_convergence.pdf    |   Bin 0 -> 109834 bytes
+ paper_figures/out/fig4_training_convergence.png    |   Bin 0 -> 736657 bytes
+ .../out/fig5_ablation_and_sensitivity.pdf          |   Bin 0 -> 47842 bytes
+ .../out/fig5_ablation_and_sensitivity.png          |   Bin 0 -> 438688 bytes
+ paper_figures/out/fig6_s4_minlp_oracle.pdf         |   Bin 0 -> 49307 bytes
+ paper_figures/out/fig6_s4_minlp_oracle.png         |   Bin 0 -> 386091 bytes
+ paper_figures/out/fig7_s6_robustness.pdf           |   Bin 0 -> 43992 bytes
+ paper_figures/out/fig7_s6_robustness.png           |   Bin 0 -> 350040 bytes
+ paper_scripts/build_manuscript_docx.py             |  1134 +
+ .../per_seed_congested_edge.csv                    |     8 +
+ .../per_seed_default.csv                           |     8 +
+ .../per_seed_heavy_vision.csv                      |     8 +
+ .../per_seed_large_scale.csv                       |     8 +
+ .../per_seed_strict_deadline.csv                   |     8 +
+ .../report_congested_edge.json                     |  1807 ++
+ .../report_default.json                            |  2837 +++
+ .../report_heavy_vision.json                       |  1807 ++
+ .../report_large_scale.json                        |  1807 ++
+ .../report_strict_deadline.json                    |  1807 ++
+ .../20261214_fast_check/per_seed_default.csv       |     8 +
+ .../20261214_fast_check/per_seed_large_scale.csv   |     8 +
+ .../per_seed_strict_deadline.csv                   |     8 +
+ .../20261214_fast_check/report_default.json        |  2837 +++
+ .../20261214_fast_check/report_large_scale.json    |  1807 ++
+ .../report_strict_deadline.json                    |  1807 ++
+ .../merged_full_report.json                        | 25157 +++++++++++++++++++
+ .../merged_per_seed.csv                            |   176 +
+ .../per_seed_congested_edge.csv                    |    36 +
+ .../per_seed_default.csv                           |    36 +
+ .../per_seed_heavy_vision.csv                      |    36 +
+ .../per_seed_large_scale.csv                       |    36 +
+ .../per_seed_strict_deadline.csv                   |    36 +
+ .../report_congested_edge.json                     |  4835 ++++
+ .../report_default.json                            |  5865 +++++
+ .../report_heavy_vision.json                       |  4835 ++++
+ .../report_large_scale.json                        |  4835 ++++
+ .../20261214_final_5seed_factored/report_milp.json |   106 +
+ .../report_strict_deadline.json                    |  4835 ++++
+ .../merged_full_report.json                        | 25145 ++++++++++++++++++
+ .../per_seed_congested_edge.csv                    |    36 +
+ .../20261214_s1_s6_multiseed/per_seed_default.csv  |    36 +
+ .../per_seed_heavy_vision.csv                      |    36 +
+ .../per_seed_large_scale.csv                       |    36 +
+ .../per_seed_strict_deadline.csv                   |    36 +
+ .../report_congested_edge.json                     |  4835 ++++
+ .../20261214_s1_s6_multiseed/report_default.json   |  5865 +++++
+ .../report_heavy_vision.json                       |  4835 ++++
+ .../report_large_scale.json                        |  4835 ++++
+ .../20261214_s1_s6_multiseed/report_milp.json      |   106 +
+ .../report_strict_deadline.json                    |  4835 ++++
+ run_full_evaluation.py                             |   478 +
+ utils/runner.py                                    |   379 +-
+ utils/stats.py                                     |   200 +
+ 80 files changed, 123181 insertions(+), 636 deletions(-)
+합계 75588
+drwxr-xr-x  2 winrain winrain    4096 12월 30 16:30 .
+drwxr-xr-x 19 winrain winrain    4096 12월 30 16:30 ..
+-rw-rw-rw-  1 winrain winrain 4426830 12월 30 15:13 TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3892001 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw-  1 winrain winrain 4284951 12월 21 13:13 TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+-rw-rw-rw-  1 winrain winrain 4436164 12월 22 18:30 TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+-rw-rw-rw-  1 winrain winrain 4470993 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+-rw-rw-rw-  1 winrain winrain 4407321 12월 28 16:01 TSN_GCL_D3QN_Sensors_Draft_en_v7.docx
+-rw-rw-rw-  1 winrain winrain 4420503 12월 30 11:24 TSN_GCL_D3QN_Sensors_Draft_en_v8.docx
+-rw-rw-rw-  1 winrain winrain 4423092 12월 30 13:51 TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+-rw-rw-rw-  1 winrain winrain 4404422 12월 30 15:13 TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw-  1 winrain winrain 3873991 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw-  1 winrain winrain 4268025 12월 21 13:17 TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+-rw-rw-rw-  1 winrain winrain 4412222 12월 22 18:31 TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+-rw-rw-rw-  1 winrain winrain 4444215 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx
+-rw-rw-rw-  1 winrain winrain 4381777 12월 28 16:01 TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx
+-rw-rw-rw-  1 winrain winrain 4397580 12월 30 11:24 TSN_GCL_D3QN_Sensors_Draft_kr_v8.docx
+-rw-rw-rw-  1 winrain winrain 4400586 12월 30 13:51 TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+-rw-r--r--  1 winrain winrain   24172 12월 30 15:33 v10_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   52072 12월 28 11:05 v5_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   52859 12월 28 14:32 v6_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   32048 12월 28 19:06 v7_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   57521 12월 30 13:37 v8_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   33941 12월 30 14:33 v9_MDPI_Sensors_Review.md

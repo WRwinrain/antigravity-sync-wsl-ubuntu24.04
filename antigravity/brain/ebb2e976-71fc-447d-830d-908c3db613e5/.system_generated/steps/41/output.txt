@@ -1,0 +1,16 @@
+Task: ebb2e976-71fc-447d-830d-908c3db613e5/task-28
+Status: DONE
+Log: file:///home/winrain/.gemini/antigravity/brain/ebb2e976-71fc-447d-830d-908c3db613e5/.system_generated/tasks/task-28.log
+Log output:
+<truncated 2 lines>
+ 26.01
+heavy_vision    n=0.00 s=0.00 | off=16764 | cnc_miss=  0 | sw_miss=  0 | max_best_feas_cost= 14.52 vs min_miss_cost= 26.00
+heavy_vision    n=0.20 s=0.10 | off=16713 | cnc_miss=  0 | sw_miss= 93 | max_best_feas_cost= 14.51 vs min_miss_cost= 26.00
+strict_deadline n=0.00 s=0.00 | off= 7200 | cnc_miss=  0 | sw_miss=  0 | max_best_feas_cost=  7.24 vs min_miss_cost= 26.01
+strict_deadline n=0.20 s=0.10 | off= 7199 | cnc_miss=  0 | sw_miss= 88 | max_best_feas_cost=  9.09 vs min_miss_cost= 26.01
+congested_edge  n=0.00 s=0.00 | off= 9576 | cnc_miss=  0 | sw_miss=  0 | max_best_feas_cost= 10.07 vs min_miss_cost= 26.01
+congested_edge  n=0.20 s=0.10 | off= 9532 | cnc_miss=  0 | sw_miss= 60 | max_best_feas_cost= 10.33 vs min_miss_cost= 26.01
+large_scale     n=0.00 s=0.00 | off=17962 | cnc_miss=  0 | sw_miss=  0 | max_best_feas_cost= 16.10 vs min_miss_cost= 26.00
+large_scale     n=0.20 s=0.10 | off=17903 | cnc_miss=  0 | sw_miss=107 | max_best_feas_cost= 15.60 vs min_miss_cost= 26.00
+
+Last progress: 7s ago

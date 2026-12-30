@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+paper_scripts:
+합계 1236
+drwxr-xr-x  3 winrain winrain   4096 12월 30 14:49 .
+drwxr-xr-x 19 winrain winrain   4096 12월 30 15:17 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 22 18:30 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 12월 21 11:22 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain 111074 12월 21 13:12 build_manuscript_en_v4.py
+-rw-r--r--  1 winrain winrain 120516 12월 22 18:27 build_manuscript_en_v5.py
+-rw-r--r--  1 winrain winrain  94305 12월 21 11:21 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain 111070 12월 21 13:16 build_manuscript_kr_v4.py
+-rw-r--r--  1 winrain winrain 104787 12월 22 18:30 build_manuscript_kr_v5.py
+-rw-r--r--  1 winrain winrain  69321 12월 30 15:13 build_v10_from_v9.py
+-rw-r--r--  1 winrain winrain 119975 12월 30 11:24 build_v8_from_v7.py
+-rw-r--r--  1 winrain winrain  71368 12월 30 13:51 build_v9_from_v8.py
+-rw-r--r--  1 winrain winrain  10942 12월 22 18:16 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  16358 12월 22 18:14 omml_eq.py
+-rw-r--r--  1 winrain winrain  24729 12월 22 18:14 references_registry.py
+-rw-r--r--  1 winrain winrain  10210 12월 21 13:07 v4_metrics_helper.py
+-rw-r--r--  1 winrain winrain  15898 12월 22 18:23 v5_metrics_helper.py
+
+paper_templates:
+합계 168
+drwxr-xr-x  2 winrain winrain  4096 12월 28 11:07 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 15:17 ..
+-rw-r--r--  1 winrain winrain 81272 12월  8 16:28 sensors-template.docx
+-rw-r--r--  1 winrain winrain 81691 12월  8 16:23 sensors-template.dot

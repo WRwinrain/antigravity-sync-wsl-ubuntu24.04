@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 10
+    print(f'  {t!r:20s} -> found_in_single_run={len(found)} {found[0][:60]!r if found else ""}')
+                                                                             ^^
+SyntaxError: f-string: expecting ':' or '}'

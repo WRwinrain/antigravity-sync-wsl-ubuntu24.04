@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+=== scripts_report/benchmark_report/T2/desktop pc/csv/2_sensor_error_and_improvement.csv
+센서 / 보정 소스,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",Overall 개선폭 (%p),Overall 개선율 (%),VSR 개선율 (%),SR 개선율 (%)
+순수 알고리즘 (Raw),156.06,397.65,53.19,0.0,0.0,0.0,0.0
+SW 보정 (sw_anchor),19.16,22.66,17.68,136.9,87.72,94.3,66.77
+HW (vl53l1x_1d),14.13,12.07,15.01,141.93,90.95,96.96,71.78
+HW (vl53l5cx_8x8),15.83,16.52,15.54,140.22,89.85,95.84,70.78
+
+=== scripts_report/benchmark_report/T2/desktop pc/csv/3_distance_min_error_curve_comparison.csv
+distance_m,거리 구간,순수 알고리즘 최소 MAPE (%),SW 보정 최소 MAPE (%),HW 보정 최소 MAPE (%),전체(보정 포함) 최소 MAPE (%)
+0.3m,VSR (0.3~1.0m),77.14,9.25,4.82,4.82
+0.5m,VSR (0.3~1.0m),14.37,6.93,3.24,3.24
+0.7m,VSR (0.3~1.0m),31.57,12.12,6.97,6.97
+1.0m,VSR (0.3~1.0m),12.32,12.46,10.74,10.74
+1.5m,SR (1.5~3.0m),14.05,10.8,11.74,10.8
+2.0m,SR (1.5~3.0m),8.05,11.43,10.26,8.05
+2.5m,SR (1.5~3.0m),12.48,8.55,8.64,8.55
+
+=== scripts_report/benchmark_report/T2/agx orin/csv/4_tradeoff_all_models.csv
+강조 구분,algorithm_family,algorithm,setting_label,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",거리 추정 도출 속도 (FPS),순수 추론 속도 (FPS),최대 피크 예약 VRAM (GB)
+오차율 상위 10% (5개),PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],vl53l1x_1d / scale,13.25,15.24,12.4,0.15,0.15,6.0
+오차율 상위 10% & 속도 상위 10%,UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],vl53l1x_1d / scale,13.57,14.69,13.09,3.22,4.39,0.92
+오차율 상위 10% & 속도 상위 10%,UniDepthV2,UniDepthV2,unidepth-v2-vits14 [C(Pts)],vl53l1x_1d / scale,13.57,14.69,13.09,3.39,4.7,0.89
+오차율 상위 10% (5개),NDDepth,NDDepth,NDDepth_N [A],vl53l1x_1d / scale,14.78,13.11,15.49,0.72,0.76,1.81
+오차율 상위 10% (5개),UniDepthV2,UniDepthV2,unidepth-v2-vitl14 [C(Pts)],vl53l1x_1d / scale,14.91,10.07,16.97,1.62,1.87,3.04
+기타 모델,UniDepthV2,UniDepthV2,unidepth-v2-vitl14 [A],vl53l1x_1d / scale,14.91,10.07,16.97,1.62,1.87,3.04
+기타 모델,UniDepthV2,UniDepthV2,unidepth-v2-vitb14 [C(Pts)],vl53l1x_1d / scale,15.26,10.36,17.34,2.52,3.19,1.58
+

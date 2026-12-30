@@ -1,0 +1,12 @@
+The search for ""CSB: A High-Performance Conflict-Sorted Backtracking Algorithm" "doi" OR "LCN" OR "Zhou" "11660780"" returned the following summary:
+**CSB: A High-Performance Conflict-Sorted Backtracking Algorithm for TSN** is a research paper authored by Hao Zhou, Ruya Gu, Duokun Xu, Shuyong Zhu, Yujun Zhang, and others, published around October 2026[1][2]. 
+
+The paper introduces **CSB**, a high-performance backtracking algorithm optimized specifically for conflict sorting within Time-Sensitive Networking (TSN) routing and scheduling contexts[3][4].
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdHWxRJuyYTeXYSRn8o6RSgHYxSMqMmf7utvXeQbcSJYtYhdR_LjLhCbJMvvdxSFQ925ierNogoPpKFgCLQCDK8SfkQqkMpGJDmqyb9mZ4AFSBZqGuzkug-ehwb25OCDolf7Qw8eyYEPuoDM6TWqOLl3zN0QQE5QyBmEuIEH2W69WYnt0JfZ5N_f1yKXL9cWnjAkVdX20imyZ1fgs7cOTC_vyRv6uK_E1GGlxATYUoCaq4slI3C-P_YBxXaBBG)
+[2] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy9UfD8eiVh5hH8cgXgNbMtpzrgU6D4PZ4f416XNUl-2ONYTfOpAvHsvi8vLWCB_Xj4bPKs3IM3GuUAiJSgJ38sA0Ku0Pu4JnJvax0uee_P6p-0kceR8g03X0AkHRD-LGJVo5yq7eWglWQmaiX6vVWxauyyEpVOAyItLQ4mr4=)
+[3] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGR4dOQtMTTbRK872TYFFexzdmxTxQnKpXJKi38rg36HndMqdQ_UuBZaoWKZNu4TP8KX7L5wJTKFRZ4wgXfum8jE7RyKeKdH-7sIiKksJQL55CnChI-yvaO772OMgr7F35Q9cJP7Sc357Dua7d27ke8HYEmGHQT95fkhxuoBb1au0=)
+[4] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdHWxRJuyYTeXYSRn8o6RSgHYxSMqMmf7utvXeQbcSJYtYhdR_LjLhCbJMvvdxSFQ925ierNogoPpKFgCLQCDK8SfkQqkMpGJDmqyb9mZ4AFSBZqGuzkug-ehwb25OCDolf7Qw8eyYEPuoDM6TWqOLl3zN0QQE5QyBmEuIEH2W69WYnt0JfZ5N_f1yKXL9cWnjAkVdX20imyZ1fgs7cOTC_vyRv6uK_E1GGlxATYUoCaq4slI3C-P_YBxXaBBG)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

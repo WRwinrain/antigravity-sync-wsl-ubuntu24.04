@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+[EN v11] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v11.docx (P0/P1+15D applied, Abbreviations=75 2-col MDPI rows, Algorithm 1=19 steps @ 7857 dxa, synced 14 wide tables)
+[KR v11] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v11.docx (P0/P1 applied, Abbreviations=75 entries @ 10282 dxa, Algorithm 1=19 steps @ 10282 dxa, synced 15 wide tables)
+[EN v11] Data Availability Statement: Derived data supporting the findings of this study are available from the corresponding author on request.
+[KR v11] Data Availability Statement: Derived data supporting the findings of this study are available from the corresponding author on request.
+ALL VERIFIED OK!

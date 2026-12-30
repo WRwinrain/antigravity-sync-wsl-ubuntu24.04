@@ -1,0 +1,180 @@
+Command exited with code 0.
+
+Command output:
+   264	def set_table_width_and_margins(
+   265	    tbl: Table,
+   266	    width_dxa: int = 10465,
+   267	    pad_lr_dxa: int = 45,
+   268	    pad_tb_dxa: int = 35,
+   269	) -> None:
+   270	    """Remove duplicate w:tblW nodes, set clean full width, and set compact cell margins."""
+   271	    tblPr = tbl._tbl.find(qn("w:tblPr"))
+   272	    if tblPr is None:
+   273	        tblPr = OxmlElement("w:tblPr")
+   274	        tbl._tbl.insert(0, tblPr)
+   275	
+   276	    # Remove all existing w:tblW
+   277	    for node in list(tblPr.findall(qn("w:tblW"))):
+   278	        tblPr.remove(node)
+   279	    tblW = OxmlElement("w:tblW")
+   280	    tblW.set(qn("w:w"), str(width_dxa))
+   281	    tblW.set(qn("w:type"), "dxa")
+   282	    tblPr.append(tblW)
+   283	
+   284	    # Set compact w:tblCellMar
+   285	    for node in list(tblPr.findall(qn("w:tblCellMar"))):
+   286	        tblPr.remove(node)
+   287	    cellMar = OxmlElement("w:tblCellMar")
+   288	    for side, val in (("top", pad_tb_dxa), ("left", pad_lr_dxa), ("bottom", pad_tb_dxa), ("right", pad_lr_dxa)):
+   289	        el = OxmlElement(f"w:{side}")
+   290	        el.set(qn("w:w"), str(val))
+   291	        el.set(qn("w:type"), "dxa")
+   292	        cellMar.append(el)
+   293	    tblPr.append(cellMar)
+   294	
+   295	
+   296	def set_row_cant_split(row) -> None:
+   373	    """
+   374	    Add missing frequently used acronyms (IPDV, MLP, PHY, T1M, T2M, UDP),
+   375	    enforce CNC = Centralized Network Configuration, strictly alphabetize,
+   376	    and upgrade table width (10465 dxa) and font size (8.5 pt).
+   377	    """
+   378	    tbl = doc.tables[-1]
+   379	    start_row = 1 if is_kr else 0
+   380	    assert len(tbl.columns) == 4, f"Expected 4-col Abbreviations table, got {len(tbl.columns)}"
+   381	
+   382	    entries: Dict[str, str] = {}
+   383	    for r in tbl.rows[start_row:]:
+   384	        for k_i, v_i in ((0, 1), (2, 3)):
+   385	            k = r.cells[k_i].text.strip()
+   386	            v = r.cells[v_i].text.strip()
+   387	            if k:
+   388	                entries[k] = v
+   389	
+   390	    entries["CNC"] = "Centralized Network Configuration"
+   391	    # Add 6 key acronyms (3 balanced rows -> 78 entries = 39 rows x 2 pairs)
+   392	    additions = {
+   393	        "IPDV": "IP Packet Delay Variation (IETF RFC 3393)",
+   394	        "MLP": "Multi-Layer Perceptron",
+   395	        "PHY": "Physical Layer",
+   396	        "T1M": "Type 1 Control Deadline Miss Rate",
+   397	        "T2M": "Type 2 Vision Deadline Miss Rate",
+   398	        "UDP": "User Datagram Protocol",
+   399	    }
+   400	    for k, v in additions.items():
+   401	        entries.setdefault(k, v)
+   402	
+   403	    items = sorted(entries.items(), key=lambda kv: re.sub(r"[^a-z0-9]", "", kv[0].lower()))
+   404	    if len(items) % 2 == 1:
+   405	        items.append(("", ""))
+   406	    needed_rows = len(items) // 2
+   407	    cur_data_rows = len(tbl.rows) - start_row
+   408	
+   409	    # Add rows by cloning the last row XML so borders/column widths stay identical
+   410	    while cur_data_rows < needed_rows:
+   411	        new_tr = copy.deepcopy(tbl.rows[-1]._tr)
+   412	        tbl._tbl.append(new_tr)
+   413	        cur_data_rows += 1
+   414	
+   415	    set_table_width_and_margins(tbl, width_dxa=10465, pad_lr_dxa=55, pad_tb_dxa=30)
+   416	    if is_kr:
+   417	        set_row_header(tbl.rows[0], enabled=True)
+   418	        for c in tbl.rows[0].cells:
+   419	            for r in c.paragraphs[0].runs:
+   420	                r.font.size = Pt(8.5)
+   421	
+   422	    for i in range(needed_rows):
+   423	        row = tbl.rows[start_row + i]
+   424	        set_row_cant_split(row)
+   425	        lk, lv = items[i]
+   426	        rk, rv = items[i + needed_rows]
+   427	        if is_kr:
+   428	            replace_cell_text(row.cells[0], lk, is_kr=True, size_pt=8.0, bold=True, align=WD_ALIGN_PARAGRAPH.LEFT)
+   429	            replace_cell_text(row.cells[1], lv, is_kr=True, size_pt=8.0, bold=False, align=WD_ALIGN_PARAGRAPH.LEFT)
+   430	            replace_cell_text(row.cells[2], rk, is_kr=True, size_pt=8.0, bold=True, align=WD_ALIGN_PARAGRAPH.LEFT)
+   431	            replace_cell_text(row.cells[3], rv, is_kr=True, size_pt=8.0, bold=False, align=WD_ALIGN_PARAGRAPH.LEFT)
+   432	        else:
+   433	            replace_cell_text(row.cells[0], lk, is_kr=False, size_pt=8.5, bold=True)
+   434	            replace_cell_text(row.cells[1], lv, is_kr=False, size_pt=8.5, bold=False)
+   435	            replace_cell_text(row.cells[2], rk, is_kr=False, size_pt=8.5, bold=True)
+   436	            replace_cell_text(row.cells[3], rv, is_kr=False, size_pt=8.5, bold=False)
+   437	
+   438	
+   601	        )
+   602	
+   603	    p_cap15.paragraph_format.keep_with_next = True
+   604	    p_cap16.paragraph_format.keep_with_next = True
+   605	    return t15, t16
+   606	
+   607	
+   608	def renumber_tables_15_to_18_globally(doc: Document, *, is_kr: bool) -> int:
+   609	    """
+   610	    Deterministically shift all references to old Tables 15C/15D/16/17 -> 16A/16B/17/18
+   611	    in safe descending order so no replacement chains collide.
+   612	    Must be run BEFORE creating the new Table 16 caption (or skip Table 16 caption).
+   613	    """
+   614	    if is_kr:
+   615	        # Order matters! Ranges first, then 17->18, then 16->17, then 15D->16B, 15C->16A
+   616	        # Use ASCII negative lookahead (not \b) because Korean particles attach directly (e.g., 표 17B에서, 표 16은)
+   617	        patterns = [
+   618	            (r"표 15–17", "표 15–18"),
+   619	            (r"표 14–17", "표 14–18"),
+   620	            (r"표 15–16", "표 15–17"),
+   621	            (r"표 14–15", "표 14–16"),
+   622	            (r"표 17([AB]?)(?![0-9A-Za-z])", r"표 18\1"),
+   623	            (r"표 16([AB]?)(?![0-9A-Za-z])", r"표 17\1"),
+   624	            (r"표 15D(?![0-9A-Za-z])", "표 16B"),
+   625	            (r"표 15C(?![0-9A-Za-z])", "표 16A"),
+   626	        ]
+   627	    else:
+   628	        patterns = [
+   629	            (r"Tables 15–17", "Tables 15–18"),
+   630	            (r"Tables 14–17", "Tables 14–18"),
+   631	            (r"Tables 15–16", "Tables 15–17"),
+   632	            (r"Tables 14–15", "Tables 14–16"),
+   633	            (r"Table 17([AB]?)(?![0-9A-Za-z])", r"Table 18\1"),
+   634	            (r"Table 16([AB]?)(?![0-9A-Za-z])", r"Table 17\1"),
+   635	            (r"Table 15D(?![0-9A-Za-z])", "Table 16B"),
+   636	            (r"Table 15C(?![0-9A-Za-z])", "Table 16A"),
+   637	        ]
+   638	
+   639	    hits = 0
+   640	    for p in doc.paragraphs:
+   641	        hits += replace_regex_in_runs(p, patterns)
+   642	    for tbl in doc.tables:
+   643	        seen_tcs = set()
+   644	        for row in tbl.rows:
+   645	            for cell in row.cells:
+   646	                if cell._tc in seen_tcs:
+   647	                    continue
+   648	                seen_tcs.add(cell._tc)
+   649	                for p in cell.paragraphs:
+   650	                    hits += replace_regex_in_runs(p, patterns)
+   651	    return hits
+   652	
+   653	
+   654	def upgrade_all_tables_readability(doc: Document, *, is_kr: bool) -> None:
+   655	    """
+   656	    Upgrade every data table in v10 to >= 7.5 pt (7.5–8.5 pt depending on column count),
+   657	    clean duplicate tblW nodes, apply compact margins, set tblHeader on single-schema tables,
+   658	    and apply block-level keep_with_next on multi-part tables.
+   659	    """
+   660	    # Map by unique cell text substring to (body_pt, header_pt, single_schema, multipart_starts)
+   661	    if is_kr:
+   662	        specs: List[Tuple[str, float, float, bool, Optional[List[int]]]] = [
+   663	            ("선행 연구 / 범주", 8.0, 8.0, True, None),                 # Table 1 (6 cols)
+   664	            ("응용 단위 (PCP 큐)", 7.5, 7.5, True, None),               # Table 2 (9 cols)
+   665	            ("항목 / 모델링 관점", 8.5, 8.5, False, [0, 1, 6]),          # Table 3 (3 cols, 2 parts)
+   666	            ("상태 특징 / 결정 변수", 8.0, 8.0, False, [0, 1, 7]),       # Table 4 (4 cols, 2 parts)
+   667	            ("Algorithm 1.", 8.0, 8.5, False, None),                    # Algorithm 1 (1 col)
+   668	            ("시나리오명", 8.0, 8.0, True, None),                        # Table 5 (6 cols)
+   669	            ("시스템 / 물리 파라미터", 8.5, 8.5, True, None),            # Table 6 (4 cols)
+   670	            ("노드 행동 공간", 7.5, 7.5, True, None),                    # Table 7 (10 cols)
+   671	            ("-120.32±0.76", 7.5, 7.5, True, None),                       # Table 8 (12 cols)
+   672	            ("(M=20, 70% T2)", 7.5, 7.5, True, None),                   # Table 9 (13 cols)
+   673	            ("Rep raw pt / pW", 8.0, 8.0, True, None),                  # Table 10 (8 cols)
+   674	            ("변형 모델", 7.5, 7.5, True, None),                         # Table 11 (10 cols)
+   675	            ("제약 1-Step MINLP*", 8.0, 8.0, True, None),               # Table 12 (8 cols)
+   676	            ("배포 조건 / 비이상성 요인", 8.0, 8.0, True, None),          # Table 13 (6 cols)
+   677	            ("CPU% (1/2/3)", 7.5, 7.5, True, None),                     # Table 14 (9 cols)
+   678	            ("Part A: 프레임 단위 이더넷", 8.0, 8.0, False, [0, 9]),      # Table 15 (7 cols, 2 parts)

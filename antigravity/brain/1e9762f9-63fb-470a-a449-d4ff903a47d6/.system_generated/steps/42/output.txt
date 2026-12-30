@@ -1,0 +1,59 @@
+Command exited with code 0.
+
+Command output:
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_100.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_123.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_2024.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_314.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_42.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_512.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_7.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_77.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/abl_seed_999.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/milp.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/ppo_ext_default.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_congested_edge_h0.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_congested_edge_h1.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_default_h0.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_default_h1.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_heavy_vision_h0.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_heavy_vision_h1.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_large_scale_h0.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_large_scale_h1.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_strict_deadline_h0.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/shards/scenario_strict_deadline_h1.json
+MATCH: result_scenarios/20261221_v5_13dim_5act_10seed/v5_master_report.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fid_m1_default.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fid_m1_heavy_vision.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fid_m2_eee.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fid_m3_dvfs.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fid_m4_safety.json
+MATCH: result_scenarios/20261228_v6_validation/shards/fidelity_modules_1to4.json
+MATCH: result_scenarios/20261228_v6_validation/shards/ppo_ext_h1_default.json
+MATCH: result_scenarios/20261228_v6_validation/shards/wc_mec10_congested_edge_h0.json
+MATCH: result_scenarios/20261228_v6_validation/shards/wc_mec10_congested_edge_h1.json
+MATCH: result_scenarios/20261228_v6_validation/shards/wc_mec10_default_h0.json
+MATCH: result_scenarios/20261228_v6_validation/shards/wc_mec10_default_h1.json
+MATCH: result_scenarios/20261228_v6_validation/v6_validation_report.json
+MATCH: result_scenarios/20261228_v7_validation/shards/v7_merge.json
+MATCH: result_scenarios/20261228_v7_validation/shards/v7_queue.json
+MATCH: result_scenarios/20261228_v7_validation/shards/v7_role.json
+MATCH: result_scenarios/20261228_v7_validation/shards/v7_zs_prop1.json
+MATCH: result_scenarios/20261228_v7_validation/v7_validation_report.json
+paper_scripts/v5_metrics_helper.py:61:    milp_sc = r["milp_optimality_gap"]["single_cycle_gap"]
+paper_scripts/v5_metrics_helper.py:62:    milp_mc = r["milp_optimality_gap"]["multi_cycle_rolling_comparison"]
+paper_scripts/build_v8_from_v7.py:522:            ("data", ["congested_edge | Virtual Default (Eq. 2)", "-17.77±3.25", "46.39±6.89%", "-22.07 / 58.33%", "-23.26 / 61.50%", "0.00%", "0.0020 / 0.0020"]),
+paper_scripts/build_v8_from_v7.py:553:            ("data", ["congested_edge | 기본 가상 큐 (식 2)", "-17.77±3.25", "46.39±6.89%", "-22.07 / 58.33%", "-23.26 / 61.50%", "0.00%", "0.0020 / 0.0020"]),
+paper_scripts/build_v8_from_v7.py:592:            ("data", ["congested_edge", "CNC-Only (Myopic)", "CNC Soft-Pack", "-23.26±0.63", "61.50±1.20%", "23.30 ms", "98.9% / 0.00%", "0.0020 / 0.0020 (10/10)"]),
+paper_scripts/build_v8_from_v7.py:597:            ("bold", ["large_scale (M=30, fixed mix)", "Zero-Shot (M=15)", "Cross-M ZS (No retrain)", "-8.13±1.50", "19.85±3.38%", "18.76 ms", "88.9% / 0.00%", "Reference (ZS)"]),
+paper_scripts/build_v8_from_v7.py:604:            ("data", ["heavy_vision (M=20, 70% T2)", "CNC-Only", "Rule-based (No RL)", "-21.61±0.74", "38.77±1.29%", "20.68 ms", "89.8% / 0.00%", "0.8457 / 0.0273 (Tied R)"]),
+paper_scripts/build_v8_from_v7.py:626:            ("data", ["congested_edge", "CNC-Only (근시안)", "CNC 소프트 패킹", "-23.26±0.63", "61.50±1.20%", "23.30 ms", "98.9% / 0.00%", "0.0020 / 0.0020 (10/10)"]),
+paper_scripts/build_v8_from_v7.py:631:            ("bold", ["large_scale (M=30, 고정 비율)", "Zero-Shot (M=15)", "Cross-M ZS (무재학습)", "-8.13±1.50", "19.85±3.38%", "18.76 ms", "88.9% / 0.00%", "기준 (ZS)"]),
+paper_scripts/build_v8_from_v7.py:638:            ("data", ["heavy_vision (M=20, 70% T2)", "CNC-Only", "규칙 기반 (No RL)", "-21.61±0.74", "38.77±1.29%", "20.68 ms", "89.8% / 0.00%", "0.8457 / 0.0273 (보상 동률)"]),
+paper_scripts/build_v8_from_v7.py:949:        "−15.31/24.55%, p_W = 0.0039; tying CNC-Only reward −21.61 at p_W = 0.8457)—demonstrating limited scale transfer rather than "
+paper_scripts/build_v8_from_v7.py:1300:        "CNC-Only 보상 −21.61과 동률 p_W = 0.8457)를 보여 임의 이종 비율 일반화가 아닌 고정 비율 하 제한적 규모 전이임을 실증한다.",
+paper_scripts/build_v9_from_v8.py:252:        "TSN/TSN-MEC optimizers [12–22] are not designed to adapt within the modeled 10 ms hypercycle (~359 ms "
+paper_scripts/build_v9_from_v8.py:692:        "~359 ms), 평면 70-행동 DRL(Vanilla D3QN)[23–27]은 TSN 준수율이 71.1–90.4%로 떨어지고 최신 TSN-DRL[28–31]도 유선 "
+paper_figures/fig_results.py:662:        ax.axhline(cnc_ref, color="#283593", ls=(0, (6, 2, 1, 2)), lw=1.6, label="CNC-Only (No RL) Eval Mean")
+paper_figures/fig_results.py:1081:    mc = report["milp_optimality_gap"]["multi_cycle_rolling_comparison"]
+paper_figures/fig_results.py:1398:    l_cnc_ideal = ax.axhline(cnc_ideal_r, color="#283593", ls=":", lw=1.5, alpha=0.92, label="CNC-Only Ideal (0 μs)")

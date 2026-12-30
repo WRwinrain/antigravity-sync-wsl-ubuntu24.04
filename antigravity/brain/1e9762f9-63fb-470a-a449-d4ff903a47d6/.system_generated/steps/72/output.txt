@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+Sample metric dict: {'mean_prop': -3.363749494327276, 'mean_base': -4.101479403124152, 'diff': 0.7377299087968763, 't_stat': 9.871030498967492, 'p_t': 4.4658904540579675e-20, 'w_stat': 4490.0, 'p_w': 2.5857554178400373e-33, 'cohens_d': 0.5699042115757887, 'p_t_holm': 1.0402139211808472e-19, 'p_w_holm': 5.1715108356800746e-33}
+Traceback (most recent call last):
+  File "<string>", line 12, in <module>
+KeyError: 'p_wilcoxon'

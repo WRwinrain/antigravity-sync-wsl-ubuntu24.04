@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+=== EN P88 ===
+  r[13]: '1.68 ms'
+  r[14]: ' vs. 2.40 ms for CNC-Only, 1.43× faster) by skipping 1-step physics enumeration, making λ'
+=== KR P90 ===
+  r[11]: '1.68 ms'
+  r[14]: ', CNC-Only 2.40 ms 대비 1.43× 고속)를 달성하므로, CNC 여유 연산력이 충분할 때 λ'

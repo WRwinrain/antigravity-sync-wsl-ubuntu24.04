@@ -1,0 +1,185 @@
+Command exited with code 0.
+
+Command output:
+==========================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+
+--- Table T[22] ---
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="left" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblInd ns0:w="2608" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="12" ns0:space="0" ns0:color="000000" /><ns0:bottom ns0:val="single" ns0:sz="12" ns0:space="0" ns0:color="000000" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="BDBDBD" /><ns0:left ns0:val="none" /><ns0:right ns0:val="none" /><ns0:insideV ns0:val="none" /></ns0:tblBorders><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="35" ns0:type="dxa" /><ns0:left ns0:w="45" ns0:type="dxa" /><ns0:bottom ns0:w="35" ns0:type="dxa" /><ns0:right ns0:w="45" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="10466" /></ns0:tblGrid>
+Total rows: 2
+  Row[0]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10466'} numP=1 p_sample=[(0, None, None, None, [], 'Algorithm 1. Hierarchical 5-Action GCL-D3QN L')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10466'} numP=1 p_sample=[(0, None, None, None, [], 'Input : Reserved cycle-t state St ∈ RM×9, CPU')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10466'} numP=1 p_sample=[(0, None, None, None, [], 'Input : Reserved cycle-t state St ∈ RM×9, CPU')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10466'} numP=1 p_sample=[(0, None, None, None, [], 'Input : Reserved cycle-t state St ∈ RM×9, CPU')]
+
+--- Table T[39] ---
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="left" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblInd ns0:w="2608" ns0:type="dxa" /><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="30" ns0:type="dxa" /><ns0:left ns0:w="55" ns0:type="dxa" /><ns0:bottom ns0:w="30" ns0:type="dxa" /><ns0:right ns0:w="55" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="2616" /><ns0:gridCol ns0:w="2616" /><ns0:gridCol ns0:w="2616" /><ns0:gridCol ns0:w="2616" /></ns0:tblGrid>
+Total rows: 39
+  Row[0]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], '3GPP')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], '3rd Generation Partnership Project')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'MDP')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Markov Decision Process')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'ADMM')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Alternating Direction Method of Multipliers')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'MEC')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Mobile Edge Computing')]
+  Row[2]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'AI')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Artificial Intelligence')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'MINLP')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Mixed-Integer Nonlinear Programming')]
+  Row[38]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'MAPPO')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, None, [], 'Multi-Agent Proximal Policy Optimization')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, 'left', [], 'WSN')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2616'} numP=1 p_sample=[(0, None, None, 'left', [], 'Wireless Sensor Network')]
+==========================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+
+--- Table T[21] ---
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="center" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:bottom ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="CCCCCC" /><ns0:left ns0:val="none" /><ns0:right ns0:val="none" /><ns0:insideV ns0:val="none" /></ns0:tblBorders><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="35" ns0:type="dxa" /><ns0:left ns0:w="45" ns0:type="dxa" /><ns0:bottom ns0:w="35" ns0:type="dxa" /><ns0:right ns0:w="45" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="10282" /></ns0:tblGrid>
+Total rows: 2
+  Row[0]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10282'} numP=1 p_sample=[(0, None, None, None, [], 'Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10282'} numP=1 p_sample=[(0, None, None, None, [], 'Input : 차기 사이클 상태 St ∈ RM×9, CPU 미러 13-dim D3')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10282'} numP=1 p_sample=[(0, None, None, None, [], 'Input : 차기 사이클 상태 St ∈ RM×9, CPU 미러 13-dim D3')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '10282'} numP=1 p_sample=[(0, None, None, None, [], 'Input : 차기 사이클 상태 St ∈ RM×9, CPU 미러 13-dim D3')]
+
+--- Table T[38] ---
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="center" /><ns0:tblLayout ns0:type="autofit" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:bottom ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="CCCCCC" /><ns0:left ns0:val="none" /><ns0:right ns0:val="none" /><ns0:insideV ns0:val="none" /></ns0:tblBorders><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="30" ns0:type="dxa" /><ns0:left ns0:w="55" ns0:type="dxa" /><ns0:bottom ns0:w="30" ns0:type="dxa" /><ns0:right ns0:w="55" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="2570" /><ns0:gridCol ns0:w="2570" /><ns0:gridCol ns0:w="2570" /><ns0:gridCol ns0:w="2570" /></ns0:tblGrid>
+Total rows: 40
+  Row[0]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Abbreviation')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Full Term')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Abbreviation')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Full Term')]
+  Row[1]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], '3GPP')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], '3rd Generation Partnership Project')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'MDP')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Markov Decision Process')]
+  Row[2]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'ADMM')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Alternating Direction Method of Multipliers')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'MEC')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Mobile Edge Computing')]
+  Row[39]:
+    Cell[0] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'MAPPO')]
+    Cell[1] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Multi-Agent Proximal Policy Optimization')]
+    Cell[2] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'WSN')]
+    Cell[3] tcW={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2570'} numP=1 p_sample=[(0, None, None, 'left', [], 'Wireless Sensor Network')]
+grep: paper_scripts/__pycache__/build_manuscript_en_v5.cpython-312.pyc: 바이너리 파일 일치함
+grep: paper_scripts/__pycache__/build_manuscript_kr_v5.cpython-312.pyc: 바이너리 파일 일치함
+paper_scripts/build_v9_from_v8.py:9:     (Abstract + Abbreviations table) and fix 4 alphabetical sorting errors in
+paper_scripts/build_v9_from_v8.py:10:     the Abbreviations table (ICDV/ILP, GPS, O-RAN/ONNX, WCET/WSN).
+paper_scripts/build_v9_from_v8.py:153:    assert len(tbl.columns) == 4, f"Expected 4-col Abbreviations table, got {len(tbl.columns)}"
+paper_scripts/build_v9_from_v8.py:493:        "O(M d_h^2) (Algorithm 1).",
+paper_scripts/build_v9_from_v8.py:504:        "workstation—covering the complete Algorithm 1 cycle: 13-D feature assembly, CPU-mirror D3QN forward pass, "
+paper_scripts/build_v9_from_v8.py:644:    # 11) Abbreviations table: CNC -> Configuration & strict alphabetical sort
+paper_scripts/build_v9_from_v8.py:858:        "O(M|S_shared|), 은닉층 폭 d_h = 256 MLP 순전파 O(M d_h^2)—이다(Algorithm 1).",
+paper_scripts/build_v9_from_v8.py:867:        "PyTorch 2.15.0+cu132(CUDA 13.2), Gymnasium 1.4.0, NumPy 2.5.4 환경에서 수행하였다. 모든 추론 시간(Algorithm 1 "
+paper_scripts/build_v9_from_v8.py:976:    # 10) Abbreviations table: CNC -> Configuration & strict alphabetical sort
+paper_scripts/build_manuscript_en_v3.py:8:  - Algorithm 1 + 16 cleanly consolidated equations,
+paper_scripts/build_manuscript_en_v3.py:79:    for tag in ("w:tblW", "w:tblInd"):
+paper_scripts/build_manuscript_en_v3.py:88:        tblInd = OxmlElement("w:tblInd")
+paper_scripts/build_manuscript_en_v3.py:89:        tblInd.set(qn("w:w"), str(left_ind_dxa))
+paper_scripts/build_manuscript_en_v3.py:90:        tblInd.set(qn("w:type"), "dxa")
+paper_scripts/build_manuscript_en_v3.py:91:        tblPr.append(tblInd)
+paper_scripts/build_manuscript_en_v3.py:239:        _set_table_width_dxa(tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v3.py:313:        _set_table_width_dxa(tbl, 10465 if full_width else 7857, left_ind_dxa=None if full_width else 2608)
+paper_scripts/build_manuscript_en_v3.py:754:        "GCL-D3QN (λ_Q = 1). Total online complexity is O(M log M + M(|S_shared| + d_h²)) (d_h = 256; Algorithm 1)."
+paper_scripts/build_manuscript_en_v3.py:758:    # Algorithm 1 box (indented cleanly with body text)
+paper_scripts/build_manuscript_en_v3.py:761:    _set_table_width_dxa(alg_tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v3.py:768:    ra0 = ac0.paragraphs[0].add_run("Algorithm 1. Hierarchical 10-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination")
+paper_scripts/build_manuscript_en_v3.py:1381:    # Abbreviations (Trimmed to domain-specific terms, compact 17 rows)
+paper_scripts/build_manuscript_en_v3.py:1382:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v3.py:1407:    _set_table_width_dxa(tbl_ab, 7857, left_ind_dxa=2608)
+paper_scripts/build_v8_from_v7.py:335:    total_w = 10282 if is_kr else 10465
+paper_scripts/build_v8_from_v7.py:892:        "selects s ∈ {2, …, 8} minimizing Equation (17) (NumPy argmin earliest-slot tie-break; O(M log M + M(|S_shared| + d_h^2)); Algorithm 1).",
+paper_scripts/build_v8_from_v7.py:1250:        "e_m* = 1, 식 (17) 최소비용 슬롯 매핑(NumPy argmin 최선 슬롯 동률 처리, O(M log M + M(|S_shared| + d_h^2)), Algorithm 1)을 수행한다.",
+paper_scripts/build_manuscript_kr_v3.py:7:  - Algorithm 1 + 16 cleanly consolidated equations,
+paper_scripts/build_manuscript_kr_v3.py:615:    add_heading_2(doc, "4.3. CNC 안전 쉴드, 소프트 패킹 슬롯 매퍼 및 파레토 보간 (Algorithm 1)")
+paper_scripts/build_manuscript_kr_v3.py:619:        "하위 CNC 계층은 우선순위 v_m 내림차순, 마감 w_m 오름차순, 도착 a_m 오름차순으로 노드를 순회한다. (1) Type 1 제어 노드는 로컬 지연이 θ_ctrl·w_m(기본 θ_ctrl = 0.85 → 1.70 ms)을 초과하거나 Q_m > 1.0 KB이면 Protected Window Slot 0–1에 u_m* = 0.50, e_m* = 1을 강제(도착 슬롯 부하 < 75% 우선, 초과 시 최소 부하 분산)하여 0.00% 드랍을 구조적으로 보장한다. (2) Type 2/3 노드는 기본 순수 Q 모드(λ_Q = 1.0)에서 1-스텝 물리 평가를 생략하고 argmax Q[m, c]로 (u_m*, e_m*)를 결정한다. u_m* > 0이면 식 (16)의 계층적 슬롯 비용을 최소화하는 s ∈ {2, …, 8}을 배정한다. 여기서 miss_{gate,s}는 도착·전송이 슬롯 마감을 초과한 게이트 미스(a_m^eff > t_open,s 이고 a_m^eff + τ_tx,m > t_close,s), n_s는 슬롯 s에 기배정된 노드 수를 뜻하며, 페널티 가중치는 게이트 미스 회피(20.0, 10 ms 롤오버 초과) > 오버플로우 억제(4.0 + 3.0·O_s) > 충돌 회피(1.8·n_s) > 기본 대기(D_{GCL,wait})의 사전적 우선순위를 엄격히 강제한다. 고밀도 비전(14–15대/7슬롯)에서도 최소 오버플로우 소프트 패킹으로 로컬 폴백(46 ms)을 회피해 P99를 18–19 ms로 안정화한다. 0 < λ_Q < 1 구간은 z-점수 정규화 z(x) = (x − μ_x)/σ_x로 CNC-Only(λ_Q = 0, 신경망 생략)와 순수 GCL-D3QN(λ_Q = 1)을 보간한다. 전체 온라인 복잡도는 O(M log M + M(|S_shared| + d_h²))(d_h = 256)이며 Algorithm 1에 요약된다.",
+paper_scripts/build_manuscript_kr_v3.py:623:    # Algorithm 1 box
+paper_scripts/build_manuscript_kr_v3.py:633:        c0.paragraphs[0].add_run("Algorithm 1. 계층적 10-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차 (Cycle t Look-Ahead)"),
+paper_scripts/build_manuscript_kr_v3.py:1117:    # Abbreviations (Compact 17 domain-specific rows matching EN v3)
+paper_scripts/build_manuscript_kr_v3.py:1118:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_kr_v4.py:12:    full Decoupled (BE) specification, clean Abbreviations table, and zero color-dependent caption words.
+paper_scripts/build_manuscript_kr_v4.py:677:    add_heading_2(doc, "4.3. CNC 안전 쉴드, 소프트 패킹 슬롯 매퍼 및 파레토 보간 (Algorithm 1)")
+paper_scripts/build_manuscript_kr_v4.py:681:        "하위 CNC 계층은 우선순위 v_m 내림차순, 마감 w_m 오름차순, 도착 a_m 오름차순으로 노드를 순회한다. (1) Type 1 제어 노드는 로컬 지연이 θ_ctrl·w_m(기본 θ_ctrl = 0.85 → 1.70 ms)을 초과하거나 Q_m > 1.0 KB이면 Protected Window Slot 0–1에 u_m* = 0.50, e_m* = 1을 강제(도착 슬롯 부하 < 75% 우선, 초과 시 최소 부하 분산)하여 0.00% 드랍을 구조적으로 보장한다. (2) Type 2/3 노드는 기본 순수 Q 모드(λ_Q = 1.0)에서 1-스텝 물리 평가를 생략하고 argmax Q[m, c]로 (u_m*, e_m*)를 결정한다. u_m* > 0이면 식 (17)의 계층적 슬롯 비용을 최소화하는 s ∈ {2, …, 8}을 배정한다. 여기서 miss_{gate,s}는 도착·전송이 슬롯 마감을 초과한 게이트 미스(a_m^eff > t_open,s 이고 a_m^eff + τ_tx,m > t_close,s), n_s는 슬롯 s에 기배정된 노드 수를 뜻하며, 페널티 가중치는 게이트 미스 회피(20.0, 10 ms 롤오버 초과) > 오버플로우 억제(4.0 + 3.0·O_s) > 충돌 회피(1.8·n_s) > 기본 대기(D_{GCL,wait})의 사전적 우선순위를 엄격히 강제한다. 고밀도 비전(14대/7슬롯)에서도 최소 오버플로우 소프트 패킹으로 로컬 폴백(~35 ms)을 회피해 P99를 약 20 ms 부근으로 안정화한다. 0 < λ_Q < 1 구간은 z-점수 정규화 z(x) = (x − μ_x)/σ_x로 CNC-Only(λ_Q = 0, 신경망 생략)와 순수 GCL-D3QN(λ_Q = 1)을 보간한다. 전체 온라인 복잡도는 O(M log M + M(|S_shared| + d_h²))(d_h = 256)이며 Algorithm 1에 요약된다.",
+paper_scripts/build_manuscript_kr_v4.py:685:    # Algorithm 1 box (B&W-safe #E5E7EB header, white body, pure #000000 ink)
+paper_scripts/build_manuscript_kr_v4.py:696:        c0.paragraphs[0].add_run("Algorithm 1. 계층적 10-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차 (Cycle t Look-Ahead)"),
+paper_scripts/build_manuscript_kr_v4.py:1235:    # Abbreviations (Alphabetical, zero unused entries like MAC, 100% synced with EN v4!)
+paper_scripts/build_manuscript_kr_v4.py:1236:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_v10_from_v9.py:18:       normalize Algorithm 1 & Abbreviations to full width (8.0–8.5 pt), normalize table footers,
+paper_scripts/build_v10_from_v9.py:23:     Sections 3.1/4.1/4.2, Table 4, and Algorithm 1 (τ̂_loc,full,m).
+paper_scripts/build_v10_from_v9.py:36:     (IPDV, MLP, PHY, T1M, T2M, UDP) to the strictly alphabetized Abbreviations table.
+paper_scripts/build_v10_from_v9.py:266:    width_dxa: int = 10465,
+paper_scripts/build_v10_from_v9.py:376:    and upgrade table width (10465 dxa) and font size (8.5 pt).
+paper_scripts/build_v10_from_v9.py:380:    assert len(tbl.columns) == 4, f"Expected 4-col Abbreviations table, got {len(tbl.columns)}"
+paper_scripts/build_v10_from_v9.py:415:    set_table_width_and_margins(tbl, width_dxa=10465, pad_lr_dxa=55, pad_tb_dxa=30)
+paper_scripts/build_v10_from_v9.py:667:            ("Algorithm 1.", 8.0, 8.5, False, None),                    # Algorithm 1 (1 col)
+paper_scripts/build_v10_from_v9.py:691:            ("Algorithm 1.", 8.0, 8.5, False, None),                    # Algorithm 1 (1 col)
+paper_scripts/build_v10_from_v9.py:717:        set_table_width_and_margins(tbl, width_dxa=10465, pad_lr_dxa=pad_lr, pad_tb_dxa=35)
+paper_scripts/build_v10_from_v9.py:890:    # 9) [P1-2 + P0-3] Section 4.1 heading, body, Table 4 caption & row 2, Section 4.2, Algorithm 1
+paper_scripts/build_v10_from_v9.py:962:    alg1 = find_table_by_cell_text(doc, "Algorithm 1.")
+paper_scripts/build_v10_from_v9.py:1110:    # 16) [P2-2] Abbreviations table update (add 6 key acronyms, alphabetize, 8.5 pt, full width)
+paper_scripts/build_v10_from_v9.py:1233:    # 9) [P1-2 + P0-3] Sec 4.1 heading/body, Table 4, Sec 4.2, Algorithm 1
+paper_scripts/build_v10_from_v9.py:1301:    alg1 = find_table_by_cell_text(doc, "Algorithm 1.")
+paper_scripts/build_v10_from_v9.py:1390:    # 15) Abbreviations & ALL table fonts
+paper_scripts/build_manuscript_kr_v5.py:668:        "하위 CNC는 (−v_m, w_m, a_m) 순으로 노드를 순회한다. (1) Type 1 제어 노드는 로컬 지연 > θ_ctrl·w_m(기본 0.85 → 1.70 ms) 또는 Q_m > 1.0 KB 시 Protected Window Slot 0–1에 u_m* = 0.50, e_m* = 1을 강제한다. (2) Type 2/3은 순수 Q 모드(λ_Q = 1.0)에서 u_m* = 0.25·argmax Q[m, c], e_m* = 1을 배정하고, u_m* > 0이면 식 (17)을 최소화하는 s ∈ {2, …, 8}을 선택한다(식 (17)의 ms 등가 가중치는 게이트 미스 회피 20.0 > 초과 제어 4.0+3.0·O_s > 충돌 회피 1.8·n_s > 기본 대기 D_{GCL,wait}의 엄격한 사전식 우선순위를 강제). 전체 복잡도는 O(M log M + M(|S_shared| + d_h²))이다(Algorithm 1).",
+paper_scripts/build_manuscript_kr_v5.py:682:        c0.paragraphs[0].add_run("Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차"),
+paper_scripts/build_manuscript_kr_v5.py:1277:    # Abbreviations
+paper_scripts/build_manuscript_kr_v5.py:1278:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_en_v4.py:10:  - Algorithm 1 + 17 genuine native Microsoft Word OMML (<m:oMath>) equations (incl. Eq. 14 P1 <-> R_ep bridge).
+paper_scripts/build_manuscript_en_v4.py:89:    for tag in ("w:tblW", "w:tblInd"):
+paper_scripts/build_manuscript_en_v4.py:98:        tblInd = OxmlElement("w:tblInd")
+paper_scripts/build_manuscript_en_v4.py:99:        tblInd.set(qn("w:w"), str(left_ind_dxa))
+paper_scripts/build_manuscript_en_v4.py:100:        tblInd.set(qn("w:type"), "dxa")
+paper_scripts/build_manuscript_en_v4.py:101:        tblPr.append(tblInd)
+paper_scripts/build_manuscript_en_v4.py:255:        _set_table_width_dxa(tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v4.py:327:        _set_table_width_dxa(tbl, 10465 if full_width else 7857, left_ind_dxa=None if full_width else 2608)
+paper_scripts/build_manuscript_en_v4.py:795:        f"GCL-D3QN (λ_Q = 1). Total online complexity is O(M log M + M(|S_shared| + d_h²)) (d_h = 256; Algorithm 1)."
+paper_scripts/build_manuscript_en_v4.py:799:    # Algorithm 1 box (B&W-safe #E5E7EB header, white body, crisp borders)
+paper_scripts/build_manuscript_en_v4.py:802:    _set_table_width_dxa(alg_tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v4.py:810:    ra0 = ac0.paragraphs[0].add_run("Algorithm 1. Hierarchical 10-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination")
+paper_scripts/build_manuscript_en_v4.py:1559:    # Abbreviations (Alphabetical, zero unused entries, all key body acronyms included!)
+paper_scripts/build_manuscript_en_v4.py:1560:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v4.py:1630:    _set_table_width_dxa(tbl_ab, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_docx.py:641:    add_heading_2(doc, "4.3. CNC 안전 쉴드, 결정론적 TSN 슬롯 매퍼 및 파레토 보간 (Algorithm 1)")
+paper_scripts/build_manuscript_docx.py:658:        c0.paragraphs[0].add_run("Algorithm 1. 계층적 10-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차 (Cycle t Look-Ahead)"),
+paper_scripts/build_manuscript_docx.py:1212:    # Back Matter & Complete Alphabetical Abbreviations
+paper_scripts/build_manuscript_docx.py:1222:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_en_v5.py:91:    for tag in ("w:tblW", "w:tblInd"):
+paper_scripts/build_manuscript_en_v5.py:100:        tblInd = OxmlElement("w:tblInd")
+paper_scripts/build_manuscript_en_v5.py:101:        tblInd.set(qn("w:w"), str(left_ind_dxa))
+paper_scripts/build_manuscript_en_v5.py:102:        tblInd.set(qn("w:type"), "dxa")
+paper_scripts/build_manuscript_en_v5.py:103:        tblPr.append(tblInd)
+paper_scripts/build_manuscript_en_v5.py:257:        _set_table_width_dxa(tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v5.py:328:        _set_table_width_dxa(tbl, 10465 if full_width else 7857, left_ind_dxa=None if full_width else 2608)
+paper_scripts/build_manuscript_en_v5.py:830:        f"complexity is O(M log M + M(|S_shared| + d_h²)) (d_h = 256; Algorithm 1)."
+paper_scripts/build_manuscript_en_v5.py:834:    # Algorithm 1 box
+paper_scripts/build_manuscript_en_v5.py:837:    _set_table_width_dxa(alg_tbl, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_v5.py:845:    ra0 = ac0.paragraphs[0].add_run("Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination")
+paper_scripts/build_manuscript_en_v5.py:1693:    # Abbreviations
+paper_scripts/build_manuscript_en_v5.py:1694:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v5.py:1780:    _set_table_width_dxa(tbl_ab, 7857, left_ind_dxa=2608)
+paper_scripts/build_manuscript_en_sensors.py:6:peer-review-hardened English manuscript with all 7 figures, 12 tables, Algorithm 1,
+paper_scripts/build_manuscript_en_sensors.py:794:        "summarized in Algorithm 1."
+paper_scripts/build_manuscript_en_sensors.py:798:    # Algorithm 1 box
+paper_scripts/build_manuscript_en_sensors.py:807:    ra0 = ac0.paragraphs[0].add_run("Algorithm 1. Hierarchical 10-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination")
+paper_scripts/build_manuscript_en_sensors.py:1482:    # Abbreviations
+paper_scripts/build_manuscript_en_sensors.py:1483:    add_h1("Abbreviations")

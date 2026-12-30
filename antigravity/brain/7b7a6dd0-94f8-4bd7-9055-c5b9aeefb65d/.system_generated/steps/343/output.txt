@@ -1,0 +1,14 @@
+The search for ""hal-05839476" OR ("Chabane" "Scalable End-to-End TSN Scheduling" "doi")" returned the following summary:
+This query matches the research paper:
+
+* **Title:** Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss[1]
+* **Conference/Publication:** Proceedings of the IEEE 51st Conference on Local Computer Networks (LCN 2026)[2]
+* **HAL Identifier:** `hal-05839476`[3]
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMK_yaPWm2bcdZhorD7L_0XsxYIjDjNXLNwn_rt8NCyfDT0lweXNfR4fw5hzxB8uTtxekI2LZSu_m7e78dminLKm3yWHGlqaHqtG740ga6yM5t6bQ-uUBltX0HbddOeIVfGlSDsrZLo6sul3LI9hD0deFkKd5DfH3ArUsMxWyqoaUpLflkccZAYJThgkvBR42sD4Dmu7uCH9z0DXhERk9BdPCFi5jrQzMl)
+[2] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTDZoiC3kuTvSVusWNSr4WVSbjp2SEL5Avn7-FYk3vEme7-MY_HxZOAP-qYT7MjyjNbguhrMsefvm_xujymZkjoscwoPee3I25vRvVIcSYf4RwqRl-VYALZZieb1zKuDRzsjPXFNgwjJbNe_upyhnfz0lyCA==)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXHmfY4tP91BxpwL9xpl2je-Z80kIX-7tMp8ZtLWJspfsvWnsNo1vdRPvFtea09L8CEZ-ZPXX6G0yFtcDO0-ybQgy97M7gEFWUzkJTuFHZT3HlivqdAGNgmCGcmg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

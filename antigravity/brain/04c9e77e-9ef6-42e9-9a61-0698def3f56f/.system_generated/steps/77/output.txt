@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved EN v8 -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v8.docx
+[OK] Saved KR v8 -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v8.docx
+EN Table A2 subscripts: ['0', '2', 'T1', 'ctrl', 'm', 'merge', 'min', 'off', 's', 'sync', 'tot,m', 'w']
+KR Table A2 subscripts: ['0', '2', 'T1', 'ctrl', 'm', 'merge', 'min', 'off', 's', 'sync', 'tot,m', 'w']

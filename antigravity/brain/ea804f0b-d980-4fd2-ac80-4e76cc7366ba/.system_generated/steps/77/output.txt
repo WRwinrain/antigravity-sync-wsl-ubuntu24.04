@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+C059-BdIta.otf		     NimbusSansNarrow-BoldOblique.otf
+C059-Bold.otf		     NimbusSansNarrow-Oblique.otf
+C059-Italic.otf		     NimbusSansNarrow-Regular.otf
+C059-Roman.otf		     P052-Bold.otf
+D050000L.otf		     P052-BoldItalic.otf
+NimbusMonoPS-Bold.otf	     P052-Italic.otf
+NimbusMonoPS-BoldItalic.otf  P052-Roman.otf
+NimbusMonoPS-Italic.otf      StandardSymbolsPS.otf
+NimbusMonoPS-Regular.otf     URWBookman-Demi.otf
+NimbusRoman-Bold.otf	     URWBookman-DemiItalic.otf
+NimbusRoman-BoldItalic.otf   URWBookman-Light.otf
+NimbusRoman-Italic.otf	     URWBookman-LightItalic.otf
+NimbusRoman-Regular.otf      URWGothic-Book.otf
+NimbusSans-Bold.otf	     URWGothic-BookOblique.otf
+NimbusSans-BoldItalic.otf    URWGothic-Demi.otf
+NimbusSans-Italic.otf	     URWGothic-DemiOblique.otf
+NimbusSans-Regular.otf	     Z003-MediumItalic.otf
+NimbusSansNarrow-Bold.otf
+P052-Roman.otf True
+P052-Bold.otf True
+P052-Italic.otf True
+
+=== Algorithm 1 line widths in Palatino (P052) vs usable 7737 dxa (7857 - 120 pad) ===
+  R0 L00:   8397 dxa (len= 99)  <-- WRAPS in 7737 | Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination
+  R1 L00:   7009 dxa (len= 98) | Input : Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctrl = 0.85, λQ = 1.0
+  R1 L01:   7077 dxa (len= 95) | Output: Joint actions At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²)), 1.62–2.24 ms]
+  R1 L02:   5074 dxa (len= 76) |  1:  Build class-aware 13-dim inputs Xt = [St, cctx(t), m/(M−1)]  (Sec. 4.2)
+  R1 L03:   7201 dxa (len= 97) |  2:  if λQ > 0 then compute Q ∈ RM×5 via one CPU-mirror D3QN(θ) forward pass  (skipped if λQ = 0)
+  R1 L04:   7726 dxa (len=108) |  3:  order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  slot_cursor ← slot_open;  ns ← 0
+  R1 L05:   2705 dxa (len= 39) |  4:  for each sensor node m in order do
+  R1 L06:   6713 dxa (len= 97) |  5:      if m ∈ Type 1 (Control Sensor) then   // Type 1 Safety Shield (Prop. 1 Bounded Envelope)
+  R1 L07:   5595 dxa (len= 87) |  6:          um* ← 0.50 if (τ̂loc,full,m > θctrl·wm or Qm > 1.0 KB) else 0.00;  em* ← 1
+  R1 L08:   6864 dxa (len=104) |  7:          sm* ← Protected Window {0, 1} (arrival slot if load < 75%, else min-load) if um* > 0 else ∅
+  R1 L09:   3696 dxa (len= 57) |  8:      else   // Type 2 (Vision) or Type 3 (Monitoring)
+  R1 L10:   6846 dxa (len=103) |  9:          if λQ = 1.0 then cm* ← argmaxc ∈ {0..4} Q[m, c]   // Pure learned Q (skips 1-step physics)
+  R1 L11:   6956 dxa (len= 99) | 10:          elif λQ = 0.0 then cm* ← argmaxc rmyopic[m, c]   // Sequential myopic CNC-Only (No RL)
+  R1 L12:   6259 dxa (len= 93) | 11:          else cm* ← argmaxc [(1 − λQ)·z(rmyopic[m, c]) + λQ·z(Q[m, c])]   // Pareto blend
+  R1 L13:   4934 dxa (len= 73) | 12:          um* ← 0.25·cm*;  em* ← 1   // Deterministic IEEE 802.3az EEE
+  R1 L14:   6988 dxa (len=107) | 13:          if um* > 0 then sm* ← argmins ∈ {2..8} SlotCost(s; slot_cursor, ns)   // Eq. (17) soft-packing
+  R1 L15:   4714 dxa (len= 80) | 14:                           slot_cursor[sm*] ← eff_start + τtx,m;  n[sm*] += 1
+  R1 L16:   3766 dxa (len= 57) | 15:          else sm* ← ∅   // Local-only + EEE LPI sleep
+  R1 L17:    789 dxa (len= 12) | 16:  end for
+  R1 L18:   5903 dxa (len= 83) | 17:  return At  (Deploy GCL table sm* to TSN switch and (um*, em*, feff,m) to iEDs)
+
+=== Abbreviations max key & val widths in Palatino 9.0 pt ===
+Top 5 keys (reg_dxa, bold_dxa): [(833.1875, 883.25, 'MADDPG'), (758.125, 800.28125, 'MOGWO'), (747.875, 776.875, 'WC-MEC'), (661.65625, 693.15625, 'MAPPO'), (619.90625, 649.96875, 'ADMM')]
+Top 5 vals (reg_dxa): [(4128.6875, 'Generalized Precision Time Protocol (IEEE 802.1AS)'), (3847.21875, 'Multi-Agent Deep Deterministic Policy Gradient'), (3842.90625, 'Worst-Case Execution Time (RTOS Certification)'), (3785.4375, 'Inter-Cycle Delay Variation (RFC 3393-Inspired)'), (3607.46875, 'Complementary Metal-Oxide-Semiconductor')]

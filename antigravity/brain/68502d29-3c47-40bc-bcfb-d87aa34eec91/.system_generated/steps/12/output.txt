@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+Total: 59 nextPageToken: None
+ 1. [2026-12-30] 68502d29 | AI 프롬프트 특징 분석 및 활용법 | 내가 작성하는 AI 프롬프트 특징을 분석해서 평가해주고 어떻게 하면 더 잘 활용할 수 있을지 안내해줘
+ 2. [2026-12-24] f83b4927 | 대표 알고리즘 및 거리 데이터셋 추천 | 지금 나온 결과 데이터 중에서 대표 알고리즘을 선정해서 이미지 결과까기 같이 도출하여 회의 자료로 쓰고 싶은데 모든 결과를 도출하기에는 용량이 너무커서 일부만 도출하고 싶은데 추천
+ 3. [2026-12-28] 2907eada | Reviewer Revision Recommendations Analysis | MDPI_Sensors_Reviewer_Revision_Recommendations.md 파일은 다른 AI로 부터 v5에 대한 리뷰를 받아서 도출해낸 수정 권장 사항들인데 일단 내
+ 4. [2026-12-24] 15c70525 | Error Rate Under 5% | 나온 결과 중에서 오차율 평균이 5% 미만인 결과가 있어?
+ 5. [2026-12-24] 468e0771 | 거리 추정 이미지 한글 깨짐 분석 | 거리 추정 결과 아미지에서 거리 추정 지점의 명칭이 한글로되어 있어서 그런지 모르겠는데 [????] 26.7cm 와 같이 표현되는데 어떤게 문제인지 분석해줘
+ 6. [2026-12-22] 2ea792e7 | Marigold Algorithm Warning Analysis | 마리골드 알고리즘에서 다음 워닝이 발생하는데 문제없는 경고메시지야?
+ 7. [2026-12-23] 610f3cca | Export Chart 코드 분석 및 추천 항목 | export chart 코드를 수정해서 결과 도출이 필요한 항목에 대해서만 데이터 가공을 해서 결과 도출을 하고 싶은데
+ 8. [2026-12-23] 871eb360 | SW 보정 깊이값 활용 방법 | SW 보정에서 깊이값을 보정으로 사용할 때 사각형 영역과 점을 어떻게 저리하고 만약 보정용 gt 값이 여러개 있으면 모두를 한번에 사용하는지 개별로 사용해서 보정하는지 알려줘
+ 9. [2026-12-22] adbe2532 | MDPI Sensors Paper Review | 작성된 v5 논문에 대해서 mdpi 센서 저널의 리뷰어가 되어 평가해줘(저자명·소속·이메일·연구비 과제 정보 플레이스홀더 내용은 제외)
+10. [2026-12-22] 4c97e385 | D3.0 Algorithm Test Results Verification | D3.0에 대해서 전체 알고리즘의 결과를 도출했는데 test_result 결과가 잘 도출됬는지 확인해줘
+11. [2026-12-22] 8f3ad4f4 | Inference Time Measurement Breakdown | 현재 코드에서 추론시간은 이미지 입력부터 추론, 절대 거리 계산 후 결과 도출 전과정 중에서 어떤 추론시간을 기록하고 있어?
+12. [2026-12-22] 63fa6502 | MDV Code Structure Analysis | MDV 코드를 분석해서 오류가 있거나 문제가 있는구조를 가지는 코드가 있는지 분석해줘
+13. [2026-12-21] e2ebbe4a | MDPI Sensors 논문 리뷰 평가 | 다시 작성된 논문 v4에 대해서 mdpi 센서 저널의 리뷰어가 되어 평가해줘(저자명·소속·이메일·연구비 과제 정보 플레이스홀더 내용은 제외)
+14. [2026-12-21] 438ce1fc | Camera Calibration Checkerboard Detection Issue | T2_D0.3_CA_S2, T2_D0.5_CA_S2에서 카메라 캘리브레이션 채커보드가 제대로 도출이 안되는 문제가 있는데 원인이 뭔지 분석해줘
+15. [2026-12-21] 2b5144b2 | MDPI Sensor Journal Peer Review | mdpi 센서 저널의 리뷰어가 되어서 작성된 논문을 평가해줘
+16. [2026-12-16] ee6a5326 | Data Collector와 Dataset Manager 통합 설계 | 지금 구현된 data_collector를 개선하려고 하는데
+17. [2026-12-21] 31cd0a00 | MDPI Sensors Paper Length Review | 논문파일이 기존에 TSN_GCL_D3QN_Sensors_Draft_v2, TSN_GCL_D3QN_Sensors_EN_Submission로 되어 있는데 파일을  TSN_GCL_D3Q
+18. [2026-12-17] 65662b10 | Camera Calibration Evaluation And Comparison | test_dataset 폴더 내에 카메라 캘리브레이션 촬영 후 결과를 가져왔는데 T2_D2.5_CA_S2(캘리 촬영 거리는 대략 1.5 내외) 를 주로 살펴보면되
+19. [2026-12-15] 9813e334 | Existing Papers Similar To My Idea | 출판된 논문 중에서 내가 제안한 아이디어와 비슷하거나 같은 아이디어를 가진 논문이 있어?
+20. [2026-12-14] cda730c5 | 산업용 카메라 및 센서 개발 목록 프롬프트 작성 | 개발할 기능 목록
+21. [2026-12-15] 8369a6bf | MDPI Sensors Paper Review | 현재 작성된 논문을 처음부터 mdpi sensors 리뷰어가 검토한다고 생각하고 논문 내용을 검토해줘
+22. [2026-12-14] 0fe92473 | Smart Factory to IIoT Paper Review | 논문 내용 중 스마트팩토리 키워드를 iiot로 변경하고 mdpi 센서에 제출할 논문이라 센서 네트워킹이라는 것을 고려한 상태에서 논문 리뷰어 입장에서 평가해줘
+23. [2026-12-11] fa66145b | V15 문서 검토 및 평가 | v15 문서에 대해서 한국어 문법, 어색한 표현, 어순, 이해가 어려운 표현 등이 사용되었는지 검토해주고
+24. [2026-12-13] dc219dca | 16x16 ToF 센서 도입 효과 | 혹시 16x16 Tof 센서 같은거를 도입하면 좀더 오차율 개선 효과가 있을 수 있을까?
+25. [2026-12-13] 6264647e | V17 과 교수님 피드백 비교 분석 | v17 버전과 v17-교수님피드백(메모)를 비교 분석해서 v17과 다르게 어느 부분이 직접적으로 수정되어 있는 지 정리해주고,  메모 내용을 기준으로 어떻게 수정해야 할지 분석해줘
+26. [2026-12-11] 9e6a14aa | 주토스 질의사항 답변서 검토 | [주토스 질의사항 답변서 최종 점검사항]
+27. [2026-12-10] 40b00048 | 순천향대학교 연구개발 답변서 평가 | 순천향대학교 연구 개발에 대한 문의사항 답변서_v9을 비전공자가 봤을때 이해할 수 있는 수준으로 작성했는지 평가해주고 의견알 알려줘
+28. [2026-12-09] 5607168d | 순천향대학교 연구개발 문서 검토 및 수정 | 순천향대학교 연구 개발에 대한 문의사항 답변서_v2.docx를 작성하고 있는데 문서의 내용 분석해보고 본문에서 파란글씨로 되어 있는 부분을 고려해서 수정을 진행한 다음
+29. [2026-12-03] 1cf4ade1 | 모듈 가이드 분리 및 문서 수정 | 오늘 수정사항 정리해서 버전 파일이나 모듈 가이트 파일이랑 리드미 수정해줘
+30. [2026-12-08] d0f2f356 | Sensors 논문 초안 리뷰 | sensors 저널용 논문 초안을 파일을 리뷰어 입장에서 평가해줘
+31. [2026-12-08] 4b0af9ac | Paper Review and Feedback | 지금 작성된 논문을 리뷰어 입장에서 다시 분석해줘 보완해야할 부분을 알려줘
+32. [2026-12-08] b6aa538a | MDPI Sensors vs Scientific Reports | 저널을 mdpi 센서와 사이언티픽 리포트 중에서 고민중인데 어떻게 생각해
+33. [2026-12-08] a3e2401b | 논문 소개 PPT 내용 정리 | 작성한 논무에 대해서 간단하게 소개하는 ppt를 만들고 싶은데 내용은 주로 어떤 문제를 어떤기법을 사용해서 개선했고 기존과 비교해서 다음과 같은 성능이 나왔다 정도의 내용만 답겨 
+34. [2026-12-07] c0c7de4c | TSN 기반 AI 비전 오프로딩 논문 구성 정리 | 배경: 스마트 팩토리 도입, 공장 자동화, 주로 AI 비전 기반 제어, 센성을 통한 모니터링 및 자동화가 이루어지면서 시간민감형 생산 공장 제어 기술 중요해짐 그래서 TSN네트워크
+35. [2026-11-04] 419a48c3 | FastAPI Web Server Code Analysis | 
+36. [2026-11-24] 6654ed2a | Export Chart Short Range Inference Failure | export_chart로 metadepth랑 patchrefiner의 short range 추론 결과가 안나오는데 원인을 분석해줘
+37. [2026-12-03] a8a072c1 | Dataset Manager Angle Injection | 데이터셋 메니저가 업데이트 되면서 데이터세트 이미지에 촬영 앵글 값을 저장할 수 있도록 개선됬는데 기존에 별도로 코드로 생성해서 매핑한 파일이 있는데 한번만 데이터 세트에 직접 주
+38. [2026-12-02] 1b0a0a81 | ToF 8x8 센서와 RGB 카메라 정합 검증 스크립트 작성 | 8×8 ToF 존 센서(예: VL53L5CX/L8CX)와 단안 RGB 카메라 이미지 간의 정합(Alignment) 기능을 검증하기 위한 단일 테스트용 Python 스크립트(`tes
+39. [2026-12-02] bc129afe | Depth Estimation Save Format Refactoring | 우선 깊이 추정 결과를 선택적으로 저장할 수 있도록 수정하고 싶은데  먼저 어떻게 개선할지 정리부터 할게
+40. [2026-12-01] d6297d49 | GitHub README Generation | 깃허브에 업로드 할 리드미 하나 만들어줘
+41. [2026-12-01] 001ba9af | Gitignore Setup For AI Projects | 깃허브에 리파지토리를 만들어서 푸시를 할 계획인데 gitignore 파일을 만들고 있어
+42. [2026-11-23] eb0479bb | Excute All Py Modification | excute_all.py를 수정해서 1번부터 7번 알고리즘에 대해 모두 실행가능하도록 해줘
+43. [2026-11-30] b726d045 | Hikrobot 카메라 거리 추정 GUI 설계 | 카메라를 직접 연결해서 리얼 타임으로 거리 추정을 수행하는 코드를 작성하고 싶은데 우선 기능 설계 부터 진행하자
+44. [2026-11-24] 982461f5 | 프로젝트 2차 리팩토링 계획 정리 | 프로젝트의 2차 리팩토링을 수행하고 싶은데 리팩토링할 내용을 정리해줄게
+45. [2026-11-26] 38bc223a | PyTorch Device Mismatch Error Fix | ######################################################################
+46. [2026-11-26] 3359f3bc | ZoeD_K 모델 결과 추가 코드 작성 | export_chart_datasets.py를 실행 후 도출되는 결과파일에 빠진 모델이 1개 발견했는데 다른 알고리즘들의 결과를 다 삭제한 상태야 그래서 딱 그 알고리즘 내용만 추
+47. [2026-11-25] 3fce471e | DepthAnythingV2 Indoor Large Performance Test | 1. FP16(autocast) 적용으로 FP32 커널 병목 여부 확인
+48. [2026-11-25] 0ffc9692 | Update Version Md File | version.md를 수정해서 3.1.1 버전으로 requres 파일을 정리한거와 zoedepth 이름 잘못된거 수정한 내용 추가해줘
+49. [2026-11-12] eb73db7c | Refactoring Depth Estimation Project Structure | 프로젝트 폴더 내에 있는 1_main_unidepth.py와 2_main, 3_main에서 공통된 기능인 파일 입출력을 통한 시나리오 데이터셋의 이미지를 불러와 절대 거리 추정 후
+50. [2026-11-23] 023ec5ca | TSN 기반 엣지 오프로딩 연구 | 산업용 에지 컴퓨팅 환경에서 TSN(Time-Sensitive Networking) 기반 작업 오프로딩 및 네트워크 공동 최적화 연구
+51. [2026-11-23] cac94581 | Scenario Performance Comparison Code | result 폴더에 있는 시나리오 결과 파일을 바탕으로 시나리오 별로 알고리즘 성능을 비교 분석할 수 있는 그래프를 생성하는 코드가 필요할거 같아
+52. [2026-11-16] ad9d6a8a | Simulation Parameters Table From Config | config에서 기본값을 기준으로 시뮬레이션 파라미터 대한 내용을 ppt에 넣을 수 있게 표로 만들어줘
+53. [2026-11-23] 5886f1c4 | Simulation Parameter Summary And Explanation | 시뮬레이션의 모든 파라미터에 대해서 표로 정리해주고 모든 파라미터에 대해 어떤 기능(역할)을 하는지 설명을 정리해줘
+54. [2026-11-09] 946ea603 | Traffic Characteristic Analysis For Type2 | 2202_174830_defulat 실행 결과에서 그래프 c에서 type2의 대드라인 미싱 비율이 100에서 낮아지기는 했는데 type2_payload_range_kb: Tuple
+55. [2026-11-17] 033f0576 | Monocular Metric Depth Estimation Chart Dataset Export Script | 단안 절대 깊이 추정(Monocular Metric Depth Estimation) 알고리즘 성능 비교 결과보고서 작성을 위해,
+56. [2026-11-12] b51fa0b6 | Monocular Metric Depth Estimation Benchmark Analysis Script | 단안 절대 깊이 추정(Monocular Metric Depth Estimation) 벤치마크 실험 결과를 통합 분석하여, 5종의 핵심 시각화 그래프(PNG)와 3종의 요약 결과표(
+57. [2026-11-10] f4a40e96 | 체커보드 생성 웹 프로그램 프롬프트 작성 | 프로젝트 폴더 안에 checker라는 폴더를 만들고 그 안에 이미지 캘리브레이션에 필요한 체커보드를 생성할 수 있는 웹기반의 코드를 작성해줘
+58. [2026-11-02] 0825a079 | TSN Benchmark Results Analysis | 3의 1에 대해서 15개의 디바이스에 대해서도 수행해서 결과를 도출했는데 여전히 100% 미싱 레이트를 보여줘
+59. [2026-10-26] b2b340e1 | TSN-Based Edge Offloading D3QN | # Role & Objective

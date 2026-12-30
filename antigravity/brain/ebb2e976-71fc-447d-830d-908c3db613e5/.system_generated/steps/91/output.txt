@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+[EN v12] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v12.docx
+[KR v12] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v12.docx
+EN v12 VERIFIED OK: changed_p=[39, 40, 58, 118, 136], changed_cell=[(12, 7, 1)]
+KR v12 VERIFIED OK: changed_p=[39, 40, 58, 120, 139], changed_cell=[(11, 7, 1)]
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 16:47 TSN_GCL_D3QN_Sensors_Draft_en_v12.docx
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 16:47 TSN_GCL_D3QN_Sensors_Draft_kr_v12.docx

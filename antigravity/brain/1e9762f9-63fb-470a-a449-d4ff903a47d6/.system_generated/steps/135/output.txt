@@ -1,0 +1,84 @@
+Command exited with code 0.
+
+Command output:
+=== TSN_GCL_D3QN_Sensors_Draft_en_v10.docx ===
+  P#16: ['Table 14', 'Tables 15–18'] | ICDV Basin Diagnosis & Multi-Fidelity Verification Suite: We isolate why on-policy GCL-PPO remains t
+  P#36: ['Table 17'] | Separating standard timing bounds [55,56] from assumed representative simulation parameters (Table 2
+  P#39: ['Table 15A', 'Table 17'] | For data-parallel partial offloading um ∈ {0, 0.25, 0.50, 0.75, 1.0} and shared egress slot sm ∈ {2,
+  P#40: ['Table 14'] | At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in
+  P#41: ['Table 17B', 'Table 16A'] | Equation (5)'s right-hand expansion cancels um Wm, creating (i) a multi-node vision congestion exter
+  P#43: ['Table 15B'] | Per-cycle sensor-node energy Etot,m = Elocal,m + Etx,m + Ewait,m combines CMOS local SoC DVFS comput
+  P#44: ['Table 14'] | Table 3. (Part A) Sensor-node energy accounting boundary and IEEE 802.3az 5GBASE-T EEE scope; (Part 
+  P#53: ['Table 18B'] | While Dedge,q(t) and bburst(t) inside the 9-D per-node state st,m expose prior-cycle macro congestio
+  P#60: ['Table 18'] | Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4
+  P#98: ['Tables 14–16', 'Table 14'] | Next, we conducted five structural model-fidelity and causality verifications across all ten seeds (
+  P#99: ['Table 16A'] | Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default (Mean
+  P#103: ['Table 14'] | Table 14. Ten-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) verification on defa
+  P#105: ['Tables 15–18', 'Table 15', 'Table 16', 'Table 17', 'Table 18'] | Third, Tables 15–18 report our ten-seed zero-retraining verification suite on the saved final-episod
+  P#106: ['Table 15'] | Table 15. Ten-seed protocol-level model-fidelity verification: frame-level Ethernet MTU/guard-band/g
+  P#108: ['Table 16'] | Table 16. Ten-seed deployable causal-DVFS (Part A) and empirical compound safety-stress verification
+  P#110: ['Table 17'] | Table 17. Ten-seed device-queue sensitivity (Lindley-type deadline-window service approximation, non
+  P#112: ['Table 18'] | Table 18. Ten-seed 2×2 component role-separation analysis (all four upper/lower combinations under i
+  P#115: ['Table 18A'] | Complementary hierarchical roles, MEC sharing, and energy trade-offs: The 2×2 role-separation result
+  P#116: ['Tables 15–17', 'Table 15A', 'Table 17B', 'Table 16A', 'Table 16B', 'Table 17A'] | Model fidelity, causality, timing, and queue sensitivity: Tables 15–17 highlight four practical depl
+  P#117: ['Table 18B'] | Limitations and future work: All findings are bounded to our single-hop analytical simulation scope:
+  P#124: ['Tables 14–18'] | Data Availability Statement: The simulation code, configuration files, evaluation scripts, and aggre
+  P#129: ['Table 16B', 'Table 16B'] | Remark (Separation of Formal Guarantees from Empirical Stress Tests & Failure Boundaries). Empirical
+  P#131: ['Tables 14–18'] | Implementation & Evaluation Protocol: (1) Platform: Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2),
+  P#134: ['Tables 14–18'] | Table A2. Reproducibility configuration summary for the supplementary verification suites (Tables 14
+  P#135: ['Tables 14–18'] | *Common seed set across all suites: {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77}; per-seed CRN e
+  T#3: ['Table 17'] | Std/Ind: wm. Assumed: ROI tiles, Cm, Markov burst, τmerge=0 (tested Table 17).
+  T#13: ['Table 15B'] | Sensor-side access-link PHY (5GBASE-T; verified w/ LPI transitions in Table 15B)
+  T#13: ['Table 14'] | Preemptive RT thread + work-conserving weighted Linux CFS / GPS pool (10-seed verified, Ta
+  T#20: ['Table 18'] | Static topology position (per-M training; cross-M zero-shot tested Table 18)
+  T#20: ['Table 16A'] | Closed-form Eq. (6) slack scaling (causal nominal; estimator-tested Table 16A)
+  T#39: ['Table 14'] | Work-Conserving MEC (Table 14)
+  T#39: ['Table 15A'] | Frame-Level Ethernet MTU / GB (Table 15A)
+  T#39: ['Table 15B'] | Detailed 5GBASE-T LPI (Table 15B)
+  T#39: ['Table 15'] | Deployable Causal-DVFS (Table 15C)
+  T#39: ['Table 15'] | Compound Safety Stress (Table 15D)
+  T#39: ['Table 16A'] | Device-Queue Sensitivity (Table 16A)
+  T#39: ['Table 16B'] | ROI Merge Overhead (Table 16B)
+  T#39: ['Table 17A'] | 2×2 Role Separation (Table 17A)
+  T#39: ['Table 17B'] | Cross-M Zero-Shot (Table 17B)
+=== TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx ===
+  P#15: ['표 14', '표 15–18'] | •  ICDV 함정 규명 및 다중 충실도 검증: 식 (5) 하 10/10 전 시드 GCL-PPO Type 3 고착 원인을 규명하고, 10-시드 재학습 WC-MEC(표 14)와 프레
+  P#35: ['표 17'] | 표준 시간 엄격성[55,56]과 대표적 가정 시뮬레이션 파라미터를 명확히 구분하여(표 2) M대 센서를 ℳ1, ℳ2, ℳ3로 분할한다(Wm = Tm · Cm Mcycles). (1
+  P#39: ['표 15A', '표 17'] | 데이터 병렬 부분 오프로딩 um ∈ {0, 0.25, 0.50, 0.75, 1.0}과 공유 송출 슬롯 sm ∈ {2, …, 8}(Type 1은 연속 Protected Window 
+  P#40: ['표 14'] | MEC 서버 변수는 물리 단위(Wm, Bedge: Mcycles; Fedge, fedge,m: GHz = Mcycles/ms; 지연: ms)와 갱신 순서((i) 사이클 초 Bedg
+  P#41: ['표 16B', '표 15'] | 식 (5)의 um Wm 소거는 비전 혼잡 외부효과와 Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc,base,m <
+  P#43: ['표 15B'] | 총 센서 에너지 Etot,m = Elocal,m + Etx,m + Ewait,m은 센서 SoC DVFS 연산·스톨(식 (8), κ = 0.125 W/GHz3, Plocal = 1.
+  P#44: ['표 14'] | 표 3. (Part A) 센서 노드 에너지 측정 경계 및 IEEE 802.3az 5GBASE-T EEE 적용 범위; (Part B) 기본 MEC 공유 모델(식 (3)–(5))과 1
+  P#53: ['표 18B'] | 9차원 노드별 상태 st,m의 Dedge,q(t)·bburst(t)는 직전 사이클 혼잡만 나타내므로, 3차원 클래스 문맥 cctx(t) = [meank∈ℳ_2(T̂k/800), m
+  P#57: ['표 16B'] | 하위 CNC는 (−vm, wm, am) 순으로 노드를 순회한다. (1) Type 1 안전 쉴드는 (τ̂loc,full,m, wm, Qm)에 따라 τ̂loc,full,m > θctr
+  P#61: ['표 18'] | 실험은 Intel Xeon Gold 6230(2.10 GHz, 40 논리 스레드, 62 GiB RAM), NVIDIA RTX 3060(12 GB), Python 3.12.3, Py
+  P#100: ['표 14–16', '표 14'] | 이어 다섯 가지 구조적 모델 충실도·인과성 검증을 전 10-시드로 수행하였다(표 14–16). 첫째, 식 (1) 오버플로우 계수 {1.0, 1.5, 2.0, 2.5} 스윕에서 완전
+  P#101: ['표 16A'] | 표 13. 10-시드 CRN Zero-Shot 배포 비이상성 강건성 요약 (default, Mean; 기본 식 (6) DVFS 기준, 인과적 DVFS는 표 16A)
+  P#105: ['표 14'] | 표 14. 10-시드 재학습 Work-Conserving 비상쇄 MEC 공유(WC-MEC) 검증 (default & congested_edge, Mean ± Std, n = 10,
+  P#107: ['표 15–18', '표 15', '표 16', '표 17'] | 셋째, 표 15–18은 5.1절에서 학습된 최종 에피소드(ep = 250) 체크포인트를 재학습 없이 평가한 10-시드 다중 검증 결과를 정리한다(각 실험의 체크포인트 출처·재학습 
+  P#108: ['표 15'] | 표 15. 10-시드 프로토콜 수준 모델 충실도 검증: 프레임 단위 이더넷 MTU·가드밴드·게이트 폐쇄(Part A) 및 정밀 5GBASE-T LPI(Part B) (5.1절 최종
+  P#110: ['표 16'] | 표 16. 10-시드 배포 가능 인과적 DVFS(Part A) 및 경험적 복합 안전성 스트레스 검증(Part B) (5.1절 최종 에피소드 ep = 250 체크포인트 무재학습 평가
+  P#112: ['표 17'] | 표 17. 10-시드 단말 큐 민감도(마감 창 서비스 근사 Lindley형 모델·비영 Qm(0)·고지속 계수) 및 Type 2 ROI 분할·병합 오버헤드 민감도 (0 < um < 
+  P#114: ['표 18'] | 표 18. 10-시드 2×2 구성요소 역할 분리 분석(동일 CRN 스트림 하 4조합 전체 대조) 및 Cross-M Zero-Shot 전이 평가 (default M = 15 체크포인
+  P#117: ['표 18A'] | 계층 간 상호보완적 역할, MEC 공유 및 에너지 트레이드오프: 2×2 역할 분리 결과(표 18A)는 상위 학습형 D3QN 오프로더와 하위 결정론적 CNC 소프트 패킹이 전체 성능
+  P#118: ['표 15–17', '표 15A', '표 17B', '표 16A', '표 17A'] | 모델 충실도, 인과성, 실시간성 및 큐 민감도: 표 15–17은 네 가지 공학적 시사점을 제공한다. 첫째, 1,500 B UDP/IPv4 프레임 분할·가드밴드·엄격 9 ms 폐쇄(
+  P#119: ['표 17B'] | 한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 하드웨어 실측 PHY 트레이스·하드웨어 FIFO 
+  P#127: ['표 14–18'] | Data Availability Statement: 본 연구의 시뮬레이션 코드, 설정 파일, 평가 스크립트 및 시드별 집계 요약 통계(표 14–18 추가 검증 실험군의 설정·시드 
+  P#132: ['표 16B', '표 16B'] | 참고 (형식 증명과 경험적 검증의 분리 및 실패 경계). 5.6절 실측치는 위 εsync = 0 형식 증명과 엄격히 별개의 경험적 검증이다: 정상 60,000 사이클(δmax = 
+  P#134: ['표 14–18'] | 구현 및 평가 프로토콜: (1) 환경: Python 3.12.3, PyTorch 2.15.0+cu132(CUDA 13.2), Gymnasium 1.4.0, NumPy 2.5.4; 
+  P#137: ['표 14–18'] | 표 A2. 추가 검증 실험군(표 14–18)의 체크포인트·재학습 여부·변경 설정 및 CRN 시드 재현성 요약
+  P#138: ['표 14–18'] | *공통 시드 집합: {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77}; 시드별 CRN 평가 에피소드 시드 = 10000 + 100i + ep 
+  T#2: ['표 17'] | 표준/산업: wm. 가정: ROI 타일·Cm·버스트·τmerge=0(표 17)
+  T#12: ['표 15B'] | 센서 측 액세스 링크 PHY(5GBASE-T; 정밀 LPI 표 15B 검증)
+  T#12: ['표 14'] | 선점형 RT 스레드 + 작업보존형 Linux CFS/GPS 풀 (표 14 10-시드 검증)
+  T#19: ['표 17'] | 정적 위치 인덱스 (M별 학습; cross-M Zero-Shot 표 17 검증)
+  T#19: ['표 15'] | 식 (6) 병렬 슬랙 산출 (정상 완전 인과; 추정기 표 15C 검증)
+  T#38: ['표 14'] | Work-Conserving MEC (표 14)
+  T#38: ['표 15A'] | 프레임 MTU·가드밴드 (표 15A)
+  T#38: ['표 15B'] | 정밀 5GBASE-T LPI (표 15B)
+  T#38: ['표 15'] | 배포 가능 인과적 DVFS (표 15C)
+  T#38: ['표 15'] | 복합 안전성 스트레스 (표 15D)
+  T#38: ['표 16A'] | 단말 큐 민감도 (표 16A)
+  T#38: ['표 16B'] | ROI 병합 오버헤드 (표 16B)
+  T#38: ['표 17A'] | 2×2 역할 분리 (표 17A)
+  T#38: ['표 17B'] | Cross-M Zero-Shot (표 17B)

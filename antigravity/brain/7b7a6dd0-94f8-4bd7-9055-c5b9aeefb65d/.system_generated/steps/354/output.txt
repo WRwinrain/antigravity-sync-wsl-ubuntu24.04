@@ -1,0 +1,12 @@
+The search for "hal-05839476 DOI LCN67947" returned the following summary:
+The identifiers you provided point to different systems:
+
+* **`10.1109/LCN67947`** is an IEEE conference publication prefix associated with the **IEEE 51st Conference on Local Computer Networks (LCN 2026)**[1]. 
+* **`hal-05839476`** (or the prefix `hal-`) corresponds to an open-access document identifier from the French **HAL (Hyper Articles en Ligne)** archive, though this specific ID does not currently return an active record in the database. 
+
+If you are looking for a specific paper presented at IEEE LCN 2026 that has been cross-archived or referenced, please check the exact HAL identifier digits or the corresponding IEEE paper DOI (which typically ends with specific article numbers like `10.1109/LCN67947.2026.xxxxxxx`)[1].
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX-HdNlXBSwaaHUVzFvFR_gEHgbfvImQAwCbGt8sWHrnnznP16pIf_5ZrwkPY1I06YQgI2P3VfYV2IlFOPHhPgEX02E7YlyZnnZKUM4XCS0l0MtjvclJM8pXlG07XxV-BvJwLmMWKQLgF3P204k5ECq0mP6rlrghcSDmzS7kam5s5TvzXQytwsDKxOgqlUHc9MZ3aqv5_TTKBpHYt4_vlvw3TXGt7uHTai7WgapzVigTpMMq2rDEf7jjdvvd0f5NUhiHmBF7pt-4-DjnLUdyXZm83fhtu7mEKe1mrF)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

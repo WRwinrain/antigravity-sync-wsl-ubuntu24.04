@@ -1,0 +1,19 @@
+Command exited with code 1.
+
+Command output:
+==========================================================================================
+AUDIT: EN v11 (TSN_GCL_D3QN_Sensors_Draft_en_v11.docx)
+  python-docx load OK: 197 paragraphs, 40 tables
+  Page: w=11906, ml=720, mr=720, printable=10466 dxa (184.61 mm)
+  ALL 40 TABLES PASSED: 0 overflows, exact tblW==sumGrid==rowTcW, canonical tblPr order!
+==========================================================================================
+AUDIT: KR v11 (TSN_GCL_D3QN_Sensors_Draft_kr_v11.docx)
+  python-docx load OK: 199 paragraphs, 39 tables
+  Page: w=12240, ml=979, mr=979, printable=10282 dxa (181.36 mm)
+  ALL 39 TABLES PASSED: 0 overflows, exact tblW==sumGrid==rowTcW, canonical tblPr order!
+
+=== EN v11 Algorithm 1 Detailed Check ===
+  vertAlign count: v10=82, v11=81, exact_match=False
+Traceback (most recent call last):
+  File "<string>", line 92, in <module>
+AssertionError: vertAlign mismatch!

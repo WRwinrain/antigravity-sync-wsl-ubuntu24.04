@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+P46: 'stic MINLP over a 70^M factored joint acti'
+P52: 't cctx(t) = [meank∈ℳ_2(Tk/800), meank∈ℳ_2('
+P52: 'wk/20), meank∈ℳ_1(18·Tk/800)] and sta'
+P92: 'hing each cycle (O(4^{N2}·N2³); not a glob'
+T12R8C2: 'ive Type 2/3 using F_rem = Fedge(1 − t1,pr'
+T19R7C0: ']; factored space 70^M → 5^M)'
+T19R7C1: ']; factored space 70^M → 5^M)'
+T19R7C2: ']; factored space 70^M → 5^M)'
+T19R7C3: ']; factored space 70^M → 5^M)'
+T25R8C4: '4^{N2} enum'
+T25R8C8: '4^{N2}×Hung.'
+T25R8C9: 'O(4^{N2} N2³)'
+P13 d_h^2 check: h(sub=True) 2(sup=True)
+P56 d_h^2 check: h(sub=True) 2(sup=True)
+P56 d_h^2 check: h(sub=True) 2(sup=True)

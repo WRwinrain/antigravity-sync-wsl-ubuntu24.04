@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+=== BLOCK C ===
+ideal_0pct keys: ['oracle', 'causal']
+  oracle: GCL R=-3.36 T2M=11.58% T1M=0.00% | C1 R=-5.91
+  causal: GCL R=-3.36 T2M=11.58% T1M=0.00% | C1 R=-5.91
+noise_5pct keys: ['oracle', 'causal']
+  oracle: GCL R=-3.54 T2M=11.77% T1M=0.00% | C1 R=-6.31
+  causal: GCL R=-3.68 T2M=12.08% T1M=0.00% | C1 R=-6.52
+noise_10pct keys: ['oracle', 'causal']
+  oracle: GCL R=-3.71 T2M=11.89% T1M=0.00% | C1 R=-6.68
+  causal: GCL R=-4.27 T2M=13.42% T1M=0.00% | C1 R=-7.28
+noise_20pct_th85 keys: ['oracle', 'causal']
+  oracle: GCL R=-4.32 T2M=12.53% T1M=0.48% | C1 R=-7.69
+  causal: GCL R=-5.90 T2M=16.41% T1M=0.48% | C1 R=-9.10
+noise_20pct_th80 keys: ['oracle', 'causal']
+  oracle: GCL R=-4.43 T2M=13.14% T1M=0.00% | C1 R=-7.84
+  causal: GCL R=-6.05 T2M=17.16% T1M=0.00% | C1 R=-9.21
+drift_100us keys: ['oracle', 'causal']
+  oracle: GCL R=-4.24 T2M=12.60% T1M=0.00% | C1 R=-6.95
+  causal: GCL R=-4.25 T2M=12.59% T1M=0.00% | C1 R=-6.97
+=== BLOCK D ===
+default_noise20_drift100_th85       | GCL R=-6.43 T2M=17.16% T1M=0.44% | 2P R=-8.34 T2M=23.35% | C1 R=-9.61
+default_noise20_drift100_th80       | GCL R=-6.59 T2M=17.81% T1M=0.00% | 2P R=-8.47 T2M=24.12% | C1 R=-9.80
+congested_noise20_drift100_th85     | GCL R=-20.57 T2M=51.21% T1M=0.44% | 2P R=-25.44 T2M=63.67% | C1 R=-26.67
+congested_noise20_drift100_th80     | GCL R=-20.90 T2M=52.31% T1M=0.00% | 2P R=-25.55 T2M=64.23% | C1 R=-26.63
+strict_noise20_drift100_th85        | GCL R=-5.00 T2M=30.28% T1M=0.49% | 2P R=-5.67 T2M=33.50% | C1 R=-6.27
+strict_noise20_drift100_th80        | GCL R=-5.40 T2M=32.72% T1M=0.00% | 2P R=-5.98 T2M=35.72% | C1 R=-6.63

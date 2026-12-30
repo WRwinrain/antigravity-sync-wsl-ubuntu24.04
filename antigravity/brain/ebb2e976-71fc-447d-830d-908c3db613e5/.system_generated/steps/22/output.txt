@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+default          | cnc_only | offloads=320 | cand_missed=3199 | chosen_switch_missed=  0
+default          | random_u | offloads=376 | cand_missed=3205 | chosen_switch_missed=  0
+heavy_vision     | cnc_only | offloads=556 | cand_missed=3963 | chosen_switch_missed=  0
+heavy_vision     | random_u | offloads=540 | cand_missed=3969 | chosen_switch_missed=  0
+strict_deadline  | cnc_only | offloads=240 | cand_missed=2288 | chosen_switch_missed=  0
+strict_deadline  | random_u | offloads=289 | cand_missed=2292 | chosen_switch_missed=  0
+congested_edge   | cnc_only | offloads=319 | cand_missed=3213 | chosen_switch_missed=  0
+congested_edge   | random_u | offloads=376 | cand_missed=3207 | chosen_switch_missed=  0
+large_scale      | cnc_only | offloads=598 | cand_missed=5745 | chosen_switch_missed=  0
+large_scale      | random_u | offloads=752 | cand_missed=5752 | chosen_switch_missed=  0

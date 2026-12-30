@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 81
+    print(f"  Tables: {len(root.findall(\".//w:tbl\", NS))} total, errors={len(tbl_errs)}, min_table_font={min_tbl_pt} pt")
+                                         ^
+SyntaxError: unexpected character after line continuation character

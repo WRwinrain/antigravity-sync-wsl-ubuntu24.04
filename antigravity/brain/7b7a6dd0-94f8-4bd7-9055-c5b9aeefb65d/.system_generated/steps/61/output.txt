@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+=== TABLE 31 ===
+R0: Deployment Condition / Perturbation | GCL-D3QN (Rep / T2M%) | CNC-Only (Rep / T2M%) | GCL-PPO (Rep / T2M%) | GCL T1M% | GCL TSN%
+R1: Ideal Baseline (δ=0%, σsync=0 μs, K=10 ms) | -3.36 / 11.58% | -5.91 / 20.69% | -10.71 / 14.65% | 0.00% | 98.7%
+R2: Payload Prediction Noise (±10%) | -3.71 / 11.89% | -6.68 / 22.12% | -11.10 / 14.82% | 0.00% | 97.8%
+R3: Payload Prediction Noise (±20%, θctrl=0.85) | -4.32 / 12.53% | -7.69 / 23.46% | -11.42 / 14.79% | 0.48% | 97.1%
+R4: ↳ Analytical Margin θctrl=0.80 (±20% Noise) | -4.43 / 13.14% | -7.84 / 24.24% | -11.56 / 15.57% | 0.00% | 97.1%
+R5: IEEE 802.1AS Clock Drift (σsync=50 μs) | -3.77 / 12.04% | -6.43 / 21.26% | -11.33 / 15.18% | 0.00% | 98.1%
+R6: IEEE 802.1AS Clock Drift (σsync=100 μs) | -4.24 / 12.60% | -6.95 / 21.82% | -11.94 / 15.72% | 0.00% | 97.5%
+R7: Semi-Static GCL Reconfig Period (K=20 ms) | -11.66 / 23.10% | -12.27 / 28.89% | -21.67 / 26.94% | 0.00% | 87.5%
+R8: Semi-Static GCL Reconfig Period (K=50 ms) | -15.06 / 29.94% | -15.06 / 33.64% | -25.84 / 34.61% | 0.00% | 80.9%
+R9: Semi-Static GCL Reconfig Period (K=100 ms) | -16.16 / 31.95% | -15.80 / 34.78% | -27.21 / 36.82% | 0.00% | 78.5%
+=== TABLE 32 ===
+R0: Scenario | Method | Rep ↑ | T2 Miss ↓ | T2P99 | EdgeQ | T3Lat | CPU% (1/2/3) | pt / pW (Rep; T2 pW)†
+R1: default | GCL-PPO (Baseline) | -5.28±0.87 | 11.34±1.77% | 18.44 | 0.14 | 3.00 | 48/50/2 | R:0.0041/0.0098; T2:0.5566
+R2:  | CNC-Only (No RL) | -6.07±0.31 | 19.23±0.71% | 19.61 | 0.28 | 2.98 | 48/48/4 | R:<0.001/0.0020; T2:0.0020
+R3:  | CNC-2Pass (Iter. BR) | -4.81±0.31 | 15.10±0.71% | 19.47 | 0.23 | 2.95 | 48/48/4 | R:0.0147/0.0137; T2:0.0020
+R4:  | GCL-D3QN (Proposed) | -4.23±0.65 | 12.18±1.24% | 18.68 | 0.16 | 2.87 | 48/50/2 | Reference
+R5: congested_edge | GCL-PPO (Baseline) | -30.64±5.79 | 56.96±9.22% | 26.84 | 3.05 | 5.08 | 48/47/5 | R:<0.001/0.0039; T2:0.0059
+R6:  | CNC-Only (No RL) | -25.53±0.61 | 55.50±0.92% | 25.78 | 3.60 | 3.84 | 48/49/3 | R:<0.001/0.0020; T2:0.0020
+R7:  | CNC-2Pass (Iter. BR) | -23.66±0.56 | 51.00±0.94% | 25.45 | 3.17 | 3.72 | 48/49/3 | R:<0.001/0.0020; T2:0.0020
+R8:  | GCL-D3QN (Proposed) | -21.00±0.73 | 45.43±1.16% | 25.01 | 2.09 | 3.05 | 48/50/2 | Reference
+=== TABLE 33 ===
+R0: Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard | Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard
+R1: Scenario & Frame Mode | GCL-D3QN (Rep / T2M%) | CNC-2Pass (Rep / T2M%) | CNC-Only (Rep / T2M%) | TSN% (GCL / 2P / C1) | T1M% (All) | pW vs. 2Pass (Rep / T2M)
+R2: default | Payload (Eq. 1) | -3.36 / 11.58% | -4.10 / 15.77% | -5.91 / 20.69% | 98.7 / 98.8 / 98.8 | 0.00% | 0.0840 / 0.0039
+R3: default | 9000 B Jumbo UDP | -3.87 / 12.04% | -4.77 / 16.44% | -6.56 / 21.29% | 97.0 / 96.7 / 96.7 | 0.00% | 0.0645 / 0.0080
+R4: default | 1500 B L2 + GB | -3.85 / 12.00% | -4.79 / 16.54% | -6.60 / 21.37% | 96.8 / 96.4 / 96.4 | 0.00% | 0.0645 / 0.0039
+R5: default | 1500 B UDP + GB | -4.23 / 12.34% | -5.33 / 17.13% | -7.15 / 21.93% | 95.4 / 94.6 / 94.4 | 0.00% | 0.0273 / 0.0039
+R6: default | 1500 B UDP + Strict 9 ms | -7.09 / 15.63% | -8.75 / 21.01% | -10.68 / 25.73% | 95.7 / 95.1 / 95.0 | 0.00% | 0.0039 / 0.0020
+R7: heavy_vision | 1500 B UDP + GB | -19.41 / 27.11% | -24.71 / 37.71% | -27.86 / 43.17% | 74.3 / 66.8 / 64.7 | 0.00% | 0.0039 / 0.0020
+R8: heavy_vision | 1500 B UDP + Strict 9 ms | -29.63 / 35.18% | -36.55 / 46.42% | -39.91 / 51.43% | 85.0 / 82.3 / 81.7 | 0.00% | 0.0039 / 0.0020
+R9: Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi | Part B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sensi
+R10: Scenario & LPI Model | GCL-D3QN NIC Sav.% / E (J) | CNC-2Pass NIC Sav.% / E (J) | CNC-Only NIC Sav.% / E (J) | GCL ΔE vs. C1 | GCL TSN% / T1M% | Rep (GCL / 2P / C1)
+R11: default | 5G Spec (3.13% ref, Tmin=25.8 μs) | 85.8% / 0.0901 J | 85.8% / 0.0767 J | 85.8% / 0.0752 J | +19.8% | 98.7% / 0.00% | -3.59 / -4.33 / -6.13
+R12: default | Conservative Tmin=5.0 ms | 77.5% / 0.0976 J | 77.0% / 0.0846 J | 76.9% / 0.0832 J | +17.3% | 98.7% / 0.00% | -4.17 / -4.91 / -6.68
+R13: heavy_vision | 5G Spec (3.13% ref) | 79.2% / 0.1495 J | 78.9% / 0.1386 J | 78.9% / 0.1362 J | +9.8% | 91.4% / 0.00% | -15.49 / -19.10 / -21.77
+R14: heavy_vision | Conservative Tmin=5.0 ms | 76.2% / 0.1535 J | 75.9% / 0.1424 J | 75.9% / 0.1400 J | +9.6% | 91.4% / 0.00% | -15.65 / -19.24 / -21.89

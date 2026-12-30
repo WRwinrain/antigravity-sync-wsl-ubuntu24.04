@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+Table refs in body: ['Table 1', 'Table 10', 'Table 11', 'Table 12', 'Table 13', 'Table 14', 'Table 15', 'Table 16', 'Table 17', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9', 'Table A1', 'Table A2', 'Tables 11', 'Tables 13', 'Tables 14–15', 'Tables 14–17', 'Tables 15–16', 'Tables 15–17', 'Tables 9–10', 'Tables A1']
+Figure refs in body: ['Figure 1', 'Figure 1b', 'Figure 2', 'Figure 2b', 'Figure 3', 'Figure 3d', 'Figure 4', 'Figure 4a', 'Figure 5a–b', 'Figure 5b', 'Figure 5c', 'Figure 5c–d', 'Figure 5d', 'Figure 6', 'Figure 7', 'Figure 7a', 'Figure 7b']
+Algorithm refs in body: ['Algorithm 1']
+Used in text/tables but not in Abbreviations table: T1M
+Used in text/tables but not in Abbreviations table: T2M
+Used in text/tables but not in Abbreviations table: T1
+Used in text/tables but not in Abbreviations table: T2
+Used in text/tables but not in Abbreviations table: T3
+Used in text/tables but not in Abbreviations table: GB
+Used in text/tables but not in Abbreviations table: ZS
+Used in text/tables but not in Abbreviations table: BR
+Used in text/tables but not in Abbreviations table: CFS
+Used in text/tables but not in Abbreviations table: GVSP
+Used in text/tables but not in Abbreviations table: UDP
+Used in text/tables but not in Abbreviations table: IPv4
+Used in text/tables but not in Abbreviations table: IPDV
+Used in text/tables but not in Abbreviations table: PHY
+Used in text/tables but not in Abbreviations table: IEEE
+Used in text/tables but not in Abbreviations table: MLP
+Used in text/tables but not in Abbreviations table: Std
+"""
+Build v9 MDPI Sensors manuscripts (EN and KR) directly from v8 DOCX files,
+applying the vetted pre-submission refinements from v8_MDPI_Sensors_Review.md
+(keeping the manuscript title unchanged as confirmed):
+
+  1. Compress Abstract from 315 words to <=200 words (MDPI Sensors guideline),
+     preserving core technical strengths and using standard CNC terminology.
+  2. Fix IEEE 802.1Qcc acronym: Centralized Network Controller -> Configuration
+     (Abstract + Abbreviations table) and fix 4 alphabetical sorting errors in
+     the Abbreviations table (ICDV/ILP, GPS, O-RAN/ONNX, WCET/WSN).
+  3. Fix Introduction 'sub-2 ms' -> '2.0 ms' to match Table 2 / Proposition 1,
+     scope 'cannot adapt' claims, and tighten the 4 contribution bullets.
+  4. Clarify Look-Ahead reservation metadata causality & Section 5.6 payload
+     noise scope (i.i.d. uniform multiplicative noise on T_hat_m only; a_m and
+     b_burst unperturbed per envs/tsn_edge_env.py).
+  5. Motivate primary non-work-conserving MEC sharing and scope Table 14 WC-MEC
+     verification explicitly to default & congested_edge; fix seed 42 vs 10-seed
+     mean sensor-energy wording in Section 3.4 (+20.0% seed 42 / +20.5% mean).
+  6. Clarify 9-D per-node simulator state vs 13-D augmented policy input (no
+     unproven full-observability Markov claim), explicitly scope 70^M -> 5^M as
+     the learned factored action space, define hidden width d_h = 256, break
+     down complexity terms, and fix 'dh2' -> 'd_h^2'.
+  7. Clarify Table 10 raw p_t/p_W vs 8-metric Holm-Bonferroni family (matching
+     experiments/run_v5_full_pipeline.py STAT_METRICS_SEED and v5_master_report),
+     and frame Type 2 gains as relative deadline-miss reduction while explicitly
+     acknowledging substantial residual misses under MEC saturation (46.39% on
+     congested_edge).
+  8. Replace 'vision deadline reliability' with 'relative Type 2 deadline-miss
+     reduction' in Discussion/Conclusions and tighten Conclusions concisely.
+
+Outputs:
+  - /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+  - /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+import re
+import sys
+from typing import List, Optional, Tuple
+
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.shared import Pt
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "paper_scripts"))
+
+import docx_math_fmt  # noqa: E402
+from docx_math_fmt import append_formatted_runs  # noqa: E402
+
+# Preserve literal snake_case identifiers
+for _lit in ("arr_slot",):
+    if _lit not in docx_math_fmt.LITERAL_IDENTIFIERS:
+        docx_math_fmt.LITERAL_IDENTIFIERS.append(_lit)
+docx_math_fmt.LITERAL_IDENTIFIERS.sort(key=len, reverse=True)
+
+EN_IN = ROOT / "TSN_GCL_D3QN_Sensors_Draft_en_v8.docx"
+EN_OUT = ROOT / "TSN_GCL_D3QN_Sensors_Draft_en_v9.docx"

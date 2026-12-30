@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+T25 (10x10) font_pt=[7.5] | hdr: Policy
+T26 ( 9x12) font_pt=[7.5] | hdr: Method
+T27 (25x13) font_pt=[7.5] | hdr: Scenario
+T28 (16x 8) font_pt=[8.0] | hdr: Scenario
+T29 (22x10) font_pt=[7.5] | hdr: Scenario
+T30 ( 8x 8) font_pt=[8.0] | hdr: Method
+T31 (10x 6) font_pt=[8.0] | hdr: Deployment Condition / Perturbation
+T32 ( 9x 9) font_pt=[7.5] | hdr: Scenario
+T33 (15x 7) font_pt=[8.0] | hdr: Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard
+T34 (12x 7) font_pt=[8.0] | hdr: Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator
+T35 (18x 7) font_pt=[8.0] | hdr: Part A: Device-Queue Sensitivity — Virtual Proxy (Eq. 2
+T36 (20x 8) font_pt=[7.5] | hdr: Part A: 2×2 Component Role-Separation Analysis (Identic
+T37 (22x 7) font_pt=[8.0] | hdr: Ablation Comparison (Proposed vs.)
+T38 (10x 5) font_pt=[8.0] | hdr: Verification Experiment (Table)

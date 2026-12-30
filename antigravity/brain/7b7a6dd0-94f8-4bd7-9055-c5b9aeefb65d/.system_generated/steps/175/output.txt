@@ -1,0 +1,26 @@
+The search for ""10.1109/COMST.2026.3669216" OR "Edge-cloud collaborative computing on distributed intelligence and model optimization" Liu" returned the following summary:
+This references the comprehensive survey paper[1]:
+
+**Title:** *Edge-Cloud Collaborative Computing on Distributed Intelligence and Model Optimization: A Survey*[1]  
+**Authors:** Jing Liu, Yao Du, Kun Yang, Yan Wang, Xiping Hu, Zehua Wang, Yang Liu, Peng Sun, Azzedine Boukerche, and Victor C.M. Leung[1]  
+**Journal:** *IEEE Communications Surveys & Tutorials*[1]  
+**DOI:** 10.1109/COMST.2026.3669216  
+**ArXiv Preprint:** arXiv:2505.01821[1]
+
+### Abstract Summary
+The paper explores **Edge-Cloud Collaborative Computing (ECCC)**, a paradigm that merges cloud computing capabilities with resource-constrained edge devices to handle the heavy computational demands of modern artificial intelligence applications (such as deep learning and large language models)[2]. 
+
+Key areas covered in the survey include:
+* **Architectures & Frameworks:** Fundamental architectures, communication protocols, and network-aware computing frameworks for distributed environments[3].
+* **Model Optimization:** Systematic reviews of model compression, adaptation, and neural architecture search (NAS) tailored for edge-cloud ecosystems[2].
+* **Resource Management:** AI-driven strategies to balance performance, energy efficiency, latency, and communication overhead[2][3].
+* **Security & Privacy:** Enhancing data protection and security within collaborative workflows[2].
+* **Applications:** Real-world use cases spanning autonomous driving, healthcare, and industrial automation[2].
+* **Future Horizons:** Roadmaps addressing large language model (LLM) deployment, 6G network integration, neuromorphic computing, and quantum computing[2].
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzBgn4MrNqFYmA7n9rdLE5FnyiXOUZAZ-KeHGW_mVuRl68iEXd8KopMccOfHjGs7ERzzwgSObfqkmYL2GhDcA9RYvBndu_hyGndjqT7qAiBitMZisYKWs9rwhz7sYLVBgEu0hdirI=)
+[2] [arxiv.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu8-IVdHjbOUNN8xAc0r6DRMx2GT2WbNTE3S5VJlHNRjIS08yqeIN3olAdf4YS-YWvb8ApnqIlnqgnUM0H9cWtg2kgRkVxtT1NhPo_1xDcFyuMnGLK9Q==)
+[3] [bit.edu.cn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_rbAQE1Vs2U72U4u-_8tszrlH9hn4MPXiJ38uReT-YHuinaMeWrhFxCKiN6l6UitAHTvAvYutU4MyomIWZ5kwLKuiuJ-CdWuBAYL49q8JHMw7kcjTP0df9b9uC1JDbhM-tm04j8oFLpU40x_ed8bTiK8aDo4WM_KHgMHGJk29XuI8atX78fEQ58CB4RqYNpLe_udZ1AjUiWO91JJa3--E)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+[OK] Saved EN v9 -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+[OK] Saved KR v9 -> /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+=== EN_v9 ===
+  EN Abstract words: 200 (<=200 OK? True)
+  EN Conclusions words: 212
+  [sub-2 ms]: 0
+  [Centralized Network Controller]: 0
+  [Centralized Network Configuration]: 2
+  [Markov state]: 0
+  [vision deadline reliability]: 0
+  [비전 마감 신뢰성]: 0
+  [cannot adapt]: 0
+  [stray **]: 0
+  [stray ℳ_1/ℳ_2]: 0
+  [d_h = 256 defined]: 3
+  Abbr: 72 items, order_errs=[], CNC=['Centralized Network Configuration']
+  Table 4 Part B banner: Part B: Hierarchical Co-Design Ownership (70/node → 5 learned actions [14×/node]; learned factored space 70M → 5M)
+  Table 10 headers: ['Rep Δ [95% CI]', 'Rep raw pt / pW', 'T2 Miss Δ (raw pt, pW)', 'P99 Δ (pt)']
+  Table 10 headers: ['Rep Δ [95% CI]', 'pt / exact pW', "Cohen's d", 'Rep Wins']
+  Equations: 17, Images: 7
+=== KR_v9 ===
+  KR [국문 요약]: 183 words, 935 chars
+  KR [English Abstract] words: 200 (<=200 OK? True)
+  KR Conclusions: 177 words
+  [sub-2 ms]: 0
+  [Centralized Network Controller]: 0
+  [Centralized Network Configuration]: 3
+  [Markov state]: 0
+  [vision deadline reliability]: 0
+  [비전 마감 신뢰성]: 0
+  [cannot adapt]: 0
+  [stray **]: 0
+  [stray ℳ_1/ℳ_2]: 0
+  [d_h = 256 defined]: 3
+  Abbr: 72 items, order_errs=[], CNC=['Centralized Network Configuration']
+  Table 4 Part B banner: Part B: 계층적 공동 설계 제어 소유권 (노드당 70→5 학습 행동 [14배 축소]; 학습 분해 공간 70M → 5M)
+  Table 10 headers: ['Rep Δ [95% CI]', 'Rep raw pt / pW', 'T2 Miss Δ (raw pt, pW)', 'P99 Δ (pt)']
+  Table 10 headers: ['Rep Δ [95% CI]', 'pt / 정확한 pW', "Cohen's d", 'Rep 승수']
+  Equations: 17, Images: 7

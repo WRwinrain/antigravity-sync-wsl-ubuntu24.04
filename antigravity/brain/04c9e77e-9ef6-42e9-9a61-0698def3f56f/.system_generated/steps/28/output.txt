@@ -1,0 +1,9 @@
+Command exited with code 1.
+
+Command output:
+VAL_KEYS in v7: ['reward', 'miss_rate_type1', 'miss_rate_type2', 't1_mean_lat_ms', 't1_p99_lat_ms', 't2_mean_lat_ms', 't2_p99_lat_ms', 't2_ipdv_ms', 'mean_edge_queue_ms', 'total_energy_j', 'eee_power_saving_pct', 'tsn_compliance_rate', 'slot_collision_rate']
+
+=== BLOCK E2: merge_overhead_10seed ===
+Traceback (most recent call last):
+  File "<string>", line 19, in <module>
+KeyError: 'p99_latency_ms'

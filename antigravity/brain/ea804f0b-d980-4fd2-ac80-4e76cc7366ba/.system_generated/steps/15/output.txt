@@ -1,0 +1,356 @@
+Command exited with code 0.
+
+Command output:
+==========================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+Page: w=11906 (210.0mm), ml=720 (12.7mm), mr=720 (12.7mm), printable_w=10466 (184.6mm)
+Right margin x=11186 dxa (197.3mm), physical right edge x=11906 dxa (210.0mm)
+T[ 0] cols= 1 tblW=[('2410', 'dxa')] sumGrid=2410 tblInd=0 jc=None layout=fixed style=None
+      text='Academic Editor: Firstname LastnameReceived: dateRevise'
+T[ 1] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=fixed style=None
+      text='Literature Category / StudyWired 802.1Qbv GCLPartial Of'
+T[ 2] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='Traffic ClassApplication Unit (PCP)MixTm (KB)Cm (Mc/KB)'
+T[12] cols= 3 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='Component / Modeling AspectPrimary Model SpecificationS'
+T[19] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=fixed style=None
+      text='Feature / Decision VariableOwner / DimUnit & Norm.Obser'
+T[22] cols= 1 tblW=[('10465', 'dxa')] sumGrid=10466 tblInd=2608 jc=left layout=None style=None  <-- OVERFLOW!
+      gridCols=[10466]
+      unique_row_tcW (top 4)=[(10466, [10466])]
+      eff_right=13794 dxa (vs margin 11186: +2608 dxa = +46.0mm; vs page edge 11906: +1888 dxa = +33.3mm)
+      text='Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead '
+T[23] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioNodes (M)MEC FedgeNodes (T1/T2/T3; %)*Type 2 De'
+T[24] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='System / Physical ParameterSettingDRL Training Paramete'
+T[25] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=0 jc=center layout=fixed style=None
+      text='PolicyGCLMEC QT1 ShieldPartial uDVFSEEEMulti-CycleActio'
+T[26] cols=12 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='MethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%In'
+T[27] cols=13 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioMethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EE'
+T[28] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioComparisonRep Δ [95% CI]Rep raw pt / pWT2 Miss '
+T[29] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioModel Variant|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%T'
+T[30] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='Method1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)Time/Cyc'
+T[31] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='Deployment Condition / PerturbationGCL-D3QN (Rep / T2M%'
+T[32] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)'
+T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard'
+T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator'
+T[35] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: Device-Queue Sensitivity — Virtual Proxy (Eq. 2'
+T[36] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: 2×2 Component Role-Separation Analysis (Identic'
+T[37] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Ablation Comparison (Proposed vs.)Var. Med.Rep Δ [95% C'
+T[38] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      gridCols=[2302, 2198, 1046, 3140, 1779]
+      unique_row_tcW (top 4)=[(10465, [2302, 2198, 1046, 3140, 1779])]
+      eff_right=11185 dxa (vs margin 11186: -1 dxa = -0.0mm; vs page edge 11906: -721 dxa = -12.7mm)
+      text='Verification Experiment (Table)Checkpoint SourceRetrain'
+T[39] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=2608 jc=left layout=None style=None  <-- OVERFLOW!
+      gridCols=[2616, 2616, 2616, 2616]
+      unique_row_tcW (top 4)=[(10464, [2616, 2616, 2616, 2616])]
+      eff_right=13793 dxa (vs margin 11186: +2607 dxa = +46.0mm; vs page edge 11906: +1887 dxa = +33.3mm)
+      text='3GPP3rd Generation Partnership ProjectMDPMarkov Decisio'
+==========================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+Page: w=12240 (215.9mm), ml=979 (17.3mm), mr=979 (17.3mm), printable_w=10282 (181.4mm)
+Right margin x=11261 dxa (198.6mm), physical right edge x=12240 dxa (215.9mm)
+T[ 0] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1714, 1714, 1714, 1714, 1714, 1714]
+      unique_row_tcW (top 4)=[(9648, [2664, 1368, 1440, 1440, 1368, 1368])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='선행 연구 / 범주유선 802.1Qbv GCL부분 오프로딩·MEC 큐안전 쉴드·슬롯 매퍼병렬 DVF'
+T[ 1] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10278 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142]
+      unique_row_tcW (top 4)=[(9647, [1152, 1584, 490, 1123, 662, 806, 403, 691, 2736])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='클래스응용 단위 (PCP 큐)비율Tm (KB)Cm (Mc/KB)wm (ms)vmam (ms)표준 v'
+T[ 2] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = '
+T[ 3] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   e'
+T[ 4] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0,'
+T[ 5] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+T[ 6] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·B'
+T[ 7] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flo'
+T[ 8] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τe'
+T[ 9] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,'
+T[10] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  Pidl'
+T[11] cols= 3 tblW=[('10465', 'dxa')] sumGrid=10281 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[3427, 3427, 3427]
+      unique_row_tcW (top 4)=[(9648, [2592, 3528, 3528]), (10281, [10281])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='항목 / 모델링 관점기본 모델 명세 (Primary)경계 / 대안 모델 명세 (WC-MEC)Part'
+T[12] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm +'
+T[13] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+T[14] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀col'
+T[15] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤w'
+T[16] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψt'
+T[17] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.'
+T[18] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[2570, 2570, 2570, 2570]
+      unique_row_tcW (top 4)=[(9648, [2376, 1152, 1656, 4464]), (10280, [10280])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='상태 특징 / 결정 변수주체 / 차원단위 및 정규화관측 시점·결정 규칙 및 인과성Part A: 9차'
+T[19] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* '
+T[20] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·O'
+T[21] cols= 1 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=None style=None  <-- OVERFLOW!
+      gridCols=[10282]
+      unique_row_tcW (top 4)=[(10282, [10282])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절'
+T[22] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1714, 1714, 1714, 1714, 1714, 1714]
+      unique_row_tcW (top 4)=[(10284, [1714, 1714, 1714, 1714, 1714, 1714])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시나리오명노드 (M)MEC Fedge노드 수 (T1/T2/T3; %)*Type 2 마감핵심 검증 목'
+T[23] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[2570, 2570, 2570, 2570]
+      unique_row_tcW (top 4)=[(10280, [2570, 2570, 2570, 2570])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시스템 / 물리 파라미터설정값DRL 학습 파라미터설정값GCL 사이클 / 서브 슬롯10.0 ms / '
+T[24] cols=10 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028]
+      unique_row_tcW (top 4)=[(9648, [1656, 605, 691, 778, 950, 576, 749, 893, 1224, 1526])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='정책GCLMEC 큐T1 쉴드부분 uDVFSEEE다중 사이클노드 행동 공간복잡도Local-Only없음'
+T[25] cols=12 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857]
+      unique_row_tcW (top 4)=[(10284, [857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P9'
+T[26] cols=13 tblW=[('10465', 'dxa')] sumGrid=10283 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1088, 791, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764]
+      unique_row_tcW (top 4)=[(10283, [1088, 791, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시나리오기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론'
+T[27] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285]
+      unique_row_tcW (top 4)=[(10280, [1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시나리오비교 대조Rep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (raw pt'
+T[28] cols=10 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028]
+      unique_row_tcW (top 4)=[(10280, [1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시나리오변형 모델|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%defaultDQ'
+T[29] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285]
+      unique_row_tcW (top 4)=[(10280, [1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='기법1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)사이클당 시간(ms) '
+T[30] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[1714, 1714, 1714, 1714, 1714, 1714]
+      unique_row_tcW (top 4)=[(10284, [1714, 1714, 1714, 1714, 1714, 1714])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='배포 조건 / 비이상성 요인GCL-D3QN (Rep / T2M%)CNC-Only (Rep / T2M'
+T[31] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10278 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142]
+      unique_row_tcW (top 4)=[(9649, [1123, 1512, 1037, 1123, 634, 634, 634, 936, 2016])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='시나리오기법Rep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / pW '
+T[32] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[2262, 1491, 1491, 1388, 1388, 874, 1388]
+      unique_row_tcW (top 4)=[(10282, [10282]), (10282, [2262, 1491, 1491, 1388, 1388, 874, 1388])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Part A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄 (전 정책·전 행 T1'
+T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[2262, 1491, 1491, 1388, 1388, 874, 1388]
+      unique_row_tcW (top 4)=[(10282, [10282]), (10282, [2262, 1491, 1491, 1388, 1388, 874, 1388])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (def'
+T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[2262, 1491, 1388, 1491, 1337, 823, 1490]
+      unique_row_tcW (top 4)=[(10282, [10282]), (10282, [2262, 1491, 1388, 1491, 1337, 823, 1490])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley형 도착–서비스 근사 모'
+T[35] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1645, 1491, 1491, 1285, 1285, 823, 977, 1285]
+      unique_row_tcW (top 4)=[(10282, [10282]), (10282, [1645, 1491, 1491, 1285, 1285, 823, 977, 1285])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가 스트림; 4조합 모두 '
+T[36] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10283 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[1469, 1469, 1469, 1469, 1469, 1469, 1469]
+      unique_row_tcW (top 4)=[(9648, [2232, 835, 1901, 1512, 835, 792, 1541]), (10283, [10283])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='Ablation 비교 (제안 vs.)변형 중앙값Rep Δ [95% CI]pt / 정확한 pWCohe'
+T[37] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None  <-- OVERFLOW!
+      gridCols=[2262, 2159, 1028, 3085, 1748]
+      unique_row_tcW (top 4)=[(10282, [2262, 2159, 1028, 3085, 1748])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='검증 실험 (표 번호)적용 체크포인트 출처재학습변경된 환경 / 제어기 파라미터평가 시드 및 CRN '
+T[38] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None  <-- OVERFLOW!
+      gridCols=[2570, 2570, 2570, 2570]
+      unique_row_tcW (top 4)=[(10280, [2570, 2570, 2570, 2570])]
+      eff_right=11444 dxa (vs margin 11261: +183 dxa = +3.2mm; vs page edge 12240: -796 dxa = -14.0mm)
+      text='AbbreviationFull TermAbbreviationFull Term3GPP3rd Gener'
+==========================================================================================
+FILE: paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+Page: w=11906 (210.0mm), ml=720 (12.7mm), mr=720 (12.7mm), printable_w=10466 (184.6mm)
+Right margin x=11186 dxa (197.3mm), physical right edge x=11906 dxa (210.0mm)
+T[ 0] cols= 1 tblW=[('2410', 'dxa')] sumGrid=2410 tblInd=0 jc=None layout=fixed style=None
+      text='Academic Editor: Firstname LastnameReceived: dateRevise'
+T[ 1] cols= 6 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=fixed style=None
+      text='Literature Category / StudyWired 802.1Qbv GCLPartial Of'
+T[ 2] cols= 9 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='Traffic ClassApplication Unit (PCP)MixTm (KB)Cm (Mc/KB)'
+T[12] cols= 3 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='Component / Modeling AspectPrimary Model SpecificationS'
+T[19] cols= 4 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=fixed style=None
+      text='Feature / Decision VariableOwner / DimUnit & Norm.Obser'
+T[22] cols= 1 tblW=[('7857', 'dxa')] sumGrid=10466 tblInd=2608 jc=left layout=None style=None  <-- OVERFLOW!
+      gridCols=[10466]
+      unique_row_tcW (top 4)=[(10466, [10466])]
+      eff_right=13794 dxa (vs margin 11186: +2608 dxa = +46.0mm; vs page edge 11906: +1888 dxa = +33.3mm)
+      text='Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead '
+T[23] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioNodes (M)MEC FedgeNodes (T1/T2/T3; %)*Type 2 De'
+T[24] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='System / Physical ParameterSettingDRL Training Paramete'
+T[25] cols=10 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10470 tblInd=0 jc=center layout=fixed style=None
+      text='PolicyGCLMEC QT1 ShieldPartial uDVFSEEEMulti-CycleActio'
+T[26] cols=12 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='MethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%In'
+T[27] cols=13 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioMethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EE'
+T[28] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioComparisonRep Δ [95% CI]Rep raw pt / pWT2 Miss '
+T[29] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=0 jc=center layout=autofit style=None
+      text='ScenarioModel Variant|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%T'
+T[30] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='Method1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)Time (ms'
+T[31] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=0 jc=center layout=autofit style=None
+      text='Deployment Condition / PerturbationGCL-D3QN (Rep / T2M%'
+T[32] cols= 9 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=0 jc=center layout=fixed style=None
+      text='ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)'
+T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Block A: Frame-Level Ethernet MTU + Non-Preemptive Guar'
+T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: Device-Queue Sensitivity — Virtual Proxy (Eq. 2'
+T[35] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: 2×2 Component Role-Separation Analysis (Identic'
+T[36] cols= 7 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      text='Ablation Comparison (Proposed vs.)Var. Med.Rep Δ [95% C'
+T[37] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=0 jc=center layout=fixed style=None
+      gridCols=[2302, 2198, 1046, 3140, 1779]
+      unique_row_tcW (top 4)=[(10465, [2302, 2198, 1046, 3140, 1779])]
+      eff_right=11185 dxa (vs margin 11186: -1 dxa = -0.0mm; vs page edge 11906: -721 dxa = -12.7mm)
+      text='Verification Experiment (Table)Checkpoint SourceRetrain'
+T[38] cols= 4 tblW=[('7857', 'dxa')] sumGrid=10464 tblInd=2608 jc=left layout=None style=None  <-- OVERFLOW!
+      gridCols=[2616, 2616, 2616, 2616]
+      unique_row_tcW (top 4)=[(10464, [2616, 2616, 2616, 2616])]
+      eff_right=13792 dxa (vs margin 11186: +2606 dxa = +46.0mm; vs page edge 11906: +1886 dxa = +33.3mm)
+      text='3GPP3rd Generation Partnership ProjectMADDPGMulti-Agent'
+==========================================================================================
+FILE: paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+Page: w=12240 (215.9mm), ml=979 (17.3mm), mr=979 (17.3mm), printable_w=10282 (181.4mm)
+Right margin x=11261 dxa (198.6mm), physical right edge x=12240 dxa (215.9mm)
+T[ 0] cols= 6 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10284 tblInd=0 jc=center layout=fixed style=None
+      text='선행 연구 / 범주유선 802.1Qbv GCL부분 오프로딩·MEC 큐안전 쉴드·슬롯 매퍼병렬 DVF'
+T[ 1] cols= 9 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10278 tblInd=0 jc=center layout=fixed style=None
+      text='클래스응용 단위 (PCP 큐)비율Tm (KB)Cm (Mc/KB)wm (ms)vmam (ms)표준 v'
+T[ 2] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = '
+T[ 3] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   e'
+T[ 4] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0,'
+T[ 5] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+T[ 6] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·B'
+T[ 7] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flo'
+T[ 8] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τe'
+T[ 9] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,'
+T[10] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  Pidl'
+T[11] cols= 3 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10281 tblInd=0 jc=center layout=fixed style=None
+      text='항목 / 모델링 관점기본 모델 명세 (Primary)경계 / 대안 모델 명세 (WC-MEC)Part'
+T[12] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm +'
+T[13] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+T[14] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀col'
+T[15] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤w'
+T[16] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψt'
+T[17] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.'
+T[18] cols= 4 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=fixed style=None
+      text='상태 특징 / 결정 변수주체 / 차원단위 및 정규화관측 시점·결정 규칙 및 인과성Part A: 9차'
+T[19] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* '
+T[20] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·O'
+T[21] cols= 1 tblW=[('0', 'auto')] sumGrid=10282 tblInd=0 jc=center layout=None style=None
+      gridCols=[10282]
+      unique_row_tcW (top 4)=[(10282, [10282])]
+      eff_right=11261 dxa (vs margin 11261: +0 dxa = +0.0mm; vs page edge 12240: -979 dxa = -17.3mm)
+      text='Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절'
+T[22] cols= 6 tblW=[('0', 'auto')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None
+      text='시나리오명노드 (M)MEC Fedge노드 수 (T1/T2/T3; %)*Type 2 마감핵심 검증 목'
+T[23] cols= 4 tblW=[('0', 'auto')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None
+      text='시스템 / 물리 파라미터설정값DRL 학습 파라미터설정값GCL 사이클 / 서브 슬롯10.0 ms / '
+T[24] cols=10 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10280 tblInd=0 jc=center layout=fixed style=None
+      text='정책GCLMEC 큐T1 쉴드부분 uDVFSEEE다중 사이클노드 행동 공간복잡도Local-Only없음'
+T[25] cols=12 tblW=[('0', 'auto')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None
+      text='기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P9'
+T[26] cols=13 tblW=[('0', 'auto')] sumGrid=10283 tblInd=0 jc=center layout=autofit style=None
+      text='시나리오기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론'
+T[27] cols= 8 tblW=[('0', 'auto')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None
+      text='시나리오비교 대조Rep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (raw pt'
+T[28] cols=10 tblW=[('0', 'auto')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None
+      text='시나리오변형 모델|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%defaultDQ'
+T[29] cols= 8 tblW=[('0', 'auto')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None
+      text='기법1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)계산(ms) ↓실시간성'
+T[30] cols= 6 tblW=[('0', 'auto')] sumGrid=10284 tblInd=0 jc=center layout=autofit style=None
+      text='배포 조건 / 비이상성 요인GCL-D3QN (Rep / T2M%)CNC-Only (Rep / T2M'
+T[31] cols= 9 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10278 tblInd=0 jc=center layout=fixed style=None
+      text='시나리오기법Rep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / pW '
+T[32] cols= 7 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Block A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄 (전 정책·전 행 T'
+T[33] cols= 7 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley형 도착–서비스 근사 모'
+T[34] cols= 8 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      text='Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가 스트림; 4조합 모두 '
+T[35] cols= 7 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10283 tblInd=0 jc=center layout=fixed style=None
+      text='Ablation 비교 (제안 vs.)변형 중앙값Rep Δ [95% CI]pt / 정확한 pWCohe'
+T[36] cols= 5 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=0 jc=center layout=fixed style=None
+      gridCols=[2262, 2159, 1028, 3085, 1748]
+      unique_row_tcW (top 4)=[(10282, [2262, 2159, 1028, 3085, 1748])]
+      eff_right=11261 dxa (vs margin 11261: +0 dxa = +0.0mm; vs page edge 12240: -979 dxa = -17.3mm)
+      text='검증 실험 (표 번호)적용 체크포인트 출처재학습변경된 환경 / 제어기 파라미터평가 시드 및 CRN '
+T[37] cols= 4 tblW=[('0', 'auto')] sumGrid=10280 tblInd=0 jc=center layout=autofit style=None
+      gridCols=[2570, 2570, 2570, 2570]
+      unique_row_tcW (top 4)=[(10280, [2570, 2570, 2570, 2570])]
+      eff_right=11259 dxa (vs margin 11261: -2 dxa = -0.0mm; vs page edge 12240: -981 dxa = -17.3mm)
+      text='AbbreviationFull TermAbbreviationFull Term3GPP3rd Gener'

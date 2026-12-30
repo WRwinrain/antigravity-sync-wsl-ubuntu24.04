@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/winrain/projects/mynetsim/experiments/__pycache__/run_v6_validation.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:55:from utils.stats import holm_bonferroni, paired_t_test, summarize_paired_comparison, wilcoxon_signed_rank_test
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:407:        adj_pt = holm_bonferroni(p_t_list)
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:408:        adj_pw = holm_bonferroni(p_w_list)
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:410:            comp[mk]["p_t_holm"] = adj_pt[idx_k]
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:411:            comp[mk]["p_w_holm"] = adj_pw[idx_k]
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:1006:            adj = holm_bonferroni(p_list)
+/home/winrain/projects/mynetsim/experiments/run_v4_full_pipeline.py:1008:                comp[mk]["p_t_seed_holm"] = float(adj[idx])
+grep: /home/winrain/projects/mynetsim/experiments/__pycache__/run_v5_full_pipeline.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/experiments/__pycache__/run_p1_supplementary.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/experiments/__pycache__/run_v4_full_pipeline.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/paper_scripts/__pycache__/build_manuscript_en_v5.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/experiments/run_p1_supplementary.py:51:from utils.stats import holm_bonferroni, paired_t_test, wilcoxon_signed_rank_test
+/home/winrain/projects/mynetsim/experiments/run_p1_supplementary.py:160:            adj = holm_bonferroni(p_list)
+/home/winrain/projects/mynetsim/experiments/run_p1_supplementary.py:162:                comp[mk]["p_t_seed_holm"] = float(adj[idx])
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:59:from utils.stats import holm_bonferroni, paired_t_test, summarize_paired_comparison, wilcoxon_signed_rank_test
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1054:            adj_pt = holm_bonferroni(p_t_list)
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1055:            adj_pw = holm_bonferroni(p_w_list)
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1057:                comp[mk]["p_t_holm"] = adj_pt[idx_k]
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1058:                comp[mk]["p_w_holm"] = adj_pw[idx_k]
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1211:            adj = holm_bonferroni(p_list)
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1212:            adj_w = holm_bonferroni(pw_list)
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1214:                comp[mk]["p_t_seed_holm"] = float(adj[idx])
+/home/winrain/projects/mynetsim/experiments/run_v5_full_pipeline.py:1215:                comp[mk]["p_w_seed_holm"] = float(adj_w[idx])
+/home/winrain/projects/mynetsim/experiments/run_v6_validation.py:60:from utils.stats import holm_bonferroni
+/home/winrain/projects/mynetsim/experiments/run_v6_validation.py:608:            adj_t = holm_bonferroni(pt_list)
+/home/winrain/projects/mynetsim/experiments/run_v6_validation.py:609:            adj_w = holm_bonferroni(pw_list)
+/home/winrain/projects/mynetsim/experiments/run_v6_validation.py:611:                comp[mk]["p_t_seed_holm"] = float(adj_t[idx])
+/home/winrain/projects/mynetsim/experiments/run_v6_validation.py:612:                comp[mk]["p_w_seed_holm"] = float(adj_w[idx])
+/home/winrain/projects/mynetsim/paper_scripts/references_registry.py:222:        "of the 35th International Conference on Machine Learning (ICML), Stockholm, Sweden, 10–15 July 2018; "
+grep: /home/winrain/projects/mynetsim/paper_scripts/__pycache__/v5_metrics_helper.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/paper_scripts/__pycache__/v4_metrics_helper.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/paper_scripts/__pycache__/references_registry.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/paper_scripts/__pycache__/build_manuscript_kr_v5.cpython-312.pyc: 바이너리 파일 일치함
+grep: /home/winrain/projects/mynetsim/utils/__pycache__/stats.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v3.py:1025:                f"{_fmt_p_sci(rw['p_t_seed'])} / {_fmt_p_clean(ce['reward']['p_t_holm'])}",
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:118:    max_p_t2m_holm = max(st_seed[sc]["GCL-D3QN vs CNC-Only (No RL)"]["miss_rate_type2"]["p_t_seed_holm"] for sc in SCENARIOS)
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:119:    max_p_rew_holm = max(st_seed[sc]["GCL-D3QN vs CNC-Only (No RL)"]["reward"]["p_t_seed_holm"] for sc in SCENARIOS)
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:279:        "max_p_t2m_holm": max_p_t2m_holm,
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:280:        "max_p_rew_holm": max_p_rew_holm,
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_kr_v3.py:861:                f"{_fmt_p_sci(rw['p_t_seed'])} / {_fmt_p_clean(ce['reward']['p_t_holm'])}",
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_kr_v4.py:938:                f"{fmt_p_sci(rw['p_t_seed'])} / {fmt_p_clean(ce['reward']['p_t_holm'])}",
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_kr_v4.py:955:            f"CNC-Only 대비 {B['total_wins_rew']}/25 시드 R_ep 및 {B['total_wins_t2m']}/25 시드 T2M 우위(비보정 R_ep p_seed ≤ {B['max_p_rew']:.4f}, T2M p_seed ≤ {B['max_p_t2m']:.4f}; 5개 프리셋 Holm 보정 시드 수준 T2M p_seed,Holm ≤ {B['max_p_t2m_holm']:.4f})."
+/home/winrain/projects/mynetsim/paper_scripts/v4_metrics_helper.py:89:    max_p_t2m_holm = max(st_seed[sc]["GCL-D3QN vs CNC-Only (No RL)"]["miss_rate_type2"]["p_t_seed_holm"] for sc in SCENARIOS)
+/home/winrain/projects/mynetsim/paper_scripts/v4_metrics_helper.py:186:        "max_p_t2m_holm": max_p_t2m_holm,
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_kr_v5.py:952:            f"CNC-Only 대비 R_ep {B['total_wins_rew']}/{B['total_runs']}(p_seed,Holm ≤ {B['max_p_rew_holm']:.4f}), T2M {B['total_wins_t2m']}/{B['total_runs']}(p_seed,Holm ≤ {B['max_p_t2m_holm']:.4f}). "
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v4.py:1117:                f"{fmt_p_sci(rw['p_t_seed'])} / {fmt_p_clean(ce['reward']['p_t_holm'])}",
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v4.py:1135:            f"Holm-adjusted seed-level p_seed,Holm ≤ {B['max_p_t2m_holm']:.4f} for T2 Miss across all five presets)."
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:899:                f"{_fmt_p_sci(rw['p_t_seed'])} / {_fmt_p_clean(ce['reward']['p_t_holm'])}",
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_v5.py:1182:            f"Vs. CNC-Only: {B['total_wins_rew']}/{B['total_runs']} R_ep wins (p_seed,Holm ≤ {B['max_p_rew_holm']:.4f}), "

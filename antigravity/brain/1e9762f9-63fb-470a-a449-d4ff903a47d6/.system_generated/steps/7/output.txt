@@ -1,0 +1,72 @@
+Command exited with code 0.
+
+Command output:
+envs:
+합계 76
+drwxr-xr-x  3 winrain winrain  4096 11월  2 12:58 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 14:33 ..
+-rw-r--r--  1 winrain winrain   378 11월  2 12:52 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 28 15:11 __pycache__
+-rw-r--r--  1 winrain winrain  4467 12월 14 14:46 traffic.py
+-rw-r--r--  1 winrain winrain 35340 12월 28 15:09 tsn_edge_env.py
+-rw-r--r--  1 winrain winrain 16277 12월 28 15:09 tsn_switch.py
+
+experiments:
+합계 260
+drwxr-xr-x  3 winrain winrain  4096 12월 28 15:10 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 14:33 ..
+-rw-r--r--  1 winrain winrain   143 12월 14 14:39 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 28 11:50 __pycache__
+-rw-r--r--  1 winrain winrain 11041 12월 14 14:39 milp_oracle.py
+-rw-r--r--  1 winrain winrain  3698 12월 14 14:39 robustness_eval.py
+-rw-r--r--  1 winrain winrain 27066 12월 15 11:35 run_p1_supplementary.py
+-rw-r--r--  1 winrain winrain 54090 12월 21 11:47 run_v4_full_pipeline.py
+-rw-r--r--  1 winrain winrain 64253 12월 21 17:02 run_v5_full_pipeline.py
+-rw-r--r--  1 winrain winrain 18997 12월 28 11:49 run_v6_fidelity_parallel.py
+-rw-r--r--  1 winrain winrain 33306 12월 28 11:32 run_v6_validation.py
+-rw-r--r--  1 winrain winrain 22795 12월 28 15:23 run_v7_validation.py
+
+paper_figures:
+합계 132
+drwxr-xr-x  8 winrain winrain  4096 12월 28 15:16 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 14:33 ..
+-rw-r--r--  1 winrain winrain  2270 12월 14 17:31 README.md
+-rw-r--r--  1 winrain winrain    85 12월 14 17:31 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 28 15:22 __pycache__
+-rw-r--r--  1 winrain winrain 18163 12월 28 15:18 fig_architecture.py
+-rw-r--r--  1 winrain winrain 59224 12월 28 15:21 fig_results.py
+-rw-r--r--  1 winrain winrain  7387 12월 28 12:21 fig_style.py
+-rw-r--r--  1 winrain winrain  2843 12월 21 11:51 generate_all_figures.py
+drwxrwxrwx  2 winrain winrain  4096 12월 14 17:32 out
+drwxrwxrwx  2 winrain winrain  4096 12월 21 13:01 out_v4
+drwxrwxrwx  2 winrain winrain  4096 12월 21 20:08 out_v5
+drwxrwxrwx  2 winrain winrain  4096 12월 28 12:21 out_v6
+drwxrwxrwx  2 winrain winrain  4096 12월 28 15:17 out_v7
+
+paper_scripts:
+합계 1168
+drwxr-xr-x  3 winrain winrain   4096 12월 30 13:50 .
+drwxr-xr-x 19 winrain winrain   4096 12월 30 14:33 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 22 18:30 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 12월 21 11:22 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain 111074 12월 21 13:12 build_manuscript_en_v4.py
+-rw-r--r--  1 winrain winrain 120516 12월 22 18:27 build_manuscript_en_v5.py
+-rw-r--r--  1 winrain winrain  94305 12월 21 11:21 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain 111070 12월 21 13:16 build_manuscript_kr_v4.py
+-rw-r--r--  1 winrain winrain 104787 12월 22 18:30 build_manuscript_kr_v5.py
+-rw-r--r--  1 winrain winrain 119975 12월 30 11:24 build_v8_from_v7.py
+-rw-r--r--  1 winrain winrain  71368 12월 30 13:51 build_v9_from_v8.py
+-rw-r--r--  1 winrain winrain  10942 12월 22 18:16 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  16358 12월 22 18:14 omml_eq.py
+-rw-r--r--  1 winrain winrain  24729 12월 22 18:14 references_registry.py
+-rw-r--r--  1 winrain winrain  10210 12월 21 13:07 v4_metrics_helper.py
+-rw-r--r--  1 winrain winrain  15898 12월 22 18:23 v5_metrics_helper.py
+
+paper_templates:
+합계 168
+drwxr-xr-x  2 winrain winrain  4096 12월 28 11:07 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 14:33 ..
+-rw-r--r--  1 winrain winrain 81272 12월  8 16:28 sensors-template.docx
+-rw-r--r--  1 winrain winrain 81691 12월  8 16:23 sensors-template.dot

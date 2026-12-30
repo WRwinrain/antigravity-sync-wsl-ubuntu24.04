@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+========================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+  STALE 15C/D in P[57]: The lower CNC layer traverses nodes in descending vm, ascending wm, and ascending am order (deterministic lexsort). (1) For Type 1 control sensors, the Safety Shield evaluates observable inputs (τ̂loc,full,m, wm, Qm) and assigns um* = 0.50, em* = 1 in Protected Window Slots 0–1 (arrival slot arr_slot = clip(⌊am/Tslot⌋, 0, 1) if current load < 0.75 Tslot, else least-loaded protected slot; contiguous gate closure tclose = 2.0 ms) whenever τ̂loc,full,m > θctrl·wm (default 0.85 → 1.70 ms) or Qm > 1.0 KB, and um* = 0.00, em* = 1 otherwise. Proposition 1 (complete Conditions (i)–(iv) and pure algebraic proof in Appendix A, strictly separated from empirical stress tests) establishes formal sufficient conditions for zero Type 1 misses under a bounded operating envelope that explicitly assumes zero clock drift (εsync = 0): (i) θctrl ≤ 1 − δmax and Qm(0) = 0; (ii) am ∈ [0, 1.0] ms with N1 τtx,1,max < 0.75 Tslot inside contiguous [0, 2.0] ms Protected Window; (iii) worst-case offloaded completion τoff,1,max = τnet,1,max + τedge,1,max ≤ w1 − Tw (1.231–1.570 ms < 1.98 ms across all five presets, 0.261–0.578 ms under WC-MEC); and (iv) either nominal δmax = 0, Type 1 local DVFS disabled (feff,m = flocal), or margin-capped slack ≤ (1 − δmax)(w1 − Tw). Proposition 1 provides a formal guarantee strictly within this bounded operating envelope (including εsync = 0); the clock-drift and noisy-observation experiments in Section 5.6 (Tables 13 and 15D) are separate empirical robustness evaluations and do not extend the formal proof to non-zero synchronization error. Outside this bounded envelope, zero misses are not formally guaranteed and the shield acts strictly as a best-effort fallback (u = 0.50, least-loaded protected slot) to reduce overshoot. (2) For Type 2/3 in pure-Q mode (λQ = 1.0), um* follows argmax Q[m, c], em* = 1, and when um* > 0, the slot mapper selects s ∈ {2, …, 8} minimizing Equation (17) (NumPy argmin earliest-slot tie-break), giving overall online complexity O(M log M + M(|Sshared| + dh2))—comprising priority sorting O(M log M), shared-slot cost evaluation over |Sshared| = 7 slots O(M|Sshared|), and one per-node MLP forward pass of hidden width dh = 256 O(M dh2) (Algorithm 1).
+  STALE 15C/D in T[36][10,0]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,1]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,2]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,3]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,4]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,5]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,6]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  STALE 15C/D in T[36][10,7]: Part B: Cross-M Zero-Shot Transfer Evaluation (default M = 15 Checkpoints Evaluated Zero-Shot on M = 30 Fixed Mix vs. M = 20 Shifted Mix)
+  Eq (1)  (T03): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[82] txt='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase,m + Dintra,m + 1.5·Om'
+  Eq (2)  (T04): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[67] txt='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  0.2·Qmt'
+  Eq (3)  (T05): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[70] txt='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5FedgeTcycle'
+  Eq (4)  (T06): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[50] txt='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)'
+  Eq (5)  (T07): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[90] txt='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·BedgetFedge + kωkFedge·ρm   (um > 0)'
+  Eq (6)  (T08): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[116] txt='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, flocal   (0 < um < 1, τloc,bas'
+  Eq (7)  (T09): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=2 oMath_len=[60, 51] txt='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  Eq (8)  (T10): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[79] txt='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Etx,m = Ptx·τtx,m1000'
+  Eq (9)  (T11): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[112] txt='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,m+PsleepTpure,m1000 [em=1, els'
+  Eq (10) (T13): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[91] txt='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmiss,m − Ψtsn,m − Ψeee,m − Ψidle,'
+  Eq (11) (T14): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[51] txt='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm'
+  Eq (12) (T15): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[71] txt='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   (6, 25, 10)'
+  Eq (13) (T16): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[119] txt='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,   Ψidle,m = βmax0, 1 − τtx,mTsl'
+  Eq (14) (T17): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[103] txt='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m + Ψeee,m + Ψidle,m ,   Rep = t'
+  Eq (15) (T18): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[58] txt='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)'
+  Eq (16) (T20): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[93] txt='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = argmaxc∈𝒜safest+1,m Qestxt+1,m, c'
+  Eq (17) (T21): tblW=7857 ind=2608 gcols=['7237', '620'] tcws=['7237', '620'] n_p=1 oMath_len=[76] txt='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns'
+========================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+  Eq (1)  (T02): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[82] txt='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase,m + Dintra,m + 1.5·Om'
+  Eq (2)  (T03): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[67] txt='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  0.2·Qmt'
+  Eq (3)  (T04): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[70] txt='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5FedgeTcycle'
+  Eq (4)  (T05): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[50] txt='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)'
+  Eq (5)  (T06): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[90] txt='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·BedgetFedge + kωkFedge·ρm   (um > 0)'
+  Eq (6)  (T07): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[116] txt='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, flocal   (0 < um < 1, τloc,bas'
+  Eq (7)  (T08): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=2 oMath_len=[60, 51] txt='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  Eq (8)  (T09): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[79] txt='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Etx,m = Ptx·τtx,m1000'
+  Eq (9)  (T10): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[112] txt='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,m+PsleepTpure,m1000 [em=1, els'
+  Eq (10) (T12): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[91] txt='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmiss,m − Ψtsn,m − Ψeee,m − Ψidle,'
+  Eq (11) (T13): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[51] txt='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm'
+  Eq (12) (T14): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[71] txt='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   (6, 25, 10)'
+  Eq (13) (T15): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[119] txt='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,   Ψidle,m = βmax0, 1 − τtx,mTsl'
+  Eq (14) (T16): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[103] txt='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m + Ψeee,m + Ψidle,m ,   Rep = t'
+  Eq (15) (T17): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[58] txt='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)'
+  Eq (16) (T19): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[93] txt='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = argmaxc∈𝒜safest+1,m Qestxt+1,m, c'
+  Eq (17) (T20): tblW=10282 ind=0 gcols=['9522', '760'] tcws=['9522', '760'] n_p=1 oMath_len=[76] txt='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns'

@@ -1,0 +1,90 @@
+Command exited with code 0.
+
+Command output:
+/usr/share/fonts/X11/Type1/NimbusMonoPS-Bold.pfb: Nimbus Mono PS
+/usr/share/fonts/X11/Type1/NimbusMonoPS-BoldItalic.pfb: Nimbus Mono PS
+/usr/share/fonts/X11/Type1/NimbusMonoPS-Italic.pfb: Nimbus Mono PS
+/usr/share/fonts/X11/Type1/NimbusMonoPS-Regular.pfb: Nimbus Mono PS
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Bold.otf: Nimbus Mono PS
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-BoldItalic.otf: Nimbus Mono PS
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Italic.otf: Nimbus Mono PS
+/usr/share/fonts/opentype/urw-base35/NimbusMonoPS-Regular.otf: Nimbus Mono PS
+/usr/share/fonts/truetype/dejavu/DejaVuMathTeXGyre.ttf: DejaVu Math TeX Gyre
+/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf: DejaVu Sans
+/usr/share/fonts/truetype/dejavu/DejaVuSans-BoldOblique.ttf: DejaVu Sans
+/usr/share/fonts/truetype/dejavu/DejaVuSans-ExtraLight.ttf: DejaVu Sans,DejaVu Sans Light
+/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf: DejaVu Sans
+/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf: DejaVu Sans
+/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf: DejaVu Sans,DejaVu Sans Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-BoldOblique.ttf: DejaVu Sans,DejaVu Sans Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Oblique.ttf: DejaVu Sans,DejaVu Sans Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed.ttf: DejaVu Sans,DejaVu Sans Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf: DejaVu Sans Mono
+/usr/share/fonts/truetype/dejavu/DejaVuSansMono-BoldOblique.ttf: DejaVu Sans Mono
+/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Oblique.ttf: DejaVu Sans Mono
+/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf: DejaVu Sans Mono
+/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf: DejaVu Serif
+/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf: DejaVu Serif
+/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf: DejaVu Serif
+/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf: DejaVu Serif
+/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-Bold.ttf: DejaVu Serif,DejaVu Serif Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-BoldItalic.ttf: DejaVu Serif,DejaVu Serif Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-Italic.ttf: DejaVu Serif,DejaVu Serif Condensed
+/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed.ttf: DejaVu Serif,DejaVu Serif Condensed
+/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf: Liberation Mono
+/usr/share/fonts/truetype/liberation/LiberationMono-BoldItalic.ttf: Liberation Mono
+/usr/share/fonts/truetype/liberation/LiberationMono-Italic.ttf: Liberation Mono
+/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf: Liberation Mono
+/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf: Liberation Sans
+/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf: Liberation Sans
+/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf: Liberation Sans
+/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf: Liberation Sans
+/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf: Liberation Sans Narrow
+/usr/share/fonts/truetype/liberation/LiberationSansNarrow-BoldItalic.ttf: Liberation Sans Narrow
+Headers/Footers in EN v10: ['word/footer1.xml', 'word/header2.xml', 'word/header1.xml', 'word/footer2.xml', 'word/header3.xml', 'word/_rels/header3.xml.rels']
+
+=== Row-by-row tcW audit for EN v10 ===
+  T[ 1] tblW=10465 sumGrid=10464 row_tcW_sums=[9648] has_span=False layout=fixed | 'Literature Category / StudyWired 802.1Qb'
+  T[ 2] tblW=10465 sumGrid=10467 row_tcW_sums=[9647] has_span=False layout=fixed | 'Traffic ClassApplication Unit (PCP)MixTm'
+  T[12] tblW=10465 sumGrid=10467 row_tcW_sums=[9648, 10467] has_span=True layout=fixed | 'Component / Modeling AspectPrimary Model'
+  T[19] tblW=10465 sumGrid=10464 row_tcW_sums=[9648, 10464] has_span=True layout=fixed | 'Feature / Decision VariableOwner / DimUn'
+  T[25] tblW=10465 sumGrid=10470 row_tcW_sums=[9648] has_span=False layout=fixed | 'PolicyGCLMEC QT1 ShieldPartial uDVFSEEEM'
+  T[32] tblW=10465 sumGrid=10467 row_tcW_sums=[9649] has_span=False layout=fixed | 'ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3'
+  T[37] tblW=10465 sumGrid=10465 row_tcW_sums=[9648, 10465] has_span=True layout=fixed | 'Ablation Comparison (Proposed vs.)Var. M'
+
+=== EN v10 Front/Back matter paragraph styles ===
+  body[  0] p   style=MDPI11articletype          ind=None | 'Article'
+  body[  1] p   style=MDPI12title                ind=None | 'TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduli'
+  body[  2] p   style=MDPI13authornames          ind=None | 'Seungwoo Kang 1, Seyha Ros 1, Inseok Song 1 and Seokhoon Kim'
+  body[  3] tbl | 'Academic Editor: Firstname LastnameReceived: dateR'
+  body[  4] p   style=MDPI16affiliation          ind=None | '1Department of Software Convergence, Soonchunhyang Universit'
+  body[  5] p   style=MDPI16affiliation          ind=None | '2Department of Computer Software Engineering, Soonchunhyang '
+  body[  6] p   style=MDPI16affiliation          ind=None | '*Correspondence: seokhoon@sch.ac.kr'
+  body[  7] p   style=MDPI17abstract             ind=None | 'Abstract: Industrial Internet of Things (IIoT) networks conc'
+  body[  8] p   style=MDPI18keywords             ind=None | 'Keywords: Industrial Internet of Things (IIoT); sensor netwo'
+  body[  9] p   style=MDPI19line                 ind=None | ''
+  body[ 10] p   style=MDPI21heading1             ind=None | '1. Introduction'
+  body[ 11] p   style=MDPI31text                 ind=None | 'In Industry 4.0 and 5.0 Industrial Internet of Things (IIoT)'
+  body[ 12] p   style=MDPI31text                 ind=None | 'Existing single-layer, offline, or myopic schemes are not de'
+  body[ 13] p   style=MDPI31text                 ind=None | 'We therefore propose GCL-D3QN, a hierarchical cooperative co'
+  body[ 14] p   style=MDPI38bullet               ind=None | 'Unified 9-D Cross-Layer State & Modeling Boundaries: We coup'
+  body[218] p   style=MDPI81references           ind=None | 'Liao, H.; Zhou, Z.; Zhao, X.; Zhang, L.; Mumtaz, S.; Jolfaei'
+  body[219] p   style=MDPI81references           ind=None | 'Wang, X.; Ning, Z.; Guo, L.; Guo, S.; Gao, X.; Wang, G. Onli'
+  body[220] p   style=MDPI81references           ind=None | 'Bi, J.; Yuan, H.; Duanmu, S.; Zhou, M.; Abusorrah, A. Energy'
+  body[221] p   style=MDPI81references           ind=None | 'Panda, S.K.; Lin, M.; Zhou, T. Energy-efficient computation '
+  body[222] p   style=MDPI81references           ind=None | 'Li, X.; Zhou, T.; Wang, H.; Lin, M. Energy-efficient computa'
+  body[223] p   style=MDPI81references           ind=None | 'Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model sele'
+  body[224] p   style=MDPI81references           ind=None | 'Mnih, V.; Kavukcuoglu, K.; Silver, D.; Rusu, A.A.; Veness, J'
+  body[225] p   style=MDPI81references           ind=None | 'van Hasselt, H.; Guez, A.; Silver, D. Deep reinforcement lea'
+  body[226] p   style=MDPI81references           ind=None | 'Wang, Z.; Schaul, T.; Hessel, M.; van Hasselt, H.; Lanctot, '
+  body[227] p   style=MDPI81references           ind=None | 'Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offlo'
+  body[228] p   style=MDPI81references           ind=None | 'Sam, S.; Iv, T.; Mom, R.; Kang, S.; Song, I.; Ros, S.; Riel,'
+  body[229] p   style=MDPI81references           ind=None | 'He, X.; Zhuge, X.-W.; Dang, F.; Xu, W.; Yang, Z. DeepSchedul'
+  body[230] p   style=MDPI81references           ind=None | 'Kim, H.; Kim, Y.-J.; Kim, W.-T. Deep reinforcement learning-'
+  body[231] p   style=MDPI81references           ind=None | 'Alshiekh, M.; Bloem, R.; Ehlers, R.; Könighofer, B.; Niekum,'
+  body[232] p   style=MDPI81references           ind=None | 'Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A mul'
+  body[233] p   style=MDPI81references           ind=None | 'IEC/IEEE 60802:2026; Time-Sensitive Networking Profile for I'
+  body[234] p   style=MDPI81references           ind=None | '3GPP TS 22.104; Service Requirements for Cyber-Physical Cont'
+  body[235] p   style=MDPI81references           ind=None | 'Pardo, F.; Tavakoli, A.; Levdik, V.; Kormushev, P. Time limi'
+  body[236] p   style=MDPI63notes                ind=None | 'Disclaimer/Publisher’s Note: The statements, opinions and da'
+  body[237] sectPr | ''

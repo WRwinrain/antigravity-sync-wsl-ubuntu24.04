@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+no_edit_first (수정하지 말고/먼저 정리/논의)             :  65 prompts across 23/57 convs
+i18n (다국어/한국어 영어 UI)                         :   4 prompts across  2/57 convs
+versioning (버전 규칙/v4.x/version.md)           :  39 prompts across 21/57 convs
+backup_safety (백업/손상/건드리지)                   :   8 prompts across  6/57 convs
+mdpi_review_loop (MDPI Sensors 리뷰)           :  20 prompts across 11/57 convs
+modular_arch (기능 분리/모듈화/리팩토링)                :  32 prompts across 15/57 convs
+numbered_decision_reply (1. ~ 2. ~ 의사결정 응답)  :  34 prompts across 16/57 convs
+non_expert_readability (비전공자/개조식/가독성)        :  17 prompts across  8/57 convs
+Exact duplicate consecutive prompts          : 3
+Explicit test/acceptance criteria mentions   : 6/621
+Prompts containing @                         : 6/621
+Meta-prompting convs: [('cda730c5', '산업용 카메라 및 센서 개발 목록 프롬프트 작성'), ('1b0a0a81', 'ToF 8x8 센서와 RGB 카메라 정합 검증 스크립트 작성'), ('033f0576', 'Monocular Metric Depth Estimation Chart Dataset Export Script'), ('b51fa0b6', 'Monocular Metric Depth Estimation Benchmark Analysis Script'), ('eb73db7c', 'Refactoring Depth Estimation Project Structure'), ('f4a40e96', '체커보드 생성 웹 프로그램 프롬프트 작성')]

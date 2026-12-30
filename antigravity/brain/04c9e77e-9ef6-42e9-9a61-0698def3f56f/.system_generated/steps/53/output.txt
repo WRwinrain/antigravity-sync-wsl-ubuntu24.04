@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+=== EN TABLE REFS TO 15 ===
+  T[2] R2 C8: Std/Ind: wm. Assumed: ROI tiles, Cm, Markov burst, τmerge=0 (tested Table 15E).
+  T[12] R4 C2: Sensor-side access-link PHY (5GBASE-T; verified w/ LPI transitions in Table 15B)
+  T[19] R6 C3: Static topology position (per-M training; cross-M zero-shot tested Table 15E)
+  T[19] R12 C3: Closed-form Eq. (6) slack scaling (causal nominal; estimator-tested Table 15C)
+=== KR TABLE REFS TO 15 ===
+  T[1] R2 C8: 표준/산업: wm. 가정: ROI 타일·Cm·버스트·τmerge=0(표 15E)
+  T[11] R4 C2: 센서 측 액세스 링크 PHY(5GBASE-T; 정밀 LPI 표 15B 검증)
+  T[18] R6 C3: 정적 위치 인덱스 (M별 학습; cross-M Zero-Shot 표 15E 검증)
+  T[18] R12 C3: 식 (6) 병렬 슬랙 산출 (정상 완전 인과; 추정기 표 15C 검증)

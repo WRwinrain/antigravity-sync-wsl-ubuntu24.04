@@ -1,0 +1,20 @@
+The search for ""Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network" "10.1109" OR "arXiv" OR "hal-"" returned the following summary:
+The paper corresponding to your query is:
+
+* **Title:** Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[2]
+* **Conference/Publication:** Proceedings of the IEEE 51st Conference on Local Computer Networks (LCN)[2]
+* **HAL Repository Identifier:** `hal-05839476`[3] (also related to the broader project framework titled *"Learning-Assisted Configuration for Deterministic Communications in Time-Sensitive Networks"* available on HAL: `hal-0544xxxx` / `hal-05839476`)[3][4]
+
+### Abstract / Overview
+The paper addresses the combinatorial complexity challenge of synthesizing Gate Control Lists (GCLs) for IEEE 802.1Qbv Time-Sensitive Networking (TSN) environments[4]. Exact optimization methods struggle to scale as the number of data flows and switches grows[4]. To resolve this, the authors formulate the end-to-end scheduling problem as a Deep Reinforcement Learning (DRL) task equipped with:
+1. **Constraint-aware action masking** to prevent infeasible queue gate configurations[4].
+2. **A Multi-Head Deep Q-Network (MH-DQN)** that factorizes the joint decision space into individual scheduling heads per network switch, effectively mitigating the state/action space explosion (e.g., scaling down massive joint action spaces into manageable per-switch outputs)[4].
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaIAfWdI8EYzG9UJZdPEuNm_lGM0t5D3rUuqAWJ0D9wLrE-XPgUBfX9y21-85iWOsn068NQotcRWahFo6Rqogz_p8yftR5r5WvUFIDnpii7YpkCjHyEQ-wD3_QuxisrFzD0VI8XPywHfZr9drzicuR8m46YhsCPM05_kn0XWMq_pzQC6thgwq4LPZjaZFY9xDVi3TeIkPJ9wYNriNkViJpKrYUkQcbsCNi)
+[2] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVWUNYo7bBjoH3xZCqh4yi5HbCZdL3lYJMn4XocnzOMnmxzCQ8yS-XZiUI0nKaHvIeWi6K6nApQjM-ESzPP3yHB_CvGwCmrxm5iA-yZcOkxbyXTgBqSudDmd50hhZXDiAUvvPeextB2lTCx_SCxHjikQ==)
+[3] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv9BYsVW9t43JJSgZbFrKjqsdRdl4jpGYwj5CUDw2nFo5NcE1vTU6YLNpsnntMjQrhHQhuf93PJh0-XnQIwFqO2eDdDwTgwY7QNa_4kojCoKPijzXKW7OxNkGivQ==)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEfGG_kQuODA1n3L_X0rusZ6aggCy0oT302uHoBsoArxOCJMED9WhF2VTNfNaUu9vyK3HI6IRn6N1MaD8tL2pind0XN8eJNKI44Pl1KCdbFo_B2n0uv71VutBTaQmQ6bw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

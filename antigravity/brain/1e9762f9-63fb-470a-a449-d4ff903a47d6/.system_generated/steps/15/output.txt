@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+Style: 'Normal Table' -> size=None
+Style: 'MDPI_1.1_article_type' -> size=None
+Style: 'MDPI_1.2_title' -> size=18.0
+Style: 'MDPI_1.3_authornames' -> size=None
+Style: 'MDPI_1.4_history' -> size=7.0
+Style: 'MDPI_1.6_affiliation' -> size=8.0
+Style: 'MDPI_1.7_abstract' -> size=None
+Style: 'MDPI_1.8_keywords' -> size=None
+Style: 'MDPI_1.9_line' -> size=None
+Style: 'M_deck_5_table_body_three_lines' -> size=None
+Style: 'Table Grid' -> size=None
+Style: 'MDPI_3.2_text_no_indent' -> size=None
+Style: 'MDPI_3.1_text' -> size=None
+Style: 'MDPI_3.3_text_space_after' -> size=None
+Style: 'MDPI_3.5_text_before_list' -> size=None
+Style: 'MDPI_3.6_text_after_list' -> size=None
+Style: 'MDPI_3.7_itemize' -> size=None
+Style: 'MDPI_3.8_bullet' -> size=None
+Style: 'MDPI_3.9_equation' -> size=None
+Style: 'MDPI_3.a_equation_number' -> size=None
+Style: 'MDPI_4.1_table_caption' -> size=9.0
+Style: 'MDPI_4.2_table_body' -> size=None
+Style: 'MDPI_4.3_table_footer' -> size=9.0
+Style: 'MDPI_5.1_figure_caption' -> size=9.0
+Style: 'MDPI_5.2_figure' -> size=None
+Style: 'MDPI_2.3_heading3' -> size=None
+Style: 'MDPI_2.1_heading1' -> size=12.0
+Style: 'MDPI_2.2_heading2' -> size=None
+Style: 'MDPI_8.1_references' -> size=9.0
+Style: 'MDPI_4.1_three_line_table' -> size=None
+Style: 'Plain Table 4' -> size=None
+Style: 'MDPI_3.4_text_space_before' -> size=None
+Style: 'MDPI_8.2_theorem' -> size=None
+Style: 'MDPI_8.3_proof' -> size=None
+Style: 'MDPI_6.1_citation' -> size=7.0
+Style: 'MDPI_6.2_back_matter' -> size=9.0
+Style: 'MDPI_6.3_notes' -> size=9.0
+Style: 'MDPI_1.5_academic_editor' -> size=7.0
+Style: 'MDPI_4.1.1_one_table_caption' -> size=9.0
+Style: 'MDPI_5.1.1_one_figure_caption' -> size=9.0
+Style: 'MDPI_7.2_copyright' -> size=7.0
+Style: 'MDPI_table' -> size=None
+Style: 'MDPI_7.1_footnotes' -> size=9.0
+Template Table 2: row0 style='MDPI_4.2_table_body', row1 style='MDPI_4.2_table_body'
+Template Table 4: row0 style='MDPI_4.2_table_body', row1 style='MDPI_4.2_table_body'
+Template Table 8: row0 style='MDPI_4.2_table_body', row1 style='MDPI_4.2_table_body'

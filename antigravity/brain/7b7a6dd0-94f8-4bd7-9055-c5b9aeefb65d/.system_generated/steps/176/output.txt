@@ -1,0 +1,23 @@
+The search for ""IEC/IEEE 60802" 2026 Time-Sensitive Networking Profile for Industrial Automation" returned the following summary:
+**IEC/IEEE 60802:2026** (titled *Time-Sensitive Networking Profile for Industrial Automation*) is a landmark joint international standard[1][2] published on **June 29, 2026**[1]. Developed collaboratively by the International Electrotechnical Commission (IEC TC 65/SC 65C) and the IEEE (IEEE 802.1 Working Group), it serves as a foundational "dual-logo" standard for applying Time-Sensitive Networking (TSN) to industrial automation[3][2].
+
+### Core Purpose and Objectives
+While base IEEE 802 TSN standards provide powerful toolbox features for deterministic Ethernet, they offer a vast array of options, configurations, and protocols that can hinder plug-and-play interoperability[4][2]. The IEC/IEEE 60802 profile solves this by:
+* **Selecting Specific Features and Options:** It designates exact configurations, defaults, protocols, and procedures for bridges, end stations, and local area networks (LANs) tailored specifically to industrial environments[1].
+* **Enabling Network Convergence:** It fulfills the long-awaited goal of converging **Operational Technology (OT)** (such as real-time motion control, PLC-to-PLC communications, and safety systems) with **Information Technology (IT)** data streams onto a single, standard Ethernet infrastructure without compromising hard real-time performance[5][4][6].
+* **Standardizing Management & Configuration:** It includes specific YANG data models for digital data sheets (readable online/offline) and remote procedure calls/actions to streamline network management and digital twin implementations[1][4].
+
+### Significance to the Industry
+The release of IEC/IEEE 60802:2026 marks a major milestone for smart manufacturing and industrial automation[4][6]:
+1. **Multi-Vendor Interoperability:** It lays the groundwork to ensure that automation devices from different vendors can coexist and communicate deterministically over the same physical network[6].
+2. **Support for Industrial Ecosystems:** Major industrial alliances and organizations (such as the OPC Foundation, CC-Link Partner Association/CLPA, Avnu Alliance, and initiatives like TIACC) look to IEC/IEEE 60802 as the core baseline for harmonizing higher-level industrial Ethernet protocols (e.g., OPC UA FX, PROFINET over TSN, CC-Link IE TSN)[6].
+
+Sources:
+[1] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwkvRZU--YB3PKMftgPZ5d4hy3eMS0MyshKpPIb0DKed-rY-hj6tflJmY9ffQ92PS4991RVLBkP-zQxs1IAQAntcb71wC8Gp0bUYRGVEN9owAg7XPUiO5kMcspqXtgTjP8Aw==)
+[2] [ieee802.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaEFm-Y0rcycYDPmTLuyeKcIBEfYAayH-Gi_fgRw2uEBzmDvyQ3WUyaqSe-oAzwTHnru1GnFMBxrzSkqWCa-Bo4cMKYH2tRCfCCVd9DR-g28rXL3n2apZ-yxDu2eQHLg==)
+[3] [iteh.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExRQNZVJGSpXHFcrBb78uPT_I3guUY4WAc-hwl9lL2d6hT_rAnsGW0nbpAlaLCOuMJPQzP7TPz5IpXDYKsrZTkK0UkT5dhBHL69FfK6tWWa9ij5g7q56Ufo1-KyuUZ07DjbExifDSD_U4DIAIVtg27WIVCnSr8P0IUWPAJmQhZboXutR1Ge2nWrqDvMpfNpSfik31klnT0FrdrS_1Pdg==)
+[4] [ieee.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvjygQNbLPRCFOCqXkZq2muBvO3DzZYAplDeb2kEOQk1cuBhqdkH479N_ZXKj7kGtyfNeANZo9xbGr-iMhE9G9vHZXW_lU-lyy_j5qzRJ_4Y4eTLq2JxeSNQiZh5Cld3JNhvQJwbwyfWp32_3HOwNwikjKlPCxhaDBboTMsVLZUEbhFF8pNb8G_YCN4hXvomZyKB9CWRKj-FWj1gbRXkpOS5tgTA19saXtiUGna0PCAMrNs9d0aEgtpgK5g0ICX-9jO3bLZg==)
+[5] [iteh.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYnt1McDcFYnAfIm_CX26Jgv3s9pHpYCzl2UDtKfldRILk4jaxyaG477PNI3w-YccgR4HWaeqWU0OXBAwV9Zu6qLK2Io_95eFxr0yI01uc-dKD_9tlJPZcTbiNDNTuXghrHJmJuDuYHmyUj4Rw8uyPVD2FXugtEn_sJdQnWJxlCGvXXMJ9XE7dBwsnpbYkW1CWcnPmj_ENmGupupRUpoHnY0tcf53fNrjL3E9AMqY=)
+[6] [icnweb.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbRF0FQo3McxdjOPOOwlSlv_5dWEWzHJd7zZA9ZwUohZK1_nFA3thqZalKRcRaP48hzoi7-nVqP5nnWHaITzAJN2SNfOKFrD29ISdYa5rLdClYcYtKnAKp9uju9oL8sHO649ItIQoELEUcK96_8ENGvm1yxNvSYZMc8fAtimrUl9dbVMAXWecvkQMg8oxO3ACPSqel9Ato9BgIbnBR6bj8W7HV2zlUkKaFNWS1P8jTK8vHv5UtFLM7RmY9kS_QI_8okvvgFTyj6ev2-2tumMO2Qxb7tBisFyEyXYMhXvMISnZDVsP_glXFzfWgkgFLRqyMydj1sAP4kdjiTwkEegkcqrl6BdI4Sw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

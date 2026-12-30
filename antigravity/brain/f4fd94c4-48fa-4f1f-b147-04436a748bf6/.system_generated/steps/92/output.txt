@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+================ EN_v9 ================
+Titles: ['TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks']
+EN Abstract word count: 201
+EN Conclusions word count: 212
+  [sub-2 ms]: 0 []
+  [Centralized Network Controller]: 0 []
+  [Centralized Network Configuration]: 2 ['centralized network configuration', 'Centralized Network Configuration']
+  [Markov state]: 0 []
+  [vision deadline reliability]: 0 []
+  [비전 마감 신뢰성]: 0 []
+  [cannot adapt]: 0 []
+  [stray **]: 0 []
+  [stray _ in math (non-literal)]: 4 ['_2', '_2', '_1', '_r']
+  [stray ^]: 13 ['^M', '^{', '^M', '^M', '^M']
+  [d_h = 256 defined]: 3 ['dh = 256', 'dh = 256', 'dh = 256']
+  [dh2 non-sup check]: 3 ['dh2', 'dh2', 'dh2']
+  Sample sub/sup runs: [[('M', 'SUP'), ('M', 'SUP'), ('W', 'SUB')], [('h', 'SUB'), ('M', 'SUP'), ('M', 'SUP'), ('coop', 'SUB'), ('m', 'SUB'), ('m', 'SUB'), ('*', 'SUP'), ('shared', 'SUB')], [('m', 'SUB'), ('m', 'SUB'), ('edge', 'SUB'), ('burst', 'SUB'), ('m', 'SUB'), ('*', 'SUP'), ('m', 'SUB'), ('*', 'SUP')], [('edge,q', 'SUB'), ('burst', 'SUB'), ('t,m', 'SUB'), ('ctx', 'SUB'), ('k∈ℳ_2', 'SUB'), ('k', 'SUB'), ('k∈ℳ_2', 'SUB'), ('k', 'SUB')]]
+  Equations count: 17 ((1)..(17))
+  Abbr entries: 72, order_errs: [], CNC=['Centralized Network Configuration']
+  Embedded images (blips): 7
+================ KR_v9 ================
+Titles: ['IIoT 네트워크의 스케줄링·오프로딩 공동 최적화를 위한 TSN GCL 인지형 심층 강화학습 (GCL-D3QN)', 'TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks']
+KR [국문 요약]: 183 words, 935 chars
+KR [English Abstract] word count: 201
+KR Conclusions: 177 words, 879 chars
+  [sub-2 ms]: 0 []
+  [Centralized Network Controller]: 0 []
+  [Centralized Network Configuration]: 3 ['Centralized Network Configuration', 'centralized network configuration', 'Centralized Network Configuration']
+  [Markov state]: 0 []
+  [vision deadline reliability]: 0 []
+  [비전 마감 신뢰성]: 0 []
+  [cannot adapt]: 0 []
+  [stray **]: 0 []
+  [stray _ in math (non-literal)]: 4 ['_2', '_2', '_1', '_r']
+  [stray ^]: 13 ['^M', '^{', '^M', '^M', '^M']
+  [d_h = 256 defined]: 3 ['dh = 256', 'dh = 256', 'dh = 256']
+  [dh2 non-sup check]: 3 ['dh2', 'dh2', 'dh2']
+  Sample sub/sup runs: [[('M', 'SUP'), ('M', 'SUP'), ('sync', 'SUB'), ('W', 'SUB')], [('M', 'SUP'), ('M', 'SUP'), ('W', 'SUB')], [('h', 'SUB'), ('M', 'SUP'), ('M', 'SUP'), ('coop', 'SUB'), ('m', 'SUB'), ('m', 'SUB'), ('*', 'SUP'), ('shared', 'SUB')], [('m', 'SUB'), ('m', 'SUB'), ('edge', 'SUB'), ('burst', 'SUB'), ('m', 'SUB'), ('*', 'SUP'), ('m', 'SUB'), ('*', 'SUP')]]
+  Equations count: 17 ((1)..(17))
+  Abbr entries: 72, order_errs: [], CNC=['Centralized Network Configuration']
+  Embedded images (blips): 7
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 11:24 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v8.docx
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 13:50 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+-rw-rw-rw- 1 winrain winrain 4.2M 12월 30 11:24 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v8.docx
+-rw-rw-rw- 1 winrain winrain 4.2M 12월 30 13:50 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx

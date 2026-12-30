@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+=== EN ===
+  [Abstract:] style=MDPI_1.7_abstract runs=[('Abstract:', True, False, None, None), (' Industrial Internet of T', False, False, None, None), ('M', False, False, None, None), (' → 5', False, False, None, None)]
+  [Unified 9-D] style=MDPI_3.8_bullet runs=[('Unified 9-D Cross-Layer M', True, None, None, None), ('We couple 2-state Markovi', None, None, None, None)]
+  [Complementary hierarchical] style=MDPI_3.1_text runs=[('Complementary hierarchica', True, False, None, None), (' The 2×2 role-separation ', False, False, None, None), ('W', False, False, None, None), (' = 0.0020; removing CNC s', False, False, None, None)]
+  Abbr table: 36x4
+    R0: [('3GPP', None, True, 7.0, 'Palatino Linotype'), ('3rd Generation Partn', None, False, 7.0, 'Palatino Linotype'), ('MAPPO', None, True, 7.0, 'Palatino Linotype'), ('Multi-Agent Proximal', None, False, 7.0, 'Palatino Linotype')]
+    R1: [('ADMM', None, True, 7.0, 'Palatino Linotype'), ('Alternating Directio', None, False, 7.0, 'Palatino Linotype'), ('MDP', None, True, 7.0, 'Palatino Linotype'), ('Markov Decision Proc', None, False, 7.0, 'Palatino Linotype')]
+    R6: [('CNC', None, True, 7.0, 'Palatino Linotype'), ('Centralized Network ', None, False, 7.0, 'Palatino Linotype'), ('NIC', None, True, 7.0, 'Palatino Linotype'), ('Network Interface Ca', None, False, 7.0, 'Palatino Linotype')]
+  Table 10 R0: [('Scenario', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 6.5), ('Comparison', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 6.5), ('Rep Δ [95% CI]', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('Rep pt / pW', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('T2 Miss Δ (pt, pW)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('P99 Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('EdgeQ Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('E Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5)]
+=== KR ===
+  [[국문 요약]] style=Normal runs=[('[국문 요약]', True, False, 9.0, 'Calibri'), (' 산업용 사물인터넷(IIoT) 네트워크에서는 ', False, False, 9.0, 'Calibri'), ('m', False, False, 9.0, 'Calibri'), ('만 학습(노드당 70→5, 14배 축소; 분해', False, False, 9.0, 'Calibri')]
+  [[English Abstract]] style=Normal runs=[('[English Abstract]', True, False, 9.0, 'Calibri'), (' Industrial Internet of T', False, False, 9.0, 'Calibri'), ('M', False, False, 9.0, 'Calibri'), (' → 5', False, False, 9.0, 'Calibri')]
+  [명시적 모델 경계] style=Normal runs=[('•  명시적 모델 경계를 갖춘 통합 9차원 교', True, None, 9.0, 'Calibri'), ('2-상태 마르코프 비전 버스트, 물리적 Lin', None, None, 9.0, 'Calibri')]
+  [계층 간 상호보완] style=Normal runs=[('계층 간 상호보완적 역할, MEC 공유 및 에', True, False, 9.0, 'Calibri'), (' 2×2 역할 분리 결과(표 17A)는 상위 ', False, False, 9.0, 'Calibri'), ('W', False, False, 9.0, 'Calibri'), (' = 0.0020; CNC 매퍼 제거 시 TS', False, False, 9.0, 'Calibri')]
+  Abbr table: 37x4
+    R0: [('Abbreviation', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 7.0, 'Calibri'), ('Full Term', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 7.0, 'Calibri'), ('Abbreviation', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 7.0, 'Calibri'), ('Full Term', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 7.0, 'Calibri')]
+    R1: [('3GPP', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('3rd Generation Partn', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('MAPPO', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('Multi-Agent Proximal', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri')]
+    R6: [('CMOS', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('Complementary Metal-', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('MTU', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri'), ('Maximum Transmission', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, False, 7.0, 'Calibri')]
+  Table 10 R0: [('시나리오', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 6.5), ('비교 대조', <WD_PARAGRAPH_ALIGNMENT.LEFT: 0>, True, 6.5), ('Rep Δ [95% CI]', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('Rep pt / pW', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('T2 Miss Δ (pt, pW)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('P99 Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('EdgeQ Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5), ('E Δ (pt)', <WD_PARAGRAPH_ALIGNMENT.CENTER: 1>, True, 6.5)]

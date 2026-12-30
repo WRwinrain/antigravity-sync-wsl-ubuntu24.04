@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+196:            obs_tau_edge = dev_eq + (u_m * obs_tot_mc) / obs_f_edge[m] if (u_m > 0.0 and obs_f_edge[m] > 1e-6) else 0.0
+390:            dev_edge_q_ms = 0.0 if (task.traffic_type == 1 and not decoupled_fifo) else edge_queue_wait_ms
+392:                tau_edge = dev_edge_q_ms + (u_m * total_mcycles) / f_m_edge_ghz[m]
+395:                tau_edge = 0.0
+584:                    "edge_queue_wait_ms": round(float(dev_edge_q_ms), 4),
+618:            eff_service_mc = max(0.0, self.cfg.effective_edge_service_mcycles - t1_mc_used)
+620:            eff_service_mc = self.cfg.effective_edge_service_mcycles
+625:                - eff_service_mc,
+632:        served_edge_load = pre_step_edge_backlog_mc + total_offload_workload
+634:            1.0, served_edge_load / max(1e-6, self.cfg.max_edge_cycles_per_cycle_mcycles)
+241:                    missed_current_cycle_gate = False
+244:                    missed_current_cycle_gate = False
+247:                    missed_current_cycle_gate = True
+249:                effective_tx_start = max(slot_cursor_ms, max(slot_open_ms, eff_arrival))
+250:                if missed_current_cycle_gate:
+251:                    effective_tx_start = slot_cursor_ms
+252:                intra_slot_queue_wait = max(
+255:                slot_overflow_ms = max(
+256:                    0.0, (effective_tx_start + pkt_tx_ms) - usable_close_ms
+258:                total_overflow_ms += slot_overflow_ms
+260:                if slot_overflow_ms <= 1e-4 and not missed_current_cycle_gate:
+266:                if is_frame_level and slot_overflow_ms > 1e-4:
+275:                        spill_end = slot_open_ms + self.cfg.slot_duration_ms + slot_overflow_ms
+280:                        slot_cursor_ms = effective_tx_start + pkt_tx_ms + gb_ms
+288:                    cycle_rollover_wait = slot_overflow_ms * float(self.cfg.overflow_penalty_factor)
+289:                    slot_cursor_ms = effective_tx_start + pkt_tx_ms
+291:                total_wait_ms = base_gate_wait + intra_slot_queue_wait + cycle_rollover_wait
+295:                tx_start_arr[d] = effective_tx_start
+296:                tx_end_arr[d] = effective_tx_start + pkt_tx_ms
+87:        missed_gate_all = (a_col > self._slot_open_ms) & (
+91:        base_wait_all = np.where(
+94:            np.where(~missed_gate_all, 0.0, (self.cfg.t_cycle_ms - a_col) + self._slot_open_ms),
+124:            "missed_gate_all": missed_gate_all,
+126:            "base_wait_all": base_wait_all,
+148:        missed_m = pre["missed_gate_all"][m]    # (4, 7)
+150:        base_wait_m = pre["base_wait_all"][m]   # (4, 7)
+152:        eff_start = np.where(missed_m, slot_cursor_ms, np.maximum(slot_cursor_ms, open_arr_m))
+153:        overflow_ms = np.maximum(0.0, (eff_start + pkt_tx_m) - self._slot_close_1d)
+154:        intra_wait = np.maximum(0.0, slot_cursor_ms - open_arr_m)
+163:            slot_cost = (
+562:    p_fund = find_paragraph(doc, "Funding:")
+565:        "**Funding:** This work was supported by BK21 FOUR (Fostering Outstanding Universities for Research) "
+570:    p_das = find_paragraph(doc, "Data Availability Statement:")
+573:        "**Data Availability Statement:** Derived data supporting the findings of this study are available from the corresponding author on request.",
+676:    p_fund = find_paragraph(doc, "Funding:")
+679:        "**Funding:** This work was supported by BK21 FOUR (Fostering Outstanding Universities for Research) "
+685:    p_das = find_paragraph(doc, "Data Availability Statement:")
+688:        "**Data Availability Statement:** Derived data supporting the findings of this study are available from the corresponding author on request.",

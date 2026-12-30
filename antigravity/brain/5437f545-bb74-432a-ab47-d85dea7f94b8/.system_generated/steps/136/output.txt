@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+합계 16
+drwxr-xr-x  4 winrain winrain 4096 12월 21 17:19 .
+drwxr-xr-x 18 winrain winrain 4096 12월 24 14:35 ..
+-rw-r--r--  1 winrain winrain    0 12월  1 11:38 .gitkeep
+drwxr-xr-x  5 winrain winrain 4096 12월  2 11:07 base
+drwxr-xr-x  5 winrain winrain 4096 12월 21 17:23 marigold
+venvs/base/bin/python
+venvs/base/bin/python3
+venvs/base/bin/python3.10
+venvs/marigold/bin/python
+venvs/marigold/bin/python3
+venvs/marigold/bin/python3.10
+venvs/marigold/bin/python3
+venvs/base/bin/python3

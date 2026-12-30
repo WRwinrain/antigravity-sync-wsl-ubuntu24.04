@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+v10 82
+v11 81
+Empty text vertAlign in v10: [('subscript', '')]
+Non-empty exact match: True

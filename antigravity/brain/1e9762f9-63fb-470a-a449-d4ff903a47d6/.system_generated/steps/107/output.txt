@@ -1,0 +1,74 @@
+Command exited with code 0.
+
+Command output:
+EN Table 15 shape: 27 x 7
+  R 0 shd=['E8EEF5'] gridSpan=['7'] | Block A: Frame-Level Ethernet MTU + Non-Preemptive Guar
+  R 1 shd=['F3F6FA'] gridSpan=[] | Scenario & Frame Mode
+  R 2 shd=[] gridSpan=[] | default | Payload (Eq. 1)
+  R 3 shd=[] gridSpan=[] | default | 9000 B Jumbo UDP
+  R 4 shd=[] gridSpan=[] | default | 1500 B L2 + GB
+  R 5 shd=[] gridSpan=[] | default | 1500 B UDP + GB
+  R 6 shd=['F9FAFB'] gridSpan=[] | default | 1500 B UDP + Strict 9 ms
+  R 7 shd=[] gridSpan=[] | heavy_vision | 1500 B UDP + GB
+  R 8 shd=['F9FAFB'] gridSpan=[] | heavy_vision | 1500 B UDP + Strict 9 ms
+  R 9 shd=['E8EEF5'] gridSpan=['7'] | Block B: Detailed IEEE 802.3-2022 5GBASE-T EEE LPI Sens
+  R10 shd=['F3F6FA'] gridSpan=[] | Scenario & LPI Model
+  R11 shd=[] gridSpan=[] | default | 5G Spec (3.13% ref, Tmin=25.8 μs)
+  R12 shd=[] gridSpan=[] | default | Conservative Tmin=5.0 ms
+  R13 shd=[] gridSpan=[] | heavy_vision | 5G Spec (3.13% ref)
+  R14 shd=[] gridSpan=[] | heavy_vision | Conservative Tmin=5.0 ms
+  R15 shd=['E8EEF5'] gridSpan=['7'] | Block C: Deployable Causal-DVFS (Pre-Cycle CNC Estimato
+  R16 shd=['F3F6FA'] gridSpan=[] | Perturbation Condition (default)
+  R17 shd=[] gridSpan=[] | Nominal (δ = 0%, σsync = 0 μs)
+  R18 shd=[] gridSpan=[] | Clock Drift (σsync = 100 μs, δ = 0%)
+  R19 shd=[] gridSpan=[] | Payload Noise (δ = ±10%, θctrl = 0.85)
+  R20 shd=[] gridSpan=[] | Payload Noise (δ = ±20%, θctrl = 0.80)
+  R21 shd=['E8EEF5'] gridSpan=['7'] | Block D: Empirical Compound Safety Stress (±20% Noise +
+  R22 shd=['F3F6FA'] gridSpan=[] | Scenario & Cond. (iv) Option
+  R23 shd=[] gridSpan=[] | default | T1-DVFS On (Causal)
+  R24 shd=[] gridSpan=[] | strict_deadline | T1-DVFS On (Causal)
+  R25 shd=[] gridSpan=[] | congested_edge | T1-DVFS On (Causal)
+  R26 shd=['F9FAFB'] gridSpan=[] | congested_edge | T1-DVFS Off (Cond. iv-b)
+
+--- EN mentions of Table 15/16/17 ---
+P#15: ICDV Basin Diagnosis & Multi-Fidelity Verification Suite: We isolate why on-policy GCL-PPO remains trapped in the Type 3 ICDV basin under Eq. (5) across 10/10 seeds even at 4× budget, verify rank-1 in
+P#35: Separating standard timing bounds [55,56] from assumed representative simulation parameters (Table 2), we partition the M sensors into disjoint classes ℳ1, ℳ2, and ℳ3 (|ℳ1| + |ℳ2| + |ℳ3| = M) with cyc
+P#38: For data-parallel partial offloading um ∈ {0, 0.25, 0.50, 0.75, 1.0} and shared egress slot sm ∈ {2, …, 8} (Type 1 isolated in contiguous Protected Window Slots 0–1 [0, 2.0] ms with 75% per-slot load 
+P#39: At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in GHz = Mcycles/ms; delays in ms) with cycle update order: (i) observe Bedge(t) at cycle start, (ii) 
+P#40: Equation (5)'s right-hand expansion cancels um Wm, creating (i) a multi-node vision congestion externality and (ii) ~24–41 ms Type 3 edge delay versus 3.12 ms locally. Local and offloaded branches exe
+P#42: Per-cycle sensor-node energy Etot,m = Elocal,m + Etx,m + Ewait,m combines CMOS local SoC DVFS computation/stall energy (κ = 0.125 W/GHz3, Plocal = 1.0 W), sensor NIC active TX energy (Ptx = 1.5 W; Equ
+P#43: Table 3. (Part A) Sensor-node energy accounting boundary and IEEE 802.3az 5GBASE-T EEE scope; (Part B) structural comparison between Primary MEC sharing (Equations (3)–(5)) and the 10-seed Work-Conser
+P#52: While Dedge,q(t) and bburst(t) inside the 9-D per-node state st,m expose prior-cycle macro congestion, they omit same-cycle concurrent Type 2 burst load before dispatch; conversely, naively appending 
+P#59: Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4 on a Linux workstation (Intel Xeon Gold 6230, 2.10 GHz, 40 logical threads, 62 GiB RAM, NVIDIA RTX 
+P#97: Next, we conducted five structural model-fidelity and causality verifications across all ten seeds (Tables 14–15). First, sweeping the Equation (1) MTU overflow factor across {1.0, 1.5, 2.0, 2.5} (10 
+P#98: Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default (Mean; nominal Eq. (6) DVFS; causal DVFS in Table 15C).
+P#102: Table 14. Ten-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) verification on default and congested_edge (Mean ± Std, n = 10, df = 9; class CPU shares & exact Wilcoxon pW).
+P#104: Third, Tables 15–17 report our ten-seed zero-retraining verification suite on the saved final-episode (ep = 250) checkpoints from Section 5.1 (exact checkpoint sources, modified parameters, and CRN se
+P#105: Table 15. Ten-seed physical-layer fidelity (frame-level Ethernet MTU/guard-band and detailed 5GBASE-T LPI), deployable causal-DVFS, and compound safety stress verification (saved final-episode ep = 25
+P#106: *All blocks reuse saved final-episode (ep = 250) checkpoints from Section 5.1 with zero retraining across 10 independent CRN seeds (30 episodes/seed; see Table A2). Block A: T1M = 0.00% holds for GCL-
+P#107: Table 16. Ten-seed device-queue sensitivity (Lindley-type deadline-window service approximation, non-zero Qm(0), and high-persistence virtual backlog) and Type 2 ROI split/fusion merge-overhead sensit
+P#109: Table 17. Ten-seed 2×2 component role-separation analysis (all four upper/lower combinations under identical CRN streams) and cross-M zero-shot transfer evaluation from default (M = 15) checkpoints (z
+P#112: Complementary hierarchical roles, MEC sharing, and energy trade-offs: The 2×2 role-separation results (Table 17A) show that the learned upper-layer offloading planner and lower-layer deterministic CNC
+P#113: Model fidelity, causality, timing, and queue sensitivity: Tables 15–16 highlight four practical deployment takeaways. First, wire-level Ethernet MTU segmentation, non-preemptive guard bands, strict 9.
+P#114: Limitations and future work: All findings are bounded to our single-hop analytical simulation scope: (i) single-hop star topology rather than multi-hop bridged TSN paths; (ii) analytical network/energ
+P#121: Data Availability Statement: The simulation code, configuration files, evaluation scripts, and aggregated per-seed summary statistics supporting the findings of this study—including the supplementary 
+P#126: Remark (Separation of Formal Guarantees from Empirical Stress Tests & Failure Boundaries). Empirical observations in Section 5.6 are strictly separate from the εsync = 0 formal proof above: across 60,
+P#128: Implementation & Evaluation Protocol: (1) Platform: Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, NumPy 2.5.4; Xeon Gold 6230 (2.10 GHz, 40 threads, 62 GiB RAM), RTX 3060 (12 GB); 
+P#131: Table A2. Reproducibility configuration summary for the supplementary verification suites (Tables 14–17).
+P#132: *Common seed set across all suites: {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77}; per-seed CRN evaluation episode seeds = 10000 + 100i + ep (ep = 1..30). Aggregated per-seed JSON summary tables an
+T#3 R2C8: Std/Ind: wm. Assumed: ROI tiles, Cm, Markov burst, τmerge=0 (tested Table 16).
+T#13 R4C2: Sensor-side access-link PHY (5GBASE-T; verified w/ LPI transitions in Table 15B)
+T#13 R9C2: Preemptive RT thread + work-conserving weighted Linux CFS / GPS pool (10-seed verified, Table 14)
+T#20 R6C3: Static topology position (per-M training; cross-M zero-shot tested Table 17)
+T#20 R12C3: Closed-form Eq. (6) slack scaling (causal nominal; estimator-tested Table 15C)
+T#38 R1C0: Work-Conserving MEC (Table 14)
+T#38 R2C0: Frame-Level Ethernet MTU / GB (Table 15A)
+T#38 R3C0: Detailed 5GBASE-T LPI (Table 15B)
+T#38 R4C0: Deployable Causal-DVFS (Table 15C)
+T#38 R5C0: Compound Safety Stress (Table 15D)
+T#38 R6C0: Device-Queue Sensitivity (Table 16A)
+T#38 R7C0: ROI Merge Overhead (Table 16B)
+T#38 R8C0: 2×2 Role Separation (Table 17A)
+T#38 R9C0: Cross-M Zero-Shot (Table 17B)
+EN Fig 1 rel: rId18 -> media/image5.png (801953 bytes)
+KR Fig 1 rel: rId9 -> media/image1.png (801953 bytes)

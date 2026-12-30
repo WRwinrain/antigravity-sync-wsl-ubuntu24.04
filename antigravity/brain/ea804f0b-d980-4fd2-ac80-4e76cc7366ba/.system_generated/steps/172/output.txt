@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+  3GPP    : plural_hits=[] | in_fig_code=False | substr_ci=[]
+  CNN     : plural_hits=['CNNs'] | in_fig_code=False | substr_ci=['tile / multi-crop defect CNNs (32–108 Mcycles): parti']
+  ISN     : plural_hits=['ISNs'] | in_fig_code=False | substr_ci=['ustrial sensor networks (ISNs) must simultaneously en']
+  MADDPG  : plural_hits=[] | in_fig_code=False | substr_ci=[]
+  MDP     : plural_hits=[] | in_fig_code=True | substr_ci=[]
+  WSN     : plural_hits=['WSNs'] | in_fig_code=False | substr_ci=['ireless sensor networks (WSNs), these heterogeneous i']

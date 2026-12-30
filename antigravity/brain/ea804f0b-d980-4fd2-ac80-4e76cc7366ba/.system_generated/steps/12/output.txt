@@ -1,0 +1,525 @@
+Command exited with code 0.
+
+Command output:
+================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+  sectPr[0]: pgSz={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '11906', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h': '16838', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}code': '9'}
+             pgMar={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top': '1417', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom': '907', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer': '612', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter': '0'}
+             page_w=11906 dxa (210.01 mm), left=720 (12.70 mm), right=720 (12.70 mm), body_w=10466 dxa (184.61 mm)
+  Total tables: 40
+  T[ 0] cols= 1 tblW=[('2410', 'dxa')] sumGrid=2410 tblInd=None jc=None layout=fixed style=None
+        gridCols=[2410] tcW[0]=[('2410', 'dxa')]
+        text='Academic Editor: Firstname LastnameReceived: dateRevised: da'
+  T[ 1] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('2664', 'dxa'), ('1368', 'dxa'), ('1440', 'dxa'), ('1440', 'dxa'), ('1368', 'dxa'), ('1368', 'dxa')]
+        text='Literature Category / StudyWired 802.1Qbv GCLPartial Offload'
+  T[ 2] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163] tcW[0]=[('1152', 'dxa'), ('1584', 'dxa'), ('490', 'dxa'), ('1123', 'dxa'), ('662', 'dxa'), ('806', 'dxa')]
+        text='Traffic ClassApplication Unit (PCP)MixTm (KB)Cm (Mc/KB)wm (m'
+  T[ 3] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase'
+  T[ 4] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  '
+  T[ 5] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5F'
+  T[ 6] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+  T[ 7] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·Bedget'
+  T[ 8] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, '
+  T[ 9] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  T[10] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Et'
+  T[11] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,'
+  T[12] cols= 3 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[3489, 3489, 3489] tcW[0]=[('2592', 'dxa'), ('3528', 'dxa'), ('3528', 'dxa')]
+        text='Component / Modeling AspectPrimary Model SpecificationScope '
+  T[13] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmis'
+  T[14] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+  T[15] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   '
+  T[16] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,  '
+  T[17] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m '
+  T[18] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)(1'
+  T[19] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2376', 'dxa'), ('1152', 'dxa'), ('1656', 'dxa'), ('4464', 'dxa')]
+        text='Feature / Decision VariableOwner / DimUnit & Norm.Observatio'
+  T[20] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = arg'
+  T[21] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os'
+  T[22] cols= 1 tblW=[('10465', 'dxa')] sumGrid=10466 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=None style=None
+        gridCols=[10466] tcW[0]=[('10466', 'dxa')]
+        text='Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Infer'
+  T[23] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa')]
+        text='ScenarioNodes (M)MEC FedgeNodes (T1/T2/T3; %)*Type 2 Deadlin'
+  T[24] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa')]
+        text='System / Physical ParameterSettingDRL Training ParameterSett'
+  T[25] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047] tcW[0]=[('1656', 'dxa'), ('605', 'dxa'), ('691', 'dxa'), ('778', 'dxa'), ('950', 'dxa'), ('576', 'dxa')]
+        text='PolicyGCLMEC QT1 ShieldPartial uDVFSEEEMulti-CycleAction / N'
+  T[26] cols=12 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[872, 872, 872, 872, 872, 872, 872, 872, 872, 872, 872, 872] tcW[0]=[('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa')]
+        text='MethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%Inf. (P'
+  T[27] cols=13 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1102, 805, 778, 778, 778, 778, 778, 778, 778, 778, 778, 778, 778] tcW[0]=[('1102', 'dxa'), ('805', 'dxa'), ('778', 'dxa'), ('778', 'dxa'), ('778', 'dxa'), ('778', 'dxa')]
+        text='ScenarioMethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN'
+  T[28] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1308, 1308, 1308, 1308, 1308, 1308, 1308, 1308] tcW[0]=[('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa')]
+        text='ScenarioComparisonRep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (ra'
+  T[29] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047] tcW[0]=[('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa')]
+        text='ScenarioModel Variant|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%de'
+  T[30] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1308, 1308, 1308, 1308, 1308, 1308, 1308, 1308] tcW[0]=[('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa')]
+        text='Method1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)Time/Cycle (m'
+  T[31] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa')]
+        text='Deployment Condition / PerturbationGCL-D3QN (Rep / T2M%)CNC-'
+  T[32] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163] tcW[0]=[('1123', 'dxa'), ('1512', 'dxa'), ('1037', 'dxa'), ('1123', 'dxa'), ('634', 'dxa'), ('634', 'dxa')]
+        text='ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / '
+  T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 1517, 1517, 1413, 1413, 890, 1413] tcW[0]=[('10465', 'dxa')]
+        text='Part A: Frame-Level Ethernet MTU + Non-Preemptive Guard Band'
+  T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 1517, 1517, 1413, 1413, 890, 1413] tcW[0]=[('10465', 'dxa')]
+        text='Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs.'
+  T[35] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 1517, 1413, 1517, 1360, 837, 1519] tcW[0]=[('10465', 'dxa')]
+        text='Part A: Device-Queue Sensitivity — Virtual Proxy (Eq. 2) vs.'
+  T[36] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1674, 1517, 1517, 1308, 1308, 837, 994, 1310] tcW[0]=[('10465', 'dxa')]
+        text='Part A: 2×2 Component Role-Separation Analysis (Identical 10'
+  T[37] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1495, 1495, 1495, 1495, 1495, 1495, 1495] tcW[0]=[('2232', 'dxa'), ('835', 'dxa'), ('1901', 'dxa'), ('1512', 'dxa'), ('835', 'dxa'), ('792', 'dxa')]
+        text='Ablation Comparison (Proposed vs.)Var. Med.Rep Δ [95% CI]pt '
+  T[38] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 2198, 1046, 3140, 1779] tcW[0]=[('2302', 'dxa'), ('2198', 'dxa'), ('1046', 'dxa'), ('3140', 'dxa'), ('1779', 'dxa')]
+        text='Verification Experiment (Table)Checkpoint SourceRetrained?Mo'
+  T[39] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=None style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa')]
+        text='3GPP3rd Generation Partnership ProjectMDPMarkov Decision Pro'
+================================================================================
+FILE: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+  sectPr[0]: pgSz={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '12240', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h': '15840'}
+             pgMar={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top': '893', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right': '979', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom': '893', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '979', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter': '0'}
+             page_w=12240 dxa (215.90 mm), left=979 (17.27 mm), right=979 (17.27 mm), body_w=10282 dxa (181.36 mm)
+  Total tables: 39
+  T[ 0] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('2664', 'dxa'), ('1368', 'dxa'), ('1440', 'dxa'), ('1440', 'dxa'), ('1368', 'dxa'), ('1368', 'dxa')]
+        text='선행 연구 / 범주유선 802.1Qbv GCL부분 오프로딩·MEC 큐안전 쉴드·슬롯 매퍼병렬 DVFS & 8'
+  T[ 1] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10278 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142] tcW[0]=[('1152', 'dxa'), ('1584', 'dxa'), ('490', 'dxa'), ('1123', 'dxa'), ('662', 'dxa'), ('806', 'dxa')]
+        text='클래스응용 단위 (PCP 큐)비율Tm (KB)Cm (Mc/KB)wm (ms)vmam (ms)표준 vs. 가정'
+  T[ 2] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase'
+  T[ 3] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  '
+  T[ 4] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5F'
+  T[ 5] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+  T[ 6] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·Bedget'
+  T[ 7] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, '
+  T[ 8] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  T[ 9] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Et'
+  T[10] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,'
+  T[11] cols= 3 tblW=[('10465', 'dxa')] sumGrid=10281 tblInd=None jc=center layout=fixed style=None
+        gridCols=[3427, 3427, 3427] tcW[0]=[('2592', 'dxa'), ('3528', 'dxa'), ('3528', 'dxa')]
+        text='항목 / 모델링 관점기본 모델 명세 (Primary)경계 / 대안 모델 명세 (WC-MEC)Part A: 센'
+  T[12] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmis'
+  T[13] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+  T[14] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   '
+  T[15] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,  '
+  T[16] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m '
+  T[17] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)(1'
+  T[18] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2376', 'dxa'), ('1152', 'dxa'), ('1656', 'dxa'), ('4464', 'dxa')]
+        text='상태 특징 / 결정 변수주체 / 차원단위 및 정규화관측 시점·결정 규칙 및 인과성Part A: 9차원 노드별'
+  T[19] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = arg'
+  T[20] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os'
+  T[21] cols= 1 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=None style=None
+        gridCols=[10282] tcW[0]=[('10282', 'dxa')]
+        text='Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차Inpu'
+  T[22] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa')]
+        text='시나리오명노드 (M)MEC Fedge노드 수 (T1/T2/T3; %)*Type 2 마감핵심 검증 목적defa'
+  T[23] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa')]
+        text='시스템 / 물리 파라미터설정값DRL 학습 파라미터설정값GCL 사이클 / 서브 슬롯10.0 ms / 1.0 m'
+  T[24] cols=10 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028] tcW[0]=[('1656', 'dxa'), ('605', 'dxa'), ('691', 'dxa'), ('778', 'dxa'), ('950', 'dxa'), ('576', 'dxa')]
+        text='정책GCLMEC 큐T1 쉴드부분 uDVFSEEE다중 사이클노드 행동 공간복잡도Local-Only없음없음없음u'
+  T[25] cols=12 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857] tcW[0]=[('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa')]
+        text='기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P99)†Lo'
+  T[26] cols=13 tblW=[('10465', 'dxa')] sumGrid=10283 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1088, 791, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764] tcW[0]=[('1088', 'dxa'), ('791', 'dxa'), ('764', 'dxa'), ('764', 'dxa'), ('764', 'dxa'), ('764', 'dxa')]
+        text='시나리오기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P99'
+  T[27] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285] tcW[0]=[('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa')]
+        text='시나리오비교 대조Rep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (raw pt, pW)'
+  T[28] cols=10 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028] tcW[0]=[('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa')]
+        text='시나리오변형 모델|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%defaultDQN (평면'
+  T[29] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285] tcW[0]=[('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa')]
+        text='기법1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)사이클당 시간(ms) ↓실시간성'
+  T[30] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa')]
+        text='배포 조건 / 비이상성 요인GCL-D3QN (Rep / T2M%)CNC-Only (Rep / T2M%)GCL'
+  T[31] cols= 9 tblW=[('10465', 'dxa')] sumGrid=10278 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142] tcW[0]=[('1123', 'dxa'), ('1512', 'dxa'), ('1037', 'dxa'), ('1123', 'dxa'), ('634', 'dxa'), ('634', 'dxa')]
+        text='시나리오기법Rep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / pW (Rep;'
+  T[32] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 1491, 1491, 1388, 1388, 874, 1388] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄 (전 정책·전 행 T1M = 0'
+  T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 1491, 1491, 1388, 1388, 874, 1388] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default)'
+  T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 1491, 1388, 1491, 1337, 823, 1490] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley형 도착–서비스 근사 모델 Sm('
+  T[35] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1645, 1491, 1491, 1285, 1285, 823, 977, 1285] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가 스트림; 4조합 모두 Type '
+  T[36] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10283 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1469, 1469, 1469, 1469, 1469, 1469, 1469] tcW[0]=[('2232', 'dxa'), ('835', 'dxa'), ('1901', 'dxa'), ('1512', 'dxa'), ('835', 'dxa'), ('792', 'dxa')]
+        text="Ablation 비교 (제안 vs.)변형 중앙값Rep Δ [95% CI]pt / 정확한 pWCohen's d"
+  T[37] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 2159, 1028, 3085, 1748] tcW[0]=[('2262', 'dxa'), ('2159', 'dxa'), ('1028', 'dxa'), ('3085', 'dxa'), ('1748', 'dxa')]
+        text='검증 실험 (표 번호)적용 체크포인트 출처재학습변경된 환경 / 제어기 파라미터평가 시드 및 CRN 구성Wor'
+  T[38] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa')]
+        text='AbbreviationFull TermAbbreviationFull Term3GPP3rd Generation'
+================================================================================
+FILE: paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+  sectPr[0]: pgSz={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '11906', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h': '16838', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}code': '9'}
+             pgMar={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top': '1417', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom': '907', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer': '612', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter': '0'}
+             page_w=11906 dxa (210.01 mm), left=720 (12.70 mm), right=720 (12.70 mm), body_w=10466 dxa (184.61 mm)
+  Total tables: 39
+  T[ 0] cols= 1 tblW=[('2410', 'dxa')] sumGrid=2410 tblInd=None jc=None layout=fixed style=None
+        gridCols=[2410] tcW[0]=[('2410', 'dxa')]
+        text='Academic Editor: Firstname LastnameReceived: dateRevised: da'
+  T[ 1] cols= 6 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('2664', 'dxa'), ('1368', 'dxa'), ('1440', 'dxa'), ('1440', 'dxa'), ('1368', 'dxa'), ('1368', 'dxa')]
+        text='Literature Category / StudyWired 802.1Qbv GCLPartial Offload'
+  T[ 2] cols= 9 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163] tcW[0]=[('1152', 'dxa'), ('1584', 'dxa'), ('490', 'dxa'), ('1123', 'dxa'), ('662', 'dxa'), ('806', 'dxa')]
+        text='Traffic ClassApplication Unit (PCP)MixTm (KB)Cm (Mc/KB)wm (m'
+  T[ 3] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase'
+  T[ 4] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  '
+  T[ 5] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5F'
+  T[ 6] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+  T[ 7] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·Bedget'
+  T[ 8] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, '
+  T[ 9] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  T[10] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Et'
+  T[11] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,'
+  T[12] cols= 3 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[3489, 3489, 3489] tcW[0]=[('2592', 'dxa'), ('3528', 'dxa'), ('3528', 'dxa')]
+        text='Component / Modeling AspectPrimary Model SpecificationScope '
+  T[13] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmis'
+  T[14] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+  T[15] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   '
+  T[16] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,  '
+  T[17] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m '
+  T[18] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)(1'
+  T[19] cols= 4 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2376', 'dxa'), ('1152', 'dxa'), ('1656', 'dxa'), ('4464', 'dxa')]
+        text='Feature / Decision VariableOwner / DimUnit & Norm.Observatio'
+  T[20] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = arg'
+  T[21] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=fixed style=None
+        gridCols=[7237, 620] tcW[0]=[('7237', 'dxa'), ('620', 'dxa')]
+        text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os'
+  T[22] cols= 1 tblW=[('7857', 'dxa')] sumGrid=10466 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=None style=None
+        gridCols=[10466] tcW[0]=[('10466', 'dxa')]
+        text='Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Infer'
+  T[23] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa')]
+        text='ScenarioNodes (M)MEC FedgeNodes (T1/T2/T3; %)*Type 2 Deadlin'
+  T[24] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa')]
+        text='System / Physical ParameterSettingDRL Training ParameterSett'
+  T[25] cols=10 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10470 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047] tcW[0]=[('1656', 'dxa'), ('605', 'dxa'), ('691', 'dxa'), ('778', 'dxa'), ('950', 'dxa'), ('576', 'dxa')]
+        text='PolicyGCLMEC QT1 ShieldPartial uDVFSEEEMulti-CycleAction / N'
+  T[26] cols=12 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[872, 872, 872, 872, 872, 872, 872, 872, 872, 872, 872, 872] tcW[0]=[('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa'), ('872', 'dxa')]
+        text='MethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%Inf. (P'
+  T[27] cols=13 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1102, 805, 778, 778, 778, 778, 778, 778, 778, 778, 778, 778, 778] tcW[0]=[('1102', 'dxa'), ('805', 'dxa'), ('778', 'dxa'), ('778', 'dxa'), ('778', 'dxa'), ('778', 'dxa')]
+        text='ScenarioMethodRep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN'
+  T[28] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1308, 1308, 1308, 1308, 1308, 1308, 1308, 1308] tcW[0]=[('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa')]
+        text='ScenarioComparisonRep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (ra'
+  T[29] cols=10 tblW=[('10465', 'dxa')] sumGrid=10470 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047, 1047] tcW[0]=[('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa'), ('1047', 'dxa')]
+        text='ScenarioModel Variant|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%de'
+  T[30] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1308, 1308, 1308, 1308, 1308, 1308, 1308, 1308] tcW[0]=[('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa'), ('1308', 'dxa')]
+        text='Method1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)Time (ms) ↓Re'
+  T[31] cols= 6 tblW=[('10465', 'dxa')] sumGrid=10464 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1744, 1744, 1744, 1744, 1744, 1744] tcW[0]=[('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa'), ('1744', 'dxa')]
+        text='Deployment Condition / PerturbationGCL-D3QN (Rep / T2M%)CNC-'
+  T[32] cols= 9 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163, 1163] tcW[0]=[('1123', 'dxa'), ('1512', 'dxa'), ('1037', 'dxa'), ('1123', 'dxa'), ('634', 'dxa'), ('634', 'dxa')]
+        text='ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / '
+  T[33] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 1517, 1517, 1413, 1413, 890, 1413] tcW[0]=[('10465', 'dxa')]
+        text='Block A: Frame-Level Ethernet MTU + Non-Preemptive Guard Ban'
+  T[34] cols= 7 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 1517, 1413, 1517, 1360, 837, 1519] tcW[0]=[('10465', 'dxa')]
+        text='Part A: Device-Queue Sensitivity — Virtual Proxy (Eq. 2) vs.'
+  T[35] cols= 8 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1674, 1517, 1517, 1308, 1308, 837, 994, 1310] tcW[0]=[('10465', 'dxa')]
+        text='Part A: 2×2 Component Role-Separation Analysis (Identical 10'
+  T[36] cols= 7 tblW=[('0', 'auto'), ('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1495, 1495, 1495, 1495, 1495, 1495, 1495] tcW[0]=[('2232', 'dxa'), ('835', 'dxa'), ('1901', 'dxa'), ('1512', 'dxa'), ('835', 'dxa'), ('792', 'dxa')]
+        text='Ablation Comparison (Proposed vs.)Var. Med.Rep Δ [95% CI]pt '
+  T[37] cols= 5 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2302, 2198, 1046, 3140, 1779] tcW[0]=[('2302', 'dxa'), ('2198', 'dxa'), ('1046', 'dxa'), ('3140', 'dxa'), ('1779', 'dxa')]
+        text='Verification Experiment (Table)Checkpoint SourceRetrained?Mo'
+  T[38] cols= 4 tblW=[('7857', 'dxa')] sumGrid=10464 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=left layout=None style=None
+        gridCols=[2616, 2616, 2616, 2616] tcW[0]=[('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa'), ('2616', 'dxa')]
+        text='3GPP3rd Generation Partnership ProjectMADDPGMulti-Agent Deep'
+================================================================================
+FILE: paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+  sectPr[0]: pgSz={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '12240', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h': '15840'}
+             pgMar={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top': '893', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right': '979', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom': '893', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '979', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter': '0'}
+             page_w=12240 dxa (215.90 mm), left=979 (17.27 mm), right=979 (17.27 mm), body_w=10282 dxa (181.36 mm)
+  Total tables: 38
+  T[ 0] cols= 6 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10284 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('2664', 'dxa'), ('1368', 'dxa'), ('1440', 'dxa'), ('1440', 'dxa'), ('1368', 'dxa'), ('1368', 'dxa')]
+        text='선행 연구 / 범주유선 802.1Qbv GCL부분 오프로딩·MEC 큐안전 쉴드·슬롯 매퍼병렬 DVFS & 8'
+  T[ 1] cols= 9 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10278 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142] tcW[0]=[('1152', 'dxa'), ('1584', 'dxa'), ('490', 'dxa'), ('1123', 'dxa'), ('662', 'dxa'), ('806', 'dxa')]
+        text='클래스응용 단위 (PCP 큐)비율Tm (KB)Cm (Mc/KB)wm (ms)vmam (ms)표준 vs. 가정'
+  T[ 2] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase'
+  T[ 3] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  '
+  T[ 4] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5F'
+  T[ 5] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)(4)'
+  T[ 6] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·Bedget'
+  T[ 7] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, '
+  T[ 8] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m'
+  T[ 9] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Et'
+  T[10] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,'
+  T[11] cols= 3 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10281 tblInd=None jc=center layout=fixed style=None
+        gridCols=[3427, 3427, 3427] tcW[0]=[('2592', 'dxa'), ('3528', 'dxa'), ('3528', 'dxa')]
+        text='항목 / 모델링 관점기본 모델 명세 (Primary)경계 / 대안 모델 명세 (WC-MEC)Part A: 센'
+  T[12] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='(P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmis'
+  T[13] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm(11)'
+  T[14] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   '
+  T[15] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,  '
+  T[16] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m '
+  T[17] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)(1'
+  T[18] cols= 4 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2376', 'dxa'), ('1152', 'dxa'), ('1656', 'dxa'), ('4464', 'dxa')]
+        text='상태 특징 / 결정 변수주체 / 차원단위 및 정규화관측 시점·결정 규칙 및 인과성Part A: 9차원 노드별'
+  T[19] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = arg'
+  T[20] cols= 2 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[9522, 760] tcW[0]=[('9522', 'dxa'), ('760', 'dxa')]
+        text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os'
+  T[21] cols= 1 tblW=[('0', 'auto')] sumGrid=10282 tblInd=None jc=center layout=None style=None
+        gridCols=[10282] tcW[0]=[('10282', 'dxa')]
+        text='Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차Inpu'
+  T[22] cols= 6 tblW=[('0', 'auto')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa')]
+        text='시나리오명노드 (M)MEC Fedge노드 수 (T1/T2/T3; %)*Type 2 마감핵심 검증 목적defa'
+  T[23] cols= 4 tblW=[('0', 'auto')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa')]
+        text='시스템 / 물리 파라미터설정값DRL 학습 파라미터설정값GCL 사이클 / 서브 슬롯10.0 ms / 1.0 m'
+  T[24] cols=10 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10280 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028] tcW[0]=[('1656', 'dxa'), ('605', 'dxa'), ('691', 'dxa'), ('778', 'dxa'), ('950', 'dxa'), ('576', 'dxa')]
+        text='정책GCLMEC 큐T1 쉴드부분 uDVFSEEE다중 사이클노드 행동 공간복잡도Local-Only없음없음없음u'
+  T[25] cols=12 tblW=[('0', 'auto')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857, 857] tcW[0]=[('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa'), ('857', 'dxa')]
+        text='기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P99)†Lo'
+  T[26] cols=13 tblW=[('0', 'auto')] sumGrid=10283 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1088, 791, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764, 764] tcW[0]=[('1088', 'dxa'), ('791', 'dxa'), ('764', 'dxa'), ('764', 'dxa'), ('764', 'dxa'), ('764', 'dxa')]
+        text='시나리오기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%TSN%추론 (P99'
+  T[27] cols= 8 tblW=[('0', 'auto')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285] tcW[0]=[('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa')]
+        text='시나리오비교 대조Rep Δ [95% CI]Rep raw pt / pWT2 Miss Δ (raw pt, pW)'
+  T[28] cols=10 tblW=[('0', 'auto')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028, 1028] tcW[0]=[('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa'), ('1028', 'dxa')]
+        text='시나리오변형 모델|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN%defaultDQN (평면'
+  T[29] cols= 8 tblW=[('0', 'auto')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1285, 1285, 1285, 1285, 1285, 1285, 1285, 1285] tcW[0]=[('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa'), ('1285', 'dxa')]
+        text='기법1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)계산(ms) ↓실시간성 (≤10'
+  T[30] cols= 6 tblW=[('0', 'auto')] sumGrid=10284 tblInd=None jc=center layout=autofit style=None
+        gridCols=[1714, 1714, 1714, 1714, 1714, 1714] tcW[0]=[('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa'), ('1714', 'dxa')]
+        text='배포 조건 / 비이상성 요인GCL-D3QN (Rep / T2M%)CNC-Only (Rep / T2M%)GCL'
+  T[31] cols= 9 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10278 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142] tcW[0]=[('1123', 'dxa'), ('1512', 'dxa'), ('1037', 'dxa'), ('1123', 'dxa'), ('634', 'dxa'), ('634', 'dxa')]
+        text='시나리오기법Rep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/3)pt / pW (Rep;'
+  T[32] cols= 7 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 1491, 1491, 1388, 1388, 874, 1388] tcW[0]=[('10282', 'dxa')]
+        text='Block A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄 (전 정책·전 행 T1M = '
+  T[33] cols= 7 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 1491, 1388, 1491, 1337, 823, 1490] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley형 도착–서비스 근사 모델 Sm('
+  T[34] cols= 8 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1645, 1491, 1491, 1285, 1285, 823, 977, 1285] tcW[0]=[('10282', 'dxa')]
+        text='Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가 스트림; 4조합 모두 Type '
+  T[35] cols= 7 tblW=[('0', 'auto'), ('10282', 'dxa')] sumGrid=10283 tblInd=None jc=center layout=fixed style=None
+        gridCols=[1469, 1469, 1469, 1469, 1469, 1469, 1469] tcW[0]=[('2232', 'dxa'), ('835', 'dxa'), ('1901', 'dxa'), ('1512', 'dxa'), ('835', 'dxa'), ('792', 'dxa')]
+        text="Ablation 비교 (제안 vs.)변형 중앙값Rep Δ [95% CI]pt / 정확한 pWCohen's d"
+  T[36] cols= 5 tblW=[('10282', 'dxa')] sumGrid=10282 tblInd=None jc=center layout=fixed style=None
+        gridCols=[2262, 2159, 1028, 3085, 1748] tcW[0]=[('2262', 'dxa'), ('2159', 'dxa'), ('1028', 'dxa'), ('3085', 'dxa'), ('1748', 'dxa')]
+        text='검증 실험 (표 번호)적용 체크포인트 출처재학습변경된 환경 / 제어기 파라미터평가 시드 및 CRN 구성Wor'
+  T[37] cols= 4 tblW=[('0', 'auto')] sumGrid=10280 tblInd=None jc=center layout=autofit style=None
+        gridCols=[2570, 2570, 2570, 2570] tcW[0]=[('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa'), ('2570', 'dxa')]
+        text='AbbreviationFull TermAbbreviationFull Term3GPP3rd Generation'
+================================================================================
+FILE: paper_templates/sensors-template.docx
+  sectPr[0]: pgSz={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '11906', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h': '16838', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}code': '9'}
+             pgMar={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top': '1417', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom': '907', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header': '720', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer': '612', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter': '0'}
+             page_w=11906 dxa (210.01 mm), left=720 (12.70 mm), right=720 (12.70 mm), body_w=10466 dxa (184.61 mm)
+  Total tables: 8
+  T[ 0] cols= 1 tblW=[('2410', 'dxa')] sumGrid=2410 tblInd=None jc=None layout=fixed style=None
+        gridCols=[2410] tcW[0]=[('2410', 'dxa')]
+        text='Academic Editor: Firstname LastnameReceived: dateRevised: da'
+  T[ 1] cols= 3 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None layout=fixed style=None
+        gridCols=[2619, 2619, 2619] tcW[0]=[('2619', 'dxa'), ('2619', 'dxa'), ('2619', 'dxa')]
+        text='Title 1Title 2Title 3entry 1datadataentry 2datadata 1'
+  T[ 2] cols= 2 tblW=[('0', 'auto')] sumGrid=8325 tblInd=None jc=center layout=None style=None
+        gridCols=[4057, 4268] tcW[0]=[('4057', 'dxa'), ('4268', 'dxa')]
+        text='(a)(b)'
+  T[ 3] cols= 4 tblW=[('10465', 'dxa')] sumGrid=10465 tblInd=None jc=center layout=fixed style=None
+        gridCols=[3942, 3089, 1717, 1717] tcW[0]=[('3942', 'dxa'), ('3089', 'dxa'), ('1717', 'dxa'), ('1717', 'dxa')]
+        text='Title 1Title 2Title 3Title 4entry 1 *datadatadatadatadatadat'
+  T[ 4] cols= 2 tblW=[('7859', 'dxa')] sumGrid=7859 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None layout=None style=None
+        gridCols=[7428, 431] tcW[0]=[('7428', 'dxa'), ('431', 'dxa')]
+        text='a = 1,(1)'
+  T[ 5] cols= 2 tblW=[('10467', 'dxa')] sumGrid=10467 tblInd=None jc=center layout=None style=None
+        gridCols=[10036, 431] tcW[0]=[('10036', 'dxa'), ('431', 'dxa')]
+        text='a = b + c + d + e + f + g + h + i + j + k + l + m + n + o + '
+  T[ 6] cols= 2 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None layout=fixed style=a3
+        gridCols=[936, 6921] tcW[0]=[('936', 'dxa'), ('6921', 'dxa')]
+        text='MDPIMultidisciplinary Digital Publishing InstituteDOAJDirect'
+  T[ 7] cols= 3 tblW=[('7857', 'dxa')] sumGrid=7857 tblInd={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}type': 'dxa'} jc=None layout=fixed style=None
+        gridCols=[2619, 2619, 2619] tcW[0]=[('2619', 'dxa'), ('2619', 'dxa'), ('2619', 'dxa')]
+        text='Title 1Title 2Title 3entry 1datadataentry 2datadata'

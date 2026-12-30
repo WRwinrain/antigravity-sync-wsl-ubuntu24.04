@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v7.docx -> lines: 476
+/home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx -> lines: 475

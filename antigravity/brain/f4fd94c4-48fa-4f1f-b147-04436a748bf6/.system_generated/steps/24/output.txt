@@ -1,0 +1,27 @@
+Command exited with code 1.
+
+Command output:
+Abstract word count (excluding "Abstract:"): 315
+[sub-2] count=1 sample=['sub-2 ms']
+[Centralized Network Controller] count=2 sample=['centralized network controller', 'Centralized Network Controller']
+[Centralized Network Configuration] count=0 sample=[]
+[Markov state] count=1 sample=['Markov state']
+[first / unprecedented] count=0 sample=[]
+[neglect / fail] count=5 sample=['neglect', 'fail', 'fail', 'failures', 'Failure']
+[cannot adapt] count=2 sample=['cannot adapt', 'cannot adapt']
+[d_h] count=7 sample=['dh', 'dh', 'Dh', 'dh', 'dh', 'dh', 'dh']
+[Holm] count=7 sample=['Holm', 'Holm', 'Holm', 'Holm', 'Holm', 'Holm', 'holm']
+[global optimum] count=2 sample=['global optimum', 'global optimum']
+[real-time] count=14 sample=['real-time', 'real-time', 'real-time', 'real-time', 'real-time', 'real-time', 'real-time', 'real-time', 'real-time', 'Real-Time']
+[RFC 3393] count=6 sample=['RFC 3393', 'RFC 3393', 'RFC 3393', 'RFC 3393', 'RFC3393', 'RFC 3393']
+[network energy] count=1 sample=['network energy']
+[vision deadline reliability] count=2 sample=['vision deadline reliability', 'vision deadline reliability']
+[predicted/estimated/reserved] count=11 sample=['Look-Ahead', 'reserved', 'Look-Ahead', 'predicted', 'look-ahead', 'look-ahead', 'look-ahead', 'look-ahead', 'look-ahead', 'Look-Ahead']
+[Table refs] count=97 sample=['Table 14', 'Tables 15–17', 'Table 1', 'Table 1', 'Table 7', 'Table 2', 'Table 16', 'Table 2', 'Table 15', 'Table 16']
+[Fig refs] count=26 sample=['Figure 1', 'Figure 1', 'Figure 1', 'Figure 2', 'Figure 2', 'Figure 2', 'Figure 3', 'Figure 3', 'Figure 3', 'Figure 3']
+[Eq refs] count=53 sample=['Eq. (5)', 'Equation (7)', 'Equation (7)', 'Eq. (6)', 'Equation (1)', 'Equation (1)', 'Equation (3)', 'Equation (2)', 'Equation (1)', 'Equation (7)']
+
+--- EQUATIONS (OMML text) ---
+Traceback (most recent call last):
+  File "<string>", line 61, in <module>
+TypeError: BaseOxmlElement.xpath() got an unexpected keyword argument 'namespaces'

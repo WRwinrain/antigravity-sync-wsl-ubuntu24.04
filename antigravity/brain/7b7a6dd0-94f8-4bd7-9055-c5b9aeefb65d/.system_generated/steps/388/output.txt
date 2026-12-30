@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[EN Abstract] Word count: 208
+[EN v14] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v14.docx
+[KR v14] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v14.docx

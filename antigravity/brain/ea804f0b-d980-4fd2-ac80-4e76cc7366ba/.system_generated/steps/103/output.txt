@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+=== EN v11 Algorithm 1 Detailed Width & Formatting Check ===
+  Non-empty vertAlign exact match: 81/81 OK
+  EN Alg1 tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblW ns0:w="7857" ns0:type="dxa" /><ns0:tblInd ns0:w="2608" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="12" ns0:space="0" ns0:color="000000" /><ns0:left ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="12" ns0:space="0" ns0:color="000000" /><ns0:right ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:insideH ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:insideV ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblLayout ns0:type="fixed" /><ns0:tblCellMar><ns0:top ns0:w="30" ns0:type="dxa" /><ns0:left ns0:w="50" ns0:type="dxa" /><ns0:bottom ns0:w="30" ns0:type="dxa" /><ns0:right ns0:w="50" ns0:type="dxa" /></ns0:tblCellMar><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /></ns0:tblPr>
+  Algorithm 1 body paragraphs: 19 (usable inner width = 7757 dxa)
+    L00 left=640 code=  6242 total=  6882/7757 [1-LINE       ] | Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctr
+    L01 left=640 code=  5883 total=  6523/7757 [1-LINE       ] | Joint actions At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²))
+    L02 left=310 code=  4735 total=  5045/7757 [1-LINE       ] | Build class-aware 13-dim inputs Xt = [St, cctx(t), m/(M−1)]  (Sec. 4.2)
+    L03 left=310 code=  6801 total=  7111/7757 [1-LINE       ] | if λQ > 0 then compute Q ∈ RM×5 via one CPU-mirror D3QN(θ) forward pass 
+    L04 left=310 code=  7165 total=  7475/7757 [1-LINE       ] | order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  s
+    L05 left=310 code=  2477 total=  2787/7757 [1-LINE       ] | for each sensor node m in order do
+    L06 left=490 code=  5965 total=  6455/7757 [1-LINE       ] | if m ∈ Type 1 (Control Sensor) then   // Type 1 Safety Shield (Prop. 1 B
+    L07 left=670 code=  4746 total=  5416/7757 [1-LINE       ] | um* ← 0.50 if (τ̂loc,full,m > θctrl·wm or Qm > 1.0 KB) else 0.00;  em* ←
+    L08 left=670 code=  6228 total=  6898/7757 [1-LINE       ] | sm* ← Protected Window {0, 1} (arrival slot if load < 75%, else min-load
+    L09 left=490 code=  3057 total=  3547/7757 [1-LINE       ] | else   // Type 2 (Vision) or Type 3 (Monitoring)
+    L10 left=670 code=  5675 total=  6345/7757 [1-LINE       ] | if λQ = 1.0 then cm* ← argmaxc ∈ {0..4} Q[m, c]   // Pure learned Q (ski
+    L11 left=670 code=  5831 total=  6501/7757 [1-LINE       ] | elif λQ = 0.0 then cm* ← argmaxc rmyopic[m, c]   // Sequential myopic CN
+    L12 left=670 code=  5147 total=  5817/7757 [1-LINE       ] | else cm* ← argmaxc [(1 − λQ)·z(rmyopic[m, c]) + λQ·z(Q[m, c])]   // Pare
+    L13 left=670 code=  3953 total=  4623/7757 [1-LINE       ] | um* ← 0.25·cm*;  em* ← 1   // Deterministic IEEE 802.3az EEE
+    L14 left=670 code=  5833 total=  6503/7757 [1-LINE       ] | if um* > 0 then sm* ← argmins ∈ {2..8} SlotCost(s; slot_cursor, ns)   //
+    L15 left=850 code=  3182 total=  4032/7757 [1-LINE       ] | slot_cursor[sm*] ← eff_start + τtx,m;  n[sm*] += 1
+    L16 left=670 code=  2907 total=  3577/7757 [1-LINE       ] | else sm* ← ∅   // Local-only + EEE LPI sleep
+    L17 left=310 code=   528 total=   838/7757 [1-LINE       ] | end for
+    L18 left=310 code=  5288 total=  5598/7757 [1-LINE       ] | return At  (Deploy GCL table sm* to TSN switch and (um*, em*, feff,m) to
+
+=== EN v11 Abbreviations Detailed Check ===
+  v10 count=78, v11 rows=78, exact_set_match=True
+  EN Abbr tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyle ns0:val="a3" /><ns0:tblW ns0:w="7857" ns0:type="dxa" /><ns0:tblInd ns0:w="2608" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:left ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:right ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:insideH ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /><ns0:insideV ns0:val="none" ns0:sz="0" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblLayout ns0:type="fixed" /><ns0:tblCellMar><ns0:top ns0:w="15" ns0:type="dxa" /><ns0:left ns0:w="0" ns0:type="dxa" /><ns0:bottom ns0:w="15" ns0:type="dxa" /><ns0:right ns0:w="0" ns0:type="dxa" /></ns0:tblCellMar><ns0:tblLook ns0:val="04A0" ns0:firstRow="1" ns0:lastRow="0" ns0:firstColumn="1" ns0:lastColumn="0" ns0:noHBand="0" ns0:noVBand="1" /></ns0:tblPr>
+  EN Abbr tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="1100" /><ns0:gridCol ns0:w="6757" /></ns0:tblGrid>
+  Sample rows: [('3GPP', '3rd Generation Partnership Project'), ('ADMM', 'Alternating Direction Method of Multipliers'), ('AI', 'Artificial Intelligence')] ... [('WC-MEC', 'Work-Conserving Mobile Edge Computing'), ('WSN', 'Wireless Sensor Network')]
+
+=== KR v11 Algorithm 1 & Abbreviations Check ===
+  KR Alg1 non-empty vertAlign match: 81/81 OK
+  KR Abbr tblGrid: <ns0:tblGrid xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:gridCol ns0:w="1150" /><ns0:gridCol ns0:w="3991" /><ns0:gridCol ns0:w="1150" /><ns0:gridCol ns0:w="3991" /></ns0:tblGrid>
+=== EN v10 -> v11 Integrity Check: 197 body paras IDENTICAL, 18 OMML eqs, 7 images ===
+=== KR v10 -> v11 Integrity Check: 199 body paras IDENTICAL, 18 OMML eqs, 7 images ===

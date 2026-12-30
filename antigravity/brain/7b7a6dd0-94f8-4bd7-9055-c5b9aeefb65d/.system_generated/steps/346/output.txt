@@ -1,0 +1,15 @@
+The search for ""ieeexplore.ieee.org/document/11660780" OR "11660780" "LCN67947"" returned the following summary:
+This identifier refers to the following research paper published in the IEEE Xplore Digital Library[1]:
+
+* **Title:** *Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network*[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[2]
+* **Conference:** *2026 IEEE 51st Conference on Local Computer Networks (LCN)* (Coimbra, Portugal)[3][4]
+* **Digital Object Identifier (DOI):** [10.1109/LCN67947.2026.11660780](https://doi.org/10.1109/LCN67947.2026.11660780)[1][4]
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe7Y4B5Tbo1gbv_SKap_ZylLfAEo5mcnvB7GMdf5w_zWcuSzTez21KHYGpPAskDDN6fwuwLhVjy3jwAGRWZMD_tN53H4IdiI7KN51kfdmAfrmxyO4cVKSHOQ71PmcPV738EUHVg4FLLM-957ACLX3LH8AQGqL6daQrMRc_8jjlAPJrG11G1LqWQQBSTSi-guMb_CBtjiLpByL3qLyYpKWN2SWhbyf23LH-)
+[2] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfWXhpczhlOtxypXmJSwu9p7h1mMqYyht-me630BLzGakZ2uyMqIEku2grJJE5RKVR2rPx0fHwtTPpCePJ-IXgt96MnWMQ3rRC2lZL54Tp9POGfqewRrWKfa28yVOQ0Rm1YMtRbezZcq2PZuCKKQJDVJwEQBn4ozO7G4sL8rPzYXvhPTSOuatajaj7r9uV1Ahrpya-0EsTdhbrL3j6_lj6-sV1_0Ifi8lb)
+[3] [aau.dk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY9OBtbGbfD3ef-WuGi33IgwQRiIc-C9J6xzV-llgTHwa1z81hpBORKElpJRPFDzN-ST_bXliUN_MCSXjvBjCsi4HVDUsuNZVSmJmxXs-a7qwlViXNPvWNKBxUG6kSf0CiHqMwmGLyhqQEOI1PGxVAlxj8htJThbTAwYCkTaPhUYejHOXBLi3OXRN0Cr0xGcyA4MVc1ePul50Kaw==)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_xjKsTEI5Hc0qB9reyguGHJNUu3Mlx3kfl1Ix-JiYDVMX7cWIsqUnUQ9l4JtGeX0HTgmy6cPUGzuVAh5enN90fjXF0a4077-eAMbgns0NmJk8amXw2VBuOIjRqA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

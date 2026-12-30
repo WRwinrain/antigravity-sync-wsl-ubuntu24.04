@@ -1,0 +1,72 @@
+Command exited with code 0.
+
+Command output:
+
+==================== FINAL AUDIT: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx ====================
+1. Forbidden/stale hits (MUST be []): []
+2. Raw math/underscore leaks (MUST be []): [('P#104', 'y subtracting W_T1 from Eq. (3). '), ('P#131', 'ivided by STATE_NORM = [800, 0.25, '), ('T#13 R7C2', ' for t1,pre = W_T1/Fedge; W_T1 ex'), ('T#13 R7C2', '= W_T1/Fedge; W_T1 explicitly sub'), ('T#13 R8C2', 'ype 2/3 using F_rem = Fedge(1 − t1'), ('T#20 R5C0', 'cctx(t) = [T̂̄_T2, w̄_T2, 18·T̂̄'), ('T#20 R5C0', ') = [T̂̄_T2, w̄_T2, 18·T̂̄_T1]'), ('T#20 R5C0', ', w̄_T2, 18·T̂̄_T1]')]
+3. Abstract word count: 200 (limit <=200)
+4. Updated Fig 1 PNG embedded: ['media/image5.png']
+5. Data Tables (pt, tblW, tblHeader):
+   T# 2 (10x 6) pt=[8.0] tblW=['10465'] hdr=True  | Literature Category / Study
+   T# 3 ( 4x 9) pt=[7.5] tblW=['10465'] hdr=True  | Traffic Class
+   T#13 (10x 3) pt=[8.5] tblW=['10465'] hdr=False | Component / Modeling Aspect
+   T#20 (13x 4) pt=[8.0] tblW=['10465'] hdr=False | Feature / Decision Variable
+   T#23 ( 2x 1) pt=[8.0, 8.5] tblW=['10465'] hdr=False | Algorithm 1. Hierarchical 5-Action G
+   T#24 ( 6x 6) pt=[8.0] tblW=['10465'] hdr=True  | Scenario
+   T#25 ( 8x 4) pt=[8.5] tblW=['10465'] hdr=True  | System / Physical Parameter
+   T#26 (10x10) pt=[7.5] tblW=['10465'] hdr=True  | Policy
+   T#27 ( 9x12) pt=[7.5] tblW=['10465'] hdr=True  | Method
+   T#28 (25x13) pt=[7.5] tblW=['10465'] hdr=True  | Scenario
+   T#29 (16x 8) pt=[8.0] tblW=['10465'] hdr=True  | Scenario
+   T#30 (22x10) pt=[7.5] tblW=['10465'] hdr=True  | Scenario
+   T#31 ( 8x 8) pt=[8.0] tblW=['10465'] hdr=True  | Method
+   T#32 (10x 6) pt=[8.0] tblW=['10465'] hdr=True  | Deployment Condition / Perturbation
+   T#33 ( 9x 9) pt=[7.5] tblW=['10465'] hdr=True  | Scenario
+   T#34 (15x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: Frame-Level Ethernet MTU + N
+   T#35 (12x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: Deployable Causal-DVFS (Pre-
+   T#36 (18x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: Device-Queue Sensitivity — V
+   T#37 (20x 8) pt=[7.5] tblW=['10465'] hdr=False | Part A: 2×2 Component Role-Separatio
+   T#38 (22x 7) pt=[8.0] tblW=['10465'] hdr=True  | Ablation Comparison (Proposed vs.)
+   T#39 (10x 5) pt=[8.0] tblW=['10465'] hdr=True  | Verification Experiment (Table)
+   T#40 (39x 4) pt=[8.5] tblW=['10465'] hdr=False | 3GPP
+   Tables with any run < 7.5 pt (MUST be []): []
+   OMML equations intact: 17
+6. Table captions sequence: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', 'A1', 'A2']
+7. Table A2 col 0: ['Work-Conserving MEC (Table 14)', 'Frame-Level Ethernet MTU / GB (Table 15A)', 'Detailed 5GBASE-T LPI (Table 15B)', 'Deployable Causal-DVFS (Table 16A)', 'Compound Safety Stress (Table 16B)', 'Device-Queue Sensitivity (Table 17A)', 'ROI Merge Overhead (Table 17B)', '2×2 Role Separation (Table 18A)', 'Cross-M Zero-Shot (Table 18B)']
+8. EN Table footer run sizes: ['inherit(9.0)']
+9. Abbreviations: 78 entries, strictly sorted=True
+10. References count=57, lab self-citations=[45, 49, 50, 54] (7.0%)
+
+==================== FINAL AUDIT: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx ====================
+1. Forbidden/stale hits (MUST be []): []
+2. Raw math/underscore leaks (MUST be []): [('P#106', ' 분배하고 식 (3)에서 W_T1 명시 차감. CPU% (1'), ('P#134', ': 9차원 상태를 STATE_NORM = [800, 0.25, '), ('T#12 R7C2', '체 선점(t1,pre = W_T1/Fedge); 식 (3)에'), ('T#12 R7C2', 'dge); 식 (3)에서 W_T1 명시 차감'), ('T#12 R8C2', '잔여 F_rem을 활성 Type 2/3에 '), ('T#19 R5C0', 'cctx(t) = [T̂̄_T2, w̄_T2, 18·T̂̄'), ('T#19 R5C0', ') = [T̂̄_T2, w̄_T2, 18·T̂̄_T1]'), ('T#19 R5C0', ', w̄_T2, 18·T̂̄_T1]')]
+4. Updated Fig 1 PNG embedded: ['media/image1.png']
+5. Data Tables (pt, tblW, tblHeader):
+   T# 1 (10x 6) pt=[8.0] tblW=['10465'] hdr=True  | 선행 연구 / 범주
+   T# 2 ( 4x 9) pt=[7.5] tblW=['10465'] hdr=True  | 클래스
+   T#12 (10x 3) pt=[8.5] tblW=['10465'] hdr=False | 항목 / 모델링 관점
+   T#19 (13x 4) pt=[8.0] tblW=['10465'] hdr=False | 상태 특징 / 결정 변수
+   T#22 ( 2x 1) pt=[8.0, 8.5] tblW=['10465'] hdr=False | Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론
+   T#23 ( 6x 6) pt=[8.0] tblW=['10465'] hdr=True  | 시나리오명
+   T#24 ( 8x 4) pt=[8.5] tblW=['10465'] hdr=True  | 시스템 / 물리 파라미터
+   T#25 (10x10) pt=[7.5] tblW=['10465'] hdr=True  | 정책
+   T#26 ( 9x12) pt=[7.5] tblW=['10465'] hdr=True  | 기법
+   T#27 (25x13) pt=[7.5] tblW=['10465'] hdr=True  | 시나리오
+   T#28 (16x 8) pt=[8.0] tblW=['10465'] hdr=True  | 시나리오
+   T#29 (22x10) pt=[7.5] tblW=['10465'] hdr=True  | 시나리오
+   T#30 ( 8x 8) pt=[8.0] tblW=['10465'] hdr=True  | 기법
+   T#31 (10x 6) pt=[8.0] tblW=['10465'] hdr=True  | 배포 조건 / 비이상성 요인
+   T#32 ( 9x 9) pt=[7.5] tblW=['10465'] hdr=True  | 시나리오
+   T#33 (15x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 
+   T#34 (12x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기
+   T#35 (18x 7) pt=[8.0] tblW=['10465'] hdr=False | Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. L
+   T#36 (20x 8) pt=[7.5] tblW=['10465'] hdr=False | Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 
+   T#37 (22x 7) pt=[8.0] tblW=['10465'] hdr=True  | Ablation 비교 (제안 vs.)
+   T#38 (10x 5) pt=[8.0] tblW=['10465'] hdr=True  | 검증 실험 (표 번호)
+   T#39 (40x 4) pt=[8.0, 8.5] tblW=['10465'] hdr=True  | Abbreviation
+   Tables with any run < 7.5 pt (MUST be []): []
+   OMML equations intact: 17
+6. Table captions sequence: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', 'A1', 'A2']
+7. Table A2 col 0: ['Work-Conserving MEC (표 14)', '프레임 MTU·가드밴드 (표 15A)', '정밀 5GBASE-T LPI (표 15B)', '배포 가능 인과적 DVFS (표 16A)', '복합 안전성 스트레스 (표 16B)', '단말 큐 민감도 (표 17A)', 'ROI 병합 오버헤드 (표 17B)', '2×2 역할 분리 (표 18A)', 'Cross-M Zero-Shot (표 18B)']
+9. Abbreviations: 78 entries, strictly sorted=True

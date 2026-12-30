@@ -1,0 +1,18 @@
+The search for "site:ieeexplore.ieee.org "Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network" OR "Chabane" "Multi-Head Deep Q-Network" TSN" returned the following summary:
+**Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network**[1]
+
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, Mireille Sarkiss[1]
+* **Conference:** *2026 IEEE 51st Conference on Local Computer Networks (LCN)*, pp. 1–9, 2026[2][3].
+* **Abstract Summary:** 
+Future cyber-physical systems and industrial networks rely heavily on Time-Sensitive Networking (TSN) and IEEE 802.1Qbv mechanisms to guarantee deterministic transmissions using cyclic Gate Control Lists (GCLs)[4]. However, synthesizing GCLs is a complex combinatorial problem whose computational expense scales poorly with increasing network sizes and traffic flows[4]. 
+
+To overcome this scalability bottleneck, this paper presents a learning-assisted scheduling framework using deep reinforcement learning (DRL)[4]. Specifically, the authors introduce a **Multi-Head Deep Q-Network (MH-DQN)** architecture designed to factorize the joint decision space into individual scheduling heads per network switch, effectively mitigating combinatorial expansion[4][5]. Combined with constraint-aware action masking to prevent illegal gate configurations, the framework successfully maps slot-level decisions into standard-compliant GCLs that maintain high time-triggered (TT) schedulability under heavy traffic loads compared to conventional baselines[4].
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs83HbS_JvI9UyjyKoOXRwRpgXLYeBYD7F95pbifZJC32RK-jBiaVwFIVntP-aiGfAkJaTAyVhmU_jTMSc6unRlSlrnemefRWvVfSRr1OFX173R8_M_xNY_a4acnnpvgAV_MW-iIUh0C2vyTPmDx9gdqc2dnKty5HOVxbyZbNUmtOSefyzEatOIhaj1Y_lfaxQ7lCOjDtunfk2XtLywSTQIwHCxv8xWTixXQ==)
+[2] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkyWt9CvvI4uWblbammVXNCNkaAYzd-X2RDy4n6bHuQPoTdfsbTg4lNucCq8MHcYtt7E7u_GJfZiQP59-NPDttEzhO04udPeeOkYQvPw47qUzFxq70VYNCwaARFq0LRJsmlmipQxBQy0ppEb2NUspRYX4=)
+[3] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkcFfmMQr8z3HOXqsPpHHORfRTnkY4z_blziCgw-6-ESRSBz0iQ5INCFVAIUNUr1ZuVmVxMwVDUxW4a1P3sYSgDr_mLR162L65hKiJmjOGvs7p5NuMx2s1T6T6jaZ-MyOF7Q1PpRQQhSEvNJqTyKUGGTGIvNo=)
+[4] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwCX0sDZsoQ0E4m03NdZd0y6J7kqPZUQjSQT-qkBhpcn_jZWgYOsSD9KB_bSAZcWuHt0IfsQZv1Y-h2fyH1VAW6SJ5hLM3JZfu775Ah5MJQaPsXLigPoAQLlT7EVzbh1Bz)
+[5] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0yCJlqB2W2bsY1AG7-HalFEV5FH_bolGx4zeC6VtcsrNVWBMP_7D6FlUhQz6_dnaUgHPv0byyVIFsfsRE45X-Fgt3Ofepac9YFSeyxcbYuPfxxXGuu2swuugR2mDnhwwG)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

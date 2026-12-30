@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+=== KR v10 Algorithm 1 (T[21]) ===
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="center" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:bottom ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="CCCCCC" /><ns0:left ns0:val="none" /><ns0:right ns0:val="none" /><ns0:insideV ns0:val="none" /></ns0:tblBorders><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="35" ns0:type="dxa" /><ns0:left ns0:w="45" ns0:type="dxa" /><ns0:bottom ns0:w="35" ns0:type="dxa" /><ns0:right ns0:w="45" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+Row 0: 1 lines
+  L00: Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차
+Row 1: 19 lines
+  L00: Input : 차기 사이클 상태 St ∈ RM×9, CPU 미러 13-dim D3QN(θ), θctrl = 0.85, λQ = 1.0
+  L01: Output: 공동 행동 At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²)), 1.62–2.24 ms]
+  L02:  1:  클래스 인지 13-dim 입력 Xt = [St, cctx(t), m/(M−1)] 구성  (4.2절)
+  L03:  2:  if λQ > 0 then CPU 미러 D3QN(θ) 단일 순전파로 Q ∈ RM×5 산출  (λQ = 0 시 생략)
+  L04:  3:  order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  slot_cursor ← slot_open;  ns ← 0
+  ... (19 total), longest len=108
+
+=== KR v10 Abbreviations (T[38]) ===
+tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:jc ns0:val="center" /><ns0:tblLayout ns0:type="autofit" /><ns0:tblLook ns0:firstColumn="1" ns0:firstRow="1" ns0:lastColumn="0" ns0:lastRow="0" ns0:noHBand="0" ns0:noVBand="1" ns0:val="04A0" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:bottom ns0:val="single" ns0:sz="10" ns0:space="0" ns0:color="000000" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="CCCCCC" /><ns0:left ns0:val="none" /><ns0:right ns0:val="none" /><ns0:insideV ns0:val="none" /></ns0:tblBorders><ns0:tblW ns0:w="10465" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="30" ns0:type="dxa" /><ns0:left ns0:w="55" ns0:type="dxa" /><ns0:bottom ns0:w="30" ns0:type="dxa" /><ns0:right ns0:w="55" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+rows: 40
+  Row[0]: ['Abbreviation', 'Full Term', 'Abbreviation', 'Full Term']
+  Row[1]: ['3GPP', '3rd Generation Partnership Project', 'MDP', 'Markov Decision Process']
+  Row[2]: ['ADMM', 'Alternating Direction Method of Multipliers', 'MEC', 'Mobile Edge Computing']
+  Row[-1]: ['MAPPO', 'Multi-Agent Proximal Policy Optimization', 'WSN', 'Wireless Sensor Network']
+
+=== KR v10 Fixed tables with sumTcW != sumGrid ===
+  T[ 0] cols=6 layout=fixed sumGrid=10284 sumTcW0=9648 tcW0=[2664, 1368, 1440, 1440, 1368, 1368]
+  T[ 1] cols=9 layout=fixed sumGrid=10278 sumTcW0=9647 tcW0=[1152, 1584, 490, 1123, 662, 806, 403, 691, 2736]
+  T[11] cols=3 layout=fixed sumGrid=10281 sumTcW0=9648 tcW0=[2592, 3528, 3528]
+  T[18] cols=4 layout=fixed sumGrid=10280 sumTcW0=9648 tcW0=[2376, 1152, 1656, 4464]
+  T[24] cols=10 layout=fixed sumGrid=10280 sumTcW0=9648 tcW0=[1656, 605, 691, 778, 950, 576, 749, 893, 1224, 1526]
+  T[31] cols=9 layout=fixed sumGrid=10278 sumTcW0=9649 tcW0=[1123, 1512, 1037, 1123, 634, 634, 634, 936, 2016]
+  T[36] cols=7 layout=fixed sumGrid=10283 sumTcW0=9648 tcW0=[2232, 835, 1901, 1512, 835, 792, 1541]
+
+=== Check ALL EN v10 & KR v10 Algorithm 1 exact runs (to ensure zero symbol/formatting loss) ===
+EN Alg1 body XML length: 34770
+KR Alg1 body XML length: 41315

@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Total references: 57
+Cited count: 59, missing=[], extra=[0, 90]
+First 10 out-of-order citations: [(55, 90), (56, 55), (57, 56), (58, 0), (59, 57)]
+
+stat_tests keys: ['GCL-D3QN vs CNC-Only (No RL)', 'GCL-D3QN vs CNC-2Pass (Iter. BR)', 'GCL-D3QN vs GCL-PPO (SOTA PG)', 'GCL-D3QN vs Vanilla D3QN']
+metric keys: ['reward', 't2_miss', 't2_lat', 't2_p99', 't2_ipdv', 'overall_ipdv', 'energy', 'edge_q']
+Traceback (most recent call last):
+  File "<string>", line 65, in <module>
+KeyError: 'episode_reward'

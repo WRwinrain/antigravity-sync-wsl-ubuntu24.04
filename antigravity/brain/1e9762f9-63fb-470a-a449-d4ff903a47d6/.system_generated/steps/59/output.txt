@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+word/media/image1.png: 28657 bytes -> matches NO MATCH in out_v7
+word/media/image10.png: 500575 bytes -> matches paper_figures/out_v7/fig6_s4_minlp_oracle.png
+word/media/image11.png: 455269 bytes -> matches paper_figures/out_v7/fig7_s6_robustness.png
+word/media/image2.png: 2606 bytes -> matches NO MATCH in out_v7
+word/media/image3.png: 3184 bytes -> matches NO MATCH in out_v7
+word/media/image4.png: 2032 bytes -> matches NO MATCH in out_v7
+word/media/image5.png: 801953 bytes -> matches paper_figures/out_v7/fig1_system_architecture_gcl.png
+word/media/image6.png: 714036 bytes -> matches paper_figures/out_v7/fig2_default_multimetric.png
+word/media/image7.png: 676252 bytes -> matches paper_figures/out_v7/fig3_cross_scenario_performance.png
+word/media/image8.png: 627436 bytes -> matches paper_figures/out_v7/fig4_training_convergence.png
+word/media/image9.png: 788990 bytes -> matches paper_figures/out_v7/fig5_ablation_and_sensitivity.png

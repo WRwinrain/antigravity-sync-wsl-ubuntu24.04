@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+=== EN ===
+  body[16] P (Table 15): ICDV Basin Diagnosis & Multi-Fidelity Verification Suite: We isolate why on-policy GCL-PPO remains trapped in the Type 3
+  body[37] P (Table 15): Separating standard timing bounds [55,56] from assumed representative simulation parameters (Table 2), we partition the 
+  body[38] P (Table 2.): Table 2. Heterogeneous IIoT sensor traffic classes: standard timing criticality vs. assumed representative simulation wo
+  body[39] TBL (rows=4): Traffic Class | Application Unit (PCP) | Mix | Tm (KB) | Cm (Mc/KB) | wm (ms) | vm | am (ms) | Standard vs. Assumed Scop
+  body[41] P (Table 15): For data-parallel partial offloading um ∈ {0, 0.25, 0.50, 0.75, 1.0} and shared egress slot sm ∈ {2, …, 8} (Type 1 isola
+  body[48] P (Table 15): Equation (5)'s right-hand expansion cancels um Wm, creating (i) a multi-node vision congestion externality and (ii) ~24–
+  body[50] TBL (rows=1):  | (7)
+  body[52] P (Table 15): Per-cycle sensor-node energy Etot,m = Elocal,m + Etx,m + Ewait,m combines CMOS local SoC DVFS computation/stall energy (
+  body[82] P (Table 15): Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4 on a Linux workstat
+  body[112] P (Table A1): Table 11 and Figure 5a–b present our complete 10-seed unconfounded ablation on default and congested_edge alongside a un
+  body[113] P (Table A1): Table 11. Complete uniform ten-seed unconfounded ablation (default & congested_edge), CNC-2Pass, and 4×-budget (1,000-ep
+  body[115] P (Table A1): *1,000-ep tuned GCL-PPO baseline (uniform n = 10 seeds, 40k steps, LR/entropy anneal, return normalization); 250-ep 10-s
+  body[118] P (Table A1): Figure 5. 2×2 ten-seed ablation and hyperparameter sensitivity: (a) default ablation; (b) congested_edge ablation (direc
+  body[129] P (Table 15): Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default (Mean; nominal Eq. (6) DV
+  body[137] P (Table 15): Third, Table 15 summarizes five 10-seed zero-retraining verification blocks on saved v5 checkpoints: (A) Frame-Level Eth
+  body[138] P (Table 15): Table 15. Ten-seed physical-fidelity, 5GBASE-T LPI, causal-DVFS, compound safety, queue/merge sensitivity, 2×2 role-sepa
+  body[139] TBL (rows=22): Verification Condition | GCL-D3QN (Proposed) | CNC-2Pass / Contrast | CNC-Only (No RL) | TSN% / T1M% | pW (vs 2Pass) / N
+  body[142] P (Table 15): Hierarchical synergy, MEC sharing, and energy trade-offs: The 2×2 role-separation test (Table 15E) proves that neither u
+  body[143] P (Table 15): Physical fidelity, causality, timing, and queue dynamics: Table 15 highlights four practical deployment takeaways. First
+  body[151] P (Data Availability): Data Availability Statement: The simulation code, configuration files, evaluation scripts, and aggregated per-seed summa
+  body[156] P (Table 15): Remark (Separation of Formal Guarantees from Empirical Stress Tests & Failure Boundaries). Empirical observations in Sec
+  body[157] P (Appendix B): Appendix B. Reproducibility Protocol and Complete 10-Seed Ablation Statistics
+  body[158] P (Table A1): Implementation & Evaluation Protocol: (1) Platform: Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, Nu
+  body[159] P (Table A1): Table A1. Complete ten-seed ablation paired statistics (GCL-D3QN Proposed 13d/5a vs. each variant on default and congest
+  body[160] TBL (rows=22): Ablation Comparison (Proposed vs.) | Var. Med. | Rep Δ [95% CI] | pt / exact pW | Cohen's d | Rep Wins | T2M Δ (pt)
+=== KR ===
+  body[15] P (표 15): •  ICDV 함정 규명 및 다중 충실도 검증: 식 (5) 하 10/10 전 시드 GCL-PPO Type 3 고착 원인을 규명하고, 10-시드 재학습 WC-MEC(표 14)와 프레임 MTU·가드밴드, 정밀 5GBAS
+  body[36] P (표 15): 표준 시간 엄격성[55,56]과 대표적 가정 시뮬레이션 파라미터를 명확히 구분하여(표 2) M대 센서를 ℳ1, ℳ2, ℳ3로 분할한다(Wm = Tm · Cm Mcycles). (1) Type 1(m ∈ ℳ1, w1 
+  body[37] P (표 2.): 표 2. IIoT 이종 센서 트래픽 클래스: 표준 시간 요구사항과 대표 가정 시뮬레이션 워크로드·분할 범위 구분
+  body[38] TBL (rows=4): 클래스 | 응용 단위 (PCP 큐) | 비율 | Tm (KB) | Cm (Mc/KB) | wm (ms) | vm | am (ms) | 표준 vs. 가정 범위
+  body[41] P (표 15): 데이터 병렬 부분 오프로딩 um ∈ {0, 0.25, 0.50, 0.75, 1.0}과 공유 송출 슬롯 sm ∈ {2, …, 8}(Type 1은 연속 Protected Window Slot 0–1 [0, 2.0] ms
+  body[48] P (표 15): 식 (5)의 um Wm 소거는 비전 혼잡 외부효과와 Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc,base,m < τoff,m이면 DVFS가 feff
+  body[50] TBL (rows=1):  | (7)
+  body[52] P (표 15): 총 센서 에너지 Etot,m = Elocal,m + Etx,m + Ewait,m은 센서 SoC DVFS 연산·스톨(식 (8), κ = 0.125 W/GHz³, Plocal = 1.0 W), 센서 NIC 송신(Ptx 
+  body[83] P (표 15): 실험은 Intel Xeon Gold 6230(2.10 GHz, 40 논리 스레드, 62 GiB RAM), NVIDIA RTX 3060(12 GB), Python 3.12.3, PyTorch 2.15.0+cu132(C
+  body[114] P (표 A1): 표 11·그림 5(a)–(b)는 균일 10-시드(전 행 n = 10) 완전 Ablation과 4배 예산(1,000 ep) 튜닝 GCL-PPO 비교군 결과를 제시한다(중앙값·95% CI·Cohen's d·정확한 pW 
+  body[115] P (표 A1): 표 11. 균일 10-시드 완전 비교란 Ablation(default & congested_edge), CNC-2Pass 및 4배 예산(1,000 ep) GCL-PPO 비교군 (전 행 n = 10 독립 시드, Mea
+  body[117] P (표 A1): *1,000 ep 튜닝 GCL-PPO 비교군(균일 n = 10 시드, 40k 스텝, LR/엔트로피 어닐링·리턴 정규화); 250 ep 10-시드 GCL-PPO = default -10.71(T2M 14.65%), c
+  body[120] P (표 A1): 그림 5. 2×2 10-시드 Ablation 및 하이퍼파라미터 민감도: (a) default Ablation, (b) congested_edge Ablation(전 구성요소 단조 평균 개선 경향, 통계 상세 표 A1
+  body[131] P (표 15): 표 13. 10-시드 CRN Zero-Shot 배포 비이상성 강건성 요약 (default, Mean; 기본 식 (6) DVFS 기준, 인과적 DVFS는 표 15C)
+  body[139] P (표 15): 셋째, 표 15는 저장된 v5 체크포인트에 대한 5종 10-시드 무재학습 검증을 요약한다: (A) 프레임 MTU·가드밴드·게이트 폐쇄—전 구간 T1M 0.00% 유지 및 CNC-2Pass 대비 우위 확대(엄격 9 m
+  body[140] P (표 15): 표 15. 10-시드 물리 충실도(MTU·LPI), 인과적 DVFS, 복합 안전성, 큐/병합 민감도, 2×2 역할 분리 및 Cross-M Zero-Shot 검증 (저장 v5 체크포인트, n = 10)
+  body[141] TBL (rows=22): 검증 조건 | GCL-D3QN (제안) | CNC-2Pass / 대조 | CNC-Only (No RL) | TSN% / T1M% | pW (vs 2Pass) / 비고
+  body[144] P (표 15): 계층 시너지, MEC 공유 및 에너지 트레이드오프: 2×2 역할 분리 검증(표 15E)은 상위 D3QN 오프로딩과 하위 CNC 소프트 패킹 어느 한쪽만으로는 불충분함을 입증한다(CNC 매퍼 제거 시 TSN −15%p
+  body[145] P (표 15): 물리 충실도, 인과성, 실시간성 및 큐 동역학: 표 15는 네 가지 공학적 시사점을 제공한다. 첫째, 1,500 B UDP/IPv4 프레임 분할·가드밴드·엄격 9 ms 폐쇄 및 Type 2 ROI 병합 지연(τmer
+  body[154] P (Data Availability): Data Availability Statement: 본 연구의 시뮬레이션 코드, 설정 파일, 평가 스크립트 및 시드별 집계 요약 통계는 합리적 학술 요청 시 교신저자를 통해 제공될 수 있다(후속 연구 진행 및 기관 
+  body[159] P (표 15): 참고 (형식 증명과 경험적 검증의 분리 및 실패 경계). 5.6절 실측치는 위 증명과 별개의 경험 검증이다: 정상 60,000 사이클(δmax = 0, θctrl = 0.85) 실측 최대 1.6998–1.7000 m
+  body[160] P (표 A1): 부록 B. 재현 프로토콜 및 전체 10-시드 Ablation 통계 (표 A1)
+  body[161] P (표 A1): 구현 및 평가 프로토콜: (1) 환경: Python 3.12.3, PyTorch 2.15.0+cu132(CUDA 13.2), Gymnasium 1.4.0, NumPy 2.5.4; Xeon Gold 6230(2.10 
+  body[162] P (표 A1): 표 A1. 10-시드 완전 Ablation 쌍체 통계 상세 (GCL-D3QN Proposed 13d/5a vs. 각 변형, default 및 congested_edge; n = 10, df = 9)
+  body[163] TBL (rows=22): Ablation 비교 (제안 vs.) | 변형 중앙값 | Rep Δ [95% CI] | pt / 정확한 pW | Cohen's d | Rep 승수 | T2M Δ (pt)

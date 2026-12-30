@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+Reference count in DOCX: 57
+Uncited refs: []
+Out-of-range cited: [90]
+  Ref [5]: Liu, J.; Du, Y.; Yang, K.; Wu, J.; Wang, Y.; Hu, X.; Wang, Z.; Liu, Y.; Sun, P.; Boukerche, A.; et al. Edge-cloud collaborative computing on distributed intelligence and model opti
+  Ref [6]: IEEE Std 802.3-2022; IEEE Standard for Ethernet (Incorporating IEEE 802.3az EEE and IEEE 802.3bz 2.5G/5GBASE-T). IEEE: Piscataway, NJ, USA, 2022.
+  Ref [12]: IEEE Std 802.1Q-2022; IEEE Standard for Local and Metropolitan Area Networks—Bridges and Bridged Networks (Incorporating IEEE 802.1Qbv TAS, IEEE 802.1Qbu Frame Preemption, and IEEE
+  Ref [29]: Chabane, M.E.A.; Ben Hadj Said, S.; Sarkiss, M. Scalable end-to-end TSN scheduling via multi-head deep Q-network. In Proceedings of the 51st IEEE Conference on Local Computer Netwo
+  Ref [31]: Yao, Y.; Zhou, N.; Yao, S.; Liang, X.; Deng, W.; Yang, C.; Gui, W. Fairness-aware deterministic joint offloading and scheduling for industrial edge computing. IEEE Trans. Ind. Info
+  Ref [33]: Schulman, J.; Wolski, F.; Dhariwal, P.; Radford, A.; Klimov, O. Proximal policy optimization algorithms. arXiv 2017, arXiv:1707.06347.
+  Ref [34]: Huang, S.; Dossa, R.F.J.; Raffin, A.; Kanervisto, A.; Wang, W. The 37 implementation details of proximal policy optimization. In Proceedings of the ICLR Blog Track, Online, 25–29 A
+  Ref [35]: IEEE Std 802.1AS-2020; IEEE Standard for Local and Metropolitan Area Networks—Timing and Synchronization for Time-Sensitive Applications. IEEE: Piscataway, NJ, USA, 2020.
+  Ref [45]: Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC-assisted vehicular networks. Sensors 2026, 26, 4969. https://do
+  Ref [48]: Wang, Z.; Schaul, T.; Hessel, M.; van Hasselt, H.; Lanctot, M.; de Freitas, N. Dueling network architectures for deep reinforcement learning. In Proceedings of the 33rd Internation
+  Ref [49]: Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw. Syst. Manage. 2026, 34, 103. https://doi.org/10.1007/s10922-026
+  Ref [54]: Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware O-RAN network slicing. Electronics 2026, 15, 4083. https://doi.o
+  Ref [55]: IEC/IEEE 60802:2026; Time-Sensitive Networking Profile for Industrial Automation. IEC/IEEE Joint International Standard: Piscataway, NJ, USA, 2026.
+  Ref [56]: 3GPP TS 22.104; Service Requirements for Cyber-Physical Control Applications in Vertical Domains (Release 18). 3rd Generation Partnership Project (3GPP): Sophia Antipolis, France, 
+  Ref [57]: Pardo, F.; Tavakoli, A.; Levdik, V.; Kormushev, P. Time limits in reinforcement learning. In Proceedings of the 35th International Conference on Machine Learning (ICML), Stockholm,

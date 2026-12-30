@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+=== BLOCK E2: merge_overhead_10seed ===
+default      | merge_0.5ms | GCL R=-4.63±0.83 T2M=15.28±1.82% P99=18.24 T1M=0.00% | 2P R=-6.52±0.35 T2M=21.84±0.90% P99=18.76 | C1 R=-7.97±0.36 T2M=25.61±0.91% P99=19.21 | pW2=0.0039/0.0020 wins2=9/10 | pW1=0.0020/0.0020
+default      | merge_1.0ms | GCL R=-6.22±0.76 T2M=19.88±1.67% P99=18.71 T1M=0.00% | 2P R=-8.81±0.30 T2M=26.90±0.76% P99=19.34 | C1 R=-10.15±0.35 T2M=30.49±0.81% P99=19.85 | pW2=0.0020/0.0020 wins2=10/10 | pW1=0.0020/0.0020
+default      | merge_1.5ms | GCL R=-8.12±0.72 T2M=25.28±1.60% P99=19.18 T1M=0.00% | 2P R=-11.13±0.34 T2M=31.59±0.79% P99=19.95 | C1 R=-12.36±0.35 T2M=35.18±0.78% P99=20.40 | pW2=0.0020/0.0020 wins2=10/10 | pW1=0.0020/0.0020
+heavy_vision | merge_0.5ms | GCL R=-17.60±2.19 T2M=29.37±4.01% P99=19.97 T1M=0.00% | 2P R=-22.49±0.73 T2M=39.89±1.29% P99=20.93 | C1 R=-24.92±0.85 T2M=44.39±1.45% P99=21.33 | pW2=0.0020/0.0020 wins2=10/10 | pW1=0.0020/0.0020
+heavy_vision | merge_1.0ms | GCL R=-20.17±2.16 T2M=34.70±3.83% P99=20.44 T1M=0.00% | 2P R=-26.02±0.85 T2M=45.57±1.40% P99=21.53 | C1 R=-28.45±0.89 T2M=50.06±1.42% P99=21.98 | pW2=0.0020/0.0020 wins2=10/10 | pW1=0.0020/0.0020
+heavy_vision | merge_1.5ms | GCL R=-23.06±2.13 T2M=40.54±3.58% P99=20.92 T1M=0.00% | 2P R=-29.39±0.85 T2M=50.54±1.36% P99=22.15 | C1 R=-31.92±0.98 T2M=55.12±1.53% P99=22.62 | pW2=0.0020/0.0020 wins2=10/10 | pW1=0.0020/0.0020
+
+=== BLOCK E3: role_separation_2x2_10seed ===
+-- default --
+  GCL-D3QN (Proposed)    | R=-3.36±0.92 | T2M=11.58±2.05% | P99=17.82 | TSN=98.7% | T1M=0.00% | E=0.0871J
+  D3QN + RR-Slot         | R=-15.11±0.89 | T2M=33.37±1.62% | P99=21.03 | TSN=83.5% | T1M=0.00% | E=0.0898J
+  CNC-Only (No RL)       | R=-5.91±0.34 | T2M=20.69±0.93% | P99=18.62 | TSN=98.8% | T1M=0.00% | E=0.0723J
+  CNC-Only + RR-Slot     | R=-15.30±0.27 | T2M=36.35±0.72% | P99=20.89 | TSN=84.2% | T1M=0.00% | E=0.0923J
+  paired_vs_d3qn_rr     : R pW=0.0020 pt=0.0000 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+  paired_vs_cnc_soft    : R pW=0.0020 pt=0.0000 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+  paired_vs_cnc_rr      : R pW=0.0020 pt=0.0000 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+-- congested_edge --
+  GCL-D3QN (Proposed)    | R=-17.77±3.25 | T2M=46.39±6.89% | P99=22.76 | TSN=98.8% | T1M=0.00% | E=0.0979J
+  D3QN + RR-Slot         | R=-30.51±3.74 | T2M=64.23±5.86% | P99=25.77 | TSN=84.2% | T1M=0.00% | E=0.1017J
+  CNC-Only (No RL)       | R=-23.26±0.63 | T2M=61.50±1.20% | P99=23.30 | TSN=98.9% | T1M=0.00% | E=0.0958J
+  CNC-Only + RR-Slot     | R=-27.77±0.47 | T2M=61.72±0.88% | P99=25.01 | TSN=85.9% | T1M=0.00% | E=0.1126J
+  paired_vs_d3qn_rr     : R pW=0.0020 pt=0.0000 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+  paired_vs_cnc_soft    : R pW=0.0020 pt=0.0003 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+  paired_vs_cnc_rr      : R pW=0.0020 pt=0.0000 (wins=10), T2M pW=0.0020 pt=0.0000 (wins=10)
+
+=== BLOCK E4: cross_m_zero_shot_10seed ===
+-- target: heavy_vision --
+  CNC-Only (No RL)         | R=-21.61±0.74 | T2M=38.77±1.29% | P99=20.68 | TSN=89.8% | T1M=0.00%
+  CNC-2Pass (Iter. BR)     | R=-18.93±0.71 | T2M=33.44±1.27% | P99=20.30 | TSN=90.4% | T1M=0.00%
+  Zero-Shot (from M=15)    | R=-21.34±3.63 | T2M=33.77±5.42% | P99=23.40 | TSN=90.4% | T1M=0.00%
+  GCL-D3QN (Proposed)      | R=-15.31±2.15 | T2M=24.55±4.01% | P99=19.50 | TSN=91.4% | T1M=0.00%
+  paired_zs_vs_native     : R pW=0.0039 pt=0.0012 (wins=1), T2M pW=0.0039 pt=0.0012 (wins=1)
+  paired_zs_vs_cnc_only   : R pW=0.8457 pt=0.8284 (wins=6), T2M pW=0.0273 pt=0.0220 (wins=7)
+-- target: large_scale --
+  CNC-Only (No RL)         | R=-10.41±0.53 | T2M=28.17±1.43% | P99=19.00 | TSN=86.6% | T1M=0.00%
+  CNC-2Pass (Iter. BR)     | R=-8.90±0.49 | T2M=24.08±1.31% | P99=18.64 | TSN=87.4% | T1M=0.00%
+  Zero-Shot (from M=15)    | R=-8.13±1.50 | T2M=19.85±3.38% | P99=18.76 | TSN=88.9% | T1M=0.00%
+  GCL-D3QN (Proposed)      | R=-7.68±1.78 | T2M=18.65±3.96% | P99=18.35 | TSN=89.2% | T1M=0.00%
+  paired_zs_vs_native     : R pW=0.0195 pt=0.0160 (wins=2), T2M pW=0.0059 pt=0.0055 (wins=1)
+  paired_zs_vs_cnc_only   : R pW=0.0039 pt=0.0008 (wins=9), T2M pW=0.0039 pt=0.0000 (wins=9)
+
+=== BLOCK D: compound_safety_stress ===
+default_noise20_drift100_th85       | GCL R=-6.43 T2M=17.16% T1M=0.44% maxT1=N/A
+default_noise20_drift100_th80       | GCL R=-6.59 T2M=17.81% T1M=0.00% maxT1=N/A
+congested_noise20_drift100_th85     | GCL R=-20.57 T2M=51.21% T1M=0.44% maxT1=N/A
+congested_noise20_drift100_th80     | GCL R=-20.90 T2M=52.31% T1M=0.00% maxT1=N/A
+strict_noise20_drift100_th85        | GCL R=-5.00 T2M=30.28% T1M=0.49% maxT1=N/A
+strict_noise20_drift100_th80        | GCL R=-5.40 T2M=32.72% T1M=0.00% maxT1=N/A
+prop1_t1_dvfs_off_check: {'congested_edge_compound_t1_dvfs_off': {'GCL-D3QN (Proposed)': {'reward': {'mean': -20.896064, 'std': 3.026434}, 'miss_rate_type1': {'mean': 0.0, 'std': 0.0}, 'miss_rate_type2': {'mean': 52.310417, 'std': 6.55612}, 't1_mean_lat_ms': {'mean': 1.171124, 'std': 0.003318}, 't1_p99_lat_ms': {'mean': 1.817845, 'std': 0.016304}, 't2_mean_lat_ms': {'mean': 15.200131, 'std': 0.656949}, 't2_p99_lat_ms': {'mean': 24.01464, 'std': 0.917769}, 't2_ipdv_ms': {'mean': 2.655401, 'std': 0.07941}, 'mean_edge_queue_ms': {'mean': 1.656564, 'std': 0.664291}, 'total_energy_j': {'mean': 0.099741, 'std': 0.006535}, 'eee_power_saving_pct': {'mean': 88.394638, 'std': 0.081847}, 'tsn_compliance_rate': {'mean': 96.892881, 'std': 0.177679}, 'slot_collision_rate': {'mean': 21.225771, 'std': 0.422638}}, 'global_max_t1_ms': 1.9946}}

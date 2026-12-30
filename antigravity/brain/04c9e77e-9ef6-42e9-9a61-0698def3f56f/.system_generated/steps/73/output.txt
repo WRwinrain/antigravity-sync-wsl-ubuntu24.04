@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+P[56]: ['shared'] | The lower CNC layer traverses nodes in descending vm, ascending wm, and ascending am order

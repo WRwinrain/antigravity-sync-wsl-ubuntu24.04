@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Whitespace tokens: 197, MS Word-like words: 193
+  IIoT: count=1
+  TSN: count=1
+  MEC: count=2
+  CNC: count=4
+  DQN: count=1
+  GCL: count=3
+  MINLP: count=1
+  NIC: count=1
+  CPU: count=1
+  EEE: count=0
+  DVFS: count=0

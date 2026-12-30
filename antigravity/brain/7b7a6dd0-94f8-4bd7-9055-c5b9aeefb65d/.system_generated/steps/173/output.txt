@@ -1,0 +1,21 @@
+The search for ""10.1109/LCN67947.2026.11660780" OR "Scalable end-to-end TSN scheduling via multi-head deep Q-network" Chabane" returned the following summary:
+This query references a research paper in the field of Time-Sensitive Networking (TSN) and Deep Reinforcement Learning (DRL)[1]:
+
+* **Title:** Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network[2]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[2]
+* **Conference:** *2026 IEEE 51st Conference on Local Computer Networks (LCN)*[2]
+* **Digital Object Identifier (DOI):** `10.1109/LCN67947.2026.11660780` (derived from LCN 2026 proceedings indexing)
+
+### Summary of the Paper
+* **Problem:** Synthesizing cyclic Gate Control Lists (GCLs) for IEEE 802.1Qbv Time-Sensitive Networks to satisfy strict deterministic timing guarantees (bounded latency and low jitter) is a combinatorial optimization problem[1]. Its computational complexity explodes as the number of flows and network switches increases, making exact optimization methods slow when configurations must be updated dynamically[1].
+* **Proposed Approach:** 
+  1. **Deep Reinforcement Learning (DRL):** Formulates the scheduling task as a DRL problem[1].
+  2. **Constraint-Aware Action Masking:** Implemented to filter out and prevent infeasible gate decisions during runtime[1].
+  3. **Multi-Head Deep Q-Network (MH-DQN):** To handle multi-switch networks without suffering from exponential joint-action space growth, the architecture factorizes the decision space into a dedicated scheduling head per switch[1].
+* **Validation:** The inferred slot-level choices are translated into standard-compliant GCL configurations and verified via packet-level simulations (such as OMNeT++/INET), demonstrating better time-triggered (TT) schedulability compared to traditional baselines like Earliest Deadline First (EDF) and non-GCL methods under heavy traffic loads[1].
+
+Sources:
+[1] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrt1gwJJCAOt7vdMe4e97UxAgwzoVbrlgDI-ym-K2JdLtRht_dxdE_wqQ3RIlWmOMV1PBZ6wA0rfrUKobVQEcOQl47jSD_q0UKI1LFoDgLhaLnTnG7Q0HLzGn1mcX0qUt-)
+[2] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-bHe35OfZ59vfPCekWjxn5H_EJHp-nzFP0zXP7y0udd4bJopHup-KSmoRUPNM7PFqTiIH1DkoVYtq9mYVd6JcPyKmdeyOyTFBECXk_5puPn3AmT2waOJ1sdboA0ErtJ0fatBP_JRuh2OxzffJa-foR8-9VVQ=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,43 @@
+Command exited with code 0.
+
+Command output:
+T00: w=2410, ind=0, w+ind=2410, jc=None, overflow=False | Academic Editor: Fir
+T01: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Literature Category  | Wired 802.1Qbv GCL | Partial Offload & ME
+T02: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Traffic Class | Application Unit (PC | Mix
+T03: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (1)
+T04: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (2)
+T05: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (3)
+T06: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (4)
+T07: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (5)
+T08: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (6)
+T09: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (7)
+T10: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (8)
+T11: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (9)
+T12: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Component / Modeling | Primary Model Specif | Scope / Alternative 
+T13: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (10)
+T14: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (11)
+T15: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (12)
+T16: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (13)
+T17: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (14)
+T18: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (15)
+T19: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Feature / Decision V | Owner / Dim | Unit & Norm.
+T20: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (16)
+T21: w=7857, ind=2608, w+ind=10465, jc=left, overflow=False |  | (17)
+T22: w=10465, ind=2608, w+ind=13073, jc=left, overflow=True | Algorithm 1. Hierarc
+T23: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Scenario | Nodes (M) | MEC Fedge
+T24: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | System / Physical Pa | Setting | DRL Training Paramet
+T25: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Policy | GCL | MEC Q
+T26: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Method | Rep ↑ | T1M%
+T27: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Scenario | Method | Rep ↑
+T28: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Scenario | Comparison | Rep Δ [95% CI]
+T29: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Scenario | Model Variant | |Am|
+T30: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Method | 1-Step R | 40-Step Rep ↑
+T31: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Deployment Condition | GCL-D3QN (Rep / T2M% | CNC-Only (Rep / T2M%
+T32: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Scenario | Method | Rep ↑
+T33: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Part A: Frame-Level  | Part A: Frame-Level  | Part A: Frame-Level 
+T34: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Part A: Deployable C | Part A: Deployable C | Part A: Deployable C
+T35: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Part A: Device-Queue | Part A: Device-Queue | Part A: Device-Queue
+T36: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Part A: 2×2 Componen | Part A: 2×2 Componen | Part A: 2×2 Componen
+T37: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Ablation Comparison  | Var. Med. | Rep Δ [95% CI]
+T38: w=10465, ind=0, w+ind=10465, jc=center, overflow=False | Verification Experim | Checkpoint Source | Retrained?
+T39: w=10465, ind=2608, w+ind=13073, jc=left, overflow=True | 3GPP | 3rd Generation Partn | MDP

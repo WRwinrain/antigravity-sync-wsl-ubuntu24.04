@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Port 35221 not allowed for HTTP

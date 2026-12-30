@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:6:- S6 개선: Look-Ahead 페이로드 예측 오차(payload_obs_noise_pct) 및 802.1AS 동기화 오차 지원
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:26:        [T_m, C_m, w_m, v_m, Q_m, tau_rem_m, prev_tau_tot_m, edge_queue_wait_ms, burst_flag]
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:42:        self.noise_rng = np.random.default_rng(config.seed + 98765)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:72:            self.noise_rng = np.random.default_rng(seed + 98765)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:80:        self.traffic_gen.reset_burst_state()
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:98:        burst_val = 1.0 if self.traffic_gen.is_burst else 0.0
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:99:        noise_pct = float(self.cfg.payload_obs_noise_pct)
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:103:            if noise_pct > 0.0:
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:104:                factor = float(self.noise_rng.uniform(1.0 - noise_pct, 1.0 + noise_pct))
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:114:            obs[m, 8] = burst_val
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:118:    def _compute_causal_dvfs_freqs(
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:285:            rng=self.noise_rng,
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:361:            self._compute_causal_dvfs_freqs(
+/home/winrain/projects/mynetsim/envs/tsn_edge_env.py:370:            if getattr(self.cfg, "causal_dvfs", False)
+/home/winrain/projects/mynetsim/experiments/robustness_eval.py:61:        "payload_noise": [],
+/home/winrain/projects/mynetsim/experiments/robustness_eval.py:67:    for noise_pct in (0.0, 0.05, 0.10, 0.15, 0.20):
+/home/winrain/projects/mynetsim/experiments/robustness_eval.py:68:        cfg_mod = replace(base_cfg, num_eval_episodes=eval_episodes, payload_obs_noise_pct=noise_pct)
+/home/winrain/projects/mynetsim/experiments/robustness_eval.py:69:        out["payload_noise"].extend(_pack("payload_noise_pct", int(round(noise_pct * 100)), _eval_with_cfg(cfg_mod)))
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:4:every number, range, percentage reduction, speedup, p-value (paired t + exact Wilcoxon + Holm),
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:118:    max_p_t2m_holm = max(st_seed[sc]["GCL-D3QN vs CNC-Only (No RL)"]["miss_rate_type2"]["p_t_seed_holm"] for sc in SCENARIOS)
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:119:    max_p_rew_holm = max(st_seed[sc]["GCL-D3QN vs CNC-Only (No RL)"]["reward"]["p_t_seed_holm"] for sc in SCENARIOS)
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:137:    # Robustness ratio at ±20% payload noise & dynamic GCL freezing reward-reversal threshold
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:141:    g0 = _rob_get("payload_noise", 0, "GCL-D3QN (Proposed)")
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:142:    g20 = _rob_get("payload_noise", 20, "GCL-D3QN (Proposed)")
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:143:    c0 = _rob_get("payload_noise", 0, "CNC-Only (No RL)")
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:144:    c20 = _rob_get("payload_noise", 20, "CNC-Only (No RL)")
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:279:        "max_p_t2m_holm": max_p_t2m_holm,
+/home/winrain/projects/mynetsim/paper_scripts/v5_metrics_helper.py:280:        "max_p_rew_holm": max_p_rew_holm,

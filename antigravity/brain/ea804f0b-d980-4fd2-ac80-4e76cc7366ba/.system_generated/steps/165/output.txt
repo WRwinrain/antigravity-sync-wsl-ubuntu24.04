@@ -1,0 +1,70 @@
+Command exited with code 0.
+
+Command output:
+[Abstract:] -> Abstract: Industrial Internet of Things (IIoT) networks concurrently carry hard real-time control, bursty vision, and monitoring traffic over shared deterministic links. This paper proposes GCL-D3QN, a hierarchical co-design framework for wired Time-Sensitive Networking (TSN) and mobile edge computing (MEC) decoupling learned offloading from deterministic network control. An upper Dueling Double DQN uses a 13-dimensional policy input to select five discrete offloading ratios per node (70M → 5M learned action space), while a lower centralized network configuration (CNC) layer enforces a Type 1 safety shield, IEEE 802.1Qbv egress-slot mapping, parallel-slack dynamic voltage and frequency scaling, and deterministic IEEE 802.3az Energy-Efficient Ethernet (EEE). Evaluated via single-hop analytical simulation across five independently trained scenarios (M = 15–30), ten seeds, seven online baselines, and an M = 10 restricted single-cycle MINLP oracle, GCL-D3QN observes 0.00% Type 1 misses under Proposition 1's zero-clock-drift bounded envelope, reduces Type 2 misses by 22.2–44.0% vs. CNC-Only (pW ≤ 0.0039) and 9.3–26.6% vs. CNC-2Pass, and runs in 1.62–2.24 ms on a workstation CPU (240× faster than the M = 10 oracle). Modeled sensor-NIC idle-energy savings reach 81.9–90.7%, trading +2.2–20.5% total sensor energy vs. CNC-Only (−77.6% vs. Local-Only) for lower vision misses and MEC backlog. Multi-hop and hardware validation remain open.
+
+[Keywords:] -> Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision sensors; hierarchical cross-layer co-design; Energy-Efficient Ethernet (EEE); mobile edge computing (MEC); Dueling Double DQN (D3QN)
+
+[1	Department] -> NONE
+
+[Author Contributions:] -> Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang) and S.R.; software, S.K. (Seungwoo Kang); validation, S.K. (Seungwoo Kang), S.R. and I.S.; formal analysis, S.K. (Seungwoo Kang) and I.S.; investigation, S.K. (Seungwoo Kang) and S.R.; resources, S.K. (Seokhoon Kim); data curation, S.K. (Seungwoo Kang) and I.S.; writing—original draft preparation, S.K. (Seungwoo Kang); writing—review and editing, S.K. (Seungwoo Kang), S.R. and S.K. (Seokhoon Kim); visualization, S.K. (Seungwoo Kang); supervision, S.K. (Seokhoon Kim); project administration, S.K. (Seokhoon Kim); funding acquisition, S.K. (Seokhoon Kim). All authors have read and agreed to the published version of the manuscript.
+
+[Funding:] -> Funding:
+
+[Data Availability] -> Data Availability Statement: The simulation code, configuration files, evaluation scripts, and aggregated per-seed summary statistics supporting the findings of this study—including the supplementary verification suites reported in Tables 14–18—are available from the corresponding author upon reasonable academic request (public repository archiving is deferred due to ongoing follow-up research and institutional intellectual property review). To support independent methodological reproduction, all mathematical formulations, deterministic cycle execution ordering, network architectures, training hyperparameters, fixed checkpoint selection criteria, verification parameter overrides, and random seed definitions are fully documented in Sections 3–5 and Appendices A–B (Tables A1–A2).
+
+[Conflicts of Interest:] -> Conflicts of Interest: The authors declare no conflicts of interest.
+
+Occurrences of '[0]' before References: []
+Real citations 1..57 sequential?: True (len=57)
+
+References total=57, with DOI/arXiv/Std ID=54/57
+  Ref[5]: Liu, J.; Du, Y.; Yang, K.; Wu, J.; Wang, Y.; Hu, X.; Wang, Z.; Liu, Y.; Sun, P.; Boukerche, A.; et al. Edge-cloud collaborative computing on distributed intelligence and model optimization: A survey. IEEE Commun. Surveys Tuts. 2026, 28, 5049–5080. https://doi.org/10.1109/COMST.2026.3669216.
+  Ref[29]: Chabane, M.E.A.; Ben Hadj Said, S.; Sarkiss, M. Scalable end-to-end TSN scheduling via multi-head deep Q-network. In Proceedings of the 51st IEEE Conference on Local Computer Networks (LCN), Coimbra, Portugal, 7–9 October 2026; pp. 1–9. https://doi.org/10.1109/LCN67947.2026.11660780.
+  Ref[31]: Yao, Y.; Zhou, N.; Yao, S.; Liang, X.; Deng, W.; Yang, C.; Gui, W. Fairness-aware deterministic joint offloading and scheduling for industrial edge computing. IEEE Trans. Ind. Informat. 2026, 22, 4032–4043. https://doi.org/10.1109/TII.2026.3654608.
+  Ref[45]: Song, I.; Kang, S.; Ros, S.; Kim, S. Hierarchical model selection and control for latency-energy optimization in MEC-assisted vehicular networks. Sensors 2026, 26, 4969. https://doi.org/10.3390/s26154969.
+  Ref[47]: van Hasselt, H.; Guez, A.; Silver, D. Deep reinforcement learning with double Q-learning. In Proceedings of the 30th AAAI Conference on Artificial Intelligence (AAAI), Phoenix, AZ, USA, 12–17 February 2016; pp. 2094–2100. https://doi.org/10.1609/aaai.v30i1.10295.
+  Ref[49]: Iv, T.; Ros, S.; Sam, S.; Kim, S. Adaptive computation offloading decision optimization in MEC-assisted FL. J. Netw. Syst. Manage. 2026, 34, 103. https://doi.org/10.1007/s10922-026-10086-x.
+  Ref[54]: Riel, S.; Ros, S.; Iv, T.; Song, I.; Kang, S.; Kim, S. A multi-timescale control framework for energy and SLA-aware O-RAN network slicing. Electronics 2026, 15, 4083. https://doi.org/10.3390/electronics15184083.
+  Ref[55]: IEC/IEEE 60802:2026; Time-Sensitive Networking Profile for Industrial Automation. IEC/IEEE Joint International Standard: Piscataway, NJ, USA, 2026.
+  Acronym 3GPP    : in_body=True, in_full_incl_refs=True
+  Acronym MADDPG  : in_body=True, in_full_incl_refs=True
+  Acronym MDP     : in_body=True, in_full_incl_refs=True
+  Acronym IPDV    : in_body=True, in_full_incl_refs=True
+  Acronym MLP     : in_body=True, in_full_incl_refs=True
+  Acronym PHY     : in_body=True, in_full_incl_refs=True
+  Acronym T1M     : in_body=True, in_full_incl_refs=True
+  Acronym T2M     : in_body=True, in_full_incl_refs=True
+  Acronym UDP     : in_body=True, in_full_incl_refs=True
+
+Section Outline:
+  MDPI21heading1   | 1. Introduction
+  MDPI21heading1   | 2. Related Work
+  MDPI22heading2   | 2.1. IEEE 802.1Qbv TSN Scheduling and Deterministic TSN-MEC Co-Design
+  MDPI22heading2   | 2.2. MEC Partial Offloading, Industry 5.0 Edge Intelligence, and DVFS/EEE Control
+  MDPI22heading2   | 2.3. Deep Reinforcement Learning, Action Factorization, and Safety-Constrained Control
+  MDPI21heading1   | 3. System Model and Problem Formulation
+  MDPI22heading2   | 3.1. Wired Deterministic IIoT Topology, GCL Structure, and Look-Ahead Pipeline
+  MDPI22heading2   | 3.2. Heterogeneous Sensor Traffic Grounding and Two-State Markovian Vision Bursts
+  MDPI22heading2   | 3.3. TSN GCL Latency, Virtual Device Backlog vs. Lindley MEC Queue, Causal DVFS, and ICDV
+  MDPI22heading2   | 3.4. Sensor-Node DVFS and IEEE 802.3az EEE Energy Model
+  MDPI22heading2   | 3.5. Multi-Objective Optimization Problem Formulation
+  MDPI21heading1   | 4. Proposed Method: Hierarchical 5-Action GCL-D3QN
+  MDPI22heading2   | 4.1. Joint Simulator State, Per-Node State Representation, and P1-to-Reward Mapping
+  MDPI22heading2   | 4.2. 13-D Class-Aware Policy Input Encoder and Shielded Double-Q Target
+  MDPI22heading2   | 4.3. Deterministic CNC Safety Shield, Slot Mapper, Det. EEE, and Pareto Interpolation
+  MDPI21heading1   | 5. Experimental Evaluation
+  MDPI22heading2   | 5.1. Simulation Setup, Ten-Seed Statistical Protocol, and Baselines
+  MDPI22heading2   | 5.2. Default Scenario Ten-Seed Multi-Objective Comparison
+  MDPI22heading2   | 5.3. Cross-Scenario Evaluation and Ten-Seed Statistical Significance
+  MDPI22heading2   | 5.4. Convergence, Ten-Seed Ablation, Extended GCL-PPO, and Sensitivity
+  MDPI22heading2   | 5.5. Small-Scale Restricted Exact MINLP Oracle Comparison and Complexity
+  MDPI22heading2   | 5.6. Deployment Robustness (CRN), Ten-Seed Work-Conserving MEC, and Model-Fidelity Verification
+  MDPI21heading1   | 6. Discussion
+  MDPI21heading1   | 7. Conclusions
+  MDPI21heading1   | Appendix A. Formal Proof of Proposition 1 (Type 1 Bounded-Envelope Safety Shield)
+  MDPI21heading1   | Appendix B. Reproducibility Protocol, Complete 10-Seed Ablation Statistics, and Verification Suite Configurations
+  MDPI21heading1   | Abbreviations
+  MDPI21heading1   | References
+
+Uppercase acronyms in Abstract: ['CNC', 'CPU', 'D3QN', 'DQN', 'EEE', 'GCL', 'IEEE', 'MEC', 'MINLP', 'NIC', 'TSN']

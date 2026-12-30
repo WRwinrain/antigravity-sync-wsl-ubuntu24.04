@@ -1,0 +1,248 @@
+Command exited with code 0.
+
+Command output:
+=== scripts_report/report_lib/builders_common.py
+--- L247 ---
+ChartSpec(
+                chart_id=f"{item_id}_min_err",
+                title=title,
+                chart_type="grouped_bar",
+                subfolder="1_algorithm_error",
+                filename=chart_filename,
+                data=min_err_df,
+                x_col="_chart_label",
+--- L398 ---
+ChartSpec(
+                chart_id="1-1-1_track_sr",
+                title="1-1-1. 순수 알고리즘 세팅(Track A/B/C/D)별 오차율 비교 (SR 1.5~3.0m)",
+                chart_type="grouped_bar",
+                subfolder="1_algorithm_error",
+                filename="1-1-1_pure_track_abcd_sr.png",
+                data=chart_df,
+                x_col="algorithm",
+--- L419 ---
+ChartSpec(
+                    chart_id="1-1-1_multi_sr",
+                    title="1-1-1. 다중 Track 지원 백본별 세팅 오차율 비교 (SR 1.5~3.0m)",
+                    chart_type="grouped_bar",
+                    subfolder="1_algorithm_error",
+                    filename="1-1-1_pure_multi_track_detail_sr.png",
+                    data=sub_b,
+                    x_col="label",
+--- L638 ---
+ChartSpec(
+            chart_id="2_sensor_cmp",
+            title=f"2. 센서별 평균 오차율 및 Raw 대비 개선율 (상위 {sel_pct}%, {sel_k}개 모델 평균)",
+            chart_type="dual_bar",
+            subfolder="2_sensor_calibration",
+            filename="2_sensor_error_and_improvement.png",
+            data=tbl_sensor,
+            x_col="센서 / 보정 소스",
+--- L734 ---
+ChartSpec(
+                chart_id=f"{item_id}_cal_cmp",
+                title=f"{item_id}. [{sid}] 보정 방식별 오차율 및 Raw 대비 개선율 (상위 {sel_pct}%, {sel_k}개 평균)",
+                chart_type="dual_bar",
+                subfolder="2_sensor_calibration",
+                filename=f"{item_id}_{safe_sid}_calibrator_comparison.png",
+                data=tbl_cal,
+                x_col="보정 방식",
+--- L871 ---
+ChartSpec(
+                chart_id="3_dist_curve",
+                title="3. 거리별 최소 오차율 추이 비교 — 순수 vs SW 보정 vs HW 보정",
+                chart_type="line",
+                subfolder="3_distance_error",
+                filename="3_distance_min_error_comparison.png",
+                data=cmp_df,
+                x_col="distance_m",
+--- L889 ---
+ChartSpec(
+                chart_id="3_dist_bar",
+                title="3. 거리별 최소 오차율 모델·세팅 오차율 비교",
+                chart_type="grouped_bar",
+                subfolder="3_distance_error",
+                filename="3_distance_min_error_all.png",
+                data=tbl_all,
+                x_col="_bar_label",
+--- L964 ---
+ChartSpec(
+                chart_id=f"{item_id}_bar",
+                title=stitle,
+                chart_type="grouped_bar",
+                subfolder="3_distance_error",
+                filename=f"{fname}.png",
+                data=tbl,
+                x_col="_bar_label",
+--- L1086 ---
+ChartSpec(
+                chart_id="4_tradeoff_scatter",
+                title=f"4. 거리 추정 도출 속도(FPS) vs 오차율(MAPE) 트레이드오프 (오차율 상위 {err_pct}% / 속도 상위 {spd_pct}% 강조)",
+                chart_type="scatter",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4_speed_error_tradeoff_scatter.png",
+                data=norm_scatter_df,
+                x_col="거리 추정 도출 속도 (FPS)",
+--- L1163 ---
+ChartSpec(
+                chart_id="4-1_stage_bar",
+                title="4-1. 세부 처리 과정별 평균 처리 시간 (순수 모델 추론 시간 제외 — 5-1 참조)",
+                chart_type="stacked_hbar",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4-1_stage_latency_excl_inference.png",
+                data=tbl_stage,
+                x_col="구분 (보정 연산 종류)",
+--- L1226 ---
+ChartSpec(
+                chart_id="4-2_speed",
+                title="4-2. (1번 최소 오차율 모델 기준) 알고리즘별 거리 추정 도출 속도 (FPS)",
+                chart_type="hbar",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4-2_min_error_models_speed.png",
+                data=m_df,
+                x_col="_bar_lbl",
+--- L1251 ---
+ChartSpec(
+                chart_id="4-3_tradeoff",
+                title="4-3. (1번 최소 오차율 모델 기준) 알고리즘별 도출 속도(FPS) vs 오차율(MAPE)",
+                chart_type="scatter",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4-3_min_error_models_tradeoff.png",
+                data=m_df.dropna(subset=["거리 추정 도출 속도 (FPS)", "Overall MAPE (%)"]),
+                x_col="거리 추정 도출 속도 (FPS)",
+--- L1331 ---
+ChartSpec(
+                chart_id="4-4_speed",
+                title="4-4. (최고 순수 추론 속도 모델 기준) 알고리즘별 거리 추정 도출 속도 (FPS)",
+                chart_type="hbar",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4-4_max_speed_models_speed.png",
+                data=fast_df,
+                x_col="_bar_lbl",
+--- L1356 ---
+ChartSpec(
+                chart_id="4-5_tradeoff",
+                title="4-5. (최고 순수 추론 속도 모델 기준) 알고리즘별 도출 속도(FPS) vs 오차율(MAPE)",
+                chart_type="scatter",
+                subfolder="4_speed_accuracy_tradeoff",
+                filename="4-5_max_speed_models_tradeoff.png",
+                data=fast_df.dropna(subset=["거리 추정 도출 속도 (FPS)", "Overall MAPE (%)"]),
+                x_col="거리 추정 도출 속도 (FPS)",
+--- L1498 ---
+ChartSpec(
+                chart_id="5_fps_vram",
+                title="5. 순수 추론 속도(FPS) vs 최대 피크 할당 VRAM(GB) 트레이드오프",
+                chart_type="scatter",
+                subfolder="5_inference_vram",
+                filename="5_pure_fps_vs_vram_tradeoff.png",
+                data=bb_sorted.dropna(subset=["최대 피크 할당 VRAM (GB)", "순수 추론 속도 (FPS)"]),
+                x_col="최대 피크 할당 VRAM (GB)",
+--- L1550 ---
+ChartSpec(
+                        chart_id=f"5-1_{g_key}",
+                        title=f"5-1. 세부 모델별 순수 추론 속도(FPS) — {g_label}",
+                        chart_type="hbar",
+                        subfolder="5_inference_vram",
+                        filename=f"5-1_pure_fps_{g_key}.png",
+                        data=g_sub,
+                        x_col="모델 표기",
+--- L1600 ---
+ChartSpec(
+                        chart_id=f"5-2_{g_key}",
+                        title=f"5-2. 세부 모델별 GPU VRAM 사용량(MB) — {g_label}",
+                        chart_type="grouped_bar",
+                        subfolder="5_inference_vram",
+                        filename=f"5-2_vram_{g_key}.png",
+                        data=g_sub,
+                        x_col="모델 표기",
+=== scripts_report/report_lib/builders_dataset.py
+--- L177 ---
+ChartSpec(
+                chart_id="6-1_depth_algo",
+                title="6-1. [T2] 알고리즘별 최저 깊이 추정 오차율 (AbsRel %, RMSE cm)",
+                chart_type="dual_bar",
+                subfolder="6_T2_depth_accuracy",
+                filename="6-1_T2_depth_min_error_by_algorithm.png",
+                data=tbl_min,
+                x_col="_chart_label",
+--- L297 ---
+ChartSpec(
+                chart_id="6-2_depth_dist",
+                title="6-2. [T2] 거리별 최저 깊이 추정 오차율 (AbsRel %) 및 편향 (Signed Rel Bias %)",
+                chart_type="dual_bar",
+                subfolder="6_T2_depth_accuracy",
+                filename="6-2_T2_depth_min_error_by_distance.png",
+                data=tbl_dist,
+                x_col="_bar_label",
+--- L458 ---
+ChartSpec(
+                chart_id=f"{chart_prefix}_calib",
+                title=f"{title} — 보정 방식별 오차율 비교",
+                chart_type="grouped_bar",
+                subfolder="7_T2_target_comparison",
+                filename=f"{chart_prefix}_by_calibration.png",
+                data=tbl_a,
+                x_col="보정 방식",
+--- L478 ---
+ChartSpec(
+                    chart_id=f"{chart_prefix}_alg",
+                    title=f"{title} — 알고리즘별 오차율 비교 (정상군)",
+                    chart_type="grouped_bar",
+                    subfolder="7_T2_target_comparison",
+                    filename=f"{chart_prefix}_by_algorithm.png",
+                    data=alg_all,
+                    x_col="algorithm_family",
+--- L495 ---
+ChartSpec(
+                    chart_id=f"{chart_prefix}_dist",
+                    title=f"{title} — 거리별 추이 (순수 Raw vs HW 보정)",
+                    chart_type="line",
+                    subfolder="7_T2_target_comparison",
+                    filename=f"{chart_prefix}_by_distance.png",
+                    data=tbl_c,
+                    x_col="distance_m",
+--- L674 ---
+ChartSpec(
+                chart_id="7-3_obj_calib",
+                title="7-3. [T2] 물체(재질·크기)별 보정 방식 오차율 비교",
+                chart_type="grouped_bar",
+                subfolder="7_T2_target_comparison",
+                filename="7-3_object_material_size_by_calibration.png",
+                data=tbl_a,
+                x_col="label",
+--- L692 ---
+ChartSpec(
+                chart_id="7-3_obj_alg_hm",
+                title="7-3. [T2] 물체별 × 알고리즘 패밀리별 평균 오차율 히트맵 (MAPE, %)",
+                chart_type="heatmap",
+                subfolder="7_T2_target_comparison",
+                filename="7-3_object_by_algorithm_heatmap.png",
+                data=tbl_b.set_index("물체명"),
+                x_label="알고리즘 패밀리",
+--- L706 ---
+ChartSpec(
+                chart_id="7-3_size_bins",
+                title="7-3. [T2] 실측 물체 길이 구간별 오차율 비교",
+                chart_type="grouped_bar",
+                subfolder="7_T2_target_comparison",
+                filename="7-3_error_by_object_size_bin.png",
+                data=tbl_c,
+                x_col="실측 길이 구간",
+--- L797 ---
+ChartSpec(
+                chart_id=f"8-1_hm_{key}",
+                title=f"8-1. [T1] {label} 촬영각도 오차율 히트맵 (%)",
+                chart_type="heatmap",
+                subfolder="8_T1_legacy",
+                filename=f"8-1_T1_angle_heatmap_{key}.png",
+                data=mat_df,
+                x_label="Yaw (좌우 각도)",
+--- L891 ---
+ChartSpec(
+                chart_id="8-2_sg_mt",
+                title="8-2. [T1] 단일 물체(sg) vs 복수 물체(mt) 오차율 비교 (1.0~3.0m)",
+                chart_type="grouped_bar",
+                subfolder="8_T1_legacy",
+                filename="8-2_T1_single_vs_multi.png",
+                data=tbl_a,
+                x_col="algorithm_family",

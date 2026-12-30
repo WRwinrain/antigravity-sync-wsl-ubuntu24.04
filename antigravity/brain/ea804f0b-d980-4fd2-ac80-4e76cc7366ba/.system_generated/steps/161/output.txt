@@ -1,0 +1,60 @@
+Command exited with code 0.
+
+Command output:
+==========================================================================================
+VERIFY: EN v11
+  Markup/underscore/caret/brace/15CD leaks: 0
+==========================================================================================
+VERIFY: KR v11
+  Markup/underscore/caret/brace/15CD leaks: 0
+
+==========================================================================================
+MDPI SENSORS EDITORIAL & PEER-REVIEW READINESS AUDIT (EN v11)
+  Total words (incl. tables/refs): 20,169
+  Abstract word count: 200 words (MDPI limit <= 200)
+  Keywords count: 9 -> ['Industrial Internet of Things (IIoT)', 'sensor networks', 'Time-Sensitive Networking (TSN)', 'IEEE 802.1Qbv', 'vision sensors', 'hierarchical cross-layer co-design', 'Energy-Efficient Ethernet (EEE)', 'mobile edge computing (MEC)', 'Dueling Double DQN (D3QN)']
+  Abstract contains citations [n]?: False
+
+  Front Matter:
+    [0] Article
+    [1] TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks
+    [2] Seungwoo Kang 1, Seyha Ros 1, Inseok Song 1 and Seokhoon Kim 1,2,*
+    [3] Academic Editor: Firstname LastnameReceived: dateRevised: dateAccepted: datePublished: dateCopyright: © 2026 by the auth
+    [4] 1Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea; oooksw12@sch.ac.kr (S.K.);
+    [5] 2Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea
+    [6] *Correspondence: seokhoon@sch.ac.kr
+    [7] Abstract: Industrial Internet of Things (IIoT) networks concurrently carry hard real-time control, bursty vision, and mo
+    [8] Keywords: Industrial Internet of Things (IIoT); sensor networks; Time-Sensitive Networking (TSN); IEEE 802.1Qbv; vision 
+
+  Back Matter headings / statements:
+    Author Contributions:       : 1 -> Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang)
+    Funding:                    : 1 -> Funding:
+    Institutional Review Board  : 1 -> Institutional Review Board Statement: Not applicable.
+    Informed Consent            : 1 -> Informed Consent Statement: Not applicable.
+    Data Availability           : 1 -> Data Availability Statement: The simulation code, configuration files, evaluation scripts, and aggregated per-seed summa
+    Acknowledgments:            : 0 -> MISSING!
+    Conflicts of Interest:      : 1 -> Conflicts of Interest: The authors declare no conflicts of interest.
+    Appendix A                  : 3 -> At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in GHz = Mcycles/ms; d
+    Appendix B                  : 6 -> Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 2.5.4 on a Linux workstat
+    Abbreviations               : 1 -> Abbreviations
+    References                  : 1 -> References
+    Disclaimer/Publisher        : 1 -> Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the ind
+
+  References count: 57
+  Reference years: min=2002, max=2094, >=2021: 38/57 (66.7%), >=2024: 21/57
+  Potential author self-citations: 4/57 (7.0%) -> [45, 49, 50, 54]
+  Cited refs: 58/57, missing=[], out_of_range=[0], strictly_sequential=False
+    First order deviations (expected_pos, actual_num): [(57, 0), (58, 57)]
+
+  Figure captions (7): ['Figure 1', 'Figure 2', 'Figure 3', 'Figure 4', 'Figure 5', 'Figure 6', 'Figure 7']
+  Table captions (20): ['Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9', 'Table 10', 'Table 11', 'Table 12', 'Table 13', 'Table 14', 'Table 15', 'Table 16', 'Table 17', 'Table 18', 'Table A1', 'Table A2']
+  Numbered equations (17): ['(1)', '(2)', '(3)', '(4)', '(5)', '(6)', '(7)', '(8)', '(9)', '(10)', '(11)', '(12)', '(13)', '(14)', '(15)', '(16)', '(17)']
+
+  Abbreviations check: 78 total, unused_in_body_text=['3GPP', 'MADDPG', 'MDP']
+
+  Check Headers/Footers XML text:
+    word/footer1.xml: 'https://doi.org/10.3390/xxxxx'
+    word/footer2.xml: 'Sensors 2026, 26, xhttps://doi.org/10.3390/xxxxx'
+    word/header1.xml: ''
+    word/header2.xml: 'Sensors 2026, 26, x FOR PEER REVIEW PAGE   \\* MERGEFORMAT 2 of  NUMPAGES   \\* MERGEFORMAT 7'
+    word/header3.xml: ''

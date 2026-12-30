@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+================ EN v15 AUDIT ================
+  Changed paragraphs (7): [6, 78, 88, 101, 108, 110, 130]
+  Table cell diffs: 0 (all tables & Copyright box unchanged)
+  Zero stale 20.90 / 80.5–88.6%, 0.0080 preserved: OK
+  Back Matter (P121..P126) & References (P139..P197): 100% UNCHANGED
+  English Abstract words: 191 (MS-Word) / 195 (whitespace tokens)
+  Subscripts in Sec 5.4 & Table 15 fn verified in XML: OK
+    [P  6]: Abstract: Industrial Internet of Things networks concurrently carry hard real-time control, bursty vision, and monitoring sensor traffic over shared deterministic links. This paper
+    [P 78]: ,Holm ≤ 0.0046 and pW ≤ 0.0039), 47/50 T2M wins (5/5 presets significant under both pseed,Holm ≤ 0.0046 and pW ≤ 0.0039). Differences (Δ) are computed from unrounded 10-seed means.
+    [P 88]: . For θctrl (Figure 5d), T1M remains 0.00% up to 0.95 while T2M improves from 13.82% (0.65) to 11.58% (0.85) and 10.30% (0.95), breaching at 1.05 (5.44% T1M) and 1.15 (13.36% T1M).
+    [P101]: .85), all shielded policies share T1M = 0.48%; θctrl = 0.80 restores 0.00%. CNC-Only TSN% for K ≥ 20 ms spans 80.6–88.6%. Differences (Δ) are computed from unrounded 10-seed means.
+    [P108]: ith invariant rank-1. Wilcoxon pW uses exact two-sided permutation tests without ties (0.0080 on 9,000 B Jumbo UDP T2M reflects tie- and continuity-corrected normal approximation).
+    [P110]: rical robustness rather than extending the formal proof; disabling Type 1 DVFS on congested_edge (Cond. iv-b) achieves zero reward cost (-20.91 vs. -20.91) with 0.00% observed T1M.
+    [P130]: on-zero clock drift εsync > 0, link outage, or extreme MEC depletion), zero misses are not formally guaranteed and the shield operates strictly as an overshoot-minimizing fallback.
+================ KR v15 AUDIT ================
+  Changed paragraphs (7): [6, 80, 90, 103, 110, 112, 133]
+  Table cell diffs: 0 (all tables & Copyright box unchanged)
+  Zero stale 20.90 / 80.5–88.6%, 0.0080 preserved: OK
+  Back Matter (P123..P129) & References (P142..P199): 100% UNCHANGED
+  KR [국문 요약] (P5): 100% UNCHANGED
+  English Abstract words: 191 (MS-Word) / 195 (whitespace tokens)
+  Subscripts in Sec 5.4 & Table 15 fn verified in XML: OK
+    [P  6]: [English Abstract] Industrial Internet of Things networks concurrently carry hard real-time control, bursty vision, and monitoring sensor traffic over shared deterministic links. T
+    [P 80]:  8-지표 Holm pseed,Holm ≤ 0.0046 및 pW ≤ 0.0039 기준 heavy_vision·congested_edge 2/5 유의), 47/50 쌍 T2M 승(5/5 프리셋 모두 pseed,Holm ≤ 0.0046 및 pW ≤ 0.0039 유의). 차이값(Δ)은 반올림 전 10-시드 원시 평균으로 산출.
+    [P 90]: 8×, CNC-Only 2.40 ms 대비 1.43× 고속; 별도 λQ 스윕 타이밍 측정 기준)를 달성하므로, CNC 여유 연산력이 충분할 때 λQ = 0.40 역시 유효한 운용 선택지이다. 그림 5(d)에서 θctrl은 0.95까지 T1M 0.00%를 유지하고 1.05(5.44%), 1.15(13.36%)에서 붕괴한다.
+    [P103]: *중간 강도는 그림 7 참조. ±20% 오차·θctrl=0.85에서는 3종 기법 모두 T1M = 0.48%, θctrl=0.80에서 0.00% 복원. K≥20 ms CNC-Only TSN%: 80.6–88.6%. 차이값(Δ)은 반올림 전 10-시드 원시 평균으로 산출.
+    [P110]: 3QN 총 센서 에너지 상대 변화율이다(10% 리프레시 시 default 79.9%·0.0954 J, heavy_vision 74.3%·0.1559 J, 1위 불변). Wilcoxon pW는 동률 없을 시 양측 정확한 순열 검정을 적용한다(9,000 B 점보 UDP T2M의 0.0080은 동률·연속성 보정 정규근사 값).
+    [P112]: B: σsync = 100 μs는 Proposition 1의 εsync = 0 전제를 벗어나므로 형식 증명 확장이 아닌 경험적 강건성 평가이며, congested_edge에서 조건 (iv-b)(Type 1 DVFS 비활성화) 적용 시 보상 손실 없이(-20.91 vs. -20.91) 관측 T1M = 0.00%를 유지한다.
+    [P133]: : congested_edge 드리프트 병합 시험에서도 보상 손실 0, R = −20.91, maxT1 = 1.9946 ms) 또는 (iv-c)가 필수적이다. 조건 (i)–(iv) 외부(비영 시각 드리프트 εsync > 0, 링크 단절, 극단적 MEC 고갈 등)에서는 0% 보장이 불가하며 초과폭 최소화 폴백으로 동작한다.
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 21:00 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v15.docx
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 21:00 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v15.docx

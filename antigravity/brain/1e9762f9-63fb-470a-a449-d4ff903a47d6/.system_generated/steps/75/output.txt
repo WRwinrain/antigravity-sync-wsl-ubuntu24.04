@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+docDefaults: <w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:eastAsia="SimSun" w:hAnsi="Calibri" w:cs="Times New Roman"/><w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA"/></w:rPr></w:rPrDefault><w:pPrDefault/></w:docDefaults>
+MDPI_3.1_text: w:sz half-pts = [] (pt = [])
+MDPI_4.2_table_body: w:sz half-pts = [] (pt = [])
+MDPI_4.1_table_caption: w:sz half-pts = ['18'] (pt = [9.0])
+Loaded v5_metrics_helper, functions: ['Any', 'Dict', 'FIG_DIR_V5', 'MASTER_JSON', 'MERGED_CSV', 'Path', 'ROOT', 'SCENARIOS', 'STRESSED_SCENARIOS', 'annotations', 'csv', 'fmt_p_clean', 'fmt_p_sci', 'json', 'load_v5_bundle', 'statistics']

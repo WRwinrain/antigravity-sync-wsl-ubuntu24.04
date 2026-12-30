@@ -1,0 +1,348 @@
+Command exited with code 0.
+
+Command output:
+합계 8876
+drwxr-xr-x 19 winrain winrain    4096 12월 30 15:40  .
+dr-xr-xr-x  3 winrain winrain      60 12월 30 15:43  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 22 18:33  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  2 winrain winrain    4096 12월 17 10:54  .licenses
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 4426830 12월 30 15:13  TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+-rw-rw-rw-  1 winrain winrain 4404422 12월 30 15:13  TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 28 15:11  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   12877 12월 28 15:09  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 28 15:10  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  8 winrain winrain    4096 12월 28 15:16  paper_figures
+drwxr-xr-x  2 winrain winrain    4096 12월 30 15:17  paper_old
+drwxr-xr-x  2 winrain winrain   12288 12월 28 11:11  paper_references
+drwxr-xr-x  3 winrain winrain    4096 12월 30 14:49  paper_scripts
+drwxr-xr-x  2 winrain winrain    4096 12월 28 11:07  paper_templates
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx 13 winrain winrain    4096 12월 28 15:11  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+-rw-r--r--  1 winrain winrain   24172 12월 30 15:33  v10_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   33941 12월 30 14:33  v9_MDPI_Sensors_Review.md
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'
+.
+./README.md
+./TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+./TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+./__pycache__
+./__pycache__/config.cpython-312.pyc
+./__pycache__/main.cpython-312.pyc
+./__pycache__/run_full_evaluation.cpython-312.pyc
+./__pycache__/tsn_edge_d3qn_sim.cpython-312.pyc
+./agents
+./agents/__init__.py
+./agents/__pycache__
+./agents/__pycache__/__init__.cpython-312.pyc
+./agents/__pycache__/baselines.cpython-312.pyc
+./agents/__pycache__/cnc_coordinator.cpython-312.pyc
+./agents/__pycache__/d3qn_agent.cpython-312.pyc
+./agents/__pycache__/networks.cpython-312.pyc
+./agents/__pycache__/ppo_agent.cpython-312.pyc
+./agents/__pycache__/replay_buffer.cpython-312.pyc
+./agents/baselines.py
+./agents/cnc_coordinator.py
+./agents/d3qn_agent.py
+./agents/networks.py
+./agents/ppo_agent.py
+./agents/replay_buffer.py
+./compare_scenarios.py
+./config.py
+./envs
+./envs/__init__.py
+./envs/__pycache__
+./envs/__pycache__/__init__.cpython-312.pyc
+./envs/__pycache__/traffic.cpython-312.pyc
+./envs/__pycache__/tsn_edge_env.cpython-312.pyc
+./envs/__pycache__/tsn_switch.cpython-312.pyc
+./envs/traffic.py
+./envs/tsn_edge_env.py
+./envs/tsn_switch.py
+./experiments
+./experiments/__init__.py
+./experiments/__pycache__
+./experiments/__pycache__/__init__.cpython-312.pyc
+./experiments/__pycache__/milp_oracle.cpython-312.pyc
+./experiments/__pycache__/robustness_eval.cpython-312.pyc
+./experiments/__pycache__/run_p1_supplementary.cpython-312.pyc
+./experiments/__pycache__/run_v4_full_pipeline.cpython-312.pyc
+./experiments/__pycache__/run_v5_full_pipeline.cpython-312.pyc
+./experiments/__pycache__/run_v6_validation.cpython-312.pyc
+./experiments/milp_oracle.py
+./experiments/robustness_eval.py
+./experiments/run_p1_supplementary.py
+./experiments/run_v4_full_pipeline.py
+./experiments/run_v5_full_pipeline.py
+./experiments/run_v6_fidelity_parallel.py
+./experiments/run_v6_validation.py
+./experiments/run_v7_validation.py
+./main.py
+./paper_figures
+./paper_figures/README.md
+./paper_figures/__init__.py
+./paper_figures/__pycache__
+./paper_figures/__pycache__/__init__.cpython-312.pyc
+./paper_figures/__pycache__/fig_architecture.cpython-312.pyc
+./paper_figures/__pycache__/fig_results.cpython-312.pyc
+./paper_figures/__pycache__/fig_style.cpython-312.pyc
+./paper_figures/__pycache__/generate_all_figures.cpython-312.pyc
+./paper_figures/fig_architecture.py
+./paper_figures/fig_results.py
+./paper_figures/fig_style.py
+./paper_figures/generate_all_figures.py
+./paper_figures/out
+./paper_figures/out/fig1_system_architecture_gcl.pdf
+./paper_figures/out/fig1_system_architecture_gcl.png
+./paper_figures/out/fig2_default_multimetric.pdf
+./paper_figures/out/fig2_default_multimetric.png
+./paper_figures/out/fig3_cross_scenario_performance.pdf
+./paper_figures/out/fig3_cross_scenario_performance.png
+./paper_figures/out/fig4_training_convergence.pdf
+./paper_figures/out/fig4_training_convergence.png
+./paper_figures/out/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out/fig5_ablation_and_sensitivity.png
+./paper_figures/out/fig6_s4_minlp_oracle.pdf
+./paper_figures/out/fig6_s4_minlp_oracle.png
+./paper_figures/out/fig7_s6_robustness.pdf
+./paper_figures/out/fig7_s6_robustness.png
+./paper_figures/out_v4
+./paper_figures/out_v4/fig1_system_architecture_gcl.pdf
+./paper_figures/out_v4/fig1_system_architecture_gcl.png
+./paper_figures/out_v4/fig2_default_multimetric.pdf
+./paper_figures/out_v4/fig2_default_multimetric.png
+./paper_figures/out_v4/fig3_cross_scenario_performance.pdf
+./paper_figures/out_v4/fig3_cross_scenario_performance.png
+./paper_figures/out_v4/fig4_training_convergence.pdf
+./paper_figures/out_v4/fig4_training_convergence.png
+./paper_figures/out_v4/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out_v4/fig5_ablation_and_sensitivity.png
+./paper_figures/out_v4/fig6_s4_minlp_oracle.pdf
+./paper_figures/out_v4/fig6_s4_minlp_oracle.png
+./paper_figures/out_v4/fig7_s6_robustness.pdf
+./paper_figures/out_v4/fig7_s6_robustness.png
+./paper_figures/out_v5
+./paper_figures/out_v5/fig1_system_architecture_gcl.pdf
+./paper_figures/out_v5/fig1_system_architecture_gcl.png
+./paper_figures/out_v5/fig2_default_multimetric.pdf
+./paper_figures/out_v5/fig2_default_multimetric.png
+./paper_figures/out_v5/fig3_cross_scenario_performance.pdf
+./paper_figures/out_v5/fig3_cross_scenario_performance.png
+./paper_figures/out_v5/fig4_training_convergence.pdf
+./paper_figures/out_v5/fig4_training_convergence.png
+./paper_figures/out_v5/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out_v5/fig5_ablation_and_sensitivity.png
+./paper_figures/out_v5/fig6_s4_minlp_oracle.pdf
+./paper_figures/out_v5/fig6_s4_minlp_oracle.png
+./paper_figures/out_v5/fig7_s6_robustness.pdf
+./paper_figures/out_v5/fig7_s6_robustness.png
+./paper_figures/out_v6
+./paper_figures/out_v6/fig1_system_architecture_gcl.pdf
+./paper_figures/out_v6/fig1_system_architecture_gcl.png
+./paper_figures/out_v6/fig2_default_multimetric.pdf
+./paper_figures/out_v6/fig2_default_multimetric.png
+./paper_figures/out_v6/fig3_cross_scenario_performance.pdf
+./paper_figures/out_v6/fig3_cross_scenario_performance.png
+./paper_figures/out_v6/fig4_training_convergence.pdf
+./paper_figures/out_v6/fig4_training_convergence.png
+./paper_figures/out_v6/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out_v6/fig5_ablation_and_sensitivity.png
+./paper_figures/out_v6/fig6_s4_minlp_oracle.pdf
+./paper_figures/out_v6/fig6_s4_minlp_oracle.png
+./paper_figures/out_v6/fig7_s6_robustness.pdf
+./paper_figures/out_v6/fig7_s6_robustness.png
+./paper_figures/out_v7
+./paper_figures/out_v7/fig1_system_architecture_gcl.pdf
+./paper_figures/out_v7/fig1_system_architecture_gcl.png
+./paper_figures/out_v7/fig2_default_multimetric.pdf
+./paper_figures/out_v7/fig2_default_multimetric.png
+./paper_figures/out_v7/fig3_cross_scenario_performance.pdf
+./paper_figures/out_v7/fig3_cross_scenario_performance.png
+./paper_figures/out_v7/fig4_training_convergence.pdf
+./paper_figures/out_v7/fig4_training_convergence.png
+./paper_figures/out_v7/fig5_ablation_and_sensitivity.pdf
+./paper_figures/out_v7/fig5_ablation_and_sensitivity.png
+./paper_figures/out_v7/fig6_s4_minlp_oracle.pdf
+./paper_figures/out_v7/fig6_s4_minlp_oracle.png
+./paper_figures/out_v7/fig7_s6_robustness.pdf
+./paper_figures/out_v7/fig7_s6_robustness.png
+./paper_old
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v7.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v8.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v8.docx
+./paper_old/TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+./paper_old/v5_MDPI_Sensors_Review.md
+./paper_old/v6_MDPI_Sensors_Review.md
+./paper_old/v7_MDPI_Sensors_Review.md
+./paper_old/v8_MDPI_Sensors_Review.md
+./paper_references
+./paper_references/[10] A survey on the computation offloading approaches in mobile edge computing.pdf
+./paper_references/[11] A_Survey_of_Multi-Access_Edge_Computing_in_5G_and_Beyond_Fundamentals_Technology_Integration_and_State-of-the-Art.pdf
+./paper_references/[12] IEEE Std 802.1Q-2022 (Bridges and Bridged Networks).txt
+./paper_references/[13] Timely_Survey_of_Time-Sensitive_Networking_Past_and_Future_Directions.pdf
+./paper_references/[14] Time-Sensitive Networking in automotive embedded systems.pdf
+./paper_references/[15] Enhancing_Schedulability_and_Throughput_of_Time-Triggered_Traffic_in_IEEE_802.1Qbv_Time-Sensitive_Networks.pdf
+./paper_references/[16] Optimization_of_Bandwidth_Utilization_and_Gate_Control_List_Configuration_in_802.1Qbv_Networks.pdf
+./paper_references/[17] A_Survey_of_Scheduling_Algorithms_for_the_Time-Aware_Shaper_in_Time-Sensitive_Networking_TSN.pdf
+./paper_references/[18] A_Genetic_Algorithm_based_Scheduling_Method_for_Automotive_Ethernet.pdf
+./paper_references/[19] Deterministic_Scheduling_and_Network_Structure_Optimization_for_Time-Critical_Computing_Tasks_in_Industrial_IoT.pdf
+./paper_references/[1] Convergence_of_Blockchain_and_Edge_Computing_for_Secure_and_Scalable_IIoT_Critical_Infrastructures_in_Industry_4.0.pdf
+./paper_references/[20] Determinacy-Oriented_Task_Offloading_Scheduling_Against_DoS_Attack_for_TSN-Based_Edge_Computing_Architecture.pdf
+./paper_references/[21] Time-Triggered_Task_Offloading_Scheduling_in_TSN-Based_Edge_Computing_Power_Networks.pdf
+./paper_references/[2] Challenges_and_Opportunities_in_Securing_the_Industrial_Internet_of_Things.pdf
+./paper_references/[3] Convergence_of_Edge_Computing_and_Deep_Learning_A_Comprehensive_Survey.pdf
+./paper_references/[4] Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf
+./paper_references/[5] Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+./paper_references/[6] IEEE Std 802.3-2022 (Standard for Ethernet).txt
+./paper_references/[7] An_Energy_Efficient_Ethernet_Strategy_Based_on_Traffic_Prediction_and_Shaping.pdf
+./paper_references/[8] Generalized_Predictive_Control_of_the_Time_Window_for_Energy_Efficient_Ethernet_With_Prediction.pdf
+./paper_references/[9] AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf
+./paper_scripts
+./paper_scripts/__pycache__
+./paper_scripts/__pycache__/build_manuscript_en_v5.cpython-312.pyc
+./paper_scripts/__pycache__/build_manuscript_kr_v5.cpython-312.pyc
+./paper_scripts/__pycache__/docx_math_fmt.cpython-312.pyc
+./paper_scripts/__pycache__/omml_eq.cpython-312.pyc
+./paper_scripts/__pycache__/references_registry.cpython-312.pyc
+./paper_scripts/__pycache__/v4_metrics_helper.cpython-312.pyc
+./paper_scripts/__pycache__/v5_metrics_helper.cpython-312.pyc
+./paper_scripts/build_manuscript_docx.py
+./paper_scripts/build_manuscript_en_sensors.py
+./paper_scripts/build_manuscript_en_v3.py
+./paper_scripts/build_manuscript_en_v4.py
+./paper_scripts/build_manuscript_en_v5.py
+./paper_scripts/build_manuscript_kr_v3.py
+./paper_scripts/build_manuscript_kr_v4.py
+./paper_scripts/build_manuscript_kr_v5.py
+./paper_scripts/build_v10_from_v9.py
+./paper_scripts/build_v8_from_v7.py
+./paper_scripts/build_v9_from_v8.py
+./paper_scripts/docx_math_fmt.py
+./paper_scripts/omml_eq.py
+./paper_scripts/references_registry.py
+./paper_scripts/v4_metrics_helper.py
+./paper_scripts/v5_metrics_helper.py
+./paper_templates
+./paper_templates/sensors-template.docx
+./paper_templates/sensors-template.dot
+./requirements.txt
+./result_scenarios
+./results
+./results/20261123_151142_default
+./results/20261123_151142_default/plots
+./results/20261123_151142_default/raw_data
+./results/20261123_151142_default/scenario_config.json
+./results/20261123_151531_heavy_vision
+./results/20261123_151531_heavy_vision/plots
+./results/20261123_151531_heavy_vision/raw_data
+./results/20261123_151531_heavy_vision/scenario_config.json
+./results/20261123_151932_strict_deadline
+./results/20261123_151932_strict_deadline/plots
+./results/20261123_151932_strict_deadline/raw_data
+./results/20261123_151932_strict_deadline/scenario_config.json
+./results/20261123_152311_congested_edge
+./results/20261123_152311_congested_edge/plots
+./results/20261123_152311_congested_edge/raw_data
+./results/20261123_152311_congested_edge/scenario_config.json
+./results/20261123_152650_large_scale
+./results/20261123_152650_large_scale/plots
+./results/20261123_152650_large_scale/raw_data
+./results/20261123_152650_large_scale/scenario_config.json
+./results/20261123_154651_default
+./results/20261123_154651_default/plots
+./results/20261123_154651_default/raw_data
+./results/20261123_154651_default/scenario_config.json
+./results/20261123_163313_default
+./results/20261123_163313_default/plots
+./results/20261123_163313_default/raw_data
+./results/20261123_163313_default/scenario_config.json
+./results/20261207_132355_default
+./results/20261207_132355_default/plots
+./results/20261207_132355_default/raw_data
+./results/20261207_132355_default/scenario_config.json
+./results/20261207_133111_heavy_vision
+./results/20261207_133111_heavy_vision/plots
+./results/20261207_133111_heavy_vision/raw_data
+./results/20261207_133111_heavy_vision/scenario_config.json
+./results/20261207_133826_strict_deadline
+./results/20261207_133826_strict_deadline/plots
+./results/20261207_133826_strict_deadline/raw_data
+./results/20261207_133826_strict_deadline/scenario_config.json
+./results/20261207_134517_congested_edge
+./results/20261207_134517_congested_edge/plots
+./results/20261207_134517_congested_edge/raw_data
+./results/20261207_134517_congested_edge/scenario_config.json
+./results/20261207_135208_large_scale
+./results/20261207_135208_large_scale/plots
+./results/20261207_135208_large_scale/raw_data
+./results/20261207_135208_large_scale/scenario_config.json
+./results/20261207_144410_default
+./results/20261207_144410_default/plots
+./results/20261207_144410_default/raw_data
+./results/20261207_144410_default/scenario_config.json
+./results/20261207_145109_heavy_vision
+./results/20261207_145109_heavy_vision/plots
+./results/20261207_145109_heavy_vision/raw_data
+./results/20261207_145109_heavy_vision/scenario_config.json
+./results/20261207_145806_strict_deadline
+./results/20261207_145806_strict_deadline/plots
+./results/20261207_145806_strict_deadline/raw_data
+./results/20261207_145806_strict_deadline/scenario_config.json
+./results/20261207_150432_congested_edge
+./results/20261207_150432_congested_edge/plots
+./results/20261207_150432_congested_edge/raw_data
+./results/20261207_150432_congested_edge/scenario_config.json
+./results/20261207_151046_large_scale
+./results/20261207_151046_large_scale/plots
+./results/20261207_151046_large_scale/raw_data
+./results/20261207_151046_large_scale/scenario_config.json
+./run.sh
+./run_full_evaluation.py
+./utils
+./utils/__init__.py
+./utils/__pycache__
+./utils/__pycache__/__init__.cpython-312.pyc
+./utils/__pycache__/runner.cpython-312.pyc
+./utils/__pycache__/stats.cpython-312.pyc
+./utils/__pycache__/storage.cpython-312.pyc
+./utils/__pycache__/visualizer.cpython-312.pyc
+./utils/runner.py
+./utils/stats.py
+./utils/storage.py
+./utils/visualizer.py
+./v10_MDPI_Sensors_Review.md
+./v9_MDPI_Sensors_Review.md
+./참고 문헌
+./참고 문헌/(우선 순위 높음, 검토 필요)D3QN-Based_Multi-Priority_Computation_Offloading_for_Time-Sensitive_and_Interference-Limited_Industrial_Wireless_Networks.pdf
+./참고 문헌/(필수 추가)eca76d32-df82-487c-a90c-ead7d0114de9.pdf
+./참고 문헌/(필수 추가)electronics-15-04083.pdf
+./참고 문헌/(필수 추가)sensors-26-04969-v2.pdf
+./참고 문헌/(필수 추가)symmetry-17-01700.pdf
+./참고 문헌/AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf
+./참고 문헌/A_Comprehensive_Survey_of_Wireless_Time-Sensitive_Networking_TSN_Architecture_Technologies_Applications_and_Open_Issues.pdf
+./참고 문헌/Distributed_Network_Slicing_for_Time-Sensitive_Edge_Learning_in_Edge_Computing-Supported_IoT_Networks.pdf
+./참고 문헌/Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+./참고 문헌/Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf

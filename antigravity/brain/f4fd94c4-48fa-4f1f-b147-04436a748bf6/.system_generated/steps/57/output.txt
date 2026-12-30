@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+Tbl  1: 10x 6 fonts=[6.5] | Literature Category / Study
+Tbl  2:  4x 9 fonts=[6.0, 6.5] | Traffic Class
+Tbl 12: 10x 3 fonts=[6.5] | Component / Modeling Aspect
+Tbl 19: 13x 4 fonts=[6.0, 6.5] | Feature / Decision Variable
+Tbl 22:  2x 1 fonts=[6.5, 8.0] | Algorithm 1. Hierarchical 5-Action 
+Tbl 23:  6x 6 fonts=[7.0] | Scenario
+Tbl 24:  8x 4 fonts=[7.0] | System / Physical Parameter
+Tbl 25: 10x10 fonts=[6.0] | Policy
+Tbl 26:  9x12 fonts=[6.5, 7.0] | Method
+Tbl 27: 25x13 fonts=[6.0, 6.5] | Scenario
+Tbl 28: 16x 8 fonts=[6.5] | Scenario
+Tbl 29: 22x10 fonts=[6.5] | Scenario
+Tbl 30:  8x 8 fonts=[6.5, 7.0] | Method
+Tbl 31: 10x 6 fonts=[7.0] | Deployment Condition / Perturbation
+Tbl 32:  9x 9 fonts=[6.0] | Scenario
+Tbl 33: 27x 7 fonts=[6.0] | Block A: Frame-Level Ethernet MTU +
+Tbl 34: 18x 7 fonts=[6.0] | Part A: Device-Queue Sensitivity — 
+Tbl 35: 20x 8 fonts=[6.0] | Part A: 2×2 Component Role-Separati
+Tbl 36: 22x 7 fonts=[6.0] | Ablation Comparison (Proposed vs.)
+Tbl 37: 10x 5 fonts=[6.0] | Verification Experiment (Table)
+Tbl 38: 36x 4 fonts=[7.0] | 3GPP

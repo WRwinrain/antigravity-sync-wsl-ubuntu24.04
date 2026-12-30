@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+EN pPr: <ns0:pPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:pStyle ns0:val="MDPI31text" /></ns0:pPr>
+EN text: Equation (5)'s right-hand expansion cancels um Wm, creating (i) a multi-node vision conges
+KR pPr: <ns0:pPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:spacing ns0:before="0" ns0:after="64" ns0:line="276" ns0:lineRule="auto" /></ns0:pPr>
+KR text: 식 (5)의 um Wm 소거는 비전 혼잡 외부효과와 Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τlo

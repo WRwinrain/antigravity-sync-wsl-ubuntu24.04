@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Keys: ['version', 'timestamp', 'encoder_mode', 'encoder_dim', 'num_ctrl_actions', 'deterministic_eee', 'coop_reward_alpha', 'seeds', 'num_seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'milp_optimality_gap', 'training_curves', 'p1_supplementary']
+seeds <class 'list'> 
+num_seeds <class 'int'> 
+num_eval_episodes_per_seed <class 'int'> 
+multi_seed_summary <class 'dict'> ['default', 'heavy_vision', 'strict_deadline', 'congested_edge', 'large_scale']
+statistical_tests <class 'dict'> ['default', 'heavy_vision', 'strict_deadline', 'congested_edge', 'large_scale']
+    "tsn_compliance_rate",
+]
+
+STAT_METRICS_SEED = [
+    "reward",
+    "miss_rate_type2",
+    "t2_mean_lat_ms",
+    "t2_p99_lat_ms",
+    "t2_ipdv_ms",
+    "mean_edge_queue_ms",
+    "total_energy_j",
+    "eee_power_saving_pct",
+]
+
+
+def set_global_seed(seed: int, num_threads: int = 2) -> None:

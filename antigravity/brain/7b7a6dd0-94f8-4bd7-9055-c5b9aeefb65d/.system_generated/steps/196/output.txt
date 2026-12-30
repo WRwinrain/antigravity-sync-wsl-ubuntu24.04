@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftoppm
+=== EN P98 ===
+We first stress-tested all ten seeds zero-shot under CRN streams across three deployment non-idealities (Table 13, Figure 7). Under ±20% i.i.d. uniform multiplicative payload noise applied per node per cycle strictly to T̂m (leaving scheduled am and regime flag bburst(t) unperturbed, i.e., evaluating payload-magnitude noise rather than burst-regime misclassification; nominal Eq. (6) DVFS), CNC-Only drops ΔR = -1.78 (-5.91 → -7.69), whereas GCL-D3QN drops ΔR = -0.96 (1.86× more robust); applying Proposition 1's analytical rule θctrl ≤ 1 − δmax at θctrl = 0.80 restores 0.00% observed T1M across 10/10 seeds (T2M 13.14%, Figure 7a ☆). In separate empirical clock-drift tests up to σsync = 100 μs 802.1AS jitter (outside Proposition 1's εsync = 0 formal proof), GCL-D3QN empirically maintains 0.00% observed T1M and outperforms ideal CNC-Only (-4.24 vs. -5.91, Figure 7b). Under semi-static GCL freezing, GCL-D3QN preserves the lowest T2M at every K (K = 100 ms: 31.95% vs. 34.78%); zero-shot reward is virtually tied at K = 50 ms (-15.064 vs. -15.060 for CNC-Only) and reverses at K = 100 ms (-16.16 vs. -15.80) because frozen slot vectors are absent from the policy input.
+=== EN P103 ===
+Figure 7. Ten-seed CRN zero-shot robustness (Mean ± Std): (a) payload noise ±0–20% (1.9× robustness, ☆ T1M = 0.00% via θctrl = 0.80); (b) IEEE 802.1AS drift 0–100 μs (beating ideal CNC-Only dotted reference); (c) semi-static GCL period 10–100 ms (lowest T2M throughout; reward virtually tied at K = 50 ms and reversed at K = 100 ms).
+=== EN Table 10 (T28) ===
+R 0: Scenario | Comparison | Rep Δ [95% CI] | Rep raw pt / pW | T2 Miss Δ (raw pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+R 1: default | vs. CNC-Only | +2.55 [+1.88,+3.22] | 1.2×10−5 / 0.0020 | -9.11 pp (1.8×10−7, 0.0020) | -0.80 (0.047) | -0.27 (<0.0001) | +0.0148 (<0.0001)
+R 2:  | vs. CNC-2Pass | +0.74 [+0.12,+1.36] | 0.0247 / 0.0840 | -4.19 pp (4.5×10−5, 0.0039) | -0.31 (0.376) | -0.10 (0.019) | +0.0134 (<0.0001)
+R 3:  | vs. GCL-PPO | +7.35 [+6.73,+7.97] | 6.9×10−10 / 0.0020 | -3.08 pp (0.0004, 0.0039) | -0.38 (0.255) | -0.10 (0.022) | +0.0227 (<0.0001)
+R 4: heavy_vision | vs. CNC-Only | +6.30 [+5.06,+7.54] | 1.1×10−6 / 0.0020 | -14.21 pp (2.5×10−7, 0.0020) | -1.19 (<0.0001) | -0.77 (<0.0001) | +0.0134 (<0.0001)
+R 5:  | vs. CNC-2Pass | +3.62 [+2.36,+4.88] | 0.0001 / 0.0039 | -8.89 pp (1.5×10−5, 0.0039) | -0.80 (<0.0001) | -0.47 (<0.0001) | +0.0110 (<0.0001)
+R 6:  | vs. GCL-PPO | +26.57 [+15.57,+37.57] | 0.0004 / 0.0020 | -30.39 pp (0.0001, 0.0020) | -7.76 (<0.001) | -3.12 (0.001) | +0.0413 (<0.0001)
+R 7: strict_deadline | vs. CNC-Only | +1.10 [+0.90,+1.31] | 6.0×10−7 / 0.0020 | -6.45 pp (4.0×10−9, 0.0020) | -0.25 (0.003) | 0.00 (0.061) | +0.0063 (<0.001)
+R 8:  | vs. CNC-2Pass | +0.04 [-0.18,+0.27] | 0.6714 / 0.6250 | -2.32 pp (6.2×10−5, 0.0020) | 0.00 (0.974) | 0.00 (0.368) | +0.0043 (0.003)
+R 9:  | vs. GCL-PPO | +6.03 [+3.50,+8.56] | 0.0004 / 0.0020 | -4.67 pp (0.2028, 0.0059) | -0.35 (0.397) | -0.03 (0.350) | +0.0090 (0.021)
+R10: congested_edge | vs. CNC-Only | +5.49 [+3.31,+7.66] | 0.0003 / 0.0020 | -15.11 pp (4.5×10−5, 0.0020) | -0.55 (0.137) | -1.33 (<0.0001) | +0.0021 (0.301)
+R11:  | vs. CNC-2Pass | +4.30 [+2.13,+6.47] | 0.0015 / 0.0039 | -11.95 pp (0.0003, 0.0020) | -0.60 (0.106) | -1.15 (<0.001) | +0.0017 (0.385)
+R12:  | vs. GCL-PPO | +47.86 [+29.27,+66.45] | 0.0003 / 0.0020 | -39.32 pp (0.0003, 0.0039) | -10.84 (<0.001) | -7.56 (<0.001) | +0.0333 (0.006)
+R13: large_scale | vs. CNC-Only | +2.73 [+1.49,+3.96] | 0.0008 / 0.0039 | -9.52 pp (2.6×10−5, 0.0039) | -0.65 (0.016) | -0.23 (0.003) | +0.0202 (<0.0001)
+R14:  | vs. CNC-2Pass | +1.22 [0.00,+2.43] | 0.0493 / 0.0840 | -5.44 pp (0.0011, 0.0039) | -0.30 (0.236) | -0.08 (0.198) | +0.0166 (<0.0001)
+R15:  | vs. GCL-PPO | +24.18 [+6.07,+42.30] | 0.0145 / 0.0020 | -23.53 pp (0.0329, 0.0039) | -5.16 (0.050) | -2.71 (0.111) | +0.0593 (<0.0001)

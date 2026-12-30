@@ -1,0 +1,22 @@
+The search for ""Abbreviations" "The following abbreviations are used in this manuscript" MDPI template optional" returned the following summary:
+In the official MDPI manuscript templates (both Word and LaTeX/Overleaf), the **Abbreviations** section is **optional**[1]. 
+
+* **When to include it:** It is typically used if your manuscript includes a large number of novel terms, complex acronyms[1], or if the paper is multidisciplinary and you expect the readership might be unfamiliar with many of the terms[1]. 
+* **When to omit it:** If you only use a few standard abbreviations (which you have already defined upon first use in the abstract and main text), you can safely delete or omit the entire section from the template.
+
+If you choose to include it, MDPI's standard format looks like this[2]:
+
+> **Abbreviations**
+> 
+> The following abbreviations are used in this manuscript:
+> 
+> | | |
+> | :--- | :--- |
+> | MDPI | Multidisciplinary Digital Publishing Institute |
+> | DOAJ | Directory of Open Access Journals |
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwpyaQw1BEsdcs6wucKxp6U4vQLLqZjb_VUridtauu-ms26G6d3lt-3dDR2tj3SS84GzObg0ulbf-ah0RcxoETMn8NnHRnBFi342tMoX2fXtIufTXUgfXQSA==)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIDhQ6cXClBv4qGHfzJhGQzeMsehk5crIR7jJBVbrFIes2NgiQqSv2nB1SkBRLXBTOB_cl9iNOkGVimKILkhlU0G286ykBPpasLlBMmz8HqAOqDeE0QF_6XnnVMpYXo-HQWMNnxEyQH84sK4uR5X2p3SWNDec3)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== EN P85 ===
+  'Vanilla D3QN -11.70' -> found=1 'Table 11 and Figure 5a–b present our complete 10-seed unconf'
+  'd = +4.14'          -> found=1 'Table 11 and Figure 5a–b present our complete 10-seed unconf'
+=== EN P106 ===
+  '−4.25 vs. −4.24'    -> found=1 ' = 5.0 ms, with total sensor energy E = 0.0901–0.0976 J on d'
+  '+1.53/+4.02 pp'     -> found=1 ' = 5.0 ms, with total sensor energy E = 0.0901–0.0976 J on d'
+  '+3.01/+3.16 R'      -> found=1 ' = 0.80) and beating Causal CNC-Only by +3.01/+3.16 R; and ('
+  '0.44–0.49%'         -> found=1 ' = 0.85 yields 0.44–0.49% T1M (max 2.119 ms vs. the Case-1 a'
+  '−20.90'             -> found=1 ' = 0.80 yields 0.00% observed T1M (max 1.994–1.995 ms); expl'
+  '33.37%'             -> found=1 ' = 0.0020–0.0039). Finally, Table 18 evaluates structural ro'
+=== KR P87 ===
+  'Vanilla D3QN -11.70' -> found=1 '표 11·그림 5(a)–(b)는 균일 10-시드(전 행 n = 10) 완전 Ablation과 4배 예산(1,'
+  'd = +4.14'          -> found=1 '표 11·그림 5(a)–(b)는 균일 10-시드(전 행 n = 10) 완전 Ablation과 4배 예산(1,'
+=== KR P108 ===
+  '-4.25 vs. -4.24'    -> found=1 ' = 5.0 ms 77.5%/76.2%(총 센서 에너지 E = 0.0901–0.0976 J / 0.1495–'
+  '+1.53/+4.02%p'      -> found=1 ' = 5.0 ms 77.5%/76.2%(총 센서 에너지 E = 0.0901–0.0976 J / 0.1495–'
+  '+3.01/+3.16 R'      -> found=1 ' = 0.80) 및 인과적 CNC-Only 대비 +3.01/+3.16 R을 유지한다; (B) 경험적 복합 안'
+  '0.44–0.49%'         -> found=1 ' = 0.85는 0.44–0.49% 미스(최대 2.119 ms vs. Case 1 해석 상한 2.125 ms'
+  '−20.90'             -> found=1 ' = 0.80은 전 구간 관측 T1M 0.00%(최대 1.994–1.995 ms)를 보였으며, congest'
+  '33.37%'             -> found=1 ' = 0.0020–0.0039). 마지막으로 표 18은 역할 분리와 Cross-M 전이를 평가한다: (Par'

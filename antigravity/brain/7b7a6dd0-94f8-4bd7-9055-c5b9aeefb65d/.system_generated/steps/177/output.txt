@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+================ EN ================
+  T22 (2x1): Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and D
+  T23 (6x6): Scenario
+  T26 (9x12): Method
+  T27 (25x13): Scenario
+  T28 (16x8): Scenario
+  T29 (22x10): Scenario
+  T30 (8x8): Method
+  T31 (10x6): Deployment Condition / Perturbation
+  T32 (9x9): Scenario
+  T37 (22x7): Ablation Comparison (Proposed vs.)
+================ KR ================
+  T21 (2x1): Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정론적 안전 조율 절차
+  T22 (6x6): 시나리오명
+  T25 (9x12): 기법
+  T26 (25x13): 시나리오
+  T27 (16x8): 시나리오
+  T28 (22x10): 시나리오
+  T29 (8x8): 기법
+  T31 (9x9): 시나리오
+  T36 (22x7): Ablation 비교 (제안 vs.)

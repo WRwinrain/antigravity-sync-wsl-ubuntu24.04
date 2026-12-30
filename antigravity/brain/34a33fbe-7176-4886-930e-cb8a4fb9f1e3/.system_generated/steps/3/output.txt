@@ -1,0 +1,17 @@
+The search for "site:mdpi.com/journal/sensors/instructions abbreviations" returned the following summary:
+According to the **MDPI *Sensors* Instructions for Authors** and layout style guidelines, the rules regarding abbreviations and acronyms are as follows:
+
+* **Definition/First Appearance:** Acronyms, abbreviations, and initialisms must be defined the first time they appear in each of the following **three independent sections**[1]:
+  1. The **Abstract**[1]
+  2. The **Main Text**[1]
+  3. The **First Figure or Table** (captions/content where they first appear)[1]
+* **Format:** When introduced for the first time in any of these sections, the written-out form should be followed by the acronym/abbreviation/initialism in parentheses[2]. 
+* **Journal Abbreviations in References:** For citing literature in the bibliography, journal titles must be abbreviated according to standard **ISO 4 rules** (such as those provided by the ISSN Center's List of Title Word Abbreviations or CASSI)[3]. (Note: *Sensors* uses a one-word title, so *Sensors* itself is not abbreviated)[4].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdq6v7fMC7Mqp5jW34J6hK-FTEYb-7rQkPv-J_4l21Lx23lKURiKBcIdSbqOLefj9bmRPGxzEgyiqO4-Rll8AaYYaQvadmGjtDT2nqoe6wW5m0Ttes9-iuXdIqtfDD2pGD8VlWBDtJ)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrv25t6T5AZ1DhKm-JcfkCqICkCPATgFN4LBWsNoqNXvdQMImX6qV6b4X17lFMBBtcDK4b1K23wcch99LLpR9R1A6jNKLRqiiiaNgid2r1XRlK_BZESOT_sKQ1fctDijTAk1PQMmkf2uY=)
+[3] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJnWqHT6ujDiVXB2VHhjs1xxdsN7aNAmjECejl8SqHEPUMEilGdM-4bRfqAJCXmlA5ufw-H5aQZ1rH2pZAaZjF-oHuHEKtqB4zXJKS9u4qW_HQzPaEwf0rY4XVbuE=)
+[4] [mdpi-res.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcfy04yfXpMUEACjSrDwe5ihvLGyZqdSmdIVe5A4zotktdpReUEg2sEkf0wcJkLyZNY5tt99Was3bflZbkjQLj4l7rGB8HIg5eJN9xFjon8_6T7-YVLLRoDHOAKNBttdBlKz2wRXw5fQ0Q_jk=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

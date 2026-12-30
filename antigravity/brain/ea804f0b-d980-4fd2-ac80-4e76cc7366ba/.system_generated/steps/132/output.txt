@@ -1,0 +1,57 @@
+Command exited with code 0.
+
+Command output:
+==========================================================================================
+FILE: EN (TSN_GCL_D3QN_Sensors_Draft_en_v10.docx)
+
+[EN body[45] p]
+  style=MDPI31text
+  At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in GHz = Mcycles/ms; delays in ms) with cycle update order: (i) observe Bedge(t) at cycle start, (ii) serve cycle-t offloads, and (iii) update Bedge(t + 1) via the Lindley recursion in Equation (3) (pipeline efficiency ηedge = 0.92, cap 1.5·Fedge·Tcycle). Priority weights ρm ∈ {48.0, 2.5, 1.0} (Types 1/2/3) approximate strict real-time vs. Linux CFS weighted priority ratios to keep Type 1 edge service well below 2.0 ms. In the primary model (Equations (4)–(5)), active offloads (um > 0) share Fedge in proportion to ωm = um Wm ρm, while Type 1 executes on preemptive threads with zero carry-over queue wait (𝕀(m ∉ ℳ1) = 0); Type 1's aggregate compute demand averages 0.5–1.5% (worst-case 3.17% in strict_deadline) and is absorbed into the 8% capacity margin (1 − ηedge) of Equation (3). We adopt Equations (4)–(5) as the primary analytical contention model to abstract weighted quota-capped virtualization shares and expose severe multi-node vision congestion externalities transparently—not as an exact hardware CPU scheduler implementation. Because Equation (5) is non-work-conserving across heterogeneous task sizes and cancels um Wm, Table 3 contrasts it explicitly against a work-conserving non-canceling MEC sharing sensitivity alternative (WC-MEC: Type 1 preemptively consumes WT1/Fedge first, releasing remaining capacity 1 − t1,pre/Tcycle via pure-ρm Generalized Processor Sharing [GPS] to active Type 2/3 nodes and explicitly subtracting WT1 from Equation (3)), which is retrained over all ten seeds on the two representative regimes (default and congested_edge; not all five presets) in Section 5.6 (Table 14):
+
+[EN body[57] tbl]
+  R0: ['Component / Modeling Aspect', 'Primary Model Specification', 'Scope / Alternative (WC-MEC) Specification']
+  R1: ['Part A: Energy Accounting Boundary & IEEE 802.3az 5GBASE-T Scope']
+  R2: ['Sensor SoC CPU & Stall (Elocal,m)', 'Included in Etot,m: κ feff,m³ τloc,eff,m + Plocal τstall,m', 'CMOS DVFS over [0.9, 2.0] GHz; sensor-side only']
+  R3: ['Sensor NIC Active TX (Etx,m)', 'Included in Etot,m: Ptx · τtx,m (1.5 W, access link)', 'Sensor-side 5GBASE-T TX only']
+  R4: ['Sensor NIC Idle / LPI (Ewait,m)', 'Included in Etot,m & EEE% denominator Ewait,m(0)', 'Sensor-side access-link PHY (5GBASE-T; verified w/ LPI transitions in Table 15B)']
+  R5: ['Switch PHY & MEC Server Energy', 'Excluded from Etot,m (MEC Eedge logged separately)', 'Shared switch–MEC egress port excluded from EEE sleep']
+  R6: ['Part B: Primary MEC Model vs. Work-Conserving Non-Canceling MEC (WC-MEC)']
+  R7: ['Type 1 CPU Capacity Accounting', 'Shares Fedge via ρ1 = 48.0 in Eq. (4); 0.5–3.17% load absorbed by 1−ηedge = 8% in Eq. (3)', 'Preemptively uses full Fedge for t1,pre = WT1/Fedge; WT1 explicitly subtracted in Eq. (3)']
+  R8: ['Type 2/3 Sharing & Work-Conservation', 'ωm = um Wm ρm (Eq. 4–5): non-work-conserving, cancels um Wm, creates strong externality', 'Pure-ρm GPS over active Type 2/3 using Frem = Fedge(1 − t1,pre/Tcycle): work-conserving, no cancellation']
+  R9: ['Real-World Scheduler Approximation', 'Weighted quota-capped virtualization / priority-scaled container shares', 'Preemptive RT thread + work-conserving weighted Linux CFS / GPS pool (10-seed verified, Table 14)']
+
+[EN body[78] p]
+  style=MDPI31text
+  The lower CNC layer traverses nodes in descending vm, ascending wm, and ascending am order (deterministic lexsort). (1) For Type 1 control sensors, the Safety Shield evaluates observable inputs (τ̂loc,full,m, wm, Qm) and assigns um* = 0.50, em* = 1 in Protected Window Slots 0–1 (arrival slot arr_slot = clip(⌊am/Tslot⌋, 0, 1) if current load < 0.75 Tslot, else least-loaded protected slot; contiguous gate closure tclose = 2.0 ms) whenever τ̂loc,full,m > θctrl·wm (default 0.85 → 1.70 ms) or Qm > 1.0 KB, and um* = 0.00, em* = 1 otherwise. Proposition 1 (complete Conditions (i)–(iv) and pure algebraic proof in Appendix A, strictly separated from empirical stress tests) establishes formal sufficient conditions for zero Type 1 misses under a bounded operating envelope that explicitly assumes zero clock drift (εsync = 0): (i) θctrl ≤ 1 − δmax and Qm(0) = 0; (ii) am ∈ [0, 1.0] ms with N1 τtx,1,max < 0.75 Tslot inside contiguous [0, 2.0] ms Protected Window; (iii) worst-case offloaded completion τoff,1,max = τnet,1,max + τedge,1,max ≤ w1 − Tw (1.231–1.570 ms < 1.98 ms across all five presets, 0.261–0.578 ms under WC-MEC); and (iv) either nominal δmax = 0, Type 1 local DVFS disabled (feff,m = flocal), or margin-capped slack ≤ (1 − δmax)(w1 − Tw). Proposition 1 provides a formal guarantee strictly within this bounded operating envelope (including εsync = 0); the clock-drift and noisy-observation experiments in Section 5.6 (Tables 13 and 15D) are separate empirical robustness evaluations and do not extend the formal proof to non-zero synchronization error. Outside this bounded envelope, zero misses are not formally guaranteed and the shield acts strictly as a best-effort fallback (u = 0.50, least-loaded protected slot) to reduce overshoot. (2) For Type 2/3 in pure-Q mode (λQ = 1.0), um* follows argmax Q[m, c], em* = 1, and when um* > 0, the slot mapper selects s ∈ {2, …, 8} minimizing Equation (17) (NumPy argmin earliest-slot tie-break), giving overall online complexity O(M log M + M(|Sshared| + dh2))—comprising priority sorting O(M log M), shared-slot cost evaluation over |Sshared| = 7 slots O(M|Sshared|), and one per-node MLP forward pass of hidden width dh = 256 O(M dh2) (Algorithm 1).
+
+[EN body[79] tbl]
+  R0: ['SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns', '(17)']
+
+[EN body[164] p]
+  style=MDPI31text
+  Proposition 1 (Sufficient Conditions for Bounded-Envelope Zero Type 1 Control Deadline Miss). Consider cycle t with N1 = |ℳ1| Type 1 control PLC gateways (Tm ∈ [16, 44] KB, Cm = 0.12 Mcycles/KB, W1,max = 5.28 Mcycles, flocal = 2.0 GHz, am ∈ [0, 1.0] ms, w1 = 2.0 ms) sharing contiguous Protected Window Slots 0–1 ([0, 2.0] ms, tclose = 2.0 ms) on a 5 Gbps egress link (Rlink = 625 KB/ms, Dprop = 0.05 ms) and MEC capacity Fedge (ρ1 = 48.0), under bounded payload observation noise |T̂m − Tm| ≤ δmax Tm (δmax ∈ [0, 1)) and zero clock drift (εsync = 0). Under the CNC Safety Shield—assigning um* = 0.50, em* = 1 in Protected Window Slots 0–1 (arr_slot = clip(⌊am/Tslot⌋, 0, 1) if load < 0.75 Tslot, else least-loaded) whenever τ̂loc,full,m > θctrl w1 or Qm > 1.0 KB, and um* = 0.00, em* = 1 otherwise—every Type 1 task satisfies τtot,m ≤ w1 = 2.0 ms (and Qm(t) = 0 inductively for all t ≥ 1) if all four conditions hold: (i) Threshold & Initial State: θctrl ≤ 1 − δmax and Qm(0) = 0; (ii) Protected Window Capacity: N1 τtx,1,max < 0.75 Tslot (where τtx,1,max = 0.5 T1,max / Rlink = 0.0352 ms); (iii) Worst-Case Offload Bound: τoff,1,max := N1 τtx,1,max + Dprop + τedge,1,max ≤ w1 − Tw = 1.98 ms, where τedge,1,max = (Σk ωk,max)/(Fedge ρ1) (Primary MEC Eq. (5)) or (N1·0.5 W1,max)/Fedge (WC-MEC), with Σk ωk,max = N1(0.5 W1,max ρ1) + N2(W2,max ρ2) + N3(W3,max ρ3) (W2,max = 108, W3,max = 10 Mcycles); and (iv) Type 1 DVFS Safety Margin: either (a) nominal δmax = 0 (Eq. (6) slack capped at 0.96 w1 = 1.92 ms), (b) Type 1 local DVFS disabled (feff,m = flocal = 2.0 GHz), or (c) margin-capped Type 1 slack ≤ (1 − δmax)(w1 − Tw).
+==========================================================================================
+FILE: KR (TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx)
+
+[KR body[44] p]
+  style=Normal
+  MEC 서버 변수는 물리 단위(Wm, Bedge: Mcycles; Fedge, fedge,m: GHz = Mcycles/ms; 지연: ms)와 갱신 순서((i) 사이클 초 Bedge(t) 관측 → (ii) 사이클 t 오프로딩 서비스 → (iii) 식 (3) Lindley 갱신, ηedge = 0.92, 상한 1.5·Fedge·Tcycle)를 따른다. 우선순위 가중치 ρm ∈ {48.0, 2.5, 1.0}(Type 1/2/3)은 Type 1 < 2.0 ms 분리를 위한 RT/CFS 가중 비율을 근사한다. 기본 모델(식 (4)–(5))에서는 활성 오프로딩 노드가 ωm = um Wm ρm 비례로 Fedge를 분할하고 Type 1은 선점 스레드로 이월 큐 대기 0(𝕀(m ∉ ℳ1) = 0)을 적용하며, Type 1의 평균 0.5–1.5%(최악 3.17%) 연산 점유는 식 (3)의 8% 여유(1 − ηedge)에 흡수된다. 식 (4)–(5)는 실제 하드웨어 CPU 스케줄러의 정밀 모사가 아니라 가중 쿼터 기반 가상화 공유를 추상화하고 다중 노드 비전 혼잡 외부효과를 투명하게 드러내기 위해 채택한 기본 해석 모델이다. 식 (5)는 비작업보존(non-work-conserving) 작업량 상쇄 모델이므로, 표 3(Part B)에서 작업보존형 비상쇄 민감도 대안 모델(WC-MEC: Type 1이 Fedge 전체를 선점해 t1,pre = WT1/Fedge를 먼저 소비하고 잔여 용량을 순수 ρm GPS로 활성 Type 2/3에 분배하며 식 (3)에서 WT1을 명시 차감)과 대조하고, 5.6절(표 14)에서 두 대표 레짐(default 및 congested_edge; 5종 전체가 아닌 핵심 2개 시나리오)에 대해 10-시드 재학습 검증을 수행한다.
+
+[KR body[56] tbl]
+  R0: ['항목 / 모델링 관점', '기본 모델 명세 (Primary)', '경계 / 대안 모델 명세 (WC-MEC)']
+  R1: ['Part A: 센서 노드 에너지 측정 경계 및 IEEE 802.3az 5GBASE-T EEE 적용 범위']
+  R2: ['센서 SoC 연산·지연 (Elocal,m)', 'Etot,m 포함: κ feff,m³ τloc,eff,m + Plocal τstall,m', 'CMOS DVFS [0.9, 2.0] GHz; 센서 단말 측 한정']
+  R3: ['센서 NIC 송신 (Etx,m)', 'Etot,m 포함: Ptx · τtx,m (1.5 W, 액세스 링크)', '센서 측 5GBASE-T NIC 송신 전력']
+  R4: ['센서 NIC 유휴/LPI (Ewait,m)', 'Etot,m 및 EEE% 분모 Ewait,m(0) 포함', '센서 측 액세스 링크 PHY(5GBASE-T; 정밀 LPI 표 15B 검증)']
+  R5: ['스위치 PHY 및 MEC 서버 전력', 'Etot,m 제외 (MEC Eedge는 별도 로깅)', '공유 스위치–MEC 송출 포트는 EEE 슬립 대상 제외']
+  R6: ['Part B: 기본 MEC 공유(식 3–5) vs. 작업보존형 비상쇄 MEC (WC-MEC)']
+  R7: ['Type 1 CPU 용량 회계', '식 (4) ρ1 = 48.0 공유; 0.5–3.17% 부하는 식 (3) 1−ηedge = 8% 흡수', 'Type 1이 Fedge 전체 선점(t1,pre = WT1/Fedge); 식 (3)에서 WT1 명시 차감']
+  R8: ['Type 2/3 분배·작업보존성', 'ωm = um Wm ρm: 비작업보존, um Wm 소거, 혼잡 외부효과 유발', '잔여 Frem = Fedge(1 − t1,pre/Tcycle)을 활성 Type 2/3에 순수 ρm GPS 분배 (작업보존형·비소거)']
+  R9: ['근사 대상 실제 MEC 스케줄러', '가중 쿼터 기반 가상화 / 우선순위 스케일링 컨테이너 공유', '선점형 RT 스레드 + 작업보존형 Linux CFS/GPS 풀 (표 14 10-시드 검증)']
+
+[KR body[78] tbl]
+  R0: ['SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns', '(17)']
+
+[KR body[166] p]
+  style=Normal
+  Proposition 1 (유계 운용 영역 내 Type 1 마감 미스 0% 충분조건). N1 = |ℳ1|대 Type 1 집계형 PLC 게이트웨이(Tm ∈ [16, 44] KB, Cm = 0.12 Mcycles/KB, W1,max = 5.28 Mcycles, flocal = 2.0 GHz, am ∈ [0, 1.0] ms, w1 = 2.0 ms)가 5 Gbps 송출 링크(Rlink = 625 KB/ms, Dprop = 0.05 ms)의 연속 Protected Window Slot 0–1([0, 2.0] ms, tclose = 2.0 ms)과 MEC Fedge(ρ1 = 48.0)를 공유하고 |T̂m − Tm| ≤ δmax Tm(δmax ∈ [0, 1)), εsync = 0이라 하자. CNC 안전 쉴드(τ̂loc,full,m > θctrl w1 또는 Qm > 1.0 KB 시 um* = 0.50, em* = 1을 arr_slot = clip(⌊am/Tslot⌋, 0, 1) [부하 < 0.75 Tslot 우선, 초과 시 최소 부하]에 배정; 그 외 um* = 0.00, em* = 1) 하에서 다음 4가지 조건이 모두 성립하면 모든 t ≥ 1에서 τtot,m ≤ w1 = 2.0 ms 및 Qm(t) = 0이 귀납적으로 보장된다: (i) θctrl ≤ 1 − δmax 및 Qm(0) = 0; (ii) N1 τtx,1,max < 0.75 Tslot (τtx,1,max = 0.5 T1,max/Rlink = 0.0352 ms); (iii) τoff,1,max := N1 τtx,1,max + Dprop + τedge,1,max ≤ w1 − Tw = 1.98 ms (기본 식 (5) τedge,1,max = (Σk ωk,max)/(Fedge ρ1), WC-MEC (N1·0.5 W1,max)/Fedge; Σk ωk,max = N1(0.5 W1,max ρ1) + N2(W2,max ρ2) + N3(W3,max ρ3), W2,max = 108, W3,max = 10 Mcycles); (iv) Type 1 DVFS 안전 마진: (a) 정상 δmax = 0(식 (6) 슬랙 상한 0.96 w1 = 1.92 ms), (b) Type 1 로컬 DVFS 비활성화(feff,m = flocal = 2.0 GHz), 또는 (c) (1 − δmax)(w1 − Tw) 슬랙 상한 적용.

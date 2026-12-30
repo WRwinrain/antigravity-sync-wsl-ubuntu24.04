@@ -1,0 +1,11 @@
+Duration: 11s
+Command exited with code 0.
+
+Command output:
+[Table A1 Vanilla D3QN] med=-11.66, dR=+8.35 [+6.92, +9.78], p_t=3.48e-07, p_W=0.0020, d=+4.16, wins=10/10, dT2M=-16.58 pp (p_t=3.12e-06)
+[v13] Saved merged report: /home/winrain/projects/mynetsim/result_scenarios/20261230_v13_rollover_reeval/v13_master_report.json
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[v13] Generated figure: /home/winrain/projects/mynetsim/paper_figures/out_v13/fig2_default_multimetric.png
+[v13] Generated figure: /home/winrain/projects/mynetsim/paper_figures/out_v13/fig3_cross_scenario_performance.png
+[v13] Generated figure: /home/winrain/projects/mynetsim/paper_figures/out_v13/fig6_s4_minlp_oracle.png
+[v13] Generated figure: /home/winrain/projects/mynetsim/paper_figures/out_v13/fig7_s6_robustness.png

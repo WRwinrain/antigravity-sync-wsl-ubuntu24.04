@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+================ EN v14 AUDIT ================
+  Changed paragraphs (10): [6, 12, 16, 39, 58, 106, 107, 117, 118, 120]
+  Table cell diffs: 0 (all v13 tables preserved verbatim)
+  Back Matter & References (P121..P197): 100% UNCHANGED
+  Ref [29] preserved intact: OK
+  settings.xml updateFields=true: OK
+  Old P0-1 self-contradictory phrasing removed: OK
+  [Abstract]: Abstract: Industrial Internet of Things (IIoT) networks concurrently carry hard real-time control, bursty vision, and monitoring traffic over shared deterministic links. This paper proposes GCL-D3QN, a hierarchical co-design framework for w...
+  [Conclusion]: uxiliary strict-gate cases (default and heavy_vision); validation with factory workload traces, multi-hop TSN testbeds, permutation-equivariant GNN transfer, and embedded RTOS hardware-in-the-loop WCET certification remains key future work.
+================ KR v14 AUDIT ================
+  Changed paragraphs (11): [5, 6, 11, 15, 39, 58, 108, 109, 119, 120, 122]
+  Table cell diffs: 0 (all v13 tables preserved verbatim)
+  Back Matter & References (P123..P199): 100% UNCHANGED
+  Ref [29] preserved intact: OK
+  settings.xml updateFields=true: OK
+  Old P0-1 self-contradictory phrasing removed: OK
+  [Abstract]: [국문 요약] 산업용 사물인터넷(IIoT) 네트워크는 공유 유선 결정론적 링크에서 경성 실시간 제어(Type 1), 버스트 비전(Type 2), 상태감시(Type 3) 트래픽을 동시에 수용해야 한다. 본 논문은 학습 기반 오프로딩과 결정론적 네트워크 제어를 분리한 유선 Time-Sensitive Networking(TSN)–모바일 엣지 컴퓨팅(MEC) 계층적 공동 설계 프레임워크 GCL-D3QN을 제안한다. 상위 Dueling...
+  [Conclusion]:  전체 센서 에너지는 CNC-Only 대비 +2.2–20.5% 증가한다(Local-Only 대비 −77.6%). 10-시드 다중 충실도·역할 분리·강건성 검증은 평가된 단일 홉 해석적 소프트 패킹 모델 및 보조 엄격 게이트 조건(default·heavy_vision) 범위 내 유효성을 뒷받침하며, 공장 실측 트레이스·다중 홉 TSN 테스트베드·순열 불변 GNN 전이·임베디드 RTOS HIL WCET 인증이 핵심 향후 과제이다.
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 20:16 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v14.docx
+-rw-rw-rw- 1 winrain winrain 4.3M 12월 30 20:16 /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v14.docx

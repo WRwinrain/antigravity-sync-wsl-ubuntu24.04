@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+=== paper_templates/sensors-template.docx ===
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+AttributeError: 'int' object has no attribute 'cm'

@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+==================== VERIFY EN ====================
+Changed paragraphs (5): [39, 40, 58, 118, 136]
+Changed table cells (1): [(12, 7, 1)]
+  P[39]: runs=141 | bolds=[] | n_sub=64 | n_sup=11 | sample_sups=['2', 'eff', 'eff', 'eff', 'eff', 'eff', '−4', 'eff']
+  P[40]: runs=89 | bolds=[] | n_sub=44 | n_sup=0 | sample_sups=[]
+  P[58]: runs=191 | bolds=[] | n_sub=85 | n_sup=13 | sample_sups=['−4', '*', '−4', '−4', '*', '*', '*', '*']
+  P[118]: runs=10 | bolds=['Limitations and future work:'] | n_sub=4 | n_sup=0 | sample_sups=[]
+  P[136]: runs=1 | bolds=[] | n_sub=0 | n_sup=0 | sample_sups=[]
+  T[12][R7,C1]: runs=7 | bolds=[] | n_sub=3 | n_sup=0 | sample_sups=[]
+  Cell OLD: Shares Fedge via ρ1 = 48.0 in Eq. (4); 0.5–3.17% load absorbed by 1−ηedge = 8% in Eq. (3)
+  Cell NEW: Shares Fedge via ρ1 = 48.0 in Eq. (4) (zero carry-over wait, positive service time in Eq. (5)); 0.5–3.17% load absorbed in assumed 1 − ηedge = 8% (Eq. (3))
+  DAS: Data Availability Statement: Derived data supporting the findings of this study are available from the corresponding author on request.
+  Table A2 footnote: *Common seed set across all suites: {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77}; per-seed CRN evaluation episode seeds = 10000 + 100i + ep (ep = 1..30).
+==================== VERIFY KR ====================
+Changed paragraphs (5): [39, 40, 58, 120, 139]
+Changed table cells (1): [(11, 7, 1)]
+  P[39]: runs=125 | bolds=[] | n_sub=57 | n_sup=9 | sample_sups=['eff', 'eff', 'eff', 'eff', '−4', 'eff', '*', '*']
+  P[40]: runs=83 | bolds=[] | n_sub=41 | n_sup=0 | sample_sups=[]
+  P[58]: runs=190 | bolds=[] | n_sub=85 | n_sup=12 | sample_sups=['−4', '−4', '−4', '*', '*', '*', '*', '*']
+  P[120]: runs=6 | bolds=['한계 및 향후 연구:'] | n_sub=2 | n_sup=0 | sample_sups=[]
+  P[139]: runs=1 | bolds=[] | n_sub=0 | n_sup=0 | sample_sups=[]
+  T[11][R7,C1]: runs=7 | bolds=[] | n_sub=3 | n_sup=0 | sample_sups=[]
+  Cell OLD: 식 (4) ρ1 = 48.0 공유; 0.5–3.17% 부하는 식 (3) 1−ηedge = 8% 흡수
+  Cell NEW: 식 (4)에서 ρ1 = 48.0으로 Fedge 공유(식 (5): 이월 대기 0, 양의 실행시간); 0.5–3.17% 부하는 가정 1 − ηedge = 8%에 흡수(식 (3))
+  DAS: Data Availability Statement: Derived data supporting the findings of this study are available from the corresponding author on request.
+  Table A2 footnote: *공통 시드 집합: {42, 100, 2024, 7, 123, 2025, 314, 999, 512, 77}; 시드별 CRN 평가 에피소드 시드 = 10000 + 100i + ep (ep = 1..30).
+
+ALL ASSERTIONS PASSED!

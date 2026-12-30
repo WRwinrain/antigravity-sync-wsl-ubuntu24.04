@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+65:def generate_fig2_default(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+395:def generate_fig3_cross_scenario(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+617:def generate_fig4_convergence(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+714:def generate_fig5_ablation_sensitivity(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+1079:def generate_fig6_minlp(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:
+1306:def generate_fig7_robustness(report: Dict[str, Any], out_dir: Path, dpi: int = 300) -> Path:

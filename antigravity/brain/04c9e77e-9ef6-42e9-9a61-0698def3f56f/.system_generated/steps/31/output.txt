@@ -1,0 +1,36 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_old:
+합계 40880
+drwxr-xr-x  2 winrain winrain    4096 12월 28 16:42 .
+drwxr-xr-x 19 winrain winrain    4096 12월 28 19:07 ..
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3892001 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw-  1 winrain winrain 4284951 12월 21 13:13 TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+-rw-rw-rw-  1 winrain winrain 4436164 12월 22 18:30 TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+-rw-rw-rw-  1 winrain winrain 4470993 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw-  1 winrain winrain 3873991 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw-  1 winrain winrain 4268025 12월 21 13:17 TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+-rw-rw-rw-  1 winrain winrain 4412222 12월 22 18:31 TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+-rw-rw-rw-  1 winrain winrain 4444215 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx
+
+/home/winrain/projects/mynetsim/paper_scripts:
+합계 976
+drwxr-xr-x  3 winrain winrain   4096 12월 21 19:27 .
+drwxr-xr-x 19 winrain winrain   4096 12월 28 19:07 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 22 18:30 __pycache__
+-rw-r--r--  1 winrain winrain 127424 12월 17 11:09 build_manuscript_docx.py
+-rw-r--r--  1 winrain winrain 114633 12월 17 11:09 build_manuscript_en_sensors.py
+-rw-r--r--  1 winrain winrain  96834 12월 21 11:22 build_manuscript_en_v3.py
+-rw-r--r--  1 winrain winrain 111074 12월 21 13:12 build_manuscript_en_v4.py
+-rw-r--r--  1 winrain winrain 120516 12월 22 18:27 build_manuscript_en_v5.py
+-rw-r--r--  1 winrain winrain  94305 12월 21 11:21 build_manuscript_kr_v3.py
+-rw-r--r--  1 winrain winrain 111070 12월 21 13:16 build_manuscript_kr_v4.py
+-rw-r--r--  1 winrain winrain 104787 12월 22 18:30 build_manuscript_kr_v5.py
+-rw-r--r--  1 winrain winrain  10942 12월 22 18:16 docx_math_fmt.py
+-rw-r--r--  1 winrain winrain  16358 12월 22 18:14 omml_eq.py
+-rw-r--r--  1 winrain winrain  24729 12월 22 18:14 references_registry.py
+-rw-r--r--  1 winrain winrain  10210 12월 21 13:07 v4_metrics_helper.py
+-rw-r--r--  1 winrain winrain  15898 12월 22 18:23 v5_metrics_helper.py

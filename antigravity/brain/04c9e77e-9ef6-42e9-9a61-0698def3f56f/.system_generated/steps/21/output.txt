@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+=== V6 KEYS === ['version', 'timestamp', 'seeds', 'num_seeds', 'frame_level_validation', 'eee_lpi_sensitivity', 'causal_dvfs_validation', 'nominal_max_t1_latency', 'compound_safety_stress', 'work_conserving_mec_10seed', 'ppo_extended_1000ep_10seed', 'v5_ablation_paired_stats']
+=== V7 KEYS === ['queue_fidelity_10seed', 'merge_overhead_10seed', 'role_separation_2x2_10seed', 'cross_m_zero_shot_10seed', 'prop1_analytical_table', 'prop1_t1_dvfs_off_check']
+
+--- V6 Block A (Frame MTU) ---
+frame_level_validation -> subkeys: ['default', 'heavy_vision']
+eee_lpi_sensitivity -> subkeys: ['default', 'heavy_vision']
+causal_dvfs_validation -> subkeys: ['ideal_0pct', 'noise_5pct', 'noise_10pct', 'noise_20pct_th85', 'noise_20pct_th80', 'drift_100us']
+compound_safety_stress -> subkeys: ['default_noise20_drift100_th85', 'default_noise20_drift100_th80', 'congested_noise20_drift100_th85', 'congested_noise20_drift100_th80', 'strict_noise20_drift100_th85', 'strict_noise20_drift100_th80']

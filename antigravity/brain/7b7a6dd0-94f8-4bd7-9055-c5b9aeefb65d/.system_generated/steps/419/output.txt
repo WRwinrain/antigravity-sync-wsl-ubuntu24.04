@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+20 {'mean': 88.635943, 'std': 0.234865}
+50 {'mean': 82.53821, 'std': 0.418902}
+100 {'mean': 80.590599, 'std': 0.705475}

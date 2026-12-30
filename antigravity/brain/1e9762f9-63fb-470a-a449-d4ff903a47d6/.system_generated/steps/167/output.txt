@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+[EN] Renumbered 36 table references (15C/15D/16/17 -> 16A/16B/17/18)
+[EN] Abstract verified: 200 words (<= 200)
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+[KR] Renumbered 36 table references (표 15C/15D/16/17 -> 표 16A/16B/17/18)
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+[TSN_GCL_D3QN_Sensors_Draft_en_v10.docx] Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang) and S.R.; software, S.K. (Seungwoo Kang); validation, S.K. (Seungwoo Kang), S.R. and I.S.; formal analysis, S.K. (Seungwoo Kang) and I.S.; investigation, S.K. (Seungwoo Kang) and S.R.; resources, S.K. (Seokhoon Kim); data curation, S.K. (Seungwoo Kang) and I.S.; writing—original draft preparation, S.K. (Seungwoo Kang); writing—review and editing, S.K. (Seungwoo Kang), S.R. and S.K. (Seokhoon Kim); visualization, S.K. (Seungwoo Kang); supervision, S.K. (Seokhoon Kim); project administration, S.K. (Seokhoon Kim); funding acquisition, S.K. (Seokhoon Kim). All authors have read and agreed to the published version of the manuscript.
+[TSN_GCL_D3QN_Sensors_Draft_en_v10.docx] Funding: 
+[TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx] Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang) and S.R.; software, S.K. (Seungwoo Kang); validation, S.K. (Seungwoo Kang), S.R. and I.S.; formal analysis, S.K. (Seungwoo Kang) and I.S.; investigation, S.K. (Seungwoo Kang) and S.R.; resources, S.K. (Seokhoon Kim); data curation, S.K. (Seungwoo Kang) and I.S.; writing—original draft preparation, S.K. (Seungwoo Kang); writing—review and editing, S.K. (Seungwoo Kang), S.R. and S.K. (Seokhoon Kim); visualization, S.K. (Seungwoo Kang); supervision, S.K. (Seokhoon Kim); project administration, S.K. (Seokhoon Kim); funding acquisition, S.K. (Seokhoon Kim). All authors have read and agreed to the published version of the manuscript.
+[TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx] Funding: 

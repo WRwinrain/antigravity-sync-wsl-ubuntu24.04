@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+=== EN Table 3 (T12) R7 ===
+  C1: Shares Fedge via ρ1 = 48.0 in Eq. (4) (zero carry-over wait, positive service time in Eq. (5)); 0.5–3.17% load absorbed in assumed 1 − ηedge = 8% (Eq. (3))
+  C2: Preemptively uses full Fedge for t1,pre = WT1/Fedge; Eq. (3) service uses max(0, ηedge Fedge Tcycle − WT1)
+=== KR Table 3 (T11) R7 ===
+  C1: 식 (4)에서 ρ1 = 48.0으로 Fedge 공유(식 (5): 이월 대기 0, 양의 실행시간); 0.5–3.17% 부하는 가정 1 − ηedge = 8%에 흡수(식 (3))
+  C2: Type 1이 Fedge 전체 선점(t1,pre = WT1/Fedge); 식 (3) 유효 서비스량 max(0, ηedge Fedge Tcycle − WT1)

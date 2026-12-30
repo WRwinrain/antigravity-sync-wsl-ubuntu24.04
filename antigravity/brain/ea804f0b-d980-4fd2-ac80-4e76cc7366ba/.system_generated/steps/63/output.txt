@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 31
+    print(f"  p[{i}] ind={ind.attrib} txt={\"\".join(p.itertext())[:60]!r}")
+                                            ^
+SyntaxError: unexpected character after line continuation character

@@ -1,0 +1,93 @@
+Command exited with code 0.
+
+Command output:
+=== Relevant styles in EN v10 ===
+  styleId='a' type='paragraph' name='Normal' ind=None
+  styleId='a1' type='table' name='Normal Table' ind=None
+  styleId='MDPI32textnoindent' type='paragraph' name='MDPI_3.2_text_no_indent' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}firstLine': '0'}
+  styleId='MDPI31text' type='paragraph' name='MDPI_3.1_text' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}firstLine': '425'}
+  styleId='MDPI33textspaceafter' type='paragraph' name='MDPI_3.3_text_space_after' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI35textbeforelist' type='paragraph' name='MDPI_3.5_text_before_list' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}firstLine': '425'}
+  styleId='MDPI36textafterlist' type='paragraph' name='MDPI_3.6_text_after_list' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI37itemize' type='paragraph' name='MDPI_3.7_itemize' ind=None
+  styleId='MDPI38bullet' type='paragraph' name='MDPI_3.8_bullet' ind=None
+  styleId='MDPI39equation' type='paragraph' name='MDPI_3.9_equation' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '709'}
+  styleId='MDPI3aequationnumber' type='paragraph' name='MDPI_3.a_equation_number' ind=None
+  styleId='MDPI41tablecaption' type='paragraph' name='MDPI_4.1_table_caption' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI42tablebody' type='paragraph' name='MDPI_4.2_table_body' ind=None
+  styleId='MDPI43tablefooter' type='paragraph' name='MDPI_4.3_table_footer' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI23heading3' type='paragraph' name='MDPI_2.3_heading3' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI21heading1' type='paragraph' name='MDPI_2.1_heading1' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI22heading2' type='paragraph' name='MDPI_2.2_heading2' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI41threelinetable' type='table' name='MDPI_4.1_three_line_table' ind=None
+  styleId='MDPI34textspacebefore' type='paragraph' name='MDPI_3.4_text_space_before' ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2608'}
+  styleId='MDPI411onetablecaption' type='paragraph' name='MDPI_4.1.1_one_table_caption' ind=None
+
+=== Paragraphs right before Algorithm 1 and Abbreviations in EN v10 ===
+Found table at body child[80]: 'Algorithm 1. Hierarchical 5-Action GCL-D'
+  prev[78]: style=MDPI31text, ind=None, text='The lower CNC layer traverses nodes in descending vm, ascending wm, an'
+  prev[79]: style=None, ind=None, text='SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + '
+Found table at body child[177]: '3GPP3rd Generation Partnership ProjectMD'
+  prev[175]: style=MDPI21heading1, ind=None, text='Abbreviations'
+  prev[176]: style=MDPI32textnoindent, ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '2606'}, text='The following abbreviations are used in this manuscript:'
+        p_img.paragraph_format.space_before = Pt(4.5)
+        p_img.paragraph_format.space_after = Pt(1.5)
+        p_img.paragraph_format.keep_with_next = True
+        p_img.paragraph_format.left_indent = Inches(0) if full_width else Inches(1.81)
+        p_img.add_run().add_picture(str(img_path), width=Inches(width_in))
+        cap_style = "MDPI_5.1.1_one_figure_caption" if full_width else "MDPI_5.1_figure_caption"
+        p_cap = _insert_p_before(doc, disclaimer_el, cap_style)
+        p_cap.paragraph_format.space_before = Pt(1.5)
+        p_cap.paragraph_format.space_after = Pt(4.5)
+        _append_rich(p_cap, cm.resolve(caption), bold_prefix=f"{fig_label} ")
+
+    def add_table(
+        tbl_label: str,
+        caption: str,
+        headers: Sequence[str],
+        rows: Sequence[Sequence[str]],
+        font_size: float = 7.4,
+        highlight_rows: Sequence[int] = (),
+        left_align_cols: Sequence[int] = (0,),
+        note: str = "",
+        full_width: bool = True,
+        pad_v: int = 16,
+    ):
+        cap_style = "MDPI_4.1.1_one_table_caption" if full_width else "MDPI_4.1_table_caption"
+        p_cap = _insert_p_before(doc, disclaimer_el, cap_style)
+        p_cap.paragraph_format.space_before = Pt(5.5)
+        p_cap.paragraph_format.space_after = Pt(2.2)
+        p_cap.paragraph_format.keep_with_next = True
+        _append_rich(p_cap, cm.resolve(caption), bold_prefix=f"{tbl_label} ")
+
+        tbl = _insert_tbl_before(doc, disclaimer_el, rows=1 + len(rows), cols=len(headers))
+        tbl.alignment = WD_TABLE_ALIGNMENT.CENTER if full_width else WD_TABLE_ALIGNMENT.LEFT
+        tbl.autofit = True
+        _set_table_width_dxa(tbl, 10465 if full_width else 7857, left_ind_dxa=None if full_width else 2608)
+        _set_mdpi_table_borders(tbl)
+
+        hdr = tbl.rows[0]
+        _set_row_cant_split(hdr, is_header=True)
+        for ci, h_txt in enumerate(headers):
+            cell = hdr.cells[ci]
+            cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+            _shade_cell(cell, "E5E7EB")
+            _set_cell_bottom_border(cell, sz="8", color="000000")
+            _set_cell_margins(cell, top=pad_v + 6, bottom=pad_v + 6, left=22, right=22)
+            p = cell.paragraphs[0]
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT if ci in left_align_cols else WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_before = Pt(0)
+            p.paragraph_format.space_after = Pt(0)
+            p.paragraph_format.line_spacing = 1.03
+            append_formatted_runs(p, h_txt, font_name="Palatino Linotype", size_pt=font_size, base_bold=True, color=PURE_BLACK)
+
+        for ri, row_vals in enumerate(rows):
+            row = tbl.rows[ri + 1]
+            _set_row_cant_split(row, is_header=False)
+            is_hl = ri in highlight_rows
+            for ci, val in enumerate(row_vals):
+                cell = row.cells[ci]
+                cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+                if is_hl:
+                    _shade_cell(cell, "EAEAEA")
+                    _set_cell_top_bottom_border(cell, sz="6", color="000000")

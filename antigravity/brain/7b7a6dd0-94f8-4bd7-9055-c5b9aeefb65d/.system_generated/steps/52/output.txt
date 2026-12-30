@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+P31: [38, 90]  in  ndustrial MEC server (Fedge ∈ [38, 90] GHz). To remove ambiguity reg
+T28 R7 C2: [+0.90,+1.31]  in  +1.10 [+0.90,+1.31]
+합계 70200
+drwxr-xr-x  2 winrain winrain    12288 12월 28 11:11 .
+drwxr-xr-x 19 winrain winrain     4096 12월 30 17:08 ..
+-rw-r--r--  1 winrain winrain  5529452 12월 28 11:04 [10] A survey on the computation offloading approaches in mobile edge computing.pdf
+-rw-r--r--  1 winrain winrain  5149277 12월 28 11:03 [11] A_Survey_of_Multi-Access_Edge_Computing_in_5G_and_Beyond_Fundamentals_Technology_Integration_and_State-of-the-Art.pdf
+-rw-r--r--  1 winrain winrain        0 12월 28 11:00 [12] IEEE Std 802.1Q-2022 (Bridges and Bridged Networks).txt
+-rw-r--r--  1 winrain winrain  2220869 12월 28 11:08 [13] Timely_Survey_of_Time-Sensitive_Networking_Past_and_Future_Directions.pdf
+-rw-r--r--  1 winrain winrain  2757311 12월 28 11:08 [14] Time-Sensitive Networking in automotive embedded systems.pdf
+-rw-r--r--  1 winrain winrain  3091702 12월 28 11:08 [15] Enhancing_Schedulability_and_Throughput_of_Time-Triggered_Traffic_in_IEEE_802.1Qbv_Time-Sensitive_Networks.pdf
+-rw-r--r--  1 winrain winrain  2653268 12월 28 11:08 [16] Optimization_of_Bandwidth_Utilization_and_Gate_Control_List_Configuration_in_802.1Qbv_Networks.pdf
+-rw-r--r--  1 winrain winrain  3493672 12월 28 11:09 [17] A_Survey_of_Scheduling_Algorithms_for_the_Time-Aware_Shaper_in_Time-Sensitive_Networking_TSN.pdf
+-rw-r--r--  1 winrain winrain  1567958 12월 28 11:09 [18] A_Genetic_Algorithm_based_Scheduling_Method_for_Automotive_Ethernet.pdf
+-rw-r--r--  1 winrain winrain  4324739 12월 28 11:09 [19] Deterministic_Scheduling_and_Network_Structure_Optimization_for_Time-Critical_Computing_Tasks_in_Industrial_IoT.pdf
+-rw-r--r--  1 winrain winrain  3354172 12월 28 10:57 [1] Convergence_of_Blockchain_and_Edge_Computing_for_Secure_and_Scalable_IIoT_Critical_Infrastructures_in_Industry_4.0.pdf
+-rw-r--r--  1 winrain winrain  3523572 12월 28 11:09 [20] Determinacy-Oriented_Task_Offloading_Scheduling_Against_DoS_Attack_for_TSN-Based_Edge_Computing_Architecture.pdf
+-rw-r--r--  1 winrain winrain  3399153 12월 28 11:09 [21] Time-Triggered_Task_Offloading_Scheduling_in_TSN-Based_Edge_Computing_Power_Networks.pdf
+-rw-r--r--  1 winrain winrain   984425 12월 28 10:57 [2] Challenges_and_Opportunities_in_Securing_the_Industrial_Internet_of_Things.pdf
+-rw-r--r--  1 winrain winrain  5613516 12월 28 10:57 [3] Convergence_of_Edge_Computing_and_Deep_Learning_A_Comprehensive_Survey.pdf
+-rw-r--r--  1 winrain winrain  1303240 12월 28 10:58 [4] Edge_Computing_for_Latency-Critical_Task_Offloading_in_Industry_5.0.pdf
+-rw-r--r--  1 winrain winrain  5637631 12월 28 10:58 [5] Edge-Cloud_Collaborative_Computing_on_Distributed_Intelligence_and_Model_Optimization_A_Survey.pdf
+-rw-r--r--  1 winrain winrain        0 12월 28 10:58 [6] IEEE Std 802.3-2022 (Standard for Ethernet).txt
+-rw-r--r--  1 winrain winrain  1802343 12월 28 11:01 [7] An_Energy_Efficient_Ethernet_Strategy_Based_on_Traffic_Prediction_and_Shaping.pdf
+-rw-r--r--  1 winrain winrain  1706288 12월 28 11:01 [8] Generalized_Predictive_Control_of_the_Time_Window_for_Energy_Efficient_Ethernet_With_Prediction.pdf
+-rw-r--r--  1 winrain winrain 13720072 12월 28 11:03 [9] AI-Empowered_Fog_Edge_Resource_Management_for_IoT_Applications_A_Comprehensive_Review_Research_Challenges_and_Future_Perspectives.pdf

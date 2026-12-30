@@ -1,0 +1,19 @@
+The search for ""10.1109/TII.2026.3654608" OR "Fairness-aware deterministic joint offloading and scheduling for industrial edge computing" Yao" returned the following summary:
+This refers to the research paper published in the *IEEE Transactions on Industrial Informatics*:
+
+* **Title:** Fairness-Aware Deterministic Joint Offloading and Scheduling for Industrial Edge Computing[1]
+* **Authors:** Yingfei Yao, Nan Zhou, Shunchun Yao, Xiaojun Liang, Wenfeng Deng, Chunhua Yang, and Weihua Gui[1]
+* **Journal:** *IEEE Transactions on Industrial Informatics*, vol. 22, no. 5, pp. 4032–4043, May 2026[1][2]
+* **DOI:** [10.1109/TII.2026.3654608](https://doi.org/10.1109/TII.2026.3654608)[1]
+
+### Abstract & Summary
+The paper addresses the challenge of providing deterministic, low-latency, and fair task offloading under mixed-criticality traffic in time-sensitive industrial edge computing environments[2]. Key elements of the proposed approach include:
+* **Architecture:** A task queue mapping mechanism integrating formal mixed-deterministic traffic modeling under Time-Sensitive Networking (TSN) for unified compute and network resource management[2].
+* **Problem Formulation:** Formulates the joint offloading and traffic scheduling problem as a two-stage Markov decision process (MDP) with embedded fairness constraints[2].
+* **Framework (FA-DORS):** Proposes a **F**airness-Aware **D**eterministic Offloading and **R**esource **S**cheduling framework driven by a hierarchical multiagent deep deterministic policy gradient (MADDPG) algorithm, augmented by a contribution-based local reward mechanism to guarantee adaptive resource allocation and multi-task fairness[2].
+
+Sources:
+[1] [openreview.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEesKKs78TvvmjgBZQCZUlTrGOxgtBRYsfi4dc0o26cqXcoaGZ0hrCygw2PfGCuNld3zj9K28zmIoTOa5-DmyN4Q6X0Byg2EKeyCdxpkAY1CWznj9iBl4-vE6EWiOj6cJMueUxo)
+[2] [scilit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2CxtAsNGCRiqctR6edmr3O2f3jmEW6lMkrIkblk-1X8v3yu7xb4JQVMzo3KaLuJbAyuvgfZYa8DY3nFY3qnRoUWaZ_h35TlB88d0RLli5wdPEgfHVGHxuVcS2xSXZOIf-6xLU2PDGh3Q0FUInC9C6OuH366Z4)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

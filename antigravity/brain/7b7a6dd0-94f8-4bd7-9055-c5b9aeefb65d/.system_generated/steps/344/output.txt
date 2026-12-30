@@ -1,0 +1,14 @@
+The search for ""CSB: A High-Performance Conflict-Sorted Backtracking Algorithm for TSN" "10.1109" OR "LCN67947" OR "11660780"" returned the following summary:
+It looks like you provided the title and identifiers/metadata keywords for a research paper:
+
+* **Title:** "CSB: A High-Performance Conflict-Sorted Backtracking Algorithm for TSN"[1]
+* **Authors (associated):** Hao Zhou, Ruya Gu, Duokun Xu, Shuyong Zhu, Yujun Zhang, et al.[1]
+
+This paper focuses on routing and scheduling optimizations for **TSN (Time-Sensitive Networking)**[1] using a high-performance conflict-sorted backtracking approach[1]. 
+
+How can I help you with this paper? For instance, do you need help understanding TSN scheduling concepts, conflict-based search/backtracking mechanics, or something else related to this work?
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuJJzLrdUeoexRNrl8yhBYbqhsEFwQh5cHjInM7gMtkp7j_4culEO0Ou2GgIriCz5X3GKqX4-rEVZXcJdEQWoSggXMPFYdcRYEcQW3dhee9pZFIhBR6er_eYb3qbpRPpcu1NJohcFw7DME7ms6tPyeZChIDB9cvKeYtCanOsjuPyAUy8-QP0megJjVxwwj0f09ZT9ycZJIulhI9o2azAQkVK1x1ydhYCfE5WCLdvm5jIAOD6o3G-S1WA-JzmD9)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

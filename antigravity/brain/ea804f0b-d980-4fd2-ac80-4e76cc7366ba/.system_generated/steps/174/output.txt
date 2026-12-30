@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+grep: paper_figures/out/fig1_system_architecture_gcl.png: 바이너리 파일 일치함
+paper_figures/generate_all_figures.py:2:CLI entrypoint to generate all MDPI Sensors manuscript figures (PNG 300 DPI + PDF vector, v4).
+grep: paper_figures/__pycache__/fig_results.cpython-312.pyc: 바이너리 파일 일치함
+grep: paper_figures/__pycache__/generate_all_figures.cpython-312.pyc: 바이너리 파일 일치함
+grep: paper_figures/__pycache__/fig_style.cpython-312.pyc: 바이너리 파일 일치함
+paper_figures/fig_results.py:7:  - Print Legibility: compact canvases sized for MDPI full-width 6.75 in (>= 6.2 pt print font)
+paper_figures/README.md:3:MDPI *Sensors* (`Sensor Networks`) 투고 논문용 **7종 출판 품질 그림(300 DPI PNG + Vector PDF)** 생성 코드 폴더입니다.
+paper_figures/README.md:7:- `fig_style.py`: 공통 MDPI 출판 스타일(`rcParams`), 색맹 안전 팔레트(`METHOD_COLORS`), 시나리오·기법 라벨 매핑
+paper_figures/fig_style.py:2:Shared MDPI Sensors publication style, luminance-tiered colorblind-safe + B&W-compatible palette,
+paper_figures/fig_style.py:9:    and print-legible effective font sizes (>= 6.2 pt at MDPI A4 width).
+paper_figures/fig_style.py:152:    """Apply crisp MDPI Sensors publication typography sized for >= 6.5 pt print legibility."""
+paper_figures/fig_style.py:188:    """Save both high-resolution PNG (for DOCX/review) and vector PDF (for LaTeX/MDPI)."""

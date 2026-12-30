@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+EN MDPI_4.1.1_one_table_caption: run sizes = {'inherit'}
+EN MDPI_4.3_table_footer: run sizes = {'inherit', 7.0}
+EN MDPI_5.1.1_one_figure_caption: run sizes = {'inherit'}
+
+--- EN Table 15 footnote (P#106) ---
+*All blocks reuse saved final-episode (ep = 250) checkpoints from Section 5.1 with zero retraining across 10 independent CRN seeds (30 episodes/seed; see Table A2). Block A: T1M = 0.00% holds for GCL-D3QN, CNC-2Pass, and CNC-Only on every row; pW vs. CNC-Only is 0.0020/0.0020 across all rows. Block B: NIC Idle Sav.% = (1 − Σm Ewait,m / Σm Ewait,m(0)) × 100% strictly against the no-EEE NIC idle denominator (5G Spec: Ts = 5.76 μs, Tw = 20 μs, 3.13% refresh, Tmin,LPI = 25.8 μs); Total Sensor E is per-cycle total sensor energy (J/cycle); ΔE vs. C1 reports GCL-D3QN relative total sensor energy change versus CNC-Only under the same LPI model; 10% refresh yields 79.9% (0.0954 J) on default and 74.3% (0.1559 J) on heavy_vision with invariant rank-1. Block D: Because σsync = 100 μs violates Proposition 1's εsync = 0 assumption, Block D tests empirical robustness rather than extending the formal proof; disabling Type 1 DVFS on congested_edge (Cond. iv-b) achieves zero reward cost (-20.90 vs. -20.90) with 0.00% observed T1M.
+
+--- KR P#50 ---
+각 센서의 9차원 노드별 시뮬레이터 상태 벡터 st,m = [Tm, Cm, wm, vm, Qm, τrem,m, τtot,m(t − 1), Dedge,q(t), bburst(t)](전체 결합 상태 St ∈ ℝM×9, 정규화 [800, 0.25, 100, 300, 1000, 10, 30, 10, 1]; 표 4 Part A)에 3차원 클래스 문맥과 1차원 정규화 위치 인덱스를 결합해 13차원 확장 정책 입력 xt,m을 구성한다(4.2절). 개별 노드의 9차원 로컬 벡터만으로는 타 노드의 동시 사이클 부하를 완전 관측할 수 없으므로, xt,m은 선별된 노드 간 부하 요약을 공유 정책에 노출하는 확장 입력이며 개별 로컬 관측의 완전 마르코프성을 주장하지 않는다. 제어 역할 분리(표 4 Part B): GCL-D3QN은 GCL 슬롯·DVFS·EEE를 DRL로 학습하지 않고, (1) 상위 D3QN은 노드별 5단계 오프로딩 비율 um만 학습(학습 행동 집합을 노드당 70→5로 14배 축소; DRL 탐색 대상 분해 학습 행동 공간 70M → 5M)하며, (2) 하위 결정론적 CNC가 Type 1 쉴드·송출 슬롯 매퍼 s*(um)·결정론적 EEE em* = 1·병렬 슬랙 DVFS feff,m을 수행한다. 문제 (P1)과 보상 변환(식 (14)–(15)): γ = 0.98 할인 비용 최소화 (P1)은 부호 반전·0.01 스케일 스텝 보상 rm(t) = −0.01·Jm(t) 최대화와 동치(클래스 상대 가중치 보존)이며, D3QN 학습은 협력 보상 rmcoop(t)(αcoop = 0.15)에 γ = 0.98을 적용하고 5절 평가는 전 기법 공정 대조용 비할인 40-사이클 평균 Rep = Σt=140 (1/M) Σm rm(t)를 보고한다.
+
+--- KR P#52 ---
+4.2. 13차원 클래스 인지 정책 입력 인코더 및 Shielded Double-Q 타깃
+
+--- KR P#53 ---
+9차원 노드별 상태 st,m의 Dedge,q(t)·bburst(t)는 직전 사이클 혼잡만 나타내므로, 3차원 클래스 문맥 cctx(t) = [meank∈ℳ₂(Tk/800), meank∈ℳ₂(wk/20), meank∈ℳ₁(18·Tk/800)]과 정규화 위치 m/(M − 1)(순열 비불변 표현; M별 독립 학습 및 표 17B cross-M Zero-Shot 평가 연계)을 결합한 13차원 정책 입력 xt,m ∈ ℝ13을 공유 인코더(13→256→256, 은닉층 폭 dh = 256, LN+ReLU, 136,966 파라미터)와 Dueling 헤드(256→128→1 또는 5)에 입력한다. 모든 DRL 비교군은 동일 13차원 인코더를 공유하며 5.4절에서 10차원·19차원을 대조하고, 5.6절에서 동결 슬롯 미관측에 따른 K ≥ 50 ms 마르코프 약화를 진단한다.
+
+--- KR P#55 ---
+On-Policy GCL-PPO 대비 Off-Policy Bellman 최적성은 50 에피소드 내 CNC-Only 돌파 효율과 식 (5) ICDV 국소 최적 면역을 제공한다: Type 3가 로컬(3.12 ms)을 탐색할 때 발생하는 1-스텝 ICDV 급등이 On-Policy Advantage를 음수로 붕괴시키나, 식 (16) max 연산자는 로컬 지속 실행 가치를 직접 부트스트랩한다.
+
+--- KR P#67 ---
+표 7. 전체 8종 온라인 비교 정책 및 소규모 제약 단일 사이클 MINLP Oracle의 정보·기능·복잡도 공정성 대조표
+
+--- KR P#93 ---
+소규모 토폴로지(M = 10, Fedge = 32.0 GHz)의 제약 단일 사이클 정확 분해 MINLP Oracle(Type 1은 쉴드 고정, Type 3는 u = 0, e = 1 고정 후 동일 식 (1)–(14) 하에서 Type 2 4⁵ = 1,024 조합 + 무충돌 Hungarian 매칭을 1-스텝 풀이; 전체 문제 (P1)의 전역 최적해가 아닌 제한된 단일 사이클 최적해) 대조(표 12, 그림 6)에서 GCL-D3QN은 1-스텝 +0.1384(제약 Oracle +0.1656 대비 ΔR = 0.0272)로 CNC-Only(+0.1348)·CNC-2Pass(+0.1370)를 상회하고, 40-스텝 폐루프에서 실시간 1위(-0.88, EdgeQ 0.10 ms < Oracle 0.14 ms; T2M CNC-Only 대비 −48.2%, CNC-2Pass 대비 −35.6%) 및 해당 M = 10 제약 MINLP 대비 240배 고속(1.50 vs. 359.0 ms)을 달성하였다.
+
+--- KR P#95 ---
+*제약 1-Step MINLP: Type 1(쉴드)·Type 3(로컬) 고정 후 Type 2 u ∈ {0.25..1.0}⁵ + Hungarian 매칭 (O(4^{N2}·N2³); 전체 (P1) 전역 최적해가 아닌 제한 문제; 1-스텝 353.8 ms vs. GCL-D3QN 1.61 ms).
+
+--- KR P#99 ---
+먼저 10개 시드 Zero-Shot CRN 검증(표 13, 그림 7)을 통해 세 가지 배포 비이상성을 평가하였다. ±20% i.i.d. 균일 승법 페이로드 오차를 노드·사이클별로 T̂m에만 적용(예정 am·버스트 플래그 bburst(t) 미교란; 식 (6) 기본 DVFS)한 결과, CNC-Only(ΔR = -1.78) 대비 GCL-D3QN(ΔR = -0.96)이 1.86배 강건하며, Proposition 1 조건 θctrl ≤ 1 − δmax(θctrl = 0.80)로 10/10 전 시드 관측 T1M 0.00%를 복원하였다(T2M 13.14%). Proposition 1의 εsync = 0 형식 증명과 분리된 별도 경험적 드리프트 평가(σsync = 100 μs 802.1AS 지터)에서도 관측 T1M 0.00%를 유지하며 이상적 CNC-Only를 상회하였다(-4.24 vs. -5.91). 준정적 GCL 동결에서 전 주기 최저 T2M(K = 100: 31.95% vs. 34.78%)을 지키며, 동결 슬롯 벡터가 정책 입력에 미포함된 탓에 Zero-Shot 보상은 K = 50 ms 동률, K = 100 ms에서 역전된다.
+
+--- KR P#107 ---
+셋째, 표 15–17은 5.1절에서 학습된 최종 에피소드(ep = 250) 체크포인트를 재학습 없이 평가한 10-시드 다중 검증 결과를 정리한다(각 실험의 체크포인트 출처·재학습 여부·변경 파라미터·CRN 시드 설정은 부록 B 표 A2 수록). 표 15는 물리 계층 충실도와 안전성을 네 블록으로 검증한다: (A) 프레임 MTU·가드밴드·게이트 폐쇄—세 정책 모두 전 행 T1M 0.00%를 유지하면서 CNC-2Pass 대비 우위가 확대되며(엄격 9 ms default +1.66/−5.38%p, heavy_vision +6.92/−11.24%p, pW = 0.0039/0.0020), 1,500 B UDP 분할 시 TSN 준수율 우위도 뚜렷하다(heavy_vision 74.3% vs. 66.8%/64.7%); (B) 정밀 5GBASE-T LPI—전환·리프레시(3.13–10%)·Tmin,LPI ≤ 5.0 ms 반영 시 no-EEE NIC 유휴 분모 기준 절감률은 5G 표준 85.8%/79.2%, Tmin = 5.0 ms 77.5%/76.2%(총 센서 에너지 E = 0.0901–0.0976 J / 0.1495–0.1535 J)로 소폭 변동하며 전 구간 1위를 유지한다; (C) 인과적 DVFS—δ = 0% 차이 0.000(완전 인과), 100 μs 드리프트 무영향(-4.25 vs. -4.24), ±10/20% 잡음 시 +1.53/+4.02%p T2M 비용이나 관측 T1M 0.00%(θctrl = 0.80) 및 인과적 CNC-Only 대비 +3.01/+3.16 R을 유지한다; (D) 경험적 복합 안전성 스트레스(±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS, 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별도)—Type 1 인과적 DVFS 활성 상태에서 θctrl = 0.85는 0.44–0.49% 미스(최대 2.119 ms vs. Case 1 해석 상한 2.125 ms), θctrl = 0.80은 전 구간 관측 T1M 0.00%(최대 1.994–1.995 ms)를 보였으며, congested_edge에서 조건 (iv-b)(Type 1 DVFS 비활성화)를 명시 적용해도 보상 무손실(R = −20.90), 관측 T1M 0.00%, maxT1 = 1.9946 ms를 유지한다. 표 16은 큐 및 병합 오버헤드 민감도를 분리 제시한다: (Part A) 가상 백로그 식 (2)를 마감 창 서비스 근사 Lindley형 도착–서비스 민감도 모델 Sm(t) = (wm/τtot,m)Tm으로 대체해도 default는 사실상 불변(-3.37/11.62% vs. -3.36/11.58%, T1M 0.00%)이며, Qm(0) ∈ {100, 300} KB 및 고지속 계수에서도 양 프리셋 1위가 유지된다(병목 congested_edge의 무재학습 Lindley형 근사에서는 T2M −6.92%p [51.85% vs. 58.77%] 우위를 지키면서도 u = 0 로컬 노드의 비감쇠 큐 누적으로 Zero-Shot 보상 −23.12 vs. −22.36 소폭 하락); (Part B) 식 (7)의 Type 2 부분 오프로딩(0 < um < 1) ROI 병합 오버헤드 τmerge ∈ {0.5, 1.0, 1.5} ms 세 수준 모두에서 GCL-D3QN은 CNC-2Pass 대비 우위를 확대한다(default 9–10/10 승, heavy_vision 전 수준 10/10 전승, pW = 0.0020–0.0039). 마지막으로 표 17은 역할 분리와 Cross-M 전이를 평가한다: (Part A) 동일 10-시드 CRN 스트림에서 2×2 네 조합을 모두 대조한 결과, CNC 소프트 패킹을 라운드로빈으로 대체하면 TSN 준수율이 ~15%p 하락하고 default T2M이 11.58% → 33.37%로 악화되며, 학습형 D3QN을 CNC-Only로 대체하면 T2M이 20.69%로 약 2배 악화되어(전 쌍체 pW = 0.0020, 10/10 승) 상위 학습형 오프로더와 하위 결정론적 CNC 소프트 패킹이 상호보완적 기여를 제공함을 보인다; (Part B) default(M = 15) 가중치의 Cross-M Zero-Shot 전이는 전 구간 관측 T1M 0.00%를 지키며, 트래픽 클래스 비율이 고정된 M = 30(large_scale)에서는 CNC-Only를 유의하게 상회하는 제한적 규모 전이(−8.13/19.85%, P99 18.76 ms, TSN 88.9%, vs. CNC-Only pW = 0.0039; 네이티브 M = 30 −7.68/18.65% 대비 pW = 0.0195/0.0059)를 보이나, 클래스 비율이 급변한 M = 20(heavy_vision)에서는 네이티브 대비 유의 저하(−21.34/33.77%, P99 23.40 ms vs. −15.31/24.55%, pW = 0.0039; CNC-Only 보상 −21.61과 동률 pW = 0.8457)를 보여 임의 이종 비율 일반화가 아닌 고정 비율 하 제한적 규모 전이임을 실증한다.
+
+--- KR P#108 ---
+표 15. 10-시드 물리 계층 충실도(프레임 MTU·가드밴드 및 정밀 5GBASE-T LPI), 배포 가능 인과적 DVFS 및 복합 안전성 스트레스 검증 (5.1절 최종 에피소드 ep = 250 체크포인트 무재학습 평가, n = 10 CRN 시드)
+
+--- KR P#109 ---
+*전 블록은 5.1절에서 학습된 최종 에피소드(ep = 250) 체크포인트를 재학습 없이 10개 독립 CRN 시드(시드당 30 에피소드; 표 A2 참조)로 평가하였다. Block A: 전 행에서 GCL-D3QN·CNC-2Pass·CNC-Only 모두 T1M = 0.00%이며, vs. CNC-Only pW는 전 행 0.0020/0.0020이다. Block B: NIC절감% = (1 − Σm Ewait,m / Σm Ewait,m(0)) × 100%로 no-EEE NIC 유휴 분모 기준이며(5G 표준: Ts = 5.76 μs, Tw = 20 μs, 리프레시 3.13%, Tmin,LPI = 25.8 μs), E (J)는 사이클당 총 센서 에너지(J/cycle), ΔE (vs. C1)는 동일 LPI 설정의 CNC-Only 대비 GCL-D3QN 총 센서 에너지 상대 변화율이다(10% 리프레시 시 default 79.9%·0.0954 J, heavy_vision 74.3%·0.1559 J, 1위 불변). Block D: σsync = 100 μs는 Proposition 1의 εsync = 0 전제를 벗어나므로 형식 증명 확장이 아닌 경험적 강건성 평가이며, congested_edge에서 조건 (iv-b)(Type 1 DVFS 비활성화) 적용 시 보상 손실 없이(-20.90 vs. -20.90) 관측 T1M = 0.00%를 유지한다.
+
+--- KR P#117 ---
+한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 하드웨어 실측 PHY 트레이스·하드웨어 FIFO 단말 큐 검증·스위치/MEC 에너지 목적함수 통합·802.1Qbu 프레임 선점 미포함, (iii) 공장 패킷 캡처가 아닌 대표 가정 워크로드(표 2), (iv) M별 독립 학습(표 17B에서 고정 클래스 비율 M = 15 → 30은 제한적 규모 전이를 보이나, 비율이 급변한 M = 20 heavy_vision에서는 CNC-Only 보상 수준으로 저하) 및 K = 100 ms 동결 GCL 보상 역전, (v) 가정이 상이한 외부 TSN-MEC DRL 대신 동일 환경 10-시드 CleanRL GCL-PPO·CNC-2Pass·제약 MINLP 대조, (vi) Proposition 1 유계 영역 외 비영 시각 드리프트(εsync > 0)·링크 단절·과도 잡음 미보장. 향후 OMNeT++/INET/NeSTiNg 다중 홉 802.1Qbu 검증[28,29], 순열 불변 GNN, 동결 슬롯 조건화, 센서+스위치+MEC 통합 에너지 최적화 및 C++/ONNX RTOS HIL WCET 인증을 추진한다.

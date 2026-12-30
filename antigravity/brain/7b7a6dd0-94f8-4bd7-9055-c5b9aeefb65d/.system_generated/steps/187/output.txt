@@ -1,0 +1,101 @@
+Command exited with code 0.
+
+Command output:
+================ EN TARGET PARAGRAPHS ================
+  P11: Existing single-layer, offline, or myopic schemes are not designed to balance all of these coupled constraints simultaneously within a 10 ms control loop. In our evaluated environment, local-only execution on 2.0 GHz sensor SoCs incurs 99.8% vision misses (35.
+  P53: While Dedge,q(t) and bburst(t) inside the 9-D per-node state st,m expose prior-cycle macro congestion, they omit same-cycle concurrent Type 2 burst load before dispatch; conversely, naively appending a 9-D cross-node mean (19-D) injects four constant/duplicate
+  P58: For each candidate shared slot s ∈ {2, …, 8}, the CNC evaluates Equation (17) sequentially using the pre-cycle observable payload estimate T̂m (projected serialization τ̂tx,m = (um T̂m + 0.10 Qm)/Rlink, in ms) and the running slot states (slot_cursor[s], ns) i
+  P65: We evaluate eight online policies plus a restricted single-cycle MINLP oracle (Section 5.5); Table 7 summarizes the exact information access, active control layers, action space, and online complexity of every baseline to ensure transparent fairness auditing: 
+  P68: Table 8 and Figure 2 report 10-seed results on default (M = 15, 50 GHz). GCL-D3QN achieves 0.00% observed Type 1 control deadline misses (T1M) (global max observed Type 1 latency 1.6999 ms < 2.0 ms across 12,000 cycles, matching Proposition 1; during training,
+  P70: *T1M%/T2M%: Type 1/2 deadline miss rates (%); T2Lat/T2P99/ICDV/EdgeQ: Type 2 mean, pooled P99, inter-cycle delay variation, and MEC queue wait (ms); E: sensor-node energy/cycle (J); EEE%: modeled sensor-NIC idle-energy saving; TSN%: GCL compliance. Type 3 late
+  P85: Table 11 and Figure 5a–b present our complete 10-seed unconfounded ablation on default and congested_edge alongside a uniform 10-seed 4×-budget (1,000-episode) CleanRL-tuned GCL-PPO baseline (complete 10-seed medians, 95% CIs, Cohen's d, and exact pW appear in
+  P98: We first stress-tested all ten seeds zero-shot under CRN streams across three deployment non-idealities (Table 13, Figure 7). Under ±20% i.i.d. uniform multiplicative payload noise applied per node per cycle strictly to T̂m (leaving scheduled am and regime fla
+  P103: Figure 7. Ten-seed CRN zero-shot robustness (Mean ± Std): (a) payload noise ±0–20% (1.9× robustness, ☆ T1M = 0.00% via θctrl = 0.80); (b) IEEE 802.1AS drift 0–100 μs (beating ideal CNC-Only dotted reference); (c) semi-static GCL period 10–100 ms (lowest T2M th
+  P118: Limitations and future work: All findings are bounded to our single-hop analytical simulation scope: (i) single-hop star topology rather than multi-hop bridged TSN paths; (ii) analytical network/energy/queue models with an uncalibrated assumed MEC pipeline eff
+================ EN ALGORITHM 1 & TABLES ================
+  [Alg1 T22]
+Input:	Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctrl = 0.85, λQ = 1.0
+Output:	Joint actions At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²)), 1.62–2.24 ms]
+	1:	Build class-aware 13-dim inputs Xt = [St, cctx(t), m/(M−1)]  (Sec. 4.2)
+	2:	if λQ > 0 then compute Q ∈ RM×5 via one CPU-mirror D3QN(θ) forward pass  (skipped if λQ = 0)
+	3:	order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  slot_cursor ← slot_open;  ns ← 0
+	4:	for each sensor node m in order do
+	5:	if m ∈ Type 1 (Control Sensor) then   // Type 1 Safety Shield (Prop. 1 Bounded Envelope)
+	6:	um* ← 0.50 if (τ̂loc,full,m > θctrl·wm or Qm > 1.0 KB) else 0.00;  em* ← 1
+	7:	sm* ← Protected Window {0, 1} (arrival slot if load < 75%, else min-load) if um* > 0 else ∅
+	8:	else   // Type 2 (Vision) or Type 3 (Monitoring)
+	9:	if λQ = 1.0 then cm* ← argmaxc ∈ {0..4} Q[m, c]   // Pure learned Q (skips 1-step physics)
+	10:	elif λQ = 0.0 then cm* ← argmaxc rmyopic[m, c]   // Sequential myopic CNC-Only (No RL)
+	11:	else cm* ← argmaxc [(1 − λQ)·z(rmyopic[m, c]) + λQ·z(Q[m, c])]   // Pareto blend
+	12:	um* ← 0.25·cm*;  em* ← 1   // Deterministic IEEE 802.3az EEE
+	13:	if um* > 0 then sm* ← argmins ∈ {2..8} SlotCost(s; slot_cursor, ns)   // Eq. (17) soft-packing
+	14:	slot_cursor[sm*] ← eff_start + τ̂tx,m;  n[sm*] += 1
+	15:	else sm* ← ∅   // Local-only + EEE LPI sleep
+	16:	end for
+	17:	return At  (Deploy GCL table sm* to TSN switch and (um*, em*, feff,m) to iEDs)
+  [Rob T31] (10x6)
+    R0: Deployment Condition / Perturbation | GCL-D3QN (Rep / T2M%) | CNC-Only (Rep / T2M%) | GCL-PPO (Rep / T2M%) | GCL T1M% | GCL TSN%
+    R1: Ideal Baseline (δ=0%, σsync=0 μs, K=10 ms) | -3.36 / 11.58% | -5.91 / 20.69% | -10.71 / 14.65% | 0.00% | 98.7%
+    R2: Payload Prediction Noise (±10%) | -3.71 / 11.89% | -6.68 / 22.12% | -11.10 / 14.82% | 0.00% | 97.8%
+    R3: Payload Prediction Noise (±20%, θctrl=0.85) | -4.32 / 12.53% | -7.69 / 23.46% | -11.42 / 14.79% | 0.48% | 97.1%
+    R4: ↳ Analytical Margin θctrl=0.80 (±20% Noise) | -4.43 / 13.14% | -7.84 / 24.24% | -11.56 / 15.57% | 0.00% | 97.1%
+    R5: IEEE 802.1AS Clock Drift (σsync=50 μs) | -3.77 / 12.04% | -6.43 / 21.26% | -11.33 / 15.18% | 0.00% | 98.1%
+    R6: IEEE 802.1AS Clock Drift (σsync=100 μs) | -4.24 / 12.60% | -6.95 / 21.82% | -11.94 / 15.72% | 0.00% | 97.5%
+    R7: Semi-Static GCL Reconfig Period (K=20 ms) | -11.66 / 23.10% | -12.27 / 28.89% | -21.67 / 26.94% | 0.00% | 87.5%
+    R8: Semi-Static GCL Reconfig Period (K=50 ms) | -15.06 / 29.94% | -15.06 / 33.64% | -25.84 / 34.61% | 0.00% | 80.9%
+    R9: Semi-Static GCL Reconfig Period (K=100 ms) | -16.16 / 31.95% | -15.80 / 34.78% | -27.21 / 36.82% | 0.00% | 78.5%
+================ KR TARGET PARAGRAPHS ================
+  P10: 기존 단일 계층·오프라인·근시안적 기법은 10 ms 제어 루프 안에서 이러한 결합 제약을 동시에 균형화하도록 설계되지 않았다. 평가 환경에서 2.0 GHz 로컬 단독 실행은 비전 99.8% 미스(35.0 ms)와 0.389 J/cycle 소모를 유발하고, Best-Effort MEC(Decoupled)[10,11]는 FIFO 경합으로 Type 1 위반율 100%를 초래한다. 오프라인 TSN/TSN-MEC 최적화기[12–22]는 모델링된 10 ms 하이퍼사이클 내
+  P31: Type 1의 2.0 ms 경성 마감과 인과성을 유지하기 위해 CNC는 등시 시간 트리거 센싱 스케줄을 활용해 사이클 t − 1 말미에 차기 사이클 t 예약 메타데이터(추정 페이로드 T̂m, 예정 도착 오프셋 am, 잔류 백로그, 현재 Bedge(t) 및 사이클 수준 버스트 플래그 bburst(t); <64 B/노드, 5 Gbps의 <0.01%)로 스위치 송출 GCL과 단말 제어 명령(um*, em*, feff,m)을 선행 합성하고 t = 0 이전에 배포한다(그
+  P53: 9차원 노드별 상태 st,m의 Dedge,q(t)·bburst(t)는 직전 사이클 혼잡만 나타내므로, 3차원 클래스 문맥 cctx(t) = [meank∈ℳ₂(T̂k/800), meank∈ℳ₂(wk/20), meank∈ℳ₁(18·T̂k/800)]과 정규화 위치 m/(M − 1)(순열 비불변 표현; M별 독립 학습 및 표 18B cross-M Zero-Shot 평가 연계)을 결합한 13차원 정책 입력 xt,m ∈ ℝ13을 공유 인코더(13→256→256, 은닉층 폭
+  P58: 각 후보 공유 슬롯 s ∈ {2, …, 8}에 대해 CNC는 사이클 전 추정 페이로드 T̂m(예상 전송 시간 τ̂tx,m = (um T̂m + 0.10 Qm)/Rlink, 단위 ms)과 노드 m 배정 직전의 현재 상태(slot_cursor[s], ns)를 이용해 식 (17)을 순차 평가한다: (a) 무차원 게이트 미스 지시자 𝕀miss,gate,s = 𝕀(am > topen,s ∧ am + τ̂tx,m > tclose,s + 10−4)는 태스크 마감 wm이 아니
+  P67: 8종 온라인 정책과 소규모 제약 단일 사이클 MINLP Oracle(5.5절)을 비교하며, 공정성 투명성을 위해 표 7에 전 비교군의 정보 접근성·제어 계층·행동 공간·복잡도를 대조하였다: (1) Local-Only, (2) Decoupled (BE)(비격리 FIFO, u = 0.50/1.00/0.00, 무가중 MEC, DVFS/EEE 끔), (3) Greedy-Slot, (4) Vanilla D3QN(평면 70-행동 13-dim), (5) GCL-PPO(PPO
+  P70: 표 8·그림 2에서 GCL-D3QN은 Type 1 제어 마감 미스 0.00%(12,000 사이클 실측 최대 Type 1 지연 1.6999 ms < 2.0 ms, Proposition 1 일치; 학습 중 탐색 위반도 0.00% vs. Vanilla D3QN 1.54–1.56%), Type 3 지연 3.12 ms, Rep = -3.36±0.92, T2M = 11.58±2.05%, 모델링된 센서 NIC 유휴 에너지 절감률 89.0%를 달성하였다. CNC-Only 대비
+  P72: *T1M%/T2M%: Type 1/2 마감 미스율(%); T2Lat/T2P99/ICDV/EdgeQ: Type 2 평균, 풀링 P99, 사이클 간 지연 변동, MEC 이월 큐 대기(ms); E: 센서 단말 에너지/사이클(J); EEE%: 모델링된 센서 NIC 유휴 에너지 절감률; TSN%: GCL 준수율. Type 3 지연: GCL-PPO(25.07 ms) 제외 전원 3.12 ms; Type 2 PDV(P99−P50, 시드당 1,200 사이클 풀링): GCL-D3
+  P87: 표 11·그림 5(a)–(b)는 균일 10-시드(전 행 n = 10) 완전 Ablation과 4배 예산(1,000 ep) 튜닝 GCL-PPO 비교군 결과를 제시한다(중앙값·95% CI·Cohen's d·정확한 pW 전체는 부록 B 표 A1). 네 가지 핵심 결론이 도출된다: (1) 계층적 5-행동 분해+CNC 매핑이 지배적인 통계적 주동력이다(Vanilla D3QN -11.70 → 제안 -3.36, pW = 0.0020, d = +4.14, 10/10 승); (
+  P100: 먼저 10개 시드 Zero-Shot CRN 검증(표 13, 그림 7)을 통해 세 가지 배포 비이상성을 평가하였다. ±20% i.i.d. 균일 승법 페이로드 오차를 노드·사이클별로 T̂m에만 적용(예정 am·버스트 플래그 bburst(t) 미교란; 식 (6) 기본 DVFS)한 결과, CNC-Only(ΔR = -1.78) 대비 GCL-D3QN(ΔR = -0.96)이 1.86배 강건하며, Proposition 1 조건 θctrl ≤ 1 − δmax(θctrl = 0.
+  P105: 그림 7. 10-시드 CRN Zero-Shot 강건성(Mean ± Std): (a) 페이로드 오차 ±0–20%(1.9배 강건, ☆ θctrl = 0.80 T1M = 0.00%), (b) IEEE 802.1AS 드리프트 0–100 μs, (c) 준정적 GCL 주기 10–100 ms(전 주기 최저 T2M; K = 50 ms 사실상 동률, K = 100 ms 역전).
+  P120: 한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 비보정 가정 MEC 파이프라인 효율(ηedge = 0.92) 및 하드웨어 실측 PHY 트레이스·하드웨어 FIFO 단말 큐 검증·스위치/MEC 에너지 목적함수 통합·802.1Qbu 프레임 선점 미포함, (iii) 공장 패킷 캡처가 아닌 대표 가정 워크로드(표 2), (iv) M별 독립 학습(표 18B에서 고정 클래스 비율 M = 15 
+================ KR ALGORITHM 1 & TABLES ================
+  [Alg1 T21]
+Input:	차기 사이클 상태 St ∈ RM×9, CPU 미러 13-dim D3QN(θ), θctrl = 0.85, λQ = 1.0
+Output:	공동 행동 At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²)), 1.62–2.24 ms]
+	1:	클래스 인지 13-dim 입력 Xt = [St, cctx(t), m/(M−1)] 구성  (4.2절)
+	2:	if λQ > 0 then CPU 미러 D3QN(θ) 단일 순전파로 Q ∈ RM×5 산출  (λQ = 0 시 생략)
+	3:	order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  slot_cursor ← slot_open;  ns ← 0
+	4:	for each sensor node m in order do
+	5:	if m ∈ Type 1 (Control Sensor) then   // Type 1 안전 쉴드 (Prop. 1 유계 운용 영역)
+	6:	um* ← 0.50 if (τ̂loc,full,m > θctrl·wm or Qm > 1.0 KB) else 0.00;  em* ← 1
+	7:	sm* ← Protected Window {0, 1} (도착 슬롯 부하 < 75% 우선, 초과 시 최소 부하) if um* > 0 else ∅
+	8:	else   // Type 2 (Vision) or Type 3 (Monitoring)
+	9:	if λQ = 1.0 then cm* ← argmaxc ∈ {0..4} Q[m, c]   // 순수 학습 Q (1-스텝 물리 생략)
+	10:	elif λQ = 0.0 then cm* ← argmaxc rmyopic[m, c]   // 순차 근시안 CNC-Only (No RL)
+	11:	else cm* ← argmaxc [(1 − λQ)·z(rmyopic[m, c]) + λQ·z(Q[m, c])]   // 파레토 보간
+	12:	um* ← 0.25·cm*;  em* ← 1   // 결정론적 IEEE 802.3az EEE
+	13:	if um* > 0 then sm* ← argmins ∈ {2..8} SlotCost(s; slot_cursor, ns)   // 식 (17) 소프트 패킹
+	14:	slot_cursor[sm*] ← eff_start + τ̂tx,m;  n[sm*] += 1
+	15:	else sm* ← ∅   // 로컬 단독 실행 + EEE LPI 슬립
+	16:	end for
+	17:	return At  (스위치 GCL 테이블 sm* 및 iED 제어 (um*, em*, feff,m) 분리 배포)
+  [KR Rob T0]
+    R0: 선행 연구 / 범주 | 유선 802.1Qbv GCL | 부분 오프로딩·MEC 큐 | 안전 쉴드·슬롯 매퍼 | 병렬 DVFS & 802.3az EEE | 온라인 실행 (≤10 ms)
+    R1: 오프라인 TSN ILP/SMT & GA [15,16,18,36] | ○ (정적/GA) | × | ○ / △ (오프라인) | × | × (수백 ms~수 분)
+    R2: 모델·게임·메타휴리스틱 TSN-MEC [19–22,39] | ○ (GCL/No-Wait) | △ (이진/주기적) | △ (정적/분해) | × | × / △ (오프라인·반복)
+    R3: 네트워크 전용 TSN/TAS DRL [28,29,51,52] | ○ (동적/MH-DQN) | × | △ (액션 마스크) | × | ○ (온라인)
+    R4: TSN-5G / TSN-MEC DRL [30,31] | △ (TSN-5G/큐 매핑) | ○ (Lindley 미포함) | △ (계층/공정성) | × | ○ (온라인)
+    R5: 산업 무선·인더스트리 5.0 오프로딩 [4,25,27] | × (무선/IEC) | ○ (단일 스텝) | × (평면/그래프) | △ (RF/가중 에너지) | ○ (<1 ms)
+    R6: MEC 부분 오프로딩 & DVFS [26,42–44] | × (무선/BE) | ○ (부분/멀티태스크) | × | △ (DVFS만) | ○ / △
+    R7: 계층·안전망·FL DRL [45,49,50,54] | × (V2X/FL/O-RAN) | △ (응용 특화) | △ ([54] RLS 안전망) | △ (RF/RU 전력) | ○
+    R8: 셰이핑·예측 IEEE 802.3az EEE [7,8] | × (실시간 이더넷) | × | × | △ (EEE만) | ○
+    R9: GCL-D3QN (제안 기법, 13-dim / 5-행동) | ○ (송출 포트 GCL) | ○ (Lindley 이월 큐) | ○ (Prop. 1 + CNC) | ○ (DVFS + Det. EEE) | ○ (1.62–2.24 ms)
+  [KR Rob T30]
+    R0: 배포 조건 / 비이상성 요인 | GCL-D3QN (Rep / T2M%) | CNC-Only (Rep / T2M%) | GCL-PPO (Rep / T2M%) | GCL T1M% | GCL TSN%
+    R1: 이상적 기준 조건 (δ=0%, σsync=0 μs, K=10 ms) | -3.36 / 11.58% | -5.91 / 20.69% | -10.71 / 14.65% | 0.00% | 98.7%
+    R2: 페이로드 예측 오차 (±10%) | -3.71 / 11.89% | -6.68 / 22.12% | -11.10 / 14.82% | 0.00% | 97.8%
+    R3: 페이로드 예측 오차 (±20%, θctrl=0.85) | -4.32 / 12.53% | -7.69 / 23.46% | -11.42 / 14.79% | 0.48% | 97.1%
+    R4: ↳ 해석적 마진 θctrl=0.80 (±20% 오차) | -4.43 / 13.14% | -7.84 / 24.24% | -11.56 / 15.57% | 0.00% | 97.1%
+    R5: IEEE 802.1AS 시각 드리프트 (σsync=50 μs) | -3.77 / 12.04% | -6.43 / 21.26% | -11.33 / 15.18% | 0.00% | 98.1%
+    R6: IEEE 802.1AS 시각 드리프트 (σsync=100 μs) | -4.24 / 12.60% | -6.95 / 21.82% | -11.94 / 15.72% | 0.00% | 97.5%
+    R7: 준정적 GCL 재구성 주기 (K=20 ms) | -11.66 / 23.10% | -12.27 / 28.89% | -21.67 / 26.94% | 0.00% | 87.5%
+    R8: 준정적 GCL 재구성 주기 (K=50 ms) | -15.06 / 29.94% | -15.06 / 33.64% | -25.84 / 34.61% | 0.00% | 80.9%
+    R9: 준정적 GCL 재구성 주기 (K=100 ms) | -16.16 / 31.95% | -15.80 / 34.78% | -27.21 / 36.82% | 0.00% | 78.5%

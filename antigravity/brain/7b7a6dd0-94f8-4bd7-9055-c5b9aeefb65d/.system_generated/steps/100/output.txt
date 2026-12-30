@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_figures/out_v6:
+합계 5196
+drwxrwxrwx 2 winrain winrain   4096 12월 28 12:21 .
+drwxr-xr-x 8 winrain winrain   4096 12월 28 15:16 ..
+-rw-rw-rw- 1 winrain winrain  87875 12월 28 12:21 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 873007 12월 28 12:21 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain 111834 12월 28 12:21 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 714036 12월 28 12:21 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  93495 12월 28 12:21 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 676252 12월 28 12:21 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 117122 12월 28 12:21 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 627436 12월 28 12:21 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain 100448 12월 28 12:21 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 785394 12월 28 12:21 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  80991 12월 28 12:21 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 500575 12월 28 12:21 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  55039 12월 28 12:21 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 455269 12월 28 12:21 fig7_s6_robustness.png
+
+/home/winrain/projects/mynetsim/paper_figures/out_v7:
+합계 5128
+drwxrwxrwx 2 winrain winrain   4096 12월 28 15:17 .
+drwxr-xr-x 8 winrain winrain   4096 12월 28 15:16 ..
+-rw-rw-rw- 1 winrain winrain  85137 12월 30 14:45 fig1_system_architecture_gcl.pdf
+-rw-rw-rw- 1 winrain winrain 803020 12월 30 14:45 fig1_system_architecture_gcl.png
+-rw-rw-rw- 1 winrain winrain 111834 12월 28 15:16 fig2_default_multimetric.pdf
+-rw-rw-rw- 1 winrain winrain 714036 12월 28 15:16 fig2_default_multimetric.png
+-rw-rw-rw- 1 winrain winrain  93495 12월 28 15:16 fig3_cross_scenario_performance.pdf
+-rw-rw-rw- 1 winrain winrain 676252 12월 28 15:16 fig3_cross_scenario_performance.png
+-rw-rw-rw- 1 winrain winrain 117122 12월 28 15:16 fig4_training_convergence.pdf
+-rw-rw-rw- 1 winrain winrain 627436 12월 28 15:16 fig4_training_convergence.png
+-rw-rw-rw- 1 winrain winrain 100084 12월 28 15:22 fig5_ablation_and_sensitivity.pdf
+-rw-rw-rw- 1 winrain winrain 788990 12월 28 15:22 fig5_ablation_and_sensitivity.png
+-rw-rw-rw- 1 winrain winrain  80991 12월 28 15:16 fig6_s4_minlp_oracle.pdf
+-rw-rw-rw- 1 winrain winrain 500575 12월 28 15:16 fig6_s4_minlp_oracle.png
+-rw-rw-rw- 1 winrain winrain  55039 12월 28 15:16 fig7_s6_robustness.pdf
+-rw-rw-rw- 1 winrain winrain 455269 12월 28 15:16 fig7_s6_robustness.png

@@ -1,0 +1,90 @@
+Duration: 7m53s
+Command exited with code 0.
+
+Command output:
+[v13-reeval] Launching 61 parallel evaluation workers (12 spawn CPU workers)...
+  [scenarios 10/50] elapsed=13.3s
+  [scenarios 20/50] elapsed=24.4s
+  [scenarios 30/50] elapsed=29.6s
+  [scenarios 40/50] elapsed=37.9s
+  [scenarios 50/50] elapsed=60.3s
+  [robustness+compound 1/10] elapsed=448.7s
+  [robustness+compound 2/10] elapsed=454.3s
+  [robustness+compound 3/10] elapsed=454.5s
+  [robustness+compound 4/10] elapsed=458.9s
+  [robustness+compound 5/10] elapsed=459.5s
+  [robustness+compound 6/10] elapsed=459.9s
+  [robustness+compound 7/10] elapsed=460.8s
+  [robustness+compound 8/10] elapsed=463.2s
+  [robustness+compound 9/10] elapsed=464.6s
+  [robustness+compound 10/10] elapsed=466.4s
+
+=== 5-SCENARIO DELTA vs v5_master (10 seeds) ===
+  default         | Greedy-Slot (Heuristic)  | R:  -24.14 ->  -24.22 (d=-0.078) | T2M: 26.53% -> 26.64% | P99: 19.35 -> 19.41 | TSN:  81.1% ->  81.1%
+  default         | Vanilla D3QN             | R:  -11.70 ->  -11.71 (d=-0.018) | T2M: 28.16% -> 28.16% | P99: 18.94 -> 19.04 | TSN:  82.9% ->  82.9%
+  heavy_vision    | Greedy-Slot (Heuristic)  | R:  -52.93 ->  -53.39 (d=-0.465) | T2M: 59.01% -> 59.23% | P99: 30.69 -> 30.89 | TSN:  70.9% ->  70.9%
+  heavy_vision    | Vanilla D3QN             | R:  -22.89 ->  -22.91 (d=-0.019) | T2M: 35.00% -> 35.00% | P99: 20.72 -> 20.77 | TSN:  71.1% ->  71.1%
+  strict_deadline | Greedy-Slot (Heuristic)  | R:  -27.30 ->  -27.30 (d=+0.000) | T2M: 28.98% -> 28.98% | P99: 16.91 -> 16.91 | TSN:  78.2% ->  78.2%
+  strict_deadline | Vanilla D3QN             | R:  -14.22 ->  -14.23 (d=-0.007) | T2M: 56.98% -> 56.98% | P99: 18.84 -> 18.85 | TSN:  90.4% ->  90.4%
+  congested_edge  | Greedy-Slot (Heuristic)  | R:  -73.43 ->  -73.50 (d=-0.068) | T2M: 91.66% -> 91.67% | P99: 36.60 -> 36.67 | TSN:  80.7% ->  80.7%
+  congested_edge  | Vanilla D3QN             | R:  -26.97 ->  -27.00 (d=-0.026) | T2M: 58.83% -> 58.84% | P99: 24.38 -> 24.47 | TSN:  84.7% ->  84.7%
+  large_scale     | Greedy-Slot (Heuristic)  | R:  -27.04 ->  -27.45 (d=-0.415) | T2M: 31.36% -> 31.92% | P99: 20.04 -> 20.46 | TSN:  68.3% ->  68.3%
+  large_scale     | Vanilla D3QN             | R:  -13.57 ->  -13.57 (d=-0.006) | T2M: 31.99% -> 31.98% | P99: 19.67 -> 19.68 | TSN:  72.9% ->  72.9%
+
+=== NOMINAL INVARIANCE CHECK (seed=42, GCL-D3QN & CNC-Only vs shards) ===
+  default         | GCL-D3QN (Proposed)  | |dR|=0.0000000, |dT2M|=0.0000000
+  default         | CNC-Only (No RL)     | |dR|=0.0000000, |dT2M|=0.0000000
+  heavy_vision    | GCL-D3QN (Proposed)  | |dR|=0.0000000, |dT2M|=0.0000000
+  heavy_vision    | CNC-Only (No RL)     | |dR|=0.0000000, |dT2M|=0.0000000
+  strict_deadline | GCL-D3QN (Proposed)  | |dR|=0.0000000, |dT2M|=0.0000000
+  strict_deadline | CNC-Only (No RL)     | |dR|=0.0000000, |dT2M|=0.0000000
+  congested_edge  | GCL-D3QN (Proposed)  | |dR|=0.0000000, |dT2M|=0.0000000
+  congested_edge  | CNC-Only (No RL)     | |dR|=0.0000000, |dT2M|=0.0000000
+  large_scale     | GCL-D3QN (Proposed)  | |dR|=0.0000000, |dT2M|=0.0000000
+  large_scale     | CNC-Only (No RL)     | |dR|=0.0000000, |dT2M|=0.0000000
+
+=== TABLE 13 ROBUSTNESS DELTA vs v5_master (10 seeds) ===
+  payload_noise  val= 10 | GCL-D3QN (Proposed)  | R:  -3.71 ->  -3.71 (-0.003) | T2M: 11.89% -> 11.90% (+0.007%p) | TSN:  97.8% ->  97.8%
+  payload_noise  val= 10 | GCL-PPO (SOTA PG)    | R: -11.10 -> -11.10 (-0.005) | T2M: 14.82% -> 14.83% (+0.005%p) | TSN:  97.7% ->  97.7%
+  payload_noise  val= 15 | CNC-Only (No RL)     | R:  -7.13 ->  -7.13 (-0.004) | T2M: 22.80% -> 22.80% (+0.007%p) | TSN:  97.1% ->  97.1%
+  payload_noise  val= 15 | GCL-PPO (SOTA PG)    | R: -11.24 -> -11.24 (-0.006) | T2M: 14.83% -> 14.84% (+0.006%p) | TSN:  97.2% ->  97.2%
+  payload_noise  val= 20 | CNC-Only (No RL)     | R:  -7.69 ->  -7.70 (-0.004) | T2M: 23.46% -> 23.47% (+0.005%p) | TSN:  96.6% ->  96.6%
+  payload_noise  val= 20 | GCL-D3QN (Proposed)  | R:  -4.32 ->  -4.33 (-0.006) | T2M: 12.53% -> 12.54% (+0.011%p) | TSN:  97.1% ->  97.1%
+  payload_noise  val= 20 | GCL-PPO (SOTA PG)    | R: -11.42 -> -11.42 (-0.009) | T2M: 14.79% -> 14.80% (+0.008%p) | TSN:  96.7% ->  96.7%
+  clock_sync     val= 50 | CNC-Only (No RL)     | R:  -6.43 ->  -6.43 (-0.004) | T2M: 21.26% -> 21.27% (+0.006%p) | TSN:  98.2% ->  98.2%
+  clock_sync     val= 50 | GCL-PPO (SOTA PG)    | R: -11.33 -> -11.34 (-0.012) | T2M: 15.18% -> 15.19% (+0.008%p) | TSN:  97.9% ->  97.9%
+  clock_sync     val=100 | CNC-Only (No RL)     | R:  -6.95 ->  -6.96 (-0.007) | T2M: 21.82% -> 21.83% (+0.007%p) | TSN:  97.6% ->  97.6%
+  clock_sync     val=100 | GCL-D3QN (Proposed)  | R:  -4.24 ->  -4.25 (-0.008) | T2M: 12.60% -> 12.61% (+0.008%p) | TSN:  97.5% ->  97.5%
+  clock_sync     val=100 | GCL-PPO (SOTA PG)    | R: -11.94 -> -11.96 (-0.025) | T2M: 15.72% -> 15.73% (+0.010%p) | TSN:  97.1% ->  97.1%
+  gcl_reconfig   val= 20 | CNC-Only (No RL)     | R: -12.27 -> -12.42 (-0.143) | T2M: 28.89% -> 29.02% (+0.128%p) | TSN:  88.6% ->  88.6%
+  gcl_reconfig   val= 20 | GCL-D3QN (Proposed)  | R: -11.66 -> -11.88 (-0.215) | T2M: 23.10% -> 23.31% (+0.206%p) | TSN:  87.5% ->  87.5%
+  gcl_reconfig   val= 20 | GCL-PPO (SOTA PG)    | R: -21.67 -> -22.03 (-0.366) | T2M: 26.94% -> 27.14% (+0.198%p) | TSN:  86.6% ->  86.6%
+  gcl_reconfig   val= 50 | CNC-Only (No RL)     | R: -15.06 -> -15.24 (-0.182) | T2M: 33.64% -> 33.76% (+0.117%p) | TSN:  82.5% ->  82.5%
+  gcl_reconfig   val= 50 | GCL-D3QN (Proposed)  | R: -15.06 -> -15.36 (-0.297) | T2M: 29.94% -> 30.27% (+0.339%p) | TSN:  80.9% ->  80.9%
+  gcl_reconfig   val= 50 | GCL-PPO (SOTA PG)    | R: -25.84 -> -26.30 (-0.455) | T2M: 34.61% -> 34.91% (+0.301%p) | TSN:  79.2% ->  79.2%
+  gcl_reconfig   val=100 | CNC-Only (No RL)     | R: -15.80 -> -16.00 (-0.198) | T2M: 34.78% -> 34.94% (+0.167%p) | TSN:  80.5% ->  80.6%
+  gcl_reconfig   val=100 | GCL-D3QN (Proposed)  | R: -16.16 -> -16.48 (-0.319) | T2M: 31.95% -> 32.31% (+0.360%p) | TSN:  78.5% ->  78.5%
+  gcl_reconfig   val=100 | GCL-PPO (SOTA PG)    | R: -27.21 -> -27.70 (-0.489) | T2M: 36.82% -> 37.15% (+0.335%p) | TSN:  76.6% ->  76.6%
+  noise20+th80          | GCL-D3QN (Proposed)  | R:  -4.43 ->  -4.44 (-0.006) | T2M: 13.14% -> 13.16% (+0.011%p)
+  noise20+th80          | CNC-Only (No RL)     | R:  -7.84 ->  -7.85 (-0.004) | T2M: 24.24% -> 24.24% (+0.004%p)
+  noise20+th80          | GCL-PPO (SOTA PG)    | R: -11.56 -> -11.57 (-0.008) | T2M: 15.57% -> 15.58% (+0.006%p)
+
+=== TABLE 16B COMPOUND STRESS DELTA vs v6 (10 seeds) ===
+  default_noise20_drift100_th85    | GCL-D3QN (Proposed)  | R:  -6.43-> -6.44 (-0.010) | T2M: 17.16%->17.17%
+  default_noise20_drift100_th85    | CNC-2Pass (Iter. BR) | R:  -8.34-> -8.36 (-0.012) | T2M: 23.35%->23.37%
+  default_noise20_drift100_th85    | CNC-Only (No RL)     | R:  -9.61-> -9.63 (-0.013) | T2M: 27.02%->27.04%
+  default_noise20_drift100_th80    | GCL-D3QN (Proposed)  | R:  -6.59-> -6.60 (-0.012) | T2M: 17.81%->17.82%
+  default_noise20_drift100_th80    | CNC-2Pass (Iter. BR) | R:  -8.47-> -8.48 (-0.010) | T2M: 24.12%->24.13%
+  default_noise20_drift100_th80    | CNC-Only (No RL)     | R:  -9.80-> -9.81 (-0.009) | T2M: 27.88%->27.90%
+  congested_noise20_drift100_th85  | GCL-D3QN (Proposed)  | R: -20.57->-20.58 (-0.011) | T2M: 51.21%->51.22%
+  congested_noise20_drift100_th85  | CNC-2Pass (Iter. BR) | R: -25.44->-25.45 (-0.008) | T2M: 63.67%->63.66%
+  congested_noise20_drift100_th85  | CNC-Only (No RL)     | R: -26.67->-26.68 (-0.010) | T2M: 66.66%->66.66%
+  congested_noise20_drift100_th80  | GCL-D3QN (Proposed)  | R: -20.90->-20.91 (-0.013) | T2M: 52.31%->52.32%
+  congested_noise20_drift100_th80  | CNC-2Pass (Iter. BR) | R: -25.55->-25.56 (-0.010) | T2M: 64.23%->64.23%
+  congested_noise20_drift100_th80  | CNC-Only (No RL)     | R: -26.63->-26.64 (-0.010) | T2M: 66.98%->66.98%
+
+=== TABLE 12 MINLP DELTA vs v5_master ===
+  MINLP Greedy-Slot  | 1-step R: -0.3422 -> -0.3422 | 40-step R: -22.56 -> -22.56 | T2M: 22.60% -> 22.60%
+  MINLP Vanilla D3QN | 1-step R: -0.0777 -> -0.0777 | 40-step R: -8.51 -> -8.52 | T2M: 24.10% -> 24.10%
+
+[v13-reeval] Saved /home/winrain/projects/mynetsim/result_scenarios/20261230_v13_rollover_reeval/v13_reeval_report.json in 467.8s

@@ -1,0 +1,23 @@
+The search for ""https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/" OR "The 37 Implementation Details of Proximal Policy Optimization" iclr-blog-track" returned the following summary:
+The query references the prominent ICLR Blog Track article and repository titled **"The 37 Implementation Details of Proximal Policy Optimization"** (authored by Shengyi Huang, Rousslan Fernand Julien Dossa, Antonin Raffin, Anssi Kanervisto, and Weixun Wang)[1][2]. 
+
+Here are the key links and resources associated with this work:
+
+* **Official Blog Post:** [The ICLR Blog Track - The 37 Implementation Details of PPO](https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/)[3]
+* **GitHub Repository (Source Code & Explanation):** [vwxyzjn/ppo-implementation-details](https://github.com/vwxyzjn/ppo-implementation-details)[4]
+* **Companion Library:** [CleanRL](https://github.com/vwxyzjn/cleanrl)[4]
+
+### What is it about?
+While the original Proximal Policy Optimization (PPO) paper[5] lays out the core theoretical foundations, reproducing its empirical results from scratch can be notoriously difficult due to numerous unmentioned engineering hacks, choices, and architectural details[6]. 
+
+This blog post and its clean single-file code implementations break down **37 distinct implementation details**—covering everything from orthogonal network initialization, Adam optimizer epsilon adjustments, and advantage normalization to action clipping, value function loss clipping, and vectorized environment setups—to help researchers and developers bridge the gap between theory and reproducible deep reinforcement learning practice[4][6].
+
+Sources:
+[1] [dlr.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkkOKkllCDqmPsz-jzedsRHi_AWEuvfL-6aJvjqIN1qREsbMihK1NPcBp1B6VcTX18_H_WbGfHOlHizJzkt1cdEOMxRYooB7uP-IIbonC5NVY=)
+[2] [dlr.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkkOKkllCDqmPsz-jzedsRHi_AWEuvfL-6aJvjqIN1qREsbMihK1NPcBp1B6VcTX18_H_WbGfHOlHizJzkt1cdEOMxRYooB7uP-IIbonC5NVY=)
+[3] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53kj5UuCUlsvqqoPFwrGukuoJVwCyA4EFlbRt9-i-HMMJNjxgmLEiKjdzGt6VZYcvr2eXyMoOTvsQwGfdMTDsUTjlke9btkMC1gwXamSjUte5jNBssR6gqgUE1lvLTJV1drx0VeIIoCExuWMg2GPGPnVH3w6SMuOj2P_Se8E=)
+[4] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2cTz_QNJ8YrblMF2Nn5D2xCi4zx6rvdL8qMsfn87Uak8eMInWvZJMWK1EqyRl47HK0DwcTWzT2-BlhnDSw9k1rcSq_FniYqLP8LDLbmi0DyHWR1bE_GAgkUJZHGixGGhDBUfCJQABhLyGxA==)
+[5] [readthedocs.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbBvvjpMJNSw1VjVNERaSHVOICa7O0GoTyFbaeDC5qvD10ppkt8IKtIZPtmj6aAHuPOQEW9V8a-u_bKZmjyvmIh9hxeNltIUzV8qYNdgRiMdiEIhfkjmQuZc1C-qJyre0Ce24EaTlIbaBLqa5qP1szzlFvQYaZoPiM)
+[6] [openreview.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM41nZ-4PoQx-cGljWqmy6mV6mzD44eFYhKX8nn7Hw0IQbvooB7NrQzHAb8NQ1QGkx5O0Hw1wwCySy5atCuTBv6-Wq33X3AK613so5lgA6OC8sgODT-5aeWZ5NEW3P9og=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

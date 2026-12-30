@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+grep: paper_scripts/__pycache__/build_manuscript_en_v5.cpython-312.pyc: 바이너리 파일 일치함
+grep: paper_scripts/__pycache__/build_manuscript_kr_v5.cpython-312.pyc: 바이너리 파일 일치함
+paper_scripts/build_v9_from_v8.py:9:     (Abstract + Abbreviations table) and fix 4 alphabetical sorting errors in
+paper_scripts/build_v9_from_v8.py:10:     the Abbreviations table (ICDV/ILP, GPS, O-RAN/ONNX, WCET/WSN).
+paper_scripts/build_v9_from_v8.py:149:def sort_and_fix_abbreviations_table(doc: Document, *, is_kr: bool) -> None:
+paper_scripts/build_v9_from_v8.py:153:    assert len(tbl.columns) == 4, f"Expected 4-col Abbreviations table, got {len(tbl.columns)}"
+paper_scripts/build_v9_from_v8.py:644:    # 11) Abbreviations table: CNC -> Configuration & strict alphabetical sort
+paper_scripts/build_v9_from_v8.py:645:    sort_and_fix_abbreviations_table(doc, is_kr=False)
+paper_scripts/build_v9_from_v8.py:976:    # 10) Abbreviations table: CNC -> Configuration & strict alphabetical sort
+paper_scripts/build_v9_from_v8.py:977:    sort_and_fix_abbreviations_table(doc, is_kr=True)
+paper_scripts/build_manuscript_en_v3.py:1381:    # Abbreviations (Trimmed to domain-specific terms, compact 17 rows)
+paper_scripts/build_manuscript_en_v3.py:1382:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v3.py:1385:    p_ab_intro.add_run("The following abbreviations are used in this manuscript:")
+paper_scripts/build_manuscript_kr_v3.py:1117:    # Abbreviations (Compact 17 domain-specific rows matching EN v3)
+paper_scripts/build_manuscript_kr_v3.py:1118:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_kr_v3.py:1122:        ["Abbreviation", "Full Term", "Abbreviation", "Full Term"],
+paper_scripts/build_manuscript_kr_v4.py:12:    full Decoupled (BE) specification, clean Abbreviations table, and zero color-dependent caption words.
+paper_scripts/build_manuscript_kr_v4.py:1235:    # Abbreviations (Alphabetical, zero unused entries like MAC, 100% synced with EN v4!)
+paper_scripts/build_manuscript_kr_v4.py:1236:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_kr_v4.py:1303:        ["Abbreviation", "Full Term", "Abbreviation", "Full Term"],
+paper_scripts/build_v10_from_v9.py:18:       normalize Algorithm 1 & Abbreviations to full width (8.0–8.5 pt), normalize table footers,
+paper_scripts/build_v10_from_v9.py:36:     (IPDV, MLP, PHY, T1M, T2M, UDP) to the strictly alphabetized Abbreviations table.
+paper_scripts/build_v10_from_v9.py:372:def update_abbreviations_table(doc: Document, *, is_kr: bool) -> None:
+paper_scripts/build_v10_from_v9.py:380:    assert len(tbl.columns) == 4, f"Expected 4-col Abbreviations table, got {len(tbl.columns)}"
+paper_scripts/build_v10_from_v9.py:1110:    # 16) [P2-2] Abbreviations table update (add 6 key acronyms, alphabetize, 8.5 pt, full width)
+paper_scripts/build_v10_from_v9.py:1111:    update_abbreviations_table(doc, is_kr=False)
+paper_scripts/build_v10_from_v9.py:1390:    # 15) Abbreviations & ALL table fonts
+paper_scripts/build_v10_from_v9.py:1391:    update_abbreviations_table(doc, is_kr=True)
+paper_scripts/build_manuscript_kr_v5.py:1277:    # Abbreviations
+paper_scripts/build_manuscript_kr_v5.py:1278:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_kr_v5.py:1361:        ["Abbreviation", "Full Term", "Abbreviation", "Full Term"],
+paper_scripts/build_manuscript_en_v4.py:1559:    # Abbreviations (Alphabetical, zero unused entries, all key body acronyms included!)
+paper_scripts/build_manuscript_en_v4.py:1560:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v4.py:1563:    p_ab_intro.add_run("The following abbreviations are used in this manuscript:")
+paper_scripts/build_manuscript_docx.py:1212:    # Back Matter & Complete Alphabetical Abbreviations
+paper_scripts/build_manuscript_docx.py:1222:    add_heading_1(doc, "Abbreviations")
+paper_scripts/build_manuscript_docx.py:1226:        ["Abbreviation", "Full Term", "Abbreviation", "Full Term"],
+paper_scripts/build_manuscript_en_v5.py:1693:    # Abbreviations
+paper_scripts/build_manuscript_en_v5.py:1694:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_v5.py:1697:    p_ab_intro.add_run("The following abbreviations are used in this manuscript:")
+paper_scripts/build_manuscript_en_sensors.py:1045:        note="*Metric abbreviations, units, and inference timing conditions (†) follow Table 5 (T2P99 is the 5-seed mean of per-seed pooled Type 2 P99 latency). Across all scenarios, Type 3 mean latency is 3.12–3.13 ms for GCL-D3QN and CNC-Only vs. 24.4–36.3 ms for GCL-PPO.",
+paper_scripts/build_manuscript_en_sensors.py:1482:    # Abbreviations
+paper_scripts/build_manuscript_en_sensors.py:1483:    add_h1("Abbreviations")
+paper_scripts/build_manuscript_en_sensors.py:1485:    p_ab_intro.add_run("The following abbreviations are used in this manuscript:")
+v9_MDPI_Sensors_Review.md:480:4. 그림에서 사용한 약어가 본문 또는 Abbreviations에 정의되어 있는지 확인한다.

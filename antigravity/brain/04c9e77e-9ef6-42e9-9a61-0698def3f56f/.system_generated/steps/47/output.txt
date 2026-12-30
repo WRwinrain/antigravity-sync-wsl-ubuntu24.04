@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== EN ===
+  P[105] style='MDPI_4.1.1_one_table_caption' runs=[('Table 15. Ten-seed physic', None, None, None, None)]
+  P[106] style='MDPI_4.3_table_footer' runs=[('*Block A pW: 10-seed Wilc', None, None, None, None)]
+  P[125] style='MDPI_4.1.1_one_table_caption' runs=[('Table A1. Complete ten-se', None, None, None, None)]
+  P[126] style='MDPI_4.3_table_footer' runs=[('*Vs. w/o Det. EEE (10-act', None, None, None, None)]
+  Table15 idx=33, rows=22, cols=6, tblPr=<w:tblPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas
+    Row 0 cell0 style='Normal' runs=[('Verification Conditi', True, 'Palatino Linotype', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsof
+    Row 1 cell0 style='Normal' runs=[('Block A: Frame-Level', True, 'Palatino Linotype', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsof
+    Row 2 cell0 style='Normal' runs=[('default | Payload (E', False, 'Palatino Linotype', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsof
+=== KR ===
+  P[108] style='Normal' runs=[('표 15. 10-시드 물리 충실도(MTU·LP', True, None, 'Calibri', 8.0)]
+  P[109] style='Normal' runs=[('*Block A pW: 10-시드 정확한 Wi', None, None, 'Calibri', 8.0)]
+  P[129] style='Normal' runs=[('표 A1. 10-시드 완전 Ablation 쌍', True, None, 'Calibri', 8.0)]
+  P[130] style='Normal' runs=[('*vs. w/o Det. EEE(10-act)', None, None, 'Calibri', 8.0)]
+  Table15 idx=32, rows=22, cols=6, tblPr=<w:tblPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r
+    Row 0 cell0 style='Normal' runs=[('검증 조건', True, 'Calibri', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mc="http://schemas.openxmlfo
+    Row 1 cell0 style='Normal' runs=[('Block A: 프레임 단위 이더넷 ', True, 'Calibri', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mc="http://schemas.openxmlfo
+    Row 2 cell0 style='Normal' runs=[('default | 페이로드(식 1) ', False, 'Calibri', 5.5, None)] tcPr=<w:tcPr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mc="http://schemas.openxmlfo

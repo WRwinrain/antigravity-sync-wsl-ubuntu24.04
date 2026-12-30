@@ -1,0 +1,110 @@
+Command exited with code 0.
+
+Command output:
+=== EN DIFFS ===
+P[39] (1 hunks):
+  [insert]
+    + ). Specifically, Dbase,m equals topen,s − ameff when ameff ≤ topen,s, 0 when ameff > topen,s and ameff + τtx,m ≤ tclose,s + 10−4, and (Tcycle − ameff) + topen,s otherwise (next-hypercycle rollover upon missing the current-cycle gate, projected onto the per-slot cycle-modulo cursor as a single-cycle analytical proxy
+P[40] (10 hunks):
+  [replace]
+    - pipeline 
+    + with assumed conservative analytical pipeline-
+  [insert]
+    +  parameter
+  [insert]
+    + , rather than a standardized or hardware-measured constant
+  [replace]
+    - ; because
+    + . Explicitly, offloaded Type 1 tasks (um = 0.50) participate in
+  [insert]
+    + 4)'s instantaneous weighted share (ρ1 = 48.0) and incur strictly positive MEC execution time τedge,m = (Σk ωk)/(Fedge·ρ1) > 0 with zero carry-over queue wait in Equation (5) (matching Proposition 1), whereas Equation (
+  [insert]
+    + excludes Type 1 from the inter-cycle arrival sum because Type 1 completes within <2.0 ms ≪ Tcycle without carry-over; because Equation (3) 
+  [insert]
+    +  Type 2/3
+  [insert]
+    + testing an even stricter 
+  [insert]
+    +  budget
+  [insert]
+    +  with ηeff ≈ 0.89–0.915
+P[58] (7 hunks):
+  [replace]
+    - the projected effecti
+    + when 𝕀miss,gate,s = 1, Dbase,s = (Tcycle − am) + topen,s rolls transmission o
+  [replace]
+    -  start time is
+    + r to the next hypercycle's opening Tcycle + topen,s, so
+  [replace]
+    - if
+    + denotes the cycle-modulo start coordinate inside that rolled-over window [Tcycle + topen,s, Tcycle + tclose,s] (causal absolute start Tcycle + eff_start(s) > am), whereas when
+  [replace]
+    - 1 and
+    + 0, eff_start(s) =
+  [replace]
+    - otherwise (ms), yielding
+    + (ms); this yields
+  [insert]
+    +  using the same three-case rollover definition of Dbase,s (Section 3.3, evaluated with am and τ̂tx,m)
+  [insert]
+    + . Although +20.0·𝕀miss,gate,s is formulated as a soft penalty, every Type 2 (am ≤ 6.0 ms) and Type 3 (am ≤ 8.0 ms) arrival admits at least one current-cycle feasible shared slot (s ∈ {6..8} or {8}, τ̂tx,m < 1.0 ms); across all five presets, feasible candidates remain ≤ 16.1 ms-eq versus ≥ 26.0 ms-eq for any gate-missed slot (≥ 9.9 ms-eq separation), so +20.0 effectively enforces 0% gate-miss slot selection by CNC-coordinated policies under nominal look-ahead (while switch-side rollovers occurring under perturbation, frozen GCL, or uncoordinated baselines follow Section 3.3's single-cycle modulo cursor)
+  P[58] all sups: ['−4', '*', '−4', '−4', '*', '*', '*', '*', '*', '−6', '2', '1/2', '−6']
+P[118] (1 hunks):
+  [insert]
+    +  with an uncalibrated assumed MEC pipeline efficiency (ηedge = 0.92),
+P[136] (1 hunks):
+  [delete]
+    -  Aggregated per-seed JSON summary tables and paired test records matching Tables 14–18 are archived alongside the main evaluation scripts.
+=== KR DIFFS ===
+P[39] (1 hunks):
+  [insert]
+    + 다. 구체적으로 Dbase,m은 ameff ≤ topen,s일 때 topen,s − ameff, ameff > topen,s이고 ameff + τtx,m ≤ tclose,s + 10−4일 때 0, 그 외(당해 사이클 게이트 미스)에는 (Tcycle − ameff) + topen,s로 차기 하이퍼사이클 개방 시각으로 롤오버되며, 해석적 단일 사이클 프록시로서 슬롯별 cycle-modulo 커서에 투영된
+P[40] (9 hunks):
+  [insert]
+    + 표준 규정이나 하드웨어 실측값이 아닌 해석적 보수 가정 
+  [delete]
+    - 이프
+  [replace]
+    - 인 효율 계수
+    + 미터
+  [insert]
+    + 한다. 구체적으로 오프로딩된 Type 1 태스크(um = 0.50)는 식 (4)의 순간 가중 분할(ρ1 = 48.0)에 포함되어 식 (5)에서 이월 큐 대기만 0인 양(+)의 순간 실행 시간 τedge,m = (Σk ωk)/(Fedge·ρ1) > 0을 부담한다(Proposition 1과 일치). 반면 식 (3)은 <2.0 ms ≪ Tcycle 내 완료되어 이월되지 않는 Type 1을 사이클 간 도착합에서 제외
+  [insert]
+    +  Type 2/3
+  [replace]
+    - 명시
+    + 추가
+  [insert]
+    + 더 보수적인 
+  [replace]
+    - 서비스량
+    + 예산
+  [insert]
+    + , ηeff ≈ 0.89–0.915
+P[58] (8 hunks):
+  [insert]
+    + 𝕀miss,gate,s = 1이면 Dbase,s = (Tcycle − am) + topen,s에 의해 전송이 차기 하이퍼사이클 개방 시각 Tcycle + topen,s로 롤오버되므로, 
+  [delete]
+    - 는 𝕀miss,gate,s
+  [delete]
+    -  1이면
+  [replace]
+    - , 아니면
+    + 는 차기 사이클 슬롯 구간 [Tcycle + topen,s, Tcycle + tclose,s] 내 cycle-modulo 시작 좌표(절대 시작시각 Tcycle + eff_start(s) > am으로 인과성 유지)를 뜻하며, 𝕀miss,gate,s = 0일 때는
+  [replace]
+    - 이며,
+    + 을 사용한다. 이로부터 계산되는
+  [replace]
+    - 된다.
+    + 되며,
+  [insert]
+    + 3.3절과 동일한 3분기 롤오버 정의의 Dbase,s(am, τ̂tx,m 적용)를 이용해 
+  [insert]
+    + ). +20.0·𝕀miss,gate,s는 형태상 소프트 페널티이지만 모든 Type 2(am ≤ 6.0 ms)와 Type 3(am ≤ 8.0 ms) 도착에 대해 당해 사이클 실행 가능 공유 슬롯(s ∈ {6..8} 또는 {8}, τ̂tx,m < 1.0 ms)이 최소 1개 존재하며, 5종 전 프리셋에서 실행 가능 후보 비용(≤ 16.1 ms-eq)과 게이트 미스 후보 비용(≥ 26.0 ms-eq) 사이에 ≥ 9.9 ms-eq 격차가 유지되어 정상 선행 관측 하 CNC 조율 정책의 게이트 미스 슬롯 선택을 실질적으로 0%로 차단한다(잡음·동결 GCL·비조율 기준선에서 발생하는 스위치 측 롤오버는 3.3절의 단일 사이클 modulo 커서로 처리된다
+  P[58] all sups: ['−4', '−4', '−4', '*', '*', '*', '*', '*', '−6', '2', '1/2', '−6']
+P[120] (1 hunks):
+  [insert]
+    +  비보정 가정 MEC 파이프라인 효율(ηedge = 0.92) 및
+P[139] (1 hunks):
+  [delete]
+    -  표 14–18의 시드별 집계 JSON 요약 통계 및 쌍체 검정 기록은 본 실험 스크립트와 함께 보관·제공된다.

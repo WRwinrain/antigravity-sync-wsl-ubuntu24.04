@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+[EN Abstract] Whitespace tokens: 195, MS-Word words: 191
+[EN v15] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v15.docx
+[KR v15] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_kr_v15.docx

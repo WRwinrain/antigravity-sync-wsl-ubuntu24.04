@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+Row 0: 1 lines
+  L00 (len= 99): Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination
+Row 1: 19 lines
+  L00 (len= 98): Input : Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctrl = 0.85, λQ = 1.0
+  L01 (len= 95): Output: Joint actions At = {(um*, sm*, em*)}m=1M  [O(M log M + M(|Sshared|+dh²)), 1.62–2.24 ms]
+  L02 (len= 76):  1:  Build class-aware 13-dim inputs Xt = [St, cctx(t), m/(M−1)]  (Sec. 4.2)
+  L03 (len= 97):  2:  if λQ > 0 then compute Q ∈ RM×5 via one CPU-mirror D3QN(θ) forward pass  (skipped if λQ = 0)
+  L04 (len=108):  3:  order ← sort nodes by (−vm, wm, am)  [NumPy: lexsort((am, wm, −vm))];  slot_cursor ← slot_open;  ns ← 0
+  L05 (len= 39):  4:  for each sensor node m in order do
+  L06 (len= 97):  5:      if m ∈ Type 1 (Control Sensor) then   // Type 1 Safety Shield (Prop. 1 Bounded Envelope)
+  L07 (len= 87):  6:          um* ← 0.50 if (τ̂loc,full,m > θctrl·wm or Qm > 1.0 KB) else 0.00;  em* ← 1
+  L08 (len=104):  7:          sm* ← Protected Window {0, 1} (arrival slot if load < 75%, else min-load) if um* > 0 else ∅
+  L09 (len= 57):  8:      else   // Type 2 (Vision) or Type 3 (Monitoring)
+  L10 (len=103):  9:          if λQ = 1.0 then cm* ← argmaxc ∈ {0..4} Q[m, c]   // Pure learned Q (skips 1-step physics)
+  L11 (len= 99): 10:          elif λQ = 0.0 then cm* ← argmaxc rmyopic[m, c]   // Sequential myopic CNC-Only (No RL)
+  L12 (len= 93): 11:          else cm* ← argmaxc [(1 − λQ)·z(rmyopic[m, c]) + λQ·z(Q[m, c])]   // Pareto blend
+  L13 (len= 73): 12:          um* ← 0.25·cm*;  em* ← 1   // Deterministic IEEE 802.3az EEE
+  L14 (len=107): 13:          if um* > 0 then sm* ← argmins ∈ {2..8} SlotCost(s; slot_cursor, ns)   // Eq. (17) soft-packing
+  L15 (len= 80): 14:                           slot_cursor[sm*] ← eff_start + τtx,m;  n[sm*] += 1
+  L16 (len= 57): 15:          else sm* ← ∅   // Local-only + EEE LPI sleep
+  L17 (len= 12): 16:  end for
+  L18 (len= 83): 17:  return At  (Deploy GCL table sm* to TSN switch and (um*, em*, feff,m) to iEDs)

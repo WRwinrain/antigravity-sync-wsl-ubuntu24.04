@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+=== scripts_report/report_lib/builders_common.py
+  chart_filename => title,
+  "3_distance_min_error_comparison.png" => "3. 거리별 최소 오차율 추이 비교 — 순수 vs SW 보정 vs HW 보정",
+  "3_distance_min_error_all.png" => "3. 거리별 최소 오차율 모델·세팅 오차율 비교",
+  f"{fname}.png" => stitle,
+=== scripts_report/report_lib/builders_dataset.py
+  f"{chart_prefix}_by_calibration.png" => f"{title} — 보정 방식별 오차율 비교",
+  "7-3_error_by_object_size_bin.png" => "7-3. [T2] 실측 물체 길이 구간별 오차율 비교",

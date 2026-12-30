@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Whitespace words: 201
+Hyphen-split words: 241

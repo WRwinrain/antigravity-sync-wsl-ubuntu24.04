@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Extracted 186 paragraphs and 39 tables to /home/winrain/.gemini/antigravity/brain/f4fd94c4-48fa-4f1f-b147-04436a748bf6/scratch/v8_en_extracted.txt
+Total chars: 143111

@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== EN P6 style='MDPI_1.7_abstract' ===
+  r[0]: b=True, i=False, sub=None, sup=None, fn=None, sz=None | 'Abstract:'
+  r[1]: b=False, i=False, sub=None, sup=None, fn=None, sz=None | ' Industrial Internet of Things (IIoT) networks concurrently '
+  r[2]: b=False, i=False, sub=False, sup=True, fn=None, sz=None | 'M'
+  r[3]: b=False, i=False, sub=None, sup=None, fn=None, sz=None | ' → 5'
+  r[4]: b=False, i=False, sub=False, sup=True, fn=None, sz=None | 'M'
+  r[5]: b=False, i=False, sub=None, sup=None, fn=None, sz=None | ' learned action space), while a lower centralized network co'
+  r[6]: b=False, i=False, sub=True, sup=False, fn=None, sz=None | 'W'
+  r[7]: b=False, i=False, sub=None, sup=None, fn=None, sz=None | ' ≤ 0.0039) and 9.3–26.6% vs. CNC-2Pass, and runs in 1.62–2.2'
+=== KR P6 style='Normal' ===
+  r[0]: b=True, i=False, sub=None, sup=None, fn=Calibri, sz=9.0 | '[English Abstract]'
+  r[1]: b=False, i=False, sub=None, sup=None, fn=Calibri, sz=9.0 | ' Industrial Internet of Things (IIoT) networks concurrently '
+  r[2]: b=False, i=False, sub=False, sup=True, fn=Calibri, sz=9.0 | 'M'
+  r[3]: b=False, i=False, sub=None, sup=None, fn=Calibri, sz=9.0 | ' → 5'
+  r[4]: b=False, i=False, sub=False, sup=True, fn=Calibri, sz=9.0 | 'M'
+  r[5]: b=False, i=False, sub=None, sup=None, fn=Calibri, sz=9.0 | ' learned action space), while a lower centralized network co'
+  r[6]: b=False, i=False, sub=True, sup=False, fn=Calibri, sz=9.0 | 'W'
+  r[7]: b=False, i=False, sub=None, sup=None, fn=Calibri, sz=9.0 | ' ≤ 0.0039) and 9.3–26.6% vs. CNC-2Pass, and runs in 1.62–2.2'

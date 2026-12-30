@@ -1,0 +1,44 @@
+Command exited with code 0.
+
+Command output:
+============================================================================================
+FULL LAYOUT & XML AUDIT: EN v11 (TSN_GCL_D3QN_Sensors_Draft_en_v11.docx)
+  Page: 11906x16838 dxa (210.0x297.0 mm), ml=720, mr=720, printable=10466 dxa
+  Tables: 40 total, errors=0, min_table_font=7.5 pt
+  Images: 11 media files, extent_overflows=0
+    word/media/image1.png: size=(1322, 893) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image10.png: size=(2966, 1236) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image11.png: size=(3193, 1295) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image2.png: size=(200, 200) fmt=PNG dpi=(95.9866, 95.9866)
+    word/media/image3.png: size=(392, 142) fmt=PNG dpi=None
+    word/media/image4.png: size=(156, 104) fmt=PNG dpi=(149.987, 149.987)
+    word/media/image5.png: size=(2943, 1827) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image6.png: size=(3217, 1898) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image7.png: size=(3029, 2023) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image8.png: size=(2660, 1862) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image9.png: size=(3228, 2007) fmt=PNG dpi=(299.9994, 299.9994)
+  Markup/Leak scan: 2 hits
+   ! (287, 'UNDERSCORE', ['e-miss indicator 𝕀_{missgate,s} = 𝕀(a', 'me is s = [s] if 𝕀_{missgate,s} = 1 a', ' s; and (d) ns ∈ ℤ_{≥0} (node count) ', ' updates [sm*] ← s_m* + τ̂tx,m and ns', '_m* ← ns_m* + 1 (Algorithm '])
+   ! (1940, 'UNDERSCORE', ['isolated torch.set_num_threads(4) tim', 'e divided by STATE_NORM = [800, 0.25,'])
+  Newly updated passages check:
+    FOUND (2611 chars): At the MEC server, variables follow explicit physical units (Wm, Bedge in Mcycles; Fedge, fedge,m in GHz = Mcycles/ms; delays in ms) with cycle update order: (i ... n the two representative regimes (default and congested_edge; not all five presets) in Section 5.6 (Table 14):
+    FOUND (3000 chars): For each candidate shared slot s ∈ {2, …, 8}, the CNC evaluates Equation (17) sequentially using the pre-cycle observable payload estimate T̂m (projected serial ... ly at fixed-checkpoint inference time ensures consistent scale alignment independent of training-time Q drift.
+============================================================================================
+FULL LAYOUT & XML AUDIT: KR v11 (TSN_GCL_D3QN_Sensors_Draft_kr_v11.docx)
+  Page: 12240x15840 dxa (215.9x279.4 mm), ml=979, mr=979, printable=10282 dxa
+  Tables: 39 total, errors=0, min_table_font=7.5 pt
+  Images: 7 media files, extent_overflows=0
+    word/media/image1.png: size=(2943, 1827) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image2.png: size=(3217, 1898) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image3.png: size=(3029, 2023) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image4.png: size=(2660, 1862) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image5.png: size=(3228, 2007) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image6.png: size=(2966, 1236) fmt=PNG dpi=(299.9994, 299.9994)
+    word/media/image7.png: size=(3193, 1295) fmt=PNG dpi=(299.9994, 299.9994)
+  Markup/Leak scan: 2 hits
+   ! (281, 'UNDERSCORE', [') 무차원 게이트 미스 지시자 𝕀_{missgate,s} = 𝕀(a', '상 유효 전송 시작 시각 s는 𝕀_{missgate,s} = 1이면', '영한 값이다; (d) ns ∈ ℤ_{≥0}(노드 수)는 당해 사이클', 's) 선택 직후 [sm*] ← s_m* + τ̂tx,m 및 ns_m', '* ← ns_m* + 1로 갱신한다(Algor'])
+   ! (1937, 'UNDERSCORE', ['스텝 워밍업 후 torch.set_num_threads(4) 단독 ', '인코딩: 9차원 상태를 STATE_NORM = [800, 0.25,'])
+  Newly updated passages check:
+    FOUND (1437 chars): MEC 서버 변수는 물리 단위(Wm, Bedge: Mcycles; Fedge, fedge,m: GHz = Mcycles/ms; 지연: ms)와 갱신 순서((i) 사이클 초 Bedge(t) 관측 → (ii) 사이클 t 오프로딩 서비스 → (iii) 식 (3) Lindley 갱신, 상한 1 ... − WT1) 적용)과 대조하고, 5.6절(표 14)에서 두 대표 레짐(default 및 congested_edge; 5종 전체가 아닌 핵심 2개 시나리오)에 대해 10-시드 재학습 검증을 수행한다.
+    FOUND (1238 chars): Proposition 1 (유계 운용 영역 내 Type 1 마감 미스 0% 충분조건). N1 = |ℳ1|대 Type 1 집계형 PLC 게이트웨이(Tm ∈ [16, 44] KB, Cm = 0.12 Mcycles/KB, W1,max = 5.28 Mcycles, flocal = 2.0 GHz ... 한 0.96 w1 = 1.92 ms), (b) Type 1 로컬 DVFS 비활성화(feff,m = flocal = 2.0 GHz), 또는 (c) (1 − δmax)(w1 − Tw) 슬랙 상한 적용.
+    FOUND (1802 chars): 각 후보 공유 슬롯 s ∈ {2, …, 8}에 대해 CNC는 사이클 전 추정 페이로드 T̂m(예상 전송 시간 τ̂tx,m = (um T̂m + 0.10 Qm)/Rlink, 단위 ms)과 노드 m 배정 직전의 현재 상태(slot_cursor[s], ns)를 이용해 식 (17)을 순차 평가 ... ))2)1/2). 상수 벡터(σ(xm) ≤ 10−6)에서 0을 반환해 0-나눗셈을 방지하며, 고정 체크포인트 추론 시에만 적용하므로 학습 중 Q 스케일 변동에 따른 정규화 불일치가 발생하지 않는다.

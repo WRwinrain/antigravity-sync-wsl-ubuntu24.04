@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+fig2 found at 2138
+fig3 found at 15034
+fig4 found at 24467
+fig5 found at 28836
+fig6 found at 43858
+fig7 found at 52137
+P11: Existing single-layer, offline, or myopic schemes are not designed to balance all of these coupled constraints simultaneously within a 10 ms control loop. In our evaluated environment, local-only execution on 2.0 GHz sensor SoCs incurs 99.8% vision m
+P25: Value-based DRL—DQN [46], Double DQN (DDQN) [47], and Dueling networks [48]—and policy-gradient (PG) proximal policy optimization (PPO) [33,34] power autonomous IoT/MEC control [23–25]. Closely related in decision-layer design, recent MEC-assisted fe
+P118: Limitations and future work: All findings are bounded to our single-hop analytical simulation scope: (i) single-hop star topology rather than multi-hop bridged TSN paths; (ii) analytical network/energy/queue models with an uncalibrated assumed MEC pi

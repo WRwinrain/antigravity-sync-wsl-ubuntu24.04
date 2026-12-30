@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+Top keys: ['version', 'timestamp', 'encoder_mode', 'encoder_dim', 'num_ctrl_actions', 'deterministic_eee', 'coop_reward_alpha', 'seeds', 'num_seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'milp_optimality_gap', 'training_curves', 'p1_supplementary']
+37-if str(ROOT) not in sys.path:
+38-    sys.path.insert(0, str(ROOT))
+39-
+40-from agents.baselines import (
+41-    CNCOnlyPolicy,
+42:    DDQNPolicy,
+43:    DQNPolicy,
+44-    DecoupledBestEffortPolicy,
+45-    GCLD3QNPolicy,
+46-    GCLPPOPolicy,
+47-    GreedyLeastLoadedPolicy,
+48-    IterativeCNCPolicy,
+--
+682-    ppo_250._cpu_synced = False
+683-
+684-    # 1) Default Ablations (7 variants not already in Wave 1)
+685-    abl_def: Dict[str, Dict[str, float]] = {}
+686-    def_specs = [
+687:        ("DQN (Flat 70)", dict(use_double=False, use_dueling=False, use_gcl_coord=False, encoder_mode="class_ctx", deterministic_eee=False, use_shield_mask=False, coop_reward_alpha=0.0), DQNPolicy, "DQN"),
+688:        ("DDQN (Flat 70)", dict(use_double=True, use_dueling=False, use_gcl_coord=False, encoder_mode="class_ctx", deterministic_eee=False, use_shield_mask=False, coop_reward_alpha=0.0), DDQNPolicy, "DDQN"),
+689-        ("GCL-D3QN (+Global Mean, 19-dim)", dict(use_double=True, use_dueling=True, use_gcl_coord=True, encoder_mode="global_mean", deterministic_eee=True, use_shield_mask=True, coop_reward_alpha=0.15), GCLD3QNPolicy, "GCL-D3QN (Proposed)"),
+690-        ("GCL-D3QN (w/o Class Ctx, 10-dim)", dict(use_double=True, use_dueling=True, use_gcl_coord=True, encoder_mode="lean", deterministic_eee=True, use_shield_mask=True, coop_reward_alpha=0.15), GCLD3QNPolicy, "GCL-D3QN (Proposed)"),
+691-        ("GCL-D3QN (w/o Det. EEE, 10-act)", dict(use_double=True, use_dueling=True, use_gcl_coord=True, encoder_mode="class_ctx", deterministic_eee=False, use_shield_mask=True, coop_reward_alpha=0.15), GCLD3QNPolicy, "GCL-D3QN (Proposed)"),
+692-        ("GCL-D3QN (w/o Shielded Mask)", dict(use_double=True, use_dueling=True, use_gcl_coord=True, encoder_mode="class_ctx", deterministic_eee=True, use_shield_mask=False, coop_reward_alpha=0.15), GCLD3QNPolicy, "GCL-D3QN (Proposed)"),
+693-        ("GCL-D3QN (w/o Coop, α=0)", dict(use_double=True, use_dueling=True, use_gcl_coord=True, encoder_mode="class_ctx", deterministic_eee=True, use_shield_mask=True, coop_reward_alpha=0.0), GCLD3QNPolicy, "GCL-D3QN (Proposed)"),

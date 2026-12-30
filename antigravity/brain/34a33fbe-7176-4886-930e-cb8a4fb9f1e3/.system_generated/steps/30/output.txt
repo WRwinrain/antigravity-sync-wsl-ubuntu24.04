@@ -1,0 +1,29 @@
+Command exited with code 1.
+
+Command output:
+합계 66900
+drwxr-xr-x  2 winrain winrain    4096 12월 30 15:17 .
+drwxr-xr-x 19 winrain winrain    4096 12월 30 15:33 ..
+-rw-rw-rw-  1 winrain winrain 3878767 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_en_v2.docx
+-rw-rw-rw-  1 winrain winrain 3892001 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_en_v3.docx
+-rw-rw-rw-  1 winrain winrain 4284951 12월 21 13:13 TSN_GCL_D3QN_Sensors_Draft_en_v4.docx
+-rw-rw-rw-  1 winrain winrain 4436164 12월 22 18:30 TSN_GCL_D3QN_Sensors_Draft_en_v5.docx
+-rw-rw-rw-  1 winrain winrain 4470993 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_en_v6.docx
+-rw-rw-rw-  1 winrain winrain 4407321 12월 28 16:01 TSN_GCL_D3QN_Sensors_Draft_en_v7.docx
+-rw-rw-rw-  1 winrain winrain 4420503 12월 30 11:24 TSN_GCL_D3QN_Sensors_Draft_en_v8.docx
+-rw-rw-rw-  1 winrain winrain 4423092 12월 30 13:51 TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+-rw-rw-rw-  1 winrain winrain 3867437 12월 17 11:10 TSN_GCL_D3QN_Sensors_Draft_kr_v2.docx
+-rw-rw-rw-  1 winrain winrain 3873991 12월 21 11:22 TSN_GCL_D3QN_Sensors_Draft_kr_v3.docx
+-rw-rw-rw-  1 winrain winrain 4268025 12월 21 13:17 TSN_GCL_D3QN_Sensors_Draft_kr_v4.docx
+-rw-rw-rw-  1 winrain winrain 4412222 12월 22 18:31 TSN_GCL_D3QN_Sensors_Draft_kr_v5.docx
+-rw-rw-rw-  1 winrain winrain 4444215 12월 28 13:12 TSN_GCL_D3QN_Sensors_Draft_kr_v6.docx
+-rw-rw-rw-  1 winrain winrain 4381777 12월 28 16:01 TSN_GCL_D3QN_Sensors_Draft_kr_v7.docx
+-rw-rw-rw-  1 winrain winrain 4397580 12월 30 11:24 TSN_GCL_D3QN_Sensors_Draft_kr_v8.docx
+-rw-rw-rw-  1 winrain winrain 4400586 12월 30 13:51 TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+-rw-r--r--  1 winrain winrain   52072 12월 28 11:05 v5_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   52859 12월 28 14:32 v6_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   32048 12월 28 19:06 v7_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   57521 12월 30 13:37 v8_MDPI_Sensors_Review.md
+/usr/bin/pdftoppm
+/usr/bin/gs
+/usr/bin/python3

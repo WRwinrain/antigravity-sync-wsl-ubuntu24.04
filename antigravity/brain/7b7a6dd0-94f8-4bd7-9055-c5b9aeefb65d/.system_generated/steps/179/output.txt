@@ -1,0 +1,22 @@
+The search for ""10.3390/s26154969" OR "Hierarchical model selection and control for latency-energy optimization in MEC-assisted vehicular networks"" returned the following summary:
+This is a research article published in **MDPI *Sensors*** in August 2026[1]. 
+
+* **Title:** Hierarchical Model Selection and Control for Latency-Energy Optimization in MEC-Assisted Vehicular Networks[1]
+* **Authors:** Inseok Song, Seungwoo Kang, Seyha Ros, and Seokhoon Kim[1]
+* **Journal:** *Sensors*, Vol. 26, Issue 15, Article 4969[2][1]
+* **DOI:** [10.3390/s26154969](https://doi.org/10.3390/s26154969)[2]
+
+### Summary of the Paper
+* **Core Problem:** Multi-access edge computing (MEC) enables heavy vehicular perception and decision-making tasks to be offloaded to edge servers[3]. However, conventional schemes usually assume a fixed artificial intelligence (AI) inference model, ignoring how dynamically choosing different models impacts end-to-end (E2E) latency, energy consumption, and service reliability[3].
+* **Proposed Framework:** The authors introduce a **Hierarchical Model Selection and Control (HMSC)** framework driven by Deep Reinforcement Learning (DRL)[3]:
+  * **Vehicle Layer:** Employs Multi-Agent Post-Policy Optimization (MAPPO) agents to handle subchannel assignment and energy accounting interface representations[3][4].
+  * **MEC Layer:** Uses a centralized Soft Actor-Critic (SAC) agent under Software-Defined Networking (SDN) orchestration to adaptively choose between lightweight or high-fidelity AI models and allocate computational resources[3][4].
+* **Performance Outcomes:** Guided by a composite objective function (accounting for normalized E2E latency, energy consumption, and deadline-violation penalties), the framework dynamically shifts behavior—favoring high-fidelity models under light traffic loads and lightweight models during congestion—thereby outperforming static inference and non-hierarchical DRL baselines in deadline satisfaction ratios and overall latency-energy trade-offs[3].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSGLQkATiV6pazoc_6SPr_q2dVYzArPifPuXTLWv5OOLxpprX_vtUYrWEqDzRzHPT-V6KLsAqHol3bFKAZH2ge62Nw93v1SWykAFhCfaHcCW6YtkEck7IAQ0ba6jF9_k6xctVbNJdmaxe33wMJ_YzVi-oK7sXIo8dBr_g2oWw=)
+[2] [scilit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES9BHWcEtHGImDkaHFp_aChhNbCd9qMY-haSDBOF-ws5oTqAzfEOXc5mVClegg0-HVsVcDLsPygNaGICTsyldlKG_eQHGz06BvSmxnxxQo-2f1Hf0W0QKxJPcDliZCB-PAFL4Uzv-PBe6A2Xo4K98PsgjY-NYe2v92)
+[3] [proquest.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxm2AttoWpHeZaS-EcaWDH3nrMngJWlvBSvlCNq8bb0WwdM35EE7QV8bUYAJ-u4EtovcOljSJ8qT1ODQMT2XZgboPUPYJxy9jvlfv4ImELqrYSLvidDa0pMvvBgI_1BovmQ2DJRRJXy6qoUouJ2Fz6D8sW3UwoOWYwt_-Ufhr8ekvkPmR6CGW1g2aWnEGRR5VlhhJbkVdtQXUHz77Z0w==)
+[4] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDY2llzC8YOLnzCpk-UaV5XwKRqzdDwxcX1Gst837HgFstUBLNj6KVqZxqU7z_ewysALa3FzXf5MuuHqy0z6lW2pbTQt2BFGa0AGZjrvA_dcJQHp6qNA3EOisMI2PILA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

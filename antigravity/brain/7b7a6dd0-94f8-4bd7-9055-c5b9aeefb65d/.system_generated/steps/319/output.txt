@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+=== EN Table 13 ===
+Deployment Condition / Perturbation | GCL-D3QN (Rep / T2M%) | CNC-Only (Rep / T2M%) | GCL-PPO (Rep / T2M%) | GCL T1M% | GCL TSN%
+Ideal Baseline (δ=0%, σsync=0 μs, K=10 ms) | -3.36 / 11.58% | -5.91 / 20.69% | -10.71 / 14.65% | 0.00% | 98.7%
+Payload Prediction Noise (±10%) | -3.71 / 11.90% | -6.68 / 22.13% | -11.10 / 14.83% | 0.00% | 97.8%
+Payload Prediction Noise (±20%, θctrl=0.85) | -4.33 / 12.54% | -7.70 / 23.47% | -11.42 / 14.80% | 0.48% | 97.1%
+↳ Analytical Margin θctrl=0.80 (±20% Noise) | -4.44 / 13.16% | -7.85 / 24.24% | -11.57 / 15.58% | 0.00% | 97.1%
+IEEE 802.1AS Clock Drift (σsync=50 μs) | -3.77 / 12.04% | -6.43 / 21.27% | -11.34 / 15.19% | 0.00% | 98.1%
+IEEE 802.1AS Clock Drift (σsync=100 μs) | -4.25 / 12.61% | -6.96 / 21.83% | -11.96 / 15.73% | 0.00% | 97.5%
+Semi-Static GCL Reconfig Period (K=20 ms) | -11.88 / 23.31% | -12.42 / 29.02% | -22.03 / 27.14% | 0.00% | 87.5%
+Semi-Static GCL Reconfig Period (K=50 ms) | -15.36 / 30.27% | -15.24 / 33.76% | -26.30 / 34.91% | 0.00% | 80.9%
+Semi-Static GCL Reconfig Period (K=100 ms) | -16.48 / 32.31% | -16.00 / 34.94% | -27.70 / 37.15% | 0.00% | 78.5%
+=== EN Table 16 ===
+Perturbation Condition (default) | Oracle-DVFS GCL (Rep / T2M%) | Causal-DVFS GCL (Rep / T2M%) | Causal vs. Oracle (ΔR / ΔT2M) | Causal CNC-Only (Rep) | GCL T1M% | Causal GCL vs. C1
+Nominal (δ = 0%, σsync = 0 μs) | -3.36 / 11.58% | -3.36 / 11.58% | 0.000 / 0.00 pp | -5.91 | 0.00% | +2.55 R (Exact causal)
+Clock Drift (σsync = 100 μs, δ = 0%) | -4.25 / 12.61% | -4.26 / 12.60% | -0.01 / -0.01 pp | -6.98 | 0.00% | +2.72 R (Drift inv.)
+Payload Noise (δ = ±10%, θctrl = 0.85) | -3.71 / 11.90% | -4.27 / 13.43% | -0.56 / +1.53 pp | -7.28 | 0.00% | +3.01 R
+Payload Noise (δ = ±20%, θctrl = 0.80) | -4.44 / 13.16% | -6.06 / 17.17% | -1.62 / +4.02 pp | -9.22 | 0.00% | +3.16 R
+Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof)
+Scenario & Cond. (iv) Option | GCL-D3QN (θ=0.85 → 0.80) | CNC-2Pass (θ=0.85 → 0.80) | CNC-Only Rep (0.85 → 0.80) | GCL T1M% (0.85 → 0.80) | Max T1 (θ=0.80) | Evaluation Scope
+default | T1-DVFS On (Causal) | -6.44/17.17% → -6.60/17.82% | -8.36/23.37% → -8.48/24.13% | -9.63 → -9.81 | 0.44% → 0.00% | 1.995 ms | Empirical stress
+strict_deadline | T1-DVFS On (Causal) | -5.00/30.28% → -5.40/32.72% | -5.67/33.50% → -5.98/35.72% | -6.28 → -6.63 | 0.49% → 0.00% | 1.994 ms | Empirical stress
+congested_edge | T1-DVFS On (Causal) | -20.58/51.22% → -20.91/52.32% | -25.45/63.66% → -25.56/64.23% | -26.68 → -26.64 | 0.44% → 0.00% | 1.995 ms | Empirical stress
+congested_edge | T1-DVFS Off (Cond. iv-b) | θ=0.80: -20.91±3.03 / 52.32% | — (Prop. 1 iv-b GCL check) | — | 0.00% (θ=0.80) | 1.9946 ms | Cond. iv-b + drift
+=== EN Table 18A ===
+Scenario | Upper Offloader | Lower Slot Mapper | Rep (Mean±Std) | T2M% (Mean±Std) | T2 P99 | TSN% / T1M% | pW vs. Prop. (Rep/T2M)
+default | D3QN (Learned) | CNC Soft-Pack | -3.36±0.92 | 11.58±2.05% | 17.82 ms | 98.7% / 0.00% | Reference (Proposed)
+default | D3QN (Learned) | Round-Robin (RR) | -15.15±0.89 | 33.41±1.62% | 21.11 ms | 83.5% / 0.00% | 0.0020 / 0.0020 (10/10)
+default | CNC-Only (Myopic) | CNC Soft-Pack | -5.91±0.34 | 20.69±0.93% | 18.62 ms | 98.8% / 0.00% | 0.0020 / 0.0020 (10/10)
+default | CNC-Only (Myopic) | Round-Robin (RR) | -15.32±0.27 | 36.35±0.71% | 20.96 ms | 84.2% / 0.00% | 0.0020 / 0.0020 (10/10)
+congested_edge | D3QN (Learned) | CNC Soft-Pack | -17.77±3.25 | 46.39±6.89% | 22.76 ms | 98.8% / 0.00% | Reference (Proposed)
+congested_edge | D3QN (Learned) | Round-Robin (RR) | -30.54±3.74 | 64.24±5.86% | 25.84 ms | 84.2% / 0.00% | 0.0020 / 0.0020 (10/10)
+congested_edge | CNC-Only (Myopic) | CNC Soft-Pack | -23.26±0.63 | 61.50±1.20% | 23.30 ms | 98.9% / 0.00% | 0.0020 / 0.0020 (10/10)
+congested_edge | CNC-Only (Myopic) | Round-Robin (RR) | -27.79±0.48 | 61.72±0.89% | 25.04 ms | 85.9% / 0.00% | 0.0020 / 0.0020 (10/10)
+=== EN Table A1 R2 ===
+vs. Vanilla D3QN (Flat 70) | -11.66 | +8.35 [+6.92, +9.78] | <0.0001 / 0.0020 | +4.16 | 10/10 | -16.58 pp (<0.0001)
+=== EN P106 snippet (Table 16/18) ===
+Table 16 evaluates deployable causality and empirical safety stress: (A) Deployable Causal-DVFS vs. Oracle-DVFS—0.000 diff at δ = 0% (exact nominal causality) and negligible drift sensitivity (−4.26 vs. −4.25 at 100 μs), with +1.53/+4.02 pp T2M penalty at ±10/20% noise while preserving 0.00% observed T1M (θctrl = 0.80) and beating Causal CNC-Only by +3.01/+3.16 R; and (B) Empirical Compound Safety Stress (±20% noise + 100 μs drift + Causal-DVFS, 36,000 cycles/preset)—with Type 1 Causal-DVFS enabled (empirical test outside Proposition 1's εsync = 0 proof), θctrl = 0.85 yields 0.44–0.49% T1M (max 2.119 ms vs. the Case-1 analytical ceiling 2.125 ms) and θctrl = 0.80 yields 0.00% observed T1M (max 1.994–1.995 ms); explicitly enforcing Proposition 1 Condition (iv-b) (disabling Type 1 DVFS) on congested_edge gives identical reward (−20.91), 0.00% observed T1M, and max 1.9946 ms. Table 17 isolates queue and merge-overhead sensitivities: (Part A) replacing virtual Equation (2) with the analytical Lindley-type deadline-window service approximation Sm(t) = (wm/τtot,m)Tm leaves default virtually unchanged (−3.37/11.62% vs. −3.36/11.58%, T1M 0.00%), while non-zero Qm(0) ∈ {100, 300} KB and high-persistence coefficients preserve rank-1 on both presets; on bottlenecked congested_edge under zero-shot Lindley-type dynamics without retraining, GCL-D3QN still cuts T2M by −6.92 pp (51.85% vs. 58.77%, T1M 0.00%) while mean reward dips (−23.12 vs. −22.36) due to un-decayed backlog accumulation on u = 0 local nodes; and (Part B) evaluating all three Type 2 partial-offloading merge delays τmerge ∈ {0.5, 1.0, 1.5} ms in Equation (7) widens GCL-D3QN's margin over CNC-2Pass to 9–10/10 wins on default and 10/10 wins on heavy_vision (pW = 0.0020–0.0039). Finally, Table 18 evaluates structural role separation and cross-M transfer: (Part A) across all four combinations of the 2×2 design under identical 10-seed CRN streams, replacing deterministic CNC soft-packing with Round-Robin degrades TSN compliance by ~15 pp and inflates default T2M from 11.58% to 33.41%, while replacing learned D3QN offloading with myopic CNC-Only nearly doubles T2M to 20.69% (all pairwise pW = 0.0020, 10/10 wins), showing that the learned offloading planner and deterministic CNC soft-packing provide complementary contributions; and (Part B) cross-M zero-shot transfer from default (M = 15) preserves 0.00% observed T1M and transfers to a larger node population under a fixed traffic-class composition (M = 30 large_scale: −8.13/19.85%, P99 18.76 ms, TSN 88.9%, beating CNC-Only −10.41/28.17% at pW = 0.0039 while trailing native M = 30 −7.68/18.65% at pW = 0.0195/0.0059), whereas a substantial class-mix shift degrades zero-shot performance (M = 20 heavy_vision: −21.34/33.77%, P99 23.40 ms vs. native −15.31/24.55%, pW = 0.0039; tying CNC-Only reward −21.61 at pW = 0.8457)—demonstrating limited scale transfer rather than generalization across arbitrary heterogeneous compositions.

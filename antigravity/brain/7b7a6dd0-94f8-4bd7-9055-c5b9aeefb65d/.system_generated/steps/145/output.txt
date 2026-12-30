@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:241:                    missed_current_cycle_gate = False
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:244:                    missed_current_cycle_gate = False
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:247:                    missed_current_cycle_gate = True
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:250:                if missed_current_cycle_gate:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:252:                intra_slot_queue_wait = max(
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:260:                if slot_overflow_ms <= 1e-4 and not missed_current_cycle_gate:
+/home/winrain/projects/mynetsim/envs/tsn_switch.py:291:                total_wait_ms = base_gate_wait + intra_slot_queue_wait + cycle_rollover_wait
+grep: /home/winrain/projects/mynetsim/envs/__pycache__/tsn_switch.cpython-312.pyc: 바이너리 파일 일치함
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:87:        missed_gate_all = (a_col > self._slot_open_ms) & (
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:94:            np.where(~missed_gate_all, 0.0, (self.cfg.t_cycle_ms - a_col) + self._slot_open_ms),
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:124:            "missed_gate_all": missed_gate_all,
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:148:        missed_m = pre["missed_gate_all"][m]    # (4, 7)
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:154:        intra_wait = np.maximum(0.0, slot_cursor_ms - open_arr_m)
+/home/winrain/projects/mynetsim/agents/cnc_coordinator.py:155:        tot_wait = base_wait_m + intra_wait + overflow_ms * float(self.cfg.overflow_penalty_factor)
+grep: /home/winrain/projects/mynetsim/agents/__pycache__/cnc_coordinator.cpython-312.pyc: 바이너리 파일 일치함

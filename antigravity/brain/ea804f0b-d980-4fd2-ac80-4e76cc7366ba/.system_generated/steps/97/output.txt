@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 41
+    errors.append(f"T[{idx}] non-canonical tblPr order: {[t.split(\"}\")[-1] for t in tags]}")
+                                                                   ^
+SyntaxError: unexpected character after line continuation character

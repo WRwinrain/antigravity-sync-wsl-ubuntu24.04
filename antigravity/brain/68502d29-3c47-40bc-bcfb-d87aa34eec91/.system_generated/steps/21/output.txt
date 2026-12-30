@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Extracted 621 prompts across 57 conversations (API had 58).

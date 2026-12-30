@@ -1,0 +1,15 @@
+Command exited with code 1.
+
+Command output:
+[EN Abstract] Whitespace tokens: 195, MS-Word words: 191
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 311, in <module>
+    main()
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 300, in main
+    apply_en_v15_updates(doc_en)
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 205, in apply_en_v15_updates
+    insert_formatted_replacement_in_run(
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 83, in insert_formatted_replacement_in_run
+    assert target_r is not None, f"[{label}] Target run not found for {old_s!r}"
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: [EN Sec 5.4 P88] Target run not found for '(1.68 ms vs. 2.40 ms for CNC-Only, 1.43× faster)'

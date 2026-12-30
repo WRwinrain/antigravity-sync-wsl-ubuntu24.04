@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+KR P[5]: [국문 요약] 산업용 사물인터넷(IIoT) 네트워크는 공유 유선 결정론적 링크에서 경성 실시간 제어(Type 1), 버스트 비전(Type 2), 상태감시(Type 3) 트래픽을 동시에 수용해야 한다. 본 논문은 학습 기반 오프로딩과 결정론적 네트워크 제어를 분리한 유선 Time-Sensitive Networking(TSN)–모바일 엣지 컴퓨팅(MEC) 계층적 공동 설계 프레임워크 GCL-D3
+KR P[31]: Type 1의 2.0 ms 경성 마감과 인과성을 유지하기 위해 CNC는 등시 시간 트리거 센싱 스케줄을 활용해 사이클 t − 1 말미에 차기 사이클 t 예약 메타데이터(추정 페이로드 T̂m, 예정 도착 오프셋 am, 잔류 백로그, 현재 Bedge(t) 및 사이클 수준 버스트 플래그 bburst(t); <64 B/노드, 5 Gbps의 <0.01%)로 스위치 송출 GCL과 단말 제어 명령(um*
+KR P[39]: 데이터 병렬 부분 오프로딩 um ∈ {0, 0.25, 0.50, 0.75, 1.0}과 공유 송출 슬롯 sm ∈ {2, …, 8}(Type 1은 연속 Protected Window Slot 0–1 [0, 2.0] ms 격리·75% 부하 분산) 선택 시 총 네트워크 지연 τnet,m = DGCL,wait,m + τtx,m + Dprop(um = 0이면 0)는 식 (1)을 따른다. 구체적으로 Db
+KR P[40]: MEC 서버 변수는 물리 단위(Wm, Bedge: Mcycles; Fedge, fedge,m: GHz = Mcycles/ms; 지연: ms)와 갱신 순서((i) 사이클 초 Bedge(t) 관측 → (ii) 사이클 t 오프로딩 서비스 → (iii) 식 (3) Lindley 갱신, 상한 1.5·Fedge·Tcycle)를 따른다. 여기서 명목 순간 MEC 용량과 사이클 수준 유효 이월 큐 서비스 
+KR P[41]: 식 (5)의 um Wm 소거는 비전 혼잡 외부효과와 Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc,base,m < τoff,m이면 DVFS가 feff,m을 0.45 flocal까지 낮추며(식 (6): 0.2 ms 하한, 0.96 wm 상한), 로컬 스톨 τstall,m = 𝕀(um < 0.25)·(0.04 Qm/flocal),
+KR P[50]: 각 센서의 9차원 노드별 시뮬레이터 상태 벡터 st,m = [T̂m, Cm, wm, vm, Qm, τrem,m, τtot,m(t − 1), Dedge,q(t), bburst(t)](전체 결합 상태 St ∈ ℝM×9, 정규화 [800, 0.25, 100, 300, 1000, 10, 30, 10, 1]; 표 4 Part A)에 3차원 클래스 문맥과 1차원 정규화 위치 인덱스를 결합해 13차원 확
+KR P[57]: 하위 CNC는 (−vm, wm, am) 순으로 노드를 순회한다. (1) Type 1 안전 쉴드는 (τ̂loc,full,m, wm, Qm)에 따라 τ̂loc,full,m > θctrl·wm(기본 0.85 → 1.70 ms) 또는 Qm > 1.0 KB 시 um* = 0.50, em* = 1을 연속 Protected Window Slot 0–1(arr_slot = clip(⌊am/Tslot⌋, 0
+KR P[58]: 각 후보 공유 슬롯 s ∈ {2, …, 8}에 대해 CNC는 사이클 전 추정 페이로드 T̂m(예상 전송 시간 τ̂tx,m = (um T̂m + 0.10 Qm)/Rlink, 단위 ms)과 노드 m 배정 직전의 현재 상태(slot_cursor[s], ns)를 이용해 식 (17)을 순차 평가한다: (a) 무차원 게이트 미스 지시자 𝕀miss,gate,s = 𝕀(am > topen,s ∧ am + 
+KR P[100]: 먼저 10개 시드 Zero-Shot CRN 검증(표 13, 그림 7)을 통해 세 가지 배포 비이상성을 평가하였다. ±20% i.i.d. 균일 승법 페이로드 오차를 노드·사이클별로 T̂m에만 적용(예정 am·버스트 플래그 bburst(t) 미교란; 식 (6) 기본 DVFS)한 결과, CNC-Only(ΔR = -1.78) 대비 GCL-D3QN(ΔR = -0.96)이 1.86배 강건하며, Prop
+KR P[108]: 셋째, 표 15–18은 5.1절에서 학습된 최종 에피소드(ep = 250) 체크포인트를 재학습 없이 평가한 10-시드 다중 검증 결과를 정리한다(각 실험의 체크포인트 출처·재학습 여부·변경 파라미터·CRN 시드 설정은 부록 B 표 A2 수록). 표 15는 프로토콜 수준 모델 충실도를 두 파트로 검증한다: (A) 프레임 MTU·가드밴드·게이트 폐쇄—세 정책 모두 전 행 T1M 0.00%를 유지
+KR P[112]: *양 파트는 5.1절에서 학습된 최종 에피소드(ep = 250) 체크포인트를 재학습 없이 10개 독립 CRN 시드(시드당 30 에피소드; 표 A2 참조)로 평가하였다. Part A: 인과적 DVFS는 사이클 시작 전 CNC가 관측 가능한 추정 페이로드 T̂m·무드리프트 가정(εsync = 0)·백로그 정보로 예측한 τ̂off,m만으로 feff,m을 사전 결정한다. Part B: σsync =
+KR P[119]: 모델 충실도, 인과성, 실시간성 및 큐 민감도: 표 15–17은 네 가지 공학적 시사점을 제공한다. 첫째, 1,500 B UDP/IPv4 프레임 분할·가드밴드·엄격 9 ms 폐쇄(표 15A) 및 식 (7)의 Type 2 ROI 병합 지연(τmerge ∈ {0.5, 1.0, 1.5} ms, 표 17B)을 반영할수록 GCL-D3QN의 CNC-2Pass 대비 우위가 확대(최대 10/10 전승, p
+KR P[120]: 한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 비보정 가정 MEC 파이프라인 효율(ηedge = 0.92) 및 하드웨어 실측 PHY 트레이스·하드웨어 FIFO 단말 큐 검증·스위치/MEC 에너지 목적함수 통합·802.1Qbu 프레임 선점 미포함, (iii) 공장 패킷 캡처가 아닌 대표 가정 워크로드(표 2),
+KR P[122]: 본 논문은 상위 5-행동 Dueling Double DQN 오프로딩 계획기(13차원 확장 정책 입력, 70M → 5M 학습 행동 공간)와 하위 결정론적 CNC 계층(Type 1 안전 쉴드, IEEE 802.1Qbv 송출 슬롯 매퍼, 병렬 슬랙 DVFS, 결정론적 IEEE 802.3az EEE)을 분리 통합한 GCL-D3QN을 제안하였다. 단일 홉 해석적 시뮬레이션에서 M별 독립 학습된 5종 
+KR P[131]: Proposition 1 (유계 운용 영역 내 Type 1 마감 미스 0% 충분조건). N1 = |ℳ1|대 Type 1 집계형 PLC 게이트웨이(Tm ∈ [16, 44] KB, Cm = 0.12 Mcycles/KB, W1,max = 5.28 Mcycles, flocal = 2.0 GHz, am ∈ [0, 1.0] ms, w1 = 2.0 ms)가 5 Gbps 송출 링크(Rlink = 625 K
+KR P[132]: 증명 (순수 대수 증명; 실험 가정 미사용). Qm(t) = 0을 귀납 가정한다(기저 Qm(0) = 0, 조건 (i)). (Case 1: um* = 0.00) 쉴드 규칙 τ̂loc,full,m ≤ θctrl w1과 T̂m ≥ (1 − δmax) Tm으로부터 τtot,m = (Tm Cm)/flocal ≤ (θctrl/(1 − δmax)) w1 ≤ w1 (조건 (i)). (Case 2: um* 
+KR P[133]: 참고 (형식 증명과 경험적 검증의 분리 및 실패 경계). 5.6절 실측치는 위 εsync = 0 형식 증명과 엄격히 별개의 경험적 검증이다: 정상 60,000 사이클(δmax = 0, εsync = 0, θctrl = 0.85) 실측 최대 1.6998–1.7000 ms는 Case 1 해석 상한 θctrl w1 = 1.7000 ms와 일치한다. 조건 (i) 위반(δmax = 0.20, θctr
+KR P[185]: 43. Panda, S.K.; Lin, M.; Zhou, T. Energy-efficient computation offloading with DVFS using deep reinforcement learning for time-critical IoT applications in edge computing. IEEE Internet Things J. 2023, 10, 6611–6621. ht
+KR P[186]: 44. Li, X.; Zhou, T.; Wang, H.; Lin, M. Energy-efficient computation with DVFS using deep reinforcement learning for multi-task systems in edge computing. IEEE Trans. Sustain. Comput. 2025, 10, 1116–1127. https://doi.org

@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== EN inline shapes (7) ===
+  Fig#1: rId=rId18, partname=/word/media/image5.png, size=803020 bytes
+  Fig#2: rId=rId19, partname=/word/media/image6.png, size=714036 bytes
+  Fig#3: rId=rId20, partname=/word/media/image7.png, size=676252 bytes
+  Fig#4: rId=rId21, partname=/word/media/image8.png, size=627436 bytes
+  Fig#5: rId=rId22, partname=/word/media/image9.png, size=788990 bytes
+  Fig#6: rId=rId23, partname=/word/media/image10.png, size=500575 bytes
+  Fig#7: rId=rId24, partname=/word/media/image11.png, size=455269 bytes
+=== KR inline shapes (7) ===
+  Fig#1: rId=rId9, partname=/word/media/image1.png, size=803020 bytes
+  Fig#2: rId=rId10, partname=/word/media/image2.png, size=714036 bytes
+  Fig#3: rId=rId11, partname=/word/media/image3.png, size=676252 bytes
+  Fig#4: rId=rId12, partname=/word/media/image4.png, size=627436 bytes
+  Fig#5: rId=rId13, partname=/word/media/image5.png, size=788990 bytes
+  Fig#6: rId=rId14, partname=/word/media/image6.png, size=500575 bytes
+  Fig#7: rId=rId15, partname=/word/media/image7.png, size=455269 bytes

@@ -1,0 +1,4 @@
+Command was terminated by signal or canceled.
+
+Command output:
+[EN] Renumbered 30 table references (15C/15D/16/17 -> 16A/16B/17/18)

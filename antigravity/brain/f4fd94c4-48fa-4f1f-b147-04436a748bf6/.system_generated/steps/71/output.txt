@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+KR extracted: 186 paras, 38 tables, 537 lines -> /home/winrain/.gemini/antigravity/brain/f4fd94c4-48fa-4f1f-b147-04436a748bf6/scratch/v8_kr_extracted.txt

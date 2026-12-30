@@ -1,0 +1,13 @@
+Command exited with code 1.
+
+Command output:
+[EN] Renumbered 30 table references (15C/15D/16/17 -> 16A/16B/17/18)
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 1332, in <module>
+    build_en_v10()
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 1082, in build_en_v10
+    upgrade_all_tables_readability(doc, is_kr=False)
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 712, in upgrade_all_tables_readability
+    assert id(tbl._tbl) not in matched_ids, f"Duplicate table match for {needle!r}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Duplicate table match for 'Local-Only'

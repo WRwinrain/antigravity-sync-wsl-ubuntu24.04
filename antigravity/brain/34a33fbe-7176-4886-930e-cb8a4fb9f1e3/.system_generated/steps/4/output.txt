@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+합계 8852
+drwxr-xr-x 19 winrain winrain    4096 12월 30 15:17  .
+dr-xr-xr-x  3 winrain winrain      60 12월 30 15:27  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 22 18:33  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  2 winrain winrain    4096 12월 17 10:54  .licenses
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-rw-rw-  1 winrain winrain 4426830 12월 30 15:13  TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+-rw-rw-rw-  1 winrain winrain 4404422 12월 30 15:13  TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 28 15:11  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   12877 12월 28 15:09  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 28 15:10  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  8 winrain winrain    4096 12월 28 15:16  paper_figures
+drwxr-xr-x  2 winrain winrain    4096 12월 30 15:17  paper_old
+drwxr-xr-x  2 winrain winrain   12288 12월 28 11:11  paper_references
+drwxr-xr-x  3 winrain winrain    4096 12월 30 14:49  paper_scripts
+drwxr-xr-x  2 winrain winrain    4096 12월 28 11:07  paper_templates
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx 13 winrain winrain    4096 12월 28 15:11  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+-rw-r--r--  1 winrain winrain   33941 12월 30 14:33  v9_MDPI_Sensors_Review.md
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'

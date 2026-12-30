@@ -1,0 +1,31 @@
+Duration: 29s
+Command exited with code 0.
+
+Command output:
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-himm0jpa because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+=== Table 11 (T29) ===
+Scenario | Model Variant | |Am| | n | Rep ↑ | T2 Miss ↓ | T2P99
+default | DQN (Flat 70, 13-dim) | 70 | 10 | -12.26±4.07 | 27.49±9.73% | 19.34
+ | DDQN (Flat 70, 13-dim) | 70 | 10 | -12.64±3.20 | 29.88±7.37% | 18.67
+ | Vanilla D3QN (Flat 70, 13-dim) | 70 | 10 | -11.70±1.77 | 28.16±4.79% | 18.94
+ | GCL-PPO (1,000 ep, 4× tuned)* | 5 | 10 | -10.50±0.52 | 14.27±1.20% | 18.09
+ | CNC-Only (No RL, uinit=0.65) | 5 | 10 | -5.91±0.34 | 20.69±0.93% | 18.62
+ | CNC-2Pass (Iter. Best-Response | 5 | 10 | -4.10±0.34 | 15.77±0.93% | 18.13
+ | GCL-D3QN (+Global Mean, 19-dim | 5 | 10 | -3.15±0.27 | 11.04±0.69% | 17.54
+ | GCL-D3QN (w/o Class Ctx, 10-di | 5 | 10 | -3.28±0.51 | 11.27±1.10% | 17.63
+ | GCL-D3QN (w/o Det. EEE, 10-act | 10 | 10 | -3.36±0.28 | 11.52±0.68% | 17.60
+ | GCL-D3QN (w/o Shielded Mask) | 5 | 10 | -3.24±0.40 | 11.36±1.00% | 17.60
+ | GCL-D3QN (w/o Coop, α=0) | 5 | 10 | -3.10±0.39 | 11.10±1.11% | 17.53
+ | GCL-D3QN (Proposed, 13d/5a) | 5 | 10 | -3.36±0.92 | 11.58±2.05% | 17.82
+congested_edge | CNC-Only (No RL, uinit=0.65) | 5 | 10 | -23.26±0.63 | 61.50±1.20% | 23.30
+ | CNC-2Pass (Iter. Best-Response | 5 | 10 | -22.07±0.72 | 58.33±1.48% | 23.36
+ | GCL-PPO (1,000 ep, 4× tuned)* | 5 | 10 | -55.31±20.07 | 80.83±14.81% | 31.20
+ | GCL-D3QN (+Global Mean, 19-dim | 5 | 10 | -18.08±2.56 | 46.73±5.02% | 22.92
+ | GCL-D3QN (w/o Class Ctx, 10-di | 5 | 10 | -18.34±1.97 | 47.37±4.29% | 23.02
+ | GCL-D3QN (w/o Det. EEE, 10-act | 10 | 10 | -18.96±2.69 | 47.88±5.77% | 22.95
+ | GCL-D3QN (w/o Shielded Mask) | 5 | 10 | -18.74±3.40 | 48.23±7.33% | 22.95
+ | GCL-D3QN (w/o Coop, α=0) | 5 | 10 | -19.29±3.60 | 49.45±7.14% | 23.29
+ | GCL-D3QN (Proposed, 13d/5a) | 5 | 10 | -17.77±3.25 | 46.39±6.89% | 22.76
+Vanilla D3QN default       : OLD R=-15.4407 T2M=37.969% | NEW R=-15.4474 T2M=37.969% | dR=-0.00670
+Vanilla D3QN congested_edge: OLD R=-30.2490 T2M=61.833% | NEW R=-30.2649 T2M=61.833% | dR=-0.01591

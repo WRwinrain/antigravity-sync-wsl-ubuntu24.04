@@ -1,0 +1,18 @@
+Duration: 1m24s
+Command exited with code 0.
+
+Command output:
+default                  | GCL-D3QN     | off=11675 | miss=    0 (diff>0:   0, max=0.000ms, cur>cls:   0) | cur_ovf(!miss)=  171
+default                  | Vanilla-D3QN | off=13182 | miss=   29 (diff>0:  17, max=0.993ms, cur>cls:   5) | cur_ovf(!miss)= 2288
+heavy_vision             | GCL-D3QN     | off=18797 | miss=    0 (diff>0:   0, max=0.000ms, cur>cls:   0) | cur_ovf(!miss)= 1526
+heavy_vision             | Vanilla-D3QN | off=20400 | miss=    6 (diff>0:   4, max=0.990ms, cur>cls:   2) | cur_ovf(!miss)= 5660
+strict_deadline          | GCL-D3QN     | off=11251 | miss=    0 (diff>0:   0, max=0.000ms, cur>cls:   0) | cur_ovf(!miss)=   68
+strict_deadline          | Vanilla-D3QN | off=14400 | miss=   19 (diff>0:   8, max=0.804ms, cur>cls:   1) | cur_ovf(!miss)= 1468
+congested_edge           | GCL-D3QN     | off=11675 | miss=    0 (diff>0:   0, max=0.000ms, cur>cls:   0) | cur_ovf(!miss)=  152
+congested_edge           | Vanilla-D3QN | off=13181 | miss=   49 (diff>0:  33, max=1.069ms, cur>cls:  14) | cur_ovf(!miss)= 1981
+large_scale              | GCL-D3QN     | off=22010 | miss=    0 (diff>0:   0, max=0.000ms, cur>cls:   0) | cur_ovf(!miss)= 2193
+large_scale              | Vanilla-D3QN | off=23869 | miss=   18 (diff>0:  12, max=2.018ms, cur>cls:   6) | cur_ovf(!miss)= 6378
+default[noise20+100us]   | GCL-D3QN     | off=11635 | miss=   60 (diff>0:  10, max=0.584ms, cur>cls:   0) | cur_ovf(!miss)=  285
+default[noise20+100us]   | Vanilla-D3QN | off=13168 | miss=   35 (diff>0:  27, max=1.162ms, cur>cls:   7) | cur_ovf(!miss)= 2266
+default[frozenK10]       | GCL-D3QN     | off=11675 | miss= 2252 (diff>0:1065, max=1.773ms, cur>cls:  10) | cur_ovf(!miss)=  331
+default[frozenK10]       | Vanilla-D3QN | off=13182 | miss=   29 (diff>0:  17, max=0.993ms, cur>cls:   5) | cur_ovf(!miss)= 2288

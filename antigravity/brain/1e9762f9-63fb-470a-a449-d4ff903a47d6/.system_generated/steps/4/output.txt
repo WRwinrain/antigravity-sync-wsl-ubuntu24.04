@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+합계 9044
+drwxr-xr-x 19 winrain winrain    4096 12월 30 14:33  .
+dr-xr-xr-x  3 winrain winrain      60 12월 30 14:35  ..
+drwxr-xr-x  8 winrain winrain    4096 12월 22 18:33  .git
+-rw-r--r--  1 winrain winrain     319 12월  1 14:15  .gitignore
+drwxr-xr-x  2 winrain winrain    4096 12월 17 10:54  .licenses
+drwxr-xr-x  6 winrain winrain    4096 11월  2 14:17  .venv
+drwxr-xr-x  2 winrain winrain    4096 12월  1 11:24  .vscode
+-rw-r--r--  1 winrain winrain   12414 12월  1 14:07  README.md
+-rw-r--r--  1 winrain winrain      25 12월 30 14:33  Sensors_v9_최초투고_잔여수정사항.md:Zone.Identifier
+-rw-rw-rw-  1 winrain winrain 4423092 12월 30 13:51  TSN_GCL_D3QN_Sensors_Draft_en_v9.docx
+-rw-rw-rw-  1 winrain winrain 4400586 12월 30 13:51  TSN_GCL_D3QN_Sensors_Draft_kr_v9.docx
+drwxrwxrwx  2 winrain winrain    4096 12월 28 15:11  __pycache__
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:36  agents
+-rw-r--r--  1 winrain winrain   34572 12월  7 14:43  compare_scenarios.py
+-rw-r--r--  1 winrain winrain   12877 12월 28 15:09  config.py
+drwxr-xr-x  3 winrain winrain    4096 11월  2 12:58  envs
+drwxr-xr-x  3 winrain winrain    4096 12월 28 15:10  experiments
+-rw-r--r--  1 winrain winrain    6052 12월  8 13:58  main.py
+drwxr-xr-x  8 winrain winrain    4096 12월 28 15:16  paper_figures
+drwxr-xr-x  2 winrain winrain    4096 12월 30 13:52  paper_old
+drwxr-xr-x  2 winrain winrain   12288 12월 28 11:11  paper_references
+drwxr-xr-x  3 winrain winrain    4096 12월 30 13:50  paper_scripts
+drwxr-xr-x  2 winrain winrain    4096 12월 28 11:07  paper_templates
+-rw-r--r--  1 winrain winrain      33 11월  2 14:02  requirements.txt
+drwxrwxrwx 13 winrain winrain    4096 12월 28 15:11  result_scenarios
+drwxr-xr-x 19 winrain winrain    4096 12월  7 15:10  results
+-rwxr-xr-x  1 winrain winrain     213 11월 23 15:03  run.sh
+-rw-r--r--  1 winrain winrain   20233 12월 14 16:10  run_full_evaluation.py
+drwxr-xr-x  3 winrain winrain    4096 12월 14 14:39  utils
+-rw-r--r--  1 winrain winrain   52072 12월 28 11:05  v5_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   52859 12월 28 14:32  v6_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   32048 12월 28 19:06  v7_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   57521 12월 30 13:37  v8_MDPI_Sensors_Review.md
+-rw-r--r--  1 winrain winrain   33941 12월 30 14:33  v9_MDPI_Sensors_Review.md
+drwxr-xr-x  2 winrain winrain    4096 12월  7 16:26 '참고 문헌'

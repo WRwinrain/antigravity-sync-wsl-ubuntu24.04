@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+합계 132
+drwxr-xr-x  8 winrain winrain  4096 12월 28 15:16 .
+drwxr-xr-x 19 winrain winrain  4096 12월 30 17:08 ..
+-rw-r--r--  1 winrain winrain  2270 12월 14 17:31 README.md
+-rw-r--r--  1 winrain winrain    85 12월 14 17:31 __init__.py
+drwxrwxrwx  2 winrain winrain  4096 12월 30 14:45 __pycache__
+-rw-r--r--  1 winrain winrain 18169 12월 30 14:45 fig_architecture.py
+-rw-r--r--  1 winrain winrain 59224 12월 28 15:21 fig_results.py
+-rw-r--r--  1 winrain winrain  7387 12월 28 12:21 fig_style.py
+-rw-r--r--  1 winrain winrain  2843 12월 21 11:51 generate_all_figures.py
+drwxrwxrwx  2 winrain winrain  4096 12월 14 17:32 out
+drwxrwxrwx  2 winrain winrain  4096 12월 21 13:01 out_v4
+drwxrwxrwx  2 winrain winrain  4096 12월 21 20:08 out_v5
+drwxrwxrwx  2 winrain winrain  4096 12월 28 12:21 out_v6
+drwxrwxrwx  2 winrain winrain  4096 12월 28 15:17 out_v7
+Total files in paper_references: 21

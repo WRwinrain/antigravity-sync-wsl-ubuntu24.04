@@ -1,0 +1,7 @@
+Command exited with code 1.
+
+Command output:
+  File "<string>", line 17
+    print(f"  styleId={sid!r} name={name!r} type={st.attrib.get(W+\"type\") if False else st.attrib.get(W+\"type\" if False else W+\"styleId\")} ind={ind}")
+                                                                   ^
+SyntaxError: unexpected character after line continuation character

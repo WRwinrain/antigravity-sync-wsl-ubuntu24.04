@@ -1,0 +1,42 @@
+Command exited with code 0.
+
+Command output:
+Total items: 72
+ 0: 3GPP     | MADDPG  
+ 1: ADMM     | MAPPO   
+ 2: AI       | MDP     
+ 3: BE       | MEC     
+ 4: CI       | MINLP   
+ 5: CMOS     | MOGWO   
+ 6: CNC      | MTU     
+ 7: CNN      | NIC     
+ 8: CPU      | ONNX    
+ 9: CRN      | O-RAN   
+10: D3QN     | PCP     
+11: DAG      | PDV     
+12: DDQN     | PG      
+13: DoS      | PLC     
+14: DQN      | PoE     
+15: DRL      | PPO     
+16: DVFS     | ReLU    
+17: EEE      | RF      
+18: FIFO     | RFC     
+19: FL       | RLS     
+20: GA       | ROI     
+21: GAE      | RT      
+22: GCL      | RTOS    
+23: GNN      | RU      
+24: GPS      | SAC     
+25: gPTP     | SDN     
+26: ICDV     | SLA     
+27: IEC      | SMT     
+28: iED      | SoC     
+29: IETF     | TAS     
+30: IIoT     | TSN     
+31: ILP      | URLLC   
+32: ISN      | V2X     
+33: KL       | WCET    
+34: LN       | WC-MEC  
+35: LPI      | WSN     
+EN Abstract words: 201
+EN Conclusions words: 218

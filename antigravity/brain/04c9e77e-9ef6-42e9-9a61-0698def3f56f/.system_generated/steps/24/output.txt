@@ -1,0 +1,47 @@
+Command exited with code 1.
+
+Command output:
+=== BLOCK A: frame_level_validation ===
+default      | payload                | GCL R=-3.36 T2M=11.58% TSN=98.7% T1M=0.00% | 2P R=-4.10 T2M=15.77% TSN=98.8% | C1 R=-5.91 T2M=20.69% TSN=98.8% | pW2 R=0.0840 T2=0.0039
+default      | jumbo9000_udp          | GCL R=-3.87 T2M=12.04% TSN=97.0% T1M=0.00% | 2P R=-4.77 T2M=16.44% TSN=96.7% | C1 R=-6.56 T2M=21.29% TSN=96.7% | pW2 R=0.0645 T2=0.0080
+default      | mtu1500_l2             | GCL R=-3.85 T2M=12.00% TSN=96.8% T1M=0.00% | 2P R=-4.79 T2M=16.54% TSN=96.4% | C1 R=-6.60 T2M=21.37% TSN=96.4% | pW2 R=0.0645 T2=0.0039
+default      | mtu1500_udp            | GCL R=-4.23 T2M=12.34% TSN=95.4% T1M=0.00% | 2P R=-5.33 T2M=17.13% TSN=94.6% | C1 R=-7.15 T2M=21.93% TSN=94.4% | pW2 R=0.0273 T2=0.0039
+default      | mtu1500_udp_strict9ms  | GCL R=-7.09 T2M=15.63% TSN=95.7% T1M=0.00% | 2P R=-8.75 T2M=21.01% TSN=95.1% | C1 R=-10.68 T2M=25.73% TSN=95.0% | pW2 R=0.0039 T2=0.0020
+heavy_vision | payload                | GCL R=-15.31 T2M=24.55% TSN=91.4% T1M=0.00% | 2P R=-18.93 T2M=33.44% TSN=90.4% | C1 R=-21.61 T2M=38.77% TSN=89.8% | pW2 R=0.0039 T2=0.0039
+heavy_vision | jumbo9000_udp          | GCL R=-18.30 T2M=26.36% TSN=78.8% T1M=0.00% | 2P R=-23.20 T2M=36.42% TSN=72.5% | C1 R=-26.31 T2M=41.90% TSN=70.3% | pW2 R=0.0039 T2=0.0020
+heavy_vision | mtu1500_l2             | GCL R=-18.40 T2M=26.43% TSN=78.0% T1M=0.00% | 2P R=-23.33 T2M=36.57% TSN=71.6% | C1 R=-26.46 T2M=42.03% TSN=69.4% | pW2 R=0.0039 T2=0.0020
+heavy_vision | mtu1500_udp            | GCL R=-19.41 T2M=27.11% TSN=74.3% T1M=0.00% | 2P R=-24.71 T2M=37.71% TSN=66.8% | C1 R=-27.86 T2M=43.17% TSN=64.7% | pW2 R=0.0039 T2=0.0020
+heavy_vision | mtu1500_udp_strict9ms  | GCL R=-29.63 T2M=35.18% TSN=85.0% T1M=0.00% | 2P R=-36.55 T2M=46.42% TSN=82.3% | C1 R=-39.91 T2M=51.43% TSN=81.7% | pW2 R=0.0039 T2=0.0020
+
+=== BLOCK B: eee_lpi_sensitivity ===
+default      | v5_surrogate           | GCL EEE=89.04% E=0.0871J R=-3.36 TSN=98.7% T1M=0.00% | 2P EEE=89.02% E=0.0738J R=-4.10 | C1 EEE=89.07% E=0.0723J R=-5.91
+default      | lpi_5g_spec_ref3.1pct  | GCL EEE=85.80% E=0.0901J R=-3.59 TSN=98.7% T1M=0.00% | 2P EEE=85.77% E=0.0767J R=-4.33 | C1 EEE=85.80% E=0.0752J R=-6.13
+default      | lpi_5g_ref10pct        | GCL EEE=79.87% E=0.0954J R=-4.02 TSN=98.7% T1M=0.00% | 2P EEE=79.83% E=0.0820J R=-4.74 | C1 EEE=79.87% E=0.0806J R=-6.54
+default      | lpi_min_idle_1.0ms     | GCL EEE=85.36% E=0.0905J R=-3.63 TSN=98.7% T1M=0.00% | 2P EEE=85.32% E=0.0771J R=-4.36 | C1 EEE=85.36% E=0.0756J R=-6.17
+default      | lpi_min_idle_2.5ms     | GCL EEE=84.29% E=0.0914J R=-3.70 TSN=98.7% T1M=0.00% | 2P EEE=83.97% E=0.0783J R=-4.45 | C1 EEE=83.94% E=0.0769J R=-6.25
+default      | lpi_min_idle_5.0ms     | GCL EEE=77.45% E=0.0976J R=-4.17 TSN=98.7% T1M=0.00% | 2P EEE=76.98% E=0.0846J R=-4.91 | C1 EEE=76.94% E=0.0832J R=-6.68
+heavy_vision | v5_surrogate           | GCL EEE=81.94% E=0.1460J R=-15.31 TSN=91.4% T1M=0.00% | 2P EEE=81.58% E=0.1351J R=-18.93 | C1 EEE=81.55% E=0.1327J R=-21.61
+heavy_vision | lpi_5g_spec_ref3.1pct  | GCL EEE=79.22% E=0.1495J R=-15.49 TSN=91.4% T1M=0.00% | 2P EEE=78.89% E=0.1386J R=-19.10 | C1 EEE=78.86% E=0.1362J R=-21.77
+heavy_vision | lpi_5g_ref10pct        | GCL EEE=74.26% E=0.1559J R=-15.82 TSN=91.4% T1M=0.00% | 2P EEE=73.96% E=0.1449J R=-19.41 | C1 EEE=73.94% E=0.1425J R=-22.07
+heavy_vision | lpi_min_idle_1.0ms     | GCL EEE=78.92% E=0.1499J R=-15.52 TSN=91.4% T1M=0.00% | 2P EEE=78.58% E=0.1389J R=-19.12 | C1 EEE=78.55% E=0.1366J R=-21.79
+heavy_vision | lpi_min_idle_2.5ms     | GCL EEE=78.30% E=0.1507J R=-15.55 TSN=91.4% T1M=0.00% | 2P EEE=77.97% E=0.1397J R=-19.15 | C1 EEE=77.95% E=0.1373J R=-21.82
+heavy_vision | lpi_min_idle_5.0ms     | GCL EEE=76.16% E=0.1535J R=-15.65 TSN=91.4% T1M=0.00% | 2P EEE=75.92% E=0.1424J R=-19.24 | C1 EEE=75.90% E=0.1400J R=-21.89
+
+=== BLOCK E1: queue_fidelity_10seed ===
+default        | virtual_default      | GCL R=-3.36±0.92 T2M=11.58±2.05% T1M=0.00% | 2P R=-4.10 T2M=15.77% | C1 R=-5.91 T2M=20.69% | pW2=0.0840/0.0039 | pW1=0.0020/0.0020
+default        | lindley_physical     | GCL R=-3.37±0.98 T2M=11.62±2.22% T1M=0.00% | 2P R=-4.11 T2M=15.79% | C1 R=-5.93 T2M=20.75% | pW2=0.0840/0.0039 | pW1=0.0039/0.0020
+default        | virtual_initQ100     | GCL R=-3.48±0.93 T2M=11.89±2.06% T1M=0.00% | 2P R=-4.21 T2M=16.07% | C1 R=-6.03 T2M=21.04% | pW2=0.0840/0.0039 | pW1=0.0039/0.0020
+default        | virtual_initQ300     | GCL R=-3.64±0.92 T2M=12.04±2.05% T1M=0.00% | 2P R=-4.35 T2M=16.21% | C1 R=-6.19 T2M=21.20% | pW2=0.0840/0.0039 | pW1=0.0039/0.0059
+default        | lindley_initQ100     | GCL R=-3.52±1.02 T2M=12.00±2.30% T1M=0.00% | 2P R=-4.23 T2M=16.13% | C1 R=-6.06 T2M=21.12% | pW2=0.0840/0.0039 | pW1=0.0039/0.0020
+default        | virtual_high_persist | GCL R=-3.83±1.11 T2M=12.17±2.42% T1M=0.00% | 2P R=-4.72 T2M=16.55% | C1 R=-6.73 T2M=21.60% | pW2=0.0840/0.0039 | pW1=0.0039/0.0020
+congested_edge | virtual_default      | GCL R=-17.77±3.25 T2M=46.39±6.89% T1M=0.00% | 2P R=-22.07 T2M=58.33% | C1 R=-23.26 T2M=61.50% | pW2=0.0039/0.0020 | pW1=0.0020/0.0020
+congested_edge | lindley_physical     | GCL R=-23.12±9.65 T2M=51.85±11.66% T1M=0.00% | 2P R=-22.36 T2M=58.77% | C1 R=-23.35 T2M=61.53% | pW2=0.9219/0.0645 | pW1=0.4922/0.0273
+congested_edge | virtual_initQ100     | GCL R=-18.05±3.29 T2M=47.10±7.00% T1M=0.00% | 2P R=-22.17 T2M=58.62% | C1 R=-23.43 T2M=61.96% | pW2=0.0039/0.0020 | pW1=0.0020/0.0020
+congested_edge | virtual_initQ300     | GCL R=-18.37±3.35 T2M=47.38±7.02% T1M=0.00% | 2P R=-22.27 T2M=58.66% | C1 R=-23.54 T2M=62.02% | pW2=0.0098/0.0020 | pW1=0.0020/0.0020
+congested_edge | lindley_initQ100     | GCL R=-24.38±10.68 T2M=53.46±12.33% T1M=0.00% | 2P R=-22.51 T2M=59.16% | C1 R=-23.43 T2M=61.74% | pW2=0.9219/0.1602 | pW1=0.7695/0.0488
+congested_edge | virtual_high_persist | GCL R=-20.92±5.99 T2M=50.20±10.21% T1M=0.00% | 2P R=-24.83 T2M=60.81% | C1 R=-26.15 T2M=63.94% | pW2=0.0840/0.0137 | pW1=0.0488/0.0059
+
+=== BLOCK E2: merge_overhead_10seed ===
+Traceback (most recent call last):
+  File "<string>", line 41, in <module>
+KeyError: 'p99_latency_ms'

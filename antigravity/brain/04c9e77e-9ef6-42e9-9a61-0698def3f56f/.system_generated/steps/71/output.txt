@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+Table[33] rows=27 cols=7: Block A: Frame-Level Ethe | Block A: Frame-Level Ethe | Block A: Frame-Level Ethe | Block 
+  subscripts: ['W', 'ctrl', 'min', 'sync', 'wait']
+Table[34] rows=18 cols=7: Part A: Device-Queue Sens | Part A: Device-Queue Sens | Part A: Device-Queue Sens | Part A
+  subscripts: ['0', '2', 'W', 'm', 'merge', 'tot,m']
+Table[35] rows=20 cols=8: Part A: 2×2 Component Rol | Part A: 2×2 Component Rol | Part A: 2×2 Component Rol | Part A
+  subscripts: ['W']
+Table[36] rows=22 cols=7: Ablation Comparison (Prop | Var. Med. | Rep Δ [95% CI] | pt / exact pW | Cohen's d | Rep W
+  subscripts: []
+Table[37] rows=10 cols=5: Verification Experiment ( | Checkpoint Source | Retrained? | Modified Parameters / Con | S
+  subscripts: ['0', '2', 'T1', 'ctrl', 'dvfs', 'lpi', 'm', 'min', 'off', 'overhead', 'physical', 'queue', 's', 'sync', 'tot,m', 'w', 'work']
+Table[38] rows=36 cols=4: 3GPP | 3rd Generation Partnershi | MAPPO | Multi-Agent Proximal Poli
+  subscripts: []

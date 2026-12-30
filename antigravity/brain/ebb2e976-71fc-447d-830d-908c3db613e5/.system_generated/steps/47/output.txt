@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+Sec 0 header has PAGE: True NUMPAGES: True
+  hdr text: 'Sensors 2026, 26, x FOR PEER REVIEW\t2 of 7'

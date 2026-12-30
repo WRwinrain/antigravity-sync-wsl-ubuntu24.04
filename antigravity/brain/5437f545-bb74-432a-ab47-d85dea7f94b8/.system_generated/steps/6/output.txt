@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+합계 292
+drwxr-xr-x 18 winrain winrain  4096 12월 24 14:35 .
+dr-xr-xr-x  3 winrain winrain    60 12월 30 17:34 ..
+drwxr-xr-x  8 winrain winrain  4096 12월 24 13:43 .git
+-rw-r--r--  1 winrain winrain   659 12월 28 17:42 .gitignore
+drwxr-xr-x  2 winrain winrain  4096 12월 24 12:43 .vscode
+drwxr-xr-x  7 winrain winrain  4096 12월 24 13:15 MDV
+-rw-r--r--  1 winrain winrain 16937 12월 24 13:24 README.md
+drwxrwxrwx  2 winrain winrain  4096 12월 24 14:32 __pycache__
+drwxr-xr-x  3 winrain winrain  4096 11월 11 17:45 checkerboard
+drwxrwxrwx  5 winrain winrain  4096 12월  1 11:43 checkpoint
+drwxrwxrwx  4 winrain winrain  4096 12월 16 12:42 data_collector
+drwxr-xr-x  8 winrain winrain  4096 12월 21 11:34 dataset_manager
+drwxrwxrwx 10 winrain winrain  4096 12월 21 16:29 depth_algo
+-rw-r--r--  1 winrain winrain 93974 12월 24 12:43 execute_all.py
+drwxr-xr-x 10 winrain winrain  4096 12월 30 17:17 for_meeting
+-rw-r--r--  1 winrain winrain 33300 12월 22 18:06 module_guide_algorithm.md
+-rw-r--r--  1 winrain winrain 30578 12월 22 17:50 module_guide_sensor.md
+-rw-r--r--  1 winrain winrain   877 11월 25 17:04 note.md
+drwxr-xr-x  2 winrain winrain  4096 12월 21 17:22 requires
+drwxrwxrwx  3 winrain winrain  4096 12월 21 17:17 scripts
+drwxr-xr-x  5 winrain winrain  4096 12월 23 18:20 scripts_report
+drwxr-xr-x 10 winrain winrain  4096 12월 22 17:53 test_dataset
+drwxr-xr-x 10 winrain winrain  4096 12월 24 14:16 test_result
+drwxr-xr-x  4 winrain winrain  4096 12월 21 17:19 venvs
+-rw-r--r--  1 winrain winrain 36014 12월 24 13:24 version.md
+합계 13660
+drwxrwxrwx  2 winrain winrain    4096 12월 28 22:05 .
+drwxr-xr-x 10 winrain winrain    4096 12월 30 17:17 ..
+-rw-rw-rw-  1 winrain winrain  219098 12월 28 14:23 chart_slide14_dz_vs_xy.png
+-rw-rw-rw-  1 winrain winrain  289604 12월 28 22:11 chart_slide18_selected_scatter.png
+-rw-rw-rw-  1 winrain winrain  193038 12월 28 14:23 chart_slide9_calibrators.png
+-rw-rw-rw-  1 winrain winrain 1083972 12월 28 14:29 strip_4dist_unidepth.png
+-rw-rw-rw-  1 winrain winrain  168980 12월 28 14:21 ui_1d_tof_collector.jpeg
+-rw-rw-rw-  1 winrain winrain  109781 12월 28 14:21 ui_8x8_tof_collector.jpeg
+-rw-rw-rw-  1 winrain winrain 5056956 12월 28 14:21 video1_camera_sensor_mount.mp4
+-rw-rw-rw-  1 winrain winrain   38436 12월 28 14:21 video1_poster.jpeg
+-rw-rw-rw-  1 winrain winrain 2752115 12월 28 14:21 video2_checkerboard_calib.mp4
+-rw-rw-rw-  1 winrain winrain   33783 12월 28 14:21 video2_poster.jpeg
+-rw-rw-rw-  1 winrain winrain 3979012 12월 28 14:21 video3_desk_objects_capture.mp4
+-rw-rw-rw-  1 winrain winrain   31649 12월 28 14:21 video3_poster.jpeg
+./MDV/sensors/presets.json
+./dataset_manager/README.md
+./.vscode/launch.json
+./note.md
+./module_guide_sensor.md
+./scripts_report/README.md
+./README.md
+./for_meeting/01_pipeline_how_it_works/GUIDE.md
+./for_meeting/04_distance_and_edge_cases/GUIDE.md
+./for_meeting/README.md
+./for_meeting/_ppt_assets/strip_4dist_unidepth.png
+./for_meeting/_ppt_assets/chart_slide18_selected_scatter.png
+./for_meeting/_ppt_assets/chart_slide14_dz_vs_xy.png
+./for_meeting/_ppt_assets/chart_slide9_calibrators.png
+./for_meeting/03_algorithm_visual_comparison/GUIDE.md
+./for_meeting/02_calibration_before_after/GUIDE.md
+./data_collector/README.md
+./checkpoint/patchrefinerv2/README.md
+./checkpoint/metadepth/README.md
+./checkpoint/nddepth/README.md
+./version.md
+./module_guide_algorithm.md

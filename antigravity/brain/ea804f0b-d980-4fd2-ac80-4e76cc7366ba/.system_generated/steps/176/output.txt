@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+KR total: 78 unused in KR body: ['3GPP', 'MDP', 'CMOS', 'DAG', 'DoS', 'IPDV']

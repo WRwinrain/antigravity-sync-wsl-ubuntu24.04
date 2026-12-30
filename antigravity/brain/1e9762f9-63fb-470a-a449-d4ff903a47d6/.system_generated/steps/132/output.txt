@@ -1,0 +1,102 @@
+Command exited with code 0.
+
+Command output:
+
+==================== AUDIT: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx ====================
+--- Front/Back Matter ---
+  P#0 [MDPI_1.1_article_type]: Article
+  P#1 [MDPI_1.2_title]: TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks
+  P#2 [MDPI_1.3_authornames]: Seungwoo Kang 1, Seyha Ros 1, Inseok Song 1 and Seokhoon Kim 1,2,*
+     runs: [('Seungwoo Kang ', ''), ('1', 'SUP'), (', Seyha Ros ', ''), ('1', 'SUP'), (', Inseok Song ', ''), ('1', 'SUP'), (' and Seokhoon Kim ', ''), ('1,2,*', 'SUP')]
+  P#3 [MDPI_1.6_affiliation]: 1	Department of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea; oooksw12@sch.ac.kr (S.K.); rosseyha003@gmail.com (S.R.); sis5041@sch.ac.kr (I.S.)
+     runs: [('1', 'SUP'), ('\tDepartment of Software Convergence, Soonchunhyang University, Asan 31538, Republic of Korea; oooksw12@sch.ac.kr (S.K.); rosseyha003@gmail.com (S.R.); sis5041@sch.ac.kr (I.S.)', '')]
+  P#4 [MDPI_1.6_affiliation]: 2	Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea
+     runs: [('2', 'SUP'), ('\tDepartment of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea', '')]
+  P#5 [MDPI_1.6_affiliation]: *	Correspondence: seokhoon@sch.ac.kr
+     runs: [('*', 'SUP'), ('\tCorrespondence: seokhoon@sch.ac.kr', '')]
+  BACK: Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang); software, S.K. (Seungwoo Kang); validation, S.K. (Seungwoo Kang), S.R., and I.S.; formal analysis, S.K. (Seungwoo Kang) and S.R.; investigation, S.K. (Seungwoo Kang), S.R., and I.S.; writing—original draft preparation, S.K. (Seungwoo Kang); writing—review and editing, S.R., I.S., and S.K. (Seokhoon Kim); supervision, S.K. (Seokhoon Kim); project administration, S.K. (Seokhoon Kim). All authors have read and agreed to the published version of the manuscript.
+  BACK: Funding: 
+  BACK: Conflicts of Interest: The authors declare no conflicts of interest.
+--- Placeholders & Forbidden Strings ---
+  Forbidden hits (should be empty): ['Table 15C', 'Table 15D', 'Tables 15–17']
+  Raw markup leaks (should be empty): []
+  Abstract word count: 200
+  Fig 1 updated PNG match: ['media/image5.png']
+--- Tables Audit ---
+  T# 2 (10x 6) pt=[6.5, 8.0] tblW=['10465'] hdr=True | Literature Category / Study
+  T# 3 ( 4x 9) pt=[6.0, 7.5] tblW=['10465'] hdr=True | Traffic Class
+  T#13 (10x 3) pt=[6.5, 8.5] tblW=['10465'] hdr=False | Component / Modeling Aspect
+  T#20 (13x 4) pt=[6.0, 6.5, 8.0] tblW=['10465'] hdr=False | Feature / Decision Variable
+  T#23 ( 2x 1) pt=[8.0, 8.5] tblW=['10465'] hdr=False | Algorithm 1. Hierarchical 5-Action GCL-D3Q
+  T#24 ( 6x 6) pt=[7.0, 8.0] tblW=['10465'] hdr=True | Scenario
+  T#25 ( 8x 4) pt=[7.0, 8.5] tblW=['10465'] hdr=True | System / Physical Parameter
+  T#26 (10x10) pt=[6.0, 7.5] tblW=['10465'] hdr=True | Policy
+  T#27 ( 9x12) pt=[6.5, 7.0, 7.5] tblW=['10465'] hdr=True | Method
+  T#28 (25x13) pt=[6.0, 6.5, 7.5] tblW=['10465'] hdr=True | Scenario
+  T#29 (16x 8) pt=[6.5, 8.0] tblW=['10465'] hdr=True | Scenario
+  T#30 (22x10) pt=[6.5, 7.5] tblW=['10465'] hdr=True | Scenario
+  T#31 ( 8x 8) pt=[6.5, 7.0, 8.0] tblW=['10465'] hdr=True | Method
+  T#32 (10x 6) pt=[7.0, 8.0] tblW=['10465'] hdr=True | Deployment Condition / Perturbation
+  T#33 ( 9x 9) pt=[6.0, 7.5] tblW=['10465'] hdr=True | Scenario
+  T#34 (15x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: Frame-Level Ethernet MTU + Non-Pre
+  T#35 (12x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: Deployable Causal-DVFS (Pre-Cycle 
+  T#36 (18x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: Device-Queue Sensitivity — Virtual
+  T#37 (20x 8) pt=[6.0, 7.5] tblW=['10465'] hdr=False | Part A: 2×2 Component Role-Separation Anal
+  T#38 (22x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=True | Ablation Comparison (Proposed vs.)
+  T#39 (10x 5) pt=[6.0, 8.0] tblW=['10465'] hdr=True | Verification Experiment (Table)
+  T#40 (39x 4) pt=[8.5] tblW=['10465'] hdr=False | 3GPP
+  OMML equation tables intact: 17
+  Table captions sequence: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', 'A1', 'A2']
+--- Key Edited Snippets ---
+  [MDPI_2.2_heading2] 4.1. Joint Simulator State, Per-Node State Representation, and P1-to-Reward Mapping...
+  [MDPI_4.3_table_footer] *Restricted 1-Step MINLP fixes Type 1 (shield) and Type 3 (u = 0, e = 1), enumerating Type 2 u ∈ {0.25..1.0}5 + Hungarian matching each cycle (O(4N₂·N23); not a global optimum of full (P1)). Time/Cycle (ms) reports per-cycle mean solve time across the five 40-...
+  [MDPI_3.1_text] Limitations and future work: All findings are bounded to our single-hop analytical simulation scope: (i) single-hop star topology rather than multi-hop bridged TSN paths; (ii) analytical network/energy/queue models without hardware-measured PHY traces, hardwar...
+  [MDPI_3.1_text] This paper proposed GCL-D3QN, a hierarchical co-design framework for wired heterogeneous IIoT sensor networks decoupling an upper 5-action Dueling Double DQN offloading planner (13-D augmented policy inputs, 70M → 5M learned action space) from a deterministic ...
+  Abbreviations count=78, strictly sorted=True
+
+==================== AUDIT: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx ====================
+--- Front/Back Matter ---
+  P#0 [Normal]: Article  |  MDPI Sensors (Section: Sensor Networks)
+  P#1 [Normal]: IIoT 네트워크의 스케줄링·오프로딩 공동 최적화를 위한 TSN GCL 인지형 심층 강화학습 (GCL-D3QN)
+  P#2 [Normal]: TSN GCL-Aware Deep Reinforcement Learning for Joint Scheduling and Offloading in IIoT Networks
+  P#3 [Normal]: Seungwoo Kang1, Seyha Ros1, Inseok Song1, Seokhoon Kim1,2,*   |   1 Department of Software Convergence / 2 Department of Computer Software Engineering, Soonchunhyang University, Asan 31538, Republic of Korea   |   *Correspondence: seokhoon@sch.ac.kr
+  P#4 [Heading 1]: Abstract
+  P#5 [Normal]: [국문 요약] 산업용 사물인터넷(IIoT) 네트워크는 공유 유선 결정론적 링크에서 경성 실시간 제어(Type 1), 버스트 비전(Type 2), 상태감시(Type 3) 트래픽을 동시에 수용해야 한다. 본 논문은 학습 기반 오프로딩과 결정론적 네트워크 제어를 분리한 유선 Time-Sensitive Networking(TSN)–모바일 엣지 컴퓨팅(MEC) 계층적 공동 설계 프레임워크 GCL-D3QN을 제안한다. 상위 Dueling Double DQN은 13차원 정책 입력으로 노드별 5단계 오프로딩 비율만 학습(70M → 5M 학습 행동 공간)하고, 하위 결정론적 중앙 네트워크 구성(CNC, Centralized Network Configuration) 계층이 Type 1 안전 쉴드, IEEE 802.1Qbv 송출 슬롯 매핑, 병렬 슬랙 DVFS 및 결정론적 IEEE 802.3az Energy-Efficient Ethernet(EEE)를 집행한다. M별 독립 학습된 5종 시나리오(M = 15–30), 10개 시드, 7종 온라인 비교군 및 M = 10 제약 단일 사이클 MINLP Oracle 대비 단일 홉 해석적 시뮬레이션 평가 결과, GCL-D3QN은 Proposition 1의 무드리프트(εsync = 0) 유계 운용 영역 내 관측 Type 1 미스 0.00%, Type 2 미스율 CNC-Only 대비 22.2–44.0% 감축(pW ≤ 0.0039) 및 CNC-2Pass 대비 9.3–26.6% 감축, 워크스테이션 CPU 1.62–2.24 ms 추론(M = 10 Oracle 대비 240배 고속)을 달성하였다. 모델링된 센서 NIC 유휴 에너지는 81.9–90.7% 절감되며, 비전 미스·MEC 백로그 감축의 대가로 전체 센서 에너지는 CNC-Only 대비 +2.2–20.5% 높다(Local-Only 대비 −77.6%). 다중 홉 및 하드웨어 검증은 향후 과제로 남긴다.
+  BACK: Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang); software, S.K. (Seungwoo Kang); validation, S.K. (Seungwoo Kang), S.R., and I.S.; formal analysis, S.K. (Seungwoo Kang) and S.R.; investigation, S.K. (Seungwoo Kang), S.R., and I.S.; writing—original draft preparation, S.K. (Seungwoo Kang); writing—review and editing, S.R., I.S., and S.K. (Seokhoon Kim); supervision, S.K. (Seokhoon Kim); project administration, S.K. (Seokhoon Kim). All authors have read and agreed to the published version of the manuscript.
+  BACK: Funding: 
+  BACK: Conflicts of Interest: The authors declare no conflicts of interest.
+--- Placeholders & Forbidden Strings ---
+  Forbidden hits (should be empty): ['표 15C', '표 15D', '표 15–17']
+  Raw markup leaks (should be empty): []
+  Fig 1 updated PNG match: ['media/image1.png']
+--- Tables Audit ---
+  T# 1 (10x 6) pt=[6.5, 8.0] tblW=['10465'] hdr=True | 선행 연구 / 범주
+  T# 2 ( 4x 9) pt=[6.0, 7.5] tblW=['10465'] hdr=True | 클래스
+  T#12 (10x 3) pt=[6.5, 8.5] tblW=['10465'] hdr=False | 항목 / 모델링 관점
+  T#19 (13x 4) pt=[6.0, 6.5, 8.0] tblW=['10465'] hdr=False | 상태 특징 / 결정 변수
+  T#22 ( 2x 1) pt=[8.0, 8.5] tblW=['10465'] hdr=False | Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC
+  T#23 ( 6x 6) pt=[7.0, 8.0] tblW=['10465'] hdr=True | 시나리오명
+  T#24 ( 8x 4) pt=[6.5, 8.5] tblW=['10465'] hdr=True | 시스템 / 물리 파라미터
+  T#25 (10x10) pt=[6.0, 7.5] tblW=['10465'] hdr=True | 정책
+  T#26 ( 9x12) pt=[6.5, 7.5] tblW=['10465'] hdr=True | 기법
+  T#27 (25x13) pt=[6.0, 6.5, 7.5] tblW=['10465'] hdr=True | 시나리오
+  T#28 (16x 8) pt=[6.5, 8.0] tblW=['10465'] hdr=True | 시나리오
+  T#29 (22x10) pt=[6.5, 7.5] tblW=['10465'] hdr=True | 시나리오
+  T#30 ( 8x 8) pt=[6.5, 7.0, 8.0] tblW=['10465'] hdr=True | 기법
+  T#31 (10x 6) pt=[7.0, 8.0] tblW=['10465'] hdr=True | 배포 조건 / 비이상성 요인
+  T#32 ( 9x 9) pt=[6.0, 7.5] tblW=['10465'] hdr=True | 시나리오
+  T#33 (15x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄
+  T#34 (12x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 
+  T#35 (18x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=False | Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley
+  T#36 (20x 8) pt=[6.0, 7.5] tblW=['10465'] hdr=False | Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가
+  T#37 (22x 7) pt=[6.0, 8.0] tblW=['10465'] hdr=True | Ablation 비교 (제안 vs.)
+  T#38 (10x 5) pt=[6.0, 8.0] tblW=['10465'] hdr=True | 검증 실험 (표 번호)
+  T#39 (40x 4) pt=[8.0, 8.5] tblW=['10465'] hdr=True | Abbreviation
+  OMML equation tables intact: 17
+  Table captions sequence: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', 'A1', 'A2']
+--- Key Edited Snippets ---
+  [Heading 2] 4.1. 결합 시뮬레이터 상태, 노드별 상태 표현 및 P1–보상 변환 관계...
+  [Normal] *제약 1-Step MINLP: Type 1(쉴드)·Type 3(로컬) 고정 후 Type 2 u ∈ {0.25..1.0}5 + Hungarian 매칭 (O(4N₂·N23); 전체 (P1) 전역 최적해가 아닌 제한 문제). 사이클당 시간(ms)은 5개 40-스텝 폐루프 에피소드의 1-사이클당 평균 풀이 시간(359.00 vs. 1.50 ms, 240배 고속, 그림 6(b) 일치)이며, 별도 80-스냅샷 단일 사이클 벤치마크의 1-사이클당 평균 시간은 353.80 ...
+  [Normal] 한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 하드웨어 실측 PHY 트레이스·하드웨어 FIFO 단말 큐 검증·스위치/MEC 에너지 목적함수 통합·802.1Qbu 프레임 선점 미포함, (iii) 공장 패킷 캡처가 아닌 대표 가정 워크로드(표 2), (iv) M별 독립 학습(표 17B에서 고정 클래스 비율 M = 15 → 30은 제한적 규모 전이를 보이나, 비율이 급변한 M = 20...
+  [Normal] 본 논문은 상위 5-행동 Dueling Double DQN 오프로딩 계획기(13차원 확장 정책 입력, 70M → 5M 학습 행동 공간)와 하위 결정론적 CNC 계층(Type 1 안전 쉴드, IEEE 802.1Qbv 송출 슬롯 매퍼, 병렬 슬랙 DVFS, 결정론적 IEEE 802.3az EEE)을 분리 통합한 GCL-D3QN을 제안하였다. 단일 홉 해석적 시뮬레이션에서 M별 독립 학습된 5종 시나리오(M = 15–30) × 10개 시드 평가 결과, Proposit...
+  Abbreviations count=78, strictly sorted=True

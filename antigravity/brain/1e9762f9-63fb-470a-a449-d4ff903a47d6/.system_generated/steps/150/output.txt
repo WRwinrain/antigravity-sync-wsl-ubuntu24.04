@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+Keywords (9): ['Industrial Internet of Things (IIoT)', 'sensor networks', 'Time-Sensitive Networking (TSN)', 'IEEE 802.1Qbv', 'vision sensors', 'hierarchical cross-layer co-design', 'Energy-Efficient Ethernet (EEE)', 'mobile edge computing (MEC)', 'Dueling Double DQN (D3QN)']
+Back-matter Author Contributions:                  -> True (Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon)
+Back-matter Funding:                               -> True (Funding: )
+Back-matter Institutional Review Board Statement:  -> True (Institutional Review Board Statement: Not applicable.)
+Back-matter Informed Consent Statement:            -> True (Informed Consent Statement: Not applicable.)
+Back-matter Data Availability Statement:           -> True (Data Availability Statement: The simulation code, configuration files, evaluatio)
+Back-matter Conflicts of Interest:                 -> True (Conflicts of Interest: The authors declare no conflicts of interest.)
+References: total=57, cited=57, exact_order=True
+File TSN_GCL_D3QN_Sensors_Draft_en_v10.docx: 4,426,795 bytes
+File TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx: 4,404,383 bytes

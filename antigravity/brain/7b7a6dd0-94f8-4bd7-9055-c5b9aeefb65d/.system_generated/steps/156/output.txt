@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+[PASS] Case 1: arrival < gate_open, cursor > open -> start=6.3, wait=1.1 ms, compliant
+[PASS] Case 2: arrival > gate_open, headroom available -> start=6.4, wait=0.2 ms, compliant
+[PASS] Case 3: cursor-induced overrun (6.8+0.3=7.1>7.0) -> non-compliant, wait=0.850 ms (CNC==Switch)
+[PASS] Case 4: arrival gate miss + empty cursor -> abs_start=16.0, wait=9.200 ms (CNC==Switch)
+[PASS] Case 5: rollover + cursor > open (Review Sec. 3.3 example) -> abs_start=16.5, wait=9.700 ms == 9.700 ms (CNC==Switch)
+[PASS] Case 6: rollover + cursor < open defensive clamp -> eff_start=6.0, wait=9.200 ms
+[PASS] Case 7: rollover + next-cycle overrun (6.8+0.4=7.2>7.0) -> wait=10.200 ms == 10.200 ms (CNC==Switch)
+
+ALL 7 BOUNDARY UNIT TESTS PASSED (CNC == Switch exact parity).

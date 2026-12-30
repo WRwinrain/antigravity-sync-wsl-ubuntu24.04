@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+  Author Contributions: Conceptualization, S.K. (Seungwoo Kang) and S.K. (Seokhoon Kim); methodology, S.K. (Seungwoo Kang)
+  Funding:
+  Institutional Review Board Statement: Not applicable.
+  Informed Consent Statement: Not applicable.
+  Data Availability Statement: 본 연구의 시뮬레이션 코드, 설정 파일, 평가 스크립트 및 시드별 집계 요약 통계(표 14–18 추가 검증 실험군의 설정·시드 요약 포함)는 합리적 학술 요청 시 
+  Conflicts of Interest: The authors declare no conflicts of interest.

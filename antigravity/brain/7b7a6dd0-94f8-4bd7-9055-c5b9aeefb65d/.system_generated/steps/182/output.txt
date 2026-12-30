@@ -1,0 +1,19 @@
+The search for ""10.1109/NOMS59830.2024.10575623" OR "Configuring the IEEE 802.1Q Time-Aware Shaper with deep reinforcement learning" Roberty" returned the following summary:
+This matches the following research paper:
+
+* **Title:** *Configuring the IEEE 802.1Q Time-Aware Shaper with Deep Reinforcement Learning*[1]
+* **Authors:** Adrien Roberty, Quentin Besnard, Siwar Ben Hadj Said, Frédéric Ridouard, Henri Bauer, and Annie Choquet-Geniet[2][3]
+* **Publication:** *NOMS 2024-2024 IEEE Network Operations and Management Symposium* (pp. 1–7)[4]
+* **DOI:** [10.1109/NOMS59830.2024.10575623](https://doi.org/10.1109/NOMS59830.2024.10575623)[2]
+
+### Abstract Summary
+The paper explores the application of Deep Reinforcement Learning (DRL) to configure the parameters of the IEEE 802.1Qbv standard (Time-Aware Shaper) in Time-Sensitive Networks (TSN)[5]. Traditional exact or heuristic methods for configuring TSN-specific parameters can be computationally heavy and slow; this work investigates how DRL can efficiently reduce configuration times while supporting deterministic, low-latency communication requirements typical of Industry 4.0 applications[5].
+
+Sources:
+[1] [researchgate.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTLKQAyQiEWCbh3FDY28dGYLgTSeMIC9kOkcZz5MX_JgmY9QV1YNG9Pv7Tcopdm8zek_yCgbB04u6BK1MrI3Soeb9sYBIyIN_ugfY2mahRsuLbat4QsT6kwTXw1pXNLUrIeAvKjWdASAZzA0-c8DqNX9Ftolrb72nGDCoiw8KGLZ9vbJTAIVbqR_BmD-lqtGlp0eD1TTZDghv_x1JfXmaqSr8Ha6k7ql0RcTHsylc21hIuLSJWnkE=)
+[2] [orcid.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhyx6B8Rwv1Ls63vw0axmX_EOfdSeCHq9JmH1OUs2FPvdpOKwW-Z9nS14jRfMnV-Dk2ZQ4wghIUVC-bg4OUTmK_MNWR4s2Lfcg2zI3DK469TohTA5i1126MWJO)
+[3] [ieee-noms.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzA6HLCs8MofnQLl5bGGGvMS-VoCYoCBieX7T9C6qKQlQrDJi50RDDCixYf2-5LusgHR-dcgczBjT-tKWBEUOKvd1jFxVEIVBlr599csZCkR0oUXjJJSMBIRpOm0fZ7ItEO9u_IZPpf3TZvis=)
+[4] [google.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1gnamr9BYNKMfXLf3Ewe4oEvvD2F3gxcLnQ6W0wfQ8SGUXeVp3s0NPgLSq4Kkl0zX45PJoD8lp-hpr8xbG7KH8UmtQrOaaJyGZgMrIhJEYZYNnSeoZvL1ktjUdX--QcbXmGkI0kmvopYuuTQzkp8krhg=)
+[5] [hal.science](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuNg8UT4dbmD6g_TlLFhIgf40KiiNc9lookD95IW7bKEypi0-7s5n4kpZizNZvA7EsXqGBBPME6LzNnrc_DRZ45gR3V4E1vxAoyIJQTFIjcpgHLhQ57Q75Q8zs0ezo5maAhJo=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+default C1 Rep: 1.2e-05 holm: 4.8e-05 pW: 0.001953 pW_holm: 0.015625
+default C1 T2M: 0.0 holm: 1e-06 pW: 0.001953
+default 2P Rep: 0.024737 holm: 0.075469 pW: 0.083984
+default 2P T2M: 4.5e-05 holm: 0.000224 pW: 0.003906
+heavy_vision C1 Rep: 1e-06 holm: 4e-06 pW: 0.001953 pW_holm: 0.015625
+heavy_vision C1 T2M: 0.0 holm: 1e-06 pW: 0.001953
+heavy_vision 2P Rep: 0.000109 holm: 0.000142 pW: 0.003906
+heavy_vision 2P T2M: 1.5e-05 holm: 5.8e-05 pW: 0.003906
+strict_deadline C1 Rep: 1e-06 holm: 3e-06 pW: 0.001953 pW_holm: 0.015625
+strict_deadline C1 T2M: 0.0 holm: 0.0 pW: 0.001953
+strict_deadline 2P Rep: 0.671351 holm: 1.0 pW: 0.625
+strict_deadline 2P T2M: 6.2e-05 holm: 0.000372 pW: 0.001953
+congested_edge C1 Rep: 0.000295 holm: 0.000886 pW: 0.001953 pW_holm: 0.015625
+congested_edge C1 T2M: 4.5e-05 holm: 0.000271 pW: 0.001953
+congested_edge 2P Rep: 0.001526 holm: 0.004578 pW: 0.003906
+congested_edge 2P T2M: 0.000251 holm: 0.001235 pW: 0.001953
+large_scale C1 Rep: 0.000753 holm: 0.002259 pW: 0.003906 pW_holm: 0.015625
+large_scale C1 T2M: 2.6e-05 holm: 0.000129 pW: 0.003906
+large_scale 2P Rep: 0.049275 holm: 0.147826 pW: 0.083984
+large_scale 2P T2M: 0.001148 holm: 0.004593 pW: 0.003906
+Review suggested Abstract word count: 204
+default vs CNC-2Pass: -26.57%
+heavy_vision vs CNC-2Pass: -26.58%
+strict_deadline vs CNC-2Pass: -9.28%
+congested_edge vs CNC-2Pass: -20.47%
+large_scale vs CNC-2Pass: -22.55%

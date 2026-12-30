@@ -1,0 +1,15 @@
+The search for ""10.1109/LCN67947.2026.11660780"" returned the following summary:
+This string is a Digital Object Identifier (DOI) corresponding to a publication from the **IEEE Conference on Local Computer Networks (LCN)**[1][2]. 
+
+* **Prefix (`10.1109`)**: Identifies IEEE as the publisher.
+* **Work/Conference Segment (`LCN67947.2026.11660780`)**: Points to a paper published or indexed within the proceedings of the **51st IEEE Conference on Local Computer Networks (LCN 2026)**, which took place in Coimbra, Portugal, in October 2026[3][4]. 
+
+If you are looking for the specific paper title, author list, or abstract associated with this exact DOI, it references a research paper from the 2026 LCN conference proceedings hosted in the IEEE Xplore Digital Library.
+
+Sources:
+[1] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYcQfklajnKhd0zsBn-ZzhK6V6LbgF7sROeB543GAteEBTUQMnxftAA8bmyWtgkffVfRdWk3NEjYPDoYY7hGwG_VInEAFxmfItM41tgE5V3O3OsexNzZP44Jy-VkoOZHOWrqaedys=)
+[2] [wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPmk4VDmTK4rcOilJ6_nmQkdp4Q12rvRhnFIdKZr7J-GYoG9i9XqaQmzq_98toVJP3YMQHnKv4EXn03OP31UUYwClzB-RH6XGBlSjc9had9a6H4TCj10eTi9QnKSUu-jmoUQ7aEy06ZoZnGHM_6Skz41VsNFM=)
+[3] [computer.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5pvwqzepSKV9ipqSFrL9EC4v9PSQkHTTu6Qqo9bZr3J6yt2Lm85XslbnNM9JIARkspe3_eULUFJxoyfA0KXbTWc2CD10kLx8SrafZl7gG0a2bXnhxBXiT-2oFTw-gsIPtA6g_0NffjAfB5gNvwGh9zkO6TX4=)
+[4] [luminik.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQBwl4RabxYQMjLgAdIovQOwIHTi9Z6VIQ0tWYhvfvpZLJBud4oPrGQ0GfcuUDULlToJwNAcSaJ4m-WhoqGOKe8t5FAiPHGgJfl_dJNglhDUiD3dj_x77BpDqEZG-UtgUduV6htl6MMKgRv20dLTxMEYv00lr3lXr_rpLX9G4=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

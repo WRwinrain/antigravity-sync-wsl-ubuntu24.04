@@ -1,0 +1,339 @@
+Command exited with code 0.
+
+Command output:
+==================================== agx orin
+--- 1_algorithm_min_error_all_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,vl53l1x_1d / scale,13.57,14.69,13.09,7.63,16.34,130.8,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,sw_anchor / scale,18.13,23.69,15.76,9.03,22.46,135.51,442
+ZoeDepth,ZoeDepth,ZoeD_N [A],metric,vl53l5cx_8x8 / affine,23.77,23.84,23.74,11.93,26.17,107.25,442
+DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],relative,vl53l1x_1d / scale,16.08,16.05,16.09,7.75,21.18,137.5,442
+NDDepth,NDDepth,NDDepth_N [A],metric,vl53l1x_1d / scale,14.78,13.11,15.49,9.86,16.73,124.89,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],metric,vl53l1x_1d / scale,13.25,15.24,12.4,8.36,15.06,84.16,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,vl53l5cx_8x8 / ransac_local_affine,19.39,18.62,19.72,8.76,23.74,106.47,442
+Marigold,Marigold,[Rel] marigold-depth-v1-1 [A],relative,vl53l5cx_8x8 / ransac_local_affine,37.58,18.24,45.81,9.99,104.74,1550.01,442
+
+--- 1-1_pure_algorithm_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vitl14 [A],metric,미보정(Raw),54.9,142.86,17.44,17.18,86.41,538.68,442
+Metric3D_V2,Metric3D_V2,metric3d_vit_small [A],metric,미보정(Raw),119.97,264.86,58.28,60.32,159.44,967.14,442
+ZoeDepth,ZoeDepth,ZoeD_NK [A],metric,미보정(Raw),68.35,90.01,59.13,55.27,65.73,560.39,442
+DepthAnything,DepthAnythingV3,da3nested-giant-large [A],metric,미보정(Raw),35.13,27.67,38.31,34.63,23.32,202.51,442
+NDDepth,NDDepth,NDDepth_N [A],metric,미보정(Raw),85.99,218.91,29.39,30.28,156.83,950.67,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_u4k [A],metric,미보정(Raw),76.65,197.61,25.14,32.88,107.19,548.01,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,미보정(Raw),83.73,195.79,36.01,43.15,100.96,482.19,442
+
+--- 1-1-1_pure_track_by_algorithm.csv ---
+algorithm,거리 구간,Track A,Track B,Track C,Track D
+DepthAnythingV2,Overall (0.3~3.0m),96.89,,,
+DepthAnythingV3,Overall (0.3~3.0m),35.13,54.66,,
+MetaDepth,Overall (0.3~3.0m),,,,83.73
+Metric3D_V2,Overall (0.3~3.0m),119.97,,,
+NDDepth,Overall (0.3~3.0m),85.99,,,
+PatchRefinerV2,Overall (0.3~3.0m),76.65,,,
+UniDepthV2,Overall (0.3~3.0m),54.9,91.78,55.63,93.47
+ZoeDepth,Overall (0.3~3.0m),68.35,,,
+DepthAnythingV2,SR (1.5~3.0m),26.51,,,
+DepthAnythingV3,SR (1.5~3.0m),29.47,27.34,,
+MetaDepth,SR (1.5~3.0m),,,,36.01
+Metric3D_V2,SR (1.5~3.0m),58.28,,,
+NDDepth,SR (1.5~3.0m),29.39,,,
+PatchRefinerV2,SR (1.5~3.0m),25.14,,,
+UniDepthV2,SR (1.5~3.0m),17.44,38.84,17.57,40.01
+ZoeDepth,SR (1.5~3.0m),59.13,,,
+DepthAnythingV2,VSR (0.3~1.0m),261.31,,,
+DepthAnythingV3,VSR (0.3~1.0m),27.67,118.8,,
+MetaDepth,VSR (0.3~1.0m),,,,195.79
+Metric3D_V2,VSR (0.3~1.0m),216.85,,,
+NDDepth,VSR (0.3~1.0m),218.91,,,
+PatchRefinerV2,VSR (0.3~1.0m),197.61,,,
+UniDepthV2,VSR (0.3~1.0m),142.86,216.11,145.02,219.01
+ZoeDepth,VSR (0.3~1.0m),90.01,,,
+
+--- 1-2_sw_calib_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,sw_anchor / scale,14.42,18.94,12.49,10.35,15.18,128.77,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,sw_anchor / scale,18.13,23.69,15.76,9.03,22.46,135.51,442
+ZoeDepth,ZoeDepth,ZoeD_N [A],metric,sw_anchor / scale,40.27,39.62,40.55,28.01,32.9,232.76,442
+DepthAnything,DepthAnythingV3,da3metric-large [A],metric,sw_anchor / scale,16.24,14.51,16.98,8.33,24.13,272.68,442
+NDDepth,NDDepth,NDDepth_N [A],metric,sw_anchor / scale,27.54,43.24,20.85,20.6,24.0,147.04,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_u4k [A],metric,sw_anchor / scale,21.59,29.35,18.28,14.49,22.15,147.53,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,sw_anchor / scale,19.61,18.86,19.93,9.69,26.64,160.58,442
+
+--- 1-3_hw_calib_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,vl53l1x_1d / scale,13.57,14.69,13.09,7.63,16.34,130.8,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,vl53l1x_1d / scale,19.25,22.98,17.66,10.51,22.15,139.5,442
+ZoeDepth,ZoeDepth,ZoeD_N [A],metric,vl53l5cx_8x8 / affine,23.77,23.84,23.74,11.93,26.17,107.25,442
+DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],relative,vl53l1x_1d / scale,16.08,16.05,16.09,7.75,21.18,137.5,442
+NDDepth,NDDepth,NDDepth_N [A],metric,vl53l1x_1d / scale,14.78,13.11,15.49,9.86,16.73,124.89,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],metric,vl53l1x_1d / scale,13.25,15.24,12.4,8.36,15.06,84.16,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,vl53l5cx_8x8 / ransac_local_affine,19.39,18.62,19.72,8.76,23.74,106.47,442
+Marigold,Marigold,[Rel] marigold-depth-v1-1 [A],relative,vl53l5cx_8x8 / ransac_local_affine,37.58,18.24,45.81,9.99,104.74,1550.01,442
+
+--- 4-1_stage_processing_time_excl_inference.csv ---
+구분 (보정 연산 종류),이미지 로드 (ms),보정 연산 (ms),절대 거리 계산 (ms),비추론 처리 합계 (ms),순수 모델 추론 시간,측정 이미지 수 (N)
+전체 평균 (모든 조건 통합),26.18,65.02,2.54,93.75,5-1 참조,23484
+미보정 (raw / none),26.2,0.0,2.85,29.05,5-1 참조,2584
+sw_anchor / scale,26.22,42.06,2.48,70.76,5-1 참조,2888
+vl53l1x_1d / scale,26.19,53.72,2.54,82.45,5-1 참조,3420
+vl53l1x_1d / inv_affine,25.89,77.8,2.39,106.08,5-1 참조,304
+vl53l5cx_8x8 / ransac_local_scale,26.19,80.54,2.5,109.23,5-1 참조,3420
+vl53l5cx_8x8 / scale,26.19,80.84,2.51,109.54,5-1 참조,3420
+vl53l5cx_8x8 / affine,26.19,81.78,2.51,110.49,5-1 참조,3420
+vl53l5cx_8x8 / ransac_local_affine,26.19,85.79,2.51,114.49,5-1 참조,3420
+vl53l5cx_8x8 / inv_affine,25.89,104.51,2.37,132.76,5-1 참조,304
+vl53l5cx_8x8 / ransac_local_inv_affine,25.89,135.97,2.36,164.21,5-1 참조,304
+
+--- 5_pure_fps_vram_correlation.csv ---
+상관 분석 항목,유효 모델 수 (N),Pearson r,Spearman ρ
+모델 가중치 VRAM vs 순수 추론 FPS,39,-0.5186,-0.7244
+최대 피크 할당 VRAM vs 순수 추론 FPS,39,-0.5921,-0.81
+최대 피크 예약 VRAM vs 순수 추론 FPS,39,-0.6069,-0.8218
+
+--- 5_pure_fps_vram_by_backbone.csv ---
+algorithm_family,algorithm,backbone_model,모델 표기,depth_mode,순수 추론 속도 (FPS),평균 추론 시간 (ms),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),모델 가중치 VRAM (MB),최대 피크 할당 VRAM (MB),최대 피크 예약 VRAM (MB),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),측정 이미지 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,unidepth-v2-vits14,metric,4.65,215.22,211.04,67.39,138.75,691.76,942.0,0.68,0.92,304
+UniDepthV2,UniDepthV2,unidepth-v2-vitb14,unidepth-v2-vitb14,metric,3.21,311.7,310.02,14.42,459.82,1264.28,1618.0,1.23,1.58,304
+DepthAnything,DepthAnythingV2,dav2-metric-outdoor-small,dav2-metric-outdoor-small,metric,2.01,497.05,496.44,3.37,103.55,229.09,310.0,0.22,0.3,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-small,dav2-metric-indoor-small,metric,1.99,502.54,492.75,73.03,102.57,230.69,330.0,0.23,0.32,76
+DepthAnything,DepthAnythingV3,da3-small,[Rel] da3-small,relative,1.92,520.85,516.02,26.75,141.46,267.75,340.0,0.26,0.33,76
+UniDepthV2,UniDepthV2,unidepth-v2-vitl14,unidepth-v2-vitl14,metric,1.87,533.42,528.31,27.32,1358.85,2541.74,3116.0,2.48,3.04,304
+DepthAnything,DepthAnythingV2,dav2-small,[Rel] dav2-small,relative,1.84,542.27,536.74,24.38,103.55,229.09,310.0,0.22,0.3,76
+DepthAnything,DepthAnythingV3,da3mono-large,[Rel] da3mono-large,relative,1.77,563.9,556.87,30.58,1284.24,1529.53,1800.0,1.49,1.76,76
+DepthAnything,DepthAnythingV3,da3-base,[Rel] da3-base,relative,1.74,576.0,566.68,35.58,528.62,775.42,1034.0,0.76,1.01,76
+Metric3D_V2,Metric3D_V2,metric3d_vit_small,[Rel] metric3d_vit_small,relative,1.7,586.57,586.64,8.0,153.16,708.8,988.0,0.69,0.96,76
+DepthAnything,DepthAnythingV3,da3metric-large,da3metric-large,metric,1.69,592.06,570.14,51.55,1284.24,1529.53,1800.0,1.49,1.76,76
+Metric3D_V2,Metric3D_V2,metric3d_vit_small,metric3d_vit_small,metric,1.64,611.1,600.89,100.43,152.32,708.16,988.0,0.69,0.96,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-base,dav2-metric-indoor-base,metric,1.51,661.37,646.53,43.99,383.4,590.86,752.0,0.58,0.73,76
+DepthAnything,DepthAnythingV2,dav2-metric-outdoor-base,dav2-metric-outdoor-base,metric,1.5,665.99,648.34,47.72,383.4,590.86,752.0,0.58,0.73,76
+DepthAnything,DepthAnythingV2,dav2-base,[Rel] dav2-base,relative,1.41,707.47,688.7,47.98,383.4,590.86,752.0,0.58,0.73,76
+Metric3D_V2,Metric3D_V2,metric3d_convnext_large,[Rel] metric3d_convnext_large,relative,1.4,714.49,714.43,3.37,785.69,1097.83,1324.0,1.07,1.29,76
+Metric3D_V2,Metric3D_V2,metric3d_convnext_large,metric3d_convnext_large,metric,1.36,735.48,735.02,14.6,785.69,1097.83,1324.0,1.07,1.29,76
+MetaDepth,MetaDepth,hyden_mogev2_metric_point,hyden_mogev2_metric_point,metric,1.16,863.26,854.48,85.25,1439.55,1850.31,2010.0,1.81,1.96,76
+DepthAnything,DepthAnythingV3,da3-large,[Rel] da3-large,relative,1.13,886.93,906.71,50.99,1582.63,2043.4,2466.0,2.0,2.41,76
+DepthAnything,DepthAnythingV3,da3-giant,[Rel] da3-giant,relative,0.96,1036.66,1028.49,34.37,5107.28,5601.54,6074.0,5.47,5.93,76
+MetaDepth,MetaDepth,hyden_da2_reldepth,[Rel] hyden_da2_reldepth,relative,0.94,1067.5,1046.37,175.71,1536.77,7976.42,8254.0,7.79,8.06,76
+DepthAnything,DepthAnythingV2,dav2-metric-outdoor-large,dav2-metric-outdoor-large,metric,0.81,1227.97,1195.09,60.36,1287.86,1660.88,2106.0,1.62,2.06,76
+ZoeDepth,ZoeDepth,ZoeD_N,ZoeD_N,metric,0.79,1266.65,1265.0,20.22,1493.26,2148.83,2502.0,2.1,2.44,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-large,dav2-metric-indoor-large,metric,0.79,1271.33,1324.57,67.77,1287.86,1660.88,2106.0,1.62,2.06,76
+
+... (40 lines total)
+--- 7-1_T2_desk_white_vs_black_by_calibration.csv ---
+보정 방식,흰책상 평균 MAPE (%),검은책상 평균 MAPE (%),"오차 차이 (검은책상-흰책상, %p)",흰책상 중앙값 (%),검은책상 중앙값 (%),흰책상 MAE (cm),검은책상 MAE (cm),흰책상 N,검은책상 N
+순수 Raw,40.69,46.54,5.85,33.15,37.3,18.11,23.18,783,945
+SW (sw_anchor),26.54,32.12,5.57,18.89,20.93,11.81,15.99,1073,1295
+HW (vl53l1x_1d),29.3,34.41,5.11,19.95,21.89,13.04,17.14,1218,1470
+HW (vl53l5cx_8x8),50.55,52.09,1.54,41.84,64.6,22.5,25.94,5249,6335
+
+--- 7-1_T2_desk_white_vs_black_by_distance.csv ---
+distance_m,거리 구간,[Raw] 흰책상 (%),[Raw] 검은책상 (%),[HW] 흰책상 (%),[HW] 검은책상 (%)
+1.0m,VSR (0.3~1.0m),45.94,64.72,34.03,33.56
+1.5m,SR (1.5~3.0m),41.89,45.33,46.41,43.49
+2.0m,SR (1.5~3.0m),41.69,32.73,47.01,45.19
+2.5m,SR (1.5~3.0m),37.15,32.79,51.93,50.59
+3.0m,SR (1.5~3.0m),37.65,53.35,51.28,58.61
+
+--- 7-2_T2_box_contrast_by_calibration.csv ---
+보정 방식,검흰상자 평균 MAPE (%),흰검상자 평균 MAPE (%),"오차 차이 (흰검상자-검흰상자, %p)",검흰상자 중앙값 (%),흰검상자 중앙값 (%),검흰상자 MAE (cm),흰검상자 MAE (cm),검흰상자 N,흰검상자 N
+순수 Raw,403.93,420.25,16.32,346.55,364.62,21.01,21.74,864,864
+SW (sw_anchor),24.11,20.83,-3.28,14.94,14.25,1.26,1.07,1184,1184
+HW (vl53l1x_1d),16.27,12.17,-4.1,7.14,6.42,0.85,0.62,1344,1344
+HW (vl53l5cx_8x8),20.73,18.1,-2.63,12.39,12.6,1.08,0.93,5792,5792
+
+--- 7-2_T2_box_contrast_by_distance.csv ---
+distance_m,거리 구간,[Raw] 검흰상자 (%),[Raw] 흰검상자 (%),[HW] 검흰상자 (%),[HW] 흰검상자 (%)
+0.3m,VSR (0.3~1.0m),588.31,575.82,24.6,21.3
+0.5m,VSR (0.3~1.0m),386.64,430.84,15.83,15.08
+0.7m,VSR (0.3~1.0m),320.38,337.17,19.57,15.78
+
+--- 7-3_T2_error_by_object_size_bin.csv ---
+실측 길이 구간,샘플 수 (N),전체 평균 MAPE (%),중앙값 Median (%),평균 MAE (cm),순수 Raw (%),HW 보정 (%)
+소형 (<10cm),29848,57.04,15.13,3.82,294.5,31.41
+중형 (10~25cm),57974,22.89,9.91,4.38,64.89,18.13
+대형 (>25cm),39032,31.05,15.57,13.24,43.25,30.95
+
+--- 7-3_T2_object_material_size.csv ---
+물체명,재질 / 형태,실측 크기 범위,전체 평균 MAPE (%),중앙값 Median (%),표준편차 Std (%p),평균 MAE (cm),순수 Raw (%),SW 보정 (%),HW vl53l1x_1d (%),HW vl53l5cx_8x8 (%),샘플 수 (N)
+나무상자,목재,12.5~26.5cm,17.44,7.75,37.57,3.39,53.49,15.48,14.56,13.13,23534
+낮은상자,종이상자(소형),9.0~22.0cm,42.01,13.65,103.53,5.43,89.94,42.91,40.66,34.99,22960
+높은상자,종이상자(중형),18.0~22.0cm,27.95,12.9,55.39,5.48,77.06,26.65,24.04,21.8,22960
+큰상자,종이상자(대형),31.8~51.5cm,19.8,11.97,30.34,7.65,36.33,17.83,19.91,17.71,9184
+휴지통,플라스틱/원통형,17.8~23.1cm,16.29,8.47,32.28,3.3,38.2,14.22,16.1,13.48,11480
+
+--- 7-3_T2_object_by_algorithm.csv ---
+물체명,UniDepthV2,Metric3D_V2,ZoeDepth,DepthAnything,NDDepth,PatchRefinerV2,MetaDepth,Marigold
+나무상자,15.05,15.74,39.14,15.39,25.27,11.51,18.84,16.8
+낮은상자,33.35,43.3,86.5,42.04,40.1,20.46,48.81,45.39
+높은상자,24.05,28.89,63.55,25.55,22.34,16.63,31.46,23.22
+큰상자,13.93,19.29,36.92,20.66,26.58,11.7,22.93,39.87
+휴지통,12.83,14.51,43.44,14.45,19.23,12.48,12.54,28.31
+
+==================================== desktop pc
+--- 1_algorithm_min_error_all_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,vl53l1x_1d / scale,13.57,14.69,13.1,7.63,16.36,131.5,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,sw_anchor / scale,18.13,23.66,15.77,9.11,22.46,135.15,442
+ZoeDepth,ZoeDepth,ZoeD_NK [A],metric,vl53l1x_1d / scale,12.1,10.82,12.64,7.76,15.53,180.08,442
+DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],relative,vl53l1x_1d / scale,16.08,16.08,16.08,7.75,21.17,138.3,442
+NDDepth,NDDepth,NDDepth_N [A],metric,vl53l1x_1d / scale,14.78,13.11,15.49,9.86,16.74,124.9,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],metric,vl53l1x_1d / scale,13.25,15.24,12.4,8.37,15.06,84.14,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,vl53l5cx_8x8 / ransac_local_affine,19.39,18.62,19.72,8.76,23.74,106.51,442
+Marigold,Marigold,[Rel] marigold-depth-v1-0 [A],relative,vl53l5cx_8x8 / ransac_local_affine,36.41,20.03,43.39,9.73,95.19,1308.97,442
+
+--- 1-1_pure_algorithm_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vitl14 [A],metric,미보정(Raw),54.88,142.83,17.43,17.09,86.39,538.53,442
+Metric3D_V2,Metric3D_V2,metric3d_vit_small [A],metric,미보정(Raw),119.96,264.84,58.26,60.28,159.43,967.11,442
+ZoeDepth,ZoeDepth,ZoeD_NK [A],metric,미보정(Raw),98.71,274.78,23.75,30.68,173.06,1003.71,442
+DepthAnything,DepthAnythingV3,da3nested-giant-large [A],metric,미보정(Raw),35.15,27.72,38.31,34.57,23.39,203.55,442
+NDDepth,NDDepth,NDDepth_N [A],metric,미보정(Raw),85.99,218.9,29.39,30.28,156.82,950.63,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_u4k [A],metric,미보정(Raw),76.64,197.6,25.14,32.92,107.18,547.85,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,미보정(Raw),83.72,195.78,36.01,43.15,100.96,482.16,442
+
+--- 1-1-1_pure_track_by_algorithm.csv ---
+algorithm,거리 구간,Track A,Track B,Track C,Track D
+DepthAnythingV2,Overall (0.3~3.0m),96.88,,,
+DepthAnythingV3,Overall (0.3~3.0m),35.15,54.73,,
+MetaDepth,Overall (0.3~3.0m),,,,83.72
+Metric3D_V2,Overall (0.3~3.0m),119.96,,,
+NDDepth,Overall (0.3~3.0m),85.99,,,
+PatchRefinerV2,Overall (0.3~3.0m),76.64,,,
+UniDepthV2,Overall (0.3~3.0m),54.88,91.75,55.62,93.44
+ZoeDepth,Overall (0.3~3.0m),98.71,,,
+DepthAnythingV2,SR (1.5~3.0m),26.51,,,
+DepthAnythingV3,SR (1.5~3.0m),29.5,27.39,,
+MetaDepth,SR (1.5~3.0m),,,,36.01
+Metric3D_V2,SR (1.5~3.0m),58.26,,,
+NDDepth,SR (1.5~3.0m),29.39,,,
+PatchRefinerV2,SR (1.5~3.0m),25.14,,,
+UniDepthV2,SR (1.5~3.0m),17.43,38.82,17.56,39.99
+ZoeDepth,SR (1.5~3.0m),23.75,,,
+DepthAnythingV2,VSR (0.3~1.0m),261.27,,,
+DepthAnythingV3,VSR (0.3~1.0m),27.72,118.95,,
+MetaDepth,VSR (0.3~1.0m),,,,195.78
+Metric3D_V2,VSR (0.3~1.0m),216.85,,,
+NDDepth,VSR (0.3~1.0m),218.9,,,
+PatchRefinerV2,VSR (0.3~1.0m),197.6,,,
+UniDepthV2,VSR (0.3~1.0m),142.83,216.07,144.99,218.98
+ZoeDepth,VSR (0.3~1.0m),271.95,,,
+
+--- 1-2_sw_calib_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,sw_anchor / scale,14.42,18.93,12.5,10.34,15.2,129.4,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,sw_anchor / scale,18.13,23.66,15.77,9.11,22.46,135.15,442
+ZoeDepth,ZoeDepth,ZoeD_N [A],metric,sw_anchor / scale,19.2,21.86,18.07,13.92,19.58,157.13,442
+DepthAnything,DepthAnythingV3,da3metric-large [A],metric,sw_anchor / scale,16.23,14.48,16.97,8.26,24.11,272.82,442
+NDDepth,NDDepth,NDDepth_N [A],metric,sw_anchor / scale,27.54,43.24,20.85,20.61,24.0,147.05,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_u4k [A],metric,sw_anchor / scale,21.58,29.34,18.28,14.54,22.15,147.59,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,sw_anchor / scale,19.61,18.86,19.93,9.69,26.64,160.54,442
+
+--- 1-3_hw_calib_min_error_min_error.csv ---
+algorithm_family,algorithm,setting_label,depth_mode,보정 조건,Overall MAPE (%),"VSR MAPE (0.3~1.0m, %)","SR MAPE (1.5~3.0m, %)",중앙값 Median (%),표준편차 Std (%p),최대 오차 Max (%),샘플 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vits14 [A],metric,vl53l1x_1d / scale,13.57,14.69,13.1,7.63,16.36,131.5,442
+Metric3D_V2,Metric3D_V2,[Rel] metric3d_vit_giant2 [A],relative,vl53l1x_1d / scale,19.25,22.96,17.67,10.49,22.16,139.16,442
+ZoeDepth,ZoeDepth,ZoeD_NK [A],metric,vl53l1x_1d / scale,12.1,10.82,12.64,7.76,15.53,180.08,442
+DepthAnything,DepthAnythingV3,[Rel] da3-giant [B(K)],relative,vl53l1x_1d / scale,16.08,16.08,16.08,7.75,21.17,138.3,442
+NDDepth,NDDepth,NDDepth_N [A],metric,vl53l1x_1d / scale,14.78,13.11,15.49,9.86,16.74,124.9,442
+PatchRefinerV2,PatchRefinerV2,patchrefinerv2_cityscapes [A],metric,vl53l1x_1d / scale,13.25,15.24,12.4,8.37,15.06,84.14,442
+MetaDepth,MetaDepth,hyden_mogev2_metric_point [D(K+Pts)],metric,vl53l5cx_8x8 / ransac_local_affine,19.39,18.62,19.72,8.76,23.74,106.51,442
+Marigold,Marigold,[Rel] marigold-depth-v1-0 [A],relative,vl53l5cx_8x8 / ransac_local_affine,36.41,20.03,43.39,9.73,95.19,1308.97,442
+
+--- 4-1_stage_processing_time_excl_inference.csv ---
+구분 (보정 연산 종류),이미지 로드 (ms),보정 연산 (ms),절대 거리 계산 (ms),비추론 처리 합계 (ms),순수 모델 추론 시간,측정 이미지 수 (N)
+전체 평균 (모든 조건 통합),25.84,52.79,1.38,80.01,5-1 참조,23484
+미보정 (raw / none),26.52,0.0,1.43,27.94,5-1 참조,2584
+sw_anchor / scale,26.15,39.51,1.37,67.04,5-1 참조,2888
+vl53l1x_1d / scale,25.76,52.62,1.38,79.76,5-1 참조,3420
+vl53l1x_1d / inv_affine,24.48,54.83,1.32,80.63,5-1 참조,304
+vl53l5cx_8x8 / ransac_local_scale,25.76,63.28,1.38,90.42,5-1 참조,3420
+vl53l5cx_8x8 / scale,25.76,63.74,1.38,90.88,5-1 참조,3420
+vl53l5cx_8x8 / affine,25.76,64.93,1.38,92.06,5-1 참조,3420
+vl53l5cx_8x8 / ransac_local_affine,25.76,65.94,1.38,93.07,5-1 참조,3420
+vl53l5cx_8x8 / inv_affine,24.48,69.41,1.31,95.2,5-1 참조,304
+vl53l5cx_8x8 / ransac_local_inv_affine,24.48,85.15,1.31,110.93,5-1 참조,304
+
+--- 5_pure_fps_vram_correlation.csv ---
+상관 분석 항목,유효 모델 수 (N),Pearson r,Spearman ρ
+모델 가중치 VRAM vs 순수 추론 FPS,39,-0.5397,-0.6837
+최대 피크 할당 VRAM vs 순수 추론 FPS,39,-0.5996,-0.7571
+최대 피크 예약 VRAM vs 순수 추론 FPS,39,-0.6062,-0.7746
+
+--- 5_pure_fps_vram_by_backbone.csv ---
+algorithm_family,algorithm,backbone_model,모델 표기,depth_mode,순수 추론 속도 (FPS),평균 추론 시간 (ms),추론 시간 중앙값 (ms),추론 시간 표준편차 (ms),모델 가중치 VRAM (MB),최대 피크 할당 VRAM (MB),최대 피크 예약 VRAM (MB),최대 피크 할당 VRAM (GB),최대 피크 예약 VRAM (GB),측정 이미지 수 (N)
+UniDepthV2,UniDepthV2,unidepth-v2-vitb14,unidepth-v2-vitb14,metric,5.69,175.85,166.57,21.72,459.82,1264.28,1618.0,1.23,1.58,304
+UniDepthV2,UniDepthV2,unidepth-v2-vits14,unidepth-v2-vits14,metric,5.22,191.41,179.34,129.64,138.75,691.76,942.0,0.68,0.92,304
+Metric3D_V2,Metric3D_V2,metric3d_vit_small,[Rel] metric3d_vit_small,relative,4.8,208.33,208.1,2.4,153.16,613.99,708.0,0.6,0.69,76
+Metric3D_V2,Metric3D_V2,metric3d_convnext_large,[Rel] metric3d_convnext_large,relative,3.86,258.81,255.32,20.73,785.69,1248.24,1646.0,1.22,1.61,76
+Metric3D_V2,Metric3D_V2,metric3d_convnext_large,metric3d_convnext_large,metric,3.76,266.01,264.39,19.09,785.69,1248.24,1646.0,1.22,1.61,76
+Metric3D_V2,Metric3D_V2,metric3d_vit_small,metric3d_vit_small,metric,3.55,281.47,229.41,430.13,152.32,613.89,708.0,0.6,0.69,76
+UniDepthV2,UniDepthV2,unidepth-v2-vitl14,unidepth-v2-vitl14,metric,3.33,300.16,297.04,16.22,1358.85,2541.74,3116.0,2.48,3.04,304
+DepthAnything,DepthAnythingV2,dav2-metric-outdoor-small,dav2-metric-outdoor-small,metric,2.63,380.45,373.46,31.98,103.55,229.09,310.0,0.22,0.3,76
+DepthAnything,DepthAnythingV3,da3mono-large,[Rel] da3mono-large,relative,2.56,390.27,376.96,35.6,1284.24,1529.53,1800.0,1.49,1.76,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-small,dav2-metric-indoor-small,metric,2.56,390.51,369.31,160.4,102.57,230.69,330.0,0.23,0.32,76
+DepthAnything,DepthAnythingV3,da3-small,[Rel] da3-small,relative,2.54,394.48,383.63,29.3,141.46,267.75,340.0,0.26,0.33,76
+DepthAnything,DepthAnythingV3,da3-base,[Rel] da3-base,relative,2.5,400.28,394.34,32.58,528.62,775.42,1034.0,0.76,1.01,76
+MetaDepth,MetaDepth,hyden_mogev2_metric_point,hyden_mogev2_metric_point,metric,2.46,406.24,381.87,185.98,1439.55,1850.31,2010.0,1.81,1.96,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-base,dav2-metric-indoor-base,metric,2.44,409.3,390.33,46.37,383.4,590.86,752.0,0.58,0.73,76
+DepthAnything,DepthAnythingV2,dav2-metric-outdoor-base,dav2-metric-outdoor-base,metric,2.41,415.35,395.05,47.49,383.4,590.86,752.0,0.58,0.73,76
+DepthAnything,DepthAnythingV2,dav2-small,[Rel] dav2-small,relative,2.39,418.29,414.79,46.78,103.55,229.09,310.0,0.22,0.3,76
+DepthAnything,DepthAnythingV2,dav2-base,[Rel] dav2-base,relative,2.34,427.77,418.65,34.4,383.4,590.86,752.0,0.58,0.73,76
+DepthAnything,DepthAnythingV3,da3metric-large,da3metric-large,metric,2.32,431.19,415.39,59.06,1284.24,1529.53,1800.0,1.49,1.76,76
+MetaDepth,MetaDepth,hyden_da2_reldepth,[Rel] hyden_da2_reldepth,relative,2.25,444.42,440.0,46.16,1536.77,7976.42,8254.0,7.79,8.06,76
+DepthAnything,DepthAnythingV3,da3-large,[Rel] da3-large,relative,2.14,466.54,459.04,31.5,1582.63,2043.4,2466.0,2.0,2.41,76
+ZoeDepth,ZoeDepth,ZoeD_N,ZoeD_N,metric,1.99,503.32,489.21,103.85,1485.14,2206.06,2654.0,2.15,2.59,76
+NDDepth,NDDepth,NDDepth_N,NDDepth_N,metric,1.95,512.55,492.75,175.74,1351.15,1635.52,1858.0,1.6,1.81,76
+ZoeDepth,ZoeDepth,ZoeD_NK,ZoeD_NK,metric,1.72,581.71,521.57,480.59,1490.0,2188.44,2524.0,2.14,2.46,76
+DepthAnything,DepthAnythingV2,dav2-metric-indoor-large,dav2-metric-indoor-large,metric,1.68,593.98,586.33,39.06,1287.86,1660.88,2106.0,1.62,2.06,76
+
+... (40 lines total)
+--- 7-1_T2_desk_white_vs_black_by_calibration.csv ---
+보정 방식,흰책상 평균 MAPE (%),검은책상 평균 MAPE (%),"오차 차이 (검은책상-흰책상, %p)",흰책상 중앙값 (%),검은책상 중앙값 (%),흰책상 MAE (cm),검은책상 MAE (cm),흰책상 N,검은책상 N
+순수 Raw,38.27,44.59,6.32,30.39,35.58,17.03,22.21,812,980
+SW (sw_anchor),23.24,28.95,5.71,17.66,19.0,10.34,14.42,1073,1295
+HW (vl53l1x_1d),26.9,32.44,5.54,18.98,20.52,11.97,16.16,1218,1470
+HW (vl53l5cx_8x8),48.73,50.85,2.13,36.41,60.71,21.68,25.33,5249,6335
+
+--- 7-1_T2_desk_white_vs_black_by_distance.csv ---
+distance_m,거리 구간,[Raw] 흰책상 (%),[Raw] 검은책상 (%),[HW] 흰책상 (%),[HW] 검은책상 (%)
+1.0m,VSR (0.3~1.0m),47.49,65.71,30.45,30.39
+1.5m,SR (1.5~3.0m),39.57,43.64,43.88,42.12
+2.0m,SR (1.5~3.0m),38.44,30.3,46.19,43.75
+2.5m,SR (1.5~3.0m),33.17,29.54,50.83,49.84
+3.0m,SR (1.5~3.0m),34.23,50.94,49.36,57.69
+
+--- 7-2_T2_box_contrast_by_calibration.csv ---
+보정 방식,검흰상자 평균 MAPE (%),흰검상자 평균 MAPE (%),"오차 차이 (흰검상자-검흰상자, %p)",검흰상자 중앙값 (%),흰검상자 중앙값 (%),검흰상자 MAE (cm),흰검상자 MAE (cm),검흰상자 N,흰검상자 N
+순수 Raw,413.44,427.49,14.05,352.48,372.23,21.46,22.08,896,896
+SW (sw_anchor),20.3,19.55,-0.75,14.33,13.95,1.07,1.01,1184,1184
+HW (vl53l1x_1d),12.59,10.76,-1.84,6.75,5.9,0.66,0.55,1344,1344
+HW (vl53l5cx_8x8),18.2,16.88,-1.32,11.95,12.28,0.95,0.87,5792,5792
+
+--- 7-2_T2_box_contrast_by_distance.csv ---
+distance_m,거리 구간,[Raw] 검흰상자 (%),[Raw] 흰검상자 (%),[HW] 검흰상자 (%),[HW] 흰검상자 (%)
+0.3m,VSR (0.3~1.0m),608.66,588.62,23.83,20.32
+0.5m,VSR (0.3~1.0m),404.95,434.58,14.52,14.43
+0.7m,VSR (0.3~1.0m),320.07,343.38,15.11,14.07
+
+--- 7-3_T2_error_by_object_size_bin.csv ---
+실측 길이 구간,샘플 수 (N),전체 평균 MAPE (%),중앙값 Median (%),평균 MAE (cm),순수 Raw (%),HW 보정 (%)
+소형 (<10cm),29952,55.19,14.5,3.65,298.58,28.19
+중형 (10~25cm),58176,20.26,9.58,3.87,61.56,15.52
+대형 (>25cm),39168,29.39,14.99,12.58,40.8,29.46
+
+--- 7-3_T2_object_material_size.csv ---
+물체명,재질 / 형태,실측 크기 범위,전체 평균 MAPE (%),중앙값 Median (%),표준편차 Std (%p),평균 MAE (cm),순수 Raw (%),SW 보정 (%),HW vl53l1x_1d (%),HW vl53l5cx_8x8 (%),샘플 수 (N)
+나무상자,목재,12.5~26.5cm,15.66,7.46,31.8,3.07,51.27,13.09,12.06,11.52,23616
+낮은상자,종이상자(소형),9.0~22.0cm,37.94,13.09,85.75,4.86,87.36,37.14,34.9,31.16,23040
+높은상자,종이상자(중형),18.0~22.0cm,25.04,12.34,44.78,4.9,72.48,22.9,20.56,19.18,23040
+큰상자,종이상자(대형),31.8~51.5cm,18.28,11.87,25.64,7.07,31.97,16.27,18.14,16.6,9216
+휴지통,플라스틱/원통형,17.8~23.1cm,14.12,8.3,20.02,2.88,36.04,11.59,13.42,11.41,11520
+
+--- 7-3_T2_object_by_algorithm.csv ---
+물체명,UniDepthV2,Metric3D_V2,ZoeDepth,DepthAnything,NDDepth,PatchRefinerV2,MetaDepth,Marigold
+나무상자,15.05,15.74,13.85,15.4,25.27,11.51,18.83,15.94
+낮은상자,33.38,43.31,28.35,42.06,40.1,20.46,48.81,45.01
+높은상자,24.04,28.88,21.42,25.56,22.34,16.63,31.46,25.76
+큰상자,13.94,19.29,14.87,20.66,27.54,11.7,22.93,38.44
+휴지통,12.83,14.51,15.76,14.43,19.24,12.48,12.55,11.6
+

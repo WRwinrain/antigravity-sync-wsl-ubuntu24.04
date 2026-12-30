@@ -1,0 +1,10 @@
+The search for "What is the exact title and authors of IEEE paper 10.1109/LCN67947.2026.11660780?" returned the following summary:
+The exact title and authors of IEEE paper `10.1109/LCN67947.2026.11660780` are:
+
+* **Title:** Scalable End-to-End TSN Scheduling via Multi-Head Deep Q-Network[1]
+* **Authors:** Mohamed El Amine Chabane, Siwar Ben Hadj Said, and Mireille Sarkiss[1]
+
+Sources:
+[1] [ip-paris.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwEzwCcMrQDDqx4CAESUI3lxf3wq9GaV5v4ZIMC1g51Yw0O5JCwCeawyiWYHFn6wdIjEJP6otZkVplVvq9pIS8mAOD0IY8kWCMQJGY1NRPccxEYYOsm3GKJ9tAQn43-mSFSDBuq9h-QjsbT87I9d-5IJ7RZeRj4yDj4NSHHnAAnl-1Yv1xmqQWDncNqqHDBVLH6n4stXuLXCxMrlsh3bloORs9kYFWyktYkA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,71 @@
+Command exited with code 0.
+
+Command output:
+================ EN ================
+-- T26 (9x12) --
+  R 0: Method | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | Inf. (P99)†
+  R 3: Greedy-Slot | -24.14±0.37 | 44.41 | 26.53±0.62 | 12.36 | 19.35 | 3.03 | 0.11 | 0.1328 | 24.0 | 81.1 | 0.03 (0.06)
+  R 4: Vanilla D3QN | -11.70±1.77 | 0.00 | 28.16±4.79 | 13.09 | 18.94 | 1.90 | 0.09 | 0.0895 | 75.9 | 82.9 | 0.81 (1.05)
+-- T27 (25x13) --
+  R 0: Scenario | Method | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | Inf. (P99)†
+  R 1: heavy_vision (M=20, 70% T2) | Greedy-Slot | -52.93 | 43.70 | 59.01 | 16.84 | 30.69 | 3.16 | 3.22 | 0.2082 | 11.5 | 70.9 | 0.05 (0.09)
+  R 2:  | Vanilla D3QN | -22.89 | 0.00 | 35.00 | 13.72 | 20.72 | 1.97 | 0.53 | 0.1597 | 67.3 | 71.1 | 0.82 (1.10)
+  R 7: strict_deadline (M=15, 40% T1) | Greedy-Slot | -27.30 | 43.78 | 28.98 | 10.58 | 16.91 | 2.92 | 0.00 | 0.1343 | 18.7 | 78.2 | 0.03 (0.06)
+  R 8:  | Vanilla D3QN | -14.22 | 0.00 | 56.98 | 13.12 | 18.84 | 1.97 | 0.00 | 0.0738 | 78.1 | 90.4 | 0.86 (1.20)
+  R13: congested_edge (M=15, 38G) | Greedy-Slot | -73.43 | 44.41 | 91.66 | 25.75 | 36.60 | 3.27 | 11.15 | 0.1224 | 24.0 | 80.7 | 0.03 (0.06)
+  R14:  | Vanilla D3QN | -26.97 | 0.00 | 58.83 | 16.15 | 24.38 | 2.54 | 1.16 | 0.1173 | 71.0 | 84.7 | 0.81 (1.04)
+  R19: large_scale (M=30, 90G) | Greedy-Slot | -27.04 | 43.97 | 31.36 | 12.97 | 20.04 | 3.08 | 0.22 | 0.2772 | 24.0 | 68.3 | 0.05 (0.10)
+  R20:  | Vanilla D3QN | -13.57 | 0.00 | 31.99 | 13.40 | 19.67 | 2.01 | 0.08 | 0.1894 | 76.6 | 72.9 | 0.85 (1.09)
+-- T28 (16x8) --
+  R 0: Scenario | Comparison | Rep Δ [95% CI] | Rep raw pt / pW | T2 Miss Δ (raw pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+-- T30 (8x8) --
+  R 0: Method | 1-Step R | 40-Step Rep ↑ | T1M% | T2M% ↓ | EdgeQ (ms) | Time/Cycle (ms) ↓ | Real-Time (≤10 ms)
+  R 6: Vanilla D3QN | -0.0777 | -8.51 | 0.00% | 24.1% | 0.12 | 0.85 | Feasible
+  R 7: Greedy-Slot | -0.3422 | -22.56 | 44.00% | 22.6% | 0.14 | 0.03 | Feasible
+-- T34 (12x7) --
+  R 0: Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default
+  R 3: Clock Drift (σsync = 100 μs, δ = 0%) | -4.24 / 12.60% | -4.25 / 12.59% | -0.01 / -0.01 pp | -6.97 | 0.00% | +2.72 R (Drift inv.)
+  R 4: Payload Noise (δ = ±10%, θctrl = 0.85) | -3.71 / 11.89% | -4.27 / 13.42% | -0.56 / +1.53 pp | -7.28 | 0.00% | +3.01 R
+  R 5: Payload Noise (δ = ±20%, θctrl = 0.80) | -4.43 / 13.14% | -6.05 / 17.16% | -1.62 / +4.02 pp | -9.21 | 0.00% | +3.16 R
+  R 6: Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof)
+-- T37 (22x7) --
+  R 0: Ablation Comparison (Proposed vs.) | Var. Med. | Rep Δ [95% CI] | pt / exact pW | Cohen's d | Rep Wins | T2M Δ (pt)
+  R 2: vs. Vanilla D3QN (Flat 70) | -11.64 | +8.33 [+6.89, +9.77] | <0.0001 / 0.0020 | +4.14 | 10/10 | -16.58 pp (<0.0001)
+  R 3: vs. DQN (Flat 70) | -11.91 | +8.90 [+5.67, +12.12] | 0.0002 / 0.0020 | +1.97 | 10/10 | -15.91 pp (0.0011)
+  R 4: vs. DDQN (Flat 70) | -11.82 | +9.28 [+6.72, +11.84] | <0.0001 / 0.0020 | +2.59 | 10/10 | -18.30 pp (0.0001)
+  [P98] We first stress-tested all ten seeds zero-shot under CRN streams across three deployment non-idealities (Table 13, Figure 7). Under ±20% i.i.d. uniform multiplicative payload noise applied per node per cycle strictly to T̂m (leaving scheduled am and regime flag bburst(t) unperturbed, i.e., evaluating payload-magnitude noise rather than burst-regime misclassification; nominal Eq. (6) DVFS), CNC-Only drops ΔR = -1.78 (-5.91 → -7.69), whereas GCL-D3QN drops ΔR = -0.96 (1.86× more robust); applying Proposition 1's analytical rule θctrl ≤ 1 − δmax at θctrl = 0.80 restores 0.00% observed T1M across 10/10 seeds (T2M 13.14%, Figure 7a ☆). In separate empirical clock-drift tests up to σsync = 100 μs 802.1AS jitter (outside Proposition 1's εsync = 0 formal proof), GCL-D3QN empirically maintains 0.00% observed T1M and outperforms ideal CNC-Only (-4.24 vs. -5.91, Figure 7b). Under semi-static GCL freezing, GCL-D3QN preserves the lowest T2M at every K (K = 100 ms: 31.95% vs. 34.78%); zero-shot reward is virtually tied at K = 50 ms (-15.064 vs. -15.060 for CNC-Only) and reverses at K = 100 ms (-16.16 vs. -15.80) because frozen slot vectors are absent from the policy input.
+  [P101] *Intermediate 5%, 15%, 5 μs, 20 μs levels appear in Figure 7. At ±20% noise (θctrl = 0.85), all shielded policies share T1M = 0.48%; θctrl = 0.80 restores 0.00%. CNC-Only TSN% for K ≥ 20 ms spans 80.5–88.6%.
+  [P103] Figure 7. Ten-seed CRN zero-shot robustness (Mean ± Std): (a) payload noise ±0–20% (1.9× robustness, ☆ T1M = 0.00% via θctrl = 0.80); (b) IEEE 802.1AS drift 0–100 μs (beating ideal CNC-Only dotted reference); (c) semi-static GCL period 10–100 ms (lowest T2M throughout; reward virtually tied at K = 50 ms and reversed at K = 100 ms).
+================ KR ================
+-- T25 (9x12) --
+  R 0: 기법 | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | 추론 (P99)†
+  R 3: Greedy-Slot | -24.14±0.37 | 44.41 | 26.53±0.62 | 12.36 | 19.35 | 3.03 | 0.11 | 0.1328 | 24.0 | 81.1 | 0.03 (0.06)
+  R 4: Vanilla D3QN | -11.70±1.77 | 0.00 | 28.16±4.79 | 13.09 | 18.94 | 1.90 | 0.09 | 0.0895 | 75.9 | 82.9 | 0.81 (1.05)
+-- T26 (25x13) --
+  R 0: 시나리오 | 기법 | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | 추론 (P99)†
+  R 1: heavy_vision (M=20, 70% T2) | Greedy-Slot | -52.93 | 43.70 | 59.01 | 16.84 | 30.69 | 3.16 | 3.22 | 0.2082 | 11.5 | 70.9 | 0.05 (0.09)
+  R 2:  | Vanilla D3QN | -22.89 | 0.00 | 35.00 | 13.72 | 20.72 | 1.97 | 0.53 | 0.1597 | 67.3 | 71.1 | 0.82 (1.10)
+  R 7: strict_deadline (M=15, 40% T1) | Greedy-Slot | -27.30 | 43.78 | 28.98 | 10.58 | 16.91 | 2.92 | 0.00 | 0.1343 | 18.7 | 78.2 | 0.03 (0.06)
+  R 8:  | Vanilla D3QN | -14.22 | 0.00 | 56.98 | 13.12 | 18.84 | 1.97 | 0.00 | 0.0738 | 78.1 | 90.4 | 0.86 (1.20)
+  R13: congested_edge (M=15, 38G) | Greedy-Slot | -73.43 | 44.41 | 91.66 | 25.75 | 36.60 | 3.27 | 11.15 | 0.1224 | 24.0 | 80.7 | 0.03 (0.06)
+  R14:  | Vanilla D3QN | -26.97 | 0.00 | 58.83 | 16.15 | 24.38 | 2.54 | 1.16 | 0.1173 | 71.0 | 84.7 | 0.81 (1.04)
+  R19: large_scale (M=30, 90G) | Greedy-Slot | -27.04 | 43.97 | 31.36 | 12.97 | 20.04 | 3.08 | 0.22 | 0.2772 | 24.0 | 68.3 | 0.05 (0.10)
+  R20:  | Vanilla D3QN | -13.57 | 0.00 | 31.99 | 13.40 | 19.67 | 2.01 | 0.08 | 0.1894 | 76.6 | 72.9 | 0.85 (1.09)
+-- T27 (16x8) --
+  R 0: 시나리오 | 비교 대조 | Rep Δ [95% CI] | Rep raw pt / pW | T2 Miss Δ (raw pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+-- T29 (8x8) --
+  R 0: 기법 | 1-Step R | 40-Step Rep ↑ | T1M% | T2M% ↓ | EdgeQ (ms) | 사이클당 시간(ms) ↓ | 실시간성 (≤10 ms)
+  R 6: Vanilla D3QN | -0.0777 | -8.51 | 0.00% | 24.1% | 0.12 | 0.85 | 가능
+  R 7: Greedy-Slot | -0.3422 | -22.56 | 44.00% | 22.6% | 0.14 | 0.03 | 가능
+-- T33 (12x7) --
+  R 0: Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default)
+  R 3: 시각 드리프트 (σsync = 100 μs, δ = 0%) | -4.24 / 12.60% | -4.25 / 12.59% | -0.01 / -0.01%p | -6.97 | 0.00% | +2.72 R (드리프트 불변)
+  R 6: Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개)
+  R11: congested_edge | T1-DVFS 끔 (조건 iv-b) | θ=0.80: -20.90±3.03 / 52.31% | — (Prop. 1 iv-b GCL 점검) | — | 0.00% (θ=0.80) | 1.9946 ms | 조건 iv-b + 드리프트
+-- T36 (22x7) --
+  R 0: Ablation 비교 (제안 vs.) | 변형 중앙값 | Rep Δ [95% CI] | pt / 정확한 pW | Cohen's d | Rep 승수 | T2M Δ (pt)
+  R 2: vs. Vanilla D3QN (평면 70) | -11.64 | +8.33 [+6.89, +9.77] | <0.0001 / 0.0020 | +4.14 | 10/10 | -16.58%p (<0.0001)
+  R 3: vs. DQN (평면 70) | -11.91 | +8.90 [+5.67, +12.12] | 0.0002 / 0.0020 | +1.97 | 10/10 | -15.91%p (0.0011)
+  R 4: vs. DDQN (평면 70) | -11.82 | +9.28 [+6.72, +11.84] | <0.0001 / 0.0020 | +2.59 | 10/10 | -18.30%p (0.0001)
+  [P100] 먼저 10개 시드 Zero-Shot CRN 검증(표 13, 그림 7)을 통해 세 가지 배포 비이상성을 평가하였다. ±20% i.i.d. 균일 승법 페이로드 오차를 노드·사이클별로 T̂m에만 적용(예정 am·버스트 플래그 bburst(t) 미교란; 식 (6) 기본 DVFS)한 결과, CNC-Only(ΔR = -1.78) 대비 GCL-D3QN(ΔR = -0.96)이 1.86배 강건하며, Proposition 1 조건 θctrl ≤ 1 − δmax(θctrl = 0.80)로 10/10 전 시드 관측 T1M 0.00%를 복원하였다(T2M 13.14%). Proposition 1의 εsync = 0 형식 증명과 분리된 별도 경험적 드리프트 평가(σsync = 100 μs 802.1AS 지터)에서도 관측 T1M 0.00%를 유지하며 이상적 CNC-Only를 상회하였다(-4.24 vs. -5.91). 준정적 GCL 동결에서 전 주기 최저 T2M(K = 100: 31.95% vs. 34.78%)을 지키며, 동결 슬롯 벡터가 정책 입력에 미포함된 탓에 Zero-Shot 보상은 K = 50 ms 동률, K = 100 ms에서 역전된다.
+  [P105] 그림 7. 10-시드 CRN Zero-Shot 강건성(Mean ± Std): (a) 페이로드 오차 ±0–20%(1.9배 강건, ☆ θctrl = 0.80 T1M = 0.00%), (b) IEEE 802.1AS 드리프트 0–100 μs, (c) 준정적 GCL 주기 10–100 ms(전 주기 최저 T2M; K = 50 ms 사실상 동률, K = 100 ms 역전).

@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+Total children of Alg1 body <w:p>: 144
+  [ 0] <pPr>
+  [ 1] <r> br=0 va=None i=True b=True t=['Input : Reserved cycle-t state S']
+  [ 2] <r> br=0 va=subscript i=True b=True t=['t']
+  [ 3] <r> br=0 va=None i=True b=True t=[' ∈ R']
+  [ 4] <r> br=0 va=superscript i=True b=True t=['M×9']
+  [ 5] <r> br=0 va=None i=True b=True t=[', CPU-mirror 13-dim D3QN(θ), shield θ']
+  [ 6] <r> br=0 va=subscript i=True b=True t=['ctrl']
+  [ 7] <r> br=0 va=None i=True b=True t=[' = 0.85, λ']
+  [ 8] <r> br=0 va=subscript i=True b=True t=['Q']
+  [ 9] <r> br=1 va=None i=True b=True t=[' = 1.0', 'Output: Joint actions A']
+  [10] <r> br=0 va=subscript i=True b=True t=['t']
+  [11] <r> br=0 va=None i=True b=True t=[' = {(u']
+  [12] <r> br=0 va=subscript i=True b=True t=['m']
+  [13] <r> br=0 va=superscript i=True b=True t=['*']
+  [14] <r> br=0 va=None i=True b=True t=[', s']
+  [15] <r> br=0 va=subscript i=True b=True t=['m']
+  [16] <r> br=0 va=superscript i=True b=True t=['*']
+  [17] <r> br=0 va=None i=True b=True t=[', e']
+  [18] <r> br=0 va=subscript i=True b=True t=['m']
+  [19] <r> br=0 va=superscript i=True b=True t=['*']
+  [20] <r> br=0 va=None i=True b=True t=[')}']
+  [21] <r> br=0 va=subscript i=True b=True t=['m=1']
+  [22] <r> br=0 va=superscript i=True b=True t=['M']
+  [23] <r> br=0 va=None i=True b=True t=['  [O(M log M + M(|S']
+  [24] <r> br=0 va=subscript i=True b=True t=['shared']
+  [25] <r> br=0 va=None i=True b=True t=['|+d']
+  [26] <r> br=0 va=subscript i=True b=True t=['h']
+  [27] <r> br=1 va=None i=True b=True t=['²)), 1.62–2.24 ms]', ' 1:  Build class-aware 13-dim inputs X']
+  [28] <r> br=0 va=subscript i=True b=True t=['t']
+  [29] <r> br=0 va=None i=True b=True t=[' = [S']
+Indices of runs with w:br: [9, 27, 33, 39, 53, 67, 73, 80, 89, 100, 109, 119, 127, 130]
+  br run XML: <ns0:r xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:rPr><ns0:rFonts ns0:ascii="Consolas" ns0:hAnsi="Consolas" /><ns0:b ns0:val="0" /><ns0:i ns0:val="0" /><ns0:color ns0:val="000000" /><ns0:sz ns0:val="16" /></ns0:rPr><ns0:t xml:space="preserve"> = 1.0</ns0:t><ns0:br /><ns0:t>Output: Joint actions A</ns0:t></ns0:r>
+  br run XML: <ns0:r xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:rPr><ns0:rFonts ns0:ascii="Consolas" ns0:hAnsi="Consolas" /><ns0:b ns0:val="0" /><ns0:i ns0:val="0" /><ns0:color ns0:val="000000" /><ns0:sz ns0:val="16" /></ns0:rPr><ns0:t>²)), 1.62–2.24 ms]</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 1:  Build class-aware 13-dim inputs X</ns0:t></ns0:r>
+  br run XML: <ns0:r xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:rPr><ns0:rFonts ns0:ascii="Consolas" ns0:hAnsi="Consolas" /><ns0:b ns0:val="0" /><ns0:i ns0:val="0" /><ns0:color ns0:val="000000" /><ns0:sz ns0:val="16" /></ns0:rPr><ns0:t>(t), m/(M−1)]  (Sec. 4.2)</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 2:  if λ</ns0:t></ns0:r>
+  br run XML: <ns0:r xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:rPr><ns0:rFonts ns0:ascii="Consolas" ns0:hAnsi="Consolas" /><ns0:b ns0:val="0" /><ns0:i ns0:val="0" /><ns0:color ns0:val="000000" /><ns0:sz ns0:val="16" /></ns0:rPr><ns0:t xml:space="preserve"> = 0)</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 3:  order ← sort nodes by (−v</ns0:t></ns0:r>
+  br run XML: <ns0:r xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:rPr><ns0:rFonts ns0:ascii="Consolas" ns0:hAnsi="Consolas" /><ns0:b ns0:val="0" /><ns0:i ns0:val="0" /><ns0:color ns0:val="000000" /><ns0:sz ns0:val="16" /></ns0:rPr><ns0:t xml:space="preserve"> ← 0</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 4:  for each sensor node m in order do</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 5:      if m ∈ Type 1 (Control Sensor) then   // Type 1 Safety Shield (Prop. 1 Bounded Envelope)</ns0:t><ns0:br /><ns0:t xml:space="preserve"> 6:          u</ns0:t></ns0:r>

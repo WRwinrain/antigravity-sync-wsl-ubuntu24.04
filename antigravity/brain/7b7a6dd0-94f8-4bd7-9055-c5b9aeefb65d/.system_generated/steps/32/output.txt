@@ -1,0 +1,19 @@
+Duration: 47s
+Command exited with code 0.
+
+Command output:
+default          | CNC-Only           | off= 5847 | sw_miss=   0 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)=   77 | cnc_rf_chg=   0 | cnc_cm_chg=  64
+default          | Greedy-Slot        | off= 4800 | sw_miss= 883 (cur>open_diff= 135, max_d=0.996ms) | sw_cur_ovf(!miss)=   30 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+default          | CNC-Only(K=10)     | off= 5822 | sw_miss=1006 (cur>open_diff= 395, max_d=1.383ms) | sw_cur_ovf(!miss)=  172 | cnc_rf_chg=   0 | cnc_cm_chg=   7
+heavy_vision     | CNC-Only           | off= 9387 | sw_miss=   0 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)=  923 | cnc_rf_chg=   0 | cnc_cm_chg=1511
+heavy_vision     | Greedy-Slot        | off= 8400 | sw_miss=1566 (cur>open_diff= 920, max_d=0.997ms) | sw_cur_ovf(!miss)=  943 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+heavy_vision     | CNC-Only(K=10)     | off= 9347 | sw_miss=1358 (cur>open_diff= 853, max_d=1.693ms) | sw_cur_ovf(!miss)=  983 | cnc_rf_chg=   0 | cnc_cm_chg= 162
+strict_deadline  | CNC-Only           | off= 5633 | sw_miss=   0 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)=   26 | cnc_rf_chg=   0 | cnc_cm_chg=   2
+strict_deadline  | Greedy-Slot        | off= 3600 | sw_miss= 782 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)=    0 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+strict_deadline  | CNC-Only(K=10)     | off= 5624 | sw_miss= 826 (cur>open_diff= 219, max_d=0.986ms) | sw_cur_ovf(!miss)=   82 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+congested_edge   | CNC-Only           | off= 5840 | sw_miss=   0 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)=   72 | cnc_rf_chg=   0 | cnc_cm_chg=  18
+congested_edge   | Greedy-Slot        | off= 4800 | sw_miss= 889 (cur>open_diff= 135, max_d=0.983ms) | sw_cur_ovf(!miss)=   42 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+congested_edge   | CNC-Only(K=10)     | off= 5767 | sw_miss= 999 (cur>open_diff= 444, max_d=1.184ms) | sw_cur_ovf(!miss)=  140 | cnc_rf_chg=   0 | cnc_cm_chg=   1
+large_scale      | CNC-Only           | off=11008 | sw_miss=   0 (cur>open_diff=   0, max_d=0.000ms) | sw_cur_ovf(!miss)= 1404 | cnc_rf_chg=   0 | cnc_cm_chg=3273
+large_scale      | Greedy-Slot        | off= 9000 | sw_miss=1655 (cur>open_diff=1026, max_d=1.341ms) | sw_cur_ovf(!miss)= 1100 | cnc_rf_chg=   0 | cnc_cm_chg=   0
+large_scale      | CNC-Only(K=10)     | off=10956 | sw_miss=1470 (cur>open_diff= 989, max_d=1.891ms) | sw_cur_ovf(!miss)= 1241 | cnc_rf_chg=   0 | cnc_cm_chg= 390

@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+Abstract word count: 200 words
+
+--- Raw ASCII math/brace leaks ---
+P#2 [MDPI_1.3_authornames]: Firstname1 Lastname1 1 and Firstname2 Lastname2 1,*
+P#3 [MDPI_1.6_affiliation]: 1	Department of [Department Name], [University Name], [City Postal Code], Republic of Korea; author1@email.ac.kr (F.L.1)
+P#4 [MDPI_1.6_affiliation]: *	Correspondence: corresponding@email.ac.kr
+P#46 [MDPI_3.1_text]: with weee = 18, β = 8, subject to (C1) Pr[τtot,m > wm | m ∈ ℳ1] = 0 within the bounded operating envelope of Proposition 1, (C2) um ∈ {0, 0.25, 0.50, 0.75, 1.0}, (C3) sm ∈ {2, …, 8} (Type 1 in {0, 1}), (C4) em ∈ {0, 1}, and (C5) Σm fedge,m ≤ Fedge. Coupled Equations (3)–(5) and ICDV make (P1) an NP-hard stochastic MINLP over a 70^M factored joint action space (|Am| = 5 × 7 × 2 = 70 per node).
+P#92 [MDPI_4.3_table_footer]: *Restricted 1-Step MINLP fixes Type 1 (shield) and Type 3 (u = 0, e = 1), enumerating Type 2 u ∈ {0.25..1.0}⁵ + Hungarian matching each cycle (O(4^{N2}·N2³); not a global optimum of full (P1); 1-step: 353.8 ms vs. GCL-D3QN 1.61 ms).
+P#118 [MDPI_6.2_back_matter]: Funding: This research received no external funding. [Update grant details prior to final submission.]
+T#1 R0C0: Academic Editor: Firstname Lastname
+Received: date
+Revised: date
+Accepted: date
+Published: date
+Copyright: © 2026 by the authors. Submitted for possible open access publication under the terms and conditions of the Creative Commons Attribution (CC BY) license.
+T#26 R8C4: 4^{N2} enum
+T#26 R8C8: 4^{N2}×Hung.
+T#26 R8C9: O(4^{N2} N2³)
+
+--- OMML Equations ---
+Eq (1): τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase,m + Dintra,m + 1.5·Om
+Eq (2): Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  0.2·Qmt
+Eq (3): Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5FedgeTcycle
+Eq (4): ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)
+Eq (5): τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·BedgetFedge + kωkFedge·ρm   (um > 0)
+Eq (6): feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, flocal   (0 < um < 1, τloc,base,m < τoff,m; else flocal)
+Eq (7): τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m+ 0.02·𝕀em = 1, um > 0 + τmerge·𝕀m ∈ ℳ2, 0 < um < 1
+Eq (8): Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Etx,m = Ptx·τtx,m1000
+Eq (9): Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,m+PsleepTpure,m1000 [em=1, else];  Ewait,m(0) [em=0]
+Eq (10): (P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmiss,m − Ψtsn,m − Ψeee,m − Ψidle,m
+Eq (11): Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm
+Eq (12): Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   (6, 25, 10)
+Eq (13): Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,   Ψidle,m = βmax0, 1 − τtx,mTslot1 − 0.35um𝕀τtot,m≤wm, compm
+Eq (14): rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m + Ψeee,m + Ψidle,m ,   Rep = t=1401Mm=1Mrmt
+Eq (15): rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)
+Eq (16): yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = argmaxc∈𝒜safest+1,m Qestxt+1,m, c; θ
+Eq (17): SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns

@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+=== HEADERS / FOOTERS ===
+Sec0 hdr: Sensors 2026, 26, x FOR PEER REVIEW	2 of 7
+Sec0 ftr: https://doi.org/10.3390/xxxxx
+Sec0 first_ftr: Sensors 2026, 26, x	https://doi.org/10.3390/xxxxx
+
+=== TABLES OVERVIEW ===
+T0 (1x1): Academic Editor: Firstname LastnameReceived: dateR
+T1 (10x6): Literature Category / Study | Wired 802.1Qbv GCL | Partial Offload & MEC Queue | Safety Shield & Slot Mapper | Parallel DVFS & 802.3az EEE | Online Runtime (≤10
+T2 (4x9): Traffic Class | Application Unit (PCP) | Mix | Tm (KB) | Cm (Mc/KB) | wm (ms) | vm | am (ms) | Standard vs. Assumed Scope
+T3 (1x2): τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait | (1)
+T4 (1x2): Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm  | (2)
+T5 (1x2): Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycl | (3)
+T6 (1x2): ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0) | (4)
+T7 (1x2): τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ | (5)
+T8 (1x2): feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0. | (6)
+T9 (1x2): τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m | (7)
+T10 (1x2): Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1 | (8)
+T11 (1x2): Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  | (9)
+T12 (10x3): Component / Modeling Aspect | Primary Model Specification | Scope / Alternative (WC-MEC) Specification
+T13 (1x2): (P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitIC | (10)
+T14 (1x2): Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > w | (11)
+T15 (1x2): Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccol | (12)
+T16 (1x2): Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τto | (13)
+T17 (1x2): rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m | (14)
+T18 (1x2): rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop | (15)
+T19 (13x4): Feature / Decision Variable | Owner / Dim | Unit & Norm. | Observation Instant / Rule & Causality
+T20 (1x2): yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,  | (16)
+T21 (1x2): SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 +  | (17)
+T22 (2x1): Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-A
+T23 (6x6): Scenario | Nodes (M) | MEC Fedge | Nodes (T1/T2/T3; %)* | Type 2 Deadline | Primary Evaluation Focus
+T24 (8x4): System / Physical Parameter | Setting | DRL Training Parameter | Setting
+T25 (10x10): Policy | GCL | MEC Q | T1 Shield | Partial u | DVFS | EEE | Multi-Cycle | Action / Node | Complexity
+T26 (9x12): Method | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | Inf. (P99)†
+T27 (25x13): Scenario | Method | Rep ↑ | T1M% | T2M% ↓ | T2Lat | T2P99 | ICDV | EdgeQ | E (J) | EEE% | TSN% | Inf. (P99)†
+T28 (16x8): Scenario | Comparison | Rep Δ [95% CI] | Rep raw pt / pW | T2 Miss Δ (raw pt, pW) | P99 Δ (pt) | EdgeQ Δ (pt) | E Δ (pt)
+T29 (22x10): Scenario | Model Variant | |Am| | n | Rep ↑ | T2 Miss ↓ | T2P99 | T3Lat | EEE% | TSN%
+T30 (8x8): Method | 1-Step R | 40-Step Rep ↑ | T1M% | T2M% ↓ | EdgeQ (ms) | Time/Cycle (ms) ↓ | Real-Time (≤10 ms)
+T31 (10x6): Deployment Condition / Perturbation | GCL-D3QN (Rep / T2M%) | CNC-Only (Rep / T2M%) | GCL-PPO (Rep / T2M%) | GCL T1M% | GCL TSN%
+T32 (9x9): Scenario | Method | Rep ↑ | T2 Miss ↓ | T2P99 | EdgeQ | T3Lat | CPU% (1/2/3) | pt / pW (Rep; T2 pW)†
+T33 (15x7): Part A: Frame-Level Ethernet MTU + Non-Preemptive  | Part A: Frame-Level Ethernet MTU + Non-Preemptive  | Part A: Frame-Level Ethernet MTU + Non-Preemptive  | P
+T34 (12x7): Part A: Deployable Causal-DVFS (Pre-Cycle CNC Esti | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Esti | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Esti | P
+T35 (18x7): Part A: Device-Queue Sensitivity — Virtual Proxy ( | Part A: Device-Queue Sensitivity — Virtual Proxy ( | Part A: Device-Queue Sensitivity — Virtual Proxy ( | P
+T36 (20x8): Part A: 2×2 Component Role-Separation Analysis (Id | Part A: 2×2 Component Role-Separation Analysis (Id | Part A: 2×2 Component Role-Separation Analysis (Id | P
+T37 (22x7): Ablation Comparison (Proposed vs.) | Var. Med. | Rep Δ [95% CI] | pt / exact pW | Cohen's d | Rep Wins | T2M Δ (pt)
+T38 (10x5): Verification Experiment (Table) | Checkpoint Source | Retrained? | Modified Parameters / Conditions | Seeds & CRN Evaluation
+T39 (75x2): ADMM | Alternating Direction Method of Multipliers

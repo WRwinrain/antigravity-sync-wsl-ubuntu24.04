@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Wrote 521 lines to scratch/v9_en_dump.txt

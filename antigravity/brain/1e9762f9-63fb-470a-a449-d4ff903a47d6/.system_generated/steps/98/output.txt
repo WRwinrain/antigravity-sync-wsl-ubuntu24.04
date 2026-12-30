@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+grep: paper_figures/__pycache__/fig_architecture.cpython-312.pyc: 바이너리 파일 일치함
+paper_figures/fig_architecture.py:320:    # --- Top-Right: Centralized Network Controller (CNC) ---
+paper_figures/fig_architecture.py:335:        f"Centralized Network Controller (CNC) — Hierarchical Co-Design ({infer_range})",

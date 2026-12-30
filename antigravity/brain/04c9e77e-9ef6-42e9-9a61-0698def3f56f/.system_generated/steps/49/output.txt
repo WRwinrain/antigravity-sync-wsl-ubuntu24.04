@@ -1,0 +1,173 @@
+Command exited with code 0.
+
+Command output:
+=== EN ===
+  tblPr: <w:tblPr>
+  <w:tblW w:type="auto" w:w="0"/>
+  <w:jc w:val="center"/>
+  <w:tblLayout w:type="fixed"/>
+  <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+  <w:tblW w:w="10465" w:type="dxa"/>
+  <w:tblLayout w:type="autofit"/>
+  <w:tblBorders>
+    <w:top w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:bottom w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:insideH w:val="single" w:sz="4" w:space="0" w:color="D1D5DB"/>
+    <w:left w:val="none"/>
+    <w:right w:val="none"/>
+    <w:insideV w:val="none"/>
+  </w:tblBorders>
+</w:tblPr>
+
+  tblGrid: <w:tblGrid>
+  <w:gridCol w:w="1744"/>
+  <w:gridCol w:w="1744"/>
+  <w:gridCol w:w="1744"/>
+  <w:gridCol w:w="1744"/>
+  <w:gridCol w:w="1744"/>
+  <w:gridCol w:w="1744"/>
+</w:tblGrid>
+
+  row 0 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="2333"/>
+  <w:tcMar>
+    <w:top w:w="32" w:type="dxa"/>
+    <w:bottom w:w="32" w:type="dxa"/>
+    <w:left w:w="48" w:type="dxa"/>
+    <w:right w:w="48" w:type="dxa"/>
+  </w:tcMar>
+  <w:shd w:fill="EBF1F6"/>
+  <w:tcBorders>
+    <w:top w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:bottom w:val="single" w:sz="8" w:space="0" w:color="1F2937"/>
+    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+  </w:tcBorders>
+</w:tcPr>
+
+  row 0 pPr: <w:pPr>
+  <w:spacing w:before="20" w:after="20" w:line="252" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  row 1 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="10464"/>
+  <w:gridSpan w:val="6"/>
+  <w:tcMar>
+    <w:top w:w="26" w:type="dxa"/>
+    <w:bottom w:w="26" w:type="dxa"/>
+    <w:left w:w="48" w:type="dxa"/>
+    <w:right w:w="48" w:type="dxa"/>
+  </w:tcMar>
+  <w:shd w:fill="F3F4F6"/>
+</w:tcPr>
+
+  row 1 pPr: <w:pPr>
+  <w:keepNext/>
+  <w:spacing w:before="20" w:after="20" w:line="252" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  row 2 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="2333"/>
+  <w:tcMar>
+    <w:top w:w="18" w:type="dxa"/>
+    <w:bottom w:w="18" w:type="dxa"/>
+    <w:left w:w="44" w:type="dxa"/>
+    <w:right w:w="44" w:type="dxa"/>
+  </w:tcMar>
+</w:tcPr>
+
+  row 2 pPr: <w:pPr>
+  <w:spacing w:before="20" w:after="20" w:line="252" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  Body p style: MDPI_3.1_text run0 rPr: None
+=== KR ===
+  tblPr: <w:tblPr>
+  <w:tblW w:type="auto" w:w="0"/>
+  <w:jc w:val="center"/>
+  <w:tblLayout w:type="fixed"/>
+  <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+  <w:tblW w:w="10282" w:type="dxa"/>
+  <w:tblLayout w:type="autofit"/>
+  <w:tblBorders>
+    <w:top w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:bottom w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:insideH w:val="single" w:sz="4" w:space="0" w:color="D1D5DB"/>
+    <w:left w:val="none"/>
+    <w:right w:val="none"/>
+    <w:insideV w:val="none"/>
+  </w:tblBorders>
+</w:tblPr>
+
+  tblGrid: <w:tblGrid>
+  <w:gridCol w:w="1714"/>
+  <w:gridCol w:w="1714"/>
+  <w:gridCol w:w="1714"/>
+  <w:gridCol w:w="1714"/>
+  <w:gridCol w:w="1714"/>
+  <w:gridCol w:w="1714"/>
+</w:tblGrid>
+
+  row 0 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="2333"/>
+  <w:tcMar>
+    <w:top w:w="32" w:type="dxa"/>
+    <w:bottom w:w="32" w:type="dxa"/>
+    <w:left w:w="46" w:type="dxa"/>
+    <w:right w:w="46" w:type="dxa"/>
+  </w:tcMar>
+  <w:shd w:fill="EBF1F6"/>
+  <w:tcBorders>
+    <w:top w:val="single" w:sz="12" w:space="0" w:color="1F2937"/>
+    <w:bottom w:val="single" w:sz="8" w:space="0" w:color="1F2937"/>
+    <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+    <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+  </w:tcBorders>
+</w:tcPr>
+
+  row 0 pPr: <w:pPr>
+  <w:spacing w:before="20" w:after="20" w:line="254" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  row 1 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="10284"/>
+  <w:gridSpan w:val="6"/>
+  <w:tcMar>
+    <w:top w:w="26" w:type="dxa"/>
+    <w:bottom w:w="26" w:type="dxa"/>
+    <w:left w:w="46" w:type="dxa"/>
+    <w:right w:w="46" w:type="dxa"/>
+  </w:tcMar>
+  <w:shd w:fill="F3F4F6"/>
+</w:tcPr>
+
+  row 1 pPr: <w:pPr>
+  <w:keepNext/>
+  <w:spacing w:before="20" w:after="20" w:line="254" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  row 2 tcPr: <w:tcPr>
+  <w:tcW w:type="dxa" w:w="2333"/>
+  <w:tcMar>
+    <w:top w:w="18" w:type="dxa"/>
+    <w:bottom w:w="18" w:type="dxa"/>
+    <w:left w:w="42" w:type="dxa"/>
+    <w:right w:w="42" w:type="dxa"/>
+  </w:tcMar>
+</w:tcPr>
+
+  row 2 pPr: <w:pPr>
+  <w:spacing w:before="20" w:after="20" w:line="254" w:lineRule="auto"/>
+  <w:jc w:val="left"/>
+</w:pPr>
+
+  Body p style: Normal run0 rPr: <w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:sz w:val="18"/>
+</w:rPr>
+

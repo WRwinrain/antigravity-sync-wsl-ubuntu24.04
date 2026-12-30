@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+CUDA: True NVIDIA GeForce RTX 3060

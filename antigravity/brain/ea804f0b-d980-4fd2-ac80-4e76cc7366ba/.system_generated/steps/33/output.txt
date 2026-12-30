@@ -1,0 +1,106 @@
+Command exited with code 0.
+
+Command output:
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v3.docx ===
+  T[19]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, grid=[10466], tcW=['10466']
+  T[28]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, grid=[2616, 2616, 2616, 2616], tcW=['2616', '2616', '2616', '2616']
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v4.docx ===
+  T[20]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, grid=[10466], tcW=['10466']
+  T[29]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, grid=[2616, 2616, 2616, 2616], tcW=['2616', '2616', '2616', '2616']
+
+=== Check ALL tables in EN v10 & KR v10 for ANY other anomalies ===
+
+FILE: TSN_GCL_D3QN_Sensors_Draft_en_v10.docx (page=11906, ml=720, mr=720, printable=10466)
+  T[ 1] cols= 6 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10464 | ['TCW_NEQ_GRID(sumTcW=9648, sumGrid=10464)']
+        text='Literature Category / StudyWired 802.1Qbv GCL'
+  T[ 2] cols= 9 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10467 | ['TCW_NEQ_GRID(sumTcW=9647, sumGrid=10467)']
+        text='Traffic ClassApplication Unit (PCP)MixTm (KB)'
+  T[12] cols= 3 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10467 | ['TCW_NEQ_GRID(sumTcW=9648, sumGrid=10467)']
+        text='Component / Modeling AspectPrimary Model Spec'
+  T[19] cols= 4 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10464 | ['TCW_NEQ_GRID(sumTcW=9648, sumGrid=10464)']
+        text='Feature / Decision VariableOwner / DimUnit & '
+  T[22] cols= 1 jc=left layout=None tblInd=2608 tblW=10465 sumGrid=10466 | ['RIGHT_OVERFLOW(tblInd=2608+w=10466=13074 > printable=10466)']
+        text='Algorithm 1. Hierarchical 5-Action GCL-D3QN L'
+  T[25] cols=10 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10470 | ['TCW_NEQ_GRID(sumTcW=9648, sumGrid=10470)']
+        text='PolicyGCLMEC QT1 ShieldPartial uDVFSEEEMulti-'
+  T[32] cols= 9 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10467 | ['TCW_NEQ_GRID(sumTcW=9649, sumGrid=10467)']
+        text='ScenarioMethodRep ↑T2 Miss ↓T2P99EdgeQT3LatCP'
+  T[37] cols= 7 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10465 | ['TCW_NEQ_GRID(sumTcW=9648, sumGrid=10465)']
+        text='Ablation Comparison (Proposed vs.)Var. Med.Re'
+  T[39] cols= 4 jc=left layout=None tblInd=2608 tblW=10465 sumGrid=10464 | ['RIGHT_OVERFLOW(tblInd=2608+w=10465=13073 > printable=10466)']
+        text='3GPP3rd Generation Partnership ProjectMDPMark'
+
+FILE: TSN_GCL_D3QN_Sensors_Draft_kr_v10.docx (page=12240, ml=979, mr=979, printable=10282)
+  T[ 0] cols= 6 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10284 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10284)', 'TCW_NEQ_GRID(sumTcW=9648, sumGrid=10284)']
+        text='선행 연구 / 범주유선 802.1Qbv GCL부분 오프로딩·MEC 큐안전 쉴드·슬'
+  T[ 1] cols= 9 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10278 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10278)', 'TCW_NEQ_GRID(sumTcW=9647, sumGrid=10278)']
+        text='클래스응용 단위 (PCP 큐)비율Tm (KB)Cm (Mc/KB)wm (ms)vma'
+  T[11] cols= 3 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10281 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10281)', 'TCW_NEQ_GRID(sumTcW=9648, sumGrid=10281)']
+        text='항목 / 모델링 관점기본 모델 명세 (Primary)경계 / 대안 모델 명세 (W'
+  T[18] cols= 4 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)', 'TCW_NEQ_GRID(sumTcW=9648, sumGrid=10280)']
+        text='상태 특징 / 결정 변수주체 / 차원단위 및 정규화관측 시점·결정 규칙 및 인과성'
+  T[21] cols= 1 jc=center layout=None tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='Algorithm 1. 계층적 5-행동 GCL-D3QN 선행 추론 및 CNC 결정'
+  T[22] cols= 6 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10284 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10284)']
+        text='시나리오명노드 (M)MEC Fedge노드 수 (T1/T2/T3; %)*Type 2'
+  T[23] cols= 4 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)']
+        text='시스템 / 물리 파라미터설정값DRL 학습 파라미터설정값GCL 사이클 / 서브 슬롯'
+  T[24] cols=10 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)', 'TCW_NEQ_GRID(sumTcW=9648, sumGrid=10280)']
+        text='정책GCLMEC 큐T1 쉴드부분 uDVFSEEE다중 사이클노드 행동 공간복잡도Lo'
+  T[25] cols=12 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10284 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10284)']
+        text='기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)EEE%'
+  T[26] cols=13 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10283 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10283)']
+        text='시나리오기법Rep ↑T1M%T2M% ↓T2LatT2P99ICDVEdgeQE (J)'
+  T[27] cols= 8 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)']
+        text='시나리오비교 대조Rep Δ [95% CI]Rep raw pt / pWT2 Miss'
+  T[28] cols=10 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)']
+        text='시나리오변형 모델|Am|nRep ↑T2 Miss ↓T2P99T3LatEEE%TSN'
+  T[29] cols= 8 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)']
+        text='기법1-Step R40-Step Rep ↑T1M%T2M% ↓EdgeQ (ms)사이'
+  T[30] cols= 6 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10284 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10284)']
+        text='배포 조건 / 비이상성 요인GCL-D3QN (Rep / T2M%)CNC-Only '
+  T[31] cols= 9 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10278 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10278)', 'TCW_NEQ_GRID(sumTcW=9649, sumGrid=10278)']
+        text='시나리오기법Rep ↑T2 Miss ↓T2P99EdgeQT3LatCPU% (1/2/'
+  T[32] cols= 7 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='Part A: 프레임 단위 이더넷 MTU + 비선점 가드밴드 + 게이트 폐쇄 (전'
+  T[33] cols= 7 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클'
+  T[34] cols= 7 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='Part A: 단말 큐 민감도 — 가상 프록시(식 2) vs. Lindley형 도'
+  T[35] cols= 8 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='Part A: 2×2 구성요소 역할 분리 분석 (동일 10-시드 CRN 평가 스트'
+  T[36] cols= 7 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10283 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10283)', 'TCW_NEQ_GRID(sumTcW=9648, sumGrid=10283)']
+        text='Ablation 비교 (제안 vs.)변형 중앙값Rep Δ [95% CI]pt / '
+  T[37] cols= 5 jc=center layout=fixed tblInd=0 tblW=10465 sumGrid=10282 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10282)']
+        text='검증 실험 (표 번호)적용 체크포인트 출처재학습변경된 환경 / 제어기 파라미터평가'
+  T[38] cols= 4 jc=center layout=autofit tblInd=0 tblW=10465 sumGrid=10280 | ['CENTER_WIDER_THAN_MARGIN(w=10465 > printable=10282, +3.2mm)', 'TBLW_NEQ_GRID(tblW=10465 vs sumGrid=10280)']
+        text='AbbreviationFull TermAbbreviationFull Term3GP'
+v10_MDPI_Sensors_Review.md:18:| P1 | Algorithm 1의 Pareto interpolation 정규화 함수 \(z(\cdot)\) | 알고리즘에서 \(z(r_{\mathrm{myopic}})\), \(z(Q)\)를 사용하지만 정규화 함수의 구체적 정의가 확인되지 않음 | 정규화 방식·범위·상수 입력 처리·적용 시점을 명시 | 불필요 |
+v10_MDPI_Sensors_Review.md:19:| P2 | Algorithm 1 제목의 잘림 | v10에서 제목이 `...Deterministic CNC Coordin`으로 표시됨 | 줄바꿈 또는 단락 너비 조정 | 불필요 |
+v10_MDPI_Sensors_Review.md:149:- Algorithm 1의 3행 및 13–14행, 원고 p. 16
+v10_MDPI_Sensors_Review.md:150:- Section 3.3의 Equation (1) 및 GCL delay/overflow 설명
+v10_MDPI_Sensors_Review.md:166:Algorithm 1에서는 candidate slot \(s\in\{2,\ldots,8\}\) 가운데 SlotCost가 가장 작은 슬롯을 선택하고, 선택 후 `slot_cursor[s*]`와 `n[s*]`를 갱신한다.
+v10_MDPI_Sensors_Review.md:174:| \(O_s\) | 후보 슬롯의 overrun/overflow penalty에 사용 | \(O_s\)가 Equation (1)의 \(O_m\)과 동일한 overflow 개념인지, slot별 누적량인지, 단위가 ms인지 정규화 값인지 |
+v10_MDPI_Sensors_Review.md:175:| \(10^{-4}\) | overflow penalty 활성화 임계값 | \(O_s\)의 단위에 따른 임계값의 물리적 의미와 수치 선정 근거 |
+v10_MDPI_Sensors_Review.md:181:또한 Eq. (17)의 \(O_s\)는 Eq. (1)에서 사용한 \(O_m\)과 기호가 유사하지만, 노드 단위 overflow와 슬롯 단위 overflow의 관계가 분명하지 않다. 같은 물리량을 다른 인덱스로 표현한 것인지, 후보 슬롯에 배치했을 때 새로 계산하는 projected overflow인지 구분해야 한다.
+v10_MDPI_Sensors_Review.md:206:| \(O_s\) | [candidate slot s의 projected overflow quantity] | 구현 정의에 따름 |
+v10_MDPI_Sensors_Review.md:218:- 4.0 및 3.0의 overflow penalty가 어떤 수준의 overrun을 억제하도록 조정되었는지
+v10_MDPI_Sensors_Review.md:229:> *For each candidate shared slot s, the CNC evaluates the projected GCL waiting time, gate-closure feasibility, slot overflow, and the current slot-assignment count. Specifically, [define D_GCL,wait,s], [define the gate-miss indicator], [define O_s and its unit], and [define n_s and its update timing]. The threshold 10^-4 is expressed in [unit] and is used to [state the exact purpose]. The coefficients in Equation (17) are fixed penalty weights that [state how they prioritize gate feasibility, overflow, and slot-load distribution].*
+v10_MDPI_Sensors_Review.md:239:- [ ] 식의 정의, Algorithm 1, 실제 코드의 계산 순서가 서로 일치한다.
+v10_MDPI_Sensors_Review.md:245:## 4. P1 — Algorithm 1의 Pareto interpolation 함수 \(z(\cdot)\) 정의
+v10_MDPI_Sensors_Review.md:250:- Algorithm 1의 10–11행, 원고 p. 16
+v10_MDPI_Sensors_Review.md:254:Algorithm 1은 \(\lambda_Q=1\)일 때 learned Q-value 기반 action을 선택하고, \(\lambda_Q=0\)일 때 myopic reward 기반 action을 선택한다. 중간값에서는 다음과 같은 혼합식을 사용한다.
+v10_MDPI_Sensors_Review.md:290:추가로 현재 제안 알고리즘의 기본 설정이 \(\lambda_Q=1.0\)이라면, Pareto interpolation은 기본 제안 정책의 주요 경로가 아니라 일반화된 제어 옵션 또는 ablation/대조 설정에 해당하는지 명시한다. 이 경우에도 Algorithm 1에 포함된 절차이므로 재현성을 위해 정의는 필요하다.
+v10_MDPI_Sensors_Review.md:304:## 5. P2 — Algorithm 1 제목 잘림
+v10_MDPI_Sensors_Review.md:308:- v10 원고 p. 16, Algorithm 1 제목
+v10_MDPI_Sensors_Review.md:312:v10에서는 Algorithm 1 제목이 다음과 같이 끝난다.
+v10_MDPI_Sensors_Review.md:314:> Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordin
+v10_MDPI_Sensors_Review.md:322:1. Algorithm 1 제목을 두 줄로 분리한다.
+v10_MDPI_Sensors_Review.md:328:> **Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination**
+v10_MDPI_Sensors_Review.md:332:- [ ] Algorithm 1 제목의 마지막 단어까지 표시된다.
+v10_MDPI_Sensors_Review.md:334:- [ ] Algorithm 1의 Input/Output 및 line numbering이 정상적으로 유지된다.
+v10_MDPI_Sensors_Review.md:347:4. **마지막으로 Algorithm 1 제목과 페이지 레이아웃을 정리한다.**
+v10_MDPI_Sensors_Review.md:356:- [ ] Algorithm 1의 \(z(\cdot)\) 정규화 방식을 수식으로 명시했다.
+v10_MDPI_Sensors_Review.md:357:- [ ] 본문 수식, Algorithm 1, 실제 구현의 계산 순서를 대조했다.
+v10_MDPI_Sensors_Review.md:358:- [ ] Algorithm 1 제목 잘림을 수정했다.
+v9_MDPI_Sensors_Review.md:480:4. 그림에서 사용한 약어가 본문 또는 Abbreviations에 정의되어 있는지 확인한다.

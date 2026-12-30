@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+[EN Abstract] Whitespace tokens: 195, MS-Word words: 191
+[EN v15] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v15.docx
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 323, in <module>
+    main()
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 317, in main
+    apply_kr_v15_updates(doc_kr)
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 299, in apply_kr_v15_updates
+    patch_runs_strict(p_t16, [("(-20.90 vs. -20.90)", "(-20.91 vs. -20.91)")], "KR Table 16 fn")
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v15_from_v14.py", line 65, in patch_runs_strict
+    assert matched, f"[{label}] Substring not found in any single run: {old_s!r}"
+           ^^^^^^^
+AssertionError: [KR Table 16 fn] Substring not found in any single run: '(-20.90 vs. -20.90)'

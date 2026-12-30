@@ -1,0 +1,29 @@
+Command exited with code 0.
+
+Command output:
+=== EN Table 16 (T34) ===
+  R 0: Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default | Part A: Deployable Causal-DVFS (Pre-Cycle CNC Estimator) vs. Oracle-DVFS on default
+  R 1: Perturbation Condition (default) | Oracle-DVFS GCL (Rep / T2M%) | Causal-DVFS GCL (Rep / T2M%) | Causal vs. Oracle (ΔR / ΔT2M) | Causal CNC-Only (Rep) | GCL T1M% | Causal GCL vs. C1
+  R 2: Nominal (δ = 0%, σsync = 0 μs) | -3.36 / 11.58% | -3.36 / 11.58% | 0.000 / 0.00 pp | -5.91 | 0.00% | +2.55 R (Exact causal)
+  R 3: Clock Drift (σsync = 100 μs, δ = 0%) | -4.24 / 12.60% | -4.25 / 12.59% | -0.01 / -0.01 pp | -6.97 | 0.00% | +2.72 R (Drift inv.)
+  R 4: Payload Noise (δ = ±10%, θctrl = 0.85) | -3.71 / 11.89% | -4.27 / 13.42% | -0.56 / +1.53 pp | -7.28 | 0.00% | +3.01 R
+  R 5: Payload Noise (δ = ±20%, θctrl = 0.80) | -4.43 / 13.14% | -6.05 / 17.16% | -1.62 / +4.02 pp | -9.21 | 0.00% | +3.16 R
+  R 6: Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof) | Part B: Empirical Compound Safety Stress (±20% Noise + 100 μs Drift + Causal-DVFS; 36,000 Cycles/Scenario; Separate from Prop. 1 εsync = 0 Proof)
+  R 7: Scenario & Cond. (iv) Option | GCL-D3QN (θ=0.85 → 0.80) | CNC-2Pass (θ=0.85 → 0.80) | CNC-Only Rep (0.85 → 0.80) | GCL T1M% (0.85 → 0.80) | Max T1 (θ=0.80) | Evaluation Scope
+  R 8: default | T1-DVFS On (Causal) | -6.43/17.16% → -6.59/17.81% | -8.34/23.35% → -8.47/24.12% | -9.61 → -9.80 | 0.44% → 0.00% | 1.995 ms | Empirical stress
+  R 9: strict_deadline | T1-DVFS On (Causal) | -5.00/30.28% → -5.40/32.72% | -5.67/33.50% → -5.98/35.72% | -6.27 → -6.63 | 0.49% → 0.00% | 1.994 ms | Empirical stress
+  R10: congested_edge | T1-DVFS On (Causal) | -20.57/51.21% → -20.90/52.31% | -25.44/63.67% → -25.55/64.23% | -26.67 → -26.63 | 0.44% → 0.00% | 1.995 ms | Empirical stress
+  R11: congested_edge | T1-DVFS Off (Cond. iv-b) | θ=0.80: -20.90±3.03 / 52.31% | — (Prop. 1 iv-b GCL check) | — | 0.00% (θ=0.80) | 1.9946 ms | Cond. iv-b + drift
+=== KR Table 16 (T33) ===
+  R 0: Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default) | Part A: 배포 가능 인과적 DVFS(사이클 전 CNC 추정기) vs. 오라클 DVFS (default)
+  R 1: 비이상성 조건 (default) | 오라클 DVFS GCL (Rep / T2M%) | 인과적 DVFS GCL (Rep / T2M%) | 인과 vs. 오라클 (ΔR / ΔT2M) | 인과 CNC-Only (Rep) | GCL T1M% | 인과 GCL vs. C1
+  R 2: 정상 조건 (δ = 0%, σsync = 0 μs) | -3.36 / 11.58% | -3.36 / 11.58% | 0.000 / 0.00%p | -5.91 | 0.00% | +2.55 R (완전 인과)
+  R 3: 시각 드리프트 (σsync = 100 μs, δ = 0%) | -4.24 / 12.60% | -4.25 / 12.59% | -0.01 / -0.01%p | -6.97 | 0.00% | +2.72 R (드리프트 불변)
+  R 4: 페이로드 잡음 (δ = ±10%, θctrl = 0.85) | -3.71 / 11.89% | -4.27 / 13.42% | -0.56 / +1.53%p | -7.28 | 0.00% | +3.01 R
+  R 5: 페이로드 잡음 (δ = ±20%, θctrl = 0.80) | -4.43 / 13.14% | -6.05 / 17.16% | -1.62 / +4.02%p | -9.21 | 0.00% | +3.16 R
+  R 6: Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개) | Part B: 경험적 복합 안전성 스트레스 (±20% 잡음 + 100 μs 드리프트 + 인과적 DVFS; 프리셋당 36,000 사이클; Prop. 1 εsync = 0 증명과 별개)
+  R 7: 시나리오 및 조건 (iv) 옵션 | GCL-D3QN (θ=0.85 → 0.80) | CNC-2Pass (θ=0.85 → 0.80) | CNC-Only Rep (0.85 → 0.80) | GCL T1M% (0.85 → 0.80) | 최대 T1 (θ=0.80) | 검증 성격
+  R 8: default | T1-DVFS 활성 (인과적) | -6.43/17.16% → -6.59/17.81% | -8.34/23.35% → -8.47/24.12% | -9.61 → -9.80 | 0.44% → 0.00% | 1.995 ms | 경험적 스트레스
+  R 9: strict_deadline | T1-DVFS 활성 (인과적) | -5.00/30.28% → -5.40/32.72% | -5.67/33.50% → -5.98/35.72% | -6.27 → -6.63 | 0.49% → 0.00% | 1.994 ms | 경험적 스트레스
+  R10: congested_edge | T1-DVFS 활성 (인과적) | -20.57/51.21% → -20.90/52.31% | -25.44/63.67% → -25.55/64.23% | -26.67 → -26.63 | 0.44% → 0.00% | 1.995 ms | 경험적 스트레스
+  R11: congested_edge | T1-DVFS 끔 (조건 iv-b) | θ=0.80: -20.90±3.03 / 52.31% | — (Prop. 1 iv-b GCL 점검) | — | 0.00% (θ=0.80) | 1.9946 ms | 조건 iv-b + 드리프트

@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+=== OVERALL METRICS ===
+Date range: 2026-10-26 ~ 2026-12-28
+Conversations: 57, Total prompts: 621 (First: 57, Follow-up: 564)
+Turns/conv: {'n': 57, 'min': 1, 'p25': 3, 'median': 7, 'mean': 10.9, 'p75': 14, 'p90': 24, 'max': 78}
+All prompt char_len: {'n': 621, 'min': 1, 'p25': 35, 'median': 72, 'mean': 218.7, 'p75': 156, 'p90': 346, 'max': 12742}
+First prompt char_len: {'n': 57, 'min': 6, 'p25': 72, 'median': 122, 'mean': 789.5, 'p75': 338, 'p90': 2687, 'max': 12742}
+Follow-up prompt char_len: {'n': 564, 'min': 1, 'p25': 33, 'median': 67.5, 'mean': 161, 'p75': 144, 'p90': 308, 'max': 6296}
+
+=== LENGTH BUCKETS (ALL / FIRST / FOLLOWUP) ===
+[ALL] {'1. <30자 (초단문)': 124, '2. 30~99자 (단문)': 257, '3. 100~299자 (중문)': 167, '4. 300~999자 (장문)': 49, '5. 1000자+ (초장문/명세)': 24}
+[FIRST] {'1. <30자 (초단문)': 2, '2. 30~99자 (단문)': 23, '3. 100~299자 (중문)': 16, '4. 300~999자 (장문)': 7, '5. 1000자+ (초장문/명세)': 9}
+[FOLLOWUP] {'1. <30자 (초단문)': 122, '2. 30~99자 (단문)': 234, '3. 100~299자 (중문)': 151, '4. 300~999자 (장문)': 42, '5. 1000자+ (초장문/명세)': 15}
+
+=== CONVERSATION DEPTH ===
+{'16~30턴 (장기)': 11, '1턴 (단발)': 6, '2~5턴 (단기)': 18, '31턴+ (초장기)': 3, '6~15턴 (중기)': 19}
+
+=== TOP 10 DEEPEST CONVERSATIONS ===
+   78 turns | 2026-11-04 | 419a48c3 | FastAPI Web Server Code Analysis
+   42 turns | 2026-12-09 | 5607168d | 순천향대학교 연구개발 문서 검토 및 수정
+   37 turns | 2026-11-12 | eb73db7c | Refactoring Depth Estimation Project Structure
+   25 turns | 2026-12-16 | ee6a5326 | Data Collector와 Dataset Manager 통합 설계
+   24 turns | 2026-12-24 | f83b4927 | 대표 알고리즘 및 거리 데이터셋 추천
+   24 turns | 2026-11-23 | eb0479bb | Excute All Py Modification
+   23 turns | 2026-12-14 | cda730c5 | 산업용 카메라 및 센서 개발 목록 프롬프트 작성
+   22 turns | 2026-12-07 | c0c7de4c | TSN 기반 AI 비전 오프로딩 논문 구성 정리
+   19 turns | 2026-12-02 | 1b0a0a81 | ToF 8x8 센서와 RGB 카메라 정합 검증 스크립트 작성
+   18 turns | 2026-12-11 | 9e6a14aa | 주토스 질의사항 답변서 검토
+
+=== FEATURE RATES (ALL 621 / FIRST 57 / FOLLOWUP) ===
+  markdown_headers      : ALL   4/621 ( 0.6%) | FIRST  4/57 ( 7.0%) | FU   0/564 ( 0.0%)
+  bullet_or_numbered    : ALL  46/621 ( 7.4%) | FIRST  7/57 (12.3%) | FU  39/564 ( 6.9%)
+  code_block            : ALL   0/621 ( 0.0%) | FIRST  0/57 ( 0.0%) | FU   0/564 ( 0.0%)
+  file_path_or_ext      : ALL  33/621 ( 5.3%) | FIRST  6/57 (10.5%) | FU  27/564 ( 4.8%)
+  role_persona          : ALL  26/621 ( 4.2%) | FIRST 12/57 (21.1%) | FU  14/564 ( 2.5%)
+  plan_first            : ALL 135/621 (21.7%) | FIRST 24/57 (42.1%) | FU 111/564 (19.7%)
+  negative_constraint   : ALL  97/621 (15.6%) | FIRST 12/57 (21.1%) | FU  85/564 (15.1%)
+  output_format         : ALL 109/621 (17.6%) | FIRST 19/57 (33.3%) | FU  90/564 (16.0%)
+  question_or_ask       : ALL 287/621 (46.2%) | FIRST 24/57 (42.1%) | FU 263/564 (46.6%)
+  correction_or_pivot   : ALL 160/621 (25.8%) | FIRST 16/57 (28.1%) | FU 144/564 (25.5%)
+  approval_short        : ALL  15/621 ( 2.4%) | FIRST  0/57 ( 0.0%) | FU  15/564 ( 2.7%)
+  testing_or_verify     : ALL  60/621 ( 9.7%) | FIRST 11/57 (19.3%) | FU  49/564 ( 8.7%)
+  slash_or_skill        : ALL   0/621 ( 0.0%) | FIRST  0/57 ( 0.0%) | FU   0/564 ( 0.0%)
+  english_heavy         : ALL 241/621 (38.8%) | FIRST 39/57 (68.4%) | FU 202/564 (35.8%)
+  log_or_traceback      : ALL  10/621 ( 1.6%) | FIRST  2/57 ( 3.5%) | FU   8/564 ( 1.4%)
+  other_ai_ref          : ALL   3/621 ( 0.5%) | FIRST  1/57 ( 1.8%) | FU   2/564 ( 0.4%)
+  context_background    : ALL 165/621 (26.6%) | FIRST 26/57 (45.6%) | FU 139/564 (24.6%)
+  multi_ask_in_one      : ALL 174/621 (28.0%) | FIRST 18/57 (31.6%) | FU 156/564 (27.7%)
+
+=== PROJECT DISTRIBUTION ===
+  24dd4a55-2211-4eff-8c78-439f399b94cb: 35 convs, 465 prompts | e.g. ['Error Rate Under 5%', '대표 알고리즘 및 거리 데이터셋 추천', '거리 추정 이미지 한글 깨짐 분석', 'Export Chart 코드 분석 및 추천 항목']
+  b1be588c-d170-4f08-9217-228630b1aabe: 21 convs, 155 prompts | e.g. ['Reviewer Revision Recommendations Analysis', 'MDPI Sensors Paper Review', 'MDPI Sensors 논문 리뷰 평가', 'MDPI Sensor Journal Peer Review']
+  : 1 convs, 1 prompts | e.g. ['']
+
+=== TIMELINE TREND ===
+  2026-10-H2:  1 convs | avg turns 14.0 | first prompt med  4868 chars, mean  4868
+  2026-11-H1:  6 convs | avg turns 23.7 | first prompt med   220 chars, mean   930
+  2026-11-H2: 13 convs | avg turns  6.8 | first prompt med   254 chars, mean  1599
+  2026-12-H1: 19 convs | avg turns 11.9 | first prompt med   112 chars, mean   485
+  2026-12-H2: 17 convs | avg turns  8.8 | first prompt med   102 chars, mean   263
+
+Tone indicators: casual(반말)=487, formal(존댓말)=6

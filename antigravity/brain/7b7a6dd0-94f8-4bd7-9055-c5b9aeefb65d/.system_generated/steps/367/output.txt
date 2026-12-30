@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/paper_scripts/references_registry.py:271:        "Chabane, M.E.A.; Ben Hadj Said, S.; Sarkiss, M. Scalable end-to-end TSN scheduling via multi-head deep "
+/home/winrain/projects/mynetsim/paper_scripts/references_registry.py:273:        "7–9 October 2026; pp. 1–9. https://doi.org/10.1109/LCN67947.2026.11660780."
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_docx.py:468:        "TSN 도메인에서는 동적 플로우·게이트 스케줄링을 자동화하기 위해 He 등[@he2023infocom]이 플로우 인지형 DRL 스케줄러(DeepScheduler)를, Roberty 등[@roberty2024]이 IEEE 802.1Q TAS 게이트 온라인 구성 DRL을, Kim 등[@kim2024sensors]이 무선 TSN 적응형 DRL 스케줄링을 제안하였다. 특히 다중 스위치 802.1Qbv GCL 합성의 조합적 행동 공간 폭발을 해결하기 위해 Chabane 등[@chabane2026lcn]은 스위치별 액션 마스킹을 결합한 Multi-Head DQN(MH-DQN)을 제안하여 TSN DRL에서 행동 분해와 실행 가능성 마스킹의 중요성을 독립적으로 확인하였으나, 순수 네트워크 계층에 한정되어 MEC 오프로딩·연산 큐·단말 에너지 제어를 다루지 않았다.",
+/home/winrain/projects/mynetsim/paper_scripts/build_manuscript_en_sensors.py:525:        "action-space growth in multi-switch 802.1Qbv GCL synthesis, Chabane et al. [@chabane2026lcn] recently "

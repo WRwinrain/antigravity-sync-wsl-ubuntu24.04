@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+2907eada-c391-4801-a419-d43edf9ac71a |  7t | 2026-12-28 | Reviewer Revision Recommendations Analysis
+f83b4927-c398-4934-b2c5-9328f2ce2e48 | 24t | 2026-12-24 | 대표 알고리즘 및 거리 데이터셋 추천
+610f3cca-c83d-48cd-b80a-ce4712f9ec05 | 13t | 2026-12-23 | Export Chart 코드 분석 및 추천 항목
+adbe2532-5582-4430-a104-7c6e7c6890ac |  4t | 2026-12-22 | MDPI Sensors Paper Review
+438ce1fc-444d-4b48-a154-b271405e6e6a | 14t | 2026-12-21 | Camera Calibration Checkerboard Detection Issue
+ee6a5326-5060-4d37-9b30-974cca7bd4fc | 25t | 2026-12-16 | Data Collector와 Dataset Manager 통합 설계
+cda730c5-5adc-4c9d-ab86-0f75130e2b54 | 23t | 2026-12-14 | 산업용 카메라 및 센서 개발 목록 프롬프트 작성
+9e6a14aa-dadb-4df7-bf4f-8f34a296ab72 | 18t | 2026-12-11 | 주토스 질의사항 답변서 검토
+40b00048-c7fb-4a31-b06d-c412c1632933 |  3t | 2026-12-10 | 순천향대학교 연구개발 답변서 평가
+5607168d-3a11-436c-8052-82959c63452d | 42t | 2026-12-09 | 순천향대학교 연구개발 문서 검토 및 수정
+1b0a0a81-0210-48fe-bd7d-f15dfeddb775 | 19t | 2026-12-02 | ToF 8x8 센서와 RGB 카메라 정합 검증 스크립트 작성
+b51fa0b6-0164-49a6-807d-029586a199ea |  2t | 2026-11-12 | Monocular Metric Depth Estimation Benchmark Analysis Script
+eb73db7c-8056-4603-86a6-d66095fa6f9c | 37t | 2026-11-12 | Refactoring Depth Estimation Project Structure
+419a48c3-3c02-46c5-bb8f-693e73280845 | 78t | 2026-11-04 | FastAPI Web Server Code Analysis
+b2b340e1-56c1-4ed1-93d0-85416b50a29b | 14t | 2026-10-26 | TSN-Based Edge Offloading D3QN

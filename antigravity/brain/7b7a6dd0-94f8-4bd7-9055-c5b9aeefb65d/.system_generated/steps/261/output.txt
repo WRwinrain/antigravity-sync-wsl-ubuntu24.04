@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+=== EN ===
+  T8(T26): c0:(Palatino Linotype,7.5,LEFT (0)), c1:(Palatino Linotype,7.5,CENTER (1)), c2:(Palatino Linotype,7.5,CENTER (1)), c3:(Palatino Linotype,7.5,CENTER (1))
+  T9(T27): c0:(None,None,LEFT (0)), c1:(Palatino Linotype,7.5,LEFT (0)), c2:(Palatino Linotype,7.5,CENTER (1)), c3:(Palatino Linotype,7.5,CENTER (1))
+  T11(T29): c0:(None,None,LEFT (0)), c1:(Palatino Linotype,7.5,LEFT (0)), c2:(Palatino Linotype,7.5,CENTER (1)), c3:(Palatino Linotype,7.5,CENTER (1))
+  T12(T30): c0:(Palatino Linotype,8.0,LEFT (0)), c1:(Palatino Linotype,8.0,CENTER (1)), c2:(Palatino Linotype,8.0,CENTER (1)), c3:(Palatino Linotype,8.0,CENTER (1))
+  T13(T31): c0:(Palatino Linotype,8.0,LEFT (0)), c1:(Palatino Linotype,8.0,CENTER (1)), c2:(Palatino Linotype,8.0,CENTER (1)), c3:(Palatino Linotype,8.0,CENTER (1))
+  T16(T34): c0:(Palatino Linotype,8.0,LEFT (0)), c1:(Palatino Linotype,8.0,CENTER (1)), c2:(Palatino Linotype,8.0,CENTER (1)), c3:(Palatino Linotype,8.0,CENTER (1))
+  T18(T36): c0:(Palatino Linotype,7.5,LEFT (0)), c1:(Palatino Linotype,7.5,CENTER (1)), c2:(Palatino Linotype,7.5,CENTER (1)), c3:(Palatino Linotype,7.5,CENTER (1))
+  TA1(T37): c0:(Palatino Linotype,8.0,LEFT (0)), c1:(Palatino Linotype,8.0,CENTER (1)), c2:(Palatino Linotype,8.0,CENTER (1)), c3:(Palatino Linotype,8.0,CENTER (1))
+=== KR ===
+  T8(T25): c0:(Calibri,7.5,LEFT (0)), c1:(Calibri,7.5,CENTER (1)), c2:(Calibri,7.5,CENTER (1)), c3:(Calibri,7.5,CENTER (1))
+  T9(T26): c0:(None,None,LEFT (0)), c1:(Calibri,7.5,LEFT (0)), c2:(Calibri,7.5,CENTER (1)), c3:(Calibri,7.5,CENTER (1))
+  T11(T28): c0:(None,None,LEFT (0)), c1:(Calibri,7.5,LEFT (0)), c2:(Calibri,7.5,CENTER (1)), c3:(Calibri,7.5,CENTER (1))
+  T12(T29): c0:(Calibri,8.0,LEFT (0)), c1:(Calibri,8.0,CENTER (1)), c2:(Calibri,8.0,CENTER (1)), c3:(Calibri,8.0,CENTER (1))
+  T13(T30): c0:(Calibri,8.0,LEFT (0)), c1:(Calibri,8.0,CENTER (1)), c2:(Calibri,8.0,CENTER (1)), c3:(Calibri,8.0,CENTER (1))
+  T16(T33): c0:(Calibri,8.0,LEFT (0)), c1:(Calibri,8.0,CENTER (1)), c2:(Calibri,8.0,CENTER (1)), c3:(Calibri,8.0,CENTER (1))
+  T18(T35): c0:(Calibri,7.5,LEFT (0)), c1:(Calibri,7.5,CENTER (1)), c2:(Calibri,7.5,CENTER (1)), c3:(Calibri,7.5,CENTER (1))
+  TA1(T36): c0:(Calibri,8.0,LEFT (0)), c1:(Calibri,8.0,CENTER (1)), c2:(Calibri,8.0,CENTER (1)), c3:(Calibri,8.0,CENTER (1))

@@ -1,0 +1,185 @@
+Command exited with code 0.
+
+Command output:
+v5_master_report keys: ['version', 'timestamp', 'encoder_mode', 'encoder_dim', 'num_ctrl_actions', 'deterministic_eee', 'coop_reward_alpha', 'seeds', 'num_seeds', 'num_episodes', 'num_eval_episodes_per_seed', 'total_paired_eval_episodes_per_scenario', 'lambda_q', 'multi_seed_summary', 'statistical_tests', 'milp_optimality_gap', 'training_curves', 'p1_supplementary']
+{
+  "num_devices": 10,
+  "f_edge_ghz": 32.0,
+  "single_cycle_snapshots": 80,
+  "multi_cycle_episodes": 5,
+  "single_cycle_gap": {
+    "Exact MINLP Oracle": {
+      "mean_step_reward": 0.16564,
+      "cost_gap_pct": 0.0,
+      "mean_solve_ms": 353.801
+    },
+    "Greedy-Slot": {
+      "mean_step_reward": -0.34225,
+      "reward_gap_abs": 0.50789,
+      "cost_gap_pct": 60.872,
+      "mean_solve_ms": 0.03,
+      "t1_miss_pct": 45.0,
+      "t2_miss_pct": 22.0
+    },
+    "Vanilla D3QN": {
+      "mean_step_reward": -0.07768,
+      "reward_gap_abs": 0.24332,
+      "cost_gap_pct": 29.163,
+      "mean_solve_ms": 1.252,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 23.25
+    },
+    "GCL-PPO": {
+      "mean_step_reward": 0.04467,
+      "reward_gap_abs": 0.12097,
+      "cost_gap_pct": 14.498,
+      "mean_solve_ms": 1.879,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 7.25
+    },
+    "CNC-Only": {
+      "mean_step_reward": 0.13485,
+      "reward_gap_abs": 0.03079,
+      "cost_gap_pct": 3.691,
+      "mean_solve_ms": 1.709,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 6.0
+    },
+    "CNC-2Pass": {
+      "mean_step_reward": 0.13703,
+      "reward_gap_abs": 0.02861,
+      "cost_gap_pct": 3.429,
+      "mean_solve_ms": 3.15,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 5.75
+    },
+    "GCL-D3QN": {
+      "mean_step_reward": 0.13845,
+      "reward_gap_abs": 0.02719,
+      "cost_gap_pct": 3.259,
+      "mean_solve_ms": 1.608,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 5.25
+    }
+  },
+  "multi_cycle_rolling_comparison": {
+    "Rolling 1-Step Exact MINLP": {
+      "reward": 1.9453,
+      "t1_miss": 0.0,
+      "t2_miss": 5.3,
+      "t2_ipdv": 0.9665,
+      "edge_q": 0.1421,
+      "solve_ms": 358.9955
+    },
+    "Greedy-Slot": {
+      "reward": -22.5624,
+      "t1_miss": 44.0,
+      "t2_miss": 22.6,
+      "t2_ipdv": 3.3888,
+      "edge_q": 0.1365,
+      "solve_ms": 0.0252
+    },
+    "Vanilla D3QN": {
+      "reward": -8.5119,
+      "t1_miss": 0.0,
+      "t2_miss": 24.1,
+      "t2_ipdv": 1.8468,
+      "edge_q": 0.1206,
+      "solve_ms": 0.8458
+    },
+    "GCL-PPO": {
+      "reward": -9.2269,
+      "t1_miss": 0.0,
+      "t2_miss": 12.6,
+      "t2_ipdv": 1.9882,
+      "edge_q": 0.3267,
+      "solve_ms": 1.7489
+    },
+    "CNC-Only": {
+      "reward": -2.8596,
+      "t1_miss": 0.0,
+      "t2_miss": 16.8,
+      "t2_ipdv": 1.6068,
+      "edge_q": 0.4366,
+      "solve_ms": 1.6693
+    },
+    "CNC-2Pass": {
+      "reward": -1.7598,
+      "t1_miss": 0.0,
+      "t2_miss": 13.5,
+      "t2_ipdv": 1.5742,
+      "edge_q": 0.303,
+      "solve_ms": 3.1408
+    },
+    "GCL-D3QN": {
+      "reward": -0.8796,
+      "t1_miss": 0.0,
+      "t2_miss": 8.7,
+      "t2_ipdv": 1.8487,
+      "edge_q": 0.101,
+      "solve_ms": 1.4982
+    }
+  }
+}
+KEY timestamp: "20261221_200749"
+KEY milp_optimality_gap: {
+  "num_devices": 10,
+  "f_edge_ghz": 32.0,
+  "single_cycle_snapshots": 80,
+  "multi_cycle_episodes": 5,
+  "single_cycle_gap": {
+    "Exact MINLP Oracle": {
+      "mean_step_reward": 0.16564,
+      "cost_gap_pct": 0.0,
+      "mean_solve_ms": 353.801
+    },
+    "Greedy-Slot": {
+      "mean_step_reward": -0.34225,
+      "reward_gap_abs": 0.50789,
+      "cost_gap_pct": 60.872,
+      "mean_solve_ms": 0.03,
+      "t1_miss_pct": 45.0,
+      "t2_miss_pct": 22.0
+    },
+    "Vanilla D3QN": {
+      "mean_step_reward": -0.07768,
+      "reward_gap_abs": 0.24332,
+      "cost_gap_pct": 29.163,
+      "mean_solve_ms": 1.252,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 23.25
+    },
+    "GCL-PPO": {
+      "mean_step_reward": 0.04467,
+      "reward_gap_abs": 0.12097,
+      "cost_gap_pct": 14.498,
+      "mean_solve_ms": 1.879,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 7.25
+    },
+    "CNC-Only": {
+      "mean_step_reward": 0.13485,
+      "reward_gap_abs": 0.03079,
+      "cost_gap_pct": 3.691,
+      "mean_solve_ms": 1.709,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 6.0
+    },
+    "CNC-2Pass": {
+      "mean_step_reward": 0.13703,
+      "reward_gap_abs": 0.02861,
+      "cost_gap_pct": 3.429,
+      "mean_solve_ms": 3.15,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 5.75
+    },
+    "GCL-D3QN": {
+      "mean_step_reward": 0.13845,
+      "reward_gap_abs": 0.02719,
+      "cost_gap_pct": 3.259,
+      "mean_solve_ms": 1.608,
+      "t1_miss_pct": 0.0,
+      "t2_miss_pct": 5.25
+    }
+  },
+  "

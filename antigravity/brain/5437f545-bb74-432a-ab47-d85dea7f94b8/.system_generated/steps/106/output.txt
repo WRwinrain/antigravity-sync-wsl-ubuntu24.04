@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+-rw-rw-rw- 1 winrain winrain 22765424 12월 28 22:11 'for_meeting/261229 미팅 발표자료_v5.pptx'
+-rw-rw-rw- 1 winrain winrain 24252533 12월 30 20:06 'for_meeting/첨부2. Track 2 최종 결과 발표자료_v1.pptx'
+Total slides: 28
+Slide  6 | 1-3. 데이터 전처리 및 센서 정합 (Dataset Manager)
+   pic[0] pos=(1.81,4.50) sz=(3.50,2.28) ext=jpg fname=image.jpg md5=2b89c6510b bytes=168980
+   pic[1] pos=(7.99,4.50) sz=(3.49,2.28) ext=jpg fname=image.jpg md5=fe67c57431 bytes=109781
+Slide  7 | 1-4. 사진 1장으로 실제 크기를 산출하는 과정 (전체 파이프라인)
+   pic[0] pos=(0.55,1.50) sz=(7.85,4.94) ext=png fname=image.png md5=de81f98b73 bytes=2339709
+Slide  8 | 1-5. 대규모 벤치마크 설계 및 카메라 보정(Track A~D) 효과
+   pic[0] pos=(6.30,1.99) sz=(6.46,2.69) ext=png fname=image.png md5=e9b2bc4551 bytes=109804
+Slide 10 | 2-1. 센서 보정 연산의 종류 및 효과
+   pic[0] pos=(6.26,1.57) sz=(6.50,3.76) ext=png fname=image.png md5=10df7cfb90 bytes=192735
+Slide 11 | 2-2. 보정 방식별 정량 비교 (미보정 Raw · SW · 1D · 8×8 ToF)
+   pic[0] pos=(0.70,2.78) sz=(5.86,4.15) ext=png fname=image.png md5=0291c61058 bytes=111659
+   pic[1] pos=(6.82,3.39) sz=(5.94,2.92) ext=png fname=image.png md5=4606981e65 bytes=200739
+Slide 12 | 2-3. 순수 AI(Raw) vs SW 기준점 보정 알고리즘별 정량 비교
+   pic[0] pos=(0.56,1.89) sz=(6.02,3.30) ext=png fname=image.png md5=f80d076c43 bytes=174798
+   pic[1] pos=(6.74,1.89) sz=(6.02,3.30) ext=png fname=image.png md5=0387607634 bytes=170015
+Slide 13 | 2-4. 실제 계측 화면으로 보는 보정 전·후 차이
+   pic[0] pos=(1.35,1.78) sz=(4.47,4.20) ext=png fname=image.png md5=a765acea4a bytes=1208852
+   pic[1] pos=(7.53,1.78) sz=(4.47,4.20) ext=png fname=image.png md5=d234f46bf7 bytes=1299071
+Slide 14 | 2-5. AI 자체 깊이 추정 정확도 평가 방법 및 결과
+   pic[0] pos=(1.27,2.82) sz=(4.61,3.22) ext=png fname=image.png md5=f803971822 bytes=202262
+   pic[1] pos=(7.22,2.82) sz=(5.09,3.22) ext=png fname=image.png md5=d19cfe5887 bytes=183043
+Slide 16 | 3-1. 계측 방향별 비교: 앞뒤 깊이(책상)와 정면 크기(물체)
+   pic[0] pos=(2.86,3.34) sz=(7.63,2.78) ext=png fname=image.png md5=fa48e05d5d bytes=219164
+Slide 17 | 3-2. 표면 명암 영향 분석: 흰색 vs 검정 책상 · 초근거리 명암대조 상자
+   pic[0] pos=(1.04,1.70) sz=(5.07,3.68) ext=png fname=image.png md5=074c663e84 bytes=94574
+   pic[1] pos=(7.22,1.70) sz=(5.07,3.68) ext=png fname=image.png md5=38fe7e0515 bytes=96058
+Slide 18 | 3-3. 물체 크기·재질별 오차 특성 및 알고리즘별 대응력 분석
+   pic[0] pos=(0.74,1.70) sz=(5.07,3.68) ext=png fname=image.png md5=41477a7c52 bytes=69607
+   pic[1] pos=(6.14,1.79) sz=(6.62,3.50) ext=png fname=image.png md5=8f5cb08304 bytes=132485
+Slide 19 | 3-4. 촬영 거리별(0.3~3.0m) 최저 오차 모델 분석
+   pic[0] pos=(0.58,1.50) sz=(6.15,3.47) ext=png fname=image.png md5=757d78e30e bytes=140087
+   pic[1] pos=(0.58,5.19) sz=(6.15,1.63) ext=png fname=image.png md5=af62dc2285 bytes=1083972
+Slide 20 | 3-5. 대표 AI 모델 5종의 결과 비교 (2.0m 동일 장면)
+   pic[0] pos=(0.58,1.94) sz=(6.00,3.77) ext=png fname=image.png md5=ba28a16df8 bytes=1309873
+   pic[1] pos=(6.76,1.94) sz=(6.00,3.77) ext=png fname=image.png md5=bbfc4560bf bytes=1434631
+Slide 22 | 4-1. 전체 49개 모델 속도·오차율 트레이드오프 (AGX Orin 기준)
+   pic[0] pos=(0.56,2.11) sz=(5.90,3.69) ext=png fname=image.png md5=54cbee8a4d bytes=159922
+Slide 23 | 4-2. 에지 보드(AGX Orin) 경량성(VRAM) 및 비추론 단계별 지연 병목 분석
+   pic[0] pos=(0.61,1.70) sz=(5.93,3.68) ext=png fname=image.png md5=91643a1d88 bytes=160208
+   pic[1] pos=(6.91,1.70) sz=(5.69,3.68) ext=png fname=image.png md5=82c0a2d39d bytes=145899
+Slide 24 | 4-3. 종합 평가 기반 최종 최적 AI 모델 선정 (선정 4종 확정)
+   pic[0] pos=(1.26,1.40) sz=(10.82,2.98) ext=png fname=image.png md5=a9d8ba4eec bytes=289604

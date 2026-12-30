@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx ===
+  T22: w=7857, ind=2608, jc=left, gcols=[10466], tcws=[10466]
+    Title: 'Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination'
+    Line: 'Input : Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctrl = 0.85, λQ = 1.0\nO'
+  T38: w=7857, ind=2608, jc=left, gcols=[2616, 2616, 2616, 2616], tcws=[2616, 2616, 2616, 2616]
+=== TSN_GCL_D3QN_Sensors_Draft_en_v10.docx ===
+  T22: w=10465, ind=2608, jc=left, gcols=[10466], tcws=[10466]
+    Title: 'Algorithm 1. Hierarchical 5-Action GCL-D3QN Look-Ahead Inference and Deterministic CNC Coordination'
+    Line: 'Input : Reserved cycle-t state St ∈ RM×9, CPU-mirror 13-dim D3QN(θ), shield θctrl = 0.85, λQ = 1.0\nO'
+  T39: w=10465, ind=2608, jc=left, gcols=[2616, 2616, 2616, 2616], tcws=[2616, 2616, 2616, 2616]

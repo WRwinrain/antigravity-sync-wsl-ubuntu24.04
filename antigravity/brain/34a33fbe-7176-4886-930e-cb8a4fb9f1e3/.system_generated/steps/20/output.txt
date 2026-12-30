@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+KR text_w: 10282
+T00: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 선행 연구 / 범주 | 유선 802.1Qbv GCL | 부분 오프로딩·MEC 큐
+T01: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 클래스 | 응용 단위 (PCP 큐) | 비율
+T11: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 항목 / 모델링 관점 | 기본 모델 명세 (Primary) | 경계 / 대안 모델 명세 (WC-ME
+T18: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 상태 특징 / 결정 변수 | 주체 / 차원 | 단위 및 정규화
+T21: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Algorithm 1. 계층적 5-행
+T22: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시나리오명 | 노드 (M) | MEC Fedge
+T23: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시스템 / 물리 파라미터 | 설정값 | DRL 학습 파라미터
+T24: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 정책 | GCL | MEC 큐
+T25: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 기법 | Rep ↑ | T1M%
+T26: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시나리오 | 기법 | Rep ↑
+T27: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시나리오 | 비교 대조 | Rep Δ [95% CI]
+T28: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시나리오 | 변형 모델 | |Am|
+T29: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 기법 | 1-Step R | 40-Step Rep ↑
+T30: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 배포 조건 / 비이상성 요인 | GCL-D3QN (Rep / T2M% | CNC-Only (Rep / T2M%
+T31: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 시나리오 | 기법 | Rep ↑
+T32: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Part A: 프레임 단위 이더넷 M | Part A: 프레임 단위 이더넷 M | Part A: 프레임 단위 이더넷 M
+T33: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Part A: 배포 가능 인과적 DV | Part A: 배포 가능 인과적 DV | Part A: 배포 가능 인과적 DV
+T34: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Part A: 단말 큐 민감도 — 가 | Part A: 단말 큐 민감도 — 가 | Part A: 단말 큐 민감도 — 가
+T35: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Part A: 2×2 구성요소 역할  | Part A: 2×2 구성요소 역할  | Part A: 2×2 구성요소 역할 
+T36: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Ablation 비교 (제안 vs.) | 변형 중앙값 | Rep Δ [95% CI]
+T37: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | 검증 실험 (표 번호) | 적용 체크포인트 출처 | 재학습
+T38: w=10465, ind=0, w+ind=10465, jc=center, overflow=True | Abbreviation | Full Term | Abbreviation

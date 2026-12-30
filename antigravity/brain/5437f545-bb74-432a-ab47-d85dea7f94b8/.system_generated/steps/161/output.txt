@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+[Font] matplotlib 한글 폰트: NanumGothic
+[Charts] 제목 번호·[T2] 제거 차트 15종 재생성 완료 -> /home/winrain/projects/MonoDistVision/for_meeting/_ppt_assets/charts_notitle
+  [Swap  1] Slide  8 | e9b2bc4551 -> 01_pure_track_abcd_sr.png (px 2639x1097 -> 2638x1096)
+  [Swap  2] Slide 11 | 0291c61058 -> 02_sensor_error_and_improvement.png (px 1601x1134 -> 1601x1134)
+  [Swap  3] Slide 11 | 4606981e65 -> 03_hw_calib_min_error.png (px 2235x1099 -> 2235x1096)
+  [Swap  4] Slide 12 | f80d076c43 -> 04_pure_algorithm_min_error.png (px 2003x1097 -> 2003x1096)
+  [Swap  5] Slide 12 | 0387607634 -> 05_sw_calib_min_error.png (px 2003x1097 -> 2003x1096)
+  [Swap  6] Slide 14 | f803971822 -> 06_depth_min_error_by_algorithm.png (px 1623x1133 -> 1621x1132)
+  [Swap  7] Slide 14 | d19cfe5887 -> 07_depth_min_error_by_distance.png (px 1791x1134 -> 1790x1133)
+  [Swap  8] Slide 17 | 074c663e84 -> 08_desk_by_calibration.png (px 1512x1098 -> 1511x1097)
+  [Swap  9] Slide 17 | 38fe7e0515 -> 09_contrast_box_by_calibration.png (px 1512x1098 -> 1511x1097)
+  [Swap 10] Slide 18 | 41477a7c52 -> 10_error_by_object_size_bin.png (px 1512x1098 -> 1511x1099)
+  [Swap 11] Slide 18 | 8f5cb08304 -> 11_object_by_algorithm_heatmap.png (px 1869x988 -> 1869x988)
+  [Swap 12] Slide 19 | 757d78e30e -> 12_distance_min_error_comparison.png (px 1872x1056 -> 1871x1055)
+  [Swap 13] Slide 22 | 54cbee8a4d -> 13_speed_error_tradeoff_scatter.png (px 1926x1204 -> 1925x1204)
+  [Swap 14] Slide 23 | 91643a1d88 -> 14_pure_fps_vs_vram_tradeoff.png (px 1925x1195 -> 1925x1195)
+  [Swap 15] Slide 23 | 82c0a2d39d -> 15_stage_latency_excl_inference.png (px 1876x1214 -> 1877x1214)
+[Verify] 저장된 v2 PPTX 재열람 확인: 신규 차트 15종 100% 반영, 구 차트 0건 잔존
+[OK] 완료: /home/winrain/projects/MonoDistVision/for_meeting/첨부2. Track 2 최종 결과 발표자료_v2.pptx (총 28장, 차트 15종만 교체, 22.62 MB)

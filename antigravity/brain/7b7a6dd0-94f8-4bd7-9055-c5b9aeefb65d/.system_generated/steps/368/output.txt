@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Request to GET /works/10.1109/LCN67947.2026.11660780 on api.crossref.org not allowed by policy

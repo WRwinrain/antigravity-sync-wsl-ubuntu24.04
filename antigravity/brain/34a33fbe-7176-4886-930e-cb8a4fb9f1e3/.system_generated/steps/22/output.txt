@@ -1,0 +1,18 @@
+The search for ""Acronyms/Abbreviations/Initialisms" "Sensors" site:mdpi.com" returned the following summary:
+According to MDPI’s Instructions for Authors and layout style guides (such as those applied by the journal *Sensors*), the rules regarding **Acronyms, Abbreviations, and Initialisms** are as follows:
+
+* **First-Time Definition:** Acronyms, abbreviations, and initialisms must be defined the first time they appear[1]. When used for the first time, the abbreviation should be placed in parentheses immediately after the written-out form[1] (e.g., Internet of Things (IoT)).
+* **Specific Sections Treated Separately:** They must be independently defined the first time they appear in **each** of the following three distinct parts of a manuscript:
+  1. The Abstract[1][2]
+  2. The Main Text[1][2]
+  3. The first time they appear in a Figure, Table, or Scheme caption[1][2] 
+  *(This means you may need to define the exact same abbreviation up to three separate times within the same paper[2].)*
+* **General Guidelines:** 
+  * Avoid redefining abbreviations that already have a more common, standard meaning[2].
+  * Non-standard abbreviations for heavily repeated phrases can be used, but should be kept to a reasonable minimum[2].
+
+Sources:
+[1] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9XM727wSqxWvkWaCFhaCEI1uaSikQdeteFKGrHkp041Rn472v2ScFuHWdGgHnlD7jGNvuqw7oE6BhlMwrFEmUCJy9pRUOzCADcdNa9bu1upoUU65tqL6tOSlkRe-SILp-HLt3Pw_h)
+[2] [mdpi.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk25hMdOAvhIT3NcuHg5zAQzPpfFPLwSKUXHSJjmjNb9HHXpIhbHeOXAr1ANl2JTC21V7fc38eJnyQz3gQ69P8SMP4l-WVf9yS9depUvcrZ-4Px590l4keRA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

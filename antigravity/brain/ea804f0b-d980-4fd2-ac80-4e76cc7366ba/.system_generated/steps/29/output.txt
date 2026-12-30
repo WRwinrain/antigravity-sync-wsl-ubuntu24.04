@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v2.docx ===
+  Alg1 T[24]: tblW=[('0', 'auto')], tblInd=None, jc=center, layout=None, grid=[10466] (sum=10466), tcW[0]=['10466']
+  Abbr T[35]: tblW=[('0', 'auto')], tblInd=None, jc=center, layout=None, grid=[2616, 2616, 2616, 2616] (sum=10464), tcW[0]=['2616', '2616', '2616', '2616']
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v5.docx ===
+  Alg1 T[20]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[10466] (sum=10466), tcW[0]=['10466']
+  Abbr T[30]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[2616, 2616, 2616, 2616] (sum=10464), tcW[0]=['2616', '2616', '2616', '2616']
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v8.docx ===
+  Alg1 T[22]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[10466] (sum=10466), tcW[0]=['10466']
+  Abbr T[38]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[2616, 2616, 2616, 2616] (sum=10464), tcW[0]=['2616', '2616', '2616', '2616']
+=== paper_old/TSN_GCL_D3QN_Sensors_Draft_en_v9.docx ===
+  Alg1 T[22]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[10466] (sum=10466), tcW[0]=['10466']
+  Abbr T[38]: tblW=[('7857', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[2616, 2616, 2616, 2616] (sum=10464), tcW[0]=['2616', '2616', '2616', '2616']
+=== TSN_GCL_D3QN_Sensors_Draft_en_v10.docx ===
+  Alg1 T[22]: tblW=[('10465', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[10466] (sum=10466), tcW[0]=['10466']
+  Abbr T[39]: tblW=[('10465', 'dxa')], tblInd=2608, jc=left, layout=None, grid=[2616, 2616, 2616, 2616] (sum=10464), tcW[0]=['2616', '2616', '2616', '2616']
+    return p
+
+
+def _insert_tbl_before(doc: Document, anchor_el, rows: int, cols: int):
+    tbl = doc.add_table(rows=rows, cols=cols)
+    anchor_el.addprevious(tbl._tbl)
+    return tbl
+
+
+def _append_rich(
+    p,
+    text: str,
+    bold_prefix: str = "",
+    italic_prefix: bool = False,
+    font_size: float | None = None,
+    font_name: str | None = None,
+    base_bold: bool = False,
+    italic: bool = False,
+    color: RGBColor | None = None,
+) -> None:
+    if bold_prefix:
+        rb = p.add_run(bold_prefix)
+        rb.bold = True
+        rb.italic = italic_prefix
+        if font_size:
+            rb.font.size = Pt(font_size)
+        if font_name:
+            rb.font.name = font_name
+        if color:
+            rb.font.color.rgb = color
+    append_formatted_runs(
+        p,
+        text,
+        font_name=font_name,
+        size_pt=font_size,
+        base_bold=base_bold,
+        italic=italic,
+        color=color,
+    )
+
+
+def build_english_document_v5() -> None:
+    B = load_v5_bundle()
+    s_all = B["s_all"]
+    st_ep = B["st_ep"]

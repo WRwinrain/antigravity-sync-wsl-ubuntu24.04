@@ -1,0 +1,100 @@
+Command exited with code 0.
+
+Command output:
+=== EN (total paragraphs=188, tables=36) ===
+  P[  5] style='MDPI_1.7_abstract'          | Abstract: Industrial Internet of Things (IIoT) networks concurrently carry hard real-time contr
+         r0.rPr=<w:rPr>
+  <w:b/>
+</w:rPr>
+
+  P[ 15] style='MDPI_3.8_bullet'            | ICDV Basin Diagnosis & Multi-Fidelity Verification Suite: We isolate why on-policy GCL-PPO rema
+  P[ 35] style='MDPI_3.1_text'              | Separating standard timing bounds [55,56] from assumed representative simulation parameters (Ta
+         r0.rPr=None
+  P[ 38] style='MDPI_3.1_text'              | For data-parallel partial offloading um ∈ {0, 0.25, 0.50, 0.75, 1.0} and shared egress slot sm 
+  P[ 40] style='MDPI_3.1_text'              | Equation (5)'s right-hand expansion cancels um Wm, creating (i) a multi-node vision congestion 
+  P[ 42] style='MDPI_3.1_text'              | Per-cycle sensor-node energy Etot,m = Elocal,m + Etx,m + Ewait,m combines CMOS local SoC DVFS c
+  P[ 56] style='MDPI_3.1_text'              | The lower CNC layer traverses nodes in descending vm, ascending wm, and ascending am order (det
+  P[ 59] style='MDPI_3.1_text'              | Experiments ran in Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 13.2), Gymnasium 1.4.0, and NumPy 
+  P[ 96] style='MDPI_3.1_text'              | We first stress-tested all ten seeds zero-shot under CRN streams across three deployment non-id
+  P[ 98] style='MDPI_4.1.1_one_table_caption' | Table 13. Ten-seed CRN zero-shot robustness summary under deployment non-idealities on default 
+  P[102] style='MDPI_4.1.1_one_table_caption' | Table 14. Ten-seed retrained work-conserving non-canceling MEC sharing (WC-MEC) verification on
+  P[104] style='MDPI_3.1_text'              | Third, Table 15 summarizes five 10-seed zero-retraining verification blocks on saved v5 checkpo
+         r0.rPr=None
+  P[105] style='MDPI_4.1.1_one_table_caption' | Table 15. Ten-seed physical-fidelity, 5GBASE-T LPI, causal-DVFS, compound safety, queue/merge s
+         r0.rPr=None
+  P[106] style='MDPI_4.3_table_footer'      | *Block A pW: 10-seed Wilcoxon (Rep / T2M) vs. CNC-2Pass (vs. CNC-Only: pW = 0.0020/0.0020 on al
+         r0.rPr=None
+  P[108] style='MDPI_3.1_text'              | Hierarchical synergy, MEC sharing, and energy trade-offs: The 2×2 role-separation test (Table 1
+         r0.rPr=None
+  P[109] style='MDPI_3.1_text'              | Physical fidelity, causality, timing, and queue dynamics: Table 15 highlights four practical de
+         r0.rPr=None
+  P[110] style='MDPI_3.1_text'              | Limitations and future work: All findings are bounded to our single-hop analytical simulation s
+  P[112] style='MDPI_3.1_text'              | This paper proposed GCL-D3QN, a hierarchical cross-layer co-design framework for wired heteroge
+  P[117] style='MDPI_6.2_back_matter'       | Data Availability Statement: The simulation code, configuration files, evaluation scripts, and 
+  P[121] style='MDPI_3.1_text'              | Proof (Purely Algebraic; No Empirical Assumptions). Proceed by induction on t assuming Qm(t) = 
+  P[122] style='MDPI_3.1_text'              | Remark (Separation of Formal Guarantees from Empirical Stress Tests & Failure Boundaries). Empi
+  P[123] style='MDPI_2.1_heading1'          | Appendix B. Reproducibility Protocol and Complete 10-Seed Ablation Statistics
+  P[124] style='MDPI_3.1_text'              | Implementation & Evaluation Protocol: (1) Platform: Python 3.12.3, PyTorch 2.15.0+cu132 (CUDA 1
+  P[125] style='MDPI_4.1.1_one_table_caption' | Table A1. Complete ten-seed ablation paired statistics (GCL-D3QN Proposed 13d/5a vs. each varia
+  P[126] style='MDPI_4.3_table_footer'      | *Vs. w/o Det. EEE (10-act): Proposed wins 10/10 seeds in modeled NIC EEE% on both default (+2.4
+=== KR (total paragraphs=191, tables=35) ===
+  P[  5] style='Normal'                     | [국문 요약] 산업용 사물인터넷(IIoT) 네트워크에서는 경성 실시간 제어(Type 1), 버스트 비전 AI(Type 2), 상태감시 센서(Type 3)가 공유 유선 결정
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:b/>
+  <w:sz w:val="18"/>
+</w:rPr>
+
+  P[  6] style='Normal'                     | [English Abstract] Industrial Internet of Things (IIoT) networks concurrently carry hard real-t
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:b/>
+  <w:sz w:val="18"/>
+</w:rPr>
+
+  P[ 15] style='Normal'                     | •  ICDV 함정 규명 및 다중 충실도 검증: 식 (5) 하 10/10 전 시드 GCL-PPO Type 3 고착 원인을 규명하고, 10-시드 재학습 WC-MEC(표 14
+  P[ 35] style='Normal'                     | 표준 시간 엄격성[55,56]과 대표적 가정 시뮬레이션 파라미터를 명확히 구분하여(표 2) M대 센서를 ℳ1, ℳ2, ℳ3로 분할한다(Wm = Tm · Cm Mcycles
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:sz w:val="18"/>
+</w:rPr>
+
+  P[ 39] style='Normal'                     | 데이터 병렬 부분 오프로딩 um ∈ {0, 0.25, 0.50, 0.75, 1.0}과 공유 송출 슬롯 sm ∈ {2, …, 8}(Type 1은 연속 Protected Wi
+  P[ 41] style='Normal'                     | 식 (5)의 um Wm 소거는 비전 혼잡 외부효과와 Type 3 오프로딩 지연(~24–41 ms vs. 로컬 3.12 ms)을 유발한다. 병렬 실행 하에서 τloc,bas
+  P[ 43] style='Normal'                     | 총 센서 에너지 Etot,m = Elocal,m + Etx,m + Ewait,m은 센서 SoC DVFS 연산·스톨(식 (8), κ = 0.125 W/GHz³, Plocal
+  P[ 57] style='Normal'                     | 하위 CNC는 (−vm, wm, am) 순으로 노드를 순회한다. (1) Type 1 안전 쉴드는 (τ̂loc,full,m, wm, Qm)에 따라 τ̂loc,full,m >
+  P[ 61] style='Normal'                     | 실험은 Intel Xeon Gold 6230(2.10 GHz, 40 논리 스레드, 62 GiB RAM), NVIDIA RTX 3060(12 GB), Python 3.12.
+  P[ 99] style='Normal'                     | 먼저 10개 시드 Zero-Shot CRN 검증(표 13, 그림 7)을 통해 세 가지 배포 비이상성을 평가하였다. ±20% 페이로드 오차(식 (6) 기본 DVFS)에서 C
+  P[101] style='Normal'                     | 표 13. 10-시드 CRN Zero-Shot 배포 비이상성 강건성 요약 (default, Mean; 기본 식 (6) DVFS 기준, 인과적 DVFS는 표 15C)
+  P[105] style='Normal'                     | 표 14. 10-시드 재학습 Work-Conserving 비상쇄 MEC 공유(WC-MEC) 검증 (default & congested_edge, Mean ± Std, n 
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:b/>
+  <w:sz w:val="17"/>
+</w:rPr>
+
+  P[107] style='Normal'                     | 셋째, 표 15는 저장된 v5 체크포인트에 대한 5종 10-시드 무재학습 검증을 요약한다: (A) 프레임 MTU·가드밴드·게이트 폐쇄—전 구간 T1M 0.00% 유지 및 
+  P[108] style='Normal'                     | 표 15. 10-시드 물리 충실도(MTU·LPI), 인과적 DVFS, 복합 안전성, 큐/병합 민감도, 2×2 역할 분리 및 Cross-M Zero-Shot 검증 (저장 v
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:b/>
+  <w:sz w:val="16"/>
+</w:rPr>
+
+  P[109] style='Normal'                     | *Block A pW: 10-시드 정확한 Wilcoxon(Rep / T2M, vs. CNC-2Pass; vs. CNC-Only 전 행 0.0020/0.0020). Bloc
+         r0.rPr=<w:rPr>
+  <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>
+  <w:sz w:val="16"/>
+</w:rPr>
+
+  P[111] style='Normal'                     | 계층 시너지, MEC 공유 및 에너지 트레이드오프: 2×2 역할 분리 검증(표 15E)은 상위 D3QN 오프로딩과 하위 CNC 소프트 패킹 어느 한쪽만으로는 불충분함을 입
+  P[112] style='Normal'                     | 물리 충실도, 인과성, 실시간성 및 큐 동역학: 표 15는 네 가지 공학적 시사점을 제공한다. 첫째, 1,500 B UDP/IPv4 프레임 분할·가드밴드·엄격 9 ms 폐
+  P[113] style='Normal'                     | 한계 및 향후 연구: 본 연구의 모든 결과는 단일 홉 해석적 시뮬레이션 범위에 한정된다: (i) 단일 홉 스타 토폴로지, (ii) 하드웨어 실측 PHY 트레이스·스위치/M
+  P[115] style='Normal'                     | 본 논문은 상위 5-행동 Dueling Double DQN 오프로딩 계획기(9차원 MDP 상태 기반 13차원 정책 입력, 노드당 14배 축소 70→5, αcoop = 0.
+  P[121] style='Normal'                     | Data Availability Statement: 본 연구의 시뮬레이션 코드, 설정 파일, 평가 스크립트 및 시드별 집계 요약 통계는 합리적 학술 요청 시 교신저자를 통
+  P[125] style='Normal'                     | 증명 (순수 대수 증명; 실험 가정 미사용). Qm(t) = 0을 귀납 가정한다(기저 Qm(0) = 0, 조건 (i)). (Case 1: um* = 0.00) 쉴드 규칙 
+  P[126] style='Normal'                     | 참고 (형식 증명과 경험적 검증의 분리 및 실패 경계). 5.6절 실측치는 위 증명과 별개의 경험 검증이다: 정상 60,000 사이클(δmax = 0, θctrl = 0.
+  P[127] style='Heading 1'                  | 부록 B. 재현 프로토콜 및 전체 10-시드 Ablation 통계 (표 A1)
+  P[128] style='Normal'                     | 구현 및 평가 프로토콜: (1) 환경: Python 3.12.3, PyTorch 2.15.0+cu132(CUDA 13.2), Gymnasium 1.4.0, NumPy 2.
+  P[129] style='Normal'                     | 표 A1. 10-시드 완전 Ablation 쌍체 통계 상세 (GCL-D3QN Proposed 13d/5a vs. 각 변형, default 및 congested_edge; 
+  P[130] style='Normal'                     | *vs. w/o Det. EEE(10-act): 모델링된 NIC EEE% 기준 default(+2.48%p) 및 congested_edge(+13.52%p) 모두 10/1

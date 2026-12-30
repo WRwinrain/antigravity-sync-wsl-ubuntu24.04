@@ -1,0 +1,213 @@
+Command exited with code 0.
+
+Command output:
+=== scripts_report/report_lib/builders_common.py:210-232 ===
+ 210:             )
+ 211: 
+ 212:     summary_cols = [
+ 213:         "algorithm_family",
+ 214:         "algorithm",
+ 215:         "setting_label",
+ 216:         "depth_mode",
+ 217:         "보정 조건",
+ 218:         "Overall MAPE (%)",
+ 219:         "VSR MAPE (0.3~1.0m, %)",
+ 220:         "SR MAPE (1.5~3.0m, %)",
+ 221:         "중앙값 Median (%)",
+ 222:         "표준편차 Std (%p)",
+ 223:         "최대 오차 Max (%)",
+ 224:         "샘플 수 (N)",
+ 225:     ]
+ 226:     tbl_min = _clean_display_df(min_err_df)[[c for c in summary_cols if c in min_err_df.columns]]
+ 227:     tbl_all = _clean_display_df(agg_df)
+ 228: 
+ 229:     sec.tables = [
+ 230:         TableBlock(
+ 231:             title=f"{item_id}-A. 알고리즘별 최소 오차율 모델·세팅 요약 (Overall / VSR / SR)",
+ 232:             df=tbl_min,
+=== scripts_report/report_lib/builders_common.py:865-892 ===
+ 865:             csv_filename="3_distance_min_error_curve_comparison.csv",
+ 866:         ),
+ 867:     ]
+ 868:     curve_cols = [c for c in cmp_df.columns if c not in ("distance_m", "거리 구간")]
+ 869:     if has_calib and len(curve_cols) >= 2:
+ 870:         sec3.charts.append(
+ 871:             ChartSpec(
+ 872:                 chart_id="3_dist_curve",
+ 873:                 title="3. 거리별 최소 오차율 추이 비교 — 순수 vs SW 보정 vs HW 보정",
+ 874:                 chart_type="line",
+ 875:                 subfolder="3_distance_error",
+ 876:                 filename="3_distance_min_error_comparison.png",
+ 877:                 data=cmp_df,
+ 878:                 x_col="distance_m",
+ 879:                 y_cols=curve_cols,
+ 880:                 x_label="촬영 거리 (m)",
+ 881:                 y_label="최소 평균 오차율 (MAPE, %)",
+ 882:                 excel_block_idx=1,
+ 883:                 excel_y_cols=curve_cols,
+ 884:                 excel_cat_cols=["distance_m"],
+ 885:             )
+ 886:         )
+ 887:     elif not tbl_all.empty:
+ 888:         sec3.charts.append(
+ 889:             ChartSpec(
+ 890:                 chart_id="3_dist_bar",
+ 891:                 title="3. 거리별 최소 오차율 모델·세팅 오차율 비교",
+ 892:                 chart_type="grouped_bar",
+=== scripts_report/report_lib/builders_common.py:1055-1112 ===
+1055:             sec4.exclusions.append(
+1056:                 ExclusionNote("4", sec4.title, f"발산군 모델 {div_cnt}종", div_cnt,
+1057:                               f"점도표 스케일 왜곡 방지를 위해 발산군(SR MAPE > {div_threshold:.0f}%)은 산점도에서 제외(상세 표에는 수록)")
+1058:             )
+1059: 
+1060:         disp_cols = [
+1061:             "강조 구분",
+1062:             "algorithm_family",
+1063:             "algorithm",
+1064:             "setting_label",
+1065:             "보정 조건",
+1066:             "Overall MAPE (%)",
+1067:             "VSR MAPE (0.3~1.0m, %)",
+1068:             "SR MAPE (1.5~3.0m, %)",
+1069:             "거리 추정 도출 속도 (FPS)",
+1070:             "순수 추론 속도 (FPS)",
+1071:             "최대 피크 예약 VRAM (GB)",
+1072:         ]
+1073:         sec4.tables = [
+1074:             TableBlock(
+1075:                 title=f"4-A. 오차율 상위 {err_pct}%({err_k}개) 및 도출 속도 상위 {spd_pct}%({spd_k}개) 핵심 후보 모델",
+1076:                 df=_clean_display_df(highlight_df)[[c for c in disp_cols if c in highlight_df.columns]],
+1077:                 csv_filename="4_tradeoff_highlighted_models.csv",
+1078:             ),
+1079:             TableBlock(
+1080:                 title="4-B. 전체 세부 모델·세팅(최적 보정 조건 기준) 도출 속도 및 오차율 일람",
+1081:                 df=_clean_display_df(per_model_df)[[c for c in disp_cols if c in per_model_df.columns]],
+1082:                 csv_filename="4_tradeoff_all_models.csv",
+1083:             ),
+1084:         ]
+1085:         sec4.charts.append(
+1086:             ChartSpec(
+1087:                 chart_id="4_tradeoff_scatter",
+1088:                 title=f"4. 거리 추정 도출 속도(FPS) vs 오차율(MAPE) 트레이드오프 (오차율 상위 {err_pct}% / 속도 상위 {spd_pct}% 강조)",
+1089:                 chart_type="scatter",
+1090:                 subfolder="4_speed_accuracy_tradeoff",
+1091:                 filename="4_speed_error_tradeoff_scatter.png",
+1092:                 data=norm_scatter_df,
+1093:                 x_col="거리 추정 도출 속도 (FPS)",
+1094:                 y_cols=["Overall MAPE (%)"],
+1095:                 group_col="강조 구분",
+1096:                 label_col="_point_label",
+1097:                 x_label="거리 추정 결과 도출 속도 (FPS, 높을수록 빠름)",
+1098:                 y_label="Overall MAPE (%, 낮을수록 정확)",
+1099:                 excel_block_idx=0,
+1100:                 excel_y_cols=["Overall MAPE (%)"],
+1101:                 excel_cat_cols=["거리 추정 도출 속도 (FPS)"],
+1102:             )
+1103:         )
+1104:     sections.append(sec4)
+1105: 
+1106:     # ------------------------------------------------------------------
+1107:     # 4-1. 세부 처리 과정별 평균 처리 시간 (순수 모델 추론 시간 제외, 5-1 참조 표기)
+1108:     # ------------------------------------------------------------------
+1109:     sec4_1 = ReportSection(
+1110:         item_id="4-1",
+1111:         sheet_name="4-1_Stage_Latency",
+1112:         title="4-1. 세부 처리 과정별 평균 처리 시간 (순수 모델 추론 시간 제외 — 5-1 참조)",
+=== scripts_report/report_lib/builders_common.py:1152-1182 ===
+1152:         sec4_1.notes.append("순수 모델 추론 시간(ms/FPS)은 모델 백본별로 편차가 크므로 본 차트에서 제외하였으며, 5-1 항목을 참조하시기 바랍니다.")
+1153:         sec4_1.tables = [
+1154:             TableBlock(
+1155:                 title="4-1-A. 세부 처리 과정별 평균 소요 시간 (순수 추론 제외 — 5-1 참조, 전체 평균 및 보정 연산별 분리)",
+1156:                 df=tbl_stage,
+1157:                 csv_filename="4-1_stage_processing_time_excl_inference.csv",
+1158:                 int_columns=("측정 이미지 수 (N)",),
+1159:             )
+1160:         ]
+1161:         st_y = ["이미지 로드 (ms)", "보정 연산 (ms)", "절대 거리 계산 (ms)"]
+1162:         sec4_1.charts.append(
+1163:             ChartSpec(
+1164:                 chart_id="4-1_stage_bar",
+1165:                 title="4-1. 세부 처리 과정별 평균 처리 시간 (순수 모델 추론 시간 제외 — 5-1 참조)",
+1166:                 chart_type="stacked_hbar",
+1167:                 subfolder="4_speed_accuracy_tradeoff",
+1168:                 filename="4-1_stage_latency_excl_inference.png",
+1169:                 data=tbl_stage,
+1170:                 x_col="구분 (보정 연산 종류)",
+1171:                 y_cols=st_y,
+1172:                 x_label="평균 처리 시간 (ms, 순수 추론 제외)",
+1173:                 y_label="전체 평균 / 보정 연산 종류",
+1174:                 excel_block_idx=0,
+1175:                 excel_y_cols=st_y,
+1176:                 excel_cat_cols=["구분 (보정 연산 종류)"],
+1177:             )
+1178:         )
+1179:     sections.append(sec4_1)
+1180: 
+1181:     # ------------------------------------------------------------------
+1182:     # 4-2 & 4-3: (1번 선정 최소 오차율 모델 기준) 도출 속도 & 트레이드오프 점도표
+=== scripts_report/report_lib/builders_dataset.py:160-196 ===
+ 160:             title="6-1-A. [T2] 알고리즘별 최저 깊이 추정 오차율 모델·세팅 요약",
+ 161:             df=tbl_min.drop(columns=["_chart_label"]) if "_chart_label" in tbl_min.columns else tbl_min,
+ 162:             csv_filename="6-1_T2_depth_min_error_by_algorithm.csv",
+ 163:             int_columns=("샘플 수 (N)", "이미지 수"),
+ 164:             float_formats=fmt,
+ 165:         ),
+ 166:         TableBlock(
+ 167:             title="6-1-B. [T2] 전체 Metric 모델 순수 절대 깊이(Z) 정확도 상세 표",
+ 168:             df=tbl_all,
+ 169:             csv_filename="6-1_T2_depth_accuracy_all.csv",
+ 170:             int_columns=("샘플 수 (N)", "이미지 수"),
+ 171:             float_formats=fmt,
+ 172:         ),
+ 173:     ]
+ 174: 
+ 175:     if not tbl_min.empty:
+ 176:         sec.charts.append(
+ 177:             ChartSpec(
+ 178:                 chart_id="6-1_depth_algo",
+ 179:                 title="6-1. [T2] 알고리즘별 최저 깊이 추정 오차율 (AbsRel %, RMSE cm)",
+ 180:                 chart_type="dual_bar",
+ 181:                 subfolder="6_T2_depth_accuracy",
+ 182:                 filename="6-1_T2_depth_min_error_by_algorithm.png",
+ 183:                 data=tbl_min,
+ 184:                 x_col="_chart_label",
+ 185:                 y_cols=["AbsRel (%)"],
+ 186:                 secondary_y_col="RMSE (cm)",
+ 187:                 x_label="알고리즘 (최저 깊이 오차 모델 · 세팅)",
+ 188:                 y_label="AbsRel (%, 낮을수록 정확)",
+ 189:                 secondary_y_label="RMSE (cm, 낮을수록 정확)",
+ 190:                 excel_block_idx=0,
+ 191:                 excel_y_cols=["AbsRel (%)", "RMSE (cm)"],
+ 192:                 excel_cat_cols=["algorithm_family"],
+ 193:             )
+ 194:         )
+ 195:     return sec
+ 196: 
+=== scripts_report/report_lib/builders_dataset.py:270-296 ===
+ 270:         d_m = b_sub.groupby("distance_m")["abs_rel_pct"].mean()
+ 271:         piv_abs[col_lbl] = [round(float(d_m.get(d, np.nan)), 2) if pd.notna(d_m.get(d, np.nan)) else np.nan for d in obs_dists]
+ 272: 
+ 273:     if result_df is not None and not result_df.empty:
+ 274:         excl_list, excl_by_alg = summarize_excluded_models(result_df, depth_df["base_config_folder"].unique().tolist())
+ 275:         if excl_list:
+ 276:             sec.exclusions.append(
+ 277:                 ExclusionNote("6-2", sec.title, format_excluded_summary(excl_by_alg), len(excl_list),
+ 278:                               "상대 깊이(Relative) 모델은 미보정 절대 깊이(m) 미출력으로 제외됨")
+ 279:             )
+ 280: 
+ 281:     sec.tables = [
+ 282:         TableBlock(
+ 283:             title="6-2-A. [T2] 거리별(0.3~3.0m) 최저 깊이 추정 오차율 알고리즘 및 세팅",
+ 284:             df=tbl_dist.drop(columns=["_bar_label"]) if "_bar_label" in tbl_dist.columns else tbl_dist,
+ 285:             csv_filename="6-2_T2_depth_min_error_by_distance.csv",
+ 286:             int_columns=("샘플 수 (N)",),
+ 287:         ),
+ 288:         TableBlock(
+ 289:             title="6-2-B. [T2] 알고리즘별 최저 깊이 오차 모델의 거리별 AbsRel (%) 상세 표",
+ 290:             df=piv_abs,
+ 291:             csv_filename="6-2_T2_depth_absrel_pivot_by_algorithm.csv",
+ 292:         ),
+ 293:     ]
+ 294: 
+ 295:     if not tbl_dist.empty:
+ 296:         sec.charts.append(

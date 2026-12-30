@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/usr/bin/pdftoppm
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'docx'
+venv python-docx: 1.2.0

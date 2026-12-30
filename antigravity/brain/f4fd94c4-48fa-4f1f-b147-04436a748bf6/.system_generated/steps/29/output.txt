@@ -1,0 +1,69 @@
+Command exited with code 0.
+
+Command output:
+=== EQUATIONS (1)-(17) ===
+Eq (1): τtx,m = um·Tm + 0.10·QmRlink·𝕀um > 0 ,   DGCL,wait,m = Dbase,m + Dintra,m + 1.5·Om
+Eq (2): Qmt+1 = min5000, 0.5·Qmt + 0.2·Tm  if τtot,m > wm ,   else  0.2·Qmt
+Eq (3): Bedget+1 = clipBedget + m∉ℳ1umWm − ηedgeFedgeTcycle, 0, 1.5FedgeTcycle
+Eq (4): ωm = um·Wm·ρm ,   fedge,m = Fedge·ωmkωk   (um > 0)
+Eq (5): τedge,m = 𝕀m ∉ ℳ1·BedgetFedge + umWmfedge,m = 𝕀m ∉ ℳ1·BedgetFedge + kωkFedge·ρm   (um > 0)
+Eq (6): feff,m = clip1 − umWmmax0.2, minτoff,m, 0.96wm, 0.45flocal, flocal   (0 < um < 1, τloc,base,m < τoff,m; else flocal)
+Eq (7): τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m+ 0.02·𝕀em = 1, um > 0 + τmerge·𝕀m ∈ ℳ2, 0 < um < 1
+Eq (8): Elocal,m = κ·feff,m3·τloc,eff,m + Plocal·τstall,m1000 ,   Etx,m = Ptx·τtx,m1000
+Eq (9): Ewait,m = Psleep·Tinact,m1000 [em=1, comp∧¬coll];  PidleTwq,m+PsleepTpure,m1000 [em=1, else];  Ewait,m(0) [em=0]
+Eq (10): (P1)  minπ  𝔼t=1Tγt−1m=1Mτtot,m + αEtot,m + wjitICDVm + Φmiss,m − Ψtsn,m − Ψeee,m − Ψidle,m
+Eq (11): Φmiss,m = vm·0.5 + τtot,m − wmmax1, wm·𝕀τtot,m > wm
+Eq (12): Ψtsn,m = 𝕀um > 0·ccomp𝕀compm − cviol𝕀¬compm − ccoll𝕀collm   (6, 25, 10)
+Eq (13): Ψeee,m = weeemax0, 1 − Ewait,mEwait,m(0)𝕀em=1, τtot,m≤wm ,   Ψidle,m = βmax0, 1 − τtx,mTslot1 − 0.35um𝕀τtot,m≤wm, compm
+Eq (14): rmt = 0.01·−τtot,m − αEtot,m − wjitICDVm − Φmiss,m + Ψtsn,m + Ψeee,m + Ψidle,m ,   Rep = t=1401Mm=1Mrmt
+Eq (15): rmcoopt = 1 − αcoop·rmt + αcoop·1Mk=1Mrkt   (αcoop = 0.15)
+Eq (16): yt,m = rmcoopt + γ·1 − dt·Qtargetxt+1,m, c*; θ− ,   c* = argmaxc∈𝒜safest+1,m Qestxt+1,m, c; θ
+Eq (17): SlotCosts = DGCL,waits + 20.0·𝕀missgate,s + 4.0 + 3.0·Os·𝕀Os > 10−4 + 1.8·ns
+
+Total references: 57
+Uncited refs: []
+Missing refs (cited > max): [0, 90]
+
+=== KEY TERM CONTEXTS ===
+-- sub-2 (1) --
+   sub-2 ms
+-- CNC name (1) --
+   centralized network controllers
+-- Markov (1) --
+   Markov state
+-- dh (6) --
+   dh²
+   dh2
+   dh²
+   dh²
+   dh²
+   dh²
+-- Holm (3) --
+   ed-level paired t-tests (n = 10, df = 9, 95% CI), Holm-adjusted pseed,Holm, and exact two-sided Wilcoxon
+   ed-level paired t-tests (n = 10, df = 9, 95% CI), Holm-Bonferroni pseed,Holm, and exact two-sided Wilcox
+   NC-Only: 49/50 seed–scenario pair Rep wins (pseed,Holm ≤ 0.0023), 49/50 T2M wins (pseed,Holm ≤ 0.0003). 
+-- global optimum (2) --
+   ed single-cycle optimum rather than the global optimum of full Problem (P1). On 1-step snapsho
+   tching each cycle (O(4^{N2}·N2³); not a global optimum of full (P1); 1-step: 353.8 ms vs. GCL-
+-- network energy (1) --
+   t NOT be conflated with total sensor or network energy reduction. For concrete illustration on
+-- vision deadline reliability (2) --
+   perspective, GCL-D3QN's primary gain is vision deadline reliability and MEC queue relief rather than total 
+   ly (−77.6% vs. Local-Only) for superior vision deadline reliability and lower MEC backlog. Ten-seed WC-MEC,
+-- cannot adapt (2) --
+   ontention; offline TSN/TSN-MEC optimizers [12–22] cannot adapt per 10 ms hypercycle (~359 ms even for an M = 10 
+    co-schedulers assume static or periodic traffic, cannot adapt within 10 ms to stochastic Markovian bursts with 
+-- real-time (10) --
+   ) networks concurrently carry hard real-time control, bursty vision, and condit
+   GigE Vision smart cameras) running real-time artificial intelligence (AI) defec
+   multaneously enforce sub-2 ms hard real-time control deadlines alongside tempor
+   wired IEEE 802.3az EEE, and a hard real-time safety shield. Second, Huang et al
+   served exclusively for Type 1 hard real-time (RT) control traffic, Slots 2–8 (S
+   To preserve real-time causality with Type 1's 2.0 ms har
+   } (Types 1/2/3) approximate strict real-time vs. Linux CFS weighted priority ra
+   -loop episodes, GCL-D3QN leads all real-time policies (-0.88, EdgeQ 0.10 ms—bel
+   2× topology scalability & real-time inference headroom
+   Real-Time (≤10 ms)
+
+Keywords count: 9 -> ['Industrial Internet of Things (IIoT)', 'sensor networks', 'Time-Sensitive Networking (TSN)', 'IEEE 802.1Qbv', 'vision sensors', 'hierarchical cross-layer co-design', 'Energy-Efficient Ethernet (EEE)', 'mobile edge computing (MEC)', 'Dueling Double DQN (D3QN)']
+Conclusion word count: 256

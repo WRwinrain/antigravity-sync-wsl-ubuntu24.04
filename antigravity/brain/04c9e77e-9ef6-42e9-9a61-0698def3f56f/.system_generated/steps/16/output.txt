@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+/home/winrain/projects/mynetsim/result_scenarios/20261228_v6_validation:
+합계 456
+drwxrwxrwx  3 winrain winrain   4096 12월 28 12:44 .
+drwxrwxrwx 13 winrain winrain   4096 12월 28 15:11 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 28 12:44 shards
+-rw-rw-rw-  1 winrain winrain 453480 12월 28 12:44 v6_validation_report.json
+
+/home/winrain/projects/mynetsim/result_scenarios/20261228_v7_validation:
+합계 148
+drwxrwxrwx  3 winrain winrain   4096 12월 28 15:46 .
+drwxrwxrwx 13 winrain winrain   4096 12월 28 15:11 ..
+drwxrwxrwx  2 winrain winrain   4096 12월 28 15:45 shards
+-rw-rw-rw-  1 winrain winrain 136962 12월 28 15:46 v7_validation_report.json

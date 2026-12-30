@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+Total EN Abbreviations entries: 78
+Longest keys: [('MADDPG', 'Multi-Agent Deep Deterministic Policy Gradient'), ('WC-MEC', 'Work-Conserving Mobile Edge Computing'), ('MINLP', 'Mixed-Integer Nonlinear Programming'), ('MOGWO', 'Multi-Objective Grey Wolf Optimizer'), ('O-RAN', 'Open Radio Access Network')]
+Longest vals: [('gPTP', 'Generalized Precision Time Protocol (IEEE 802.1AS)'), ('ICDV', 'Inter-Cycle Delay Variation (RFC 3393-Inspired)'), ('WCET', 'Worst-Case Execution Time (RTOS Certification)'), ('MADDPG', 'Multi-Agent Deep Deterministic Policy Gradient'), ('ADMM', 'Alternating Direction Method of Multipliers')]
+EN v10 Abbr intro XML: <ns0:p xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:pPr><ns0:pStyle ns0:val="MDPI32textnoindent" /><ns0:ind ns0:left="2606" /></ns0:pPr><ns0:r><ns0:t>The following abbreviations are used in this manuscript:</ns0:t></ns0:r></ns0:p>
+
+=== EN v10 Table Footers & Captions check ===
+  p[ 28] st=MDPI411onetablecaption   ind=None jc=None | 'Table 1. Comparison of representative prior literature '
+  p[ 30] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Grading criteria per column: ○ = explicitly formulated'
+  p[ 39] st=MDPI411onetablecaption   ind=None jc=None | 'Table 2. Heterogeneous IIoT sensor traffic classes: sta'
+  p[ 56] st=MDPI411onetablecaption   ind=None jc=None | 'Table 3. (Part A) Sensor-node energy accounting boundar'
+  p[ 70] st=MDPI411onetablecaption   ind=None jc=None | 'Table 4. (Part A) 9-D per-node simulator state vs. 13-D'
+  p[ 84] st=MDPI411onetablecaption   ind=None jc=None | 'Table 5. Five heterogeneous IIoT evaluation scenario pr'
+  p[ 86] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Nominal 20/50/30% class ratios instantiate integer cou'
+  p[ 87] st=MDPI411onetablecaption   ind=None jc=None | 'Table 6. Physical system parameters and complete DRL (1'
+  p[ 90] st=MDPI411onetablecaption   ind=None jc=None | 'Table 7. Fairness and capability matrix across all eigh'
+  p[ 94] st=MDPI411onetablecaption   ind=None jc=None | 'Table 8. Default scenario (M = 15, 50 GHz) ten-seed mul'
+  p[ 96] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*T1M%/T2M%: Type 1/2 deadline miss rates (%); T2Lat/T2P'
+  p[101] st=MDPI411onetablecaption   ind=None jc=None | 'Table 9. Cross-scenario ten-seed mean performance acros'
+  p[103] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Type 3 mean latency: GCL-D3QN/CNC-Only/CNC-2Pass 3.11–'
+  p[104] st=MDPI411onetablecaption   ind=None jc=None | 'Table 10. Paired statistical tests for GCL-D3QN vs. top'
+  p[106] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Δ = GCL-D3QN − baseline. Table cells report unadjusted'
+  p[114] st=MDPI411onetablecaption   ind=None jc=None | 'Table 11. Complete uniform ten-seed unconfounded ablati'
+  p[116] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*1,000-ep tuned GCL-PPO baseline (uniform n = 10 seeds,'
+  p[122] st=MDPI411onetablecaption   ind=None jc=None | 'Table 12. Small-scale restricted single-cycle exact MIN'
+  p[124] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Restricted 1-Step MINLP fixes Type 1 (shield) and Type'
+  p[130] st=MDPI411onetablecaption   ind=None jc=None | 'Table 13. Ten-seed CRN zero-shot robustness summary und'
+  p[132] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*Intermediate 5%, 15%, 5 μs, 20 μs levels appear in Fig'
+  p[135] st=MDPI411onetablecaption   ind=None jc=None | 'Table 14. Ten-seed retrained work-conserving non-cancel'
+  p[137] st=MDPI43tablefooter        ind={'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left': '0'} jc=None | '*WC-MEC (Table 3, Part B): Type 1 preemptively executes'
+  p[139] st=MDPI411onetablecaption   ind=None jc=None | 'Table 15. Ten-seed protocol-level model-fidelity verifi'
+  p[141] st=MDPI43tablefooter        ind=None jc=None | '*Both parts reuse saved final-episode (ep = 250) checkp'
+  p[142] st=MDPI411onetablecaption   ind=None jc=None | 'Table 16. Ten-seed deployable causal-DVFS (Part A) and '
+  p[144] st=MDPI43tablefooter        ind=None jc=None | '*Both parts reuse saved final-episode (ep = 250) checkp'
+  p[145] st=MDPI411onetablecaption   ind=None jc=None | 'Table 17. Ten-seed device-queue sensitivity (Lindley-ty'
+  p[147] st=MDPI43tablefooter        ind=None jc=None | '*Part A: Lindley-type sensitivity recursion Qm(t+1) = c'
+  p[148] st=MDPI411onetablecaption   ind=None jc=None | 'Table 18. Ten-seed 2×2 component role-separation analys'
+  p[150] st=MDPI43tablefooter        ind=None jc=None | '*Part A: All four combinations were evaluated side-by-s'
+  p[169] st=MDPI411onetablecaption   ind=None jc=None | 'Table A1. Complete ten-seed ablation paired statistics '
+  p[171] st=MDPI43tablefooter        ind=None jc=None | '*Vs. w/o Det. EEE (10-act): Proposed wins 10/10 seeds i'
+  p[172] st=MDPI411onetablecaption   ind=None jc=None | 'Table A2. Reproducibility configuration summary for the'
+  p[174] st=MDPI43tablefooter        ind=None jc=None | '*Common seed set across all suites: {42, 100, 2024, 7, '
+/usr/bin/pdftotext
+/usr/bin/fc-list
+HAS: PIL
+/home/winrain/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-bkp2at7y because there was an issue with the default path (/home/winrain/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+HAS: matplotlib
+NO: fitz
+NO: pdfplumber
+HAS: docx

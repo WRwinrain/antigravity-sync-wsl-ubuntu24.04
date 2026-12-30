@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+================ EN AUDIT ================
+  Bad terms remaining: 0
+  Eq (7) OMML: τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m + 0.02·𝕀em = 1, um > 0 + τmerge·𝕀m ∈ ℳ2, 0 < um < 1
+  Caption: Table 15. Ten-seed physical-layer fidelity (frame-level Ethernet MTU/guard-band and detailed 5GBASE-T LPI), de
+  Caption: Table 16. Ten-seed device-queue sensitivity (Lindley-type deadline-window service approximation, non-zero Qm(0
+  Caption: Table 17. Ten-seed 2×2 component role-separation analysis (all four upper/lower combinations under identical C
+  Caption: Table A1. Complete ten-seed ablation paired statistics (GCL-D3QN Proposed 13d/5a vs. each variant on default a
+  Caption: Table A2. Reproducibility configuration summary for the supplementary verification suites (Tables 14–17).
+  Total tables: 39, Total paragraphs: 194
+  Markdown ** leaks: 0 []
+================ KR AUDIT ================
+  Bad terms remaining: 0
+  Eq (7) OMML: τtot,m = maxτloc,eff,m + τstall,m,  𝕀um > 0·τnet,m + τedge,m + 0.02·𝕀em = 1, um > 0 + τmerge·𝕀m ∈ ℳ2, 0 < um < 1
+  Caption: 표 15. 10-시드 물리 계층 충실도(프레임 MTU·가드밴드 및 정밀 5GBASE-T LPI), 배포 가능 인과적 DVFS 및 복합 안전성 스트레스 검증 (5.1절 최종 에피소드 ep = 250 
+  Caption: 표 16. 10-시드 단말 큐 민감도(마감 창 서비스 근사 Lindley형 모델·비영 Qm(0)·고지속 계수) 및 Type 2 ROI 분할·병합 오버헤드 민감도 (0 < um < 1 조건 τmerg
+  Caption: 표 17. 10-시드 2×2 구성요소 역할 분리 분석(동일 CRN 스트림 하 4조합 전체 대조) 및 Cross-M Zero-Shot 전이 평가 (default M = 15 체크포인트 무재학습 전이,
+  Caption: 표 A1. 10-시드 완전 Ablation 쌍체 통계 상세 (GCL-D3QN Proposed 13d/5a vs. 각 변형, default 및 congested_edge; n = 10, df = 9)
+  Caption: 표 A2. 추가 검증 실험군(표 14–17)의 체크포인트·재학습 여부·변경 설정 및 CRN 시드 재현성 요약
+  Total tables: 38, Total paragraphs: 197
+  Markdown ** leaks: 0 []

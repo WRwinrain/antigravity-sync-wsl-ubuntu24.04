@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+[EN] Renumbered 36 table references (15C/15D/16/17 -> 16A/16B/17/18)
+[EN] Abstract verified: 200 words (<= 200)
+[OK] Saved /home/winrain/projects/mynetsim/TSN_GCL_D3QN_Sensors_Draft_en_v10.docx
+[KR] Renumbered 36 table references (표 15C/15D/16/17 -> 표 16A/16B/17/18)
+Traceback (most recent call last):
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 1389, in <module>
+    build_kr_v10()
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 1265, in build_kr_v10
+    p_f14 = find_paragraph(doc, "*WC-MEC (표 3 Part B):")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/winrain/projects/mynetsim/paper_scripts/build_v10_from_v9.py", line 155, in find_paragraph
+    raise RuntimeError(f"Paragraph not found containing: {needle!r}")
+RuntimeError: Paragraph not found containing: '*WC-MEC (표 3 Part B):'
