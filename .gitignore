@@ -15,6 +15,9 @@ installation_id
 *.sqlite-wal
 *.sqlite-shm
 .migrated
+LOCK
+Singleton*
+*-journal
 
 # 3. 캐시, 로그, 오류 리포트 (대화 미활용 / 충돌 방지)
 *.log
@@ -24,6 +27,10 @@ tmp/
 crash*/
 Crashpad/
 telemetry*
+*Cache*/
+*cache*/
+blob_storage/
+Service Worker/
 
 # 4. 앱 실행 바이너리 및 파이썬 가상환경/캐시
 antigravity/bin/
@@ -42,5 +49,5 @@ node_modules/
 Thumbs.db
 desktop.ini
 
-# 7. 브라우저 녹화본 (용량이 부담될 때만 주석 해제)
-# antigravity/browser_recordings/
+# 7. 브라우저 녹화본
+antigravity/browser_recordings/
